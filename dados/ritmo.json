@@ -1,0 +1,26 @@
+{
+  "_leiaMe": [
+    "A curva de postagens: começa com poucas e sobe até o padrão. O bot lê este arquivo a cada execução.",
+    "fases: em ordem. \"posts\" = quantos posts a fase dura; a última não tem \"posts\" e vale para sempre.",
+    "Conta por posts feitos, não por data: se os fatos liberados acabarem, a curva espera.",
+    "horarios: hora de São Paulo a partir da qual cada post do dia pode sair (o GitHub atrasa; o post sai na primeira execução depois dela).",
+    "diasDaSemana (opcional): só nesses dias (dom, seg, ter, qua, qui, sex, sab).",
+    "inicio: posts anteriores a esta data não contam para a curva.",
+    "travarNaFase: null = sobe sozinho; um número (1 = primeira) = fica nessa fase até mudar aqui.",
+    "estoqueParaVoltarDias: com o freio geral ligado, o Vigia avisa quando os fatos conferidos cobrem tantos dias da curva. Não destrava sozinho.",
+    "Quanto cada rede recebe continua em redes.json (é o teto de cada uma). Conferir: node src/bot.mjs --ritmo"
+  ],
+  "inicio": "2026-12-14T00:00:00-03:00",
+  "travarNaFase": null,
+  "janela": ["07:00", "22:00"],
+  "intervaloMinimoHoras": 2,
+  "estoqueParaVoltarDias": 30,
+  "fases": [
+    { "nome": "Estreia", "posts": 6, "horarios": ["07:00"], "diasDaSemana": ["seg", "qua", "sex"] },
+    { "nome": "Um por dia", "posts": 14, "horarios": ["07:00"] },
+    { "nome": "Dois por dia", "posts": 56, "horarios": ["07:00", "18:00"] },
+    { "nome": "Três por dia", "posts": 84, "horarios": ["07:00", "12:00", "18:00"] },
+    { "nome": "Quatro por dia", "posts": 112, "horarios": ["07:00", "11:00", "15:30", "20:00"] },
+    { "nome": "Padrão", "horarios": ["07:00", "09:15", "11:30", "13:45", "16:00", "18:15", "20:30"] }
+  ]
+}

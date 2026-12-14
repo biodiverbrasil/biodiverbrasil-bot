@@ -1,0 +1,56 @@
+name: Liberar ou travar fatos
+
+# Para pessoas (funciona no celular): Actions → Liberar ou travar fatos → Run workflow.
+# Só quem tem escrita no repositório consegue rodar. Roda o mesmo src/liberacao.mjs do terminal e grava o resultado.
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: 'O que fazer'
+        type: choice
+        options: [listar, liberar, travar, travar-tudo, destravar-tudo]
+        default: listar
+      fatos:
+        description: 'Para liberar ou travar: ids (capivara-03), espécies (capivara) ou todos, separados por vírgula'
+        type: string
+      motivo:
+        description: 'Motivo (opcional; fica público)'
+        type: string
+
+permissions:
+  contents: write # para gravar dados/liberacao.json
+
+concurrency:
+  group: biodiverbrasil-bot # a mesma fila do bot: nunca muda no meio de uma publicação
+  cancel-in-progress: false
+
+jobs:
+  liberar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Aplicar
+        # os campos entram por variável de ambiente, nunca direto no comando (evita injeção)
+        env:
+          ACAO: ${{ inputs.acao }}
+          FATOS: ${{ inputs.fatos }}
+          MOTIVO: ${{ inputs.motivo }}
+          POR: ${{ github.actor }}
+        run: |
+          set -o pipefail
+          node src/liberacao.mjs "$ACAO" "--por=$POR" "--motivo=$MOTIVO" "$FATOS" 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardar
+        env:
+          ACAO: ${{ inputs.acao }}
+        run: |
+          if ! git diff --quiet dados/liberacao.json; then
+            git config user.name "biodiverbrasil-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add dados/liberacao.json
+            git commit -m "Liberação: $ACAO"
+            git pull --rebase -q && git push
+          fi

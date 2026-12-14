@@ -1,10 +1,10 @@
 name: Biodiversidade do Brasil
 
-# Roda a cada 30 minutos; o bot só publica quando chega o próximo horário
-# (1 post a cada "intervaloHoras" de dados/config.json, a partir de "inicio").
+# Pede para rodar a cada 30 minutos, mas o GitHub atrasa muito (em dez/2026, só 1 a 3 execuções por dia).
+# O bot só publica se a curva de dados/ritmo.json permitir e houver fato liberado em dados/liberacao.json.
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '7,37 * * * *' # fora da hora cheia, quando o GitHub está mais carregado
   workflow_dispatch:
     inputs:
       dry_run:

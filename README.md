@@ -2,7 +2,7 @@
 
 > ⚠️ **Rascunhos.** Só são oficiais os fatos com `verificacao.status: "humano"`, conferidos por uma pessoa do projeto. O resto do catálogo é rascunho não revisado e pode ter erro. Licenças: código MIT (`LICENSE`), textos e dados CC BY 4.0, fotos com a licença de cada autor. Detalhes em [`LICENCA-DADOS.md`](LICENCA-DADOS.md).
 
-Publica no Bluesky (`biodiverbrasil.bsky.social`) **1 fato de uma espécie brasileira a cada 3,5 horas**, pelo GitHub Actions. Sem dependências: só Node 20+.
+Publica no Bluesky (`biodiverbrasil.bsky.social`) **fatos de espécies brasileiras, conferidos e liberados por pessoas**, pelo GitHub Actions. Começa com 3 posts por semana e sobe aos poucos (`dados/ritmo.json`). Sem dependências: só Node 20+.
 
 O mesmo fato também sai no **Mastodon**, no **Threads** e no **Instagram** quando as credenciais deles estão configuradas: veja o `GUIA-CONTAS.md`.
 
@@ -12,9 +12,11 @@ O mesmo fato também sai no **Mastodon**, no **Threads** e no **Instagram** quan
 |---|---|
 | `dados/especies/<id>.json` | a base: uma espécie por arquivo, com 15–30 fatos, fontes, fotos e os **posts prontos** de cada rede (Bluesky, X, Threads, Mastodon, Instagram) |
 | `dados/GUIA-BASE.md` | como montar e ampliar a base (regras de conteúdo, fontes, fotos, lista de espécies) |
-| `dados/config.json` | início, intervalo, proporção de tipos e quais verificações liberam publicação |
+| `dados/config.json` | proporção de tipos e qual verificação um fato precisa ter |
+| `dados/ritmo.json` | **a curva de postagens**: fases, horários e dias; confira com `--ritmo` |
+| `dados/liberacao.json` | **quais fatos conferidos já podem sair**; o que não está liberado fica segurado |
 | `dados/redes.json` | **quanto cada rede recebe** (posts por dia, séries, janela de horário); mude à vontade e confira com `--cotas` |
-| `dados/publicados.json` | qual horário já saiu (estado do agendador) |
+| `dados/publicados.json` | o que já saiu e quando (estado do agendador) |
 | `dados/historico/` | publicações por rede, métricas (24 h, 7 d, 30 d) e seguidores; só de acréscimo |
 | `relatorios/` | relatório semanal para leitura humana |
 | `DADOS.md` | dicionário de dados, boas práticas e como a nota de engajamento é calculada |
@@ -23,6 +25,8 @@ O mesmo fato também sai no **Mastodon**, no **Threads** e no **Instagram** quan
 | `src/bot.mjs` | escolhe e publica |
 | `src/redes.mjs` | Mastodon, Threads e Instagram |
 | `src/cotas.mjs` | aplica o `redes.json` |
+| `src/ritmo.mjs` | aplica o `ritmo.json` |
+| `src/liberacao.mjs` | libera, trava e lista fatos (terminal ou workflow "Liberar ou travar fatos") |
 | `src/metricas.mjs` | coleta métricas e seguidores (Actions, a cada 6 h) |
 | `src/relatorio.mjs` | lê a base e gera o relatório e os agregados |
 | `GUIA-CONTAS.md` | como criar as contas e os tokens das outras redes |
@@ -41,11 +45,13 @@ Resposta no fio: `📚 Fonte`, `🔎 Registros no iNaturalist` e `📷 crédito 
 
 ## Como o bot escolhe
 
-- **Horários:** a partir de `inicio`, um a cada `intervaloHoras`. O Actions roda a cada 30 min e só publica quando chega um horário novo, com no máximo 1 post por horário.
+- **Horários:** os da fase atual do `ritmo.json`. Cada horário é "a partir de": o post sai na primeira execução do Actions depois dele, no mesmo dia. A fase sobe pelo número de posts feitos, então a curva espera quando faltam fatos liberados.
+- **Liberação:** fato conferido nasce segurado. Só sai depois de liberado, e dá para travar de novo enquanto não saiu. Travar não apaga post já publicado.
+- **Freio geral:** com `travarTudo` ligado, nada sai. O Vigia avisa quando há fatos conferidos para `estoqueParaVoltarDias` da curva.
 - **Tipos:** segue `padraoTipos` (2 espécies conhecidas para 1 surpresa).
 - **Espécies:** evita repetir uma espécie nos últimos `evitarRepetirEspecieEm` posts e prefere as menos publicadas.
 - **Fatos:** publica os fatos de cada espécie na ordem do arquivo, nunca o mesmo duas vezes.
-- **Verificação:** só publica fatos cujo `verificacao.status` esteja em `statusPermitidos`. Hoje vale `verificado` ou `humano`. Os fatos escritos pelos agentes ficam como `agente`.
+- **Verificação:** só publica fatos cujo `verificacao.status` esteja em `statusPermitidos`. Hoje só vale `humano`. Os fatos escritos pelos agentes ficam como `agente`.
 
 ## Comandos
 
@@ -55,6 +61,12 @@ node src/bot.mjs --dry-run --proximos=20        # a fila dos próximos 20 posts
 node src/bot.mjs --dry-run --fato=capivara-03   # simula um fato
 node --env-file=.env src/bot.mjs --testar-login
 node --env-file=.env src/bot.mjs --agora        # publica o próximo já (teste manual)
+node src/bot.mjs --ritmo                        # fase da curva e duração do estoque
+node src/liberacao.mjs listar                   # o que está liberado e o que está segurado
+node src/liberacao.mjs liberar capivara-03      # aceita fatos, espécies ou "todos"
+node src/liberacao.mjs travar capivara-03       # segura de novo
+node src/liberacao.mjs travar-tudo              # freio geral (volta com destravar-tudo)
+node --test teste/ritmo-liberacao.test.mjs      # testes da curva e da liberação
 node src/bot.mjs --cotas                        # quais redes recebem cada post (dados/redes.json)
 node --env-file=.env src/metricas.mjs --dry-run # o que o coletor de métricas pegaria
 node src/relatorio.mjs --tela                   # relatório na tela (sem --tela, grava em relatorios/)
@@ -67,11 +79,11 @@ O `.env` (fora do git) segue o modelo `.env.exemplo`: `BSKY_HANDLE` e `BSKY_APP_
 1. Crie um repositório (pode ser privado) com o conteúdo desta pasta.
 2. Em Settings → Secrets and variables → Actions, crie os segredos `BSKY_HANDLE` e `BSKY_APP_PASSWORD`.
 3. Em Actions → "Biodiversidade do Brasil" → Run workflow, teste com "Só simular" marcado.
-4. Ajuste `inicio` em `config.json` para quando quiser que comece.
+4. Ajuste `inicio` em `ritmo.json` para quando quiser que comece e libere os primeiros fatos.
 
 **Pausar:** Actions → "…" → Disable workflow.
 
-O GitHub pode atrasar os agendamentos em alguns minutos. Em repositório público, ele desliga os agendamentos depois de 60 dias sem commits, mas aqui o próprio bot faz um commit a cada post.
+O GitHub atrasa muito os agendamentos: em dezembro de 2026, o pedido de "a cada 30 min" rodou de 1 a 3 vezes por dia. Da fase "Dois por dia" em diante é preciso um disparador externo pontual. Em repositório público, ele desliga os agendamentos depois de 60 dias sem commits, mas aqui o próprio bot faz um commit a cada post.
 
 ## Ampliar toda semana
 

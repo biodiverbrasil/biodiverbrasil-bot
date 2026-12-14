@@ -1,5 +1,6 @@
-// Bot do @biodiverbrasil: publica 1 fato de espécie a cada N horas (config.json) no Bluesky
+// Bot do @biodiverbrasil: publica fatos de espécies, no ritmo da curva de dados/ritmo.json, no Bluesky
 // e, se houver credenciais, no Mastodon, no Threads, no Instagram e no Telegram (src/redes.mjs).
+// Só sai fato conferido por pessoa (config.json) E liberado (dados/liberacao.json, src/liberacao.mjs).
 // Sem dependências: usa só o fetch do Node 20+ e a API XRPC do Bluesky.
 //
 // Uso:
@@ -12,6 +13,7 @@
 //   node src/bot.mjs --agora                            publica já, sem esperar o horário (teste manual)
 //   node src/bot.mjs --fato=capivara-03 --redes=mastodon   teste: publica só nessas redes e NÃO grava o histórico
 //   node src/bot.mjs --renovar-tokens                   renova os tokens do Threads, do Instagram e do Pinterest
+//   node src/bot.mjs --ritmo                            mostra a fase da curva e quanto tempo o estoque dura
 //   node src/bot.mjs --cotas                            mostra quais redes recebem cada post num dia simulado (dados/redes.json)
 //
 // Quanto cada rede recebe (posts por dia, séries, janela de horário): dados/redes.json.
@@ -24,6 +26,8 @@ import { REDES_EXTRAS, pinterest } from './redes.mjs';
 import { carregarRedes, decidir } from './cotas.mjs';
 import { acrescentar, lerTudo, linhasPublicacao } from './historico.mjs';
 import { local } from './tempo.mjs';
+import { carregarRitmo, faseAtual, podePublicar, postsEmDias, postsPorDia, proximosHorarios } from './ritmo.mjs';
+import { carregarLiberacao, podeSair } from './liberacao.mjs';
 
 const args = process.argv.slice(2);
 const opcao = (nome) => args.find((a) => a.startsWith(`--${nome}=`))?.split('=').slice(1).join('=');
@@ -51,11 +55,10 @@ const aviso = (msg) => console.log(process.env.GITHUB_ACTIONS ? `::warning::${ms
 
 // ---------- fila ----------
 
-const permitido = (f) => config.statusPermitidos.includes(f.verificacao?.status);
-
-function horarioAtual(agora = Date.now()) {
-  return Math.floor((agora - Date.parse(config.inicio)) / (config.intervaloHoras * 3600000));
-}
+const RITMO = await carregarRitmo();
+const LIBERACAO = await carregarLiberacao();
+const conferido = (f) => config.statusPermitidos.includes(f.verificacao?.status);
+const permitido = (f) => conferido(f) && podeSair(LIBERACAO, f.id);
 
 // Embaralha de forma estável (mesma entrada, mesma ordem), para variar o desempate entre espécies.
 function hash(s) {
@@ -64,12 +67,13 @@ function hash(s) {
   return h >>> 0;
 }
 
-function escolherProximo(especies, historico, horario) {
+function escolherProximo(especies, historico) {
+  const ordem = historico.length; // gira o padrão de tipos e o desempate a cada post
   const usados = new Set(historico.map((p) => p.fato));
   const recentes = new Set(historico.slice(-config.evitarRepetirEspecieEm).map((p) => p.especie));
   const contagem = {};
   for (const p of historico) contagem[p.especie] = (contagem[p.especie] || 0) + 1;
-  const tipo = config.padraoTipos[((horario % config.padraoTipos.length) + config.padraoTipos.length) % config.padraoTipos.length];
+  const tipo = config.padraoTipos[ordem % config.padraoTipos.length];
   const comFato = especies.filter((e) => e.fatos.some((f) => permitido(f) && !usados.has(f.id)));
 
   const tentativas = [
@@ -79,7 +83,7 @@ function escolherProximo(especies, historico, horario) {
   ];
   const candidatos = tentativas.find((l) => l.length);
   if (!candidatos) return null;
-  candidatos.sort((a, b) => (contagem[a.id] || 0) - (contagem[b.id] || 0) || hash(`${a.id}${horario}`) - hash(`${b.id}${horario}`));
+  candidatos.sort((a, b) => (contagem[a.id] || 0) - (contagem[b.id] || 0) || hash(`${a.id}${ordem}`) - hash(`${b.id}${ordem}`));
   const especie = candidatos[0];
   const indice = especie.fatos.findIndex((f) => permitido(f) && !usados.has(f.id));
   return { especie, fato: especie.fatos[indice], indice };
@@ -165,7 +169,7 @@ function mostrar(rotulo, e, fato, p) {
 }
 
 // --cotas: simula as próximas 24 h e mostra, post a post, quais redes recebem e por quê.
-// Usa dados/grade.json se existir; senão, os horários atuais (1 a cada config.intervaloHoras).
+// Usa os próximos horários da fase atual da curva (dados/ritmo.json).
 // Também mostra a grade planejada no PLANO-CONTEUDO-BOT.md, para ver como fica quando ela entrar.
 const GRADE_PLANEJADA = [['07:00', 'bomdia'], ['10:30', 'ancora'], ['14:00', 'semanal'], ['17:30', 'curiosidade'], ['21:00', 'quem-e'], ['00:30', 'quem-e-resposta'], ['03:45', 'lembra-dela']];
 
@@ -189,12 +193,9 @@ async function simularCotas() {
     console.log(`${'total'.padEnd(29)}${nomes.map((n) => String(total[n]).padEnd(11)).join('')}`);
     console.log(`por quê não: ${motivos.length ? '\n  ' + motivos.join('\n  ') : 'nenhum bloqueio'}`);
   };
-  const h0 = Math.max(0, horarioAtual() + 1);
-  const atuais = [];
-  for (let h = h0; atuais.length < Math.round(24 / config.intervaloHoras); h++) {
-    atuais.push({ quando: new Date(Date.parse(config.inicio) + h * config.intervaloHoras * 3600000), serie: SERIE });
-  }
-  rodar(`Bot atual: 1 post a cada ${config.intervaloHoras} h, série "${SERIE}"`, atuais);
+  const { fase } = faseAtual(RITMO, publicados.posts);
+  const atuais = proximosHorarios(RITMO, publicados.posts, fase.horarios.length).map(({ quando }) => ({ quando, serie: SERIE }));
+  rodar(`Fase atual da curva: "${fase.nome}", série "${SERIE}"`, atuais);
   const amanha = local(Date.now() + 86400000).data;
   const planejada = GRADE_PLANEJADA.map(([hhmm, serie]) => {
     const dia = minutosPara(hhmm) < 6 * 60 ? local(Date.parse(`${amanha}T12:00:00-03:00`) + 86400000).data : amanha;
@@ -202,6 +203,47 @@ async function simularCotas() {
   });
   rodar(`Grade planejada (PLANO-CONTEUDO-BOT.md), dia ${amanha}`, planejada);
   console.log('\nPara mudar: edite dados/redes.json e rode de novo.');
+  return 0;
+}
+// --ritmo: em que fase a curva está, o caminho até o padrão e o estoque de fatos.
+const contarIneditos = (especies, filtro) => {
+  const usados = new Set(publicados.posts.map((p) => p.fato));
+  return especies.reduce((n, e) => n + e.fatos.filter((f) => filtro(f) && !usados.has(f.id)).length, 0);
+};
+function mostrarRitmo(especies) {
+  const { fase, numero, feitos, faltam } = faseAtual(RITMO, publicados.posts);
+  RITMO.fases.forEach((f, i) => console.log(`${i + 1 === numero ? '▶' : ' '} ${i + 1}. ${f.nome.padEnd(14)} ${(postsPorDia(f) * 7).toFixed(0).padStart(2)} posts/semana · ${(f.diasDaSemana ?? ['todo dia']).join(', ')} a partir de ${f.horarios.join(', ')} · ${f.posts ? `dura ${f.posts} posts (~${(f.posts / postsPorDia(f) / 7).toFixed(0)} semanas)` : 'sem fim'}`));
+  console.log(`\nFeitos nesta fase: ${feitos}. ${faltam === null ? 'Não sobe mais.' : `Faltam ${faltam} para subir.`}${RITMO.travarNaFase != null ? ' (presa por travarNaFase)' : ''}`);
+  const livres = contarIneditos(especies, permitido);
+  console.log(`Liberados esperando: ${livres} (duram ~${(livres / postsPorDia(fase)).toFixed(0)} dias). Conferidos e segurados: ${contarIneditos(especies, conferido) - livres}.`);
+  const m = metaEstoque(especies);
+  console.log(`Estoque para ${m.dias} dias desta curva: ${m.tem} de ${m.precisa} fatos conferidos.`);
+  if (LIBERACAO.travarTudo) console.log('⛔ Freio geral ligado: nada sai.');
+  return 0;
+}
+
+// Meta para voltar a postar: fatos conferidos e inéditos (fora os travados um a um) × posts que a curva pede.
+function metaEstoque(especies) {
+  const dias = RITMO.estoqueParaVoltarDias ?? 30;
+  const tem = contarIneditos(especies, (f) => conferido(f) && LIBERACAO.fatos[f.id]?.estado !== 'travado');
+  return { dias, tem, precisa: postsEmDias(RITMO, publicados.posts, dias) };
+}
+// --meta (para o Vigia): "sim" quando o freio geral está ligado e o estoque já dá para voltar.
+function mostrarMeta(especies) {
+  const { dias, tem, precisa } = metaEstoque(especies);
+  console.log(`${LIBERACAO.travarTudo && tem >= precisa ? 'sim' : 'nao'}: ${tem} de ${precisa} fatos conferidos para ${dias} dias${LIBERACAO.travarTudo ? '' : ' (freio geral desligado)'}`);
+  return 0;
+}
+
+// --atraso (para o Vigia): escreve "sim" ou "nao" e o motivo. Só há atraso se existe fato liberado esperando
+// e já passaram mais de 24 h do horário em que o próximo post deveria ter saído.
+function mostrarAtraso(especies) {
+  if (!contarIneditos(especies, permitido)) return console.log('nao: nenhum fato liberado esperando (segurados ou acabaram)'), 0;
+  const marcos = [RITMO.inicio, publicados.posts.at(-1)?.quando, LIBERACAO.travarTudoInfo?.em, ...Object.values(LIBERACAO.fatos).filter((f) => f.estado === 'liberado').map((f) => f.em)];
+  const desde = new Date(Math.max(...marcos.filter(Boolean).map((m) => Date.parse(m))));
+  const previsto = proximosHorarios(RITMO, publicados.posts, 1, desde)[0]?.quando;
+  const horas = previsto ? Math.floor((Date.now() - previsto) / 3600000) : 0;
+  console.log(`${horas > 24 ? 'sim' : 'nao'}: próximo post previsto para ${previsto?.toISOString() ?? '?'} (${horas > 0 ? `há ${horas} h` : 'ainda não chegou'})`);
   return 0;
 }
 const minutosPara = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); return h * 60 + m; };
@@ -257,25 +299,27 @@ ${novo}`);
 
   const especies = await carregarEspecies();
   const historico = publicados.posts;
+  if (args.includes('--ritmo')) return mostrarRitmo(especies);
+  if (args.includes('--meta')) return mostrarMeta(especies);
+  if (args.includes('--atraso')) return mostrarAtraso(especies);
 
   // fila dos próximos N, só para ver
   if (opcao('proximos')) {
     const simulado = [...historico];
-    let h = Math.max(horarioAtual(), (historico.at(-1)?.horario ?? -1) + 1);
-    for (let i = 0; i < Number(opcao('proximos')); i++, h++) {
-      const prox = escolherProximo(especies, simulado, h);
+    for (const { quando, fase } of proximosHorarios(RITMO, historico, Number(opcao('proximos')))) {
+      const prox = escolherProximo(especies, simulado);
       if (!prox) {
         console.log('(acabaram os fatos liberados para publicar)');
         break;
       }
-      const quando = new Date(Date.parse(config.inicio) + h * config.intervaloHoras * 3600000);
       const hora = quando.toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', dateStyle: 'short', timeStyle: 'short' });
-      console.log(`${hora} · ${prox.especie.tipo.padEnd(9)} · ${prox.fato.id.padEnd(28)} ${prox.fato.curto}`);
-      simulado.push({ horario: h, especie: prox.especie.id, fato: prox.fato.id });
+      console.log(`${hora} · ${fase.nome} · ${prox.especie.tipo.padEnd(9)} · ${prox.fato.id.padEnd(28)} ${prox.fato.curto}`);
+      simulado.push({ especie: prox.especie.id, fato: prox.fato.id });
     }
     const liberados = especies.reduce((n, e) => n + e.fatos.filter(permitido).length, 0);
     const total = especies.reduce((n, e) => n + e.fatos.length, 0);
-    console.log(`\n${liberados} de ${total} fatos liberados (status ${config.statusPermitidos.join('/')}); ${historico.length} já publicados.`);
+    const conferidos = especies.reduce((n, e) => n + e.fatos.filter(conferido).length, 0);
+    console.log(`\n${total} fatos: ${conferidos} conferidos (${config.statusPermitidos.join('/')}), ${liberados} liberados para sair; ${historico.length} já publicados.${LIBERACAO.travarTudo ? ' ⛔ Freio geral ligado.' : ''}`);
     return 0;
   }
 
@@ -294,18 +338,19 @@ ${novo}`);
     if (indice < 0) return console.log(`Nenhum fato liberado e inédito para ${e.id}.`), 1;
     escolha = { especie: e, fato: e.fatos[indice], indice };
   } else {
-    const horario = horarioAtual();
     if (!args.includes('--agora') && !DRY) {
-      if (horario < 0) return console.log(`Ainda não começou (início: ${config.inicio}).`), 0;
-      if (historico.some((p) => p.horario >= horario)) return console.log('Este horário já foi publicado. Nada a fazer.'), 0;
+      const r = podePublicar(RITMO, historico);
+      if (!r.vai) return console.log(`Agora não: ${r.motivo}. Nada a fazer.`), 0;
     }
-    escolha = escolherProximo(especies, historico, horario);
+    escolha = escolherProximo(especies, historico);
     if (!escolha) return console.log('Nenhum fato liberado e inédito. Nada foi publicado.'), 0;
   }
 
   const { especie: e, fato, indice } = escolha;
   if (!DRY && !permitido(fato)) {
-    console.log(`O fato ${fato.id} está com verificação "${fato.verificacao?.status}", fora de ${config.statusPermitidos.join('/')}. Nada foi publicado.`);
+    console.log(conferido(fato)
+      ? `O fato ${fato.id} está segurado${LIBERACAO.travarTudo ? ' (freio geral ligado)' : ''}. Libere com: node src/liberacao.mjs liberar ${fato.id}. Nada foi publicado.`
+      : `O fato ${fato.id} está com verificação "${fato.verificacao?.status}", fora de ${config.statusPermitidos.join('/')}. Nada foi publicado.`);
     return 1;
   }
   const p = postsDoFato(e, fato, indice);
@@ -357,7 +402,7 @@ ${novo}`);
 
   if (FILTRO) return console.log('\n(teste com --redes: o histórico não foi gravado)'), 0;
   const vezesAntes = historico.filter((x) => x.fato === fato.id).length;
-  historico.push({ horario: horarioAtual(), quando: agora.toISOString(), especie: e.id, fato: fato.id, uri: redes.bluesky, redes });
+  historico.push({ fase: faseAtual(RITMO, historico).fase.nome, quando: agora.toISOString(), especie: e.id, fato: fato.id, uri: redes.bluesky, redes });
   await writeFile(ARQ_PUBLICADOS, `${JSON.stringify(publicados, null, 2)}\n`);
   const fotoUsada = p.foto && e.fotos?.find((x) => x.url === p.foto.url);
   await acrescentar('publicacoes', local(agora).mes, linhasPublicacao({

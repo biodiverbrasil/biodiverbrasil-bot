@@ -11,6 +11,8 @@ import { carregarEspecies } from './lib.mjs';
 import { lerTudo } from './historico.mjs';
 import { carregarRedes } from './cotas.mjs';
 import { local, semanaIso } from './tempo.mjs';
+import { carregarLiberacao, podeSair } from './liberacao.mjs';
+import { carregarRitmo, faseAtual, postsPorDia } from './ritmo.mjs';
 
 const args = process.argv.slice(2);
 const opcao = (n) => args.find((a) => a.startsWith(`--${n}=`))?.split('=')[1];
@@ -149,18 +151,22 @@ const especiesPublicadas = new Set(okTodas.map((p) => p.especie));
 const porStatus = {};
 for (const f of fatos) porStatus[f.verificacao?.status ?? 'sem'] = (porStatus[f.verificacao?.status ?? 'sem'] || 0) + 1;
 const statusPermitidos = JSON.parse(await readFile(new URL('../dados/config.json', import.meta.url), 'utf8')).statusPermitidos;
-const liberados = fatos.filter((f) => statusPermitidos.includes(f.verificacao?.status));
+const conferidos = fatos.filter((f) => statusPermitidos.includes(f.verificacao?.status));
+const liberacao = await carregarLiberacao();
+const liberados = conferidos.filter((f) => podeSair(liberacao, f.id));
 const ineditosLiberados = liberados.filter((f) => !publicadosIds.has(f.id));
-const ritmo = redesCfg.bluesky?.postsPorDia ?? 7;
+const { fase: faseRitmo } = faseAtual(await carregarRitmo(), JSON.parse(await readFile(new URL('../dados/publicados.json', import.meta.url), 'utf8')).posts);
+const ritmo = postsPorDia(faseRitmo);
 s.push('\n## 2. A base de conteúdo');
 s.push(tabela(['Indicador', 'Valor'], [
   ['Espécies', `${especies.length} (${especies.filter((e) => e.tipo === 'conhecida').length} conhecidas, ${especies.filter((e) => e.tipo === 'surpresa').length} surpresa)`],
   ['Fatos', fatos.length],
   ['Fatos por verificação', Object.entries(porStatus).map(([k, v]) => `${k}: ${v}`).join(' · ')],
+  ['Fatos conferidos por pessoa', `${conferidos.length} (${pct(conferidos.length, fatos.length)})`],
   ['Fatos liberados para publicar', `${liberados.length} (${pct(liberados.length, fatos.length)})`],
   ['Fatos já publicados', `${publicadosIds.size} (${pct(publicadosIds.size, fatos.length)})`],
   ['Espécies nunca publicadas', `${especies.length - especiesPublicadas.size} de ${especies.length}`],
-  ['Estoque de inéditos liberados', `${ineditosLiberados.length} fatos ≈ ${num(ineditosLiberados.length / ritmo, 0)} dias no ritmo de ${ritmo}/dia`],
+  ['Estoque de inéditos liberados', `${ineditosLiberados.length} fatos ≈ ${num(ineditosLiberados.length / ritmo, 0)} dias na fase "${faseRitmo.nome}" (${num(ritmo * 7, 0)} posts/semana)`],
 ]));
 s.push('\n**Fatos por categoria** (base inteira × já publicados):\n');
 s.push(tabela(['Categoria', 'Na base', 'Publicados', 'Liberados inéditos'], [...agrupar(fatos, (f) => f.categoria)].sort((a, b) => b[1].length - a[1].length)
