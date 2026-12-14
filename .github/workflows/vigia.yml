@@ -38,9 +38,10 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
-      # para o aviso no Telegram particular (avisar_telegram); sem eles, só a issue
-      TG_AVISO_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-      TG_AVISO_CHAT: ${{ secrets.TELEGRAM_PESSOAL }}
+      # robô de avisos, no grupo privado (avisar_telegram); sem eles, só a issue
+      TG_AVISO_TOKEN: ${{ secrets.AVISOS_TOKEN }}
+      TG_AVISO_CHAT: ${{ secrets.AVISOS_CHAT }}
+      TG_AVISO_TOPICOS: ${{ secrets.AVISOS_TOPICOS }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -49,11 +50,19 @@ jobs:
       - name: Função de issue
         run: |
           cat > "$RUNNER_TEMP/issue.sh" <<'SH'
-          # uso: avisar_telegram "texto"  (manda ao Telegram particular do usuário; se falhar, segue sem erro)
+          # uso: avisar_telegram "texto"  (manda ao grupo de avisos; se falhar, segue sem erro)
+          # vencimentos, renovações e recargas vão no tópico Prazos; o resto, no Falhas. Sem o tópico, vai no Geral
           avisar_telegram() {
             if [ -z "$TG_AVISO_TOKEN" ] || [ -z "$TG_AVISO_CHAT" ]; then return 0; fi
-            curl -s -o /dev/null --max-time 15 --data-urlencode "chat_id=$TG_AVISO_CHAT" --data-urlencode "text=$1" \
-              --data "disable_web_page_preview=true" "https://api.telegram.org/bot$TG_AVISO_TOKEN/sendMessage" || true
+            local tema=falhas topico
+            case "$1" in *" vence "*|*"(vence em "*|*": Renovar o domínio"*|*": Recarregar o chip"*|*"tualizar as fontes"*) tema=prazos ;; esac
+            topico=$(printf '%s' "$TG_AVISO_TOPICOS" | tr ',' '\n' | sed -n "s/^$tema://p")
+            { [ -n "$topico" ] && mandar_telegram "$1" --data "message_thread_id=$topico"; } || mandar_telegram "$1" || true
+          }
+          mandar_telegram() {
+            local texto="$1"; shift
+            curl -sf -o /dev/null --max-time 15 --data-urlencode "chat_id=$TG_AVISO_CHAT" --data-urlencode "text=$texto" \
+              --data "disable_web_page_preview=true" "$@" "https://api.telegram.org/bot$TG_AVISO_TOKEN/sendMessage"
           }
           # uso: abrir_issue "título" "corpo"  (não repete se já houver uma aberta com o mesmo título)
           abrir_issue() {
