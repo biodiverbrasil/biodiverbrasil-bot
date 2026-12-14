@@ -1,10 +1,4 @@
 {
-  "_leiaMe": "Quais fatos JÁ CONFERIDOS por pessoa (status humano) podem ir para as redes. Fato que não está aqui como \"liberado\" fica SEGURADO. Mude pelo workflow \"Liberar ou travar fatos\" (Actions) ou por: node src/liberacao.mjs",
-  "travarTudo": true,
-  "fatos": {},
-  "travarTudoInfo": {
-    "por": "alefjan",
-    "em": "2026-12-14T13:33:45.162Z",
-    "motivo": "volta quando houver 1 mês de fatos conferidos"
-  }
+  "_leiaMe": "Travas por fato. Fato com validação humana (status humano) sai sozinho no horário, menos os que estão aqui como \"travado\". Mude pelo workflow \"Liberar ou travar fatos\" (Actions) ou por: node src/liberacao.mjs. O freio geral, que para tudo, fica no painel de revisão (config.json, freioUrl).",
+  "fatos": {}
 }

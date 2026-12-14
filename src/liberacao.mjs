@@ -1,11 +1,11 @@
 // Liberação: segura, libera ou trava de novo os fatos já conferidos por pessoa, antes de irem às redes.
-// Conferir (status "humano") diz que o fato está certo; liberar diz que ele já pode sair.
+// Fato conferido por pessoa (status "humano") sai sozinho no horário dele; "travar" segura um deles, "liberar" desfaz.
 //
 // Uso (pessoa ou agente; o workflow "Liberar ou travar fatos" chama este mesmo script):
 //   node src/liberacao.mjs listar
 //   node src/liberacao.mjs liberar capivara-03,abacaxi      ids de fatos, espécies inteiras ou "todos"
 //   node src/liberacao.mjs travar capivara-03 --motivo="rever a fonte"
-//   node src/liberacao.mjs travar-tudo | destravar-tudo     freio geral: nada sai, sem perder as liberações
+// O freio geral (parar tudo) é um botão no painel de revisão; aqui só dá para ver como ele está.
 // Opção: --por=nome (quem fez; o arquivo é público).
 // Entrada: dados/especies, dados/publicados.json. Saída: dados/liberacao.json. Só vale no ar depois de commit + push.
 import { readFile, writeFile } from 'node:fs/promises';
@@ -15,16 +15,28 @@ import { carregarEspecies } from './lib.mjs';
 const ARQ = new URL('../dados/liberacao.json', import.meta.url);
 export const carregarLiberacao = async () => JSON.parse(await readFile(ARQ, 'utf8'));
 
-export const liberado = (lib, id) => Object.hasOwn(lib.fatos, id) && lib.fatos[id].estado === 'liberado';
-export const podeSair = (lib, id) => lib.travarTudo !== true && liberado(lib, id);
+// Sem trava: sem registro ou "liberado". Qualquer outro estado segura.
+export const semTrava = (lib, id) => !Object.hasOwn(lib.fatos, id) || lib.fatos[id].estado === 'liberado';
+// Regra do usuário (14/12/2026): só sai fato com validação humana. Fixa aqui, seja qual for o statusPermitidos do config.json.
+export const podeSair = (lib, freio, f) => freio?.ligado === false && f.verificacao?.status === 'humano' && semTrava(lib, f.id);
+
+// Freio geral, lido do painel. Devolve { ligado, em, falha }. Sem uma resposta clara, conta como ligado (nada sai).
+export async function lerFreio(url, { buscar = fetch, esperaMs = 3000 } = {}) {
+  let falha;
+  for (let t = 0; t < 3; t++) {
+    if (t) await new Promise((r) => setTimeout(r, esperaMs));
+    try {
+      const r = await buscar(url, { cache: 'no-store', redirect: 'error', signal: AbortSignal.timeout(10000) });
+      const j = r.ok ? await r.json() : null;
+      if (j?.freio === 'ligado' || j?.freio === 'desligado') return { ligado: j.freio === 'ligado', em: j.em ?? undefined };
+      falha = r.ok ? 'resposta inesperada' : `HTTP ${r.status}`;
+    } catch (err) { falha = err.cause?.code ?? err.message; }
+  }
+  return { ligado: true, falha };
+}
 
 // Muda "lib" e devolve { mudou: [ids], avisos: [] }. Lança erro em pedido inválido, sem mudar nada.
 export function mudar(lib, acao, alvos, { especies, conferido, publicados = new Set(), por = 'local', motivo, em = new Date().toISOString() }) {
-  if (acao === 'travar-tudo' || acao === 'destravar-tudo') {
-    lib.travarTudo = acao === 'travar-tudo';
-    lib.travarTudoInfo = { por, em, ...(motivo && { motivo }) };
-    return { mudou: [], avisos: [] };
-  }
   if (acao !== 'liberar' && acao !== 'travar') throw new Error(`ação desconhecida: ${acao}`);
   if (!alvos.length) throw new Error('diga quais fatos: ids, espécies ou "todos"');
   const todos = especies.flatMap((e) => e.fatos);
@@ -38,7 +50,7 @@ export function mudar(lib, acao, alvos, { especies, conferido, publicados = new 
     }
     const grupo = a === 'todos' ? todos : especies.find((e) => e.id === a)?.fatos;
     if (!grupo) throw new Error(`"${a}" não é fato nem espécie do catálogo`);
-    const validos = grupo.filter((f) => (acao === 'liberar' ? conferido(f) && !publicados.has(f.id) : conferido(f) || liberado(lib, f.id)));
+    const validos = grupo.filter((f) => (acao === 'liberar' ? conferido(f) && !publicados.has(f.id) : conferido(f)));
     if (!validos.length) throw new Error(`"${a}" não tem nenhum fato para ${acao}`);
     validos.forEach((f) => escolhidos.add(f.id));
   }
@@ -66,15 +78,16 @@ async function principal() {
   if (acao !== 'listar') {
     const { mudou, avisos } = mudar(lib, acao, resto.join(',').split(/[\s,]+/).filter(Boolean), { especies, conferido, publicados, por: opcao('por'), motivo: opcao('motivo') });
     await writeFile(ARQ, `${JSON.stringify(lib, null, 2)}\n`);
-    console.log(`${acao}: ${acao.endsWith('-tudo') ? 'feito' : mudou.join(', ') || 'nada mudou'}`);
+    console.log(`${acao}: ${mudou.join(', ') || 'nada mudou'}`);
     avisos.forEach((a) => console.log(`⚠️  ${a}`));
     console.log('');
   }
   const fatos = especies.flatMap((e) => e.fatos).filter((f) => conferido(f) && !publicados.has(f.id));
   const bloco = (titulo, lista) => console.log(`${titulo}: ${lista.length}${lista.map((f) => `\n- ${f.id}: ${f.curto}`).join('')}\n`);
-  console.log(lib.travarTudo ? '⛔ TUDO TRAVADO: nada sai até "destravar-tudo".\n' : 'Freio geral: desligado.\n');
-  bloco('🟢 Liberados, esperando o horário', fatos.filter((f) => liberado(lib, f.id)));
-  bloco('🔒 Conferidos e segurados', fatos.filter((f) => !liberado(lib, f.id)));
+  const freio = await lerFreio(config.freioUrl);
+  console.log(freio.falha ? `⛔ Não consegui ler o freio geral no painel (${freio.falha}): nada sai.\n` : freio.ligado ? '⛔ Freio geral LIGADO: nada sai até desligar no painel de revisão.\n' : 'Freio geral: desligado.\n');
+  bloco('🟢 Conferidos, esperando o horário', fatos.filter((f) => semTrava(lib, f.id)));
+  bloco('🔒 Conferidos e travados', fatos.filter((f) => !semTrava(lib, f.id)));
   console.log(`📤 Já publicados: ${publicados.size}`);
 }
 

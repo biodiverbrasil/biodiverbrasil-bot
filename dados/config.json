@@ -1,5 +1,7 @@
 {
   "_ritmo": "quando e quanto publicar: dados/ritmo.json; o que pode sair: dados/liberacao.json",
+  "freioUrl": "https://revisao.biodiverbrasil.com.br/freio",
+  "_freioUrl": "freio geral (botão no painel de revisão): o bot só publica se este endereço responder \"desligado\"; sem resposta, não publica",
   "padraoTipos": [
     "conhecida",
     "conhecida",

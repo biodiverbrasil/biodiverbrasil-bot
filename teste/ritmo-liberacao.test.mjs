@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { carregarRitmo, faseAtual, podePublicar, postsEmDias, proximosHorarios } from '../src/ritmo.mjs';
-import { mudar, podeSair } from '../src/liberacao.mjs';
+import { lerFreio, mudar, podeSair } from '../src/liberacao.mjs';
 
 const real = await carregarRitmo();
 const r = { ...real, inicio: '2026-12-14T00:00:00-03:00', travarNaFase: null };
@@ -44,24 +44,38 @@ test('a projeção chega ao padrão com a quantidade certa por dia', () => {
   assert.equal(postsEmDias(r, [], 30, sp('14', '00:00')), 29);
 });
 
+const SOLTO = { ligado: false };
+const C2 = { id: 'capivara-02', verificacao: { status: 'humano' } };
 const especies = [{ id: 'capivara', fatos: [{ id: 'capivara-01', v: 1 }, { id: 'capivara-02', v: 1 }, { id: 'capivara-03' }] }];
 const op = { especies, conferido: (f) => Boolean(f.v), publicados: new Set(['capivara-01']), por: 'teste' };
-test('segurado por padrão; libera, trava de novo, libera outra vez', () => {
-  const lib = { travarTudo: false, fatos: {} };
-  assert.equal(podeSair(lib, 'capivara-02'), false);
+test('conferido sai sozinho; trava, libera e trava de novo; sem validação humana nunca sai', () => {
+  const lib = { fatos: {} };
+  assert.equal(podeSair(lib, SOLTO, C2), true);
+  assert.equal(podeSair({ fatos: { 'capivara-02': { estado: '?' } } }, SOLTO, C2), false);
+  for (const v of [{ status: 'agente' }, { status: 'pendente' }, {}, undefined]) for (const fatos of [{}, { 'capivara-02': { estado: 'liberado' } }]) assert.equal(podeSair({ fatos }, SOLTO, { id: 'capivara-02', verificacao: v }), false);
   assert.deepEqual(mudar(lib, 'liberar', ['capivara'], op).mudou, ['capivara-02']);
-  assert.equal(podeSair(lib, 'capivara-02'), true);
+  assert.equal(podeSair(lib, SOLTO, C2), true);
   mudar(lib, 'travar', ['capivara-02'], op);
-  assert.equal(podeSair(lib, 'capivara-02'), false);
+  assert.equal(podeSair(lib, SOLTO, C2), false);
   mudar(lib, 'liberar', ['capivara-02'], op);
-  mudar(lib, 'travar-tudo', [], op);
-  assert.equal(podeSair(lib, 'capivara-02'), false);
-  mudar(lib, 'destravar-tudo', [], op);
-  assert.equal(podeSair(lib, 'capivara-02'), true);
+  for (const f of [{ ligado: true }, {}, undefined]) assert.equal(podeSair(lib, f, C2), false);
+  assert.equal(podeSair(lib, SOLTO, C2), true);
 });
 test('não libera fato sem conferência nem id desconhecido', () => {
-  const lib = { travarTudo: false, fatos: {} };
+  const lib = { fatos: {} };
   assert.throws(() => mudar(lib, 'liberar', ['capivara-02', 'capivara-03'], op), /não foi conferido/);
   assert.throws(() => mudar(lib, 'liberar', ['capivra'], op), /não é fato/);
   assert.deepEqual(lib.fatos, {});
+});
+
+test('freio geral: só "desligado" bem claro solta; erro, demora ou resposta estranha seguram', async () => {
+  const resp = (corpo, ok = true) => async () => ({ ok, status: ok ? 200 : 500, json: async () => JSON.parse(corpo) });
+  const ler = (buscar) => lerFreio('https://x', { buscar, esperaMs: 0 });
+  assert.deepEqual(await ler(resp('{"freio":"desligado","em":"2027-01-01T00:00:00Z"}')), { ligado: false, em: '2027-01-01T00:00:00Z' });
+  assert.equal((await ler(resp('{"freio":"ligado"}'))).ligado, true);
+  for (const b of [resp('{}'), resp('<html>'), resp('{"freio":false}'), resp('{"freio":"desligado"}', false), async () => { throw new Error('fora do ar'); }]) {
+    const f = await ler(b); assert.equal(f.ligado, true); assert.ok(f.falha);
+  }
+  let n = 0; // falha passageira: tenta de novo
+  assert.equal((await ler(async () => { if (n++ < 2) throw new Error('x'); return resp('{"freio":"desligado"}')(); })).ligado, false);
 });

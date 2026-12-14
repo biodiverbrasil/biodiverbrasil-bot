@@ -1,7 +1,7 @@
 name: Vigia (avisos automáticos)
 
 # Avisos que funcionam sem ninguém lembrar: abre uma issue (o GitHub manda e-mail) quando
-#  1. há fato liberado e o post previsto pela curva (dados/ritmo.json) atrasou mais de 24 h;
+#  1. há fato pronto para sair e o post previsto pela curva (dados/ritmo.json) atrasou mais de 24 h, ou o bot não lê o freio geral no painel;
 #  2. o token do Threads vence em menos de 15 dias (a renovação automática falhou);
 #  4. passou da hora de recarregar o chip pré-pago do WhatsApp (dados/lembretes.json);
 #  5. o login de alguma rede falha (testar-login); fecha a issue sozinho quando volta;
@@ -9,7 +9,6 @@ name: Vigia (avisos automáticos)
 #  7. o domínio biodiverbrasil.com.br está perto de vencer no Registro.br (dados/lembretes.json);
 #  8. (opcional) faz 6 meses que as fontes da base de espécies não são atualizadas (dados/lembretes.json);
 #  9. um token da Cloudflare está perto de vencer (dados/lembretes.json; só o nome e a data, nunca o valor);
-# 10. o freio geral está ligado e já há fatos conferidos para voltar a postar (estoqueParaVoltarDias, ritmo.json);
 # e 3. mantém os agendamentos vivos: o GitHub desliga os workflows agendados de repositórios
 #     públicos depois de 60 dias sem commits; se o último commit tiver mais de 40 dias, faz um
 #     commit vazio.
@@ -77,7 +76,7 @@ jobs:
           atraso=$(node src/bot.mjs --atraso)
           echo "$atraso"
           if [ "${atraso%%:*}" = "sim" ]; then
-            abrir_issue "Bot sem publicar há mais de 24 h" "Há fato liberado, mas o post não saiu: ${atraso#*: }.
+            abrir_issue "Bot sem publicar há mais de 24 h" "O bot não está publicando: ${atraso#*: }.
 
           Onde olhar:
           - Actions → **Espécie do dia**: a última execução falhou? Leia o log.
@@ -260,21 +259,6 @@ jobs:
           3. Atualize \`vence\` em \`dados/lembretes.json\` e feche esta issue."
             fi
           done < "$RUNNER_TEMP/tokens.txt"
-
-      - name: 10. Estoque de fatos para voltar a postar
-        run: |
-          . "$RUNNER_TEMP/issue.sh"
-          meta=$(node src/bot.mjs --meta)
-          echo "$meta"
-          if [ "${meta%%:*}" = "sim" ]; then
-            abrir_issue "Já dá para voltar a postar" "O freio geral está ligado e a meta foi atingida: ${meta#*: }. Nada volta sozinho.
-
-          O que fazer, em Actions → **Liberar ou travar fatos**:
-          1. \`liberar\` com os fatos escolhidos (ou \`todos\`).
-          2. \`destravar-tudo\`.
-
-          Feche esta issue depois de voltar a postar."
-          fi
 
       - name: 3. Manter os agendamentos vivos
         run: |

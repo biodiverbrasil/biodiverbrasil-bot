@@ -7,7 +7,7 @@
     "diasDaSemana (opcional): só nesses dias (dom, seg, ter, qua, qui, sex, sab).",
     "inicio: posts anteriores a esta data não contam para a curva.",
     "travarNaFase: null = sobe sozinho; um número (1 = primeira) = fica nessa fase até mudar aqui.",
-    "estoqueParaVoltarDias: com o freio geral ligado, o Vigia avisa quando os fatos conferidos cobrem tantos dias da curva. Não destrava sozinho.",
+    "estoqueParaVoltarDias: quantos dias o --ritmo usa para mostrar o estoque de fatos conferidos. O freio geral é um botão no painel de revisão.",
     "Quanto cada rede recebe continua em redes.json (é o teto de cada uma). Conferir: node src/bot.mjs --ritmo"
   ],
   "inicio": "2026-12-14T00:00:00-03:00",

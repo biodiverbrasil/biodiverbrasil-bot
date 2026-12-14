@@ -1,6 +1,6 @@
 // Bot do @biodiverbrasil: publica fatos de espécies, no ritmo da curva de dados/ritmo.json, no Bluesky
 // e, se houver credenciais, no Mastodon, no Threads, no Instagram e no Telegram (src/redes.mjs).
-// Só sai fato conferido por pessoa (config.json) E liberado (dados/liberacao.json, src/liberacao.mjs).
+// Só sai fato conferido por pessoa, sem trava (dados/liberacao.json) e com o freio geral desligado (painel). Ver src/liberacao.mjs.
 // Sem dependências: usa só o fetch do Node 20+ e a API XRPC do Bluesky.
 //
 // Uso:
@@ -27,7 +27,7 @@ import { carregarRedes, decidir } from './cotas.mjs';
 import { acrescentar, lerTudo, linhasPublicacao } from './historico.mjs';
 import { local } from './tempo.mjs';
 import { carregarRitmo, faseAtual, podePublicar, postsEmDias, postsPorDia, proximosHorarios } from './ritmo.mjs';
-import { carregarLiberacao, podeSair } from './liberacao.mjs';
+import { carregarLiberacao, lerFreio, podeSair } from './liberacao.mjs';
 
 const args = process.argv.slice(2);
 const opcao = (nome) => args.find((a) => a.startsWith(`--${nome}=`))?.split('=').slice(1).join('=');
@@ -57,8 +57,10 @@ const aviso = (msg) => console.log(process.env.GITHUB_ACTIONS ? `::warning::${ms
 
 const RITMO = await carregarRitmo();
 const LIBERACAO = await carregarLiberacao();
+const FREIO = args.includes('--testar-login') || args.includes('--renovar-tokens') || args.includes('--cotas') ? { ligado: true } : await lerFreio(config.freioUrl); // botão no painel de revisão
+if (FREIO.falha && !args.includes('--atraso')) aviso(`não consegui ler o freio geral no painel (${FREIO.falha}): nada será publicado`);
 const conferido = (f) => config.statusPermitidos.includes(f.verificacao?.status);
-const permitido = (f) => conferido(f) && podeSair(LIBERACAO, f.id);
+const permitido = (f) => conferido(f) && podeSair(LIBERACAO, FREIO, f);
 
 // Embaralha de forma estável (mesma entrada, mesma ordem), para variar o desempate entre espécies.
 function hash(s) {
@@ -215,10 +217,10 @@ function mostrarRitmo(especies) {
   RITMO.fases.forEach((f, i) => console.log(`${i + 1 === numero ? '▶' : ' '} ${i + 1}. ${f.nome.padEnd(14)} ${(postsPorDia(f) * 7).toFixed(0).padStart(2)} posts/semana · ${(f.diasDaSemana ?? ['todo dia']).join(', ')} a partir de ${f.horarios.join(', ')} · ${f.posts ? `dura ${f.posts} posts (~${(f.posts / postsPorDia(f) / 7).toFixed(0)} semanas)` : 'sem fim'}`));
   console.log(`\nFeitos nesta fase: ${feitos}. ${faltam === null ? 'Não sobe mais.' : `Faltam ${faltam} para subir.`}${RITMO.travarNaFase != null ? ' (presa por travarNaFase)' : ''}`);
   const livres = contarIneditos(especies, permitido);
-  console.log(`Liberados esperando: ${livres} (duram ~${(livres / postsPorDia(fase)).toFixed(0)} dias). Conferidos e segurados: ${contarIneditos(especies, conferido) - livres}.`);
+  console.log(`Prontos para sair: ${livres} (duram ~${(livres / postsPorDia(fase)).toFixed(0)} dias). Conferidos e segurados: ${contarIneditos(especies, conferido) - livres}.`);
   const m = metaEstoque(especies);
   console.log(`Estoque para ${m.dias} dias desta curva: ${m.tem} de ${m.precisa} fatos conferidos.`);
-  if (LIBERACAO.travarTudo) console.log('⛔ Freio geral ligado: nada sai.');
+  if (FREIO.ligado) console.log('⛔ Freio geral ligado: nada sai.');
   return 0;
 }
 
@@ -228,18 +230,14 @@ function metaEstoque(especies) {
   const tem = contarIneditos(especies, (f) => conferido(f) && LIBERACAO.fatos[f.id]?.estado !== 'travado');
   return { dias, tem, precisa: postsEmDias(RITMO, publicados.posts, dias) };
 }
-// --meta (para o Vigia): "sim" quando o freio geral está ligado e o estoque já dá para voltar.
-function mostrarMeta(especies) {
-  const { dias, tem, precisa } = metaEstoque(especies);
-  console.log(`${LIBERACAO.travarTudo && tem >= precisa ? 'sim' : 'nao'}: ${tem} de ${precisa} fatos conferidos para ${dias} dias${LIBERACAO.travarTudo ? '' : ' (freio geral desligado)'}`);
-  return 0;
-}
 
 // --atraso (para o Vigia): escreve "sim" ou "nao" e o motivo. Só há atraso se existe fato liberado esperando
 // e já passaram mais de 24 h do horário em que o próximo post deveria ter saído.
 function mostrarAtraso(especies) {
-  if (!contarIneditos(especies, permitido)) return console.log('nao: nenhum fato liberado esperando (segurados ou acabaram)'), 0;
-  const marcos = [RITMO.inicio, publicados.posts.at(-1)?.quando, LIBERACAO.travarTudoInfo?.em, ...Object.values(LIBERACAO.fatos).filter((f) => f.estado === 'liberado').map((f) => f.em)];
+  if (FREIO.falha) return console.log(`sim: não consegui ler o freio geral no painel (${FREIO.falha}), e sem ele nada é publicado`), 0;
+  if (FREIO.ligado) return console.log('nao: freio geral ligado no painel'), 0;
+  if (!contarIneditos(especies, permitido)) return console.log('nao: nenhum fato conferido esperando (travados ou acabaram)'), 0;
+  const marcos = [RITMO.inicio, publicados.posts.at(-1)?.quando, FREIO.em, ...Object.values(LIBERACAO.fatos).filter((f) => f.estado === 'liberado').map((f) => f.em)];
   const desde = new Date(Math.max(...marcos.filter(Boolean).map((m) => Date.parse(m))));
   const previsto = proximosHorarios(RITMO, publicados.posts, 1, desde)[0]?.quando;
   const horas = previsto ? Math.floor((Date.now() - previsto) / 3600000) : 0;
@@ -300,7 +298,6 @@ ${novo}`);
   const especies = await carregarEspecies();
   const historico = publicados.posts;
   if (args.includes('--ritmo')) return mostrarRitmo(especies);
-  if (args.includes('--meta')) return mostrarMeta(especies);
   if (args.includes('--atraso')) return mostrarAtraso(especies);
 
   // fila dos próximos N, só para ver
@@ -319,7 +316,7 @@ ${novo}`);
     const liberados = especies.reduce((n, e) => n + e.fatos.filter(permitido).length, 0);
     const total = especies.reduce((n, e) => n + e.fatos.length, 0);
     const conferidos = especies.reduce((n, e) => n + e.fatos.filter(conferido).length, 0);
-    console.log(`\n${total} fatos: ${conferidos} conferidos (${config.statusPermitidos.join('/')}), ${liberados} liberados para sair; ${historico.length} já publicados.${LIBERACAO.travarTudo ? ' ⛔ Freio geral ligado.' : ''}`);
+    console.log(`\n${total} fatos: ${conferidos} conferidos (${config.statusPermitidos.join('/')}), ${liberados} liberados para sair; ${historico.length} já publicados.${FREIO.ligado ? ' ⛔ Freio geral ligado.' : ''}`);
     return 0;
   }
 
@@ -349,7 +346,7 @@ ${novo}`);
   const { especie: e, fato, indice } = escolha;
   if (!DRY && !permitido(fato)) {
     console.log(conferido(fato)
-      ? `O fato ${fato.id} está segurado${LIBERACAO.travarTudo ? ' (freio geral ligado)' : ''}. Libere com: node src/liberacao.mjs liberar ${fato.id}. Nada foi publicado.`
+      ? `O fato ${fato.id} não pode sair agora. ${FREIO.ligado ? 'O freio geral está ligado (painel de revisão).' : `Está travado. Libere com: node src/liberacao.mjs liberar ${fato.id}.`} Nada foi publicado.`
       : `O fato ${fato.id} está com verificação "${fato.verificacao?.status}", fora de ${config.statusPermitidos.join('/')}. Nada foi publicado.`);
     return 1;
   }

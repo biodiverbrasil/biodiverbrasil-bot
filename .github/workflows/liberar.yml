@@ -1,5 +1,6 @@
 name: Liberar ou travar fatos
 
+# O freio geral (parar tudo) é um botão no painel de revisão, não aqui.
 # Para pessoas (funciona no celular): Actions → Liberar ou travar fatos → Run workflow.
 # Só quem tem escrita no repositório consegue rodar. Roda o mesmo src/liberacao.mjs do terminal e grava o resultado.
 on:
@@ -8,7 +9,7 @@ on:
       acao:
         description: 'O que fazer'
         type: choice
-        options: [listar, liberar, travar, travar-tudo, destravar-tudo]
+        options: [listar, liberar, travar]
         default: listar
       fatos:
         description: 'Para liberar ou travar: ids (capivara-03), espécies (capivara) ou todos, separados por vírgula'

@@ -91,7 +91,7 @@ node src/bot.mjs --dry-run --fato=guara-03                              # mostra
 node --env-file=.env src/bot.mjs --fato=guara-03 --redes=mastodon       # publica de verdade só no Mastodon
 ```
 
-Com `--redes=...`, o bot publica só nessas redes e **não grava** em `publicados.json`. O fato ainda precisa estar `humano` e liberado (`src/liberacao.mjs`).
+Com `--redes=...`, o bot publica só nessas redes e **não grava** em `publicados.json`. O fato ainda precisa estar `humano` e sem trava, com o freio geral desligado.
 
 Para desligar uma rede sem apagar a credencial, tire ela da lista `redes` em `dados/config.json`.
 

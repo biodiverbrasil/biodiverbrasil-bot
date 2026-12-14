@@ -2,7 +2,7 @@
 
 > ⚠️ **Rascunhos.** Só são oficiais os fatos com `verificacao.status: "humano"`, conferidos por uma pessoa do projeto. O resto do catálogo é rascunho não revisado e pode ter erro. Licenças: código MIT (`LICENSE`), textos e dados CC BY 4.0, fotos com a licença de cada autor. Detalhes em [`LICENCA-DADOS.md`](LICENCA-DADOS.md).
 
-Publica no Bluesky (`biodiverbrasil.bsky.social`) **fatos de espécies brasileiras, conferidos e liberados por pessoas**, pelo GitHub Actions. Começa com 3 posts por semana e sobe aos poucos (`dados/ritmo.json`). Sem dependências: só Node 20+.
+Publica no Bluesky (`biodiverbrasil.bsky.social`) **fatos de espécies brasileiras, conferidos por pessoas**, pelo GitHub Actions. Começa com 3 posts por semana e sobe aos poucos (`dados/ritmo.json`). Sem dependências: só Node 20+.
 
 O mesmo fato também sai no **Mastodon**, no **Threads** e no **Instagram** quando as credenciais deles estão configuradas: veja o `GUIA-CONTAS.md`.
 
@@ -14,7 +14,7 @@ O mesmo fato também sai no **Mastodon**, no **Threads** e no **Instagram** quan
 | `dados/GUIA-BASE.md` | como montar e ampliar a base (regras de conteúdo, fontes, fotos, lista de espécies) |
 | `dados/config.json` | proporção de tipos e qual verificação um fato precisa ter |
 | `dados/ritmo.json` | **a curva de postagens**: fases, horários e dias; confira com `--ritmo` |
-| `dados/liberacao.json` | **quais fatos conferidos já podem sair**; o que não está liberado fica segurado |
+| `dados/liberacao.json` | **quais fatos conferidos estão travados**; os outros saem sozinhos no horário |
 | `dados/redes.json` | **quanto cada rede recebe** (posts por dia, séries, janela de horário); mude à vontade e confira com `--cotas` |
 | `dados/publicados.json` | o que já saiu e quando (estado do agendador) |
 | `dados/historico/` | publicações por rede, métricas (24 h, 7 d, 30 d) e seguidores; só de acréscimo |
@@ -46,8 +46,8 @@ Resposta no fio: `📚 Fonte`, `🔎 Registros no iNaturalist` e `📷 crédito 
 ## Como o bot escolhe
 
 - **Horários:** os da fase atual do `ritmo.json`. Cada horário é "a partir de": o post sai na primeira execução do Actions depois dele, no mesmo dia. A fase sobe pelo número de posts feitos, então a curva espera quando faltam fatos liberados.
-- **Liberação:** fato conferido nasce segurado. Só sai depois de liberado, e dá para travar de novo enquanto não saiu. Travar não apaga post já publicado.
-- **Freio geral:** com `travarTudo` ligado, nada sai. O Vigia avisa quando há fatos conferidos para `estoqueParaVoltarDias` da curva.
+- **Trava por fato:** só sai fato com validação humana (`humano`), e ele sai sozinho no horário. Dá para travar um fato enquanto não saiu, e liberar depois. Travar não apaga post já publicado.
+- **Freio geral:** botão no painel de revisão. Antes de postar, o bot lê `freioUrl` (`config.json`) e só publica se a resposta for `desligado`; sem resposta, não publica, e o Vigia avisa. Só dá para desligar com 1 mês de conteúdo validado.
 - **Tipos:** segue `padraoTipos` (2 espécies conhecidas para 1 surpresa).
 - **Espécies:** evita repetir uma espécie nos últimos `evitarRepetirEspecieEm` posts e prefere as menos publicadas.
 - **Fatos:** publica os fatos de cada espécie na ordem do arquivo, nunca o mesmo duas vezes.
@@ -62,10 +62,9 @@ node src/bot.mjs --dry-run --fato=capivara-03   # simula um fato
 node --env-file=.env src/bot.mjs --testar-login
 node --env-file=.env src/bot.mjs --agora        # publica o próximo já (teste manual)
 node src/bot.mjs --ritmo                        # fase da curva e duração do estoque
-node src/liberacao.mjs listar                   # o que está liberado e o que está segurado
-node src/liberacao.mjs liberar capivara-03      # aceita fatos, espécies ou "todos"
+node src/liberacao.mjs listar                   # o que vai sair e o que está travado
+node src/liberacao.mjs liberar capivara-03      # desfaz a trava; aceita fatos, espécies ou "todos"
 node src/liberacao.mjs travar capivara-03       # segura de novo
-node src/liberacao.mjs travar-tudo              # freio geral (volta com destravar-tudo)
 node --test teste/ritmo-liberacao.test.mjs      # testes da curva e da liberação
 node src/bot.mjs --cotas                        # quais redes recebem cada post (dados/redes.json)
 node --env-file=.env src/metricas.mjs --dry-run # o que o coletor de métricas pegaria

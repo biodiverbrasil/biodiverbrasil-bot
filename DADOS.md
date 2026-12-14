@@ -37,7 +37,7 @@ dados/
   especies/<id>.json              CATÁLOGO (dimensões espécie, fato e foto) · editado por pessoas e agentes · no git
   config.json                     regras do bot (proporção de tipos, verificação exigida)
   ritmo.json                      CURVA de postagens (fases, horários, dias) · no git
-  liberacao.json                  o que já pode sair: { fatos: { id: { estado, por, em, motivo } }, travarTudo } · no git
+  liberacao.json                  o que já pode sair: { fatos: { id: { estado, por, em, motivo } } } · no git
   redes.json                      COTAS por rede (quanto cada uma recebe) · no git
   publicados.json                 estado mínimo do agendador (o que já saiu, quando e em que fase) · no git
   historico/                      FATOS (bronze) · só de acréscimo · no git

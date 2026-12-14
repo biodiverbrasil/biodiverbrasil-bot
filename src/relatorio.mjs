@@ -11,7 +11,7 @@ import { carregarEspecies } from './lib.mjs';
 import { lerTudo } from './historico.mjs';
 import { carregarRedes } from './cotas.mjs';
 import { local, semanaIso } from './tempo.mjs';
-import { carregarLiberacao, podeSair } from './liberacao.mjs';
+import { carregarLiberacao, semTrava } from './liberacao.mjs';
 import { carregarRitmo, faseAtual, postsPorDia } from './ritmo.mjs';
 
 const args = process.argv.slice(2);
@@ -153,7 +153,7 @@ for (const f of fatos) porStatus[f.verificacao?.status ?? 'sem'] = (porStatus[f.
 const statusPermitidos = JSON.parse(await readFile(new URL('../dados/config.json', import.meta.url), 'utf8')).statusPermitidos;
 const conferidos = fatos.filter((f) => statusPermitidos.includes(f.verificacao?.status));
 const liberacao = await carregarLiberacao();
-const liberados = conferidos.filter((f) => podeSair(liberacao, f.id));
+const liberados = conferidos.filter((f) => semTrava(liberacao, f.id));
 const ineditosLiberados = liberados.filter((f) => !publicadosIds.has(f.id));
 const { fase: faseRitmo } = faseAtual(await carregarRitmo(), JSON.parse(await readFile(new URL('../dados/publicados.json', import.meta.url), 'utf8')).posts);
 const ritmo = postsPorDia(faseRitmo);
@@ -163,7 +163,7 @@ s.push(tabela(['Indicador', 'Valor'], [
   ['Fatos', fatos.length],
   ['Fatos por verificação', Object.entries(porStatus).map(([k, v]) => `${k}: ${v}`).join(' · ')],
   ['Fatos conferidos por pessoa', `${conferidos.length} (${pct(conferidos.length, fatos.length)})`],
-  ['Fatos liberados para publicar', `${liberados.length} (${pct(liberados.length, fatos.length)})`],
+  ['Fatos conferidos e sem trava', `${liberados.length} (${pct(liberados.length, fatos.length)})`],
   ['Fatos já publicados', `${publicadosIds.size} (${pct(publicadosIds.size, fatos.length)})`],
   ['Espécies nunca publicadas', `${especies.length - especiesPublicadas.size} de ${especies.length}`],
   ['Estoque de inéditos liberados', `${ineditosLiberados.length} fatos ≈ ${num(ineditosLiberados.length / ritmo, 0)} dias na fase "${faseRitmo.nome}" (${num(ritmo * 7, 0)} posts/semana)`],

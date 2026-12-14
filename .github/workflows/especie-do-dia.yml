@@ -1,7 +1,7 @@
 name: Biodiversidade do Brasil
 
 # Pede para rodar a cada 30 minutos, mas o GitHub atrasa muito (em dez/2026, só 1 a 3 execuções por dia).
-# O bot só publica se a curva de dados/ritmo.json permitir e houver fato liberado em dados/liberacao.json.
+# O bot só publica se a curva de dados/ritmo.json permitir e houver fato conferido por pessoa, sem trava, e o freio geral do painel estiver desligado.
 on:
   schedule:
     - cron: '7,37 * * * *' # fora da hora cheia, quando o GitHub está mais carregado
