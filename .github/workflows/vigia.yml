@@ -8,7 +8,8 @@ name: Vigia (avisos automáticos)
 #  6. o GH_PAT_SEGREDOS não consegue ler os segredos (venceu, apagado, sem permissão); idem;
 #  7. o domínio biodiverbrasil.com.br está perto de vencer no Registro.br (dados/lembretes.json);
 #  8. (opcional) faz 6 meses que as fontes da base de espécies não são atualizadas (dados/lembretes.json);
-#  9. um token da Cloudflare está perto de vencer (dados/lembretes.json; só o nome e a data, nunca o valor);
+#  9. um token da Cloudflare ou do GitHub está perto de vencer (dados/lembretes.json; só o nome e a data, nunca o valor);
+# 10. o relógio (Worker da Cloudflare que dispara estas tarefas na hora certa) está há mais de 26 h sem disparar; fecha sozinha quando volta;
 # e 3. mantém os agendamentos vivos: o GitHub desliga os workflows agendados de repositórios
 #     públicos depois de 60 dias sem commits; se o último commit tiver mais de 40 dias, faz um
 #     commit vazio.
@@ -24,6 +25,7 @@ on:
 permissions:
   contents: write # commit vazio do item 3
   issues: write
+  actions: read # item 10: ver quando foi o último disparo do relógio
 
 concurrency:
   group: biodiverbrasil-bot
@@ -240,15 +242,19 @@ jobs:
           - **Deixar para depois:** feche esta issue. O próximo lembrete vem em $cada dias.
           - **Não lembrar mais:** \`fontes.ligado: false\` em \`dados/lembretes.json\`."
 
-      - name: 9. Tokens da Cloudflare perto de vencer
+      - name: 9. Tokens da Cloudflare e do GitHub perto de vencer
         run: |
           . "$RUNNER_TEMP/issue.sh"
           # um token por linha em dados/lembretes.json (só nome e data; nunca o valor)
-          node -e 'for (const t of require("./dados/lembretes.json").tokens||[]) if (t.vence) console.log([t.nome, t.vence, t.avisarAntesDias||60, t.para||"-"].join("|"))' > "$RUNNER_TEMP/tokens.txt"
-          while IFS='|' read -r nome vence avisar para; do
+          node -e 'for (const t of require("./dados/lembretes.json").tokens||[]) if (t.vence) console.log([t.nome, t.vence, t.avisarAntesDias||60, t.para||"-", t.renovar||"-"].join("|"))' > "$RUNNER_TEMP/tokens.txt"
+          while IFS='|' read -r nome vence avisar para renovar; do
             faltam=$(( ( $(date -u -d "$vence" +%s) - $(date -u +%s) ) / 86400 ))
             echo "Token $nome vence em $vence (faltam $faltam dias; aviso com $avisar)."
-            if [ "$faltam" -le "$avisar" ]; then
+            if [ "$faltam" -le "$avisar" ] && [ "$renovar" != "-" ]; then
+              abrir_issue "Renovar o token $nome (vence em $vence)" "O token **$nome** vence em **$vence** (faltam **$faltam dias**). Ele serve para: $para.
+
+          Como renovar: $renovar. Depois, atualize \`vence\` em \`dados/lembretes.json\` e feche esta issue."
+            elif [ "$faltam" -le "$avisar" ]; then
               abrir_issue "Renovar o token $nome (vence em $vence)" "O token da Cloudflare **$nome** vence em **$vence** (faltam **$faltam dias**). Ele serve para: $para.
 
           Se vencer, **os sites continuam no ar**, mas não dá para publicar mudanças até criar outro.
@@ -259,6 +265,26 @@ jobs:
           3. Atualize \`vence\` em \`dados/lembretes.json\` e feche esta issue."
             fi
           done < "$RUNNER_TEMP/tokens.txt"
+
+      - name: 10. Relógio parado (abre issue quando para, fecha quando volta)
+        run: |
+          . "$RUNNER_TEMP/issue.sh"
+          if [ "$(node -p 'require("./dados/lembretes.json").relogio?.ligado === true')" != "true" ]; then echo "Aviso do relógio desligado."; exit 0; fi
+          # O relógio dispara este Vigia todo dia às 8h46. O agendamento do GitHub, que é a reserva, aparece como "schedule".
+          ultimo=$(gh run list --workflow vigia.yml --event workflow_dispatch --limit 1 --json createdAt --jq '.[0].createdAt // empty')
+          horas=999; if [ -n "$ultimo" ]; then horas=$(( ( $(date -u +%s) - $(date -u -d "$ultimo" +%s) ) / 3600 )); fi
+          echo "Último disparo do relógio: ${ultimo:-nenhum} (há $horas h)."
+          titulo="Relógio parado: tarefas sem hora certa"
+          aberta=$(gh issue list --state open --search "in:title \"$titulo\"" --json number,title --jq "map(select(.title == \"$titulo\")) | .[0].number // empty")
+          if [ "$horas" -gt 26 ]; then
+            abrir_issue "$titulo" "O relógio não dispara o Vigia há **$horas h**. Nada se perde: o agendamento do GitHub continua rodando, só que com horas de atraso e menos posts por dia.
+
+          O que fazer: siga \`biodiverbrasil/relogio/README.md\` (repo privado), seção Se parar. A causa mais comum é token vencido.
+
+          Esta issue **fecha sozinha** quando o relógio voltar."
+          elif [ -n "$aberta" ]; then
+            fechar_issue "$aberta" "✅ O relógio voltou a disparar ($(date -u +%d/%m/%Y)). Fechando." "o relógio voltou a funcionar."
+          fi
 
       - name: 3. Manter os agendamentos vivos
         run: |

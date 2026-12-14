@@ -6,7 +6,8 @@
     "Com ultimaRecarga null, o lembrete fica desligado. A issue abre quando passar de avisarAposDias.",
     "dominio: vencimento do biodiverbrasil.com.br no Registro.br (não há renovação automática). Depois de renovar, troque vence para a nova data (AAAA-MM-DD). A issue abre quando faltar avisarAntesDias ou menos.",
     "fontes: lembrete OPCIONAL para atualizar a base de espécies (manual/ROTINAS.md, seção 11, no repo privado). Abre uma issue a cada avisarACadaDias. Fechar sem atualizar = pular até o próximo ciclo. Depois de atualizar, troque ultimaAtualizacao. Para desligar, ligado: false.",
-    "tokens: vencimento dos tokens da Cloudflare. Só o NOME e a data, nunca o valor. Depois de renovar, troque vence. A issue abre quando faltar avisarAntesDias ou menos."
+    "relogio: aviso se o relógio da Cloudflare parar de disparar as tarefas. Só ligar (ligado: true) depois de ele estar no ar.",
+    "tokens: vencimento dos tokens da Cloudflare e do GitHub (sem data, fica desligado; renovar = como trocar, se não for da Cloudflare). Só o NOME e a data, nunca o valor. Depois de renovar, troque vence. A issue abre quando faltar avisarAntesDias ou menos."
   ],
   "chip": {
     "operadora": null,
@@ -22,6 +23,9 @@
     "ligado": true,
     "ultimaAtualizacao": "2026-12-09",
     "avisarACadaDias": 182
+  },
+  "relogio": {
+    "ligado": true
   },
   "tokens": [
     {
@@ -41,6 +45,20 @@
       "para": "sincronização diária do Painel (se vencer, ela para; trocar com o colocar-no-ar.mjs --trocar=PAINEL_TOKEN_SYNC, não pelos .env)",
       "vence": "2027-12-14",
       "avisarAntesDias": 60
+    },
+    {
+      "nome": "relogio-bot",
+      "para": "o relógio disparar o bot e o Vigia na hora certa",
+      "vence": "2027-12-15",
+      "avisarAntesDias": 30,
+      "renovar": "gerar outro no GitHub e rodar node biodiverbrasil/relogio/publicar.mjs (repo privado, relogio/README.md)"
+    },
+    {
+      "nome": "relogio-fela",
+      "para": "o relógio disparar a sincronização do Painel às 6h31",
+      "vence": "2027-12-14",
+      "avisarAntesDias": 30,
+      "renovar": "gerar outro no GitHub e rodar node biodiverbrasil/relogio/publicar.mjs (repo privado, relogio/README.md)"
     }
   ]
 }
