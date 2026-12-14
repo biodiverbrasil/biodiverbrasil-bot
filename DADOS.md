@@ -79,6 +79,7 @@ relatorios/
 | `reprise`, `vezesAntes` | bool, int | `true`, `1` | inédito × reprise |
 | `caracteres`, `textoHash` | int, texto | `241`, `a3f9…` | tamanho do texto; saber se a reprise mudou o texto |
 | `uri`, `url` | texto | `at://…`, `https://bsky.app/…` | para coletar métricas e abrir o post |
+| `pendenteDesde` | ISO UTC (só em pendências) | `2026-12-13T03:06:58.072Z` | o post esperou a janela da rede. A linha nova tem o mesmo `id` da linha `cota` anterior: **vale a última**. `publicadoEm` é a hora em que saiu de verdade |
 | `botVersao` | texto | `0.2` | linhagem |
 
 ### 3.2 `metricas` — 1 linha por coleta
@@ -168,6 +169,7 @@ node src/bot.mjs --cotas      # simula as próximas 24 h e a grade planejada, re
 | `postsPorDia` | teto diário; aceita fração | `4`, `0.5` (1 a cada 2 dias), `0.43` (~3 por semana) |
 | `series` | `"todas"` ou a lista de séries | `["bomdia", "ancora"]` |
 | `janela` | só publica entre esses horários (pode virar a meia-noite) | `["09:00", "21:00"]` |
+| `pendenciaDias` | por quantos dias um post recusado só pela hora (janela ou intervalo) espera para sair nessa rede; `0` = não espera | `30` |
 | `intervaloMinimoHoras` | espaço mínimo entre dois posts na rede | `2` |
 | `horarios` | só nos horários da grade próximos destes (±45 min) | `["10:30", "21:00"]` |
 | `diasDaSemana` | só nesses dias | `["seg", "qua", "sex"]` |

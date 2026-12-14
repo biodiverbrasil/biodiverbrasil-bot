@@ -47,6 +47,9 @@ jobs:
             git config user.name "biodiverbrasil-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add dados/publicados.json dados/historico
-            git commit -m "Publicado: $(node -e 'const p=require("./dados/publicados.json").posts.at(-1);console.log(p.fato)')"
-            git push
+            # os fatos das linhas novas do histórico: o post da vez e os que esperavam a janela de alguma rede
+            fatos=$(git diff --cached -U0 -- dados/historico | sed -n 's/^+{/{/p' | jq -r '.fatos[0]' | sort -u | paste -sd, | sed 's/,/, /g')
+            git commit -m "Publicado: $fatos"
+            # se alguém fez push no meio da rodada, junta antes: perder este commit faria o post repetir
+            git push || { git pull --rebase -q && git push; }
           fi

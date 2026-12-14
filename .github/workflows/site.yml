@@ -1,0 +1,98 @@
+name: Publicar o site
+
+# Monta biodiverbrasil.com.br e publica no Cloudflare Pages, só quando há novidade (site/scripts/impressao.mjs).
+# Quando olha: depois de cada rodada do bot; quando alguém muda o site ou o catálogo; e 1 vez por dia, por segurança.
+# Regra D1: só entra fato que já saiu em alguma rede e continua com validação humana.
+# Se falhar, nada se perde: a próxima rodada vê que o site no ar está diferente e tenta de novo. O Vigia avisa se durar.
+# Segredos: CLOUDFLARE_API_TOKEN (só "Cloudflare Pages: Editar") e CLOUDFLARE_ACCOUNT_ID.
+on:
+  workflow_run: # o commit do bot não dispara "push" (é feito com o GITHUB_TOKEN); por isso, ouvir o workflow dele
+    workflows: ['Biodiversidade do Brasil']
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths: ['site/**', 'dados/especies/**', '.github/workflows/site.yml']
+  schedule:
+    - cron: '23 13 * * *' # 10h23 de Brasília
+  workflow_dispatch:
+    inputs:
+      forcar:
+        description: 'Publicar mesmo sem novidade'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publicar-site
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main # o estado de agora, já com o que o bot acabou de gravar
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Há novidade?
+        id: ver
+        env:
+          FORCAR: ${{ inputs.forcar }}
+          TEM_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+        run: |
+          r=$(node scripts/impressao.mjs --conferir)
+          echo "$r"
+          if [ "${r%%|*}" = "igual" ] && [ "$FORCAR" != "true" ]; then echo "Site em dia."; exit 0; fi
+          if [ "$TEM_TOKEN" != "true" ]; then
+            echo "::warning::O site está desatualizado, mas faltam os segredos CLOUDFLARE_API_TOKEN e CLOUDFLARE_ACCOUNT_ID."; exit 0
+          fi
+          echo "${r##*|}" >> "$GITHUB_STEP_SUMMARY"
+          echo "publicar=sim" >> "$GITHUB_OUTPUT"
+
+      - name: Instalar
+        if: steps.ver.outputs.publicar == 'sim'
+        run: npm ci
+
+      - name: Fotos já otimizadas (para não baixar todas de novo)
+        if: steps.ver.outputs.publicar == 'sim'
+        uses: actions/cache@v4
+        with:
+          path: site/node_modules/.astro
+          key: astro-fotos-${{ github.run_id }}
+          restore-keys: astro-fotos-
+
+      - name: Montar
+        if: steps.ver.outputs.publicar == 'sim'
+        run: |
+          npm run build
+          if grep -q DEMONSTRA dist/index.html; then echo "::error::Build de demonstração: não publico."; exit 1; fi
+
+      - name: Publicar
+        if: steps.ver.outputs.publicar == 'sim'
+        # fora da pasta do site: o wrangler 4 cria wrangler.jsonc onde estiver. Versão fixa, a mesma do publicar.ps1
+        working-directory: ${{ runner.temp }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4.173.1 pages deploy "$GITHUB_WORKSPACE/site/dist" --project-name biodiverbrasil-site --branch main --commit-dirty=true
+
+      - name: Conferir no ar
+        if: steps.ver.outputs.publicar == 'sim'
+        run: |
+          for i in 1 2 3 4 5 6; do
+            r=$(node scripts/impressao.mjs --conferir); echo "$r"
+            if [ "${r%%|*}" = "igual" ]; then exit 0; fi
+            sleep 10
+          done
+          echo "::error::Publiquei, mas o site no ar ainda não é este."; exit 1

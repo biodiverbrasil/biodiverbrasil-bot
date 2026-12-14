@@ -48,10 +48,10 @@ export const hashTexto = (t) => createHash('sha1').update(t ?? '').digest('hex')
 export const idPost = (publicadoEm, serie, fatoId) => `${new Date(publicadoEm).toISOString().slice(0, 16)}Z.${serie}.${fatoId}`;
 
 // Monta as linhas de publicação de um post. "resultados" = { rede: { status, uri, url, motivo, texto } }.
-export function linhasPublicacao({ publicadoEm, serie, slot, especie, fatos, indiceFoto, foto, reprise, vezesAntes, resultados, botVersao }) {
+export function linhasPublicacao({ publicadoEm, serie, slot, especie, fatos, indiceFoto, foto, reprise, vezesAntes, resultados, botVersao, post: postOriginal, pendenteDesde }) {
   const l = local(publicadoEm);
   const principal = fatos[0];
-  const post = idPost(publicadoEm, serie, principal.id);
+  const post = postOriginal ?? idPost(publicadoEm, serie, principal.id); // pendência: continua sendo o mesmo post
   return Object.entries(resultados).map(([rede, r]) => ({
     v: VERSAO_ESQUEMA,
     id: `${post}.${rede}`,
@@ -81,5 +81,6 @@ export function linhasPublicacao({ publicadoEm, serie, slot, especie, fatos, ind
     uri: r.uri ?? null,
     url: r.url ?? null,
     botVersao: botVersao ?? null,
+    ...(pendenteDesde && { pendenteDesde }), // saiu depois das outras redes (src/pendencias.mjs)
   }));
 }

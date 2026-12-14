@@ -15,7 +15,11 @@ Estudo e decisões: `fela/biodiverbrasil/site/ESTUDO-SITE.md` (D1–D17). Rascun
 | `npm run build` | build real em `dist/` (só fatos já postados) |
 | `npm run demo` | build de **demonstração** em `dist-demo/`: finge que os 2 primeiros fatos de cada espécie já saíram e põe um exemplo de material de professor na capivara. Tem faixa rosa "DEMONSTRAÇÃO". **Nunca publicar.** |
 | `npm run demo:dev` | o mesmo, com o servidor de desenvolvimento |
-| `pwsh -File site\publicar.ps1` (da pasta `bot`) | build real + publicação no Pages `biodiverbrasil-site` (recusa build de demonstração) |
+| `node scripts/impressao.mjs --conferir` | diz se o site no ar está em dia e quais fatos entram |
+| `pwsh -File site\publicar.ps1` (da pasta `bot`) | publicação à mão (reserva do workflow): build real + publicação no Pages `biodiverbrasil-site` (recusa build de demonstração) |
+
+## Quando o site se atualiza (D2)
+O workflow **Publicar o site** (`.github/workflows/site.yml`) olha depois de cada rodada do bot, a cada push em `site/` ou `dados/especies/`, e 1 vez por dia. Ele compara a "impressão" dos dados e do código com a do `versao.json` no ar e só publica se mudou. **Push em `site/` na `main` vai ao ar sozinho.** Se falhar, a rodada seguinte tenta de novo; o Vigia avisa quando o atraso passa de 6 h. Segredos do Actions: `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID`.
 
 ## Como o site decide o que mostrar (D1)
 `src/lib/dados.mjs` lê `DADOS_DIR` (padrão `../dados`):
@@ -49,7 +53,6 @@ Formato do campo `professores` (a criar no catálogo quando houver material revi
 
 ## Ainda não feito na v1
 - Imagem de prévia por espécie com o molde da marca (D11, modelo aprovado em 09/12: `fela/biodiverbrasil/site/rascunhos/og-especie.html`): falta gerar no build; por enquanto usa a foto da espécie (1200 px).
-- Gatilho no bot: depois de postar com sucesso, chamar o deploy hook do Pages (D2), quando a 1ª espécie `humano` for postada.
 - Busca (Pagefind) quando passar de ~100 espécies; páginas de bioma; "No radar"; backfeed (fase 2).
 
 ## Pronto para separar (decisão D3, 08/12/2026)
@@ -57,7 +60,7 @@ O site mora dentro do repo do bot, mas como se fosse um repo à parte:
 1. **Tudo do site fica em `site/`.** Nada fora dela importa código daqui, e o site não importa código do bot (`src/`).
 2. **O único elo são os dados**, lidos só para leitura de `DADOS_DIR`. Nunca escrever em `dados/`.
 3. **Dependências próprias:** o `package.json` fica em `site/` (o bot continua sem dependências).
-4. **O bot só avisa:** depois de postar com sucesso, chama o *deploy hook* do Pages (uma URL num segredo). É a única linha do bot que sabe que o site existe.
+4. **O bot não sabe que o site existe:** quem escuta é o `site.yml` (`workflow_run`). O *deploy hook* do Pages não serve, porque o projeto é de upload direto.
 5. **Para separar:** criar o repo `biodiverbrasil/site`, mover `site/`, e no build baixar os dados do repo do bot (ou de um JSON publicado) para `DADOS_DIR`. Nada mais muda.
 
 ## Página de autorização (OAuth)

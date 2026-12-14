@@ -14,6 +14,7 @@
 //   node src/bot.mjs --fato=capivara-03 --redes=mastodon   teste: publica só nessas redes e NÃO grava o histórico
 //   node src/bot.mjs --renovar-tokens                   renova os tokens do Threads, do Instagram e do Pinterest
 //   node src/bot.mjs --ritmo                            mostra a fase da curva e quanto tempo o estoque dura
+//   node src/bot.mjs --pendentes                        mostra o que espera a janela de alguma rede (src/pendencias.mjs)
 //   node src/bot.mjs --cotas                            mostra quais redes recebem cada post num dia simulado (dados/redes.json)
 //
 // Quanto cada rede recebe (posts por dia, séries, janela de horário): dados/redes.json.
@@ -25,13 +26,14 @@ import { baixarImagem, carregarEspecies, montarPosts, tamanho, UA, LIMITES } fro
 import { REDES_EXTRAS, pinterest } from './redes.mjs';
 import { carregarRedes, decidir } from './cotas.mjs';
 import { acrescentar, lerTudo, linhasPublicacao } from './historico.mjs';
+import { pendentes, recuperaveis } from './pendencias.mjs';
 import { local } from './tempo.mjs';
 import { carregarRitmo, faseAtual, podePublicar, postsEmDias, postsPorDia, proximosHorarios } from './ritmo.mjs';
 import { carregarLiberacao, lerFreio, podeSair } from './liberacao.mjs';
 
 const args = process.argv.slice(2);
 const opcao = (nome) => args.find((a) => a.startsWith(`--${nome}=`))?.split('=').slice(1).join('=');
-const DRY = args.includes('--dry-run') || process.env.DRY_RUN === '1';
+const DRY = args.includes('--dry-run') || args.includes('--pendentes') || process.env.DRY_RUN === '1';
 const SERVICO = process.env.BSKY_SERVICE || 'https://bsky.social';
 
 const ARQ_CONFIG = new URL('../dados/config.json', import.meta.url);
@@ -147,6 +149,35 @@ async function publicar(sessao, texto, { foto, aspecto, resposta } = {}) {
   });
   return { uri: criado.uri, cid: criado.cid };
 }
+
+// O post completo no Bluesky (principal + resposta com as fontes). Devolve o resultado para o histórico.
+async function publicarBluesky(p) {
+  const sessao = await entrar();
+  const raiz = await publicar(sessao, p.bluesky.principal, { foto: p.foto, aspecto: p.aspecto });
+  const resp = await publicar(sessao, p.bluesky.resposta, { resposta: { root: raiz, parent: raiz } });
+  console.log(`\nbluesky: ${raiz.uri}\n  resposta: ${resp.uri}`);
+  const url = `https://bsky.app/profile/${sessao.handle}/post/${raiz.uri.split('/').pop()}`;
+  return { status: 'ok', uri: raiz.uri, url, texto: p.bluesky.principal };
+}
+
+// O post numa das outras redes. Nunca lança erro: a falha vira resultado e aviso.
+async function publicarExtra(r, p, idFato) {
+  try {
+    const res = await r.publicar(p, { idFato });
+    if (res?.pulado) {
+      aviso(`${r.nome}: pulado, ${res.pulado}`);
+      return { status: 'pulado', motivo: res.pulado };
+    }
+    console.log(`${r.nome}: ${res}`);
+    const link = String(res);
+    return { status: 'ok', ...(link.startsWith('http') ? { url: link, uri: link } : { uri: link }), texto: r.texto ? r.texto(p) : p[r.nome] };
+  } catch (err) {
+    aviso(`${r.nome} falhou em ${idFato}: ${err.message}`);
+    return { status: 'erro', motivo: err.message };
+  }
+}
+// Como cada resultado aparece em publicados.json.
+const paraPublicados = (r) => (r.status === 'ok' ? r.uri : r.status === 'pulado' ? { pulado: r.motivo } : { erro: r.motivo });
 
 // ---------- principal ----------
 
@@ -365,32 +396,12 @@ ${novo}`);
   }
   const vai = (r) => !resultados[r];
   if (ligada('bluesky') && vai('bluesky')) {
-    const sessao = await entrar();
-    const raiz = await publicar(sessao, p.bluesky.principal, { foto: p.foto, aspecto: p.aspecto });
-    const resp = await publicar(sessao, p.bluesky.resposta, { resposta: { root: raiz, parent: raiz } });
-    console.log(`\nbluesky: ${raiz.uri}\n  resposta: ${resp.uri}`);
-    redes.bluesky = raiz.uri;
-    const url = `https://bsky.app/profile/${sessao.handle}/post/${raiz.uri.split('/').pop()}`;
-    resultados.bluesky = { status: 'ok', uri: raiz.uri, url, texto: p.bluesky.principal };
+    resultados.bluesky = await publicarBluesky(p);
+    redes.bluesky = resultados.bluesky.uri;
   }
   for (const r of extrasAtivas().filter((x) => vai(x.nome))) {
-    try {
-      const res = await r.publicar(p, { idFato: fato.id });
-      if (res?.pulado) {
-        aviso(`${r.nome}: pulado, ${res.pulado}`);
-        redes[r.nome] = { pulado: res.pulado };
-        resultados[r.nome] = { status: 'pulado', motivo: res.pulado };
-        continue;
-      }
-      console.log(`${r.nome}: ${res}`);
-      redes[r.nome] = res;
-      const link = String(res);
-      resultados[r.nome] = { status: 'ok', ...(link.startsWith('http') ? { url: link, uri: link } : { uri: link }), texto: r.texto ? r.texto(p) : p[r.nome] };
-    } catch (err) {
-      aviso(`${r.nome} falhou em ${fato.id}: ${err.message}`);
-      redes[r.nome] = { erro: err.message };
-      resultados[r.nome] = { status: 'erro', motivo: err.message };
-    }
+    resultados[r.nome] = await publicarExtra(r, p, fato.id);
+    redes[r.nome] = paraPublicados(resultados[r.nome]);
   }
   if (!Object.values(resultados).some((x) => x.status === 'ok')) {
     console.log('\nNenhuma rede recebeu este post (cotas em dados/redes.json). Nada foi gravado.');
@@ -404,11 +415,55 @@ ${novo}`);
   const fotoUsada = p.foto && e.fotos?.find((x) => x.url === p.foto.url);
   await acrescentar('publicacoes', local(agora).mes, linhasPublicacao({
     publicadoEm: agora, serie: SERIE, especie: e, fatos: [fato], foto: fotoUsada, indiceFoto: e.fotos?.indexOf(fotoUsada),
-    reprise: vezesAntes > 0, vezesAntes, resultados, botVersao: '0.2',
+    reprise: vezesAntes > 0, vezesAntes, resultados, botVersao: '0.3',
   }));
   return 0;
 }
 
+// Depois do post da vez: manda às redes o que ficou esperando a janela delas. Não conta na curva (o post já contou
+// quando saiu na primeira rede), mas respeita as cotas de cada rede, a trava e o freio geral.
+async function recuperarPendentes() {
+  const linhas = await lerTudo('publicacoes', { desde: mesAnterior }); // de novo: inclui o post que acabou de sair
+  const agora = new Date();
+  const ativas = Object.fromEntries(['bluesky', ...extrasAtivas().map((r) => r.nome)].filter(ligada).map((r) => [r, REDES[r]]));
+  const esperando = pendentes(linhas, DRY ? REDES : ativas, agora);
+  if (!esperando.length) { if (DRY) console.log('\nNada pendente por causa de horário.'); return; }
+  console.log(`\nEsperando a hora da rede: ${esperando.map((p) => `${p.fato} → ${p.rede}`).join(', ')}`);
+
+  const especies = await carregarEspecies();
+  const achar = (id) => { for (const e of especies) { const indice = e.fatos.findIndex((f) => f.id === id); if (indice >= 0) return { e, fato: e.fatos[indice], indice }; } };
+  const podeFato = (id) => { const x = achar(id); return Boolean(x && permitido(x.fato)); };
+  const daVez = recuperaveis(linhas, DRY ? REDES : ativas, podeFato, agora);
+  if (!daVez.length) return console.log('Nenhum pode sair agora (janela, cota, trava ou freio geral).');
+  for (const pend of daVez) {
+    if (DRY) { console.log(`(simulação) sairia agora: ${pend.fato} → ${pend.rede}`); continue; }
+    const { e, fato, indice } = achar(pend.fato);
+    const p = postsDoFato(e, fato, indice);
+    let r;
+    try { r = pend.rede === 'bluesky' ? await publicarBluesky(p) : await publicarExtra(REDES_EXTRAS[pend.rede], p, fato.id); } catch (err) {
+      aviso(`bluesky falhou em ${fato.id}: ${err.message}`);
+      r = { status: 'erro', motivo: err.message };
+    }
+    // Grava logo depois de cada um, para uma falha no seguinte não fazer este repetir.
+    const foto = p.foto && e.fotos?.find((x) => x.url === p.foto.url);
+    await acrescentar('publicacoes', local(agora).mes, linhasPublicacao({
+      publicadoEm: agora, serie: pend.serie, especie: e, fatos: [fato], foto, indiceFoto: e.fotos?.indexOf(foto),
+      reprise: false, vezesAntes: 0, resultados: { [pend.rede]: r }, botVersao: '0.3', post: pend.post, pendenteDesde: pend.desde,
+    }));
+    const registro = publicados.posts.findLast((x) => x.fato === fato.id);
+    if (registro) {
+      registro.redes = { ...registro.redes, [pend.rede]: paraPublicados(r) };
+      if (pend.rede === 'bluesky' && r.status === 'ok') registro.uri = r.uri;
+      await writeFile(ARQ_PUBLICADOS, `${JSON.stringify(publicados, null, 2)}\n`);
+    }
+  }
+}
+
+// Só a execução normal (ou a simulação dela) cuida das pendências; consultas e testes de um fato não.
+const SO_PENDENTES = args.includes('--pendentes');
+const execucaoNormal = args.every((a) => ['--dry-run', '--agora'].includes(a));
+
 // Devolve o código de saída em vez de chamar process.exit(): no Windows, sair
 // enquanto uma conexão do fetch ainda está fechando derruba o Node (libuv).
-process.exitCode = await principal();
+process.exitCode = SO_PENDENTES ? 0 : await principal();
+if (SO_PENDENTES || (execucaoNormal && !process.exitCode)) await recuperarPendentes();

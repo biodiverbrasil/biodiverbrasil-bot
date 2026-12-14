@@ -10,6 +10,7 @@ name: Vigia (avisos automáticos)
 #  8. (opcional) faz 6 meses que as fontes da base de espécies não são atualizadas (dados/lembretes.json);
 #  9. um token da Cloudflare ou do GitHub está perto de vencer (dados/lembretes.json; só o nome e a data, nunca o valor);
 # 10. o relógio (Worker da Cloudflare que dispara estas tarefas na hora certa) está há mais de 26 h sem disparar; fecha sozinha quando volta;
+# 11. o site está há mais de 6 h sem um post que já saiu (o workflow "Publicar o site" falhou ou falta segredo); fecha sozinha;
 # e 3. mantém os agendamentos vivos: o GitHub desliga os workflows agendados de repositórios
 #     públicos depois de 60 dias sem commits; se o último commit tiver mais de 40 dias, faz um
 #     commit vazio.
@@ -293,6 +294,27 @@ jobs:
           Esta issue **fecha sozinha** quando o relógio voltar."
           elif [ -n "$aberta" ]; then
             fechar_issue "$aberta" "✅ O relógio voltou a disparar ($(date -u +%d/%m/%Y)). Fechando." "o relógio voltou a funcionar."
+          fi
+
+      - name: 11. Site desatualizado (abre issue quando atrasa, fecha quando fica em dia)
+        run: |
+          . "$RUNNER_TEMP/issue.sh"
+          r=$(cd site && node scripts/impressao.mjs --conferir)
+          echo "$r"
+          IFS='|' read -r estado horas detalhe <<< "$r"
+          titulo="Site desatualizado"
+          aberta=$(gh issue list --state open --search "in:title \"$titulo\"" --json number,title --jq "map(select(.title == \"$titulo\")) | .[0].number // empty")
+          if [ "$estado" = "diferente" ] && [ "$horas" -ge 6 ]; then
+            abrir_issue "$titulo" "O biodiverbrasil.com.br não mostra o estado atual dos dados ($detalhe). O último post saiu há **$horas h**.
+
+          Onde olhar: Actions → **Publicar o site**.
+          - Aviso de segredo faltando: crie \`CLOUDFLARE_API_TOKEN\` e \`CLOUDFLARE_ACCOUNT_ID\` em Settings → Secrets → Actions.
+          - Falha em Publicar: o token da Cloudflare pode ter vencido.
+          - Falha em Montar: leia o log; se for foto que não baixou, rode de novo.
+
+          Esta issue **fecha sozinha** quando o site ficar em dia."
+          elif [ "$estado" = "igual" ] && [ -n "$aberta" ]; then
+            fechar_issue "$aberta" "✅ O site está em dia ($(date -u +%d/%m/%Y)). Fechando." "o site está em dia."
           fi
 
       - name: 3. Manter os agendamentos vivos

@@ -6,7 +6,7 @@
   "description": "Site biodiverbrasil.com.br (Astro). Lê o catálogo e o histórico do bot só para leitura (DADOS_DIR).",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/impressao.mjs --gravar",
     "demo": "node scripts/demo.mjs build",
     "demo:dev": "node scripts/demo.mjs dev",
     "preview": "astro preview"

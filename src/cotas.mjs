@@ -17,6 +17,10 @@ function dentroDaJanela([ini, fim], m) {
   return a <= b ? m >= a && m <= b : m >= a || m <= b; // janela que vira a meia-noite
 }
 
+// Motivos que passam sozinhos com o tempo: o post fica pendente nessa rede (src/pendencias.mjs).
+// Tem de bater com os textos de decidir(), que também ficam gravados no histórico.
+export const esperaPassar = (motivo) => /^(fora da janela |último post há )/.test(motivo ?? '');
+
 // historico: linhas de publicação já gravadas ({ rede, status, publicadoEm }). Devolve { vai, motivo }.
 export function decidir(r, { serie, agora = new Date(), historico = [] }) {
   if (!r || r.ligada === false) return { vai: false, motivo: 'desligada em redes.json' };

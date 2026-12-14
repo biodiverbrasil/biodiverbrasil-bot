@@ -25,6 +25,7 @@ O mesmo fato também sai no **Mastodon**, no **Threads** e no **Instagram** quan
 | `src/bot.mjs` | escolhe e publica |
 | `src/redes.mjs` | Mastodon, Threads e Instagram |
 | `src/cotas.mjs` | aplica o `redes.json` |
+| `src/pendencias.mjs` | posts que esperam a janela de uma rede |
 | `src/ritmo.mjs` | aplica o `ritmo.json` |
 | `src/liberacao.mjs` | libera, trava e lista fatos (terminal ou workflow "Liberar ou travar fatos") |
 | `src/metricas.mjs` | coleta métricas e seguidores (Actions, a cada 6 h) |
@@ -46,6 +47,7 @@ Resposta no fio: `📚 Fonte`, `🔎 Registros no iNaturalist` e `📷 crédito 
 ## Como o bot escolhe
 
 - **Horários:** os da fase atual do `ritmo.json`. Cada horário é "a partir de": o post sai na primeira execução do Actions depois dele, no mesmo dia. A fase sobe pelo número de posts feitos, então a curva espera quando faltam fatos liberados.
+- **Fora da janela de uma rede:** se uma rede recusa o post só por causa da hora (`janela` ou `intervaloMinimoHoras`), ele espera e sai nela quando ela puder, por até `pendenciaDias` (30), um por rede a cada rodada e o mais antigo primeiro. Post novo tem prioridade. Cota cheia, série fora da lista e erro **não** esperam: os dois primeiros são escolha do `redes.json`, e repetir um erro sozinho poderia duplicar o post.
 - **Trava por fato:** só sai fato com validação humana (`humano`), e ele sai sozinho no horário. Dá para travar um fato enquanto não saiu, e liberar depois. Travar não apaga post já publicado.
 - **Freio geral:** botão no painel de revisão. Antes de postar, o bot lê `freioUrl` (`config.json`) e só publica se a resposta for `desligado`; sem resposta, não publica, e o Vigia avisa. Só dá para desligar com 1 mês de conteúdo validado.
 - **Tipos:** segue `padraoTipos` (2 espécies conhecidas para 1 surpresa).
@@ -65,7 +67,8 @@ node src/bot.mjs --ritmo                        # fase da curva e duração do e
 node src/liberacao.mjs listar                   # o que vai sair e o que está travado
 node src/liberacao.mjs liberar capivara-03      # desfaz a trava; aceita fatos, espécies ou "todos"
 node src/liberacao.mjs travar capivara-03       # segura de novo
-node --test teste/ritmo-liberacao.test.mjs      # testes da curva e da liberação
+node src/bot.mjs --pendentes                    # o que espera a janela de alguma rede
+node --test teste/*.test.mjs                    # testes da curva, da liberação e das pendências
 node src/bot.mjs --cotas                        # quais redes recebem cada post (dados/redes.json)
 node --env-file=.env src/metricas.mjs --dry-run # o que o coletor de métricas pegaria
 node src/relatorio.mjs --tela                   # relatório na tela (sem --tela, grava em relatorios/)

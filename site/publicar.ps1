@@ -13,7 +13,7 @@ if ($env:SITE_DEMO) { throw 'SITE_DEMO está ligado: build de demonstração nã
 Push-Location $site
 try {
   if (-not (Test-Path (Join-Path $site 'node_modules'))) { npm ci; if ($LASTEXITCODE -ne 0) { throw 'npm ci falhou' } }
-  npx astro build
+  npm run build  # astro build + versao.json (o workflow compara com ele)
   if ($LASTEXITCODE -ne 0) { throw "Build falhou (código $LASTEXITCODE)" }
 } finally { Pop-Location }
 if (Select-String -Path (Join-Path $dist 'index.html') -Pattern 'DEMONSTRA' -Quiet) { throw 'O build saiu com a faixa de demonstração; não publico.' }

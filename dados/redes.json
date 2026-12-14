@@ -8,13 +8,15 @@
     "intervaloMinimoHoras: tempo mínimo entre dois posts na mesma rede.",
     "horarios (opcional): só aceita os horários da grade próximos (±45 min) destes. Ex.: [\"10:30\", \"21:00\"].",
     "diasDaSemana (opcional): só nesses dias. Ex.: [\"seg\", \"qua\", \"sex\"].",
+    "pendenciaDias: se a rede recusar um post só por causa da hora (janela ou intervaloMinimoHoras), ele espera até este número de dias e sai quando ela puder. 0 = não espera. Ver: node src/bot.mjs --pendentes",
     "Para conferir o efeito: node src/bot.mjs --cotas (mostra um dia simulado, rede a rede)."
   ],
   "padrao": {
     "ligada": true,
     "series": "todas",
     "janela": ["07:00", "23:30"],
-    "intervaloMinimoHoras": 2
+    "intervaloMinimoHoras": 2,
+    "pendenciaDias": 30
   },
   "redes": {
     "bluesky": {
