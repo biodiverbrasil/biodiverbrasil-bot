@@ -29,6 +29,18 @@
       "para": "publicar o site e os protótipos dos jogos",
       "vence": "2027-12-08",
       "avisarAntesDias": 60
+    },
+    {
+      "nome": "biodiverbrasil-painel-deploy",
+      "para": "publicar o Painel de revisão (fica só no KeePass, não nos .env)",
+      "vence": "2027-12-14",
+      "avisarAntesDias": 60
+    },
+    {
+      "nome": "biodiverbrasil-painel-sync",
+      "para": "sincronização diária do Painel (se vencer, ela para; trocar com o colocar-no-ar.mjs --trocar=PAINEL_TOKEN_SYNC, não pelos .env)",
+      "vence": "2027-12-14",
+      "avisarAntesDias": 60
     }
   ]
 }
