@@ -42,8 +42,9 @@ Formato do campo `professores` (a criar no catálogo quando houver material revi
 
 ## Idiomas (D17)
 - `/` em português, `/en/`, `/es/` e `/zh/` (decisão de 09/12: publicar todos, com aviso). Textos da interface, rotas (`SEGMENTOS`) e rótulos em `src/i18n/textos.mjs`; páginas institucionais em `src/i18n/paginas.mjs`; rotas espelhadas em `src/pages/{en,es,zh}/`. Para um idioma novo: textos nos dois arquivos + cópia de `src/pages/en/` com os segmentos dele.
-- Conteúdo das espécies por idioma: `traducoes/<en|es|zh>/<id>.json` (`{ "id", "nome", "outros_nomes": [], "fatos": { "<fatoId>": { "curto", "longo" } }, "fotos": { "<url>": "descrição" }, "revisado": false }`). Sem tradução, a página em inglês mostra o original em português com aviso.
-- Toda página fora do português tem o aviso de tradução automática não revisada. **Falta decidir o tradutor automático** (sugestão: DeepL API Free, 500 mil caracteres/mês) e o script que gera `traducoes/` só para os fatos já postados.
+- Conteúdo das espécies por idioma: `traducoes/<en|es|zh>/<id>.json`, feito por `scripts/traduzir.mjs` (DeepL; chinês a partir do inglês; nomes populares do iNaturalist). O workflow roda antes de publicar e só traduz o que é novo ou mudou. `node scripts/traduzir.mjs --simular` mostra o que falta.
+- **Toda página fora do português mostra o aviso de tradução automática, não oficial.** Sem tradução, aparece o original em português com outro aviso.
+- **Corrigir uma tradução:** edite o texto no JSON e ponha `"revisado": true` no fato. Ela fica até o original em português mudar. A DeepL erra nomes de instituições e termos técnicos: vale ler os fatos novos de vez em quando.
 
 ## Arquivos
 - `src/lib/dados.mjs` (dados), `src/lib/rss.mjs` (feeds), `src/i18n/textos.mjs` (textos, rotas, rótulos), `src/styles/site.css` (marca; `.sobria` = versão sóbria e impressão).

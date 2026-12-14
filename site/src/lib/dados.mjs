@@ -194,24 +194,24 @@ export function contagens() {
 
 // Espécie no idioma pedido. Sem tradução, mantém o texto em português e marca
 // "traduzido: false" (a página avisa). Formato de traducoes/<lang>/<id>.json:
-// { "id", "nome", "outros_nomes": [], "fatos": { "<fatoId>": { "curto", "longo" } },
-//   "fotos": { "<url>": "descrição" }, "revisado": false }
+// { "id", "nome", "outros_nomes": [], "fatos": { "<fatoId>": { "curto", "longo", "revisado" } },
+//   "fotos": { "<url>": { "texto" } } }. Quem gera: scripts/traduzir.mjs
 export function localizar(lang, e) {
   if (lang === 'pt') return { ...e, traduzido: true, revisado: true };
   const t = traducao(lang, e);
   const fato = (f) => {
     const tf = t?.fatos?.[f.id];
-    return tf ? { ...f, curto: tf.curto, longo: tf.longo, traduzido: true } : { ...f, traduzido: false };
+    return tf ? { ...f, curto: tf.curto, longo: tf.longo, traduzido: true, revisado: !!tf.revisado } : { ...f, traduzido: false };
   };
   const fatosPublicados = e.fatosPublicados.map(fato);
   return {
     ...e,
     nome: t?.nome || e.nome,
     outros_nomes: t?.outros_nomes || e.outros_nomes,
-    fotos: e.fotos.map((f) => ({ ...f, descricao: t?.fotos?.[f.url] || f.descricao })),
+    fotos: e.fotos.map((f) => ({ ...f, descricao: t?.fotos?.[f.url]?.texto || f.descricao })),
     fatosPublicados,
     destaque: fatosPublicados[fatosPublicados.length - 1],
     traduzido: !!t && fatosPublicados.every((f) => f.traduzido),
-    revisado: !!t?.revisado,
+    revisado: !!t && fatosPublicados.every((f) => f.revisado),
   };
 }

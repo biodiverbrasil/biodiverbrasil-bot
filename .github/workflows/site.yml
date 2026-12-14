@@ -2,9 +2,11 @@ name: Publicar o site
 
 # Monta biodiverbrasil.com.br e publica no Cloudflare Pages, só quando há novidade (site/scripts/impressao.mjs).
 # Quando olha: depois de cada rodada do bot; quando alguém muda o site ou o catálogo; e 1 vez por dia, por segurança.
+# Antes, traduz (DeepL) os fatos novos para inglês, espanhol e chinês e grava em site/traducoes/. Sem tradução, o site
+# mostra o português com aviso; falha aqui nunca segura a publicação.
 # Regra D1: só entra fato que já saiu em alguma rede e continua com validação humana.
 # Se falhar, nada se perde: a próxima rodada vê que o site no ar está diferente e tenta de novo. O Vigia avisa se durar.
-# Segredos: CLOUDFLARE_API_TOKEN (só "Cloudflare Pages: Editar") e CLOUDFLARE_ACCOUNT_ID.
+# Segredos: CLOUDFLARE_API_TOKEN (só "Cloudflare Pages: Editar"), CLOUDFLARE_ACCOUNT_ID e DEEPL_API_KEY.
 on:
   workflow_run: # o commit do bot não dispara "push" (é feito com o GITHUB_TOKEN); por isso, ouvir o workflow dele
     workflows: ['Biodiversidade do Brasil']
@@ -30,7 +32,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Separado de "publicar" de propósito: só este pode escrever no repositório, e ele não instala nada de terceiros.
+  traduzir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # só site/traducoes/
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Traduzir o que falta
+        working-directory: site
+        env:
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+        run: node scripts/traduzir.mjs
+      - name: Guardar
+        run: |
+          git add site/traducoes
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git config user.name "biodiverbrasil-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Traduções do site (automáticas)"
+          git push || { git pull --rebase -q && git push; }
+
   publicar:
+    needs: traduzir
+    if: ${{ !cancelled() }} # publica mesmo se a tradução falhar
     runs-on: ubuntu-latest
     timeout-minutes: 20
     defaults:
