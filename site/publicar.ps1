@@ -33,8 +33,8 @@ if (-not $env:CLOUDFLARE_API_TOKEN -or -not $env:CLOUDFLARE_ACCOUNT_ID) { throw 
 # Roda fora da pasta do site: o wrangler 4 cria wrangler.jsonc onde estiver.
 Push-Location ([System.IO.Path]::GetTempPath())
 try {
-  npx --yes wrangler@4 pages project create $Projeto --production-branch main --force 2>$null  # --force = Pages clássico (nunca Workers)
-  npx --yes wrangler@4 pages deploy $dist --project-name $Projeto --branch main --commit-dirty=true
+  npx --yes wrangler@4.173.1 pages project create $Projeto --production-branch main --force 2>$null  # --force = Pages clássico (nunca Workers)
+  npx --yes wrangler@4.173.1 pages deploy $dist --project-name $Projeto --branch main --commit-dirty=true
   if ($LASTEXITCODE -ne 0) { throw "Deploy falhou (código $LASTEXITCODE)" }
   Write-Host "Pronto: https://$Projeto.pages.dev/ (domínio: https://biodiverbrasil.com.br/)" -ForegroundColor Green
 } finally {
