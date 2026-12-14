@@ -30,6 +30,7 @@ export const SOBRE = {
       'O status de conservação segue a avaliação nacional do ICMBio, com a fonte indicada em cada espécie.',
       'Viu um erro? Escreva para o contato abaixo, com o nome da espécie e a fonte, que a gente confere.'] },
     { h: 'Idiomas', p: ['O texto original é em português. As versões em inglês, espanhol e chinês foram traduzidas automaticamente e não são versões oficiais.'] },
+    { h: 'Ajude a revisar as traduções', id: 'voluntarios', email: true, p: ['As versões em inglês, espanhol e chinês são automáticas. Se você domina um desses idiomas e quer ajudar como voluntário, escreva para a gente dizendo qual idioma. Antes de começar, combinamos como funciona a colaboração.'] },
     { h: 'Fotos', p: ['As fotos vêm de bancos com licença livre (Creative Commons), principalmente do iNaturalist, sempre com o nome do autor e a licença. Se você é autor de uma imagem e quer correção ou remoção, escreva para o contato.'] },
     { h: 'Contato', email: true } ] },
   en: { titulo: 'About Biodiversidade do Brasil', curto: 'About', desc: 'Who we are, how the facts are reviewed and how to reach us.', secoes: [
@@ -41,6 +42,7 @@ export const SOBRE = {
       "Conservation status follows Brazil's national assessment by ICMBio, with the source shown on each species.",
       'Found a mistake? Write to the contact below with the species name and the source, and we will check it.'] },
     { h: 'Languages', p: ['The original text is in Portuguese. The English, Spanish and Chinese versions were translated automatically and are not official versions.'] },
+    { h: 'Help us review the translations', id: 'voluntarios', email: true, p: ['The English, Spanish and Chinese versions are automatic. If you are fluent in one of these languages and would like to help as a volunteer, write to us and tell us which one. Before you start, we will agree on how the collaboration works.'] },
     { h: 'Photos', p: ['Photos come from freely licensed (Creative Commons) sources, mainly iNaturalist, always credited with the author and license. If you are the author of an image and want it corrected or removed, please write to us.'] },
     { h: 'Contact', email: true } ] },
   es: { titulo: 'Sobre Biodiversidade do Brasil', curto: 'Sobre', desc: 'Quiénes somos, cómo se revisan los datos y cómo contactarnos.', secoes: [
@@ -52,6 +54,7 @@ export const SOBRE = {
       'El estado de conservación sigue la evaluación nacional del ICMBio, con la fuente indicada en cada especie.',
       '¿Viste un error? Escribe al contacto de abajo con el nombre de la especie y la fuente, y lo revisamos.'] },
     { h: 'Idiomas', p: ['El texto original está en portugués. Las versiones en inglés, español y chino fueron traducidas automáticamente y no son versiones oficiales.'] },
+    { h: 'Ayúdanos a revisar las traducciones', id: 'voluntarios', email: true, p: ['Las versiones en inglés, español y chino son automáticas. Si dominas uno de estos idiomas y quieres ayudar como voluntario, escríbenos y dinos cuál. Antes de empezar, acordaremos cómo funciona la colaboración.'] },
     { h: 'Fotos', p: ['Las fotos vienen de bancos con licencia libre (Creative Commons), principalmente de iNaturalist, siempre con el nombre del autor y la licencia. Si eres autor de una imagen y quieres una corrección o su retiro, escríbenos.'] },
     { h: 'Contacto', email: true } ] },
   zh: { titulo: '关于 Biodiversidade do Brasil', curto: '关于', desc: '我们是谁、内容如何审核以及如何联系我们。', secoes: [
@@ -63,6 +66,7 @@ export const SOBRE = {
       '保护状况依据巴西 ICMBio 的国家评估，并在每个物种页面注明来源。',
       '发现错误？请写信到下方的联系邮箱，注明物种名称和来源，我们会核实。'] },
     { h: '语言', p: ['原文为葡萄牙语。英语、西班牙语和中文版本为机器翻译，并非官方版本。'] },
+    { h: '帮助我们审校译文', id: 'voluntarios', email: true, p: ['英语、西班牙语和中文版本均为机器翻译。如果您精通其中一种语言并愿意作为志愿者提供帮助，请写信告诉我们是哪种语言。开始之前，我们会先与您商定合作方式。'] },
     { h: '照片', p: ['照片来自采用自由许可（知识共享）的图库，主要是 iNaturalist，并始终注明作者和许可。如果您是图片作者并希望更正或删除，请与我们联系。'] },
     { h: '联系方式', email: true } ] },
 };

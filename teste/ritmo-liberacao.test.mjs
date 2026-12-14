@@ -46,20 +46,24 @@ test('a projeção chega ao padrão com a quantidade certa por dia', () => {
 
 const SOLTO = { ligado: false };
 const C2 = { id: 'capivara-02', verificacao: { status: 'humano' } };
+const OK = { verificacao_dados: { status: 'humano' } };
 const especies = [{ id: 'capivara', fatos: [{ id: 'capivara-01', v: 1 }, { id: 'capivara-02', v: 1 }, { id: 'capivara-03' }] }];
 const op = { especies, conferido: (f) => Boolean(f.v), publicados: new Set(['capivara-01']), por: 'teste' };
 test('conferido sai sozinho; trava, libera e trava de novo; sem validação humana nunca sai', () => {
   const lib = { fatos: {} };
-  assert.equal(podeSair(lib, SOLTO, C2), true);
-  assert.equal(podeSair({ fatos: { 'capivara-02': { estado: '?' } } }, SOLTO, C2), false);
-  for (const v of [{ status: 'agente' }, { status: 'pendente' }, {}, undefined]) for (const fatos of [{}, { 'capivara-02': { estado: 'liberado' } }]) assert.equal(podeSair({ fatos }, SOLTO, { id: 'capivara-02', verificacao: v }), false);
+  assert.equal(podeSair(lib, SOLTO, C2, OK), true);
+  assert.equal(podeSair({ fatos: { 'capivara-02': { estado: '?' } } }, SOLTO, C2, OK), false);
+  for (const v of [{ status: 'agente' }, { status: 'pendente' }, {}, undefined]) for (const fatos of [{}, { 'capivara-02': { estado: 'liberado' } }]) assert.equal(podeSair({ fatos }, SOLTO, { id: 'capivara-02', verificacao: v }, OK), false);
   assert.deepEqual(mudar(lib, 'liberar', ['capivara'], op).mudou, ['capivara-02']);
-  assert.equal(podeSair(lib, SOLTO, C2), true);
+  assert.equal(podeSair(lib, SOLTO, C2, OK), true);
   mudar(lib, 'travar', ['capivara-02'], op);
-  assert.equal(podeSair(lib, SOLTO, C2), false);
+  assert.equal(podeSair(lib, SOLTO, C2, OK), false);
   mudar(lib, 'liberar', ['capivara-02'], op);
-  for (const f of [{ ligado: true }, {}, undefined]) assert.equal(podeSair(lib, f, C2), false);
-  assert.equal(podeSair(lib, SOLTO, C2), true);
+  for (const f of [{ ligado: true }, {}, undefined]) assert.equal(podeSair(lib, f, C2, OK), false);
+  assert.equal(podeSair(lib, SOLTO, C2, OK), true);
+});
+test('sem o ✅ nos dados da espécie, o fato conferido não sai', () => {
+  for (const e of [undefined, {}, { verificacao_dados: { status: 'pendente' } }, { ficha: { status: 'humano' } }]) assert.equal(podeSair({ fatos: {} }, SOLTO, C2, e), false);
 });
 test('não libera fato sem conferência nem id desconhecido', () => {
   const lib = { fatos: {} };

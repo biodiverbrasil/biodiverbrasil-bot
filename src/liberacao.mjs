@@ -17,8 +17,11 @@ export const carregarLiberacao = async () => JSON.parse(await readFile(ARQ, 'utf
 
 // Sem trava: sem registro ou "liberado". Qualquer outro estado segura.
 export const semTrava = (lib, id) => !Object.hasOwn(lib.fatos, id) || lib.fatos[id].estado === 'liberado';
-// Regra do usuário (14/12/2026): só sai fato com validação humana. Fixa aqui, seja qual for o statusPermitidos do config.json.
-export const podeSair = (lib, freio, f) => freio?.ligado === false && f.verificacao?.status === 'humano' && semTrava(lib, f.id);
+// Dados da espécie (biomas, status, nomes), que vão no topo de todo post, conferidos por pessoa (campo verificacao_dados).
+export const fichaConferida = (e) => e?.verificacao_dados?.status === 'humano';
+// Regra do usuário (14/12/2026): só sai fato com validação humana, dele e dos dados da espécie. Fixa aqui, seja qual for o
+// statusPermitidos do config.json. "e" = a espécie do fato.
+export const podeSair = (lib, freio, f, e) => freio?.ligado === false && f.verificacao?.status === 'humano' && fichaConferida(e) && semTrava(lib, f.id);
 
 // Freio geral, lido do painel. Devolve { ligado, em, falha }. Sem uma resposta clara, conta como ligado (nada sai).
 export async function lerFreio(url, { buscar = fetch, esperaMs = 3000 } = {}) {
@@ -82,11 +85,13 @@ async function principal() {
     avisos.forEach((a) => console.log(`⚠️  ${a}`));
     console.log('');
   }
+  const semFicha = new Set(especies.filter((e) => !fichaConferida(e)).flatMap((e) => e.fatos.map((f) => f.id)));
   const fatos = especies.flatMap((e) => e.fatos).filter((f) => conferido(f) && !publicados.has(f.id));
   const bloco = (titulo, lista) => console.log(`${titulo}: ${lista.length}${lista.map((f) => `\n- ${f.id}: ${f.curto}`).join('')}\n`);
   const freio = await lerFreio(config.freioUrl);
   console.log(freio.falha ? `⛔ Não consegui ler o freio geral no painel (${freio.falha}): nada sai.\n` : freio.ligado ? '⛔ Freio geral LIGADO: nada sai até desligar no painel de revisão.\n' : 'Freio geral: desligado.\n');
-  bloco('🟢 Conferidos, esperando o horário', fatos.filter((f) => semTrava(lib, f.id)));
+  bloco('🟢 Conferidos, esperando o horário', fatos.filter((f) => semTrava(lib, f.id) && !semFicha.has(f.id)));
+  bloco('🐾 Conferidos, esperando o ✅ nos dados da espécie', fatos.filter((f) => semTrava(lib, f.id) && semFicha.has(f.id)));
   bloco('🔒 Conferidos e travados', fatos.filter((f) => !semTrava(lib, f.id)));
   console.log(`📤 Já publicados: ${publicados.size}`);
 }

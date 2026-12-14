@@ -157,6 +157,7 @@ export function validarEspecie(e) {
   for (const b of e.biomas) if (!BIOMAS.includes(b)) erros.push(`bioma inválido: ${b}`);
   if (!STATUS[e.status_brasil.sigla]) erros.push(`status_brasil.sigla inválida: ${e.status_brasil.sigla}`);
   if (e.status_brasil.sigla !== 'NE' && !e.status_brasil.fonte?.url) erros.push('status_brasil sem fonte');
+  if (e.verificacao_dados !== undefined && !VERIFICACAO.includes(e.verificacao_dados?.status)) erros.push('verificacao_dados.status inválido');
   if (!e.inaturalist_taxon_id) avisos.push('sem inaturalist_taxon_id');
   if (!EMOJIS.has(e.emoji)) avisos.push(`emoji fora da lista do guia: ${e.emoji}`);
   if (e.ids !== undefined) {

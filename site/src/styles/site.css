@@ -23,6 +23,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:4px solid var
 
 /* Faixa de demonstração e de tradução */
 .faixa{background:var(--tinta);color:#fff;text-align:center;font:800 14px/1.4 var(--texto);padding:8px 12px}
+.faixa a{color:inherit;text-decoration:underline}
 .faixa.demo{background:var(--boto);color:var(--tinta);border-bottom:var(--borda)}
 
 /* Topo */

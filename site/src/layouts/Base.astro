@@ -50,7 +50,7 @@ const atual = (chave) => caminho.startsWith(rota(lang, chave)) && rota(lang, cha
 <body class={sobria ? 'sobria' : ''}>
 <a class="pular" href="#conteudo">{t.pular}</a>
 {DEMO && <div class="faixa demo" role="note">{t.demo}</div>}
-{lang !== 'pt' && !traducaoRevisada && <div class="faixa" role="note">{t.traducaoAuto}</div>}
+{lang !== 'pt' && !traducaoRevisada && <div class="faixa" role="note">{t.traducaoAuto} <a href={`${rota(lang, 'sobre')}#voluntarios`}>{t.ajudeTraduzir}</a></div>}
 <header class="topo">
   <div class="envolve">
     <a class="marca" href={rota(lang, 'inicio')}>

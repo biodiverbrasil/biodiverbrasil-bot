@@ -29,7 +29,7 @@ import { acrescentar, lerTudo, linhasPublicacao } from './historico.mjs';
 import { pendentes, recuperaveis } from './pendencias.mjs';
 import { local } from './tempo.mjs';
 import { carregarRitmo, faseAtual, podePublicar, postsEmDias, postsPorDia, proximosHorarios } from './ritmo.mjs';
-import { carregarLiberacao, lerFreio, podeSair } from './liberacao.mjs';
+import { carregarLiberacao, fichaConferida, lerFreio, podeSair } from './liberacao.mjs';
 
 const args = process.argv.slice(2);
 const opcao = (nome) => args.find((a) => a.startsWith(`--${nome}=`))?.split('=').slice(1).join('=');
@@ -61,8 +61,10 @@ const RITMO = await carregarRitmo();
 const LIBERACAO = await carregarLiberacao();
 const FREIO = args.includes('--testar-login') || args.includes('--renovar-tokens') || args.includes('--cotas') ? { ligado: true } : await lerFreio(config.freioUrl); // botão no painel de revisão
 if (FREIO.falha && !args.includes('--atraso')) aviso(`não consegui ler o freio geral no painel (${FREIO.falha}): nada será publicado`);
-const conferido = (f) => config.statusPermitidos.includes(f.verificacao?.status);
-const permitido = (f) => conferido(f) && podeSair(LIBERACAO, FREIO, f);
+// Conferido = o fato e os dados da espécie dele (biomas, status, nomes) têm validação humana.
+const DONO = new Map((await carregarEspecies()).flatMap((e) => e.fatos.map((f) => [f.id, e])));
+const conferido = (f) => config.statusPermitidos.includes(f.verificacao?.status) && fichaConferida(DONO.get(f.id));
+const permitido = (f) => conferido(f) && podeSair(LIBERACAO, FREIO, f, DONO.get(f.id));
 
 // Embaralha de forma estável (mesma entrada, mesma ordem), para variar o desempate entre espécies.
 function hash(s) {
@@ -378,6 +380,7 @@ ${novo}`);
   if (!DRY && !permitido(fato)) {
     console.log(conferido(fato)
       ? `O fato ${fato.id} não pode sair agora. ${FREIO.ligado ? 'O freio geral está ligado (painel de revisão).' : `Está travado. Libere com: node src/liberacao.mjs liberar ${fato.id}.`} Nada foi publicado.`
+      : fato.verificacao?.status === 'humano' ? `O fato ${fato.id} está conferido, mas os dados da espécie (${e.id}) ainda não. Nada foi publicado.`
       : `O fato ${fato.id} está com verificação "${fato.verificacao?.status}", fora de ${config.statusPermitidos.join('/')}. Nada foi publicado.`);
     return 1;
   }
