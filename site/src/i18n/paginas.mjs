@@ -72,7 +72,7 @@ export const SOBRE = {
 };
 
 export const PRIVACIDADE = {
-  pt: { titulo: 'Política de privacidade', desc: 'Política de privacidade da Biodiversidade do Brasil.', data: 'Biodiversidade do Brasil (@biodiverbrasil) · atualizada em 09/12/2026', secoes: [
+  pt: { titulo: 'Política de privacidade', desc: 'Política de privacidade da Biodiversidade do Brasil.', data: 'Biodiversidade do Brasil (@biodiverbrasil) · atualizada em 15/12/2026', secoes: [
     { p: ['A Biodiversidade do Brasil (biodiverbrasil.com.br) é um projeto pessoal e sem fins comerciais de divulgação científica sobre espécies brasileiras. Uma ferramenta editorial de código aberto prepara os rascunhos dos posts, e o responsável pelo projeto revisa e aprova cada publicação, uma por uma, antes que ela saia.'] },
     { h: 'Este site', li: [
       'Não usa cookies, não tem login, formulário nem publicidade.',
@@ -85,12 +85,12 @@ export const PRIVACIDADE = {
     { h: 'Pinterest', id: 'pinterest', li: [
       'A ferramenta publica apenas Pins originais do projeto na conta comercial do próprio projeto (pinterest.com/biodiverbrasil). Cada Pin é revisado e aprovado manualmente pelo responsável antes de ser criado; nada é publicado sem essa aprovação.',
       'Permissões usadas: user_accounts:read (confirmar a conta conectada), boards:read e boards:write (ver e usar as pastas do projeto), pins:read e pins:write (criar os Pins aprovados e confirmar que foram criados).',
-      'Dos dados devolvidos pela API do Pinterest, guardamos só os identificadores dos Pins que nós mesmos criamos, para não publicar repetido. Não lemos, não guardamos e não compartilhamos dados de outros usuários do Pinterest, e a ferramenta não segue, comenta nem salva Pins de outras pessoas.',
-      'O responsável pode revogar o acesso a qualquer momento no Pinterest, em Configurações → Segurança e login → Apps conectados; o token salvo é então apagado.'] },
+      'Não guardamos dados devolvidos pela API do Pinterest: para não publicar repetido, a ferramenta consulta a API na hora. Não lemos, não guardamos e não compartilhamos dados de outros usuários do Pinterest, e a ferramenta não segue, comenta nem salva Pins de outras pessoas.',
+      'O responsável pode revogar o acesso a qualquer momento no Pinterest, em Configurações → Segurança e login → Apps conectados; o token deixa de funcionar e é apagado por nós.'] },
     { h: 'Onde ficam as credenciais', p: ['Os tokens de acesso ficam guardados como segredos cifrados no GitHub Actions e no computador do responsável. Nunca são publicados. A autorização pode ser revogada a qualquer momento nas configurações de cada rede.'] },
     { h: 'Imagens e créditos', p: ['As fotos vêm de bancos com licença livre (como iNaturalist e Wikimedia Commons), sempre com o crédito e a licença. Se você é autor de uma imagem e quer correção ou remoção, escreva para o contato abaixo.'] },
     { h: 'Contato', email: true } ] },
-  en: { titulo: 'Privacy policy', desc: 'Privacy policy of Biodiversidade do Brasil.', data: 'Biodiversidade do Brasil (@biodiverbrasil) · updated December 9, 2026', secoes: [
+  en: { titulo: 'Privacy policy', desc: 'Privacy policy of Biodiversidade do Brasil.', data: 'Biodiversidade do Brasil (@biodiverbrasil) · updated December 15, 2026', secoes: [
     { p: ['Biodiversidade do Brasil (biodiverbrasil.com.br) is a personal, non-commercial science-communication project about Brazilian species. An open-source editorial tool prepares draft posts, and the project owner reviews and approves each one individually before it is published.'] },
     { h: 'This website', li: [
       'Uses no cookies, and has no login, forms or ads.',
@@ -103,12 +103,12 @@ export const PRIVACIDADE = {
     { h: 'Pinterest', id: 'pinterest', li: [
       "The tool publishes only the project's own original Pins to the project's own business account (pinterest.com/biodiverbrasil). Every Pin is manually reviewed and approved by the owner before it is created; nothing is published without that approval.",
       'Scopes used: user_accounts:read (confirm the connected account), boards:read and boards:write (view and use the project boards), pins:read and pins:write (create the approved Pins and confirm they were created).',
-      'Of the data returned by the Pinterest API, we keep only the IDs of the Pins we created ourselves, to avoid duplicates. We do not read, store or share data about other Pinterest users, and the tool does not follow, comment on or save other people\'s Pins.',
-      'The owner can revoke access at any time on Pinterest under Settings → Security and logins → Connected apps; the stored token is then deleted.'] },
+      'We do not store data returned by the Pinterest API: to avoid duplicates, the tool checks the API each time. We do not read, store or share data about other Pinterest users, and the tool does not follow, comment on or save other people\'s Pins.',
+      'The owner can revoke access at any time on Pinterest under Settings → Security and logins → Connected apps; the token then stops working and we delete it.'] },
     { h: 'Credentials', p: ["Access tokens are kept as encrypted secrets in GitHub Actions and on the owner's computer, never published, and can be revoked at any time in each network's settings."] },
     { h: 'Images and credits', p: ['Photos come from freely licensed sources (such as iNaturalist and Wikimedia Commons), always with credit and license. Authors may request correction or removal.'] },
     { h: 'Contact', email: true } ] },
-  es: { titulo: 'Política de privacidad', desc: 'Política de privacidad de Biodiversidade do Brasil.', data: 'Biodiversidade do Brasil (@biodiverbrasil) · actualizada el 09/12/2026', secoes: [
+  es: { titulo: 'Política de privacidad', desc: 'Política de privacidad de Biodiversidade do Brasil.', data: 'Biodiversidade do Brasil (@biodiverbrasil) · actualizada el 15/12/2026', secoes: [
     { p: ['Biodiversidade do Brasil es un proyecto personal y sin fines comerciales que divulga especies brasileñas. Una herramienta editorial de código abierto prepara los borradores, y el responsable del proyecto revisa y aprueba cada publicación, una por una, antes de que salga.'] },
     { h: 'Este sitio', li: [
       'No usa cookies y no tiene inicio de sesión, formularios ni publicidad.',
@@ -120,10 +120,10 @@ export const PRIVACIDADE = {
       'Los tokens de acceso se guardan como secretos cifrados en GitHub Actions y en el computador del responsable, nunca se publican y pueden revocarse en cualquier momento en la configuración de cada red.'] },
     { h: 'Pinterest', id: 'pinterest', li: [
       'La herramienta publica solo Pines originales del proyecto en la cuenta comercial del propio proyecto (pinterest.com/biodiverbrasil). El responsable revisa y aprueba manualmente cada Pin antes de crearlo; nada se publica sin esa aprobación.',
-      'De los datos que devuelve la API de Pinterest, guardamos solo los identificadores de los Pines que creamos nosotros, para no repetir. No leemos, guardamos ni compartimos datos de otros usuarios de Pinterest.'] },
+      'No guardamos datos devueltos por la API de Pinterest: para no repetir, la herramienta consulta la API en el momento. No leemos, guardamos ni compartimos datos de otros usuarios de Pinterest.'] },
     { h: 'Imágenes y créditos', p: ['Las fotos vienen de bancos con licencia libre (como iNaturalist y Wikimedia Commons), siempre con el crédito y la licencia. Los autores pueden pedir corrección o retiro.'] },
     { h: 'Contacto', email: true } ] },
-  zh: { titulo: '隐私政策', desc: 'Biodiversidade do Brasil 的隐私政策。', data: 'Biodiversidade do Brasil（@biodiverbrasil）· 更新于 2026 年 12 月 9 日', secoes: [
+  zh: { titulo: '隐私政策', desc: 'Biodiversidade do Brasil 的隐私政策。', data: 'Biodiversidade do Brasil（@biodiverbrasil）· 更新于 2026 年 12 月 15 日', secoes: [
     { p: ['Biodiversidade do Brasil 是一个非商业性的个人项目，介绍巴西的物种。一个开源的编辑工具负责准备帖子草稿，项目负责人在发布前逐条审核并批准。'] },
     { h: '本网站', li: [
       '不使用 cookie，没有登录、表单或广告。',
@@ -135,7 +135,7 @@ export const PRIVACIDADE = {
       '访问令牌作为加密机密保存在 GitHub Actions 和负责人的电脑中，从不公开，并可随时在各平台的设置中撤销。'] },
     { h: 'Pinterest', id: 'pinterest', li: [
       '该工具只在项目自己的商业账号（pinterest.com/biodiverbrasil）上发布项目的原创 Pin。每个 Pin 在创建前都由负责人人工审核并批准，未经批准不会发布任何内容。',
-      '在 Pinterest API 返回的数据中，我们只保存自己创建的 Pin 的编号，以避免重复发布。我们不读取、不保存、也不分享其他 Pinterest 用户的数据。'] },
+      '我们不保存 Pinterest API 返回的数据：为避免重复发布，工具每次都会实时查询 API。我们不读取、不保存、也不分享其他 Pinterest 用户的数据。'] },
     { h: '图片与署名', p: ['照片来自采用自由许可的图库（如 iNaturalist 和 Wikimedia Commons），并始终注明作者和许可。作者可要求更正或删除。'] },
     { h: '联系方式', email: true } ] },
 };
