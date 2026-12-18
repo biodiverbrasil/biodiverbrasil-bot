@@ -25,9 +25,9 @@ Marca: **Biodiversidade do Brasil**, `@biodiverbrasil`. Promessa da bio: "o lado
 | `emoji` | 1 emoji que represente a espécie ou o grupo. Lista aceita (ampliada em 10/12/2026; fora dela o `montar.mjs` avisa): 🐆 🐺 🐒 🦜 🐦 🦅 🐊 🐢 🐍 🐸 🐟 🐋 🦋 🐝 🐜 🦀 🍄 🌳 🌲 🌸 🌵 🌴 🍇 🦎 🦈 🦉 🦐 🦌 🦝 🦦 🦫 🦔 🦥 🦨 🦇 🐀 🐁 🐿️ 🐬 🦭 🐙 🦑 🐌 🐞 🦗 🦟 🕷️ 🪸 🪼 🐠 🐡 🦆 🦢 🦩 🐓 🦚 🕊️ 🐾 🌿 🌱 🌾 🌺 🌼 🌻 🪷 🌹 🍃 🍂 🌰 🥥 🍍 🥭 🍌 🫐 🍒 🎋 🪴. Prefira o mais específico (🦎 para lagarto, 🦉 para coruja); 🐾 e 🌿 só quando nenhum outro servir |
 | `tipo` | `conhecida` (o público reconhece) ou `surpresa` (pouco conhecida e extraordinária). Vem da lista da seção 6 |
 | `outros_nomes` | outros nomes populares, inclusive os de origem indígena, se houver fonte |
-| `biomas` | só desta lista: `Amazônia`, `Caatinga`, `Cerrado`, `Mata Atlântica`, `Pampa`, `Pantanal`, `Marinho-costeiro`. Só onde ela ocorre naturalmente **hoje** |
-| `endemica_brasil` | `true` se só existe no Brasil |
-| `status_brasil` | `{ "sigla": "VU", "fonte": { "titulo", "url" } }`. Sigla da **lista nacional oficial** (Portaria MMA 148/2022; consulta no ICMBio/SALVE para fauna e no CNCFlora para flora): `EX`, `EW`, `CR`, `EN`, `VU`, `NT`, `LC`, `DD` ou `NE` (não avaliada). Na dúvida, `NE`, e explique no campo `nota` |
+| `biomas` | só desta lista: `Amazônia`, `Caatinga`, `Cerrado`, `Mata Atlântica`, `Pampa`, `Pantanal`, `Marinho-costeiro`. Só onde ela ocorre naturalmente **hoje**. Fonte primeira: "Domínios Fitogeográficos" da ficha da Flora e Funga (plantas e fungos) ou do Catálogo Taxonômico da Fauna (animais, parte "Terrestre"); a SALVE confirma |
+| `endemica_brasil` | `true` se só existe no Brasil (campo "Endemismo" das mesmas fichas; "Desconhecido" na Fauna não é "não endêmica") |
+| `status_brasil` | `{ "sigla": "VU", "fonte": { "titulo", "url" } }`. Sigla da **lista nacional oficial** de 2026: Portaria MMA nº 1.704/2026 (fauna terrestre), nº 1.667/2026 (fauna aquática: peixes e invertebrados aquáticos) e nº 1.783/2026 (flora); a 148/2022 e a 443/2014 foram substituídas, não cite mais. Consulta no ICMBio/SALVE para fauna e no CNCFlora para flora: `EX`, `EW`, `CR`, `EN`, `VU`, `NT`, `LC`, `DD` ou `NE` (não avaliada). Na dúvida, `NE`, e explique no campo `nota` |
 | `inaturalist_taxon_id` | id do táxon no iNaturalist (o script de fotos preenche) |
 | `fotos` | 2 a 4 fotos (ver seção 4) |
 | `fatos` | 15 a 30 fatos, com meta de **20** (ver seção 3) |
@@ -89,6 +89,7 @@ Exemplo:
    3. ONGs de conservação reconhecidas (WWF-Brasil, Instituto Onça-Pintada, Associação Mico-Leão-Dourado, Projeto TAMAR, Instituto Baleia Jubarte etc.);
    4. imprensa de ciência (Revista Pesquisa FAPESP, Ciência Hoje, ((o))eco, National Geographic Brasil);
    5. a Wikipédia **só como ponto de partida**: confirme em outra fonte e cite a outra.
+2a. **Catálogos do JBRJ (18/12/2026).** Ao citar uma ficha da Flora e Funga, do Catálogo da Fauna, dos Fungos ou dos Fósseis, use o link direto da ficha da espécie (não a página de busca) e ponha no `titulo` os autores da ficha, como o próprio catálogo pede (formato: "Catálogo da Fauna do Brasil – <sobrenomes dos autores da ficha>"). Não acesse esses sites em massa: a coleta é uma etapa separada e lenta, com cache (`fontes/base/`); confira no cache antes.
 3. **Números com cuidado.** Use o que a fonte diz, com "cerca de", "até", "pode chegar a". Não arredonde para impressionar. Se as fontes divergem, use o valor mais conservador ou não use.
 3a. **Nada além do que a fonte diz (10/12/2026).** Cada afirmação do `curto` **e do `longo`** precisa estar na fonte: nada de adjetivo ("maiores e mais coloridos", "raros", "brilhante"), causa, lugar, parte do corpo ("sem contar a cauda"), duração ou generalização ("passa de geração em geração", "quase só") acrescentados por conta própria, nem troca de palavra que muda o sentido ("saguis do tráfico" quando a fonte diz "confiscados"). Se o `longo` ficar curto sem enfeite, deixe curto. Se o estudo é de outro país ou de outra espécie do gênero, diga isso no texto. Motivo: no estudo de 10/12/2026 (`../../lotes/ESTUDO-METODOLOGIA.md`, seção 8), 27% dos fatos tinham um detalhe assim.
 4. **Nada de mito como fato.** Lendas e crenças (boto que vira homem, coruja que dá azar) só entram na categoria `cultura`, ditas como lenda ("Segundo uma lenda amazônica…").
@@ -103,7 +104,7 @@ Exemplo:
 
 ## 3. Como pesquisar uma espécie (passo a passo)
 
-1. Confirme o nome científico aceito, os biomas e o status na lista nacional (com a fonte).
+1. Confirme o nome científico aceito, os biomas e o endemismo (ficha do JBRJ: Flora e Funga ou Catálogo da Fauna) e o status na lista nacional de 2026 (com a fonte).
 2. Abra de 3 a 6 fontes boas e anote os fatos com a URL de cada um.
 3. Escreva os fatos (`curto` + `longo` + `fontes` + `verificacao`), seguindo as regras da seção 2.
 4. Busque e descreva as fotos (seção 4).
