@@ -259,6 +259,8 @@ export const REDES = {
 // Redes do link da bio (mesma ordem da v0). Fora: Meta travada, TikTok sem segurança, Kwai/X/LinkedIn sem conteúdo.
 export const REDES_BIO = ['bluesky', 'telegram', 'mastodon', 'pinterest', 'youtube'];
 
+// "via iNaturalist" ou "via Wikimedia Commons", pelo link da foto (18/12/2026)
+export const viaFoto = (t, foto) => (/\/\/commons\.wikimedia\.org\//.test(foto?.link || '') ? t.via.replace('iNaturalist', 'Wikimedia Commons') : t.via);
 export const LICENCAS = { 'cc-by': 'CC BY', 'cc-by-sa': 'CC BY-SA', cc0: 'CC0', 'cc-by-nc': 'CC BY-NC' };
 
 export function dataCurta(lang, iso) {

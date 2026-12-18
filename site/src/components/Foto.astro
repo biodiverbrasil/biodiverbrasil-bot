@@ -1,7 +1,7 @@
 ---
 // D10: a foto do catálogo é baixada e otimizada no build (WebP em vários tamanhos), com crédito visível.
 import { Image } from 'astro:assets';
-import { T, LICENCAS } from '../i18n/textos.mjs';
+import { T, LICENCAS, viaFoto } from '../i18n/textos.mjs';
 const { foto, lang = 'pt', larguras = [400, 800, 1200], sizes = '(min-width: 900px) 540px, 100vw', credito = true, carregar = 'lazy', classe = '' } = Astro.props;
 const t = T[lang];
 ---
@@ -9,7 +9,7 @@ const t = T[lang];
   <figure class={classe} style="margin:0">
     <Image src={foto.url} width={foto.largura} height={foto.altura} widths={larguras} sizes={sizes} format="webp" quality={78} alt={foto.descricao || ''} loading={carregar} decoding="async" />
     {credito && (
-      <figcaption class="credito">{t.fotoDe}: <a href={foto.link} target="_blank" rel="noopener">{foto.autor}</a>, {LICENCAS[foto.licenca] || foto.licenca}, {t.via}</figcaption>
+      <figcaption class="credito">{t.fotoDe}: <a href={foto.link} target="_blank" rel="noopener">{foto.autor}</a>, {LICENCAS[foto.licenca] || foto.licenca}, {viaFoto(t, foto)}</figcaption>
     )}
   </figure>
 )}

@@ -71,8 +71,11 @@ export function creditoFoto(f) {
   return `${f.autor} (${LICENCAS[f.licenca]})`;
 }
 
+// De onde veio a foto, pelo link (18/12/2026: passou a haver fotos do Wikimedia Commons).
+export const origemFoto = (f) => (/\/\/commons\.wikimedia\.org\//.test(f.link || '') ? 'Wikimedia Commons' : 'iNaturalist');
+
 export function textoAlternativo(f) {
-  return `${f.descricao}\n\nFoto: ${creditoFoto(f)}, via iNaturalist: ${f.link}`;
+  return `${f.descricao}\n\nFoto: ${creditoFoto(f)}, via ${origemFoto(f)}: ${f.link}`;
 }
 
 const linkInat = (e) => (e.inaturalist_taxon_id ? `https://www.inaturalist.org/taxa/${e.inaturalist_taxon_id}` : null);
@@ -106,7 +109,7 @@ export function montarPosts(e, fato, indice) {
     x: `${e.emoji} ${maiuscula(e.nome)} (${e.cientifico})\n\n💡 ${fato.curto}`,
     threads: `${cab}\n\n💡 ${fato.longo}`,
     mastodon: `${cab}\n\n💡 ${fato.longo}\n\n${tags}`,
-    instagram: `${cab}\n\n💡 ${fato.longo}\n\n📚 Fontes:\n${fontes}${foto ? `\n📷 ${creditoFoto(foto)}, via iNaturalist` : ''}\n\n${tags}`,
+    instagram: `${cab}\n\n💡 ${fato.longo}\n\n📚 Fontes:\n${fontes}${foto ? `\n📷 ${creditoFoto(foto)}, via ${origemFoto(foto)}` : ''}\n\n${tags}`,
   };
 }
 
