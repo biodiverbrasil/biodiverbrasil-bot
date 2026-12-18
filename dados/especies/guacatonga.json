@@ -1,0 +1,735 @@
+{
+  "id": "guacatonga",
+  "nome": "guaçatonga",
+  "artigo": "a",
+  "cientifico": "Casearia sylvestris",
+  "grupo": "planta",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "pau-de-lagarto",
+    "cafezeiro-do-mato",
+    "erva-de-lagarto",
+    "língua-de-tiú",
+    "erva-de-tiú",
+    "café-de-bugre",
+    "chá-de-bugre",
+    "guaçatunga"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada vigente (Portaria GM/MMA 1.783/2026): conferi as cópias em texto em lotes/fotos-tmp, onde as Casearia listadas são só C. catharinensis (EN) e C. murceana (VU). Não achei avaliação do CNCFlora nem registro na cópia local do Livro Vermelho (fontes/sibbr-cache/drt1572557301581.json); por isso NE. A base (visao.jsonl) indica que é ameaçada no Paraná (EN), sem fonte aberta por mim. Nome aceito Casearia sylvestris Sw. (Salicaceae), nativa, não endêmica, domínios Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal: web service v2 do JBRJ (FB14384), 18/12/2026. 'Guaçatonga' e 'pau-de-lagarto' são nomes vernáculos do próprio JBRJ (SE); os demais vêm da Circular Técnica 138 da Embrapa (Carvalho 2007). 'Guaçatunga-preta' (nome da base) não teve fonte própria; deixei de fora."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410400326/large.jpeg",
+      "autor": "Thomaz Ricardo Favreto Sinani",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/231094885",
+      "largura": 1297,
+      "altura": 1297,
+      "descricao": "Flor pequena, verde-clara e peluda, aberta ao lado de botões arredondados, alguns avermelhados, presos junto à base das folhas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300999646/large.jpeg",
+      "autor": "João Arthur Rabello",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/173331387",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Ramo com folhas alongadas e serrilhadas em fileira, com tufos de botões e flores pequenas verde-amareladas na base de cada folha."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556684313/large.jpg",
+      "autor": "Paulo C. O. Cunha",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/308556487",
+      "largura": 2048,
+      "altura": 2048,
+      "descricao": "Ramos seguros por uma mão, com folhas alongadas e fileiras de flores miúdas amareladas ao longo dos galhos. Há um mapa e dados de local sobrepostos na imagem."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740567644/large.jpg",
+      "autor": "Lorella",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/403353066",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Ramo com folhas grandes, verde-escuras e salpicadas de manchas claras, e um galho coberto de flores pequenas amarelo-esverdeadas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "guacatonga-01",
+      "categoria": "ciencia",
+      "curto": "Em testes com ratos, o extrato da casca protegeu os animais contra o veneno da jararaca.",
+      "longo": "O extrato mostrou atividade anti-inflamatória nesses estudos, e a planta é usada na medicina popular contra mordida de cobra. Em outro teste de laboratório, um extrato da guaçatonga neutralizou a paralisia muscular causada pelo veneno da jararacuçu.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "Estudos farmacológicos com ratos utilizando o extrato de sua casca, mostraram atividade anti-inflamatória, protegendo-os contra o veneno da cobra jararaca - Bothrops jararaca",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "BMC Research Notes (2015)",
+          "url": "https://doi.org/10.1186/s13104-015-1251-4",
+          "trecho": "guaçatonga extract was able to neutralize the irreversible neuromuscular blockade induced by the venom",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Carvalho 2007, Embrapa Florestas Circular Técnica 138, seção Medicinal (cita Lorenzi & Matos 2002; 'por isso ela é usada também contra mordida de cobra'), PDF lido em texto. Segundo artigo (2015): resumo lido pelo OpenAlex (extrato hidroalcoólico; veneno de Bothrops jararacussu; teste in vitro). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410400326/large.jpeg",
+          "alt": "Flor pequena, verde-clara e peluda, aberta ao lado de botões arredondados, alguns avermelhados, presos junto à base das folhas.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/231094885"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em testes com ratos, o extrato da casca protegeu os animais contra o veneno da jararaca.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Em testes com ratos, o extrato da casca protegeu os animais contra o veneno da jararaca.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O extrato mostrou atividade anti-inflamatória nesses estudos, e a planta é usada na medicina popular contra mordida de cobra. Em outro teste de laboratório, um extrato da guaçatonga neutralizou a paralisia muscular causada pelo veneno da jararacuçu.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O extrato mostrou atividade anti-inflamatória nesses estudos, e a planta é usada na medicina popular contra mordida de cobra. Em outro teste de laboratório, um extrato da guaçatonga neutralizou a paralisia muscular causada pelo veneno da jararacuçu.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O extrato mostrou atividade anti-inflamatória nesses estudos, e a planta é usada na medicina popular contra mordida de cobra. Em outro teste de laboratório, um extrato da guaçatonga neutralizou a paralisia muscular causada pelo veneno da jararacuçu.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\nBMC Research Notes (2015): https://doi.org/10.1186/s13104-015-1251-4\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-02",
+      "categoria": "papel-ecologico",
+      "curto": "Suas flores miúdas são polinizadas principalmente por abelhas sem ferrão e por moscas-das-flores.",
+      "longo": "Entre as visitantes estão dez espécies de abelhas nativas sem ferrão, de gêneros como Melipona, Trigona e Plebeia, além de moscas da família dos sirfídeos. As flores são brancas, esverdeadas ou creme, pouco vistosas e escondidas entre as folhas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "Vetor de polinização: principalmente abelhas sem ferrão (Apidae: Meliponinae – Melipona bicolor, Melipona marginata, Melipona rufiventris",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138, Biologia reprodutiva (Arruda & Sazima 1996): Melipona bicolor, M. marginata, M. rufiventris, Paratrigona subnuda, Partamona helleri, Plebeia droryana, Scaptotrigona bipunctata, Schwarziana quadripunctata, Trigona fulviventris e T. spinipes (dez espécies) e sirfídeos (Diptera: Syrphidae); flores na Descrição botânica."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300999646/large.jpeg",
+          "alt": "Ramo com folhas alongadas e serrilhadas em fileira, com tufos de botões e flores pequenas verde-amareladas na base de cada folha.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/173331387"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Suas flores miúdas são polinizadas principalmente por abelhas sem ferrão e por moscas-das-flores.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Suas flores miúdas são polinizadas principalmente por abelhas sem ferrão e por moscas-das-flores.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Entre as visitantes estão dez espécies de abelhas nativas sem ferrão, de gêneros como Melipona, Trigona e Plebeia, além de moscas da família dos sirfídeos. As flores são brancas, esverdeadas ou creme, pouco vistosas e escondidas entre as folhas.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Entre as visitantes estão dez espécies de abelhas nativas sem ferrão, de gêneros como Melipona, Trigona e Plebeia, além de moscas da família dos sirfídeos. As flores são brancas, esverdeadas ou creme, pouco vistosas e escondidas entre as folhas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Entre as visitantes estão dez espécies de abelhas nativas sem ferrão, de gêneros como Melipona, Trigona e Plebeia, além de moscas da família dos sirfídeos. As flores são brancas, esverdeadas ou creme, pouco vistosas e escondidas entre as folhas.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-03",
+      "categoria": "aparencia",
+      "curto": "Contra a luz, as folhas mostram muitos pontinhos translúcidos espalhados por toda a lâmina.",
+      "longo": "As folhas são simples, de 4 a 14 cm, dispostas em duas fileiras no ramo. Por lembrarem folhas compostas, fazem a planta ser confundida com cedro, canjarana ou cuvatã por quem tem pouca experiência.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "quando observada contra a luz, notam-se pontuações translúcidas pequenas, numerosas e distribuídas por toda a lâmina",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138, Descrição botânica (folhas 4–14 cm × 1–4 cm; folhas dísticas que lembram folhas compostas, confundida com cedro, canjarana e cuvatã 'pelos inexperientes', Reitz et al. 1983). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556684313/large.jpg",
+          "alt": "Ramos seguros por uma mão, com folhas alongadas e fileiras de flores miúdas amareladas ao longo dos galhos. Há um mapa e dados de local sobrepostos na imagem.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/308556487"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Contra a luz, as folhas mostram muitos pontinhos translúcidos espalhados por toda a lâmina.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Contra a luz, as folhas mostram muitos pontinhos translúcidos espalhados por toda a lâmina.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As folhas são simples, de 4 a 14 cm, dispostas em duas fileiras no ramo. Por lembrarem folhas compostas, fazem a planta ser confundida com cedro, canjarana ou cuvatã por quem tem pouca experiência.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As folhas são simples, de 4 a 14 cm, dispostas em duas fileiras no ramo. Por lembrarem folhas compostas, fazem a planta ser confundida com cedro, canjarana ou cuvatã por quem tem pouca experiência.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As folhas são simples, de 4 a 14 cm, dispostas em duas fileiras no ramo. Por lembrarem folhas compostas, fazem a planta ser confundida com cedro, canjarana ou cuvatã por quem tem pouca experiência.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-04",
+      "categoria": "cultura",
+      "curto": "Segundo uma crença popular, o lagarto teiú só enfrenta uma cobra se houver um pé de guaçatonga por perto.",
+      "longo": "A crença se refere ao poder cicatrizante atribuído à planta. Entre os nomes populares registrados pela Embrapa estão pau-de-lagarto, erva-de-lagarto, erva-de-tiú e língua-de-tiú.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "Segundo a crença popular, o lagarto-tiú (Tupinamba sp.) só enfrenta uma cobra se houver um pé de cafezeiro-do-mato por perto, tamanho é o poder cicatrizante da planta.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138, seção Medicinal (crença) e Nomes vulgares por UF. A fonte não liga os nomes à lenda; o texto só lista os dois lado a lado."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740567644/large.jpg",
+          "alt": "Ramo com folhas grandes, verde-escuras e salpicadas de manchas claras, e um galho coberto de flores pequenas amarelo-esverdeadas.\n\nFoto: Lorella (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/403353066"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Segundo uma crença popular, o lagarto teiú só enfrenta uma cobra se houver um pé de guaçatonga por perto.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Lorella (CC BY-SA)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Segundo uma crença popular, o lagarto teiú só enfrenta uma cobra se houver um pé de guaçatonga por perto.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A crença se refere ao poder cicatrizante atribuído à planta. Entre os nomes populares registrados pela Embrapa estão pau-de-lagarto, erva-de-lagarto, erva-de-tiú e língua-de-tiú.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A crença se refere ao poder cicatrizante atribuído à planta. Entre os nomes populares registrados pela Embrapa estão pau-de-lagarto, erva-de-lagarto, erva-de-tiú e língua-de-tiú.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A crença se refere ao poder cicatrizante atribuído à planta. Entre os nomes populares registrados pela Embrapa estão pau-de-lagarto, erva-de-lagarto, erva-de-tiú e língua-de-tiú.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 Lorella (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-05",
+      "categoria": "recorde",
+      "curto": "Está presente em todos os seis biomas terrestres do Brasil, da Amazônia ao Pampa.",
+      "longo": "A Flora e Funga do Brasil registra a espécie como nativa na Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal, e não endêmica: ela ocorre também em outros países.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Marquete, Torres & Medeiros",
+          "url": "https://floradobrasil.jbrj.gov.br/FB14384",
+          "trecho": "\"establishmentmeans\":\"Nativa\",\"occurrenceremarks\":{\"endemism\":\"Não endemica\",\"phytogeographicDomain\":[\"Amazônia\",\"Caatinga\",\"Cerrado\",\"Mata Atlântica\",\"Pampa\",\"Pantanal\"]}",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Web service v2 do JBRJ (taxonid 14384, NOME_ACEITO, Salicaceae), consultado em 18/12/2026; autores da ficha conforme o campo 'source' (Marquete, Torres & Medeiros 2015)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410400326/large.jpeg",
+          "alt": "Flor pequena, verde-clara e peluda, aberta ao lado de botões arredondados, alguns avermelhados, presos junto à base das folhas.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/231094885"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Está presente em todos os seis biomas terrestres do Brasil, da Amazônia ao Pampa.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Marquete, Torres & Medeiros\nhttps://floradobrasil.jbrj.gov.br/FB14384\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Está presente em todos os seis biomas terrestres do Brasil, da Amazônia ao Pampa.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil registra a espécie como nativa na Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal, e não endêmica: ela ocorre também em outros países.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil registra a espécie como nativa na Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal, e não endêmica: ela ocorre também em outros países.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil registra a espécie como nativa na Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal, e não endêmica: ela ocorre também em outros países.\n\n📚 Fontes:\nFlora e Funga do Brasil – Marquete, Torres & Medeiros: https://floradobrasil.jbrj.gov.br/FB14384\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-06",
+      "categoria": "curiosidade",
+      "curto": "As flores têm perfume de mel, e ela é uma das poucas árvores melíferas que florescem no inverno.",
+      "longo": "A Embrapa a descreve como importante fonte melífera, com produção de pólen. Em São Paulo ela floresce de maio a dezembro; no Paraná, de junho a novembro.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "as flores dessa espécie têm perfume de mel, sendo importante fonte melífera, com produção de pólen [...] é uma das poucas espécies arbóreas melíferas de inverno",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138, Produtos e utilizações – Apícola (Backes & Irgang 2004) e Floração (SP: Engel & Poggiani 1985 e outros; PR: Wasjutin 1958 e outros)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300999646/large.jpeg",
+          "alt": "Ramo com folhas alongadas e serrilhadas em fileira, com tufos de botões e flores pequenas verde-amareladas na base de cada folha.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/173331387"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As flores têm perfume de mel, e ela é uma das poucas árvores melíferas que florescem no inverno.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 As flores têm perfume de mel, e ela é uma das poucas árvores melíferas que florescem no inverno.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa a descreve como importante fonte melífera, com produção de pólen. Em São Paulo ela floresce de maio a dezembro; no Paraná, de junho a novembro.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa a descreve como importante fonte melífera, com produção de pólen. Em São Paulo ela floresce de maio a dezembro; no Paraná, de junho a novembro.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa a descreve como importante fonte melífera, com produção de pólen. Em São Paulo ela floresce de maio a dezembro; no Paraná, de junho a novembro.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-07",
+      "categoria": "papel-ecologico",
+      "curto": "Suas sementes são espalhadas sobretudo pelo sabiá-laranjeira e pelo muriqui, também chamado mono-carvoeiro.",
+      "longo": "Os frutos são cápsulas vermelhas de cerca de 5 mm, com uma a sete sementes envoltas num arilo amarelo e pegajoso.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "Dispersão de frutos e sementes: zoocórica, principalmente pelo sabiá (Turdus rufiventris) e o mono-carvoeiro (Brachyteles arachnoides)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138, Dispersão (Pott & Pott 1994; Moraes 1992) e Descrição do fruto (cápsula ovoide ~5 mm, vermelha, 1 a 7 sementes; arilo amarelo e pegajoso). Turdus rufiventris = sabiá-laranjeira; Brachyteles arachnoides = muriqui-do-sul, chamado na fonte de mono-carvoeiro."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556684313/large.jpg",
+          "alt": "Ramos seguros por uma mão, com folhas alongadas e fileiras de flores miúdas amareladas ao longo dos galhos. Há um mapa e dados de local sobrepostos na imagem.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/308556487"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Suas sementes são espalhadas sobretudo pelo sabiá-laranjeira e pelo muriqui, também chamado mono-carvoeiro.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Suas sementes são espalhadas sobretudo pelo sabiá-laranjeira e pelo muriqui, também chamado mono-carvoeiro.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os frutos são cápsulas vermelhas de cerca de 5 mm, com uma a sete sementes envoltas num arilo amarelo e pegajoso.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os frutos são cápsulas vermelhas de cerca de 5 mm, com uma a sete sementes envoltas num arilo amarelo e pegajoso.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os frutos são cápsulas vermelhas de cerca de 5 mm, com uma a sete sementes envoltas num arilo amarelo e pegajoso.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-08",
+      "categoria": "ciencia",
+      "curto": "Da guaçatonga saem as casearinas, substâncias estudadas por sua forte ação contra células de tumor.",
+      "longo": "Uma revisão de 2011 reuniu estudos sobre a planta. Extratos e óleo essencial das folhas mostraram ação antiúlcera em testes, e o fracionamento guiado por bioensaios levou às casearinas (A a X), com ação citotóxica e antitumoral marcante.",
+      "fontes": [
+        {
+          "titulo": "Anais da Academia Brasileira de Ciências (2011)",
+          "url": "https://doi.org/10.1590/s0001-37652011005000040",
+          "trecho": "the clerodane diterpenes casearins (A-X) and casearvestrins (A-C), compounds with a remarkable cytotoxic and antitumor action",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ferreira et al. 2011 (revisão, An. Acad. Bras. Ciênc.), resumo lido pelo OpenAlex: ação antiúlcera de extratos etanólicos e óleo essencial das folhas; diterpenos clerodânicos casearinas (A–X) e casearvestrinas (A–C) com ação citotóxica e antitumoral."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740567644/large.jpg",
+          "alt": "Ramo com folhas grandes, verde-escuras e salpicadas de manchas claras, e um galho coberto de flores pequenas amarelo-esverdeadas.\n\nFoto: Lorella (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/403353066"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Da guaçatonga saem as casearinas, substâncias estudadas por sua forte ação contra células de tumor.",
+          "resposta": "📚 Fonte: Anais da Academia Brasileira de Ciências (2011)\nhttps://doi.org/10.1590/s0001-37652011005000040\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Lorella (CC BY-SA)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Da guaçatonga saem as casearinas, substâncias estudadas por sua forte ação contra células de tumor.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Uma revisão de 2011 reuniu estudos sobre a planta. Extratos e óleo essencial das folhas mostraram ação antiúlcera em testes, e o fracionamento guiado por bioensaios levou às casearinas (A a X), com ação citotóxica e antitumoral marcante.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Uma revisão de 2011 reuniu estudos sobre a planta. Extratos e óleo essencial das folhas mostraram ação antiúlcera em testes, e o fracionamento guiado por bioensaios levou às casearinas (A a X), com ação citotóxica e antitumoral marcante.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Uma revisão de 2011 reuniu estudos sobre a planta. Extratos e óleo essencial das folhas mostraram ação antiúlcera em testes, e o fracionamento guiado por bioensaios levou às casearinas (A a X), com ação citotóxica e antitumoral marcante.\n\n📚 Fontes:\nAnais da Academia Brasileira de Ciências (2011): https://doi.org/10.1590/s0001-37652011005000040\n📷 Lorella (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-09",
+      "categoria": "aparencia",
+      "curto": "Pode ser uma árvore de 20 metros ou uma planta de meio metro, como no Pico das Almas, na Bahia.",
+      "longo": "A forma muda muito conforme o ambiente: vai de subarbusto a árvore, e o tamanho, a forma e a textura das folhas também variam. Na Serra do Cipó (MG), os indivíduos chegam a 3 m.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "As árvores maiores atingem dimensões próximas de 20 m de altura e 40 cm de DAP [...] No Pico das Almas, na Chapada Diamantina, na Bahia, os indivíduos encontrados medem 0,50 m de altura",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138, Descrição botânica – Forma biológica (subarbusto, arbusto, arvoreta a árvore; ~20 m e 40 cm de DAP; 0,50 m no Pico das Almas, Stannard 1995; até 3 m na Serra do Cipó, Lima et al. 2004) e variação das folhas (Torres & Yamamoto 1986)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410400326/large.jpeg",
+          "alt": "Flor pequena, verde-clara e peluda, aberta ao lado de botões arredondados, alguns avermelhados, presos junto à base das folhas.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/231094885"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Pode ser uma árvore de 20 metros ou uma planta de meio metro, como no Pico das Almas, na Bahia.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Pode ser uma árvore de 20 metros ou uma planta de meio metro, como no Pico das Almas, na Bahia.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A forma muda muito conforme o ambiente: vai de subarbusto a árvore, e o tamanho, a forma e a textura das folhas também variam. Na Serra do Cipó (MG), os indivíduos chegam a 3 m.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A forma muda muito conforme o ambiente: vai de subarbusto a árvore, e o tamanho, a forma e a textura das folhas também variam. Na Serra do Cipó (MG), os indivíduos chegam a 3 m.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A forma muda muito conforme o ambiente: vai de subarbusto a árvore, e o tamanho, a forma e a textura das folhas também variam. Na Serra do Cipó (MG), os indivíduos chegam a 3 m.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-10",
+      "categoria": "cultura",
+      "curto": "É uma das 71 plantas da lista nacional de plantas medicinais de interesse do SUS, a RENISUS.",
+      "longo": "Na medicina popular, as folhas são usadas há muito tempo para queimaduras, feridas e herpes. Estudos já confirmaram parte das propriedades, mas uma revisão de 2016 diz que ainda faltam estudos clínicos que comprovem a eficácia.",
+      "fontes": [
+        {
+          "titulo": "Fiocruz – Arca (Silva, 2016)",
+          "url": "https://arca.fiocruz.br/handle/icict/18486",
+          "trecho": "C. sylvestris is quoted in the National List of Medicinal Plants of Interest to SUS” (RENISUS), which contains 71 species",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "as folhas dessa espécie são de longa data amplamente utilizadas na medicina tradicional brasileira, principalmente para o tratamento de queimaduras, ferimentos, herpes",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Silva 2016, \"Casearia sylvestris Sw: uma planta brasileira de interesse do SUS\" (repositório Arca/Fiocruz), resumo lido pelo OpenAlex (W2625083443): RENISUS com 71 espécies; \"clinical studies are required to prove its effectiveness in therapy\". Circular 138, Medicinal: uso tradicional para queimaduras, ferimentos e herpes; \"Estudos clínicos já confirmaram algumas das propriedades\" (Lorenzi & Matos 2002). Não é recomendação de uso."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300999646/large.jpeg",
+          "alt": "Ramo com folhas alongadas e serrilhadas em fileira, com tufos de botões e flores pequenas verde-amareladas na base de cada folha.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/173331387"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É uma das 71 plantas da lista nacional de plantas medicinais de interesse do SUS, a RENISUS.",
+          "resposta": "📚 Fonte: Fiocruz – Arca (Silva, 2016)\nhttps://arca.fiocruz.br/handle/icict/18486\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 É uma das 71 plantas da lista nacional de plantas medicinais de interesse do SUS, a RENISUS.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na medicina popular, as folhas são usadas há muito tempo para queimaduras, feridas e herpes. Estudos já confirmaram parte das propriedades, mas uma revisão de 2016 diz que ainda faltam estudos clínicos que comprovem a eficácia.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na medicina popular, as folhas são usadas há muito tempo para queimaduras, feridas e herpes. Estudos já confirmaram parte das propriedades, mas uma revisão de 2016 diz que ainda faltam estudos clínicos que comprovem a eficácia.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na medicina popular, as folhas são usadas há muito tempo para queimaduras, feridas e herpes. Estudos já confirmaram parte das propriedades, mas uma revisão de 2016 diz que ainda faltam estudos clínicos que comprovem a eficácia.\n\n📚 Fontes:\nFiocruz – Arca (Silva, 2016): https://arca.fiocruz.br/handle/icict/18486\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-11",
+      "categoria": "habitat",
+      "curto": "Vai do Amapá ao Rio Grande do Sul e, fora do Brasil, chega até o México.",
+      "longo": "No Brasil, cresce desde 15 m de altitude, na Paraíba, até 1.500 m, na Chapada Diamantina (BA). Ocupa matas, cerrados, restingas, brejos de altitude, campos rupestres e beiras de rio.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "Latitudes: de 00º 54' N, no Amapá a 31º 50’ S, no Rio Grande do Sul. Fora do Brasil, de 17º N, no México",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138, Ocorrência natural (Sleumer 1980; altitude de 15 m na PB a 1.500 m na Chapada Diamantina, Zappi et al. 2003) e Biomas/tipos de vegetação (restinga, cerrado, brejo de altitude, campo rupestre, ambiente ripário)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556684313/large.jpg",
+          "alt": "Ramos seguros por uma mão, com folhas alongadas e fileiras de flores miúdas amareladas ao longo dos galhos. Há um mapa e dados de local sobrepostos na imagem.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/308556487"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Vai do Amapá ao Rio Grande do Sul e, fora do Brasil, chega até o México.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Vai do Amapá ao Rio Grande do Sul e, fora do Brasil, chega até o México.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 No Brasil, cresce desde 15 m de altitude, na Paraíba, até 1.500 m, na Chapada Diamantina (BA). Ocupa matas, cerrados, restingas, brejos de altitude, campos rupestres e beiras de rio.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 No Brasil, cresce desde 15 m de altitude, na Paraíba, até 1.500 m, na Chapada Diamantina (BA). Ocupa matas, cerrados, restingas, brejos de altitude, campos rupestres e beiras de rio.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 No Brasil, cresce desde 15 m de altitude, na Paraíba, até 1.500 m, na Chapada Diamantina (BA). Ocupa matas, cerrados, restingas, brejos de altitude, campos rupestres e beiras de rio.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-12",
+      "categoria": "papel-ecologico",
+      "curto": "Suas folhas fazem parte da dieta do macaco-bugio, também chamado guariba.",
+      "longo": "A Embrapa cita um estudo de 1982 sobre a alimentação do bugio (Alouatta guariba) que registrou as folhas da guaçatonga no cardápio.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "As folhas dessa espécie fazem parte da dieta alimentar do macaco-bugio ou guariba - Alouatta guariba (VASCONCELOS & AGUIAR, 1982).",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138, final da seção Produtos e utilizações (Vasconcelos & Aguiar 1982). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740567644/large.jpg",
+          "alt": "Ramo com folhas grandes, verde-escuras e salpicadas de manchas claras, e um galho coberto de flores pequenas amarelo-esverdeadas.\n\nFoto: Lorella (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/403353066"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Suas folhas fazem parte da dieta do macaco-bugio, também chamado guariba.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Lorella (CC BY-SA)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Suas folhas fazem parte da dieta do macaco-bugio, também chamado guariba.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa cita um estudo de 1982 sobre a alimentação do bugio (Alouatta guariba) que registrou as folhas da guaçatonga no cardápio.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa cita um estudo de 1982 sobre a alimentação do bugio (Alouatta guariba) que registrou as folhas da guaçatonga no cardápio.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa cita um estudo de 1982 sobre a alimentação do bugio (Alouatta guariba) que registrou as folhas da guaçatonga no cardápio.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 Lorella (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-13",
+      "categoria": "como-ajudar",
+      "curto": "Quer plantar uma nativa? A guaçatonga é indicada para recuperar matas de beira de rio e para ruas estreitas sob fios.",
+      "longo": "Ela aguenta inundação e encharcamento e também é usada para revegetar voçorocas. As sementes perdem a viabilidade cerca de 20 dias após a colheita, por isso devem ser semeadas logo; as mudas ficam prontas em cerca de quatro meses.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "essa espécie é recomendada para restauração de ambientes ripários (VILELA et al., 1993), onde suporta inundação e encharcamento",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138: Paisagístico ('recomendada para arborização de ruas estreitas sob redes elétricas', Lorenzi 1992), Plantios em recuperação (ripários; voçorocas), Tecnologia de sementes (recalcitrantes, perdem o poder germinativo após 20 dias) e Produção de mudas (porte para plantio cerca de quatro meses após a semeadura). 'Devem ser semeadas logo' é consequência direta da perda em 20 dias."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410400326/large.jpeg",
+          "alt": "Flor pequena, verde-clara e peluda, aberta ao lado de botões arredondados, alguns avermelhados, presos junto à base das folhas.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/231094885"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Quer plantar uma nativa? A guaçatonga é indicada para recuperar matas de beira de rio e para ruas estreitas sob fios.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Quer plantar uma nativa? A guaçatonga é indicada para recuperar matas de beira de rio e para ruas estreitas sob fios.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela aguenta inundação e encharcamento e também é usada para revegetar voçorocas. As sementes perdem a viabilidade cerca de 20 dias após a colheita, por isso devem ser semeadas logo; as mudas ficam prontas em cerca de quatro meses.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela aguenta inundação e encharcamento e também é usada para revegetar voçorocas. As sementes perdem a viabilidade cerca de 20 dias após a colheita, por isso devem ser semeadas logo; as mudas ficam prontas em cerca de quatro meses.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela aguenta inundação e encharcamento e também é usada para revegetar voçorocas. As sementes perdem a viabilidade cerca de 20 dias após a colheita, por isso devem ser semeadas logo; as mudas ficam prontas em cerca de quatro meses.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-14",
+      "categoria": "conservacao",
+      "curto": "Em fragmentos de Mata Atlântica em SP, populações da guaçatonga mostraram muito cruzamento entre parentes.",
+      "longo": "Um estudo genético encontrou alta variação de alelos, mas coeficientes altos de endogamia, e uma divergência considerável entre as duas populações. Os autores atribuem a divergência à redução do fluxo de genes entre fragmentos isolados pelo desmatamento.",
+      "fontes": [
+        {
+          "titulo": "Genetics and Molecular Research (2017)",
+          "url": "https://doi.org/10.4238/gmr16019105",
+          "trecho": "High allelic variation was found in both populations (NA = 101 and 117; AR = 12.5 and 14.4), although with high endogamy coefficients (f = 0.640 and 0.363).",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo lido pelo OpenAlex: duas populações em remanescentes de Mata Atlântica no Estado de São Paulo; FST = 0,103; 'Genetic divergence may have occurred due to decreased gene flow between the fragmented populations as the result of deforestation'. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300999646/large.jpeg",
+          "alt": "Ramo com folhas alongadas e serrilhadas em fileira, com tufos de botões e flores pequenas verde-amareladas na base de cada folha.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/173331387"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em fragmentos de Mata Atlântica em SP, populações da guaçatonga mostraram muito cruzamento entre parentes.",
+          "resposta": "📚 Fonte: Genetics and Molecular Research (2017)\nhttps://doi.org/10.4238/gmr16019105\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Em fragmentos de Mata Atlântica em SP, populações da guaçatonga mostraram muito cruzamento entre parentes.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Um estudo genético encontrou alta variação de alelos, mas coeficientes altos de endogamia, e uma divergência considerável entre as duas populações. Os autores atribuem a divergência à redução do fluxo de genes entre fragmentos isolados pelo desmatamento.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Um estudo genético encontrou alta variação de alelos, mas coeficientes altos de endogamia, e uma divergência considerável entre as duas populações. Os autores atribuem a divergência à redução do fluxo de genes entre fragmentos isolados pelo desmatamento.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Um estudo genético encontrou alta variação de alelos, mas coeficientes altos de endogamia, e uma divergência considerável entre as duas populações. Os autores atribuem a divergência à redução do fluxo de genes entre fragmentos isolados pelo desmatamento.\n\n📚 Fontes:\nGenetics and Molecular Research (2017): https://doi.org/10.4238/gmr16019105\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-15",
+      "categoria": "papel-ecologico",
+      "curto": "No Pantanal, é uma planta forrageira importante para o gado, tanto na cheia quanto na seca.",
+      "longo": "O teor de proteína bruta, de 13%, é considerado bom para bovinos. Mesmo assim, o gado não a come muito quando não falta pasto.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "no Pantanal Mato-Grossense, essa espécie é importante planta forrageira, tanto no período das cheia como na seca. Contudo, não é muito consumida quando não falta pasto",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138, Alimentação animal (Pott & Pott 1994): \"O teor de proteína bruta de 13 % é bom para bovinos\"."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556684313/large.jpg",
+          "alt": "Ramos seguros por uma mão, com folhas alongadas e fileiras de flores miúdas amareladas ao longo dos galhos. Há um mapa e dados de local sobrepostos na imagem.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/308556487"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 No Pantanal, é uma planta forrageira importante para o gado, tanto na cheia quanto na seca.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 No Pantanal, é uma planta forrageira importante para o gado, tanto na cheia quanto na seca.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O teor de proteína bruta, de 13%, é considerado bom para bovinos. Mesmo assim, o gado não a come muito quando não falta pasto.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O teor de proteína bruta, de 13%, é considerado bom para bovinos. Mesmo assim, o gado não a come muito quando não falta pasto.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O teor de proteína bruta, de 13%, é considerado bom para bovinos. Mesmo assim, o gado não a come muito quando não falta pasto.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-16",
+      "categoria": "ciencia",
+      "curto": "Em laboratório, o extrato da guaçatonga agiu contra quatro espécies do parasita da leishmaniose.",
+      "longo": "Entre 17 extratos de plantas brasileiras testados, o dela teve a ação mais expressiva contra as formas de Leishmania em cultura, superando o remédio de referência, a miltefosina. Mas também foi tóxico para as células de defesa usadas no teste, e mais estudos são necessários.",
+      "fontes": [
+        {
+          "titulo": "Anais da Academia Brasileira de Ciências (2015)",
+          "url": "https://doi.org/10.1590/0001-3765201520140288",
+          "trecho": "Casearia sylvestris showed the most expressive activity against all promastigote forms of Leishmania species [...] being more effective than the reference drug miltefosine.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo lido pelo OpenAlex: extratos metanólicos de 17 plantas; L. amazonensis, L. braziliensis, L. chagasi e L. major; efeito citotóxico em macrófagos (CC50 5,2 µg/mL); estudos futuros de fracionamento. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740567644/large.jpg",
+          "alt": "Ramo com folhas grandes, verde-escuras e salpicadas de manchas claras, e um galho coberto de flores pequenas amarelo-esverdeadas.\n\nFoto: Lorella (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/403353066"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em laboratório, o extrato da guaçatonga agiu contra quatro espécies do parasita da leishmaniose.",
+          "resposta": "📚 Fonte: Anais da Academia Brasileira de Ciências (2015)\nhttps://doi.org/10.1590/0001-3765201520140288\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Lorella (CC BY-SA)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Em laboratório, o extrato da guaçatonga agiu contra quatro espécies do parasita da leishmaniose.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Entre 17 extratos de plantas brasileiras testados, o dela teve a ação mais expressiva contra as formas de Leishmania em cultura, superando o remédio de referência, a miltefosina. Mas também foi tóxico para as células de defesa usadas no teste, e mais estudos são necessários.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Entre 17 extratos de plantas brasileiras testados, o dela teve a ação mais expressiva contra as formas de Leishmania em cultura, superando o remédio de referência, a miltefosina. Mas também foi tóxico para as células de defesa usadas no teste, e mais estudos são necessários.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Entre 17 extratos de plantas brasileiras testados, o dela teve a ação mais expressiva contra as formas de Leishmania em cultura, superando o remédio de referência, a miltefosina. Mas também foi tóxico para as células de defesa usadas no teste, e mais estudos são necessários.\n\n📚 Fontes:\nAnais da Academia Brasileira de Ciências (2015): https://doi.org/10.1590/0001-3765201520140288\n📷 Lorella (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-17",
+      "categoria": "reproducao",
+      "curto": "As sementes não aguentam ser guardadas: perdem o poder de germinar cerca de 20 dias depois da colheita.",
+      "longo": "São sementes recalcitrantes e muito pequenas: um quilo tem de 84 mil a 230 mil delas. Germinam tanto na luz quanto no escuro, e as plântulas surgem de 20 a 40 dias após a semeadura.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "as sementes dessa espécie têm comportamento recalcitrante com relação ao armazenamento. A viabilidade é curta, perdendo o poder germinativo após 20 dias da colheita",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138, Tecnologia de sementes (84 mil a 230 mil sementes por quilo; germina na luz e no escuro, Rosa & Ferreira 2001) e Produção de mudas (emergência 20–40 dias)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410400326/large.jpeg",
+          "alt": "Flor pequena, verde-clara e peluda, aberta ao lado de botões arredondados, alguns avermelhados, presos junto à base das folhas.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/231094885"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As sementes não aguentam ser guardadas: perdem o poder de germinar cerca de 20 dias depois da colheita.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 As sementes não aguentam ser guardadas: perdem o poder de germinar cerca de 20 dias depois da colheita.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 São sementes recalcitrantes e muito pequenas: um quilo tem de 84 mil a 230 mil delas. Germinam tanto na luz quanto no escuro, e as plântulas surgem de 20 a 40 dias após a semeadura.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 São sementes recalcitrantes e muito pequenas: um quilo tem de 84 mil a 230 mil delas. Germinam tanto na luz quanto no escuro, e as plântulas surgem de 20 a 40 dias após a semeadura.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 São sementes recalcitrantes e muito pequenas: um quilo tem de 84 mil a 230 mil delas. Germinam tanto na luz quanto no escuro, e as plântulas surgem de 20 a 40 dias após a semeadura.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-18",
+      "categoria": "habitat",
+      "curto": "Em Ilhéus (BA), 11 anos depois da retirada de cacaueiros, havia 32 árvores emergentes dela num só hectare.",
+      "longo": "Ela prefere florestas primárias alteradas, com menos luz. Depois de um desmatamento, porém, pode se espalhar por pastagens cultivadas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "Em Ilhéus, BA, foram encontradas 32 árvores emergentes num hectare, 11 anos após a retirada dos cacaueiros",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138, Biomas – Floresta Ombrófila Densa (Fernandes & Vinha 1984) e Importância sociológica (Sousa et al. 2000: prefere floresta primária alterada, com menor incidência de luz; Pott & Pott 1994: pode se tornar invasora de pastagem cultivada após desmatamento)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300999646/large.jpeg",
+          "alt": "Ramo com folhas alongadas e serrilhadas em fileira, com tufos de botões e flores pequenas verde-amareladas na base de cada folha.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/173331387"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em Ilhéus (BA), 11 anos depois da retirada de cacaueiros, havia 32 árvores emergentes dela num só hectare.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Em Ilhéus (BA), 11 anos depois da retirada de cacaueiros, havia 32 árvores emergentes dela num só hectare.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela prefere florestas primárias alteradas, com menos luz. Depois de um desmatamento, porém, pode se espalhar por pastagens cultivadas.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela prefere florestas primárias alteradas, com menos luz. Depois de um desmatamento, porém, pode se espalhar por pastagens cultivadas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela prefere florestas primárias alteradas, com menos luz. Depois de um desmatamento, porém, pode se espalhar por pastagens cultivadas.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-19",
+      "categoria": "curiosidade",
+      "curto": "Sua madeira é densa e resistente a cupim, e na região de Curitiba serve para cabos de ferramentas.",
+      "longo": "A madeira pardo-amarelada tem densidade de 0,84 g/cm³, mas baixo valor comercial e lenha de pouco valor.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "a madeira do cafezeiro-do-mato é densa - 0,84 g.cm-3 (BACKES & IRGANG, 2004). Cor: é pardo-amarelada. [...] Madeira resistente a cupim.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138, Características da madeira e Produtos (madeira serrada de baixo valor; na Região Metropolitana de Curitiba, cabos de ferramentas ou de utensílios domésticos, Baggio & Carpanezzi 1998; lenha de pouco valor)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556684313/large.jpg",
+          "alt": "Ramos seguros por uma mão, com folhas alongadas e fileiras de flores miúdas amareladas ao longo dos galhos. Há um mapa e dados de local sobrepostos na imagem.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/308556487"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Sua madeira é densa e resistente a cupim, e na região de Curitiba serve para cabos de ferramentas.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Sua madeira é densa e resistente a cupim, e na região de Curitiba serve para cabos de ferramentas.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A madeira pardo-amarelada tem densidade de 0,84 g/cm³, mas baixo valor comercial e lenha de pouco valor.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A madeira pardo-amarelada tem densidade de 0,84 g/cm³, mas baixo valor comercial e lenha de pouco valor.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A madeira pardo-amarelada tem densidade de 0,84 g/cm³, mas baixo valor comercial e lenha de pouco valor.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "guacatonga-20",
+      "categoria": "cultura",
+      "curto": "Tem dezenas de nomes pelo Brasil: chá-de-frade em MT e MS, café-de-bugre no Sul, língua-de-tiú em SP e MG.",
+      "longo": "A Embrapa reuniu nomes de quase todos os estados, como caferana no Acre, marinheiro na Bahia, cafezeiro-do-mato no Paraná e ramo-de-carne no Rio Grande do Norte. No Uruguai ela é chamada de guazatunga.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas (Circular Técnica 138, 2007)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf",
+          "trecho": "em Mato Grosso e Mato Grosso do Sul, chá-de-frade; em Minas Gerais, café-do-mato, cafezeiro-do-mato, erva-de-lagarto, erva-de-tiú, espeto, guaçatonga, lingua-de-tiú",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Circular 138, Nomes vulgares por UF e no exterior: café-de-bugre no PR e RS; língua-de-tiú em SP, MG e CE; caferana (AC); marinheiro (BA); cafezeiro-do-mato (PR, MG, RS); ramo-de-carne (RN); guazatunga (Uruguai)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740567644/large.jpg",
+          "alt": "Ramo com folhas grandes, verde-escuras e salpicadas de manchas claras, e um galho coberto de flores pequenas amarelo-esverdeadas.\n\nFoto: Lorella (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/403353066"
+        },
+        "bluesky": {
+          "principal": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Tem dezenas de nomes pelo Brasil: chá-de-frade em MT e MS, café-de-bugre no Sul, língua-de-tiú em SP e MG.",
+          "resposta": "📚 Fonte: Embrapa Florestas (Circular Técnica 138, 2007)\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/273870\n📷 Lorella (CC BY-SA)"
+        },
+        "x": "🌳 Guaçatonga (Casearia sylvestris)\n\n💡 Tem dezenas de nomes pelo Brasil: chá-de-frade em MT e MS, café-de-bugre no Sul, língua-de-tiú em SP e MG.",
+        "threads": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa reuniu nomes de quase todos os estados, como caferana no Acre, marinheiro na Bahia, cafezeiro-do-mato no Paraná e ramo-de-carne no Rio Grande do Norte. No Uruguai ela é chamada de guazatunga.",
+        "mastodon": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa reuniu nomes de quase todos os estados, como caferana no Acre, marinheiro na Bahia, cafezeiro-do-mato no Paraná e ramo-de-carne no Rio Grande do Norte. No Uruguai ela é chamada de guazatunga.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Guaçatonga\n🔬 Casearia sylvestris\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa reuniu nomes de quase todos os estados, como caferana no Acre, marinheiro na Bahia, cafezeiro-do-mato no Paraná e ramo-de-carne no Rio Grande do Norte. No Uruguai ela é chamada de guazatunga.\n\n📚 Fontes:\nEmbrapa Florestas (Circular Técnica 138, 2007): https://www.infoteca.cnptia.embrapa.br/bitstream/doc/313896/1/Circular138.pdf\n📷 Lorella (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 273870,
+  "ids": {
+    "jbrj": "14384",
+    "inaturalist": 273870,
+    "wikidata": "Q5558895"
+  }
+}

@@ -119,7 +119,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "Descrição original, Etymology e Holotype: holótipo coletado 'by Celio F. B. Haddad, Jose P. Pombal, Jr., and Ivan Sazima'"
+        "nota": "Descrição original, Etymology e Holotype: holótipo coletado 'by Celio F. B. Haddad, Jose P. Pombal, Jr., and Ivan Sazima' | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -151,7 +151,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "Descrição original, Natural history; introdução: 'THE rheophilic frogs of the genus Hylodes are restricted to the Atlantic Forests in Brazil, with the only known exception being H. otavioi'"
+        "nota": "Descrição original, Natural history; introdução: 'THE rheophilic frogs of the genus Hylodes are restricted to the Atlantic Forests in Brazil, with the only known exception being H. otavioi' | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -381,7 +381,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "Resumo do artigo (BV FAPESP e OpenAlex): topótipos com ~26 notas, ~2 s, 4 cantos/min e 12 notas/s; Poços de Caldas com ~33 notas, ~2 s, 5 cantos/min e 13 notas/s; random forest sem discriminação significativa; distância genética até 0,6%. A descrição de 1995 deu 28–35 notas para a localidade-tipo; as contagens variam entre estudos"
+        "nota": "Resumo do artigo (BV FAPESP e OpenAlex): topótipos com ~26 notas, ~2 s, 4 cantos/min e 12 notas/s; Poços de Caldas com ~33 notas, ~2 s, 5 cantos/min e 13 notas/s; random forest sem discriminação significativa; distância genética até 0,6%. A descrição de 1995 deu 28–35 notas para a localidade-tipo; as contagens variam entre estudos | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -413,7 +413,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "Descrição original, Holotype: ZUEC 9004, macho adulto, coletado em 24/11/1990 perto do Observatório de Capricórnio, Joaquim Egídio, Campinas, ~1.100 m; os girinos vieram de um 'rivulet' na localidade-tipo"
+        "nota": "Descrição original, Holotype: ZUEC 9004, macho adulto, coletado em 24/11/1990 perto do Observatório de Capricórnio, Joaquim Egídio, Campinas, ~1.100 m; os girinos vieram de um 'rivulet' na localidade-tipo | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -611,7 +611,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "Mesmo PDF, seções 'Tadpoles' ('Body with a ventral depression anterior to the region of the coiled intestine') e 'Remarks' (Hylodes asper, H. otavioi, H. sazimai; não vista em Crossodactylus dispar, Megaelosia goeldi, M. lutzae, M. massarti)."
+        "nota": "Mesmo PDF, seções 'Tadpoles' ('Body with a ventral depression anterior to the region of the coiled intestine') e 'Remarks' (Hylodes asper, H. otavioi, H. sazimai; não vista em Crossodactylus dispar, Megaelosia goeldi, M. lutzae, M. massarti). | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -662,5 +662,62 @@
     }
   ],
   "atualizado_em": "2026-12-10",
-  "inaturalist_taxon_id": 22995
+  "inaturalist_taxon_id": 22995,
+  "ids": {
+    "jbrj": "33664",
+    "inaturalist": 22995,
+    "wikidata": "Q2670369"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "comprimento_rostro_cloaca",
+        "valor": 3.03,
+        "unidade": "cm",
+        "nota": "tamanho adulto máximo (comprimento rostro-cloacal (CRC)); convertido de mm",
+        "fontes": [
+          {
+            "titulo": "AmphiBIO",
+            "url": "https://doi.org/10.6084/m9.figshare.4644424",
+            "licenca": "CC BY 4.0 (declarada no artigo, seção Data Records; o registro do figshare não preenche o campo de licença)",
+            "versao": "v1 (figshare, 06/07/2017)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "min": 109,
+        "max": 109,
+        "unidade": "ovos ou filhotes por desova",
+        "fontes": [
+          {
+            "titulo": "AmphiBIO",
+            "url": "https://doi.org/10.6084/m9.figshare.4644424",
+            "licenca": "CC BY 4.0 (declarada no artigo, seção Data Records; o registro do figshare não preenche o campo de licença)",
+            "versao": "v1 (figshare, 06/07/2017)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "atividade": {
+      "valor": "diurna",
+      "fontes": [
+        {
+          "titulo": "AmphiBIO",
+          "url": "https://doi.org/10.6084/m9.figshare.4644424",
+          "licenca": "CC BY 4.0 (declarada no artigo, seção Data Records; o registro do figshare não preenche o campo de licença)",
+          "versao": "v1 (figshare, 06/07/2017)"
+        }
+      ],
+      "nota": "falso = não registrado na fonte (NA), não necessariamente ausente",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
 }

@@ -1,0 +1,780 @@
+{
+  "id": "orquidea-da-praia",
+  "nome": "orquídea-da-praia",
+  "artigo": "a",
+  "cientifico": "Epidendrum fulgens",
+  "grupo": "planta",
+  "emoji": "🌸",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "orquídea-de-restinga",
+    "epidendro"
+  ],
+  "biomas": [
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da Portaria GM/MMA 1.783/2026 (lista nacional da flora ameaçada vigente): busca por 'Epidendrum' no texto extraído (lotes/fotos-tmp/_ag_onda02_erva4/p1783.txt) só acha E. addae, E. ammophilum, E. harrisoniae, E. henschenii, E. robustum e E. zappii. Também não aparece na cópia local da lista do CNCFlora no SiBBr (fontes/sibbr-cache/drt1565629935045.json). Sem avaliação nacional achada, por isso NE. Biomas e endemismo pelo web service v2 do JBRJ (FB11539): nome aceito, nativa e endêmica, domínio Mata Atlântica, em PR, RJ, RS, SC e SP."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423515139/large.jpeg",
+      "autor": "Pedro Van Kan",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/237930150",
+      "largura": 1971,
+      "altura": 1720,
+      "descricao": "Cacho arredondado de flores laranja-avermelhadas, com o centro amarelo e franjado de cada flor bem visível. Pequenas formigas escuras andam entre os botões, e o fundo é de chão arenoso acinzentado com folhas verdes desfocadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462736754/large.jpeg",
+      "autor": "Fabrício Mil Homens Riella",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/257939734",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um cacho de flores vermelho-alaranjadas, com miolo amarelo, se destaca no meio de capins e folhas compridas verdes. Abaixo dele há algumas flores mais rosadas e murchas pendendo da haste."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766466842/large.jpg",
+      "autor": "Gabriel O. Keller",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/416204079",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Vista de baixo de uma rocha coberta de liquens, com várias hastes finas e compridas terminando em cachos de flores laranja contra o céu azul com nuvens. Junto delas crescem folhas largas e grandes de outras plantas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244549618/large.jpeg",
+      "autor": "Ben Costamagna",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/142622571",
+      "largura": 1531,
+      "altura": 2048,
+      "descricao": "Close de flores amarelas com pontas alaranjadas e o centro franjado, com pequenas pintas vermelhas, entre folhas verdes arredondadas de arbustos. O fundo é de galhos e folhagem desfocados."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "orquidea-da-praia-01",
+      "categoria": "reproducao",
+      "curto": "É polinizada por borboletas por engano: as flores não oferecem néctar como recompensa aos visitantes.",
+      "longo": "Esse sistema é chamado de polinização por engano. A planta aceita o próprio pólen, mas precisa dos polinizadores para levá-lo: num experimento, nenhum fruto se formou por autopolinização espontânea.",
+      "fontes": [
+        {
+          "titulo": "Journal of Biogeography (Pinheiro et al.)",
+          "url": "https://folia.unifr.ch/documents/302022/files/lex_pgd.pdf",
+          "trecho": "Epidendrum fulgens is pollinated by butterflies, following a model of pollination by deceit, there being no reward (nectar) for the pollinators",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Revista Brasileira de Botânica (Fuhro et al., 2010)",
+          "url": "https://scielo.br/j/rbb/a/zYXJXBK3ZCbpPQjztbT8Fnc/?lang=en",
+          "trecho": "no fruits were formed by spontaneous self-pollination",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pinheiro et al. (PDF no repositório da Univ. de Fribourg), seção do organismo: polinização por borboletas por engano, autocompatível mas dependente de polinizador; Fuhro et al. 2010 (SciELO): sem frutos por autopolinização espontânea | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423515139/large.jpeg",
+          "alt": "Cacho arredondado de flores laranja-avermelhadas, com o centro amarelo e franjado de cada flor bem visível. Pequenas formigas escuras andam entre os botões, e o fundo é de chão arenoso acinzentado com folhas verdes desfocadas.\n\nFoto: Pedro Van Kan (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/237930150"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 É polinizada por borboletas por engano: as flores não oferecem néctar como recompensa aos visitantes.",
+          "resposta": "📚 Fonte: Journal of Biogeography (Pinheiro et al.)\nhttps://folia.unifr.ch/documents/302022/files/lex_pgd.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Pedro Van Kan (CC BY-SA)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 É polinizada por borboletas por engano: as flores não oferecem néctar como recompensa aos visitantes.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Esse sistema é chamado de polinização por engano. A planta aceita o próprio pólen, mas precisa dos polinizadores para levá-lo: num experimento, nenhum fruto se formou por autopolinização espontânea.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Esse sistema é chamado de polinização por engano. A planta aceita o próprio pólen, mas precisa dos polinizadores para levá-lo: num experimento, nenhum fruto se formou por autopolinização espontânea.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Esse sistema é chamado de polinização por engano. A planta aceita o próprio pólen, mas precisa dos polinizadores para levá-lo: num experimento, nenhum fruto se formou por autopolinização espontânea.\n\n📚 Fontes:\nJournal of Biogeography (Pinheiro et al.): https://folia.unifr.ch/documents/302022/files/lex_pgd.pdf\nRevista Brasileira de Botânica (Fuhro et al., 2010): https://scielo.br/j/rbb/a/zYXJXBK3ZCbpPQjztbT8Fnc/?lang=en\n📷 Pedro Van Kan (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-02",
+      "categoria": "recorde",
+      "curto": "Segundo um botânico da UFABC, foi o primeiro genoma completo sequenciado de uma planta silvestre da América do Sul.",
+      "longo": "O trabalho, de pesquisadores brasileiros e norte-americanos, saiu em 2026 na revista Genome Biology and Evolution e partiu de uma única planta da praia de Prumirim, em Ubatuba (SP). A avaliação de que é o primeiro é do biólogo Edlley Pessoa, que não participou do estudo.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/genetica-da-orquidea-da-praia-favorece-tolerancia-a-mudancas-climaticas/",
+          "trecho": "esse é o primeiro sequenciamento completo de um genoma de planta silvestre da América do Sul.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem de Gilberto Stam (edição 363, abr/2026): fala de Edlley Pessoa (UFABC); artigo Mattos et al. 2026 na Genome Biology and Evolution; planta única de Prumirim, Ubatuba | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462736754/large.jpeg",
+          "alt": "Um cacho de flores vermelho-alaranjadas, com miolo amarelo, se destaca no meio de capins e folhas compridas verdes. Abaixo dele há algumas flores mais rosadas e murchas pendendo da haste.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/257939734"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Segundo um botânico da UFABC, foi o primeiro genoma completo sequenciado de uma planta silvestre da América do Sul.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/genetica-da-orquidea-da-praia-favorece-tolerancia-a-mudancas-climaticas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Segundo um botânico da UFABC, foi o primeiro genoma completo sequenciado de uma planta silvestre da América do Sul.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 O trabalho, de pesquisadores brasileiros e norte-americanos, saiu em 2026 na revista Genome Biology and Evolution e partiu de uma única planta da praia de Prumirim, em Ubatuba (SP). A avaliação de que é o primeiro é do biólogo Edlley Pessoa, que não participou do estudo.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 O trabalho, de pesquisadores brasileiros e norte-americanos, saiu em 2026 na revista Genome Biology and Evolution e partiu de uma única planta da praia de Prumirim, em Ubatuba (SP). A avaliação de que é o primeiro é do biólogo Edlley Pessoa, que não participou do estudo.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 O trabalho, de pesquisadores brasileiros e norte-americanos, saiu em 2026 na revista Genome Biology and Evolution e partiu de uma única planta da praia de Prumirim, em Ubatuba (SP). A avaliação de que é o primeiro é do biólogo Edlley Pessoa, que não participou do estudo.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/genetica-da-orquidea-da-praia-favorece-tolerancia-a-mudancas-climaticas/\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-03",
+      "categoria": "ciencia",
+      "curto": "Na ilha de Alcatrazes (SP), as plantas perderam a capacidade de cruzar com as do continente: pode ser uma espécie em formação.",
+      "longo": "A ilha fica a 35 km do centro de São Sebastião e estava ligada ao continente há cerca de 20 mil anos. O achado, de pesquisadores da Unicamp, foi divulgado em 2021 e publicado na revista Plant Systematics and Evolution.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/nova-especie-de-planta-em-formacao-e-descoberta-no-litoral-de-sao-paulo/36245/",
+          "trecho": "as plantas da ilha perderam a capacidade de se reproduzir com as do continente",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agência FAPESP, 01/07/2021: orquídea de praia Epidendrum fulgens; isolamento reprodutivo entre ilha e continente; ilha a 35 km de São Sebastião, ligada ao continente há cerca de 20 mil anos; artigo na Plant Systematics and Evolution (ano do artigo não informado) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766466842/large.jpg",
+          "alt": "Vista de baixo de uma rocha coberta de liquens, com várias hastes finas e compridas terminando em cachos de flores laranja contra o céu azul com nuvens. Junto delas crescem folhas largas e grandes de outras plantas.\n\nFoto: Gabriel O. Keller (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416204079"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Na ilha de Alcatrazes (SP), as plantas perderam a capacidade de cruzar com as do continente: pode ser uma espécie em formação.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/nova-especie-de-planta-em-formacao-e-descoberta-no-litoral-de-sao-paulo/36245/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Gabriel O. Keller (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Na ilha de Alcatrazes (SP), as plantas perderam a capacidade de cruzar com as do continente: pode ser uma espécie em formação.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A ilha fica a 35 km do centro de São Sebastião e estava ligada ao continente há cerca de 20 mil anos. O achado, de pesquisadores da Unicamp, foi divulgado em 2021 e publicado na revista Plant Systematics and Evolution.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A ilha fica a 35 km do centro de São Sebastião e estava ligada ao continente há cerca de 20 mil anos. O achado, de pesquisadores da Unicamp, foi divulgado em 2021 e publicado na revista Plant Systematics and Evolution.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A ilha fica a 35 km do centro de São Sebastião e estava ligada ao continente há cerca de 20 mil anos. O achado, de pesquisadores da Unicamp, foi divulgado em 2021 e publicado na revista Plant Systematics and Evolution.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/nova-especie-de-planta-em-formacao-e-descoberta-no-litoral-de-sao-paulo/36245/\n📷 Gabriel O. Keller (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-04",
+      "categoria": "curiosidade",
+      "curto": "Pode ser uma imitadora: as flores lembram as de duas plantas que dão néctar, Lantana camara e Asclepias curassavica.",
+      "longo": "As três têm flores de cor parecida, com vermelho em volta do amarelo. Um estudo no Parque Estadual de Itapeva (RS) propôs a lantana como modelo e a orquídea como imitadora, mas os próprios autores dizem que os resultados não são conclusivos.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Fuhro et al., 2010)",
+          "url": "https://scielo.br/j/rbb/a/zYXJXBK3ZCbpPQjztbT8Fnc/?lang=en",
+          "trecho": "the color of the flowers of the three species is similar, with red around yellow",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Plantas para o Futuro – Região Sul (MMA)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "enquanto E. fulgens não produz néctar, A. curassavica e L. camara oferecem este recurso e assim condicionam seus polinizadores",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fuhro et al. 2010: cores semelhantes, L. camara como possível modelo, resultados 'not conclusive'; Plantas para o Futuro Sul (cap. de C. V. Müller, p. 762): provável complexo mimético (texto extraído do PDF por agente anterior, lido) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244549618/large.jpeg",
+          "alt": "Close de flores amarelas com pontas alaranjadas e o centro franjado, com pequenas pintas vermelhas, entre folhas verdes arredondadas de arbustos. O fundo é de galhos e folhagem desfocados.\n\nFoto: Ben Costamagna (CC BY), via iNaturalist: https://www.inaturalist.org/observations/142622571"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Pode ser uma imitadora: as flores lembram as de duas plantas que dão néctar, Lantana camara e Asclepias curassavica.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Fuhro et al., 2010)\nhttps://scielo.br/j/rbb/a/zYXJXBK3ZCbpPQjztbT8Fnc/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Ben Costamagna (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Pode ser uma imitadora: as flores lembram as de duas plantas que dão néctar, Lantana camara e Asclepias curassavica.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 As três têm flores de cor parecida, com vermelho em volta do amarelo. Um estudo no Parque Estadual de Itapeva (RS) propôs a lantana como modelo e a orquídea como imitadora, mas os próprios autores dizem que os resultados não são conclusivos.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 As três têm flores de cor parecida, com vermelho em volta do amarelo. Um estudo no Parque Estadual de Itapeva (RS) propôs a lantana como modelo e a orquídea como imitadora, mas os próprios autores dizem que os resultados não são conclusivos.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 As três têm flores de cor parecida, com vermelho em volta do amarelo. Um estudo no Parque Estadual de Itapeva (RS) propôs a lantana como modelo e a orquídea como imitadora, mas os próprios autores dizem que os resultados não são conclusivos.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Fuhro et al., 2010): https://scielo.br/j/rbb/a/zYXJXBK3ZCbpPQjztbT8Fnc/?lang=en\nPlantas para o Futuro – Região Sul (MMA): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n📷 Ben Costamagna (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-05",
+      "categoria": "habitat",
+      "curto": "Ao contrário da maioria das orquídeas, não vive em árvores: cresce direto na areia das restingas, em touceiras.",
+      "longo": "No litoral, ela ocorre de Paraty (RJ) até Pelotas (RS), onde é muito abundante. Também pode crescer em solos argilosos nas encostas de granito da Mata Atlântica e em afloramentos rochosos.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/nova-especie-de-planta-em-formacao-e-descoberta-no-litoral-de-sao-paulo/36245/",
+          "trecho": "crescendo diretamente na areia, de Paraty (RJ) até Pelotas (RS)",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/genetica-da-orquidea-da-praia-favorece-tolerancia-a-mudancas-climaticas/",
+          "trecho": "Epidendrum fulgens, acima em detalhe, cresce em touceiras em restingas",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Plantas para o Futuro – Região Sul (MMA)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "pode ocorrer ainda em solos argilosos nas encostas graníticas da Mata Atlântica ou em afloramentos rochosos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pesquisa FAPESP contrasta com a maioria das orquídeas, 'que vive sobre galhos e troncos de árvores em florestas úmidas'; Agência FAPESP: na areia, de Paraty a Pelotas, 'muito abundante'; Plantas para o Futuro Sul: encostas e afloramentos | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423515139/large.jpeg",
+          "alt": "Cacho arredondado de flores laranja-avermelhadas, com o centro amarelo e franjado de cada flor bem visível. Pequenas formigas escuras andam entre os botões, e o fundo é de chão arenoso acinzentado com folhas verdes desfocadas.\n\nFoto: Pedro Van Kan (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/237930150"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Ao contrário da maioria das orquídeas, não vive em árvores: cresce direto na areia das restingas, em touceiras.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/nova-especie-de-planta-em-formacao-e-descoberta-no-litoral-de-sao-paulo/36245/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Pedro Van Kan (CC BY-SA)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Ao contrário da maioria das orquídeas, não vive em árvores: cresce direto na areia das restingas, em touceiras.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 No litoral, ela ocorre de Paraty (RJ) até Pelotas (RS), onde é muito abundante. Também pode crescer em solos argilosos nas encostas de granito da Mata Atlântica e em afloramentos rochosos.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 No litoral, ela ocorre de Paraty (RJ) até Pelotas (RS), onde é muito abundante. Também pode crescer em solos argilosos nas encostas de granito da Mata Atlântica e em afloramentos rochosos.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 No litoral, ela ocorre de Paraty (RJ) até Pelotas (RS), onde é muito abundante. Também pode crescer em solos argilosos nas encostas de granito da Mata Atlântica e em afloramentos rochosos.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/nova-especie-de-planta-em-formacao-e-descoberta-no-litoral-de-sao-paulo/36245/\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/genetica-da-orquidea-da-praia-favorece-tolerancia-a-mudancas-climaticas/\nPlantas para o Futuro – Região Sul (MMA): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n📷 Pedro Van Kan (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-06",
+      "categoria": "ciencia",
+      "curto": "Nas famílias de genes de resistência, o número de cópias pode ser de 10 a 15 vezes maior nela do que em orquídeas de floresta.",
+      "longo": "A comparação foi com quatro outras orquídeas, que vivem em florestas tropicais. O estudo achou mais de mil grupos de genes exclusivos da espécie, e o grande número de cópias é o que a torna mais resistente a condições extremas, segundo a reportagem.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/genetica-da-orquidea-da-praia-favorece-tolerancia-a-mudancas-climaticas/",
+          "trecho": "o número de cópias nas famílias de genes de resistência pode ser de 10 a 15 vezes maior na orquídea-da-praia",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem: 'identificou mais de mil grupos de genes exclusivos dessa espécie'; 'O que torna a planta mais resistente a condições extremas é o grande número de cópias de cada um desses genes'; 10 a 15 vezes segundo Edlley Pessoa | validador: tirado \"algumas famílias\", que a fonte não diz"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462736754/large.jpeg",
+          "alt": "Um cacho de flores vermelho-alaranjadas, com miolo amarelo, se destaca no meio de capins e folhas compridas verdes. Abaixo dele há algumas flores mais rosadas e murchas pendendo da haste.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/257939734"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Nas famílias de genes de resistência, o número de cópias pode ser de 10 a 15 vezes maior nela do que em orquídeas de floresta.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/genetica-da-orquidea-da-praia-favorece-tolerancia-a-mudancas-climaticas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Nas famílias de genes de resistência, o número de cópias pode ser de 10 a 15 vezes maior nela do que em orquídeas de floresta.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A comparação foi com quatro outras orquídeas, que vivem em florestas tropicais. O estudo achou mais de mil grupos de genes exclusivos da espécie, e o grande número de cópias é o que a torna mais resistente a condições extremas, segundo a reportagem.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A comparação foi com quatro outras orquídeas, que vivem em florestas tropicais. O estudo achou mais de mil grupos de genes exclusivos da espécie, e o grande número de cópias é o que a torna mais resistente a condições extremas, segundo a reportagem.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A comparação foi com quatro outras orquídeas, que vivem em florestas tropicais. O estudo achou mais de mil grupos de genes exclusivos da espécie, e o grande número de cópias é o que a torna mais resistente a condições extremas, segundo a reportagem.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/genetica-da-orquidea-da-praia-favorece-tolerancia-a-mudancas-climaticas/\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-07",
+      "categoria": "ciencia",
+      "curto": "Cruza com uma parente de áreas alagadas, e os híbridos têm um número de cromossomos diferente do dos dois pais.",
+      "longo": "A orquídea-da-praia tem 24 cromossomos e coloniza dunas; a Epidendrum puniceoluteum tem 56 e vive em áreas pantanosas. Os híbridos são triploides, com 38 ou 40 cromossomos, e mesmo com grandes problemas na divisão das células conseguem cruzar de volta, no caso com a E. puniceoluteum.",
+      "fontes": [
+        {
+          "titulo": "Ecology and Evolution (Moraes et al., 2013)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3810877",
+          "trecho": "The hybrids were triploids (2n = 3x = 38 and 40)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Moraes et al. 2013: E. fulgens 2n = 24 em dunas, E. puniceoluteum 2n = 56 em áreas pantanosas; híbridos triploides 38 e 40; 'despite the occurrence of enormous meiotic problems associated with triploidy, the hybrids were able to backcross'; 'the introgression was unidirectional toward just one parental, E. puniceoluteum' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766466842/large.jpg",
+          "alt": "Vista de baixo de uma rocha coberta de liquens, com várias hastes finas e compridas terminando em cachos de flores laranja contra o céu azul com nuvens. Junto delas crescem folhas largas e grandes de outras plantas.\n\nFoto: Gabriel O. Keller (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416204079"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Cruza com uma parente de áreas alagadas, e os híbridos têm um número de cromossomos diferente do dos dois pais.",
+          "resposta": "📚 Fonte: Ecology and Evolution (Moraes et al., 2013)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3810877\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Gabriel O. Keller (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Cruza com uma parente de áreas alagadas, e os híbridos têm um número de cromossomos diferente do dos dois pais.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A orquídea-da-praia tem 24 cromossomos e coloniza dunas; a Epidendrum puniceoluteum tem 56 e vive em áreas pantanosas. Os híbridos são triploides, com 38 ou 40 cromossomos, e mesmo com grandes problemas na divisão das células conseguem cruzar de volta, no caso com a E. puniceoluteum.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A orquídea-da-praia tem 24 cromossomos e coloniza dunas; a Epidendrum puniceoluteum tem 56 e vive em áreas pantanosas. Os híbridos são triploides, com 38 ou 40 cromossomos, e mesmo com grandes problemas na divisão das células conseguem cruzar de volta, no caso com a E. puniceoluteum.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A orquídea-da-praia tem 24 cromossomos e coloniza dunas; a Epidendrum puniceoluteum tem 56 e vive em áreas pantanosas. Os híbridos são triploides, com 38 ou 40 cromossomos, e mesmo com grandes problemas na divisão das células conseguem cruzar de volta, no caso com a E. puniceoluteum.\n\n📚 Fontes:\nEcology and Evolution (Moraes et al., 2013): https://pmc.ncbi.nlm.nih.gov/articles/PMC3810877\n📷 Gabriel O. Keller (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-08",
+      "categoria": "conservacao",
+      "curto": "Sua conservação na natureza depende de proteger as restingas, ambiente muito ameaçado nos estados do Sul.",
+      "longo": "A restinga é área de preservação permanente, mas está muito ameaçada no Sul, e é nela que a orquídea é mais abundante. Por ser fácil de multiplicar, a espécie é comum em orquidários e coleções, o que ajuda a conservá-la fora do ambiente natural.",
+      "fontes": [
+        {
+          "titulo": "Plantas para o Futuro – Região Sul (MMA)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "a conservação in situ da espécie só pode ser garantida se forem protegidos os remanescentes de restingas e da Mata Atlântica em regiões costeiras",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro Sul, Situação de conservação (p. 763): restinga 'muito ameaçada nos estados do sul'; maior abundância na restinga; comum em orquidários, conservação on farm e ex situ facilitada | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244549618/large.jpeg",
+          "alt": "Close de flores amarelas com pontas alaranjadas e o centro franjado, com pequenas pintas vermelhas, entre folhas verdes arredondadas de arbustos. O fundo é de galhos e folhagem desfocados.\n\nFoto: Ben Costamagna (CC BY), via iNaturalist: https://www.inaturalist.org/observations/142622571"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Sua conservação na natureza depende de proteger as restingas, ambiente muito ameaçado nos estados do Sul.",
+          "resposta": "📚 Fonte: Plantas para o Futuro – Região Sul (MMA)\nhttps://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Ben Costamagna (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Sua conservação na natureza depende de proteger as restingas, ambiente muito ameaçado nos estados do Sul.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A restinga é área de preservação permanente, mas está muito ameaçada no Sul, e é nela que a orquídea é mais abundante. Por ser fácil de multiplicar, a espécie é comum em orquidários e coleções, o que ajuda a conservá-la fora do ambiente natural.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A restinga é área de preservação permanente, mas está muito ameaçada no Sul, e é nela que a orquídea é mais abundante. Por ser fácil de multiplicar, a espécie é comum em orquidários e coleções, o que ajuda a conservá-la fora do ambiente natural.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A restinga é área de preservação permanente, mas está muito ameaçada no Sul, e é nela que a orquídea é mais abundante. Por ser fácil de multiplicar, a espécie é comum em orquidários e coleções, o que ajuda a conservá-la fora do ambiente natural.\n\n📚 Fontes:\nPlantas para o Futuro – Região Sul (MMA): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n📷 Ben Costamagna (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-09",
+      "categoria": "aparencia",
+      "curto": "As flores variam muito de cor na natureza: do amarelo-claro ao vermelho-escuro, passando por laranjas vivos.",
+      "longo": "Cada flor tem de 1 a 2 cm de diâmetro, e elas ficam agrupadas em cachos no alto da planta. O tamanho das flores também varia bastante, em parte por causa do ambiente.",
+      "fontes": [
+        {
+          "titulo": "Plantas para o Futuro – Região Sul (MMA)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "é encontrada grande variedade de cores de flores, variando de amarelo-claro até vermelho-escuro, passando por tons de laranja vivos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro Sul, Características botânicas (p. 760): flores de 1 a 2 cm, inflorescências umbeliformes no topo dos pseudobulbos, variação de tamanho atribuída em parte a fatores ambientais | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423515139/large.jpeg",
+          "alt": "Cacho arredondado de flores laranja-avermelhadas, com o centro amarelo e franjado de cada flor bem visível. Pequenas formigas escuras andam entre os botões, e o fundo é de chão arenoso acinzentado com folhas verdes desfocadas.\n\nFoto: Pedro Van Kan (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/237930150"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 As flores variam muito de cor na natureza: do amarelo-claro ao vermelho-escuro, passando por laranjas vivos.",
+          "resposta": "📚 Fonte: Plantas para o Futuro – Região Sul (MMA)\nhttps://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Pedro Van Kan (CC BY-SA)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 As flores variam muito de cor na natureza: do amarelo-claro ao vermelho-escuro, passando por laranjas vivos.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Cada flor tem de 1 a 2 cm de diâmetro, e elas ficam agrupadas em cachos no alto da planta. O tamanho das flores também varia bastante, em parte por causa do ambiente.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Cada flor tem de 1 a 2 cm de diâmetro, e elas ficam agrupadas em cachos no alto da planta. O tamanho das flores também varia bastante, em parte por causa do ambiente.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Cada flor tem de 1 a 2 cm de diâmetro, e elas ficam agrupadas em cachos no alto da planta. O tamanho das flores também varia bastante, em parte por causa do ambiente.\n\n📚 Fontes:\nPlantas para o Futuro – Região Sul (MMA): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n📷 Pedro Van Kan (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-10",
+      "categoria": "ciencia",
+      "curto": "Os genes dela viajam dez vezes mais pelo pólen do que pelas sementes, algo inesperado para uma orquídea.",
+      "longo": "Orquídeas costumam ter sementes minúsculas, como pó, espalhadas pelo vento. Mesmo assim, num estudo com 424 plantas de 16 populações, o fluxo de genes pelo pólen foi dez vezes maior do que pelas sementes.",
+      "fontes": [
+        {
+          "titulo": "Journal of Biogeography (Pinheiro et al.)",
+          "url": "https://folia.unifr.ch/documents/302022/files/lex_pgd.pdf",
+          "trecho": "Gene flow among E. fulgens populations proved to be tenfold greater via pollen than via seeds. This result is not expected for orchid species",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pinheiro et al., Discussão: fluxo gênico dez vezes maior via pólen; orquídeas têm 'dust-like seeds dispersed by wind'; Métodos: 424 indivíduos de 16 populações | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462736754/large.jpeg",
+          "alt": "Um cacho de flores vermelho-alaranjadas, com miolo amarelo, se destaca no meio de capins e folhas compridas verdes. Abaixo dele há algumas flores mais rosadas e murchas pendendo da haste.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/257939734"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Os genes dela viajam dez vezes mais pelo pólen do que pelas sementes, algo inesperado para uma orquídea.",
+          "resposta": "📚 Fonte: Journal of Biogeography (Pinheiro et al.)\nhttps://folia.unifr.ch/documents/302022/files/lex_pgd.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Os genes dela viajam dez vezes mais pelo pólen do que pelas sementes, algo inesperado para uma orquídea.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Orquídeas costumam ter sementes minúsculas, como pó, espalhadas pelo vento. Mesmo assim, num estudo com 424 plantas de 16 populações, o fluxo de genes pelo pólen foi dez vezes maior do que pelas sementes.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Orquídeas costumam ter sementes minúsculas, como pó, espalhadas pelo vento. Mesmo assim, num estudo com 424 plantas de 16 populações, o fluxo de genes pelo pólen foi dez vezes maior do que pelas sementes.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Orquídeas costumam ter sementes minúsculas, como pó, espalhadas pelo vento. Mesmo assim, num estudo com 424 plantas de 16 populações, o fluxo de genes pelo pólen foi dez vezes maior do que pelas sementes.\n\n📚 Fontes:\nJournal of Biogeography (Pinheiro et al.): https://folia.unifr.ch/documents/302022/files/lex_pgd.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-11",
+      "categoria": "reproducao",
+      "curto": "Depois de florir, as hastes florais soltam muitas brotações, mais precoces do que as plantas vindas de semente.",
+      "longo": "Também dá para multiplicá-la dividindo as touceiras de plantas adultas. As sementes germinam com facilidade, em comparação com outras orquídeas, mas as plantas demoram muito para atingir tamanho comercial.",
+      "fontes": [
+        {
+          "titulo": "Plantas para o Futuro – Região Sul (MMA)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "os ramos florais produzem após a floração grande quantidade de brotações. Estas brotações são mais precoces que as plantas produzidas a partir de sementes",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro Sul, Propagação (p. 761–762): brotações, divisão de touceiras, sementes germinam com facilidade mas demoram a atingir tamanho comercial | validador: a fonte diz \"mais precoces\", não \"crescem mais rápido\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766466842/large.jpg",
+          "alt": "Vista de baixo de uma rocha coberta de liquens, com várias hastes finas e compridas terminando em cachos de flores laranja contra o céu azul com nuvens. Junto delas crescem folhas largas e grandes de outras plantas.\n\nFoto: Gabriel O. Keller (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416204079"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Depois de florir, as hastes florais soltam muitas brotações, mais precoces do que as plantas vindas de semente.",
+          "resposta": "📚 Fonte: Plantas para o Futuro – Região Sul (MMA)\nhttps://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Gabriel O. Keller (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Depois de florir, as hastes florais soltam muitas brotações, mais precoces do que as plantas vindas de semente.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Também dá para multiplicá-la dividindo as touceiras de plantas adultas. As sementes germinam com facilidade, em comparação com outras orquídeas, mas as plantas demoram muito para atingir tamanho comercial.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Também dá para multiplicá-la dividindo as touceiras de plantas adultas. As sementes germinam com facilidade, em comparação com outras orquídeas, mas as plantas demoram muito para atingir tamanho comercial.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Também dá para multiplicá-la dividindo as touceiras de plantas adultas. As sementes germinam com facilidade, em comparação com outras orquídeas, mas as plantas demoram muito para atingir tamanho comercial.\n\n📚 Fontes:\nPlantas para o Futuro – Região Sul (MMA): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n📷 Gabriel O. Keller (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-12",
+      "categoria": "cultura",
+      "curto": "Entre colecionadores de orquídeas vale pouco, justamente por ser abundante na natureza e fácil de multiplicar.",
+      "longo": "Quase toda a produção vai para colecionadores. O livro Plantas para o Futuro, do Ministério do Meio Ambiente, aponta potencial para vaso, flor de corte e jardim, pela rusticidade e pela floração longa e frequente ao longo do ano.",
+      "fontes": [
+        {
+          "titulo": "Plantas para o Futuro – Região Sul (MMA)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "geralmente entre os colecionadores é uma planta de baixo valor devido à sua abundância no ambiente natural e fácil propagação",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro Sul, Uso econômico (p. 761): 'Quase que a totalidade das plantas produzidas se destina a colecionadores'; potencial ornamental por rusticidade e florescimento de longa duração e frequência | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244549618/large.jpeg",
+          "alt": "Close de flores amarelas com pontas alaranjadas e o centro franjado, com pequenas pintas vermelhas, entre folhas verdes arredondadas de arbustos. O fundo é de galhos e folhagem desfocados.\n\nFoto: Ben Costamagna (CC BY), via iNaturalist: https://www.inaturalist.org/observations/142622571"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Entre colecionadores de orquídeas vale pouco, justamente por ser abundante na natureza e fácil de multiplicar.",
+          "resposta": "📚 Fonte: Plantas para o Futuro – Região Sul (MMA)\nhttps://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Ben Costamagna (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Entre colecionadores de orquídeas vale pouco, justamente por ser abundante na natureza e fácil de multiplicar.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Quase toda a produção vai para colecionadores. O livro Plantas para o Futuro, do Ministério do Meio Ambiente, aponta potencial para vaso, flor de corte e jardim, pela rusticidade e pela floração longa e frequente ao longo do ano.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Quase toda a produção vai para colecionadores. O livro Plantas para o Futuro, do Ministério do Meio Ambiente, aponta potencial para vaso, flor de corte e jardim, pela rusticidade e pela floração longa e frequente ao longo do ano.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Quase toda a produção vai para colecionadores. O livro Plantas para o Futuro, do Ministério do Meio Ambiente, aponta potencial para vaso, flor de corte e jardim, pela rusticidade e pela floração longa e frequente ao longo do ano.\n\n📚 Fontes:\nPlantas para o Futuro – Região Sul (MMA): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n📷 Ben Costamagna (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-13",
+      "categoria": "curiosidade",
+      "curto": "A espécie deve ter surgido há cerca de 10 milhões de anos, quando a América do Sul era mais seca e as restingas, maiores.",
+      "longo": "Com o clima mais úmido, as florestas avançaram e as restingas encolheram. O pesquisador Fabio Pinheiro, da Unicamp, estima que hoje reste cerca de 2% da população original.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/genetica-da-orquidea-da-praia-favorece-tolerancia-a-mudancas-climaticas/",
+          "trecho": "Segundo Pinheiro, a espécie deve ter surgido há cerca de 10 milhões de anos, no Mioceno tardio",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem: Mioceno tardio, clima mais seco com florestas menores e restingas maiores; com o clima mais úmido as florestas se expandiram; 'Hoje resta cerca de 2% da população original', estima Pinheiro | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423515139/large.jpeg",
+          "alt": "Cacho arredondado de flores laranja-avermelhadas, com o centro amarelo e franjado de cada flor bem visível. Pequenas formigas escuras andam entre os botões, e o fundo é de chão arenoso acinzentado com folhas verdes desfocadas.\n\nFoto: Pedro Van Kan (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/237930150"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A espécie deve ter surgido há cerca de 10 milhões de anos, quando a América do Sul era mais seca e as restingas, maiores.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/genetica-da-orquidea-da-praia-favorece-tolerancia-a-mudancas-climaticas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Pedro Van Kan (CC BY-SA)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 A espécie deve ter surgido há cerca de 10 milhões de anos, quando a América do Sul era mais seca e as restingas, maiores.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Com o clima mais úmido, as florestas avançaram e as restingas encolheram. O pesquisador Fabio Pinheiro, da Unicamp, estima que hoje reste cerca de 2% da população original.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Com o clima mais úmido, as florestas avançaram e as restingas encolheram. O pesquisador Fabio Pinheiro, da Unicamp, estima que hoje reste cerca de 2% da população original.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Com o clima mais úmido, as florestas avançaram e as restingas encolheram. O pesquisador Fabio Pinheiro, da Unicamp, estima que hoje reste cerca de 2% da população original.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/genetica-da-orquidea-da-praia-favorece-tolerancia-a-mudancas-climaticas/\n📷 Pedro Van Kan (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-14",
+      "categoria": "papel-ecologico",
+      "curto": "Num parque do litoral gaúcho, 29 espécies de borboletas foram registradas como possíveis polinizadoras dela e de outras duas plantas.",
+      "longo": "O estudo foi no Parque Estadual de Itapeva, de 2004 a 2006. Entre as visitantes mais frequentes estavam Agraulis vanillae maculosa, Dryas iulia alcionea e Heliconius erato phyllis. Mesmo assim, a retirada de polínias das orquídeas foi baixa, de 0 a 10%.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Fuhro et al., 2010)",
+          "url": "https://scielo.br/j/rbb/a/zYXJXBK3ZCbpPQjztbT8Fnc/?lang=en",
+          "trecho": "Twenty-nine species of butterflies, as potential pollinators, were recorded",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fuhro et al. 2010: Parque Estadual de Itapeva (RS), 2004–2006; 29 espécies de borboletas nas três plantas (E. fulgens, L. camara, A. curassavica); remoção de polinários '(range: 0 - 10%)' | validador: \"plantas vizinhas\" trocado por \"outras duas plantas\", como no estudo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462736754/large.jpeg",
+          "alt": "Um cacho de flores vermelho-alaranjadas, com miolo amarelo, se destaca no meio de capins e folhas compridas verdes. Abaixo dele há algumas flores mais rosadas e murchas pendendo da haste.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/257939734"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Num parque do litoral gaúcho, 29 espécies de borboletas foram registradas como possíveis polinizadoras dela e de outras duas plantas.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Fuhro et al., 2010)\nhttps://scielo.br/j/rbb/a/zYXJXBK3ZCbpPQjztbT8Fnc/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Num parque do litoral gaúcho, 29 espécies de borboletas foram registradas como possíveis polinizadoras dela e de outras duas plantas.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 O estudo foi no Parque Estadual de Itapeva, de 2004 a 2006. Entre as visitantes mais frequentes estavam Agraulis vanillae maculosa, Dryas iulia alcionea e Heliconius erato phyllis. Mesmo assim, a retirada de polínias das orquídeas foi baixa, de 0 a 10%.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 O estudo foi no Parque Estadual de Itapeva, de 2004 a 2006. Entre as visitantes mais frequentes estavam Agraulis vanillae maculosa, Dryas iulia alcionea e Heliconius erato phyllis. Mesmo assim, a retirada de polínias das orquídeas foi baixa, de 0 a 10%.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 O estudo foi no Parque Estadual de Itapeva, de 2004 a 2006. Entre as visitantes mais frequentes estavam Agraulis vanillae maculosa, Dryas iulia alcionea e Heliconius erato phyllis. Mesmo assim, a retirada de polínias das orquídeas foi baixa, de 0 a 10%.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Fuhro et al., 2010): https://scielo.br/j/rbb/a/zYXJXBK3ZCbpPQjztbT8Fnc/?lang=en\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-15",
+      "categoria": "habitat",
+      "curto": "Em sol pleno fica menor e com folhas mais claras, mas floresce mais do que quando cresce à meia-sombra.",
+      "longo": "Ela vive em solos arenosos da restinga, crescendo sobre folhas e restos de plantas acumulados no chão, e é bastante frequente onde ocorre.",
+      "fontes": [
+        {
+          "titulo": "Plantas para o Futuro – Região Sul (MMA)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "no primeiro caso, as plantas apresentam menor porte e folhas mais claras, porém florescem mais intensamente",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro Sul, Hábitat (p. 760): solos arenosos de restinga, cresce sobre serrapilheira, 'bastante frequente'; pleno sol x meia sombra | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766466842/large.jpg",
+          "alt": "Vista de baixo de uma rocha coberta de liquens, com várias hastes finas e compridas terminando em cachos de flores laranja contra o céu azul com nuvens. Junto delas crescem folhas largas e grandes de outras plantas.\n\nFoto: Gabriel O. Keller (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416204079"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Em sol pleno fica menor e com folhas mais claras, mas floresce mais do que quando cresce à meia-sombra.",
+          "resposta": "📚 Fonte: Plantas para o Futuro – Região Sul (MMA)\nhttps://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Gabriel O. Keller (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Em sol pleno fica menor e com folhas mais claras, mas floresce mais do que quando cresce à meia-sombra.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Ela vive em solos arenosos da restinga, crescendo sobre folhas e restos de plantas acumulados no chão, e é bastante frequente onde ocorre.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Ela vive em solos arenosos da restinga, crescendo sobre folhas e restos de plantas acumulados no chão, e é bastante frequente onde ocorre.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Ela vive em solos arenosos da restinga, crescendo sobre folhas e restos de plantas acumulados no chão, e é bastante frequente onde ocorre.\n\n📚 Fontes:\nPlantas para o Futuro – Região Sul (MMA): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n📷 Gabriel O. Keller (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-16",
+      "categoria": "curiosidade",
+      "curto": "A flor tem um nectário na coluna, mas na flor madura não se acharam substâncias nutritivas nele, só câmaras com insetos.",
+      "longo": "Um estudo da anatomia da flor viu que, no botão, a região é coberta de pelos com aparência de alta secreção. Para os autores, os insetos nas câmaras indicam uma possível atração química em alguma fase da flor.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biologia Neotropical (Moreira et al.)",
+          "url": "https://revistas.ufg.br/RBN/article/view/5624",
+          "trecho": "a presença de câmaras com insetos demonstra a possível atração química em alguma etapa do desenvolvimento floral.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Moreira, Fuhro & Isaias (v. 5, n. 1, 2008, publicado em 2009): 'Apesar de não terem sido identificados compostos nutritivos na cavidade do nectário na flor madura'; tricomas no botão com aparência de alta atividade secretora | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244549618/large.jpeg",
+          "alt": "Close de flores amarelas com pontas alaranjadas e o centro franjado, com pequenas pintas vermelhas, entre folhas verdes arredondadas de arbustos. O fundo é de galhos e folhagem desfocados.\n\nFoto: Ben Costamagna (CC BY), via iNaturalist: https://www.inaturalist.org/observations/142622571"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A flor tem um nectário na coluna, mas na flor madura não se acharam substâncias nutritivas nele, só câmaras com insetos.",
+          "resposta": "📚 Fonte: Revista de Biologia Neotropical (Moreira et al.)\nhttps://revistas.ufg.br/RBN/article/view/5624\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Ben Costamagna (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 A flor tem um nectário na coluna, mas na flor madura não se acharam substâncias nutritivas nele, só câmaras com insetos.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Um estudo da anatomia da flor viu que, no botão, a região é coberta de pelos com aparência de alta secreção. Para os autores, os insetos nas câmaras indicam uma possível atração química em alguma fase da flor.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Um estudo da anatomia da flor viu que, no botão, a região é coberta de pelos com aparência de alta secreção. Para os autores, os insetos nas câmaras indicam uma possível atração química em alguma fase da flor.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Um estudo da anatomia da flor viu que, no botão, a região é coberta de pelos com aparência de alta secreção. Para os autores, os insetos nas câmaras indicam uma possível atração química em alguma fase da flor.\n\n📚 Fontes:\nRevista de Biologia Neotropical (Moreira et al.): https://revistas.ufg.br/RBN/article/view/5624\n📷 Ben Costamagna (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-17",
+      "categoria": "ciencia",
+      "curto": "Há uma divisão genética forte nas populações dela no Portal de Torres (RS), o limite sul da Mata Atlântica.",
+      "longo": "As populações do norte, nas areias do litoral, mostraram sinais de redução recente. As do sul, em afloramentos de granito, têm mais diversidade genética. Os autores ligam a fragmentação ao avanço das florestas depois do último máximo glacial.",
+      "fontes": [
+        {
+          "titulo": "Journal of Biogeography (Pinheiro et al.)",
+          "url": "https://folia.unifr.ch/documents/302022/files/lex_pgd.pdf",
+          "trecho": "A substantial genetic division in E. fulgens corresponds to the 'Portal de Torres', a region that demarcates the northern limits of subtropical grassland plant communities and the southern limits of the BAF.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pinheiro et al., resumo: reduções demográficas recentes no norte, maior diversidade no sul em granito, expansão florestal pós-LGM e fragmentação; BAF = Mata Atlântica brasileira | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423515139/large.jpeg",
+          "alt": "Cacho arredondado de flores laranja-avermelhadas, com o centro amarelo e franjado de cada flor bem visível. Pequenas formigas escuras andam entre os botões, e o fundo é de chão arenoso acinzentado com folhas verdes desfocadas.\n\nFoto: Pedro Van Kan (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/237930150"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Há uma divisão genética forte nas populações dela no Portal de Torres (RS), o limite sul da Mata Atlântica.",
+          "resposta": "📚 Fonte: Journal of Biogeography (Pinheiro et al.)\nhttps://folia.unifr.ch/documents/302022/files/lex_pgd.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Pedro Van Kan (CC BY-SA)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Há uma divisão genética forte nas populações dela no Portal de Torres (RS), o limite sul da Mata Atlântica.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 As populações do norte, nas areias do litoral, mostraram sinais de redução recente. As do sul, em afloramentos de granito, têm mais diversidade genética. Os autores ligam a fragmentação ao avanço das florestas depois do último máximo glacial.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 As populações do norte, nas areias do litoral, mostraram sinais de redução recente. As do sul, em afloramentos de granito, têm mais diversidade genética. Os autores ligam a fragmentação ao avanço das florestas depois do último máximo glacial.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 As populações do norte, nas areias do litoral, mostraram sinais de redução recente. As do sul, em afloramentos de granito, têm mais diversidade genética. Os autores ligam a fragmentação ao avanço das florestas depois do último máximo glacial.\n\n📚 Fontes:\nJournal of Biogeography (Pinheiro et al.): https://folia.unifr.ch/documents/302022/files/lex_pgd.pdf\n📷 Pedro Van Kan (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-18",
+      "categoria": "aparencia",
+      "curto": "É uma orquídea terrestre e rústica, que pode chegar a 90 cm de altura e forma touceiras.",
+      "longo": "As folhas, verdes bronzeadas, têm cerca de 5 cm e se alternam ao longo do caule. As hastes com flores saem do topo e chegam a uns 30 cm de comprimento.",
+      "fontes": [
+        {
+          "titulo": "Plantas para o Futuro – Região Sul (MMA)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "Orquídea terrestre, bastante rústica e prolífica. Possui porte médio, atingindo até 90 centímetros de altura.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro Sul, Características botânicas (p. 760): folhas verdes bronzeadas de 5 cm alternas; inflorescências do topo dos pseudobulbos com cerca de 30 cm; touceiras citadas na Propagação | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462736754/large.jpeg",
+          "alt": "Um cacho de flores vermelho-alaranjadas, com miolo amarelo, se destaca no meio de capins e folhas compridas verdes. Abaixo dele há algumas flores mais rosadas e murchas pendendo da haste.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/257939734"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 É uma orquídea terrestre e rústica, que pode chegar a 90 cm de altura e forma touceiras.",
+          "resposta": "📚 Fonte: Plantas para o Futuro – Região Sul (MMA)\nhttps://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 É uma orquídea terrestre e rústica, que pode chegar a 90 cm de altura e forma touceiras.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 As folhas, verdes bronzeadas, têm cerca de 5 cm e se alternam ao longo do caule. As hastes com flores saem do topo e chegam a uns 30 cm de comprimento.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 As folhas, verdes bronzeadas, têm cerca de 5 cm e se alternam ao longo do caule. As hastes com flores saem do topo e chegam a uns 30 cm de comprimento.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 As folhas, verdes bronzeadas, têm cerca de 5 cm e se alternam ao longo do caule. As hastes com flores saem do topo e chegam a uns 30 cm de comprimento.\n\n📚 Fontes:\nPlantas para o Futuro – Região Sul (MMA): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-19",
+      "categoria": "reproducao",
+      "curto": "Floresce principalmente na primavera e no verão; num parque gaúcho, o pico foi de dezembro a fevereiro.",
+      "longo": "No estudo do Parque Estadual de Itapeva (RS), a floração foi acompanhada de março de 2005 a março de 2006, e o pico das orquídeas ficou entre dezembro de 2005 e fevereiro de 2006.",
+      "fontes": [
+        {
+          "titulo": "Plantas para o Futuro – Região Sul (MMA)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "Floresce principalmente na primavera e no verão.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Revista Brasileira de Botânica (Fuhro et al., 2010)",
+          "url": "https://scielo.br/j/rbb/a/zYXJXBK3ZCbpPQjztbT8Fnc/?lang=en",
+          "trecho": "between December 2005 and February 2006",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plantas para o Futuro Sul (p. 760) e Fuhro et al. 2010 (pico de E. fulgens dez/2005–fev/2006; monitoramento mar/2005–mar/2006) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766466842/large.jpg",
+          "alt": "Vista de baixo de uma rocha coberta de liquens, com várias hastes finas e compridas terminando em cachos de flores laranja contra o céu azul com nuvens. Junto delas crescem folhas largas e grandes de outras plantas.\n\nFoto: Gabriel O. Keller (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416204079"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Floresce principalmente na primavera e no verão; num parque gaúcho, o pico foi de dezembro a fevereiro.",
+          "resposta": "📚 Fonte: Plantas para o Futuro – Região Sul (MMA)\nhttps://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Gabriel O. Keller (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Floresce principalmente na primavera e no verão; num parque gaúcho, o pico foi de dezembro a fevereiro.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 No estudo do Parque Estadual de Itapeva (RS), a floração foi acompanhada de março de 2005 a março de 2006, e o pico das orquídeas ficou entre dezembro de 2005 e fevereiro de 2006.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 No estudo do Parque Estadual de Itapeva (RS), a floração foi acompanhada de março de 2005 a março de 2006, e o pico das orquídeas ficou entre dezembro de 2005 e fevereiro de 2006.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 No estudo do Parque Estadual de Itapeva (RS), a floração foi acompanhada de março de 2005 a março de 2006, e o pico das orquídeas ficou entre dezembro de 2005 e fevereiro de 2006.\n\n📚 Fontes:\nPlantas para o Futuro – Região Sul (MMA): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\nRevista Brasileira de Botânica (Fuhro et al., 2010): https://scielo.br/j/rbb/a/zYXJXBK3ZCbpPQjztbT8Fnc/?lang=en\n📷 Gabriel O. Keller (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-20",
+      "categoria": "habitat",
+      "curto": "Só existe no Brasil: é nativa da Mata Atlântica de cinco estados, do Rio de Janeiro ao Rio Grande do Sul.",
+      "longo": "A Flora e Funga do Brasil registra a espécie como endêmica no RJ, em SP, no PR, em SC e no RS. É uma erva que cresce no chão ou sobre rochas, em vegetação de restinga.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Pessoa",
+          "url": "https://floradobrasil.jbrj.gov.br/FB11539",
+          "trecho": "\"establishmentmeans\":\"Nativa\",\"occurrenceremarks\":{\"endemism\":\"Endemica\",\"phytogeographicDomain\":[\"Mata Atlântica\"]} [...] \"vegetationType\":[\"Restinga\"]",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "web service v2 do JBRJ (taxonid 11539, NOME_ACEITO, autoria Brongn., ficha de E. M. Pessoa): distribuição PR, RJ, RS, SC, SP; lifeForm Erva; habitat Rupícola e Terrícola; vegetationType Restinga | validador: conferido na fonte (atômico); ficha lida pelo web service do JBRJ"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244549618/large.jpeg",
+          "alt": "Close de flores amarelas com pontas alaranjadas e o centro franjado, com pequenas pintas vermelhas, entre folhas verdes arredondadas de arbustos. O fundo é de galhos e folhagem desfocados.\n\nFoto: Ben Costamagna (CC BY), via iNaturalist: https://www.inaturalist.org/observations/142622571"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Só existe no Brasil: é nativa da Mata Atlântica de cinco estados, do Rio de Janeiro ao Rio Grande do Sul.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Pessoa\nhttps://floradobrasil.jbrj.gov.br/FB11539\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Ben Costamagna (CC BY)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Só existe no Brasil: é nativa da Mata Atlântica de cinco estados, do Rio de Janeiro ao Rio Grande do Sul.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra a espécie como endêmica no RJ, em SP, no PR, em SC e no RS. É uma erva que cresce no chão ou sobre rochas, em vegetação de restinga.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra a espécie como endêmica no RJ, em SP, no PR, em SC e no RS. É uma erva que cresce no chão ou sobre rochas, em vegetação de restinga.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra a espécie como endêmica no RJ, em SP, no PR, em SC e no RS. É uma erva que cresce no chão ou sobre rochas, em vegetação de restinga.\n\n📚 Fontes:\nFlora e Funga do Brasil – Pessoa: https://floradobrasil.jbrj.gov.br/FB11539\n📷 Ben Costamagna (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "orquidea-da-praia-21",
+      "categoria": "conservacao",
+      "curto": "Não está na lista nacional de plantas ameaçadas de extinção publicada em 2026, a Portaria 1.783 do Ministério do Meio Ambiente.",
+      "longo": "Na lista aparecem outras seis espécies do mesmo gênero, Epidendrum. Já a restinga, onde a orquídea-da-praia é mais abundante, está muito ameaçada nos estados do Sul.",
+      "fontes": [
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf",
+          "trecho": "2811 Orchidaceae Epidendrum addae VU 2812 Orchidaceae Epidendrum ammophilum EN",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Plantas para o Futuro – Região Sul (MMA)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "A restinga, mesmo sendo considerada área de preservação permanente, encontra-se muito ameaçada nos estados do sul.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto extraído da Portaria 1.783/2026 (lotes/fotos-tmp/_ag_onda02_erva4/p1783.txt, itens 2811–2816): seis Epidendrum, sem E. fulgens | validador: tirado \"o maior risco apontado\", que a fonte não diz"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423515139/large.jpeg",
+          "alt": "Cacho arredondado de flores laranja-avermelhadas, com o centro amarelo e franjado de cada flor bem visível. Pequenas formigas escuras andam entre os botões, e o fundo é de chão arenoso acinzentado com folhas verdes desfocadas.\n\nFoto: Pedro Van Kan (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/237930150"
+        },
+        "bluesky": {
+          "principal": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Não está na lista nacional de plantas ameaçadas de extinção publicada em 2026, a Portaria 1.783 do Ministério do Meio Ambiente.",
+          "resposta": "📚 Fonte: Portaria GM/MMA 1.783/2026\nhttps://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/358033\n📷 Pedro Van Kan (CC BY-SA)"
+        },
+        "x": "🌸 Orquídea-da-praia (Epidendrum fulgens)\n\n💡 Não está na lista nacional de plantas ameaçadas de extinção publicada em 2026, a Portaria 1.783 do Ministério do Meio Ambiente.",
+        "threads": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Na lista aparecem outras seis espécies do mesmo gênero, Epidendrum. Já a restinga, onde a orquídea-da-praia é mais abundante, está muito ameaçada nos estados do Sul.",
+        "mastodon": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Na lista aparecem outras seis espécies do mesmo gênero, Epidendrum. Já a restinga, onde a orquídea-da-praia é mais abundante, está muito ameaçada nos estados do Sul.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌸 Orquídea-da-praia\n🔬 Epidendrum fulgens\n🌳 Mata Atlântica\n\n💡 Na lista aparecem outras seis espécies do mesmo gênero, Epidendrum. Já a restinga, onde a orquídea-da-praia é mais abundante, está muito ameaçada nos estados do Sul.\n\n📚 Fontes:\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\nPlantas para o Futuro – Região Sul (MMA): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n📷 Pedro Van Kan (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 358033,
+  "ids": {
+    "jbrj": "11539",
+    "inaturalist": 358033,
+    "wikidata": "Q3055749"
+  }
+}

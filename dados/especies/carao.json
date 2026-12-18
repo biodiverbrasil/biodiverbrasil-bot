@@ -1,0 +1,673 @@
+{
+  "id": "carao",
+  "nome": "carão",
+  "artigo": "o",
+  "cientifico": "Aramus guarauna",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "saracurão"
+  ],
+  "biomas": [
+    "Caatinga",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida na cópia local da lista do Livro Vermelho no SiBBr (fontes/sibbr-cache/drt1572557301581.json, item 442280 'Aramus guarauna (Linnaeus, 1766)', nome comum carão, status LC, ano 2014) em 18/12/2026. Não aparece no texto do Anexo I da Portaria MMA 1.704/2026 (busca por 'Aramus' na cópia local extraída do PDF, lotes/fotos-tmp/portaria1704-cpb.txt). Nome aceito no Catálogo Taxonômico da Fauna do Brasil (cópia local, id 226595, Pacheco et al. 2026). Biomas só onde li registro: Pantanal (Tanaka et al. 2006, Miranda/Nabileque, MS), Pampa (aves da BR-471 perto da ESEC Taim, RS; Pinto et al. 2011) e Caatinga (lista de aves de Caicó, RN, Field Museum). A espécie certamente ocorre em outros biomas (o WikiAves diz 'Todo o Brasil'), mas não achei fonte por bioma lida; a lista fica para completar na conferência com o Catálogo da Fauna. Não endêmica: vai da Flórida e do México à Argentina."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613423443/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/337439366",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Carão andando na grama com um caramujo escuro preso na ponta do bico comprido e curvo. A plumagem é marrom-escura, com pintas brancas no pescoço."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354283701/large.jpeg",
+      "autor": "Douglas Lopes",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/200771468",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Carão no meio de vegetação baixa e úmida, com plantas de folhas redondas e uma flor lilás. O pescoço é riscado de branco e o bico é amarelado com a ponta escura."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680361752/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/372335109",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Dois carões caminhando juntos num capinzal, de bico comprido entreaberto. As penas são marrom-escuras, com pintas brancas no pescoço."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "carao-01",
+      "categoria": "alimentacao",
+      "curto": "Quando não consegue arrancar a tampa do aruá, o carão fura a concha do caramujo para chegar ao animal.",
+      "longo": "No Pantanal, as conchas maiores de uma espécie de aruá tinham mais chance de estar furadas. Os pesquisadores usaram os furos como sinal de que caramujos grandes são mais difíceis de manejar.",
+      "fontes": [
+        {
+          "titulo": "Acta Oecologica (Tanaka et al., 2006)",
+          "url": "https://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf",
+          "trecho": "the presence of holes in larger shells, made when limpkins fail to open the operculum and have to puncture the shell",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carao",
+          "trecho": "Alimenta-se de grandes caramujos aquáticos chamados aruás (furando-os com o bico),",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tanaka et al. 2006 (UFMS, Pantanal), introdução (cita Reed & Janzen 1999) e resultados: 'Limpkins made holes selectively in different sized shells for P. canaliculata, with larger shells more likely to be damaged'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613423443/large.jpg",
+          "alt": "Carão andando na grama com um caramujo escuro preso na ponta do bico comprido e curvo. A plumagem é marrom-escura, com pintas brancas no pescoço.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/337439366"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando não consegue arrancar a tampa do aruá, o carão fura a concha do caramujo para chegar ao animal.",
+          "resposta": "📚 Fonte: Acta Oecologica (Tanaka et al., 2006)\nhttps://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 Quando não consegue arrancar a tampa do aruá, o carão fura a concha do caramujo para chegar ao animal.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, as conchas maiores de uma espécie de aruá tinham mais chance de estar furadas. Os pesquisadores usaram os furos como sinal de que caramujos grandes são mais difíceis de manejar.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, as conchas maiores de uma espécie de aruá tinham mais chance de estar furadas. Os pesquisadores usaram os furos como sinal de que caramujos grandes são mais difíceis de manejar.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, as conchas maiores de uma espécie de aruá tinham mais chance de estar furadas. Os pesquisadores usaram os furos como sinal de que caramujos grandes são mais difíceis de manejar.\n\n📚 Fontes:\nActa Oecologica (Tanaka et al., 2006): https://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf\nWikiAves: https://www.wikiaves.com.br/wiki/carao\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-02",
+      "categoria": "curiosidade",
+      "curto": "É a única espécie viva da sua família, Aramidae, e do seu gênero, Aramus.",
+      "longo": "Parece uma garça ou um íbis, mas costuma ser considerado mais aparentado com as saracuras e os grous.",
+      "fontes": [
+        {
+          "titulo": "National Park Service (EUA)",
+          "url": "https://www.nps.gov/ever/learn/nature/limpkin.htm",
+          "trecho": "The limpkin is the only member of its taxonomic family, Aramidae.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carao",
+          "trecho": "É o único representante da família Aramidae e do gênero Aramus.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página do Parque Nacional Everglades: '...limpkins are generally considered to be more closely related to rails and cranes' (rails traduzido como saracuras, da mesma família Rallidae); WikiAves"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354283701/large.jpeg",
+          "alt": "Carão no meio de vegetação baixa e úmida, com plantas de folhas redondas e uma flor lilás. O pescoço é riscado de branco e o bico é amarelado com a ponta escura.\n\nFoto: Douglas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/200771468"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É a única espécie viva da sua família, Aramidae, e do seu gênero, Aramus.",
+          "resposta": "📚 Fonte: National Park Service (EUA)\nhttps://www.nps.gov/ever/learn/nature/limpkin.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Douglas Lopes (CC BY)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 É a única espécie viva da sua família, Aramidae, e do seu gênero, Aramus.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Parece uma garça ou um íbis, mas costuma ser considerado mais aparentado com as saracuras e os grous.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Parece uma garça ou um íbis, mas costuma ser considerado mais aparentado com as saracuras e os grous.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Parece uma garça ou um íbis, mas costuma ser considerado mais aparentado com as saracuras e os grous.\n\n📚 Fontes:\nNational Park Service (EUA): https://www.nps.gov/ever/learn/nature/limpkin.htm\nWikiAves: https://www.wikiaves.com.br/wiki/carao\n📷 Douglas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-03",
+      "categoria": "alimentacao",
+      "curto": "Com o bico fechado, sobra uma folga logo antes da ponta, que funciona como uma pinça para tirar o caramujo da concha.",
+      "longo": "Na Flórida, onde a espécie também vive, ele come quase só caramujos-maçã, os aruás. Quando eles ficam escassos, em secas ou cheias, também come insetos, rãs, lagartos, crustáceos e vermes.",
+      "fontes": [
+        {
+          "titulo": "National Park Service (EUA)",
+          "url": "https://www.nps.gov/ever/learn/nature/limpkin.htm",
+          "trecho": "When closed, the bill has a gap just before the tip that makes the bill act like a pair of tweezers.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NPS Everglades: 'In Florida, limpkins feed almost exclusively on apple snails'; '...limpkins may also eat insects, frogs, lizards, crustaceans, and worms' quando os caramujos estão escassos (secas ou cheias) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680361752/large.jpg",
+          "alt": "Dois carões caminhando juntos num capinzal, de bico comprido entreaberto. As penas são marrom-escuras, com pintas brancas no pescoço.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/372335109"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com o bico fechado, sobra uma folga logo antes da ponta, que funciona como uma pinça para tirar o caramujo da concha.",
+          "resposta": "📚 Fonte: National Park Service (EUA)\nhttps://www.nps.gov/ever/learn/nature/limpkin.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 Com o bico fechado, sobra uma folga logo antes da ponta, que funciona como uma pinça para tirar o caramujo da concha.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Flórida, onde a espécie também vive, ele come quase só caramujos-maçã, os aruás. Quando eles ficam escassos, em secas ou cheias, também come insetos, rãs, lagartos, crustáceos e vermes.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Flórida, onde a espécie também vive, ele come quase só caramujos-maçã, os aruás. Quando eles ficam escassos, em secas ou cheias, também come insetos, rãs, lagartos, crustáceos e vermes.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Flórida, onde a espécie também vive, ele come quase só caramujos-maçã, os aruás. Quando eles ficam escassos, em secas ou cheias, também come insetos, rãs, lagartos, crustáceos e vermes.\n\n📚 Fontes:\nNational Park Service (EUA): https://www.nps.gov/ever/learn/nature/limpkin.htm\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-04",
+      "categoria": "comportamento",
+      "curto": "É mais ouvido do que visto: solta um lamento ou grito alto, sobretudo ao amanhecer, ao entardecer e à noite.",
+      "longo": "Em geral vocaliza pouco, às vezes só um aviso que soa como 'trok' quando alguém se aproxima. Em outros momentos, emite uma sequência de 5 a 7 gritos muito fortes e graves.",
+      "fontes": [
+        {
+          "titulo": "National Park Service (EUA)",
+          "url": "https://www.nps.gov/ever/learn/nature/limpkin.htm",
+          "trecho": "Most often heard at dawn, dusk, and during the night, limpkins typically vocalize with a loud and rattling wail or scream.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carao",
+          "trecho": "Ave que vocaliza pouco, geralmente apenas um chamado de advertência quando alguém se aproxima (soa como um \"trok\").",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NPS: 'Limpkins (Aramus guarauna) are more commonly heard than seen.'; WikiAves: 'emitindo uma sequência de 5-7 gritos muito fortes e graves' (na época reprodutiva ou ao pousar para dormir, segundo o resumo da página)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613423443/large.jpg",
+          "alt": "Carão andando na grama com um caramujo escuro preso na ponta do bico comprido e curvo. A plumagem é marrom-escura, com pintas brancas no pescoço.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/337439366"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É mais ouvido do que visto: solta um lamento ou grito alto, sobretudo ao amanhecer, ao entardecer e à noite.",
+          "resposta": "📚 Fonte: National Park Service (EUA)\nhttps://www.nps.gov/ever/learn/nature/limpkin.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 É mais ouvido do que visto: solta um lamento ou grito alto, sobretudo ao amanhecer, ao entardecer e à noite.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em geral vocaliza pouco, às vezes só um aviso que soa como 'trok' quando alguém se aproxima. Em outros momentos, emite uma sequência de 5 a 7 gritos muito fortes e graves.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em geral vocaliza pouco, às vezes só um aviso que soa como 'trok' quando alguém se aproxima. Em outros momentos, emite uma sequência de 5 a 7 gritos muito fortes e graves.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em geral vocaliza pouco, às vezes só um aviso que soa como 'trok' quando alguém se aproxima. Em outros momentos, emite uma sequência de 5 a 7 gritos muito fortes e graves.\n\n📚 Fontes:\nNational Park Service (EUA): https://www.nps.gov/ever/learn/nature/limpkin.htm\nWikiAves: https://www.wikiaves.com.br/wiki/carao\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-05",
+      "categoria": "recorde",
+      "curto": "No Pantanal, carões comeram aruás com conchas de até 9 cm de comprimento.",
+      "longo": "Quase todos os caramujos comidos tinham mais de 2,5 cm, o tamanho dos adultos. As conchas do estudo foram recolhidas nos montes que os carões deixam na beira dos cursos d'água.",
+      "fontes": [
+        {
+          "titulo": "Acta Oecologica (Tanaka et al., 2006)",
+          "url": "https://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf",
+          "trecho": "The shell lengths of P. canaliculata captured by limpkins ranged between 23.8 and 90.2 mm",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tanaka et al. 2006, resultados ('Almost all the snails eaten had a shell length greater than 25 mm, the size of adult individuals') e métodos ('Piles made by limpkins were found on the margins of watercourses')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354283701/large.jpeg",
+          "alt": "Carão no meio de vegetação baixa e úmida, com plantas de folhas redondas e uma flor lilás. O pescoço é riscado de branco e o bico é amarelado com a ponta escura.\n\nFoto: Douglas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/200771468"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, carões comeram aruás com conchas de até 9 cm de comprimento.",
+          "resposta": "📚 Fonte: Acta Oecologica (Tanaka et al., 2006)\nhttps://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Douglas Lopes (CC BY)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 No Pantanal, carões comeram aruás com conchas de até 9 cm de comprimento.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quase todos os caramujos comidos tinham mais de 2,5 cm, o tamanho dos adultos. As conchas do estudo foram recolhidas nos montes que os carões deixam na beira dos cursos d'água.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quase todos os caramujos comidos tinham mais de 2,5 cm, o tamanho dos adultos. As conchas do estudo foram recolhidas nos montes que os carões deixam na beira dos cursos d'água.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quase todos os caramujos comidos tinham mais de 2,5 cm, o tamanho dos adultos. As conchas do estudo foram recolhidas nos montes que os carões deixam na beira dos cursos d'água.\n\n📚 Fontes:\nActa Oecologica (Tanaka et al., 2006): https://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf\n📷 Douglas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-06",
+      "categoria": "cultura",
+      "curto": "O nome guarauna vem do tupi e é o nome indígena da ave, que significa 'pássaro preto do brejo'.",
+      "longo": "No Rio Grande do Sul, o carão também é chamado de saracurão. Em inglês, é o limpkin: o nome vem do andar, que pode fazer a ave parecer manca.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carao",
+          "trecho": "do tupi guarauna = nome indígena para esta ave, que significa pássaro preto do brejo",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "National Park Service (EUA)",
+          "url": "https://www.nps.gov/ever/learn/nature/limpkin.htm",
+          "trecho": "...that can make them appear to be lame or limping, hence their name.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: etimologia e 'também conhecido por saracurão (Rio Grande do Sul)'; NPS: origem do nome em inglês. Etimologia tupi só no WikiAves; vale conferir num dicionário de tupi | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680361752/large.jpg",
+          "alt": "Dois carões caminhando juntos num capinzal, de bico comprido entreaberto. As penas são marrom-escuras, com pintas brancas no pescoço.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/372335109"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome guarauna vem do tupi e é o nome indígena da ave, que significa 'pássaro preto do brejo'.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 O nome guarauna vem do tupi e é o nome indígena da ave, que significa 'pássaro preto do brejo'.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Grande do Sul, o carão também é chamado de saracurão. Em inglês, é o limpkin: o nome vem do andar, que pode fazer a ave parecer manca.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Grande do Sul, o carão também é chamado de saracurão. Em inglês, é o limpkin: o nome vem do andar, que pode fazer a ave parecer manca.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Grande do Sul, o carão também é chamado de saracurão. Em inglês, é o limpkin: o nome vem do andar, que pode fazer a ave parecer manca.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carao\nNational Park Service (EUA): https://www.nps.gov/ever/learn/nature/limpkin.htm\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-07",
+      "categoria": "comportamento",
+      "curto": "Procura aruás de quatro jeitos: com a visão, na terra ou em água limpa, e pelo tato, na vegetação ou no fundo do brejo.",
+      "longo": "A busca pelo tato é mais usada onde há muitos aruás, porque eles ficam na vegetação e no fundo, só subindo para respirar. Ao achar um, o carão o leva na hora para um lugar seco ou raso para comer.",
+      "fontes": [
+        {
+          "titulo": "Acta Oecologica (Tanaka et al., 2006)",
+          "url": "https://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf",
+          "trecho": "(1) visual search on land, (2) visual search in clear waters, (3) tactile search on the vegetation surface, (4) tactile search on the bottom of marshes",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tanaka et al. 2006, introdução (cita Snyder & Snyder 1969): estratégias 3 e 4 onde os caramujos são abundantes; 'takes it immediately to a dry site or in shallow water to consume it'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613423443/large.jpg",
+          "alt": "Carão andando na grama com um caramujo escuro preso na ponta do bico comprido e curvo. A plumagem é marrom-escura, com pintas brancas no pescoço.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/337439366"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Procura aruás de quatro jeitos: com a visão, na terra ou em água limpa, e pelo tato, na vegetação ou no fundo do brejo.",
+          "resposta": "📚 Fonte: Acta Oecologica (Tanaka et al., 2006)\nhttps://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 Procura aruás de quatro jeitos: com a visão, na terra ou em água limpa, e pelo tato, na vegetação ou no fundo do brejo.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A busca pelo tato é mais usada onde há muitos aruás, porque eles ficam na vegetação e no fundo, só subindo para respirar. Ao achar um, o carão o leva na hora para um lugar seco ou raso para comer.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A busca pelo tato é mais usada onde há muitos aruás, porque eles ficam na vegetação e no fundo, só subindo para respirar. Ao achar um, o carão o leva na hora para um lugar seco ou raso para comer.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A busca pelo tato é mais usada onde há muitos aruás, porque eles ficam na vegetação e no fundo, só subindo para respirar. Ao achar um, o carão o leva na hora para um lugar seco ou raso para comer.\n\n📚 Fontes:\nActa Oecologica (Tanaka et al., 2006): https://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-08",
+      "categoria": "papel-ecologico",
+      "curto": "Divide os aruás do Pantanal com o gavião-caramujeiro, mas, ao contrário dele, não precisa de poleiros para caçar.",
+      "longo": "Onde havia muitas palmeiras Copernicia alba, usadas como poleiro pelos gaviões, a densidade de gaviões-caramujeiros era 2,6 vezes maior. A de carões não mudou.",
+      "fontes": [
+        {
+          "titulo": "Acta Oecologica (Tanaka et al., 2006)",
+          "url": "https://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf",
+          "trecho": "limpkins do not need perches and thus their local density should be less influenced by this habitat characteristic",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tanaka et al. 2006: principais predadores aviários de Pomacea são o gavião-caramujeiro e o carão; densidade de gaviões 2,6 vezes maior em áreas com muitas C. alba; 'the density of C. alba did not influence limpkin densities'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354283701/large.jpeg",
+          "alt": "Carão no meio de vegetação baixa e úmida, com plantas de folhas redondas e uma flor lilás. O pescoço é riscado de branco e o bico é amarelado com a ponta escura.\n\nFoto: Douglas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/200771468"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Divide os aruás do Pantanal com o gavião-caramujeiro, mas, ao contrário dele, não precisa de poleiros para caçar.",
+          "resposta": "📚 Fonte: Acta Oecologica (Tanaka et al., 2006)\nhttps://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Douglas Lopes (CC BY)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 Divide os aruás do Pantanal com o gavião-caramujeiro, mas, ao contrário dele, não precisa de poleiros para caçar.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Onde havia muitas palmeiras Copernicia alba, usadas como poleiro pelos gaviões, a densidade de gaviões-caramujeiros era 2,6 vezes maior. A de carões não mudou.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Onde havia muitas palmeiras Copernicia alba, usadas como poleiro pelos gaviões, a densidade de gaviões-caramujeiros era 2,6 vezes maior. A de carões não mudou.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Onde havia muitas palmeiras Copernicia alba, usadas como poleiro pelos gaviões, a densidade de gaviões-caramujeiros era 2,6 vezes maior. A de carões não mudou.\n\n📚 Fontes:\nActa Oecologica (Tanaka et al., 2006): https://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf\n📷 Douglas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-09",
+      "categoria": "ciencia",
+      "curto": "Onde há menos gaviões-caramujeiros por perto, o carão come aruás maiores, segundo um estudo no Pantanal.",
+      "longo": "Para uma das espécies de aruá, o tamanho de concha com 50% de chance de ser escolhido foi 66% maior nesses locais. Os autores sugerem que mais predadores por perto aumentam o risco e favorecem presas menores, mais fáceis de manejar.",
+      "fontes": [
+        {
+          "titulo": "Acta Oecologica (Tanaka et al., 2006)",
+          "url": "https://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf",
+          "trecho": "Limpkins consumed larger prey at low-density sites when compared with high-density sites",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tanaka et al. 2006, resumo e resultados (P. scalaris: 'snail sizes at P50 in the low-density sites were 66% larger'); 'higher densities of other predators can result in higher foraging risk, favoring the capture of smaller, easier to handle prey'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680361752/large.jpg",
+          "alt": "Dois carões caminhando juntos num capinzal, de bico comprido entreaberto. As penas são marrom-escuras, com pintas brancas no pescoço.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/372335109"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Onde há menos gaviões-caramujeiros por perto, o carão come aruás maiores, segundo um estudo no Pantanal.",
+          "resposta": "📚 Fonte: Acta Oecologica (Tanaka et al., 2006)\nhttps://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 Onde há menos gaviões-caramujeiros por perto, o carão come aruás maiores, segundo um estudo no Pantanal.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para uma das espécies de aruá, o tamanho de concha com 50% de chance de ser escolhido foi 66% maior nesses locais. Os autores sugerem que mais predadores por perto aumentam o risco e favorecem presas menores, mais fáceis de manejar.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para uma das espécies de aruá, o tamanho de concha com 50% de chance de ser escolhido foi 66% maior nesses locais. Os autores sugerem que mais predadores por perto aumentam o risco e favorecem presas menores, mais fáceis de manejar.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para uma das espécies de aruá, o tamanho de concha com 50% de chance de ser escolhido foi 66% maior nesses locais. Os autores sugerem que mais predadores por perto aumentam o risco e favorecem presas menores, mais fáceis de manejar.\n\n📚 Fontes:\nActa Oecologica (Tanaka et al., 2006): https://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-10",
+      "categoria": "reproducao",
+      "curto": "Faz um ninho grande, como um cesto fundo, sobre a vegetação alta dos brejos, e põe de 3 a 6 ovos.",
+      "longo": "Os ovos são cor de creme, com manchas marrons. Na Flórida, há ninhos desde a superfície de plantas flutuantes até o alto de árvores.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carao",
+          "trecho": "Faz ninho grande, como um cesto profundo, depositado sobre a vegetação alta dentro de brejos.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "National Park Service (EUA)",
+          "url": "https://www.nps.gov/ever/learn/nature/limpkin.htm",
+          "trecho": "Limpkins nest in a variety of habitats, from on top of the surface of floating vegetation",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 'Põe de três a seis ovos de cor creme com manchas marrons.'; NPS: ninhos de plantas flutuantes até o alto de árvores"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613423443/large.jpg",
+          "alt": "Carão andando na grama com um caramujo escuro preso na ponta do bico comprido e curvo. A plumagem é marrom-escura, com pintas brancas no pescoço.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/337439366"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Faz um ninho grande, como um cesto fundo, sobre a vegetação alta dos brejos, e põe de 3 a 6 ovos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 Faz um ninho grande, como um cesto fundo, sobre a vegetação alta dos brejos, e põe de 3 a 6 ovos.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são cor de creme, com manchas marrons. Na Flórida, há ninhos desde a superfície de plantas flutuantes até o alto de árvores.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são cor de creme, com manchas marrons. Na Flórida, há ninhos desde a superfície de plantas flutuantes até o alto de árvores.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos são cor de creme, com manchas marrons. Na Flórida, há ninhos desde a superfície de plantas flutuantes até o alto de árvores.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carao\nNational Park Service (EUA): https://www.nps.gov/ever/learn/nature/limpkin.htm\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-11",
+      "categoria": "ciencia",
+      "curto": "No estômago de carões atropelados no Rio Grande do Sul, quase metade do volume era matéria vegetal, além de aruás.",
+      "longo": "O estudo, preliminar, analisou só dois carões mortos na BR-471, perto da Estação Ecológica do Taim. Os autores acham que a vegetação foi ingerida de forma involuntária, talvez dentro do tubo digestivo dos próprios caramujos.",
+      "fontes": [
+        {
+          "titulo": "Congresso de Ecologia do Brasil (Pinto et al., 2011)",
+          "url": "https://seb-ecologia.org.br/revistas/indexar/anais/xceb/resumos/1841.pdf",
+          "trecho": "A vegetação representou praticamente a metade do volume nos estômagos examinados em ambas as espécies.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do X Congresso de Ecologia do Brasil (FURG): dois carões e três gaviões-caramujeiros atropelados na BR-471, perto da ESEC Taim; itens: partes de Pomacea canaliculata e matéria vegetal; 'é possível que esse material estivesse no trato digestivo dos moluscos'. O site tem certificado vencido; baixei com curl -k"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354283701/large.jpeg",
+          "alt": "Carão no meio de vegetação baixa e úmida, com plantas de folhas redondas e uma flor lilás. O pescoço é riscado de branco e o bico é amarelado com a ponta escura.\n\nFoto: Douglas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/200771468"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No estômago de carões atropelados no Rio Grande do Sul, quase metade do volume era matéria vegetal, além de aruás.",
+          "resposta": "📚 Fonte: Congresso de Ecologia do Brasil (Pinto et al., 2011)\nhttps://seb-ecologia.org.br/revistas/indexar/anais/xceb/resumos/1841.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Douglas Lopes (CC BY)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 No estômago de carões atropelados no Rio Grande do Sul, quase metade do volume era matéria vegetal, além de aruás.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, preliminar, analisou só dois carões mortos na BR-471, perto da Estação Ecológica do Taim. Os autores acham que a vegetação foi ingerida de forma involuntária, talvez dentro do tubo digestivo dos próprios caramujos.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, preliminar, analisou só dois carões mortos na BR-471, perto da Estação Ecológica do Taim. Os autores acham que a vegetação foi ingerida de forma involuntária, talvez dentro do tubo digestivo dos próprios caramujos.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, preliminar, analisou só dois carões mortos na BR-471, perto da Estação Ecológica do Taim. Os autores acham que a vegetação foi ingerida de forma involuntária, talvez dentro do tubo digestivo dos próprios caramujos.\n\n📚 Fontes:\nCongresso de Ecologia do Brasil (Pinto et al., 2011): https://seb-ecologia.org.br/revistas/indexar/anais/xceb/resumos/1841.pdf\n📷 Douglas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-12",
+      "categoria": "aparencia",
+      "curto": "Mede até 70 cm de comprimento, e dois adultos encontrados no Rio Grande do Sul pesavam em média 930 g.",
+      "longo": "O peso vem de um estudo com carões mortos na estrada perto do Taim (RS). O bico tem a mandíbula amarela.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carao",
+          "trecho": "O carão mede até 70 cm de comprimento",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Congresso de Ecologia do Brasil (Pinto et al., 2011)",
+          "url": "https://seb-ecologia.org.br/revistas/indexar/anais/xceb/resumos/1841.pdf",
+          "trecho": "dois indivíduos de A. guarauna (adultos, sendo uma fêmea e um indeterminado, com comprimento corpóreo total médio de 70 cm e massa média de 930 g)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves ('bico com mandíbula amarela'); Pinto et al. 2011, Material e métodos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680361752/large.jpg",
+          "alt": "Dois carões caminhando juntos num capinzal, de bico comprido entreaberto. As penas são marrom-escuras, com pintas brancas no pescoço.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/372335109"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede até 70 cm de comprimento, e dois adultos encontrados no Rio Grande do Sul pesavam em média 930 g.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 Mede até 70 cm de comprimento, e dois adultos encontrados no Rio Grande do Sul pesavam em média 930 g.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O peso vem de um estudo com carões mortos na estrada perto do Taim (RS). O bico tem a mandíbula amarela.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O peso vem de um estudo com carões mortos na estrada perto do Taim (RS). O bico tem a mandíbula amarela.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O peso vem de um estudo com carões mortos na estrada perto do Taim (RS). O bico tem a mandíbula amarela.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carao\nCongresso de Ecologia do Brasil (Pinto et al., 2011): https://seb-ecologia.org.br/revistas/indexar/anais/xceb/resumos/1841.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-13",
+      "categoria": "comportamento",
+      "curto": "Costuma andar sozinho, às vezes em grupos maiores em poças de lama, e é ativo principalmente à noite.",
+      "longo": "Também fica ativo durante o dia. Na Flórida, procura comida em pequenos grupos de carões e não se mistura com outras aves pernaltas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carao",
+          "trecho": "Vive solitário, eventualmente em grupos maiores, em poças de lama.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "National Park Service (EUA)",
+          "url": "https://www.nps.gov/ever/learn/nature/limpkin.htm",
+          "trecho": "They forage in small groups with other limpkins and do not associate with other species of wading birds.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 'É principalmente noturno, embora também ativo durante o dia.'; NPS"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613423443/large.jpg",
+          "alt": "Carão andando na grama com um caramujo escuro preso na ponta do bico comprido e curvo. A plumagem é marrom-escura, com pintas brancas no pescoço.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/337439366"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Costuma andar sozinho, às vezes em grupos maiores em poças de lama, e é ativo principalmente à noite.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carao\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 Costuma andar sozinho, às vezes em grupos maiores em poças de lama, e é ativo principalmente à noite.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também fica ativo durante o dia. Na Flórida, procura comida em pequenos grupos de carões e não se mistura com outras aves pernaltas.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também fica ativo durante o dia. Na Flórida, procura comida em pequenos grupos de carões e não se mistura com outras aves pernaltas.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também fica ativo durante o dia. Na Flórida, procura comida em pequenos grupos de carões e não se mistura com outras aves pernaltas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carao\nNational Park Service (EUA): https://www.nps.gov/ever/learn/nature/limpkin.htm\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-14",
+      "categoria": "habitat",
+      "curto": "Aparece até no Seridó potiguar, no semiárido: está na lista ilustrada de aves de Caicó (RN).",
+      "longo": "A lista foi publicada pelo Field Museum, de Chicago. Na mesma lista aparece o gavião-caramujeiro, outra ave que come aruás.",
+      "fontes": [
+        {
+          "titulo": "Field Museum – Aves de Caicó (RN)",
+          "url": "https://fm-digital-assets.fieldmuseum.org/3534/345/1740_BRASIL_AVES_do_Municipio_de_Caico.pdf",
+          "trecho": "Região do Seridó Potiguar, Estado do Rio Grande do Norte, BRASIL AVES do município de Caicó ... 30 Aramus guarauna ARAMIDAE carão (LC)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia de campo do Field Museum (PDF): fotos 30 e 31 de Aramus guarauna; fotos 8 e 9 de Rostrhamus sociabilis (gavião-caramujeiro), cuja dieta de aruás está em Tanaka et al. 2006"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354283701/large.jpeg",
+          "alt": "Carão no meio de vegetação baixa e úmida, com plantas de folhas redondas e uma flor lilás. O pescoço é riscado de branco e o bico é amarelado com a ponta escura.\n\nFoto: Douglas Lopes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/200771468"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Aparece até no Seridó potiguar, no semiárido: está na lista ilustrada de aves de Caicó (RN).",
+          "resposta": "📚 Fonte: Field Museum – Aves de Caicó (RN)\nhttps://fm-digital-assets.fieldmuseum.org/3534/345/1740_BRASIL_AVES_do_Municipio_de_Caico.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Douglas Lopes (CC BY)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 Aparece até no Seridó potiguar, no semiárido: está na lista ilustrada de aves de Caicó (RN).",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista foi publicada pelo Field Museum, de Chicago. Na mesma lista aparece o gavião-caramujeiro, outra ave que come aruás.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista foi publicada pelo Field Museum, de Chicago. Na mesma lista aparece o gavião-caramujeiro, outra ave que come aruás.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista foi publicada pelo Field Museum, de Chicago. Na mesma lista aparece o gavião-caramujeiro, outra ave que come aruás.\n\n📚 Fontes:\nField Museum – Aves de Caicó (RN): https://fm-digital-assets.fieldmuseum.org/3534/345/1740_BRASIL_AVES_do_Municipio_de_Caico.pdf\n📷 Douglas Lopes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-15",
+      "categoria": "habitat",
+      "curto": "Vive da Flórida, nos Estados Unidos, e do México até a Argentina e a Bolívia.",
+      "longo": "No Pantanal, ele divide os aruás com o gavião-caramujeiro, que tem área parecida: da Flórida e do México à Argentina e ao Uruguai.",
+      "fontes": [
+        {
+          "titulo": "Acta Oecologica (Tanaka et al., 2006)",
+          "url": "https://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf",
+          "trecho": "The limpkin is distributed from Florida and Mexico to Argentina and Bolivia.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tanaka et al. 2006, introdução: carão da Flórida e México à Argentina e Bolívia; gavião-caramujeiro 'from Florida and Mexico to Argentina and Uruguay' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680361752/large.jpg",
+          "alt": "Dois carões caminhando juntos num capinzal, de bico comprido entreaberto. As penas são marrom-escuras, com pintas brancas no pescoço.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/372335109"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive da Flórida, nos Estados Unidos, e do México até a Argentina e a Bolívia.",
+          "resposta": "📚 Fonte: Acta Oecologica (Tanaka et al., 2006)\nhttps://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 Vive da Flórida, nos Estados Unidos, e do México até a Argentina e a Bolívia.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, ele divide os aruás com o gavião-caramujeiro, que tem área parecida: da Flórida e do México à Argentina e ao Uruguai.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, ele divide os aruás com o gavião-caramujeiro, que tem área parecida: da Flórida e do México à Argentina e ao Uruguai.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, ele divide os aruás com o gavião-caramujeiro, que tem área parecida: da Flórida e do México à Argentina e ao Uruguai.\n\n📚 Fontes:\nActa Oecologica (Tanaka et al., 2006): https://www.riparia.ufscar.br/pt-br/assets/arquivos/artigos-ensino/2006-tanaka-et-al-poleiros.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "carao-16",
+      "categoria": "conservacao",
+      "curto": "Está classificado como Pouco Preocupante na avaliação nacional de risco de extinção do ICMBio, de 2014.",
+      "longo": "O carão não está na lista nacional de fauna ameaçada publicada em 2026. Ele caça os aruás na vegetação densa ou no fundo de lagos rasos, sem mergulhar.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "\"name\":\"Aramus guarauna (Linnaeus, 1766)\",\"commonName\":\"carão\" ... {\"key\":\"status\",\"value\":\"LC\"},{\"key\":\"statusSource\",\"value\":\"Pouco Preocupante\"},{\"key\":\"year\",\"value\":\"2014\"}",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carao",
+          "trecho": "Captura os aruás na vegetação densa ou mesmo no fundo de lagos rasos, sem mergulhar,",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "cópia local da lista SiBBr drt1572557301581 (o site dá 403), item 442280; ausência na Portaria 1.704/2026 conferida no texto extraído; habitat no WikiAves (pântanos, campos alagados, margens de rios) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613423443/large.jpg",
+          "alt": "Carão andando na grama com um caramujo escuro preso na ponta do bico comprido e curvo. A plumagem é marrom-escura, com pintas brancas no pescoço.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/337439366"
+        },
+        "bluesky": {
+          "principal": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Está classificado como Pouco Preocupante na avaliação nacional de risco de extinção do ICMBio, de 2014.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/7\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Carão (Aramus guarauna)\n\n💡 Está classificado como Pouco Preocupante na avaliação nacional de risco de extinção do ICMBio, de 2014.",
+        "threads": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O carão não está na lista nacional de fauna ameaçada publicada em 2026. Ele caça os aruás na vegetação densa ou no fundo de lagos rasos, sem mergulhar.",
+        "mastodon": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O carão não está na lista nacional de fauna ameaçada publicada em 2026. Ele caça os aruás na vegetação densa ou no fundo de lagos rasos, sem mergulhar.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Carão\n🔬 Aramus guarauna\n🌳 Caatinga · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O carão não está na lista nacional de fauna ameaçada publicada em 2026. Ele caça os aruás na vegetação densa ou no fundo de lagos rasos, sem mergulhar.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nWikiAves: https://www.wikiaves.com.br/wiki/carao\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 7,
+  "ids": {
+    "jbrj": "226595",
+    "inaturalist": 7,
+    "wikidata": "Q725276"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 1.08,
+        "unidade": "kg",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Aramus guarauna)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "onívoro",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área úmida",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Aramus guarauna)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

@@ -143,7 +143,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "Eston 1993 (Papéis Avulsos de Zoologia 38(9), MZUSP), seção 5 e Conclusões: 77 dias (macho), 82 dias (cópula), 103 dias (postura com sucesso); campo em fazendas de Campinas"
+        "nota": "Eston 1993 (Papéis Avulsos de Zoologia 38(9), MZUSP), seção 5 e Conclusões: 77 dias (macho), 82 dias (cópula), 103 dias (postura com sucesso); campo em fazendas de Campinas | validador: conferido na fonte (atômico)"
       },
       "id": "fogo-apagou-04",
       "posts": {
@@ -175,7 +175,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "Eston 1993, seção 2 (Nest building): macho leva um pedaço por vez, pousa nas costas da fêmea; fêmea arruma; ninho em três dias consecutivos"
+        "nota": "Eston 1993, seção 2 (Nest building): macho leva um pedaço por vez, pousa nas costas da fêmea; fêmea arruma; ninho em três dias consecutivos | validador: conferido na fonte (atômico)"
       },
       "id": "fogo-apagou-05",
       "posts": {
@@ -207,7 +207,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "resumo na Springer: playback de wing trills vs. vocalizações da própria espécie e da southern house wren (corruíra); ressalva dos autores sobre qualquer som de decolagem"
+        "nota": "resumo na Springer: playback de wing trills vs. vocalizações da própria espécie e da southern house wren (corruíra); ressalva dos autores sobre qualquer som de decolagem | validador: conferido no resumo (atômico); texto completo fechado"
       },
       "id": "fogo-apagou-06",
       "posts": {
@@ -399,7 +399,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "WikiAves, introdução: nome como tradução do canto, fogo-pagô (onomatopeico), composição de Sá e Guarabyra e versos cantados por Luiz Gonzaga"
+        "nota": "WikiAves, introdução: nome como tradução do canto, fogo-pagô (onomatopeico), composição de Sá e Guarabyra e versos cantados por Luiz Gonzaga | validador: conferido na fonte (atômico)"
       },
       "id": "fogo-apagou-12",
       "posts": {
@@ -629,7 +629,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "WikiAves, seção Hábitos (declínio em SP atribuído por muitos à avoante); status LC 2014 na cópia local do SiBBr (drt1572557301581)"
+        "nota": "WikiAves, seção Hábitos (declínio em SP atribuído por muitos à avoante); status LC 2014 na cópia local do SiBBr (drt1572557301581) | validador: conferido na fonte (atômico)"
       },
       "id": "fogo-apagou-19",
       "posts": {
@@ -678,5 +678,59 @@
       "descricao": "Uma rolinha pequena andando no meio de um gramado verde com folhas secas caídas. Ela aparece de lado, com o corpo amarronzado e a cauda comprida, e o gramado ocupa quase toda a imagem."
     }
   ],
-  "inaturalist_taxon_id": 3564
+  "inaturalist_taxon_id": 3564,
+  "ids": {
+    "jbrj": "226216",
+    "inaturalist": 3564,
+    "wikidata": "Q1259412"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 52.9,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Columbina squammata)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "plantas e sementes",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área modificada pelo homem",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Columbina squammata)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
 }

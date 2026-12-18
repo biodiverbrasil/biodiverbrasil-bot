@@ -1,0 +1,836 @@
+{
+  "id": "biguatinga",
+  "nome": "biguatinga",
+  "artigo": "a",
+  "cientifico": "Anhinga anhinga",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "carará",
+    "calmaria",
+    "maria-preta",
+    "peru-d'água",
+    "mergulhão-serpente",
+    "biguá-bicolor",
+    "anhinga",
+    "arará",
+    "meuá",
+    "miuá",
+    "muiá"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Não ameaçada: não consta do Anexo I da Portaria MMA 1.704/2026 (busca por 'Anhinga' e 'Anhingidae' no texto extraído do PDF em 18/12/2026: 0 ocorrências; os Suliformes listados são só Fregata minor, Fregata trinitatis e Sula sula). Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida na cópia local da lista do Livro Vermelho no SiBBr (drt1572557301581, item 'Anhinga anhinga (Linnaeus, 1766)', nome comum 'biguatinga', status LC, ano 2014). A base integrada (fontes/base/visao.jsonl) indica que é ameaçada no estado do RJ (VU), sem fonte aberta por mim. Biomas: o WikiAves (com base no CBRO) diz 'Presente em todo o Brasil'; marquei os seis biomas terrestres e deixei fora o Marinho-costeiro porque a mesma fonte diz que é 'mais raro na orla marítima'. Não é endêmica: ocorre do sul dos Estados Unidos ao sul da América do Sul."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335713468/large.jpg",
+      "autor": "Philipp Hoenle",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/191376302",
+      "largura": 1872,
+      "altura": 2048,
+      "descricao": "Uma biguatinga pousada na ponta de um tronco seco, com o pescoço comprido esticado para cima e o bico pontudo aberto. O peito e as costas são escuros, as asas têm estrias claras e a cauda longa pende para baixo. Ao fundo há capim verde e uma margem de terra."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601975360/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/331789866",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma biguatinga de cabeça e pescoço claros, acinzentados, pousada num galho, de perfil e de costas. As asas e a cauda comprida são negro-azuladas com desenhos prateados, e o bico é amarelado e pontudo como um punhal. O fundo é um emaranhado escuro de galhos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20084918/large.jpg",
+      "autor": "Pedro Henrique Maloso Ramos",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/13643263",
+      "largura": 2048,
+      "altura": 1611,
+      "descricao": "Uma biguatinga negra, meio escondida entre folhas verdes, com as penas da cabeça e da nuca eriçadas como um topete. Ao redor do olho há pele azul-esverdeada, o bico é alaranjado e as costas têm manchas brancas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599267772/large.jpg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/330474640",
+      "largura": 1500,
+      "altura": 999,
+      "descricao": "Uma biguatinga pousada num galho seco em frente a uma folhagem densa, com o pescoço e o peito cor de creme, como nas fêmeas, e o corpo e a cauda negros. O pescoço está esticado para cima e o bico amarelo aponta para o lado."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "biguatinga-01",
+      "categoria": "curiosidade",
+      "curto": "Quando nada, deixa só a cabeça e um pedaço do pescoço fora d'água, e pode ser confundida com uma cobra-d'água.",
+      "longo": "A cabeça é tão estreita que parece continuação do pescoço. Nadando assim, com o bico apontado quase para cima, a ave dá a impressão de ser uma cobra-d'água. Um dos seus nomes populares é mergulhão-serpente.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/biguatinga",
+          "trecho": "somente a cabeça, que é tão estreita que parece continuação do pescoço, dando a impressão de ser uma cobra-d'água; quando nada nessa posição mantém o bico levantado quase na vertical",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Hábitos (cabeça e pescoço emersos, impressão de cobra-d'água, bico quase vertical) e abertura (nome mergulhão-serpente) | validador: a origem do nome \"mergulhão-serpente\" era dedução"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335713468/large.jpg",
+          "alt": "Uma biguatinga pousada na ponta de um tronco seco, com o pescoço comprido esticado para cima e o bico pontudo aberto. O peito e as costas são escuros, as asas têm estrias claras e a cauda longa pende para baixo. Ao fundo há capim verde e uma margem de terra.\n\nFoto: Philipp Hoenle (CC0), via iNaturalist: https://www.inaturalist.org/observations/191376302"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando nada, deixa só a cabeça e um pedaço do pescoço fora d'água, e pode ser confundida com uma cobra-d'água.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/biguatinga\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Philipp Hoenle (CC0)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Quando nada, deixa só a cabeça e um pedaço do pescoço fora d'água, e pode ser confundida com uma cobra-d'água.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cabeça é tão estreita que parece continuação do pescoço. Nadando assim, com o bico apontado quase para cima, a ave dá a impressão de ser uma cobra-d'água. Um dos seus nomes populares é mergulhão-serpente.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cabeça é tão estreita que parece continuação do pescoço. Nadando assim, com o bico apontado quase para cima, a ave dá a impressão de ser uma cobra-d'água. Um dos seus nomes populares é mergulhão-serpente.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cabeça é tão estreita que parece continuação do pescoço. Nadando assim, com o bico apontado quase para cima, a ave dá a impressão de ser uma cobra-d'água. Um dos seus nomes populares é mergulhão-serpente.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/biguatinga\n📷 Philipp Hoenle (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-02",
+      "categoria": "aparencia",
+      "curto": "As penas não são impermeáveis: encharcam e deixam a ave pesada, o que ajuda a mergulhar.",
+      "longo": "A biguatinga não tem a glândula uropigiana, que produz o óleo que protege as penas dos patos. As penas acumulam água e a ave flutua mal, mas isso torna o mergulho mais eficiente.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/biguatinga",
+          "trecho": "Não possui glândula uropigiana, sendo assim, suas penas não são impermeáveis como as dos patos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características: sem glândula uropigiana, penas armazenam água, má flutuação, mergulho mais eficiente | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601975360/large.jpg",
+          "alt": "Uma biguatinga de cabeça e pescoço claros, acinzentados, pousada num galho, de perfil e de costas. As asas e a cauda comprida são negro-azuladas com desenhos prateados, e o bico é amarelado e pontudo como um punhal. O fundo é um emaranhado escuro de galhos.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331789866"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As penas não são impermeáveis: encharcam e deixam a ave pesada, o que ajuda a mergulhar.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/biguatinga\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 As penas não são impermeáveis: encharcam e deixam a ave pesada, o que ajuda a mergulhar.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A biguatinga não tem a glândula uropigiana, que produz o óleo que protege as penas dos patos. As penas acumulam água e a ave flutua mal, mas isso torna o mergulho mais eficiente.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A biguatinga não tem a glândula uropigiana, que produz o óleo que protege as penas dos patos. As penas acumulam água e a ave flutua mal, mas isso torna o mergulho mais eficiente.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A biguatinga não tem a glândula uropigiana, que produz o óleo que protege as penas dos patos. As penas acumulam água e a ave flutua mal, mas isso torna o mergulho mais eficiente.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/biguatinga\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-03",
+      "categoria": "alimentacao",
+      "curto": "Não pega o peixe com o bico: espeta. As bordas do bico têm serrilhas voltadas para trás.",
+      "longo": "Ela nada devagar debaixo d'água com o pescoço dobrado e dispara o bico para a frente, espetando a presa com uma ou com as duas partes do bico. As serrilhas apontam para trás nas bordas da ponta.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Ornitol. (Sazima & D'Angelo, 2015)",
+          "url": "https://link.springer.com/article/10.1007/BF03544312",
+          "trecho": "swimming slowly with the neck held in a kink ready to dart the bill forward to spear prey with one or both mandibles, which have serrations pointing backwards on distal edges",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sazima & D'Angelo 2015 (Revista Brasileira de Ornitologia 23(4)), introdução, PDF aberto: nado lento, pescoço dobrado, presa espetada, serrilhas para trás"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20084918/large.jpg",
+          "alt": "Uma biguatinga negra, meio escondida entre folhas verdes, com as penas da cabeça e da nuca eriçadas como um topete. Ao redor do olho há pele azul-esverdeada, o bico é alaranjado e as costas têm manchas brancas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/13643263"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não pega o peixe com o bico: espeta. As bordas do bico têm serrilhas voltadas para trás.",
+          "resposta": "📚 Fonte: Rev. Bras. Ornitol. (Sazima & D'Angelo, 2015)\nhttps://link.springer.com/article/10.1007/BF03544312\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Não pega o peixe com o bico: espeta. As bordas do bico têm serrilhas voltadas para trás.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela nada devagar debaixo d'água com o pescoço dobrado e dispara o bico para a frente, espetando a presa com uma ou com as duas partes do bico. As serrilhas apontam para trás nas bordas da ponta.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela nada devagar debaixo d'água com o pescoço dobrado e dispara o bico para a frente, espetando a presa com uma ou com as duas partes do bico. As serrilhas apontam para trás nas bordas da ponta.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela nada devagar debaixo d'água com o pescoço dobrado e dispara o bico para a frente, espetando a presa com uma ou com as duas partes do bico. As serrilhas apontam para trás nas bordas da ponta.\n\n📚 Fontes:\nRev. Bras. Ornitol. (Sazima & D'Angelo, 2015): https://link.springer.com/article/10.1007/BF03544312\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-04",
+      "categoria": "comportamento",
+      "curto": "Abre as asas ao sol de costas para ele, para se aquecer: seu metabolismo é baixo e ela perde calor rápido.",
+      "longo": "Segundo o Parque Nacional dos Everglades (EUA), a postura de asas abertas é vista sobretudo com sol forte e temperatura fresca. A energia do sol compensa o pouco calor que o corpo produz e a perda alta de calor, já que faltam penas isolantes.",
+      "fontes": [
+        {
+          "titulo": "Everglades National Park (NPS)",
+          "url": "https://www.nps.gov/ever/learn/nature/anhinga.htm",
+          "trecho": "The spread-wing posture allows them to absorb solar energy to supplement their low metabolic heat production and to offset their high rate of heat loss.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página do NPS (Everglades): costas para o sol, sol forte e frio, metabolismo baixo, perda de calor alta, falta da camada isolante de penas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599267772/large.jpg",
+          "alt": "Uma biguatinga pousada num galho seco em frente a uma folhagem densa, com o pescoço e o peito cor de creme, como nas fêmeas, e o corpo e a cauda negros. O pescoço está esticado para cima e o bico amarelo aponta para o lado.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330474640"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Abre as asas ao sol de costas para ele, para se aquecer: seu metabolismo é baixo e ela perde calor rápido.",
+          "resposta": "📚 Fonte: Everglades National Park (NPS)\nhttps://www.nps.gov/ever/learn/nature/anhinga.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Abre as asas ao sol de costas para ele, para se aquecer: seu metabolismo é baixo e ela perde calor rápido.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o Parque Nacional dos Everglades (EUA), a postura de asas abertas é vista sobretudo com sol forte e temperatura fresca. A energia do sol compensa o pouco calor que o corpo produz e a perda alta de calor, já que faltam penas isolantes.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o Parque Nacional dos Everglades (EUA), a postura de asas abertas é vista sobretudo com sol forte e temperatura fresca. A energia do sol compensa o pouco calor que o corpo produz e a perda alta de calor, já que faltam penas isolantes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o Parque Nacional dos Everglades (EUA), a postura de asas abertas é vista sobretudo com sol forte e temperatura fresca. A energia do sol compensa o pouco calor que o corpo produz e a perda alta de calor, já que faltam penas isolantes.\n\n📚 Fontes:\nEverglades National Park (NPS): https://www.nps.gov/ever/learn/nature/anhinga.htm\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-05",
+      "categoria": "conservacao",
+      "curto": "Num parque de Campinas (SP), biguatingas espetaram lixo, provavelmente confundido com peixe: foram 21 casos registrados.",
+      "longo": "Pesquisadores da Unicamp viram pedaços de plástico, corda, pano e algodão presos no bico serrilhado. O lixo atrapalhava o nado e a pesca, e algumas aves passaram de 1 a 17 dias tentando se livrar dele.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Ornitol. (Sazima & D'Angelo, 2015)",
+          "url": "https://link.springer.com/article/10.1007/BF03544312",
+          "trecho": "Herein we report 21 instances of inedible objects stuck in the bill of Anhinga (Anhinga anhinga), a fish-eating waterbird which has the cutting edges of the mandible serrated.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sazima & D'Angelo 2015, resumo e métodos: Parque Ecológico de Campinas, 21 casos, plástico/corda/algodão, arrasto, 1 a 17 dias para limpar o bico; os autores acham que as aves confundem o lixo com peixe"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335713468/large.jpg",
+          "alt": "Uma biguatinga pousada na ponta de um tronco seco, com o pescoço comprido esticado para cima e o bico pontudo aberto. O peito e as costas são escuros, as asas têm estrias claras e a cauda longa pende para baixo. Ao fundo há capim verde e uma margem de terra.\n\nFoto: Philipp Hoenle (CC0), via iNaturalist: https://www.inaturalist.org/observations/191376302"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num parque de Campinas (SP), biguatingas espetaram lixo, provavelmente confundido com peixe: foram 21 casos registrados.",
+          "resposta": "📚 Fonte: Rev. Bras. Ornitol. (Sazima & D'Angelo, 2015)\nhttps://link.springer.com/article/10.1007/BF03544312\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Philipp Hoenle (CC0)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Num parque de Campinas (SP), biguatingas espetaram lixo, provavelmente confundido com peixe: foram 21 casos registrados.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da Unicamp viram pedaços de plástico, corda, pano e algodão presos no bico serrilhado. O lixo atrapalhava o nado e a pesca, e algumas aves passaram de 1 a 17 dias tentando se livrar dele.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da Unicamp viram pedaços de plástico, corda, pano e algodão presos no bico serrilhado. O lixo atrapalhava o nado e a pesca, e algumas aves passaram de 1 a 17 dias tentando se livrar dele.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores da Unicamp viram pedaços de plástico, corda, pano e algodão presos no bico serrilhado. O lixo atrapalhava o nado e a pesca, e algumas aves passaram de 1 a 17 dias tentando se livrar dele.\n\n📚 Fontes:\nRev. Bras. Ornitol. (Sazima & D'Angelo, 2015): https://link.springer.com/article/10.1007/BF03544312\n📷 Philipp Hoenle (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-06",
+      "categoria": "reproducao",
+      "curto": "Se o ninho é ameaçado, os filhotes se jogam na água, de 4 a 6 metros de altura, e fogem mergulhando.",
+      "longo": "O ninho costuma ficar num ramo sobre a água. Depois de nadar para longe, os filhotes conseguem sair da água e subir de volta ao ninho.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/biguatinga",
+          "trecho": "Quando ameaçados, os filhotes de plumagem alva podem se lançar à água abaixo do ninho (a uma altura de 4 a 6 metros), fugindo em mergulho.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Anhinga_anhinga/",
+          "trecho": "if threatened, are able to drop into the water and swim away, later climbing out of the water and back into the nest",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução (4 a 6 m, ninho em ramo sobre a água); ADW, Reproduction (nadam para longe e voltam ao ninho)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601975360/large.jpg",
+          "alt": "Uma biguatinga de cabeça e pescoço claros, acinzentados, pousada num galho, de perfil e de costas. As asas e a cauda comprida são negro-azuladas com desenhos prateados, e o bico é amarelado e pontudo como um punhal. O fundo é um emaranhado escuro de galhos.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331789866"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Se o ninho é ameaçado, os filhotes se jogam na água, de 4 a 6 metros de altura, e fogem mergulhando.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/biguatinga\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Se o ninho é ameaçado, os filhotes se jogam na água, de 4 a 6 metros de altura, e fogem mergulhando.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho costuma ficar num ramo sobre a água. Depois de nadar para longe, os filhotes conseguem sair da água e subir de volta ao ninho.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho costuma ficar num ramo sobre a água. Depois de nadar para longe, os filhotes conseguem sair da água e subir de volta ao ninho.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho costuma ficar num ramo sobre a água. Depois de nadar para longe, os filhotes conseguem sair da água e subir de volta ao ninho.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/biguatinga\nAnimal Diversity Web: https://animaldiversity.org/accounts/Anhinga_anhinga/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-07",
+      "categoria": "cultura",
+      "curto": "O nome vem do tupi: \"anhinga\" quer dizer cabecinha, e \"biguatinga\", biguá branco.",
+      "longo": "\"Anhinga\", que virou o nome científico, se refere à cabeça pequena da ave. Já \"biguatinga\" compara a ave ao biguá, com quem ela se parece, mas lembra as asas esbranquiçadas que o biguá não tem.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/biguatinga",
+          "trecho": "do tupi anhinga = cabecinha. ⇒ Ave com cabeça pequena ... apresenta asas esbranquiçadas (em tupi, “biguatinga” significa “biguá branco”)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Nome Científico e Características"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20084918/large.jpg",
+          "alt": "Uma biguatinga negra, meio escondida entre folhas verdes, com as penas da cabeça e da nuca eriçadas como um topete. Ao redor do olho há pele azul-esverdeada, o bico é alaranjado e as costas têm manchas brancas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/13643263"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome vem do tupi: \"anhinga\" quer dizer cabecinha, e \"biguatinga\", biguá branco.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/biguatinga\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 O nome vem do tupi: \"anhinga\" quer dizer cabecinha, e \"biguatinga\", biguá branco.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 \"Anhinga\", que virou o nome científico, se refere à cabeça pequena da ave. Já \"biguatinga\" compara a ave ao biguá, com quem ela se parece, mas lembra as asas esbranquiçadas que o biguá não tem.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 \"Anhinga\", que virou o nome científico, se refere à cabeça pequena da ave. Já \"biguatinga\" compara a ave ao biguá, com quem ela se parece, mas lembra as asas esbranquiçadas que o biguá não tem.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 \"Anhinga\", que virou o nome científico, se refere à cabeça pequena da ave. Já \"biguatinga\" compara a ave ao biguá, com quem ela se parece, mas lembra as asas esbranquiçadas que o biguá não tem.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/biguatinga\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-08",
+      "categoria": "ciencia",
+      "curto": "O pescoço tem uma \"dobradiça\" formada pela 8ª e 9ª vértebras, que permite o bote rápido sobre a presa.",
+      "longo": "O corpo lembra o de um biguá, mas o movimento de caça da cabeça e do pescoço se parece mais com o de uma garça. O WikiAves conta 20 vértebras no pescoço fino e comprido da biguatinga.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Anhinga_anhinga/",
+          "trecho": "In the neck, the 8th and 9th cervical vertebrae create a hinge-like apparatus that allows the quick catching of prey.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/biguatinga",
+          "trecho": "Apresenta o pescoço fino e muito longo (20 vértebras), tipicamente angulado medialmente.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Physical Description (dobradiça 8ª/9ª vértebras; ação de caça da cabeça e pescoço 'more similar to a heron'); WikiAves (20 vértebras)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599267772/large.jpg",
+          "alt": "Uma biguatinga pousada num galho seco em frente a uma folhagem densa, com o pescoço e o peito cor de creme, como nas fêmeas, e o corpo e a cauda negros. O pescoço está esticado para cima e o bico amarelo aponta para o lado.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330474640"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O pescoço tem uma \"dobradiça\" formada pela 8ª e 9ª vértebras, que permite o bote rápido sobre a presa.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Anhinga_anhinga/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 O pescoço tem uma \"dobradiça\" formada pela 8ª e 9ª vértebras, que permite o bote rápido sobre a presa.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo lembra o de um biguá, mas o movimento de caça da cabeça e do pescoço se parece mais com o de uma garça. O WikiAves conta 20 vértebras no pescoço fino e comprido da biguatinga.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo lembra o de um biguá, mas o movimento de caça da cabeça e do pescoço se parece mais com o de uma garça. O WikiAves conta 20 vértebras no pescoço fino e comprido da biguatinga.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo lembra o de um biguá, mas o movimento de caça da cabeça e do pescoço se parece mais com o de uma garça. O WikiAves conta 20 vértebras no pescoço fino e comprido da biguatinga.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Anhinga_anhinga/\nWikiAves: https://www.wikiaves.com.br/wiki/biguatinga\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-09",
+      "categoria": "habitat",
+      "curto": "No Pantanal, há os \"viveiros pretos\", colônias de ninhos de aves escuras como a biguatinga, e os \"viveiros brancos\".",
+      "longo": "Os viveiros pretos reúnem biguás, biguatingas e garças escuras; os brancos, colhereiros, cabeças-secas e garças-brancas. Segundo um estudo de 1995, as aves escuras fazem ninho mais cedo, quando as águas começam a baixar, e as brancas no inverno.",
+      "fontes": [
+        {
+          "titulo": "Iheringia (Willis, 1995)",
+          "url": "https://archive.org/download/biostor-80189/biostor-80189.pdf",
+          "trecho": "White waterbirds form nest colonies in winter (July-September) with low water leveis in the Bolivian-Brazilian \"Pantanal\", dark-colored species separate colonies earlier in the fali as waters recede.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Willis 1995, Iheringia Sér. Zool. 78: 95-97 (PDF no archive.org/BioStor): viveiros pretos (Phalacrocorax brasilianus, Anhinga anhinga, Ardea cocoi, Nycticorax nycticorax) e brancos (Platalea ajaja, Mycteria americana, Egretta alba); fenômeno que entrou no folclore local"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335713468/large.jpg",
+          "alt": "Uma biguatinga pousada na ponta de um tronco seco, com o pescoço comprido esticado para cima e o bico pontudo aberto. O peito e as costas são escuros, as asas têm estrias claras e a cauda longa pende para baixo. Ao fundo há capim verde e uma margem de terra.\n\nFoto: Philipp Hoenle (CC0), via iNaturalist: https://www.inaturalist.org/observations/191376302"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, há os \"viveiros pretos\", colônias de ninhos de aves escuras como a biguatinga, e os \"viveiros brancos\".",
+          "resposta": "📚 Fonte: Iheringia (Willis, 1995)\nhttps://archive.org/download/biostor-80189/biostor-80189.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Philipp Hoenle (CC0)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 No Pantanal, há os \"viveiros pretos\", colônias de ninhos de aves escuras como a biguatinga, e os \"viveiros brancos\".",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os viveiros pretos reúnem biguás, biguatingas e garças escuras; os brancos, colhereiros, cabeças-secas e garças-brancas. Segundo um estudo de 1995, as aves escuras fazem ninho mais cedo, quando as águas começam a baixar, e as brancas no inverno.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os viveiros pretos reúnem biguás, biguatingas e garças escuras; os brancos, colhereiros, cabeças-secas e garças-brancas. Segundo um estudo de 1995, as aves escuras fazem ninho mais cedo, quando as águas começam a baixar, e as brancas no inverno.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os viveiros pretos reúnem biguás, biguatingas e garças escuras; os brancos, colhereiros, cabeças-secas e garças-brancas. Segundo um estudo de 1995, as aves escuras fazem ninho mais cedo, quando as águas começam a baixar, e as brancas no inverno.\n\n📚 Fontes:\nIheringia (Willis, 1995): https://archive.org/download/biostor-80189/biostor-80189.pdf\n📷 Philipp Hoenle (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-10",
+      "categoria": "comportamento",
+      "curto": "Num lago urbano de Campinas, as fêmeas defendiam territórios de pesca, e uma delas era a dominante.",
+      "longo": "Ali as fêmeas adultas superavam os machos em 2 para 1. Os pesquisadores viram uma fêmea dominante perseguir um jovem macho até ele levantar voo.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Ornitol. (Sazima & D'Angelo, 2015)",
+          "url": "https://link.springer.com/article/10.1007/BF03544312",
+          "trecho": "At this study site, adult Anhinga females hold hunting territories, with one of them dominant (Sazima & D'Angelo 2012) and reproductively active, outnumbering males by 2:1",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sazima & D'Angelo 2015, Resultados (perseguição do jovem macho pela fêmea dominante até o voo) e Discussão (territórios das fêmeas, proporção 2:1) | validador: conferido no texto completo da cópia local (atômico); a página da Springer só mostra o resumo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601975360/large.jpg",
+          "alt": "Uma biguatinga de cabeça e pescoço claros, acinzentados, pousada num galho, de perfil e de costas. As asas e a cauda comprida são negro-azuladas com desenhos prateados, e o bico é amarelado e pontudo como um punhal. O fundo é um emaranhado escuro de galhos.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331789866"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num lago urbano de Campinas, as fêmeas defendiam territórios de pesca, e uma delas era a dominante.",
+          "resposta": "📚 Fonte: Rev. Bras. Ornitol. (Sazima & D'Angelo, 2015)\nhttps://link.springer.com/article/10.1007/BF03544312\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Num lago urbano de Campinas, as fêmeas defendiam territórios de pesca, e uma delas era a dominante.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali as fêmeas adultas superavam os machos em 2 para 1. Os pesquisadores viram uma fêmea dominante perseguir um jovem macho até ele levantar voo.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali as fêmeas adultas superavam os machos em 2 para 1. Os pesquisadores viram uma fêmea dominante perseguir um jovem macho até ele levantar voo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali as fêmeas adultas superavam os machos em 2 para 1. Os pesquisadores viram uma fêmea dominante perseguir um jovem macho até ele levantar voo.\n\n📚 Fontes:\nRev. Bras. Ornitol. (Sazima & D'Angelo, 2015): https://link.springer.com/article/10.1007/BF03544312\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-11",
+      "categoria": "conservacao",
+      "curto": "Cordas e panos presos no bico mataram quatro biguatingas de um mesmo parque em Campinas.",
+      "longo": "Uma fêmea carregou uma corda de cerca de 70 cm por 2 a 3 semanas antes de morrer. Para os autores, as aves podem ter morrido de fome ou de exaustão, e a perda de um macho pode atrasar a reprodução no lago por 2 a 3 anos.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Ornitol. (Sazima & D'Angelo, 2015)",
+          "url": "https://link.springer.com/article/10.1007/BF03544312",
+          "trecho": "Thus, anthropogenic debris caused the death of four individuals, a heavy toll for the small number of Anhingas that dwell (or dwelt) in the park.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sazima & D'Angelo 2015, Resultados e Discussão: corda de ~70 cm por 2-3 semanas, quatro mortes, fome ou exaustão possíveis, atraso de 2-3 anos na reprodução (observação pessoal dos autores)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20084918/large.jpg",
+          "alt": "Uma biguatinga negra, meio escondida entre folhas verdes, com as penas da cabeça e da nuca eriçadas como um topete. Ao redor do olho há pele azul-esverdeada, o bico é alaranjado e as costas têm manchas brancas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/13643263"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cordas e panos presos no bico mataram quatro biguatingas de um mesmo parque em Campinas.",
+          "resposta": "📚 Fonte: Rev. Bras. Ornitol. (Sazima & D'Angelo, 2015)\nhttps://link.springer.com/article/10.1007/BF03544312\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Cordas e panos presos no bico mataram quatro biguatingas de um mesmo parque em Campinas.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea carregou uma corda de cerca de 70 cm por 2 a 3 semanas antes de morrer. Para os autores, as aves podem ter morrido de fome ou de exaustão, e a perda de um macho pode atrasar a reprodução no lago por 2 a 3 anos.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea carregou uma corda de cerca de 70 cm por 2 a 3 semanas antes de morrer. Para os autores, as aves podem ter morrido de fome ou de exaustão, e a perda de um macho pode atrasar a reprodução no lago por 2 a 3 anos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea carregou uma corda de cerca de 70 cm por 2 a 3 semanas antes de morrer. Para os autores, as aves podem ter morrido de fome ou de exaustão, e a perda de um macho pode atrasar a reprodução no lago por 2 a 3 anos.\n\n📚 Fontes:\nRev. Bras. Ornitol. (Sazima & D'Angelo, 2015): https://link.springer.com/article/10.1007/BF03544312\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-12",
+      "categoria": "ciencia",
+      "curto": "Com um pedaço de corda de 10 cm no bico, uma biguatinga passou a pescar cerca de três vezes menos.",
+      "longo": "Observada por 30 minutos em duas ocasiões, a mesma ave pegava 0,2 peixe por minuto com o bico livre e 0,07 com a corda presa. Quando o lixo amarrava as duas partes do bico, ela não conseguia pescar.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Ornitol. (Sazima & D'Angelo, 2015)",
+          "url": "https://link.springer.com/article/10.1007/BF03544312",
+          "trecho": "had a foraging success of 0.2 fish per min without debris on bill, but it dropped to 0.07 fish per min after impaling a piece of rope about 10 cm long",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sazima & D'Angelo 2015, Resultados: 0,2 vs 0,07 peixe/min (razão ~2,9), corda de ~10 cm; lixo nas duas mandíbulas impede a pesca"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599267772/large.jpg",
+          "alt": "Uma biguatinga pousada num galho seco em frente a uma folhagem densa, com o pescoço e o peito cor de creme, como nas fêmeas, e o corpo e a cauda negros. O pescoço está esticado para cima e o bico amarelo aponta para o lado.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330474640"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com um pedaço de corda de 10 cm no bico, uma biguatinga passou a pescar cerca de três vezes menos.",
+          "resposta": "📚 Fonte: Rev. Bras. Ornitol. (Sazima & D'Angelo, 2015)\nhttps://link.springer.com/article/10.1007/BF03544312\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Com um pedaço de corda de 10 cm no bico, uma biguatinga passou a pescar cerca de três vezes menos.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Observada por 30 minutos em duas ocasiões, a mesma ave pegava 0,2 peixe por minuto com o bico livre e 0,07 com a corda presa. Quando o lixo amarrava as duas partes do bico, ela não conseguia pescar.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Observada por 30 minutos em duas ocasiões, a mesma ave pegava 0,2 peixe por minuto com o bico livre e 0,07 com a corda presa. Quando o lixo amarrava as duas partes do bico, ela não conseguia pescar.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Observada por 30 minutos em duas ocasiões, a mesma ave pegava 0,2 peixe por minuto com o bico livre e 0,07 com a corda presa. Quando o lixo amarrava as duas partes do bico, ela não conseguia pescar.\n\n📚 Fontes:\nRev. Bras. Ornitol. (Sazima & D'Angelo, 2015): https://link.springer.com/article/10.1007/BF03544312\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-13",
+      "categoria": "como-ajudar",
+      "curto": "Lixo descartado em qualquer lugar pode chegar aos lagos e virar armadilha para aves que pescam: descartar direito ajuda.",
+      "longo": "No parque de Campinas, os pesquisadores suspeitam que o lixo chegava ao lago pelas saídas de esgoto e de água da chuva. Eles sugerem grades nessas saídas, limpas com frequência, mas lembram que o problema vem do costume de jogar lixo em qualquer lugar.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Ornitol. (Sazima & D'Angelo, 2015)",
+          "url": "https://link.springer.com/article/10.1007/BF03544312",
+          "trecho": "the “Anhinga problem” at the pond seems to have no end due to the generalised bad custom to discard waste everywhere",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sazima & D'Angelo 2015, fim da Discussão: lixo chega pelas saídas de esgoto e chuva, sugestão de grade tipo peneira limpa periodicamente, costume de descartar lixo em todo lugar"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335713468/large.jpg",
+          "alt": "Uma biguatinga pousada na ponta de um tronco seco, com o pescoço comprido esticado para cima e o bico pontudo aberto. O peito e as costas são escuros, as asas têm estrias claras e a cauda longa pende para baixo. Ao fundo há capim verde e uma margem de terra.\n\nFoto: Philipp Hoenle (CC0), via iNaturalist: https://www.inaturalist.org/observations/191376302"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Lixo descartado em qualquer lugar pode chegar aos lagos e virar armadilha para aves que pescam: descartar direito ajuda.",
+          "resposta": "📚 Fonte: Rev. Bras. Ornitol. (Sazima & D'Angelo, 2015)\nhttps://link.springer.com/article/10.1007/BF03544312\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Philipp Hoenle (CC0)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Lixo descartado em qualquer lugar pode chegar aos lagos e virar armadilha para aves que pescam: descartar direito ajuda.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No parque de Campinas, os pesquisadores suspeitam que o lixo chegava ao lago pelas saídas de esgoto e de água da chuva. Eles sugerem grades nessas saídas, limpas com frequência, mas lembram que o problema vem do costume de jogar lixo em qualquer lugar.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No parque de Campinas, os pesquisadores suspeitam que o lixo chegava ao lago pelas saídas de esgoto e de água da chuva. Eles sugerem grades nessas saídas, limpas com frequência, mas lembram que o problema vem do costume de jogar lixo em qualquer lugar.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No parque de Campinas, os pesquisadores suspeitam que o lixo chegava ao lago pelas saídas de esgoto e de água da chuva. Eles sugerem grades nessas saídas, limpas com frequência, mas lembram que o problema vem do costume de jogar lixo em qualquer lugar.\n\n📚 Fontes:\nRev. Bras. Ornitol. (Sazima & D'Angelo, 2015): https://link.springer.com/article/10.1007/BF03544312\n📷 Philipp Hoenle (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-14",
+      "categoria": "aparencia",
+      "curto": "Macho e fêmea são diferentes: ele é negro com crista, e ela tem pescoço, peito e dorso cor de creme.",
+      "longo": "Os dois têm desenhos brancos nas asas e a ponta da cauda clara. Os jovens têm o dorso pardo, quase sem branco nas asas, e o bico amarelo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/biguatinga",
+          "trecho": "a fêmea difere do macho pela cor creme no pescoço, peito e dorso. O macho apresenta uma crista negra e tem cores mais vivas.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características: dimorfismo sexual, desenho branco nas asas, ponta da cauda clara, imaturo pardo de bico amarelo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601975360/large.jpg",
+          "alt": "Uma biguatinga de cabeça e pescoço claros, acinzentados, pousada num galho, de perfil e de costas. As asas e a cauda comprida são negro-azuladas com desenhos prateados, e o bico é amarelado e pontudo como um punhal. O fundo é um emaranhado escuro de galhos.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331789866"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Macho e fêmea são diferentes: ele é negro com crista, e ela tem pescoço, peito e dorso cor de creme.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/biguatinga\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Macho e fêmea são diferentes: ele é negro com crista, e ela tem pescoço, peito e dorso cor de creme.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois têm desenhos brancos nas asas e a ponta da cauda clara. Os jovens têm o dorso pardo, quase sem branco nas asas, e o bico amarelo.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois têm desenhos brancos nas asas e a ponta da cauda clara. Os jovens têm o dorso pardo, quase sem branco nas asas, e o bico amarelo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois têm desenhos brancos nas asas e a ponta da cauda clara. Os jovens têm o dorso pardo, quase sem branco nas asas, e o bico amarelo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/biguatinga\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-15",
+      "categoria": "aparencia",
+      "curto": "Mede cerca de 88 cm de comprimento e tem cerca de 120 cm de asa a asa, mas pesa só de 1,2 a 1,35 kg.",
+      "longo": "O corpo esguio vem com cauda longa em forma de espátula. As penas da cauda são rígidas e onduladas, o que reforça o leme que ela usa para nadar debaixo d'água.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/biguatinga",
+          "trecho": "Mede cerca de 88 centímetros de comprimento, pesa de 1,2 a 1,35 quilograma e sua envergadura atinge cerca de 120 centímetros.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características: medidas e estrutura da cauda (retrizes rígidas e onduladas que reforçam o leme)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20084918/large.jpg",
+          "alt": "Uma biguatinga negra, meio escondida entre folhas verdes, com as penas da cabeça e da nuca eriçadas como um topete. Ao redor do olho há pele azul-esverdeada, o bico é alaranjado e as costas têm manchas brancas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/13643263"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede cerca de 88 cm de comprimento e tem cerca de 120 cm de asa a asa, mas pesa só de 1,2 a 1,35 kg.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/biguatinga\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Mede cerca de 88 cm de comprimento e tem cerca de 120 cm de asa a asa, mas pesa só de 1,2 a 1,35 kg.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo esguio vem com cauda longa em forma de espátula. As penas da cauda são rígidas e onduladas, o que reforça o leme que ela usa para nadar debaixo d'água.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo esguio vem com cauda longa em forma de espátula. As penas da cauda são rígidas e onduladas, o que reforça o leme que ela usa para nadar debaixo d'água.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo esguio vem com cauda longa em forma de espátula. As penas da cauda são rígidas e onduladas, o que reforça o leme que ela usa para nadar debaixo d'água.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/biguatinga\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-16",
+      "categoria": "comportamento",
+      "curto": "Ao contrário dos biguás, sabe planar: voa alternando batidas de asa e planeio, e pode pairar bem alto.",
+      "longo": "Os biguás e outros cormorões batem as asas sem parar e não planam. Lá no alto, com a cauda longa em destaque, a silhueta da biguatinga lembra uma cruz negra fina.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Anhinga_anhinga/",
+          "trecho": "Anhingas are able to soar ... unlike cormorants, which are not able to soar ... anhingas use a flap and glide form of flight, whereas cormorants continually flap.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/biguatinga",
+          "trecho": "Voa alternando batidas de asas com planeio. Paira a grande altura, sua silhueta então assemelha-se a uma delgada cruz negra, impressionando a longa cauda.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW, Other Comments (comparação com cormorões do gênero Phalacrocorax, que inclui o biguá na fonte); WikiAves, Hábitos (voo e silhueta) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599267772/large.jpg",
+          "alt": "Uma biguatinga pousada num galho seco em frente a uma folhagem densa, com o pescoço e o peito cor de creme, como nas fêmeas, e o corpo e a cauda negros. O pescoço está esticado para cima e o bico amarelo aponta para o lado.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330474640"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao contrário dos biguás, sabe planar: voa alternando batidas de asa e planeio, e pode pairar bem alto.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Anhinga_anhinga/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Ao contrário dos biguás, sabe planar: voa alternando batidas de asa e planeio, e pode pairar bem alto.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os biguás e outros cormorões batem as asas sem parar e não planam. Lá no alto, com a cauda longa em destaque, a silhueta da biguatinga lembra uma cruz negra fina.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os biguás e outros cormorões batem as asas sem parar e não planam. Lá no alto, com a cauda longa em destaque, a silhueta da biguatinga lembra uma cruz negra fina.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os biguás e outros cormorões batem as asas sem parar e não planam. Lá no alto, com a cauda longa em destaque, a silhueta da biguatinga lembra uma cruz negra fina.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Anhinga_anhinga/\nWikiAves: https://www.wikiaves.com.br/wiki/biguatinga\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-17",
+      "categoria": "reproducao",
+      "curto": "Na hora de fazer o ninho, o macho traz os gravetos e a fêmea tece; o casal pode reaproveitar o mesmo ninho.",
+      "longo": "A fêmea forra o ninho com galhos vivos e folhas verdes, geralmente num ramo sobre a água. Ela põe em geral 3 ou 4 ovos, e o casal se reveza na incubação, que dura de 25 a 30 dias.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/biguatinga",
+          "trecho": "É monogâmico e o mesmo ninho pode ser aproveitado pelo casal nos anos posteriores. ... A fêmea constrói o ninho tecendo gravetos trazidos pelo macho",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: monogamia, reuso do ninho, divisão de tarefas, forro de galhos vivos e folhas verdes, 3 a 4 ovos, incubação de 25 a 30 dias com ajuda do macho"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335713468/large.jpg",
+          "alt": "Uma biguatinga pousada na ponta de um tronco seco, com o pescoço comprido esticado para cima e o bico pontudo aberto. O peito e as costas são escuros, as asas têm estrias claras e a cauda longa pende para baixo. Ao fundo há capim verde e uma margem de terra.\n\nFoto: Philipp Hoenle (CC0), via iNaturalist: https://www.inaturalist.org/observations/191376302"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na hora de fazer o ninho, o macho traz os gravetos e a fêmea tece; o casal pode reaproveitar o mesmo ninho.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/biguatinga\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Philipp Hoenle (CC0)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Na hora de fazer o ninho, o macho traz os gravetos e a fêmea tece; o casal pode reaproveitar o mesmo ninho.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea forra o ninho com galhos vivos e folhas verdes, geralmente num ramo sobre a água. Ela põe em geral 3 ou 4 ovos, e o casal se reveza na incubação, que dura de 25 a 30 dias.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea forra o ninho com galhos vivos e folhas verdes, geralmente num ramo sobre a água. Ela põe em geral 3 ou 4 ovos, e o casal se reveza na incubação, que dura de 25 a 30 dias.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea forra o ninho com galhos vivos e folhas verdes, geralmente num ramo sobre a água. Ela põe em geral 3 ou 4 ovos, e o casal se reveza na incubação, que dura de 25 a 30 dias.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/biguatinga\n📷 Philipp Hoenle (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-18",
+      "categoria": "reproducao",
+      "curto": "Os filhotes nascem pelados, e no começo os pais pingam na garganta deles um caldo de peixe regurgitado.",
+      "longo": "Depois os filhotes ganham penugem branca na barriga e escura nas costas. Maiores, eles enfiam a cabeça no bico dos pais para pegar a comida. O relato é do Parque Nacional dos Everglades, nos Estados Unidos.",
+      "fontes": [
+        {
+          "titulo": "Everglades National Park (NPS)",
+          "url": "https://www.nps.gov/ever/learn/nature/anhinga.htm",
+          "trecho": "At first the parents feed the chicks by dripping fluid and regurgitated material from partially digested fish down their throats.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página do NPS (Everglades): filhotes pelados e indefesos, penugem branca na barriga e escura no dorso, alimento pingado, depois cabeça no bico dos pais"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601975360/large.jpg",
+          "alt": "Uma biguatinga de cabeça e pescoço claros, acinzentados, pousada num galho, de perfil e de costas. As asas e a cauda comprida são negro-azuladas com desenhos prateados, e o bico é amarelado e pontudo como um punhal. O fundo é um emaranhado escuro de galhos.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331789866"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes nascem pelados, e no começo os pais pingam na garganta deles um caldo de peixe regurgitado.",
+          "resposta": "📚 Fonte: Everglades National Park (NPS)\nhttps://www.nps.gov/ever/learn/nature/anhinga.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Os filhotes nascem pelados, e no começo os pais pingam na garganta deles um caldo de peixe regurgitado.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois os filhotes ganham penugem branca na barriga e escura nas costas. Maiores, eles enfiam a cabeça no bico dos pais para pegar a comida. O relato é do Parque Nacional dos Everglades, nos Estados Unidos.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois os filhotes ganham penugem branca na barriga e escura nas costas. Maiores, eles enfiam a cabeça no bico dos pais para pegar a comida. O relato é do Parque Nacional dos Everglades, nos Estados Unidos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois os filhotes ganham penugem branca na barriga e escura nas costas. Maiores, eles enfiam a cabeça no bico dos pais para pegar a comida. O relato é do Parque Nacional dos Everglades, nos Estados Unidos.\n\n📚 Fontes:\nEverglades National Park (NPS): https://www.nps.gov/ever/learn/nature/anhinga.htm\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-19",
+      "categoria": "habitat",
+      "curto": "Vive em todo o Brasil, à beira de rios e lagos com mata, e é mais rara no litoral.",
+      "longo": "Prefere águas do interior com muita vegetação na margem e árvores de tronco seco, onde pousa. Fora do Brasil, ocorre do sul dos Estados Unidos ao sul da América do Sul, e na Amazônia faz migrações locais.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/biguatinga",
+          "trecho": "Prefere águas interiores com farta vegetação marginal e árvores com troncos secos, sendo mais raro na orla marítima.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos e Distribuição Geográfica (CBRO): presente em todo o Brasil, sul dos EUA ao sul da América do Sul, migrações locais na Amazônia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20084918/large.jpg",
+          "alt": "Uma biguatinga negra, meio escondida entre folhas verdes, com as penas da cabeça e da nuca eriçadas como um topete. Ao redor do olho há pele azul-esverdeada, o bico é alaranjado e as costas têm manchas brancas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/13643263"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em todo o Brasil, à beira de rios e lagos com mata, e é mais rara no litoral.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/biguatinga\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Vive em todo o Brasil, à beira de rios e lagos com mata, e é mais rara no litoral.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere águas do interior com muita vegetação na margem e árvores de tronco seco, onde pousa. Fora do Brasil, ocorre do sul dos Estados Unidos ao sul da América do Sul, e na Amazônia faz migrações locais.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere águas do interior com muita vegetação na margem e árvores de tronco seco, onde pousa. Fora do Brasil, ocorre do sul dos Estados Unidos ao sul da América do Sul, e na Amazônia faz migrações locais.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere águas do interior com muita vegetação na margem e árvores de tronco seco, onde pousa. Fora do Brasil, ocorre do sul dos Estados Unidos ao sul da América do Sul, e na Amazônia faz migrações locais.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/biguatinga\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "biguatinga-20",
+      "categoria": "alimentacao",
+      "curto": "Além de peixes, come anfíbios e cobras aquáticas, e espera em galhos sobre a água para dar o bote em insetos e crustáceos.",
+      "longo": "Desses poleiros ela também mergulha atrás de peixes, nadando com os pés. Para engolir, volta à superfície e solta a presa do bico com sacudidas da cabeça.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/biguatinga",
+          "trecho": "Alimenta-se de peixes, anfíbios, cobras aquáticas e outros organismos aquáticos em mergulhos longos.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação: dieta, espera nos ramos sobre a água por insetos aquáticos e crustáceos, propulsão com os pés, sobe à tona e solta a presa com sacudidas verticais da cabeça | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599267772/large.jpg",
+          "alt": "Uma biguatinga pousada num galho seco em frente a uma folhagem densa, com o pescoço e o peito cor de creme, como nas fêmeas, e o corpo e a cauda negros. O pescoço está esticado para cima e o bico amarelo aponta para o lado.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330474640"
+        },
+        "bluesky": {
+          "principal": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de peixes, come anfíbios e cobras aquáticas, e espera em galhos sobre a água para dar o bote em insetos e crustáceos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/biguatinga\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5063\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐦 Biguatinga (Anhinga anhinga)\n\n💡 Além de peixes, come anfíbios e cobras aquáticas, e espera em galhos sobre a água para dar o bote em insetos e crustáceos.",
+        "threads": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Desses poleiros ela também mergulha atrás de peixes, nadando com os pés. Para engolir, volta à superfície e solta a presa do bico com sacudidas da cabeça.",
+        "mastodon": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Desses poleiros ela também mergulha atrás de peixes, nadando com os pés. Para engolir, volta à superfície e solta a presa do bico com sacudidas da cabeça.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Biguatinga\n🔬 Anhinga anhinga\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Desses poleiros ela também mergulha atrás de peixes, nadando com os pés. Para engolir, volta à superfície e solta a presa do bico com sacudidas da cabeça.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/biguatinga\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 5063,
+  "ids": {
+    "jbrj": "230227",
+    "inaturalist": 5063,
+    "wikidata": "Q469940"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 1.24,
+        "unidade": "kg",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Anhinga anhinga)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 16.4,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra muito pequena",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "incubacao",
+        "valor": 28,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 4,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "vertebrados, peixes e carniça",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área úmida",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Anhinga anhinga)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

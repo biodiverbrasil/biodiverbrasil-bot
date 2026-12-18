@@ -1,0 +1,844 @@
+{
+  "id": "bacurau",
+  "nome": "bacurau",
+  "artigo": "o",
+  "cientifico": "Nyctidromus albicollis",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "curiango",
+    "curiango-comum",
+    "ju-jau",
+    "carimbamba",
+    "amanhã-eu-vou",
+    "dorminhoco",
+    "ibijau",
+    "mede-léguas",
+    "acuraua",
+    "engole-vento",
+    "coriavo",
+    "joão-corta-pau",
+    "mariangu"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio (Livro Vermelho, ano 2014), conferido na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json: 'Nyctidromus albicollis (Gmelin, 1789)', commonName 'bacurau', status LC, 'Pouco Preocupante'). Não consta do Anexo I da Portaria MMA 1.704/2026 (texto conferido em lotes/fotos-tmp/_p1704.txt em 18/12/2026). Não é endêmica: ocorre do sul dos EUA à Argentina (Vasconcelos et al. 2003, Lundiana). Biomas: o WikiAves diz 'Todo o Brasil, onde há florestas ou capoeiras' e Vasconcelos et al. 2003 dizem 'em todas as regiões do Brasil'; há registros lidos em Amazônia (Acre), Cerrado e Mata Atlântica (MG, RJ); Caatinga e Pantanal entraram pela distribuição em todo o país e devem ser conferidos no Catálogo da Fauna. Pampa ficou de fora por falta de fonte lida."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93030297/large.jpeg",
+      "autor": "Helio Lourencini",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/58280414",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um filhote de bacurau coberto de penugem castanho-clara deitado no chão, entre folhas secas, gravetos e folhas verdes de capim. Está encolhido, de olhos quase fechados, e se confunde com as folhas ao redor."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455463922/large.jpeg",
+      "autor": "Jean Martins",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/254296758",
+      "largura": 2048,
+      "altura": 1153,
+      "descricao": "Um bacurau adulto pousado rente ao chão sobre folhas secas, à noite, com a cauda longa esticada para trás. A plumagem é pardo-acinzentada, com manchas escuras e faixas claras nas asas, e o olho é grande e escuro."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627391673/large.jpg",
+      "autor": "Inacio Oliveira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/344314148",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um bacurau adulto de plumagem ruiva e parda, cheia de manchas e escamas, deitado sobre folhas secas, com um filhote de penugem clara encostado ao peito. As cores dos dois quase se confundem com as folhas do chão."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373690719/large.jpeg",
+      "autor": "Bruno Luka de Souza Bambirra Silveira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/211356226",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um bacurau adulto pousado no chão de terra com folhas secas e capim, à noite. A luz da câmera faz o olho brilhar em vermelho, e a plumagem parda tem manchas escuras e faixas claras."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "bacurau-01",
+      "categoria": "comportamento",
+      "curto": "Para afastar um predador do ninho, finge ter a asa quebrada: abre asas e cauda e bate as asas contra o chão.",
+      "longo": "Num estudo em Minas Gerais, a ave ficava perto do ninho dando saltos de menos de 10 cm e simulando estar ferida. Um autor antigo tinha descrito o truque só em machos, mas ali macho e fêmea o fizeram.",
+      "fontes": [
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2003)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151",
+          "trecho": "com a cauda e as asas abertas, realizando saltos de menos de 10 cm de altura e batendo as asas contra o chão, simulando estar ferida",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (Lundiana 4(2):141-147), Resultados, item 2 'asa quebrada', e Discussão (Slud 1964 só em machos; ambos os sexos no ninho I)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93030297/large.jpeg",
+          "alt": "Um filhote de bacurau coberto de penugem castanho-clara deitado no chão, entre folhas secas, gravetos e folhas verdes de capim. Está encolhido, de olhos quase fechados, e se confunde com as folhas ao redor.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58280414"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para afastar um predador do ninho, finge ter a asa quebrada: abre asas e cauda e bate as asas contra o chão.",
+          "resposta": "📚 Fonte: Lundiana (Vasconcelos et al., 2003)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Para afastar um predador do ninho, finge ter a asa quebrada: abre asas e cauda e bate as asas contra o chão.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Minas Gerais, a ave ficava perto do ninho dando saltos de menos de 10 cm e simulando estar ferida. Um autor antigo tinha descrito o truque só em machos, mas ali macho e fêmea o fizeram.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Minas Gerais, a ave ficava perto do ninho dando saltos de menos de 10 cm e simulando estar ferida. Um autor antigo tinha descrito o truque só em machos, mas ali macho e fêmea o fizeram.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Minas Gerais, a ave ficava perto do ninho dando saltos de menos de 10 cm e simulando estar ferida. Um autor antigo tinha descrito o truque só em machos, mas ali macho e fêmea o fizeram.\n\n📚 Fontes:\nLundiana (Vasconcelos et al., 2003): https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-02",
+      "categoria": "reproducao",
+      "curto": "Não faz ninho: bota os ovos direto nas folhas secas do chão, e a cor rosada deles imita essa serrapilheira.",
+      "longo": "Em Minas Gerais, os ovos eram rosa-alaranjados com manchas rosa-amarronzadas. Os autores lembram que, na Amazônia, ovos rosados tendem a aparecer em ninhos feitos no solo, imitando a cor das folhas secas.",
+      "fontes": [
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2003)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151",
+          "trecho": "ovos desta coloração tendem a estar associados a ninhos feitos sobre o solo, havendo uma imitação da coloração geral das folhas secas da serrapilheira",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF: Material e Métodos ('bota os ovos diretamente sobre a serrapilheira'), Ninho I (cor rosa-alaranjada com manchas rosa-amarronzadas) e Discussão (Oniki 1979, Amazônia) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455463922/large.jpeg",
+          "alt": "Um bacurau adulto pousado rente ao chão sobre folhas secas, à noite, com a cauda longa esticada para trás. A plumagem é pardo-acinzentada, com manchas escuras e faixas claras nas asas, e o olho é grande e escuro.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254296758"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não faz ninho: bota os ovos direto nas folhas secas do chão, e a cor rosada deles imita essa serrapilheira.",
+          "resposta": "📚 Fonte: Lundiana (Vasconcelos et al., 2003)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Não faz ninho: bota os ovos direto nas folhas secas do chão, e a cor rosada deles imita essa serrapilheira.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Minas Gerais, os ovos eram rosa-alaranjados com manchas rosa-amarronzadas. Os autores lembram que, na Amazônia, ovos rosados tendem a aparecer em ninhos feitos no solo, imitando a cor das folhas secas.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Minas Gerais, os ovos eram rosa-alaranjados com manchas rosa-amarronzadas. Os autores lembram que, na Amazônia, ovos rosados tendem a aparecer em ninhos feitos no solo, imitando a cor das folhas secas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Minas Gerais, os ovos eram rosa-alaranjados com manchas rosa-amarronzadas. Os autores lembram que, na Amazônia, ovos rosados tendem a aparecer em ninhos feitos no solo, imitando a cor das folhas secas.\n\n📚 Fontes:\nLundiana (Vasconcelos et al., 2003): https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-03",
+      "categoria": "cultura",
+      "curto": "Por passar a noite nos caminhos com os olhos brilhando, ganhou o apelido de mede-léguas, conta Câmara Cascudo.",
+      "longo": "No Dicionário do Folclore Brasileiro (1952), Cascudo registra crenças populares sobre a ave: as penas das asas curariam dor de dente, e postas entre a manta e a sela fariam o cavalo não cair. São crenças, não fatos.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/noticias/26879-criatura-da-noite-o-curiango-comum/",
+          "trecho": "por passar a noite pelos caminhos, com olhos acesos, contando as léguas, ganhou o nome popular de mede-léguas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "matéria '((o))eco – Criatura da noite: o Curiango-comum' (2013), parágrafo sobre Cascudo: amuleto, dor de dente, manta e sela, mede-léguas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627391673/large.jpg",
+          "alt": "Um bacurau adulto de plumagem ruiva e parda, cheia de manchas e escamas, deitado sobre folhas secas, com um filhote de penugem clara encostado ao peito. As cores dos dois quase se confundem com as folhas do chão.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/344314148"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Por passar a noite nos caminhos com os olhos brilhando, ganhou o apelido de mede-léguas, conta Câmara Cascudo.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://oeco.org.br/noticias/26879-criatura-da-noite-o-curiango-comum/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Por passar a noite nos caminhos com os olhos brilhando, ganhou o apelido de mede-léguas, conta Câmara Cascudo.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Dicionário do Folclore Brasileiro (1952), Cascudo registra crenças populares sobre a ave: as penas das asas curariam dor de dente, e postas entre a manta e a sela fariam o cavalo não cair. São crenças, não fatos.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Dicionário do Folclore Brasileiro (1952), Cascudo registra crenças populares sobre a ave: as penas das asas curariam dor de dente, e postas entre a manta e a sela fariam o cavalo não cair. São crenças, não fatos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Dicionário do Folclore Brasileiro (1952), Cascudo registra crenças populares sobre a ave: as penas das asas curariam dor de dente, e postas entre a manta e a sela fariam o cavalo não cair. São crenças, não fatos.\n\n📚 Fontes:\n((o))eco: https://oeco.org.br/noticias/26879-criatura-da-noite-o-curiango-comum/\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-04",
+      "categoria": "conservacao",
+      "curto": "Bacuraus atropelados numa rodovia de Sergipe tinham plástico no estômago, provavelmente vindo dos insetos que comeram.",
+      "longo": "O estudo analisou aves mortas num trecho da BR-235 que cruza o Parque Nacional Serra de Itabaiana, de janeiro a junho de 2022. No bacurau, o conteúdo era sobretudo de insetos, e o plástico deve ter chegado por bioacumulação.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (2024)",
+          "url": "https://www.scielo.br/j/bn/a/Z8x7CHnrcXb4J6dPWdgr7FD/?lang=en",
+          "trecho": "Plastic contamination in Progne chalybea and Nyctidromus albicollis probably occurred through bioaccumulation, from the consumption of insects contaminated by microplastics.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo e texto do artigo 'Inorganic contamination in roadkill birds in Northeast Brazil' (SciELO): rodovia federal que cruza o PN Serra de Itabaiana, jan–jun 2022, BR-235; N. albicollis com conteúdo predominantemente de insetos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373690719/large.jpeg",
+          "alt": "Um bacurau adulto pousado no chão de terra com folhas secas e capim, à noite. A luz da câmera faz o olho brilhar em vermelho, e a plumagem parda tem manchas escuras e faixas claras.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/211356226"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Bacuraus atropelados numa rodovia de Sergipe tinham plástico no estômago, provavelmente vindo dos insetos que comeram.",
+          "resposta": "📚 Fonte: Biota Neotropica (2024)\nhttps://www.scielo.br/j/bn/a/Z8x7CHnrcXb4J6dPWdgr7FD/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Bacuraus atropelados numa rodovia de Sergipe tinham plástico no estômago, provavelmente vindo dos insetos que comeram.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou aves mortas num trecho da BR-235 que cruza o Parque Nacional Serra de Itabaiana, de janeiro a junho de 2022. No bacurau, o conteúdo era sobretudo de insetos, e o plástico deve ter chegado por bioacumulação.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou aves mortas num trecho da BR-235 que cruza o Parque Nacional Serra de Itabaiana, de janeiro a junho de 2022. No bacurau, o conteúdo era sobretudo de insetos, e o plástico deve ter chegado por bioacumulação.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou aves mortas num trecho da BR-235 que cruza o Parque Nacional Serra de Itabaiana, de janeiro a junho de 2022. No bacurau, o conteúdo era sobretudo de insetos, e o plástico deve ter chegado por bioacumulação.\n\n📚 Fontes:\nBiota Neotropica (2024): https://www.scielo.br/j/bn/a/Z8x7CHnrcXb4J6dPWdgr7FD/?lang=en\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-05",
+      "categoria": "ciencia",
+      "curto": "Perto do equador, o bacurau costuma botar 1 ovo; mais ao sul do Brasil, ninhos com 2 ovos são mais comuns.",
+      "longo": "No Acre, todos os 25 ninhos achados entre 2011 e 2020 tinham um só ovo ou filhote. Em ninhos fotografados no WikiAves, 134 dos 206 registros entre 11° e 30° de latitude sul tinham 2 ovos.",
+      "fontes": [
+        {
+          "titulo": "Bull. B.O.C. (Guilherme & Lima, 2020)",
+          "url": "https://complete.bioone.org/journals/bulletin-of-the-british-ornithologists-club/volume-140/issue-3/bboc.v140i3.2020.a7/Breeding-biology-and-morphometrics-of-Common-Pauraque-Nyctidromus-a-albicollis/10.25226/bboc.v140i3.2020.a7.full",
+          "trecho": "at latitudes nearest the equator (0–10°S) there was a higher percentage of nests with one egg, but this percentage was reversed in favour of two-egg clutches",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "lido no PDF do número 140(3) do Bulletin (boc-online.org/bulletins/downloads/BBOC1403-PDFa.pdf): Summary (25 ninhos com 1 ovo), Results (206 ninhos em 11–30°S, n = 134 com 2 ovos) e Discussion"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93030297/large.jpeg",
+          "alt": "Um filhote de bacurau coberto de penugem castanho-clara deitado no chão, entre folhas secas, gravetos e folhas verdes de capim. Está encolhido, de olhos quase fechados, e se confunde com as folhas ao redor.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58280414"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Perto do equador, o bacurau costuma botar 1 ovo; mais ao sul do Brasil, ninhos com 2 ovos são mais comuns.",
+          "resposta": "📚 Fonte: Bull. B.O.C. (Guilherme & Lima, 2020)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Perto do equador, o bacurau costuma botar 1 ovo; mais ao sul do Brasil, ninhos com 2 ovos são mais comuns.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Acre, todos os 25 ninhos achados entre 2011 e 2020 tinham um só ovo ou filhote. Em ninhos fotografados no WikiAves, 134 dos 206 registros entre 11° e 30° de latitude sul tinham 2 ovos.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Acre, todos os 25 ninhos achados entre 2011 e 2020 tinham um só ovo ou filhote. Em ninhos fotografados no WikiAves, 134 dos 206 registros entre 11° e 30° de latitude sul tinham 2 ovos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Acre, todos os 25 ninhos achados entre 2011 e 2020 tinham um só ovo ou filhote. Em ninhos fotografados no WikiAves, 134 dos 206 registros entre 11° e 30° de latitude sul tinham 2 ovos.\n\n📚 Fontes:\nBull. B.O.C. (Guilherme & Lima, 2020): https://complete.bioone.org/journals/bulletin-of-the-british-ornithologists-club/volume-140/issue-3/bboc.v140i3.2020.a7/Breeding-biology-and-morphometrics-of-Common-Pauraque-Nyctidromus-a-albicollis/10.25226/bboc.v140i3.2020.a7.full\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-06",
+      "categoria": "alimentacao",
+      "curto": "Um dos apelidos é engole-vento, por causa do jeito de caçar: voa de bico aberto atrás de insetos.",
+      "longo": "Come besouros, mariposas, borboletas, abelhas, vespas e formigas, entre outros insetos. É notívago, e a caça vai até o amanhecer.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bacurau",
+          "trecho": "É conhecido como “engole-ventos” por causa de seus hábitos de alimentação",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/noticias/26879-criatura-da-noite-o-curiango-comum/",
+          "trecho": "Notívago, é um exímio caçador de insetos – que devora aos montes enquanto voa com o bico aberto -, atividade que o ocupa até o amanhecer.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (alimentação: besouros, mariposas, borboletas, abelhas, vespas e formigas; 'engole-ventos') e ((o))eco (voa com o bico aberto, até o amanhecer) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455463922/large.jpeg",
+          "alt": "Um bacurau adulto pousado rente ao chão sobre folhas secas, à noite, com a cauda longa esticada para trás. A plumagem é pardo-acinzentada, com manchas escuras e faixas claras nas asas, e o olho é grande e escuro.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254296758"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um dos apelidos é engole-vento, por causa do jeito de caçar: voa de bico aberto atrás de insetos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/bacurau\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Um dos apelidos é engole-vento, por causa do jeito de caçar: voa de bico aberto atrás de insetos.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come besouros, mariposas, borboletas, abelhas, vespas e formigas, entre outros insetos. É notívago, e a caça vai até o amanhecer.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come besouros, mariposas, borboletas, abelhas, vespas e formigas, entre outros insetos. É notívago, e a caça vai até o amanhecer.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come besouros, mariposas, borboletas, abelhas, vespas e formigas, entre outros insetos. É notívago, e a caça vai até o amanhecer.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/bacurau\n((o))eco: https://oeco.org.br/noticias/26879-criatura-da-noite-o-curiango-comum/\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-07",
+      "categoria": "reproducao",
+      "curto": "O filhote não fica parado no ninho: em Minas Gerais, um deles se afastou quase 20 metros em três dias.",
+      "longo": "Achado no dia 19 de setembro onde houve a incubação, o filhote já estava a 1,6 m dali horas depois. No dia 22, estava a 14,8 m do ponto anterior, na borda de uma capoeira.",
+      "fontes": [
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2003)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151",
+          "trecho": "No dia 22, este já se encontrava a 14,8 m a sudoeste do último local, na borda de uma capoeira.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF, Ninho I: 19/09 no local da incubação e depois a 1,60 m; 21/09 a 3 m; 22/09 a 14,8 m (soma 19,4 m, 'quase 20 m')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627391673/large.jpg",
+          "alt": "Um bacurau adulto de plumagem ruiva e parda, cheia de manchas e escamas, deitado sobre folhas secas, com um filhote de penugem clara encostado ao peito. As cores dos dois quase se confundem com as folhas do chão.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/344314148"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O filhote não fica parado no ninho: em Minas Gerais, um deles se afastou quase 20 metros em três dias.",
+          "resposta": "📚 Fonte: Lundiana (Vasconcelos et al., 2003)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 O filhote não fica parado no ninho: em Minas Gerais, um deles se afastou quase 20 metros em três dias.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Achado no dia 19 de setembro onde houve a incubação, o filhote já estava a 1,6 m dali horas depois. No dia 22, estava a 14,8 m do ponto anterior, na borda de uma capoeira.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Achado no dia 19 de setembro onde houve a incubação, o filhote já estava a 1,6 m dali horas depois. No dia 22, estava a 14,8 m do ponto anterior, na borda de uma capoeira.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Achado no dia 19 de setembro onde houve a incubação, o filhote já estava a 1,6 m dali horas depois. No dia 22, estava a 14,8 m do ponto anterior, na borda de uma capoeira.\n\n📚 Fontes:\nLundiana (Vasconcelos et al., 2003): https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-08",
+      "categoria": "comportamento",
+      "curto": "O macho defende o ninho avançando aos saltos, de asas abertas e boca escancarada, às vezes com um gargarejo baixo.",
+      "longo": "Num estudo em Minas Gerais, essa ameaça só foi vista em machos, tanto na incubação quanto depois da eclosão. Os autores sugerem que os machos sejam mais agressivos que as fêmeas na defesa de ovos e filhotes.",
+      "fontes": [
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2003)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151",
+          "trecho": "através de saltos baixos e curtos, com as asas abertas e com a boca escancarada. Algumas vezes, o macho vocalizava um gargarejar baixo.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF, Resultados (demonstração de ameaça só no macho, na incubação e após a eclosão) e Discussão (machos mais agressivos)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373690719/large.jpeg",
+          "alt": "Um bacurau adulto pousado no chão de terra com folhas secas e capim, à noite. A luz da câmera faz o olho brilhar em vermelho, e a plumagem parda tem manchas escuras e faixas claras.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/211356226"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho defende o ninho avançando aos saltos, de asas abertas e boca escancarada, às vezes com um gargarejo baixo.",
+          "resposta": "📚 Fonte: Lundiana (Vasconcelos et al., 2003)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 O macho defende o ninho avançando aos saltos, de asas abertas e boca escancarada, às vezes com um gargarejo baixo.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Minas Gerais, essa ameaça só foi vista em machos, tanto na incubação quanto depois da eclosão. Os autores sugerem que os machos sejam mais agressivos que as fêmeas na defesa de ovos e filhotes.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Minas Gerais, essa ameaça só foi vista em machos, tanto na incubação quanto depois da eclosão. Os autores sugerem que os machos sejam mais agressivos que as fêmeas na defesa de ovos e filhotes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Minas Gerais, essa ameaça só foi vista em machos, tanto na incubação quanto depois da eclosão. Os autores sugerem que os machos sejam mais agressivos que as fêmeas na defesa de ovos e filhotes.\n\n📚 Fontes:\nLundiana (Vasconcelos et al., 2003): https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-09",
+      "categoria": "habitat",
+      "curto": "Tira proveito de paisagens mudadas por gente: descansa de dia em plantações, beiras de estradas tranquilas e até em vilas.",
+      "longo": "Antes ele vivia em áreas semiabertas, de regiões semiáridas a brejos e clareiras naturais na floresta. Hoje aparece cada vez mais em ambientes criados pelo homem parecidos com esses, segundo observações em São Paulo e na Guiana Francesa.",
+      "fontes": [
+        {
+          "titulo": "Rev. Brasil. Biol. (Ingels et al., 1999)",
+          "url": "https://www.scielo.br/pdf/rbbio/v59n4/v59n4a04.pdf",
+          "trecho": "we found it roosting by day in tree plantations and other cultivated areas, man-made clearings in rainforest and second growth forest, along quiet roads and railroads",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (Rev. Brasil. Biol. 59(4):563-566), seção Pauraque: habitat original, 'more and more', São Paulo e Kourou, plantações, estradas, ferrovias, casas isoladas e vilas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93030297/large.jpeg",
+          "alt": "Um filhote de bacurau coberto de penugem castanho-clara deitado no chão, entre folhas secas, gravetos e folhas verdes de capim. Está encolhido, de olhos quase fechados, e se confunde com as folhas ao redor.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58280414"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tira proveito de paisagens mudadas por gente: descansa de dia em plantações, beiras de estradas tranquilas e até em vilas.",
+          "resposta": "📚 Fonte: Rev. Brasil. Biol. (Ingels et al., 1999)\nhttps://www.scielo.br/pdf/rbbio/v59n4/v59n4a04.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Tira proveito de paisagens mudadas por gente: descansa de dia em plantações, beiras de estradas tranquilas e até em vilas.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes ele vivia em áreas semiabertas, de regiões semiáridas a brejos e clareiras naturais na floresta. Hoje aparece cada vez mais em ambientes criados pelo homem parecidos com esses, segundo observações em São Paulo e na Guiana Francesa.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes ele vivia em áreas semiabertas, de regiões semiáridas a brejos e clareiras naturais na floresta. Hoje aparece cada vez mais em ambientes criados pelo homem parecidos com esses, segundo observações em São Paulo e na Guiana Francesa.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes ele vivia em áreas semiabertas, de regiões semiáridas a brejos e clareiras naturais na floresta. Hoje aparece cada vez mais em ambientes criados pelo homem parecidos com esses, segundo observações em São Paulo e na Guiana Francesa.\n\n📚 Fontes:\nRev. Brasil. Biol. (Ingels et al., 1999): https://www.scielo.br/pdf/rbbio/v59n4/v59n4a04.pdf\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-10",
+      "categoria": "curiosidade",
+      "curto": "O nome científico, Nyctidromus albicollis, quer dizer \"corredor noturno com a garganta branca\".",
+      "longo": "É a tradução registrada pelo WikiAves. De dia, a ave só costuma ser vista quando é espantada.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bacurau",
+          "trecho": "Corredor noturno com a garganta branca",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, significado do nome científico e 'Só é visto durante o dia se espantado.'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455463922/large.jpeg",
+          "alt": "Um bacurau adulto pousado rente ao chão sobre folhas secas, à noite, com a cauda longa esticada para trás. A plumagem é pardo-acinzentada, com manchas escuras e faixas claras nas asas, e o olho é grande e escuro.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254296758"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico, Nyctidromus albicollis, quer dizer \"corredor noturno com a garganta branca\".",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/bacurau\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 O nome científico, Nyctidromus albicollis, quer dizer \"corredor noturno com a garganta branca\".",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É a tradução registrada pelo WikiAves. De dia, a ave só costuma ser vista quando é espantada.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É a tradução registrada pelo WikiAves. De dia, a ave só costuma ser vista quando é espantada.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É a tradução registrada pelo WikiAves. De dia, a ave só costuma ser vista quando é espantada.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/bacurau\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-11",
+      "categoria": "reproducao",
+      "curto": "Nos ovos, a fêmea fica mais tempo; depois que o filhote nasce, é o macho que assume a maior parte do cuidado.",
+      "longo": "Num estudo em Seropédica (RJ), a incubação durou 19 dias. De dia, a fêmea incubou em 67,1% das observações e o macho em 32,9%. Após a eclosão, o macho respondeu por 58,7% do cuidado de dia e 57,8% à noite.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Zoociências (Luz et al., 2011)",
+          "url": "https://periodicos.ufjf.br/index.php/zoociencias/article/view/24538",
+          "trecho": "After the hatching, was observed a greater participation of the male in the care of the nestlings, which was responsible for 58.7% of the day time",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (Luz, Ferreira, Ventura e Esbérard): 3 ninhos no campus da UFRRJ, incubação 19 dias, 67,1%/32,9%, macho 58,7% de dia e 57,8% à noite"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627391673/large.jpg",
+          "alt": "Um bacurau adulto de plumagem ruiva e parda, cheia de manchas e escamas, deitado sobre folhas secas, com um filhote de penugem clara encostado ao peito. As cores dos dois quase se confundem com as folhas do chão.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/344314148"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos ovos, a fêmea fica mais tempo; depois que o filhote nasce, é o macho que assume a maior parte do cuidado.",
+          "resposta": "📚 Fonte: Rev. Bras. Zoociências (Luz et al., 2011)\nhttps://periodicos.ufjf.br/index.php/zoociencias/article/view/24538\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Nos ovos, a fêmea fica mais tempo; depois que o filhote nasce, é o macho que assume a maior parte do cuidado.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Seropédica (RJ), a incubação durou 19 dias. De dia, a fêmea incubou em 67,1% das observações e o macho em 32,9%. Após a eclosão, o macho respondeu por 58,7% do cuidado de dia e 57,8% à noite.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Seropédica (RJ), a incubação durou 19 dias. De dia, a fêmea incubou em 67,1% das observações e o macho em 32,9%. Após a eclosão, o macho respondeu por 58,7% do cuidado de dia e 57,8% à noite.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Seropédica (RJ), a incubação durou 19 dias. De dia, a fêmea incubou em 67,1% das observações e o macho em 32,9%. Após a eclosão, o macho respondeu por 58,7% do cuidado de dia e 57,8% à noite.\n\n📚 Fontes:\nRev. Bras. Zoociências (Luz et al., 2011): https://periodicos.ufjf.br/index.php/zoociencias/article/view/24538\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-12",
+      "categoria": "conservacao",
+      "curto": "Apesar de tolerar ambientes alterados, ele não se mantém em lugares onde gatos e cães são comuns.",
+      "longo": "A observação é dos ornitólogos Yoshika Oniki e Edwin Willis, citada num artigo de 1999 sobre como bacuraus sul-americanos ocupam ambientes mudados pelo homem.",
+      "fontes": [
+        {
+          "titulo": "Rev. Brasil. Biol. (Ingels et al., 1999)",
+          "url": "https://www.scielo.br/pdf/rbbio/v59n4/v59n4a04.pdf",
+          "trecho": "It does not persist where cats and dogs are common, however (Oniki & Willis, pers. obs.).",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF, seção Pauraque, última frase (observação pessoal de Oniki & Willis)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373690719/large.jpeg",
+          "alt": "Um bacurau adulto pousado no chão de terra com folhas secas e capim, à noite. A luz da câmera faz o olho brilhar em vermelho, e a plumagem parda tem manchas escuras e faixas claras.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/211356226"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar de tolerar ambientes alterados, ele não se mantém em lugares onde gatos e cães são comuns.",
+          "resposta": "📚 Fonte: Rev. Brasil. Biol. (Ingels et al., 1999)\nhttps://www.scielo.br/pdf/rbbio/v59n4/v59n4a04.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Apesar de tolerar ambientes alterados, ele não se mantém em lugares onde gatos e cães são comuns.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A observação é dos ornitólogos Yoshika Oniki e Edwin Willis, citada num artigo de 1999 sobre como bacuraus sul-americanos ocupam ambientes mudados pelo homem.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A observação é dos ornitólogos Yoshika Oniki e Edwin Willis, citada num artigo de 1999 sobre como bacuraus sul-americanos ocupam ambientes mudados pelo homem.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A observação é dos ornitólogos Yoshika Oniki e Edwin Willis, citada num artigo de 1999 sobre como bacuraus sul-americanos ocupam ambientes mudados pelo homem.\n\n📚 Fontes:\nRev. Brasil. Biol. (Ingels et al., 1999): https://www.scielo.br/pdf/rbbio/v59n4/v59n4a04.pdf\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-13",
+      "categoria": "aparencia",
+      "curto": "Dá para saber o sexo em voo: o macho mostra uma faixa larga nas asas e os lados da cauda brancos.",
+      "longo": "A fêmea tem uma faixa estreita e amarelada nas asas e só a ponta da cauda branca. Quando o macho deixa o ninho, ele exibe essas marcas brancas, que destacam sua presença no local.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://oeco.org.br/noticias/26879-criatura-da-noite-o-curiango-comum/",
+          "trecho": "Em vôo, o macho apresenta uma larga faixa nas asas e os lados da cauda brancos. A fêmea possui uma estreita faixa amarelada nas asas",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2003)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151",
+          "trecho": "Sempre que o macho deixava o ninho, ele exibia suas marcas brancas nas asas e na cauda.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco (faixas e cauda de macho e fêmea) e Lundiana (marcas brancas ao deixar o ninho; 'flash' que destaca sua presença no local) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93030297/large.jpeg",
+          "alt": "Um filhote de bacurau coberto de penugem castanho-clara deitado no chão, entre folhas secas, gravetos e folhas verdes de capim. Está encolhido, de olhos quase fechados, e se confunde com as folhas ao redor.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58280414"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dá para saber o sexo em voo: o macho mostra uma faixa larga nas asas e os lados da cauda brancos.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://oeco.org.br/noticias/26879-criatura-da-noite-o-curiango-comum/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Dá para saber o sexo em voo: o macho mostra uma faixa larga nas asas e os lados da cauda brancos.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea tem uma faixa estreita e amarelada nas asas e só a ponta da cauda branca. Quando o macho deixa o ninho, ele exibe essas marcas brancas, que destacam sua presença no local.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea tem uma faixa estreita e amarelada nas asas e só a ponta da cauda branca. Quando o macho deixa o ninho, ele exibe essas marcas brancas, que destacam sua presença no local.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea tem uma faixa estreita e amarelada nas asas e só a ponta da cauda branca. Quando o macho deixa o ninho, ele exibe essas marcas brancas, que destacam sua presença no local.\n\n📚 Fontes:\n((o))eco: https://oeco.org.br/noticias/26879-criatura-da-noite-o-curiango-comum/\nLundiana (Vasconcelos et al., 2003): https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-14",
+      "categoria": "ciencia",
+      "curto": "Em Minas, um filhote nasceu no 1º dia de lua cheia, e os autores sugerem que a eclosão pode acompanhar o ciclo lunar.",
+      "longo": "Em outros bacuraus, já se propôs que as duas primeiras semanas do filhote coincidam com as noites mais claras, que facilitam a caça dos pais. Mas nascer na lua cheia não é regra geral na família.",
+      "fontes": [
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2003)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151",
+          "trecho": "O encontro do filhote do ninho I no primeiro dia de lua cheia do mês sugere que pode haver um sincronismo da eclosão com o ciclo lunar",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF, Discussão: Mills (1986) sobre Caprimulgus, maior luar e melhores condições de forrageamento; 'não é uma regra geral na família'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455463922/large.jpeg",
+          "alt": "Um bacurau adulto pousado rente ao chão sobre folhas secas, à noite, com a cauda longa esticada para trás. A plumagem é pardo-acinzentada, com manchas escuras e faixas claras nas asas, e o olho é grande e escuro.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254296758"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Minas, um filhote nasceu no 1º dia de lua cheia, e os autores sugerem que a eclosão pode acompanhar o ciclo lunar.",
+          "resposta": "📚 Fonte: Lundiana (Vasconcelos et al., 2003)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Em Minas, um filhote nasceu no 1º dia de lua cheia, e os autores sugerem que a eclosão pode acompanhar o ciclo lunar.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em outros bacuraus, já se propôs que as duas primeiras semanas do filhote coincidam com as noites mais claras, que facilitam a caça dos pais. Mas nascer na lua cheia não é regra geral na família.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em outros bacuraus, já se propôs que as duas primeiras semanas do filhote coincidam com as noites mais claras, que facilitam a caça dos pais. Mas nascer na lua cheia não é regra geral na família.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em outros bacuraus, já se propôs que as duas primeiras semanas do filhote coincidam com as noites mais claras, que facilitam a caça dos pais. Mas nascer na lua cheia não é regra geral na família.\n\n📚 Fontes:\nLundiana (Vasconcelos et al., 2003): https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-15",
+      "categoria": "comportamento",
+      "curto": "Camuflado no chão, o adulto que choca só levantou voo quando a pessoa chegou a menos de 1 metro.",
+      "longo": "No estudo em Minas Gerais, os adultos ficavam imóveis nas folhas secas, abrindo um pouco os olhos quando alguém se aproximava. Ao voar, pousavam a poucos metros do ninho, muitas vezes a menos de 5 m.",
+      "fontes": [
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2003)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151",
+          "trecho": "quando a distância entre o observador e a ave tornava-se menor do que 1 m, esta voava, pousando a poucos metros do ninho (freqüentemente menos de 5 m)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF, Ninho I: adultos imóveis e camuflados na serrapilheira, 'Geralmente' voavam a menos de 1 m | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627391673/large.jpg",
+          "alt": "Um bacurau adulto de plumagem ruiva e parda, cheia de manchas e escamas, deitado sobre folhas secas, com um filhote de penugem clara encostado ao peito. As cores dos dois quase se confundem com as folhas do chão.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/344314148"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Camuflado no chão, o adulto que choca só levantou voo quando a pessoa chegou a menos de 1 metro.",
+          "resposta": "📚 Fonte: Lundiana (Vasconcelos et al., 2003)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Camuflado no chão, o adulto que choca só levantou voo quando a pessoa chegou a menos de 1 metro.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo em Minas Gerais, os adultos ficavam imóveis nas folhas secas, abrindo um pouco os olhos quando alguém se aproximava. Ao voar, pousavam a poucos metros do ninho, muitas vezes a menos de 5 m.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo em Minas Gerais, os adultos ficavam imóveis nas folhas secas, abrindo um pouco os olhos quando alguém se aproximava. Ao voar, pousavam a poucos metros do ninho, muitas vezes a menos de 5 m.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo em Minas Gerais, os adultos ficavam imóveis nas folhas secas, abrindo um pouco os olhos quando alguém se aproximava. Ao voar, pousavam a poucos metros do ninho, muitas vezes a menos de 5 m.\n\n📚 Fontes:\nLundiana (Vasconcelos et al., 2003): https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-16",
+      "categoria": "cultura",
+      "curto": "Tem nomes de sobra: curiango, ju-jau, carimbamba, amanhã-eu-vou, dorminhoco, ibijau e mede-léguas são alguns.",
+      "longo": "Amanhã-eu-vou é usado em Minas Gerais e Goiás, dorminhoco no Rio Grande do Sul e acuraua em partes da Amazônia. O nome bacurau é onomatopeico: vem da voz da ave.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bacurau",
+          "trecho": "O seu nome é onomatopeico e deriva de sua vocalização",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, nomes populares (curiango, curiango-comum, ju-jau, carimbamba, amanhã-eu-vou em MG e GO, dorminhoco no RS, ibijau, mede-léguas, acuraua em partes da Amazônia) e nome onomatopeico"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373690719/large.jpeg",
+          "alt": "Um bacurau adulto pousado no chão de terra com folhas secas e capim, à noite. A luz da câmera faz o olho brilhar em vermelho, e a plumagem parda tem manchas escuras e faixas claras.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/211356226"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem nomes de sobra: curiango, ju-jau, carimbamba, amanhã-eu-vou, dorminhoco, ibijau e mede-léguas são alguns.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/bacurau\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Tem nomes de sobra: curiango, ju-jau, carimbamba, amanhã-eu-vou, dorminhoco, ibijau e mede-léguas são alguns.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Amanhã-eu-vou é usado em Minas Gerais e Goiás, dorminhoco no Rio Grande do Sul e acuraua em partes da Amazônia. O nome bacurau é onomatopeico: vem da voz da ave.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Amanhã-eu-vou é usado em Minas Gerais e Goiás, dorminhoco no Rio Grande do Sul e acuraua em partes da Amazônia. O nome bacurau é onomatopeico: vem da voz da ave.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Amanhã-eu-vou é usado em Minas Gerais e Goiás, dorminhoco no Rio Grande do Sul e acuraua em partes da Amazônia. O nome bacurau é onomatopeico: vem da voz da ave.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/bacurau\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-17",
+      "categoria": "reproducao",
+      "curto": "Em cerca de três semanas, o filhote passa de uns 4,5 g a 44,5 g, quase dez vezes o peso com que nasceu.",
+      "longo": "No estudo de Seropédica (RJ), os filhotes pesavam em média 4,5 g ao nascer e levaram de 21 a 24 dias para se desenvolver. Ao ficarem independentes, pesavam em média 44,5 g, um ganho de 1,67 g por dia.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Zoociências (Luz et al., 2011)",
+          "url": "https://periodicos.ufjf.br/index.php/zoociencias/article/view/24538",
+          "trecho": "The period of development of the youngs lasted from 21 to 24 days. When become independent the average weight of the birds (44.5g)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo: filhotes com 4,5 g em média, 21 a 24 dias, 44,5 g, 1,67 g/dia (44,5/4,5 ≈ 9,9: 'quase dez vezes') | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93030297/large.jpeg",
+          "alt": "Um filhote de bacurau coberto de penugem castanho-clara deitado no chão, entre folhas secas, gravetos e folhas verdes de capim. Está encolhido, de olhos quase fechados, e se confunde com as folhas ao redor.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58280414"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em cerca de três semanas, o filhote passa de uns 4,5 g a 44,5 g, quase dez vezes o peso com que nasceu.",
+          "resposta": "📚 Fonte: Rev. Bras. Zoociências (Luz et al., 2011)\nhttps://periodicos.ufjf.br/index.php/zoociencias/article/view/24538\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Em cerca de três semanas, o filhote passa de uns 4,5 g a 44,5 g, quase dez vezes o peso com que nasceu.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo de Seropédica (RJ), os filhotes pesavam em média 4,5 g ao nascer e levaram de 21 a 24 dias para se desenvolver. Ao ficarem independentes, pesavam em média 44,5 g, um ganho de 1,67 g por dia.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo de Seropédica (RJ), os filhotes pesavam em média 4,5 g ao nascer e levaram de 21 a 24 dias para se desenvolver. Ao ficarem independentes, pesavam em média 44,5 g, um ganho de 1,67 g por dia.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo de Seropédica (RJ), os filhotes pesavam em média 4,5 g ao nascer e levaram de 21 a 24 dias para se desenvolver. Ao ficarem independentes, pesavam em média 44,5 g, um ganho de 1,67 g por dia.\n\n📚 Fontes:\nRev. Bras. Zoociências (Luz et al., 2011): https://periodicos.ufjf.br/index.php/zoociencias/article/view/24538\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-18",
+      "categoria": "conservacao",
+      "curto": "Em Minas Gerais, um ninho foi abandonado depois que um carro estacionou em cima e pessoas pisotearam o local.",
+      "longo": "Os ovos sobreviveram ao carro, mas dois dias depois cerca de 20 pessoas reviraram as folhas e afastaram os ovos, e o casal não voltou. Os autores ligam o abandono à influência humana no local.",
+      "fontes": [
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2003)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151",
+          "trecho": "foi constatada a presença de um automóvel estacionado sobre o ninho, que se encontrava abandonado. Os ovos não foram danificados e nem deslocados.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF, Ninho II (23/11 carro sobre o ninho; 25/11 cerca de 20 transeuntes pisotearam e afastaram os ovos; abandono) e Discussão ('possivelmente relacionado à influência humana')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455463922/large.jpeg",
+          "alt": "Um bacurau adulto pousado rente ao chão sobre folhas secas, à noite, com a cauda longa esticada para trás. A plumagem é pardo-acinzentada, com manchas escuras e faixas claras nas asas, e o olho é grande e escuro.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254296758"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Minas Gerais, um ninho foi abandonado depois que um carro estacionou em cima e pessoas pisotearam o local.",
+          "resposta": "📚 Fonte: Lundiana (Vasconcelos et al., 2003)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Em Minas Gerais, um ninho foi abandonado depois que um carro estacionou em cima e pessoas pisotearam o local.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos sobreviveram ao carro, mas dois dias depois cerca de 20 pessoas reviraram as folhas e afastaram os ovos, e o casal não voltou. Os autores ligam o abandono à influência humana no local.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos sobreviveram ao carro, mas dois dias depois cerca de 20 pessoas reviraram as folhas e afastaram os ovos, e o casal não voltou. Os autores ligam o abandono à influência humana no local.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos sobreviveram ao carro, mas dois dias depois cerca de 20 pessoas reviraram as folhas e afastaram os ovos, e o casal não voltou. Os autores ligam o abandono à influência humana no local.\n\n📚 Fontes:\nLundiana (Vasconcelos et al., 2003): https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-19",
+      "categoria": "habitat",
+      "curto": "Vive em todo o Brasil onde há florestas ou capoeiras, em bordas de mata, capoeiras abertas, cerrados e campos com árvores.",
+      "longo": "Fora do Brasil, a espécie ocorre desde o sul dos Estados Unidos até a Argentina.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bacurau",
+          "trecho": "Comum em bordas de florestas, capoeiras abertas, campos com árvores isoladas, cerrados",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2003)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151",
+          "trecho": "ocorrendo desde o sul dos Estados Unidos até a Argentina e em todas as regiões do Brasil",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (hábitos e distribuição: 'Todo o Brasil, onde há florestas ou capoeiras') e Lundiana (Introdução)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627391673/large.jpg",
+          "alt": "Um bacurau adulto de plumagem ruiva e parda, cheia de manchas e escamas, deitado sobre folhas secas, com um filhote de penugem clara encostado ao peito. As cores dos dois quase se confundem com as folhas do chão.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/344314148"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em todo o Brasil onde há florestas ou capoeiras, em bordas de mata, capoeiras abertas, cerrados e campos com árvores.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/bacurau\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Vive em todo o Brasil onde há florestas ou capoeiras, em bordas de mata, capoeiras abertas, cerrados e campos com árvores.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora do Brasil, a espécie ocorre desde o sul dos Estados Unidos até a Argentina.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora do Brasil, a espécie ocorre desde o sul dos Estados Unidos até a Argentina.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora do Brasil, a espécie ocorre desde o sul dos Estados Unidos até a Argentina.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/bacurau\nLundiana (Vasconcelos et al., 2003): https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-20",
+      "categoria": "comportamento",
+      "curto": "Quando um adulto é espantado, o filhote fica imóvel, achatado contra o chão e de olhos fechados.",
+      "longo": "Com a penugem cor de cobre-pardacenta, o filhote se camuflava nas folhas secas, segundo o estudo em Minas Gerais. O WikiAves descreve essa camuflagem como quase perfeita.",
+      "fontes": [
+        {
+          "titulo": "Lundiana (Vasconcelos et al., 2003)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151",
+          "trecho": "o filhote sempre permanecia quieto, com o corpo achatado contra o chão e com os olhos fechados",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/bacurau",
+          "trecho": "Os filhotes possuem uma camuflagem quase perfeita",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lundiana, Ninho I (coloração cobre-pardacenta, camuflado na serrapilheira, imóvel e de olhos fechados) e WikiAves | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373690719/large.jpeg",
+          "alt": "Um bacurau adulto pousado no chão de terra com folhas secas e capim, à noite. A luz da câmera faz o olho brilhar em vermelho, e a plumagem parda tem manchas escuras e faixas claras.\n\nFoto: Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/211356226"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando um adulto é espantado, o filhote fica imóvel, achatado contra o chão e de olhos fechados.",
+          "resposta": "📚 Fonte: Lundiana (Vasconcelos et al., 2003)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Quando um adulto é espantado, o filhote fica imóvel, achatado contra o chão e de olhos fechados.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com a penugem cor de cobre-pardacenta, o filhote se camuflava nas folhas secas, segundo o estudo em Minas Gerais. O WikiAves descreve essa camuflagem como quase perfeita.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com a penugem cor de cobre-pardacenta, o filhote se camuflava nas folhas secas, segundo o estudo em Minas Gerais. O WikiAves descreve essa camuflagem como quase perfeita.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com a penugem cor de cobre-pardacenta, o filhote se camuflava nas folhas secas, segundo o estudo em Minas Gerais. O WikiAves descreve essa camuflagem como quase perfeita.\n\n📚 Fontes:\nLundiana (Vasconcelos et al., 2003): https://periodicos.ufmg.br/index.php/lundiana/article/download/21873/17699/64151\nWikiAves: https://www.wikiaves.com.br/wiki/bacurau\n📷 Bruno Luka de Souza Bambirra Silveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "bacurau-21",
+      "categoria": "como-ajudar",
+      "curto": "Fotos de ninhos postadas por observadores no WikiAves mostraram que ele se reproduz quase o ano todo no Brasil.",
+      "longo": "Pesquisadores reuniram 253 fotos de ninhos ativos publicadas na plataforma entre 2003 e 2019, do DF e de 25 estados. O pico foi de setembro a novembro. Registrar as aves que você vê em plataformas de ciência cidadã alimenta estudos como esse.",
+      "fontes": [
+        {
+          "titulo": "Bull. B.O.C. (Guilherme & Lima, 2020)",
+          "url": "https://complete.bioone.org/journals/bulletin-of-the-british-ornithologists-club/volume-140/issue-3/bboc.v140i3.2020.a7/Breeding-biology-and-morphometrics-of-Common-Pauraque-Nyctidromus-a-albicollis/10.25226/bboc.v140i3.2020.a7.full",
+          "trecho": "Searches of the citizen science platform Wikiaves resulted in 253 photographic records of active nests throughout Brazil.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do número 140(3): Summary ('breeds almost year-round in Brazil', pico set–nov) e Results (2003–2019, DF e 25 dos 26 estados)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93030297/large.jpeg",
+          "alt": "Um filhote de bacurau coberto de penugem castanho-clara deitado no chão, entre folhas secas, gravetos e folhas verdes de capim. Está encolhido, de olhos quase fechados, e se confunde com as folhas ao redor.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/58280414"
+        },
+        "bluesky": {
+          "principal": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos de ninhos postadas por observadores no WikiAves mostraram que ele se reproduz quase o ano todo no Brasil.",
+          "resposta": "📚 Fonte: Bull. B.O.C. (Guilherme & Lima, 2020)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19627\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🐦 Bacurau (Nyctidromus albicollis)\n\n💡 Fotos de ninhos postadas por observadores no WikiAves mostraram que ele se reproduz quase o ano todo no Brasil.",
+        "threads": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores reuniram 253 fotos de ninhos ativos publicadas na plataforma entre 2003 e 2019, do DF e de 25 estados. O pico foi de setembro a novembro. Registrar as aves que você vê em plataformas de ciência cidadã alimenta estudos como esse.",
+        "mastodon": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores reuniram 253 fotos de ninhos ativos publicadas na plataforma entre 2003 e 2019, do DF e de 25 estados. O pico foi de setembro a novembro. Registrar as aves que você vê em plataformas de ciência cidadã alimenta estudos como esse.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Bacurau\n🔬 Nyctidromus albicollis\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores reuniram 253 fotos de ninhos ativos publicadas na plataforma entre 2003 e 2019, do DF e de 25 estados. O pico foi de setembro a novembro. Registrar as aves que você vê em plataformas de ciência cidadã alimenta estudos como esse.\n\n📚 Fontes:\nBull. B.O.C. (Guilherme & Lima, 2020): https://complete.bioone.org/journals/bulletin-of-the-british-ornithologists-club/volume-140/issue-3/bboc.v140i3.2020.a7/Breeding-biology-and-morphometrics-of-Common-Pauraque-Nyctidromus-a-albicollis/10.25226/bboc.v140i3.2020.a7.full\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 19627,
+  "ids": {
+    "jbrj": "225955",
+    "inaturalist": 19627,
+    "wikidata": "Q1122212"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 57.84,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Nyctidromus albicollis)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "bosque",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Nyctidromus albicollis)",
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

@@ -685,5 +685,101 @@
       "descricao": "Uma serpente verde-água enrolada sobre folhas secas e galhos no chão da mata, com a cabeça triangular apoiada no próprio corpo. Ao longo do dorso há pequenas marcas amarelas com bordas escuras, e a região dos lábios é amarelada."
     }
   ],
-  "inaturalist_taxon_id": 539411
+  "inaturalist_taxon_id": 539411,
+  "ids": {
+    "jbrj": "48393",
+    "inaturalist": 539411,
+    "wikidata": "Q2712670"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 469.9,
+        "unidade": "g",
+        "nota": "estimada por equação alométrica comprimento→massa (Feldman et al. 2016, equação de Viperidae); não é pesagem",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 96.5,
+        "unidade": "cm",
+        "nota": "convertido de mm",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "min": 4,
+        "max": 5,
+        "unidade": "ovos ou filhotes por ninhada",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "carnívoro",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "arborícola",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "nota": "categoria única da fonte (Diurnal/Nocturnal/Cathemeral/Crepuscular): falso = não é a principal",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
 }

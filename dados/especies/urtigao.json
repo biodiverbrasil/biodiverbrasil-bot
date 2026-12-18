@@ -1,0 +1,819 @@
+{
+  "id": "urtigao",
+  "nome": "urtigão",
+  "artigo": "o",
+  "cientifico": "Urera baccifera",
+  "grupo": "planta",
+  "emoji": "🌿",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "urtiga-brava",
+    "urtigão-do-mato",
+    "urtiga-vermelha",
+    "urtiga-da-folha-grande",
+    "urgi"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não avaliada (NE): Urera baccifera não consta da Portaria GM/MMA 1.783/2026 (busca por 'Urera' e 'Urticaceae' no texto extraído, lotes/fotos-tmp/_ag_onda02_erva4/p1783.txt, em 18/12/2026: só aparecem Coussapoa, Pilea e Pourouma) e não achei avaliação do CNCFlora para ela: na cópia local da lista LC do SiBBr (fontes/sibbr-cache/drt1565629935045.json) só aparece Urera nitida; as outras listas do cache que citam U. baccifera são listas de localidade, sem status. Flora e Funga do Brasil (web service v2, FB15076, consultado em 18/12/2026): nome aceito Urera baccifera (L.) Gaudich. ex Wedd., nativa, não endêmica, arbusto ou árvore, domínios Amazônia, Caatinga, Cerrado e Mata Atlântica, em todos os estados e no DF. Nome: a Flora e Funga lista só 'urgi'; escolhi 'urtigão', que aparece com urtiga-brava e outros em Gindri et al. 2013 e em Benvenutti et al. 2020, e é o nome da base."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27475580/large.jpeg",
+      "autor": "Ericson Cernawsky Igual",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/17976243",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Close de uma folha verde, larga e de borda serrilhada, com a superfície áspera e cheia de pontinhos. Atrás e embaixo dela aparecem cachos ramificados de flores miúdas, de cor rosa-arroxeada, sobre hastes avermelhadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253174128/large.jpg",
+      "autor": "João Vitor Oliveira de Souza",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/147163823",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Ramo jovem com folhas grandes, verdes e serrilhadas, cobertas de gotas de água. O caule verde tem pequenos espinhos espalhados, e ao fundo há chão de terra escura com folhas e galhos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166847589/large.jpg",
+      "autor": "Piter Kehoma Boll",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/100007922",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Arbusto com folhas largas e serrilhadas, verde-escuras, entre as quais pendem cachos densos e ramificados de flores miúdas cor de vinho. Ao fundo, mais vegetação e o céu claro."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261469875/large.jpeg",
+      "autor": "fmunoz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/151534760",
+      "largura": 1155,
+      "altura": 2048,
+      "descricao": "Ramo com folhas largas, arredondadas na base e de cor verde-clara, iluminadas pelo sol. No meio delas há um cacho de pequenos frutos ou flores esbranquiçados, e ao fundo a copa escura de árvores."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "curiosidade",
+      "curto": "Cada pelo urticante funciona como uma seringa: a ponta se quebra, entra na pele e o líquido é empurrado para dentro.",
+      "longo": "Nos pelos urticantes, a parte em forma de tubo se rompe num ponto certo ao tocar a pele e forma uma cunha que penetra com facilidade. A pressão na base bulbosa injeta o líquido urticante. No urtigão, esses pelos vão do caule até as nervuras das folhas.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "esta parte tubular do tricoma urticante rompe-se em um plano determinado, formando uma cunha que penetra facilmente na pele. Assim, o líquido urticante é injetado",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "revisão de Gindri et al. 2013 (UFSM), seção Tricomas (Appezzato-da-Glória & Carmello-Guerreiro 2006, descrição geral de tricomas urticantes) e Descrição da espécie (espinhos urticantes dos caules às nervuras dorsais)"
+      },
+      "id": "urtigao-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27475580/large.jpeg",
+          "alt": "Close de uma folha verde, larga e de borda serrilhada, com a superfície áspera e cheia de pontinhos. Atrás e embaixo dela aparecem cachos ramificados de flores miúdas, de cor rosa-arroxeada, sobre hastes avermelhadas.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/17976243"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Cada pelo urticante funciona como uma seringa: a ponta se quebra, entra na pele e o líquido é empurrado para dentro.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Cada pelo urticante funciona como uma seringa: a ponta se quebra, entra na pele e o líquido é empurrado para dentro.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Nos pelos urticantes, a parte em forma de tubo se rompe num ponto certo ao tocar a pele e forma uma cunha que penetra com facilidade. A pressão na base bulbosa injeta o líquido urticante. No urtigão, esses pelos vão do caule até as nervuras das folhas.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Nos pelos urticantes, a parte em forma de tubo se rompe num ponto certo ao tocar a pele e forma uma cunha que penetra com facilidade. A pressão na base bulbosa injeta o líquido urticante. No urtigão, esses pelos vão do caule até as nervuras das folhas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Nos pelos urticantes, a parte em forma de tubo se rompe num ponto certo ao tocar a pele e forma uma cunha que penetra com facilidade. A pressão na base bulbosa injeta o líquido urticante. No urtigão, esses pelos vão do caule até as nervuras das folhas.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "22 espécies de formigas visitam o urtigão o ano todo, atraídas por frutos carnosos e por bolinhas nutritivas nas folhas.",
+      "longo": "As folhas produzem corpúsculos perolados, pequenas estruturas comidas pelas formigas, que também colhem os frutos carnosos. O estudo, de Dutra, Freitas e Oliveira (Unicamp), mostrou que esses corpúsculos atraem formigas.",
+      "fontes": [
+        {
+          "titulo": "Functional Ecology (Dutra et al., 2006)",
+          "url": "https://bv.fapesp.br/en/publicacao/43605/dual-ant-attraction-in-the-neotropical-shrub-urera-baccifera",
+          "trecho": "Ants (22 species) visit shrubs of U. baccifera throughout the year",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Unicamp (Moraes, 2006)",
+          "url": "https://bv.fapesp.br/en/dissertacoes-teses/135661/biology-and-ecology-of-pleuroptya-silicalis-lepidoptera-cr",
+          "trecho": "The plant is visited by 22 ant species, which are attracted by the nettle's fleshy fruits and pearl bodies.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Dutra et al. 2006 na Biblioteca Virtual da FAPESP ('pearl bodies act as ant attractants') e resumo da dissertação de Moraes 2006 | validador: conferido na fonte (atômico)"
+      },
+      "id": "urtigao-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253174128/large.jpg",
+          "alt": "Ramo jovem com folhas grandes, verdes e serrilhadas, cobertas de gotas de água. O caule verde tem pequenos espinhos espalhados, e ao fundo há chão de terra escura com folhas e galhos.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147163823"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 22 espécies de formigas visitam o urtigão o ano todo, atraídas por frutos carnosos e por bolinhas nutritivas nas folhas.",
+          "resposta": "📚 Fonte: Functional Ecology (Dutra et al., 2006)\nhttps://bv.fapesp.br/en/publicacao/43605/dual-ant-attraction-in-the-neotropical-shrub-urera-baccifera\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 22 espécies de formigas visitam o urtigão o ano todo, atraídas por frutos carnosos e por bolinhas nutritivas nas folhas.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As folhas produzem corpúsculos perolados, pequenas estruturas comidas pelas formigas, que também colhem os frutos carnosos. O estudo, de Dutra, Freitas e Oliveira (Unicamp), mostrou que esses corpúsculos atraem formigas.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As folhas produzem corpúsculos perolados, pequenas estruturas comidas pelas formigas, que também colhem os frutos carnosos. O estudo, de Dutra, Freitas e Oliveira (Unicamp), mostrou que esses corpúsculos atraem formigas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As folhas produzem corpúsculos perolados, pequenas estruturas comidas pelas formigas, que também colhem os frutos carnosos. O estudo, de Dutra, Freitas e Oliveira (Unicamp), mostrou que esses corpúsculos atraem formigas.\n\n📚 Fontes:\nFunctional Ecology (Dutra et al., 2006): https://bv.fapesp.br/en/publicacao/43605/dual-ant-attraction-in-the-neotropical-shrub-urera-baccifera\nUnicamp (Moraes, 2006): https://bv.fapesp.br/en/dissertacoes-teses/135661/biology-and-ecology-of-pleuroptya-silicalis-lepidoptera-cr\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Num teste com 7 voluntários, o líquido dos pelos causou ardência na hora e uma reação na pele que durou 2 semanas.",
+      "longo": "O líquido foi tirado dos pelos urticantes e aplicado na pele de sete pessoas saudáveis. A queimação e a dilatação imediatas indicaram que há histamina nos pelos, e a reação eczematosa durou duas semanas.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "Foi observada uma sensação de queimação e dilatação imediata, que indicou a presença de histamina nos pelos urticantes desta planta",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013 resume Schäfer 2001: sete voluntários saudáveis, queimação e dilatação imediata, histamina, reação eczematosa crônica de 2 semanas"
+      },
+      "id": "urtigao-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166847589/large.jpg",
+          "alt": "Arbusto com folhas largas e serrilhadas, verde-escuras, entre as quais pendem cachos densos e ramificados de flores miúdas cor de vinho. Ao fundo, mais vegetação e o céu claro.\n\nFoto: Piter Kehoma Boll (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/100007922"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num teste com 7 voluntários, o líquido dos pelos causou ardência na hora e uma reação na pele que durou 2 semanas.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 Piter Kehoma Boll (CC BY-SA)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Num teste com 7 voluntários, o líquido dos pelos causou ardência na hora e uma reação na pele que durou 2 semanas.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O líquido foi tirado dos pelos urticantes e aplicado na pele de sete pessoas saudáveis. A queimação e a dilatação imediatas indicaram que há histamina nos pelos, e a reação eczematosa durou duas semanas.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O líquido foi tirado dos pelos urticantes e aplicado na pele de sete pessoas saudáveis. A queimação e a dilatação imediatas indicaram que há histamina nos pelos, e a reação eczematosa durou duas semanas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O líquido foi tirado dos pelos urticantes e aplicado na pele de sete pessoas saudáveis. A queimação e a dilatação imediatas indicaram que há histamina nos pelos, e a reação eczematosa durou duas semanas.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n📷 Piter Kehoma Boll (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Em três comunidades Mbya-Guarani do Rio Grande do Sul, o chá de raízes e folhas do urtigão é usado para infecção urinária.",
+      "longo": "O uso foi descrito num estudo etnobotânico na região central do Rio Grande do Sul. Em guarani, a planta se chama Pyno.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "a infusão das raízes e folhas deste arbusto foi descrito como utilizado por 3 comunidades Mbya/Guaranis para infecção urinária",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013 cita Lindenmaier & Putzke 2011 (nome guarani Pyno); a página do artigo original na UNISC não abriu (limite de acesso)"
+      },
+      "id": "urtigao-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261469875/large.jpeg",
+          "alt": "Ramo com folhas largas, arredondadas na base e de cor verde-clara, iluminadas pelo sol. No meio delas há um cacho de pequenos frutos ou flores esbranquiçados, e ao fundo a copa escura de árvores.\n\nFoto: fmunoz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/151534760"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em três comunidades Mbya-Guarani do Rio Grande do Sul, o chá de raízes e folhas do urtigão é usado para infecção urinária.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 fmunoz (CC BY)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Em três comunidades Mbya-Guarani do Rio Grande do Sul, o chá de raízes e folhas do urtigão é usado para infecção urinária.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O uso foi descrito num estudo etnobotânico na região central do Rio Grande do Sul. Em guarani, a planta se chama Pyno.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O uso foi descrito num estudo etnobotânico na região central do Rio Grande do Sul. Em guarani, a planta se chama Pyno.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O uso foi descrito num estudo etnobotânico na região central do Rio Grande do Sul. Em guarani, a planta se chama Pyno.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n📷 fmunoz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "As formigas que visitam o urtigão ajudam a protegê-lo: matam mais lagartas e as folhas duram mais.",
+      "longo": "Onde havia formigas, morreram mais lagartas da borboleta Smyrna blomfildia, que come as folhas. Plantas das quais as formigas foram afastadas perderam folhas mais depressa do que as visitadas.",
+      "fontes": [
+        {
+          "titulo": "Functional Ecology (Dutra et al., 2006)",
+          "url": "https://bv.fapesp.br/en/publicacao/43605/dual-ant-attraction-in-the-neotropical-shrub-urera-baccifera",
+          "trecho": "ant-excluded plants had significantly faster leaf abscission rates compared with ant-visited plants",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo na BV FAPESP: 'Ant visitation to vegetative individuals of U. baccifera increased larval mortality of S. blomfildia' e queda de folhas mais rápida sem formigas"
+      },
+      "id": "urtigao-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27475580/large.jpeg",
+          "alt": "Close de uma folha verde, larga e de borda serrilhada, com a superfície áspera e cheia de pontinhos. Atrás e embaixo dela aparecem cachos ramificados de flores miúdas, de cor rosa-arroxeada, sobre hastes avermelhadas.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/17976243"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As formigas que visitam o urtigão ajudam a protegê-lo: matam mais lagartas e as folhas duram mais.",
+          "resposta": "📚 Fonte: Functional Ecology (Dutra et al., 2006)\nhttps://bv.fapesp.br/en/publicacao/43605/dual-ant-attraction-in-the-neotropical-shrub-urera-baccifera\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 As formigas que visitam o urtigão ajudam a protegê-lo: matam mais lagartas e as folhas duram mais.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Onde havia formigas, morreram mais lagartas da borboleta Smyrna blomfildia, que come as folhas. Plantas das quais as formigas foram afastadas perderam folhas mais depressa do que as visitadas.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Onde havia formigas, morreram mais lagartas da borboleta Smyrna blomfildia, que come as folhas. Plantas das quais as formigas foram afastadas perderam folhas mais depressa do que as visitadas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Onde havia formigas, morreram mais lagartas da borboleta Smyrna blomfildia, que come as folhas. Plantas das quais as formigas foram afastadas perderam folhas mais depressa do que as visitadas.\n\n📚 Fontes:\nFunctional Ecology (Dutra et al., 2006): https://bv.fapesp.br/en/publicacao/43605/dual-ant-attraction-in-the-neotropical-shrub-urera-baccifera\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Na sombra, a folha pode passar de 30 cm, presa a um cabo de até 37 cm.",
+      "longo": "As folhas adultas costumam ter cerca de 20 cm de comprimento e 14 cm de largura. As da ponta dos ramos são menores, e na sombra a lâmina passa de 30 cm.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "na sombra o limbo chega a mais de 30 cm e o pecíolo até 37 cm de comprimento",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013, Descrição da espécie (Arauco & Guézou 2006; Corrêa 1984; Romaniuc Neto et al. 2009)"
+      },
+      "id": "urtigao-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253174128/large.jpg",
+          "alt": "Ramo jovem com folhas grandes, verdes e serrilhadas, cobertas de gotas de água. O caule verde tem pequenos espinhos espalhados, e ao fundo há chão de terra escura com folhas e galhos.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147163823"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na sombra, a folha pode passar de 30 cm, presa a um cabo de até 37 cm.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Na sombra, a folha pode passar de 30 cm, presa a um cabo de até 37 cm.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As folhas adultas costumam ter cerca de 20 cm de comprimento e 14 cm de largura. As da ponta dos ramos são menores, e na sombra a lâmina passa de 30 cm.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As folhas adultas costumam ter cerca de 20 cm de comprimento e 14 cm de largura. As da ponta dos ramos são menores, e na sombra a lâmina passa de 30 cm.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As folhas adultas costumam ter cerca de 20 cm de comprimento e 14 cm de largura. As da ponta dos ramos são menores, e na sombra a lâmina passa de 30 cm.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Um estudo com o urtigão foi o primeiro a relatar frutos e corpos alimentares atraindo formigas numa relação não simbiótica.",
+      "longo": "Os corpos alimentares são as pequenas estruturas das folhas colhidas pelas formigas. Segundo os autores, nenhum trabalho anterior tinha relatado esses corpos e frutos como atrativos de formigas numa interação não simbiótica entre formiga e planta.",
+      "fontes": [
+        {
+          "titulo": "Functional Ecology (Dutra et al., 2006)",
+          "url": "https://bv.fapesp.br/en/publicacao/43605/dual-ant-attraction-in-the-neotropical-shrub-urera-baccifera",
+          "trecho": "is the first to report food bodies and fruits as ant attractants",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo na BV FAPESP: primeiro relato de corpos alimentares e frutos como atrativos de formigas numa interação não simbiótica. | validador: conferido na fonte (atômico)"
+      },
+      "id": "urtigao-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166847589/large.jpg",
+          "alt": "Arbusto com folhas largas e serrilhadas, verde-escuras, entre as quais pendem cachos densos e ramificados de flores miúdas cor de vinho. Ao fundo, mais vegetação e o céu claro.\n\nFoto: Piter Kehoma Boll (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/100007922"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo com o urtigão foi o primeiro a relatar frutos e corpos alimentares atraindo formigas numa relação não simbiótica.",
+          "resposta": "📚 Fonte: Functional Ecology (Dutra et al., 2006)\nhttps://bv.fapesp.br/en/publicacao/43605/dual-ant-attraction-in-the-neotropical-shrub-urera-baccifera\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 Piter Kehoma Boll (CC BY-SA)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Um estudo com o urtigão foi o primeiro a relatar frutos e corpos alimentares atraindo formigas numa relação não simbiótica.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os corpos alimentares são as pequenas estruturas das folhas colhidas pelas formigas. Segundo os autores, nenhum trabalho anterior tinha relatado esses corpos e frutos como atrativos de formigas numa interação não simbiótica entre formiga e planta.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os corpos alimentares são as pequenas estruturas das folhas colhidas pelas formigas. Segundo os autores, nenhum trabalho anterior tinha relatado esses corpos e frutos como atrativos de formigas numa interação não simbiótica entre formiga e planta.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os corpos alimentares são as pequenas estruturas das folhas colhidas pelas formigas. Segundo os autores, nenhum trabalho anterior tinha relatado esses corpos e frutos como atrativos de formigas numa interação não simbiótica entre formiga e planta.\n\n📚 Fontes:\nFunctional Ecology (Dutra et al., 2006): https://bv.fapesp.br/en/publicacao/43605/dual-ant-attraction-in-the-neotropical-shrub-urera-baccifera\n📷 Piter Kehoma Boll (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Há pés machos e pés fêmeas: cada planta tem flores de um sexo só.",
+      "longo": "O urtigão é um arbusto dioico. As flores são pequenas, de cor alaranjada a róseo-vinácea, e ficam em inflorescências nas axilas, abaixo das folhas.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "É uma planta arbustiva dióica, armada de espinhos urticantes dos caules até as nervuras foliares.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013, resumo e Descrição da espécie (flores abaixo das folhas, cor alaranjada a róseo-vinácea, inflorescências axilares)"
+      },
+      "id": "urtigao-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261469875/large.jpeg",
+          "alt": "Ramo com folhas largas, arredondadas na base e de cor verde-clara, iluminadas pelo sol. No meio delas há um cacho de pequenos frutos ou flores esbranquiçados, e ao fundo a copa escura de árvores.\n\nFoto: fmunoz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/151534760"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Há pés machos e pés fêmeas: cada planta tem flores de um sexo só.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 fmunoz (CC BY)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Há pés machos e pés fêmeas: cada planta tem flores de um sexo só.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O urtigão é um arbusto dioico. As flores são pequenas, de cor alaranjada a róseo-vinácea, e ficam em inflorescências nas axilas, abaixo das folhas.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O urtigão é um arbusto dioico. As flores são pequenas, de cor alaranjada a róseo-vinácea, e ficam em inflorescências nas axilas, abaixo das folhas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O urtigão é um arbusto dioico. As flores são pequenas, de cor alaranjada a róseo-vinácea, e ficam em inflorescências nas axilas, abaixo das folhas.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n📷 fmunoz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Há relatos de indígenas da Costa Rica que se batiam com os caules do urtigão para afastar calafrios ao cruzar montanhas.",
+      "longo": "O efeito da planta de avermelhar a pele também é usado contra dores reumáticas e artrite. As folhas ou raízes são usadas em infusão e sobre a pele em condições inflamatórias.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "os ameríndios costa-riquenhos enquanto atravessavam altas montanhas batiam em si mesmos com os caules espinhosos da planta para repelir calafrios",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013, Habitat, nomes e usos populares (Badilla et al. 1999a; Valadeau et al. 2009); efeito rubefaciente"
+      },
+      "id": "urtigao-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27475580/large.jpeg",
+          "alt": "Close de uma folha verde, larga e de borda serrilhada, com a superfície áspera e cheia de pontinhos. Atrás e embaixo dela aparecem cachos ramificados de flores miúdas, de cor rosa-arroxeada, sobre hastes avermelhadas.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/17976243"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Há relatos de indígenas da Costa Rica que se batiam com os caules do urtigão para afastar calafrios ao cruzar montanhas.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Há relatos de indígenas da Costa Rica que se batiam com os caules do urtigão para afastar calafrios ao cruzar montanhas.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O efeito da planta de avermelhar a pele também é usado contra dores reumáticas e artrite. As folhas ou raízes são usadas em infusão e sobre a pele em condições inflamatórias.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O efeito da planta de avermelhar a pele também é usado contra dores reumáticas e artrite. As folhas ou raízes são usadas em infusão e sobre a pele em condições inflamatórias.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O efeito da planta de avermelhar a pele também é usado contra dores reumáticas e artrite. As folhas ou raízes são usadas em infusão e sobre a pele em condições inflamatórias.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Nativo, ocorre em todos os estados do Brasil e no DF, na Amazônia, Caatinga, Cerrado e Mata Atlântica.",
+      "longo": "É arbusto ou árvore e cresce em matas ciliares, florestas de terra firme, estacionais, ombrófilas e com araucária, além do Cerrado. Não é exclusivo do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Gaglioti, Suchoronczek",
+          "url": "https://floradobrasil.jbrj.gov.br/FB15076",
+          "trecho": "\"establishmentmeans\":\"Nativa\",\"occurrenceremarks\":{\"endemism\":\"Não endemica\",\"phytogeographicDomain\":[\"Amazônia\",\"Caatinga\",\"Cerrado\",\"Mata Atlântica\"]}",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "web service v2 do JBRJ (taxon 15076, NOME_ACEITO): 26 estados + DF; lifeForm Arbusto, Árvore; vegetationType Cerrado (lato sensu), Floresta Ciliar ou Galeria, Floresta de Terra Firme, Floresta Estacional Semidecidual, Floresta Ombrófila, Floresta Ombrófila Mista (esta traduzida como 'com araucária')"
+      },
+      "id": "urtigao-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253174128/large.jpg",
+          "alt": "Ramo jovem com folhas grandes, verdes e serrilhadas, cobertas de gotas de água. O caule verde tem pequenos espinhos espalhados, e ao fundo há chão de terra escura com folhas e galhos.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147163823"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Nativo, ocorre em todos os estados do Brasil e no DF, na Amazônia, Caatinga, Cerrado e Mata Atlântica.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Gaglioti, Suchoronczek\nhttps://floradobrasil.jbrj.gov.br/FB15076\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Nativo, ocorre em todos os estados do Brasil e no DF, na Amazônia, Caatinga, Cerrado e Mata Atlântica.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 É arbusto ou árvore e cresce em matas ciliares, florestas de terra firme, estacionais, ombrófilas e com araucária, além do Cerrado. Não é exclusivo do Brasil.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 É arbusto ou árvore e cresce em matas ciliares, florestas de terra firme, estacionais, ombrófilas e com araucária, além do Cerrado. Não é exclusivo do Brasil.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 É arbusto ou árvore e cresce em matas ciliares, florestas de terra firme, estacionais, ombrófilas e com araucária, além do Cerrado. Não é exclusivo do Brasil.\n\n📚 Fontes:\nFlora e Funga do Brasil – Gaglioti, Suchoronczek: https://floradobrasil.jbrj.gov.br/FB15076\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Em ratos e camundongos, o extrato das folhas reduziu em até 66% as úlceras no estômago causadas por álcool.",
+      "longo": "Com 30 mg/kg, a redução foi de 57%, e com 300 mg/kg, de 66%. As folhas são usadas no Brasil contra problemas do estômago, e os autores dizem que o resultado apoia esse uso tradicional.",
+      "fontes": [
+        {
+          "titulo": "Journal of Ethnopharmacology (Benvenutti et al., 2020)",
+          "url": "https://repositorio.unesp.br/handle/11449/196551",
+          "trecho": "HEU decreased the occurrence of ethanol-induced ulcers at 30 and 300 mg/kg by 57% and 66%, respectively",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no repositório da UNESP e no AGRIS/FAO (mesmo artigo, DOI 10.1016/j.jep.2019.112473): úlcera induzida por etanol em ratos e camundongos, 57% e 66%"
+      },
+      "id": "urtigao-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166847589/large.jpg",
+          "alt": "Arbusto com folhas largas e serrilhadas, verde-escuras, entre as quais pendem cachos densos e ramificados de flores miúdas cor de vinho. Ao fundo, mais vegetação e o céu claro.\n\nFoto: Piter Kehoma Boll (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/100007922"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em ratos e camundongos, o extrato das folhas reduziu em até 66% as úlceras no estômago causadas por álcool.",
+          "resposta": "📚 Fonte: Journal of Ethnopharmacology (Benvenutti et al., 2020)\nhttps://repositorio.unesp.br/handle/11449/196551\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 Piter Kehoma Boll (CC BY-SA)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Em ratos e camundongos, o extrato das folhas reduziu em até 66% as úlceras no estômago causadas por álcool.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Com 30 mg/kg, a redução foi de 57%, e com 300 mg/kg, de 66%. As folhas são usadas no Brasil contra problemas do estômago, e os autores dizem que o resultado apoia esse uso tradicional.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Com 30 mg/kg, a redução foi de 57%, e com 300 mg/kg, de 66%. As folhas são usadas no Brasil contra problemas do estômago, e os autores dizem que o resultado apoia esse uso tradicional.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Com 30 mg/kg, a redução foi de 57%, e com 300 mg/kg, de 66%. As folhas são usadas no Brasil contra problemas do estômago, e os autores dizem que o resultado apoia esse uso tradicional.\n\n📚 Fontes:\nJournal of Ethnopharmacology (Benvenutti et al., 2020): https://repositorio.unesp.br/handle/11449/196551\n📷 Piter Kehoma Boll (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Na família das urtigas, a flor masculina abre de repente pela manhã e lança o pólen no ar como poeira.",
+      "longo": "Os estames ficam curvados dentro do botão. Quando a planta recebe os primeiros raios de sol, o botão se abre de forma explosiva. A descrição vale para a família Urticaceae, à qual o urtigão pertence.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "O botão abre-se explosivamente e o movimento lança o pólen no ar como uma poeira. Isto ocorre pela manhã, logo que a planta recebe os primeiros raios de sol.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013, seção Família Urticaceae (Arauco & Guézou 2006; Joly 1998; Steinmann 2005); descrição da família, não da espécie"
+      },
+      "id": "urtigao-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261469875/large.jpeg",
+          "alt": "Ramo com folhas largas, arredondadas na base e de cor verde-clara, iluminadas pelo sol. No meio delas há um cacho de pequenos frutos ou flores esbranquiçados, e ao fundo a copa escura de árvores.\n\nFoto: fmunoz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/151534760"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na família das urtigas, a flor masculina abre de repente pela manhã e lança o pólen no ar como poeira.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 fmunoz (CC BY)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Na família das urtigas, a flor masculina abre de repente pela manhã e lança o pólen no ar como poeira.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os estames ficam curvados dentro do botão. Quando a planta recebe os primeiros raios de sol, o botão se abre de forma explosiva. A descrição vale para a família Urticaceae, à qual o urtigão pertence.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os estames ficam curvados dentro do botão. Quando a planta recebe os primeiros raios de sol, o botão se abre de forma explosiva. A descrição vale para a família Urticaceae, à qual o urtigão pertence.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os estames ficam curvados dentro do botão. Quando a planta recebe os primeiros raios de sol, o botão se abre de forma explosiva. A descrição vale para a família Urticaceae, à qual o urtigão pertence.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n📷 fmunoz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Formigas comem só a polpa dos frutos do urtigão e podem ajudar as sementes a germinar.",
+      "longo": "Numa floresta de Campinas (SP), 15 espécies de formigas visitaram os frutos. Os autores sugerem que a relação seja de troca: elas ganham comida e podem proteger a planta de herbívoros.",
+      "fontes": [
+        {
+          "titulo": "Unicamp (Dutra e Oliveira)",
+          "url": "https://sisprp.unicamp.br/pibic/congressos/ixcongresso/cdrom/pdfN/292.pdf",
+          "trecho": "as formigas possivelmente colaboram para um aumento da germinação de sementes, uma vez que estas consomem apenas a polpa dos frutos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do IX Congresso de Iniciação Científica da Unicamp: floresta semidecídua em Campinas, 15 espécies de 4 subfamílias, possível mutualismo | validador: conferido na fonte (atômico)"
+      },
+      "id": "urtigao-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27475580/large.jpeg",
+          "alt": "Close de uma folha verde, larga e de borda serrilhada, com a superfície áspera e cheia de pontinhos. Atrás e embaixo dela aparecem cachos ramificados de flores miúdas, de cor rosa-arroxeada, sobre hastes avermelhadas.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/17976243"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Formigas comem só a polpa dos frutos do urtigão e podem ajudar as sementes a germinar.",
+          "resposta": "📚 Fonte: Unicamp (Dutra e Oliveira)\nhttps://sisprp.unicamp.br/pibic/congressos/ixcongresso/cdrom/pdfN/292.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Formigas comem só a polpa dos frutos do urtigão e podem ajudar as sementes a germinar.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Numa floresta de Campinas (SP), 15 espécies de formigas visitaram os frutos. Os autores sugerem que a relação seja de troca: elas ganham comida e podem proteger a planta de herbívoros.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Numa floresta de Campinas (SP), 15 espécies de formigas visitaram os frutos. Os autores sugerem que a relação seja de troca: elas ganham comida e podem proteger a planta de herbívoros.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Numa floresta de Campinas (SP), 15 espécies de formigas visitaram os frutos. Os autores sugerem que a relação seja de troca: elas ganham comida e podem proteger a planta de herbívoros.\n\n📚 Fontes:\nUnicamp (Dutra e Oliveira): https://sisprp.unicamp.br/pibic/congressos/ixcongresso/cdrom/pdfN/292.pdf\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Os Yanesha, no Peru, tomam chá das folhas para diarreia e dor de estômago e depois põem as folhas sobre a barriga.",
+      "longo": "Para dores reumáticas, o povo toma pequenas quantidades do chá com regularidade e aplica as folhas quentes sobre a articulação. Contra tosse, gripe e resfriado com febre, bebe uma xícara pequena três vezes por dia.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "Este povo utiliza popularmente Urera baccifera para diarreia e dor no estômago",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013 resume Valadeau et al. 2009 e 2010 sobre os Anesha/Amuesha (Yanesha), região central do Peru | validador: conferido na fonte (atômico)"
+      },
+      "id": "urtigao-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253174128/large.jpg",
+          "alt": "Ramo jovem com folhas grandes, verdes e serrilhadas, cobertas de gotas de água. O caule verde tem pequenos espinhos espalhados, e ao fundo há chão de terra escura com folhas e galhos.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147163823"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os Yanesha, no Peru, tomam chá das folhas para diarreia e dor de estômago e depois põem as folhas sobre a barriga.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Os Yanesha, no Peru, tomam chá das folhas para diarreia e dor de estômago e depois põem as folhas sobre a barriga.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Para dores reumáticas, o povo toma pequenas quantidades do chá com regularidade e aplica as folhas quentes sobre a articulação. Contra tosse, gripe e resfriado com febre, bebe uma xícara pequena três vezes por dia.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Para dores reumáticas, o povo toma pequenas quantidades do chá com regularidade e aplica as folhas quentes sobre a articulação. Contra tosse, gripe e resfriado com febre, bebe uma xícara pequena três vezes por dia.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Para dores reumáticas, o povo toma pequenas quantidades do chá com regularidade e aplica as folhas quentes sobre a articulação. Contra tosse, gripe e resfriado com febre, bebe uma xícara pequena três vezes por dia.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Em laboratório, extratos da planta inibiram o vírus do herpes tipo 1, mas não o tipo 2.",
+      "longo": "Os testes usaram extratos das partes aéreas. A fração em n-butanol foi a mais ativa e destruiu o vírus diretamente. Outros extratos agiram sobre a entrada do vírus na célula.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "Os extratos da planta mostraram a máxima porcentagem de inibição contra HSV-1, sendo a fração mais ativa a n-butanol",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013 resume Martins et al. 2009 (in vitro): HSV-1 inibido, sem atividade contra HSV-2; n-butanol virucida; etanólico e acetato de etila na penetração viral"
+      },
+      "id": "urtigao-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166847589/large.jpg",
+          "alt": "Arbusto com folhas largas e serrilhadas, verde-escuras, entre as quais pendem cachos densos e ramificados de flores miúdas cor de vinho. Ao fundo, mais vegetação e o céu claro.\n\nFoto: Piter Kehoma Boll (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/100007922"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em laboratório, extratos da planta inibiram o vírus do herpes tipo 1, mas não o tipo 2.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 Piter Kehoma Boll (CC BY-SA)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Em laboratório, extratos da planta inibiram o vírus do herpes tipo 1, mas não o tipo 2.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os testes usaram extratos das partes aéreas. A fração em n-butanol foi a mais ativa e destruiu o vírus diretamente. Outros extratos agiram sobre a entrada do vírus na célula.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os testes usaram extratos das partes aéreas. A fração em n-butanol foi a mais ativa e destruiu o vírus diretamente. Outros extratos agiram sobre a entrada do vírus na célula.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os testes usaram extratos das partes aéreas. A fração em n-butanol foi a mais ativa e destruiu o vírus diretamente. Outros extratos agiram sobre a entrada do vírus na célula.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n📷 Piter Kehoma Boll (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Lagartas de uma mariposa enrolam as folhas do urtigão e enchem o abrigo de seda e das próprias fezes.",
+      "longo": "Num estudo da Unicamp com a mariposa Pleuroptya silicalis, a autora sugere que as fezes no rolo de folha podem barrar a entrada de predadores e parasitoides.",
+      "fontes": [
+        {
+          "titulo": "Unicamp (Moraes, 2006)",
+          "url": "https://bv.fapesp.br/en/dissertacoes-teses/135661/biology-and-ecology-of-pleuroptya-silicalis-lepidoptera-cr",
+          "trecho": "Pleuroptya silicalis (Crambidae: Pyraustinae) makes leaf rolls.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da dissertação de Moraes 2006 na BV FAPESP: rolos com seda e fezes; hipótese de barreira física a predadores e parasitoides | validador: conferido na fonte (atômico)"
+      },
+      "id": "urtigao-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261469875/large.jpeg",
+          "alt": "Ramo com folhas largas, arredondadas na base e de cor verde-clara, iluminadas pelo sol. No meio delas há um cacho de pequenos frutos ou flores esbranquiçados, e ao fundo a copa escura de árvores.\n\nFoto: fmunoz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/151534760"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Lagartas de uma mariposa enrolam as folhas do urtigão e enchem o abrigo de seda e das próprias fezes.",
+          "resposta": "📚 Fonte: Unicamp (Moraes, 2006)\nhttps://bv.fapesp.br/en/dissertacoes-teses/135661/biology-and-ecology-of-pleuroptya-silicalis-lepidoptera-cr\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 fmunoz (CC BY)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Lagartas de uma mariposa enrolam as folhas do urtigão e enchem o abrigo de seda e das próprias fezes.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num estudo da Unicamp com a mariposa Pleuroptya silicalis, a autora sugere que as fezes no rolo de folha podem barrar a entrada de predadores e parasitoides.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num estudo da Unicamp com a mariposa Pleuroptya silicalis, a autora sugere que as fezes no rolo de folha podem barrar a entrada de predadores e parasitoides.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num estudo da Unicamp com a mariposa Pleuroptya silicalis, a autora sugere que as fezes no rolo de folha podem barrar a entrada de predadores e parasitoides.\n\n📚 Fontes:\nUnicamp (Moraes, 2006): https://bv.fapesp.br/en/dissertacoes-teses/135661/biology-and-ecology-of-pleuroptya-silicalis-lepidoptera-cr\n📷 fmunoz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Os pelos que queimam deram nome à planta: urtigão, urtiga-brava, urtiga-vermelha, urtiga-da-folha-grande.",
+      "longo": "Também é chamada urtigão-do-mato. A Flora e Funga do Brasil registra ainda o nome urgi.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "urtiga – em português, urtiga-brava, além de urtigão-do-mato, urtiga-vermelha, urtiga-da-folha-grande e urtigão",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil – Gaglioti, Suchoronczek",
+          "url": "https://floradobrasil.jbrj.gov.br/FB15076",
+          "trecho": "\"vernacular_name\":[{\"vernacularname\":\"urgi\",\"language_vernacularname\":\"PORTUGUES\"",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013: nomes surgiram porque folhas e caules são recobertos por pelos urticantes; nome 'urgi' no web service v2 do JBRJ | validador: conferido na fonte (atômico)"
+      },
+      "id": "urtigao-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27475580/large.jpeg",
+          "alt": "Close de uma folha verde, larga e de borda serrilhada, com a superfície áspera e cheia de pontinhos. Atrás e embaixo dela aparecem cachos ramificados de flores miúdas, de cor rosa-arroxeada, sobre hastes avermelhadas.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/17976243"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os pelos que queimam deram nome à planta: urtigão, urtiga-brava, urtiga-vermelha, urtiga-da-folha-grande.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Os pelos que queimam deram nome à planta: urtigão, urtiga-brava, urtiga-vermelha, urtiga-da-folha-grande.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Também é chamada urtigão-do-mato. A Flora e Funga do Brasil registra ainda o nome urgi.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Também é chamada urtigão-do-mato. A Flora e Funga do Brasil registra ainda o nome urgi.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Também é chamada urtigão-do-mato. A Flora e Funga do Brasil registra ainda o nome urgi.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\nFlora e Funga do Brasil – Gaglioti, Suchoronczek: https://floradobrasil.jbrj.gov.br/FB15076\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Vive em florestas e na beira de rios, do nível do mar até 1.400 metros, do México ao Paraguai.",
+      "longo": "A espécie ocorre em florestas perenes ou sazonais e na vegetação ribeirinha, do México ao Panamá, Colômbia, Peru, Bolívia, Brasil e Paraguai.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "Esta planta está presente em florestas perenes ou sazonais, vegetação ribeirinha, do nível do mar até 1.400 metros",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013 (Martins et al. 2009; Monro & Rodriguez 2009)"
+      },
+      "id": "urtigao-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253174128/large.jpg",
+          "alt": "Ramo jovem com folhas grandes, verdes e serrilhadas, cobertas de gotas de água. O caule verde tem pequenos espinhos espalhados, e ao fundo há chão de terra escura com folhas e galhos.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147163823"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Vive em florestas e na beira de rios, do nível do mar até 1.400 metros, do México ao Paraguai.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Vive em florestas e na beira de rios, do nível do mar até 1.400 metros, do México ao Paraguai.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A espécie ocorre em florestas perenes ou sazonais e na vegetação ribeirinha, do México ao Panamá, Colômbia, Peru, Bolívia, Brasil e Paraguai.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A espécie ocorre em florestas perenes ou sazonais e na vegetação ribeirinha, do México ao Panamá, Colômbia, Peru, Bolívia, Brasil e Paraguai.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A espécie ocorre em florestas perenes ou sazonais e na vegetação ribeirinha, do México ao Panamá, Colômbia, Peru, Bolívia, Brasil e Paraguai.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Por causa dos pelos que queimam, é bastante usado como cerca viva na Guatemala e na Costa Rica.",
+      "longo": "Os pelos urticantes dão ao gênero Urera uma importância econômica, além da medicinal, segundo a revisão.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "A planta U. baccifera é bastante utilizada como cerca viva em países como a Guatemala e Costa Rica",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013, seção Tricomas (Monro & Rodríguez 2009)"
+      },
+      "id": "urtigao-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166847589/large.jpg",
+          "alt": "Arbusto com folhas largas e serrilhadas, verde-escuras, entre as quais pendem cachos densos e ramificados de flores miúdas cor de vinho. Ao fundo, mais vegetação e o céu claro.\n\nFoto: Piter Kehoma Boll (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/100007922"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Por causa dos pelos que queimam, é bastante usado como cerca viva na Guatemala e na Costa Rica.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 Piter Kehoma Boll (CC BY-SA)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Por causa dos pelos que queimam, é bastante usado como cerca viva na Guatemala e na Costa Rica.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os pelos urticantes dão ao gênero Urera uma importância econômica, além da medicinal, segundo a revisão.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os pelos urticantes dão ao gênero Urera uma importância econômica, além da medicinal, segundo a revisão.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os pelos urticantes dão ao gênero Urera uma importância econômica, além da medicinal, segundo a revisão.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n📷 Piter Kehoma Boll (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "As urtigas das matas, como as do gênero Urera, costumam ser vistas como sinal de terra fértil.",
+      "longo": "A revisão diz que as plantas dos gêneros Urera e Urtica são as urtigas das matas, em geral consideradas padrão de terra fértil, e que queimam a pele com os pelos das partes vegetativas.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "são as urtigas das matas que, em geral, são consideradas como padrão de terra fértil",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013, seção Gênero Urera (Joly 1998); afirmação sobre o gênero, não só a espécie"
+      },
+      "id": "urtigao-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261469875/large.jpeg",
+          "alt": "Ramo com folhas largas, arredondadas na base e de cor verde-clara, iluminadas pelo sol. No meio delas há um cacho de pequenos frutos ou flores esbranquiçados, e ao fundo a copa escura de árvores.\n\nFoto: fmunoz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/151534760"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As urtigas das matas, como as do gênero Urera, costumam ser vistas como sinal de terra fértil.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 fmunoz (CC BY)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 As urtigas das matas, como as do gênero Urera, costumam ser vistas como sinal de terra fértil.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A revisão diz que as plantas dos gêneros Urera e Urtica são as urtigas das matas, em geral consideradas padrão de terra fértil, e que queimam a pele com os pelos das partes vegetativas.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A revisão diz que as plantas dos gêneros Urera e Urtica são as urtigas das matas, em geral consideradas padrão de terra fértil, e que queimam a pele com os pelos das partes vegetativas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A revisão diz que as plantas dos gêneros Urera e Urtica são as urtigas das matas, em geral consideradas padrão de terra fértil, e que queimam a pele com os pelos das partes vegetativas.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n📷 fmunoz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Apesar do uso popular, a segurança do urtigão como remédio ainda não está garantida, diz uma revisão.",
+      "longo": "Num teste com cebola, o extrato das raízes causou anormalidades nos cromossomos durante a divisão celular. Os autores concluem que faltam estudos sobre o líquido dos pelos e a toxicidade da planta.",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "ainda não é possível garantir a segurança e eficácia do uso deste arbusto",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013, Conclusão e Atividades farmacológicas (Amat et al. 2002, teste em Allium cepa)"
+      },
+      "id": "urtigao-21",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27475580/large.jpeg",
+          "alt": "Close de uma folha verde, larga e de borda serrilhada, com a superfície áspera e cheia de pontinhos. Atrás e embaixo dela aparecem cachos ramificados de flores miúdas, de cor rosa-arroxeada, sobre hastes avermelhadas.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/17976243"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Apesar do uso popular, a segurança do urtigão como remédio ainda não está garantida, diz uma revisão.",
+          "resposta": "📚 Fonte: Disciplinarum Scientia (Gindri et al., 2013)\nhttps://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Apesar do uso popular, a segurança do urtigão como remédio ainda não está garantida, diz uma revisão.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num teste com cebola, o extrato das raízes causou anormalidades nos cromossomos durante a divisão celular. Os autores concluem que faltam estudos sobre o líquido dos pelos e a toxicidade da planta.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num teste com cebola, o extrato das raízes causou anormalidades nos cromossomos durante a divisão celular. Os autores concluem que faltam estudos sobre o líquido dos pelos e a toxicidade da planta.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num teste com cebola, o extrato das raízes causou anormalidades nos cromossomos durante a divisão celular. Os autores concluem que faltam estudos sobre o líquido dos pelos e a toxicidade da planta.\n\n📚 Fontes:\nDisciplinarum Scientia (Gindri et al., 2013): https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Presente em todos os estados, o urtigão não está na lista nacional de plantas ameaçadas de 2026.",
+      "longo": "A espécie não aparece na Portaria MMA 1.783/2026, que traz a flora ameaçada do Brasil. Não foi encontrada avaliação de risco do CNCFlora para ela.",
+      "fontes": [
+        {
+          "titulo": "Portaria MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf",
+          "trecho": "3535 Urticaceae Coussapoa curranii EN",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil – Gaglioti, Suchoronczek",
+          "url": "https://floradobrasil.jbrj.gov.br/FB15076",
+          "trecho": "\"locationid\":\"BR-RS\",\"establishmentmeans\":\"Nativa\"",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto extraído da Portaria 1.783/2026 (p1783.txt): as Urticaceae listadas são só Coussapoa, Pilea e Pourouma; o trecho mostra a seção de Urticaceae, sem Urera. 'presente em todos os estados' = ocorrência em 26 estados e DF no JBRJ | validador: retirada a primeira pessoa"
+      },
+      "id": "urtigao-22",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253174128/large.jpg",
+          "alt": "Ramo jovem com folhas grandes, verdes e serrilhadas, cobertas de gotas de água. O caule verde tem pequenos espinhos espalhados, e ao fundo há chão de terra escura com folhas e galhos.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147163823"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Presente em todos os estados, o urtigão não está na lista nacional de plantas ameaçadas de 2026.",
+          "resposta": "📚 Fonte: Portaria MMA 1.783/2026\nhttps://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286502\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🌿 Urtigão (Urera baccifera)\n\n💡 Presente em todos os estados, o urtigão não está na lista nacional de plantas ameaçadas de 2026.",
+        "threads": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A espécie não aparece na Portaria MMA 1.783/2026, que traz a flora ameaçada do Brasil. Não foi encontrada avaliação de risco do CNCFlora para ela.",
+        "mastodon": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A espécie não aparece na Portaria MMA 1.783/2026, que traz a flora ameaçada do Brasil. Não foi encontrada avaliação de risco do CNCFlora para ela.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtigão\n🔬 Urera baccifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A espécie não aparece na Portaria MMA 1.783/2026, que traz a flora ameaçada do Brasil. Não foi encontrada avaliação de risco do CNCFlora para ela.\n\n📚 Fontes:\nPortaria MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\nFlora e Funga do Brasil – Gaglioti, Suchoronczek: https://floradobrasil.jbrj.gov.br/FB15076\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "nomes_indigenas": [
+    {
+      "nome": "Pyno",
+      "lingua": "guarani",
+      "povo": "Mbya-Guarani",
+      "fontes": [
+        {
+          "titulo": "Disciplinarum Scientia (Gindri et al., 2013)",
+          "url": "https://periodicos.ufn.edu.br/index.php/disciplinarumS/article/download/1039/983/3191",
+          "trecho": "A espécie é nativa da região e seu nome Guarani é Pyno",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gindri et al. 2013 cita Lindenmaier & Putzke 2011 (três comunidades Mbya/Guarani da região central do RS); original não aberto"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 286502,
+  "ids": {
+    "jbrj": "15076",
+    "inaturalist": 286502,
+    "wikidata": "Q7900413"
+  }
+}

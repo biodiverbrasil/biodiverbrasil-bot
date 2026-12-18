@@ -1,0 +1,587 @@
+{
+  "id": "borboleta-lansdorfi",
+  "nome": "borboleta",
+  "artigo": "a",
+  "cientifico": "Eresia lansdorfi",
+  "grupo": "inseto",
+  "emoji": "🦋",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "mariposa (como aparece no Catálogo Taxonômico da Fauna do Brasil)"
+  ],
+  "biomas": [
+    "Mata Atlântica",
+    "Cerrado"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Não avaliada (NE): não consta da cópia local da lista do Livro Vermelho do ICMBio no SiBBr (drt1572557301581; do gênero só aparece Eresia erysice erysice, CR 2012) nem do Anexo I da Portaria MMA 1.704/2026 (busca por 'Eresia' e 'lansdorfi' no texto extraído do PDF). Nome: a lista da base pedia 'mariposa', mas é uma borboleta (Nymphalidae, Melitaeini), e o Catálogo Taxonômico da Fauna do Brasil (recorte local fontes/base/jbrj.jsonl, id 150350) só dá os nomes genéricos 'mariposa' e 'borboleta'. Não achei nome popular específico em português com fonte; o nome em inglês é 'Lansdorf's crescent' (iNaturalist) e a Wikipédia em inglês cita 'false erato'. Por isso nome 'borboleta' e id 'borboleta-lansdorfi' (o arquivo 'borboleta' genérico seria ambíguo; padrão do epíteto, como 'orquidea-loddigesii'). Biomas: Cerrado por Motta 2002 (Uberlândia, MG, em mata e área urbana; acrescentado em 18/12/2026); Mata Atlântica por inventários no Paraná (Guarapuava) e na planície costeira do RS e SC; o TOL mostra um adulto em Misiones (Argentina), por isso não endêmica. Planta hospedeira (Ruellia brevifolia) é citada por Braga & Ghilardi-Lopes 2024 (INMA) só a partir de um relato de blog: usei apenas a família Acanthaceae (Biezanko et al. 1974, citado no mesmo artigo)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365168808/large.jpeg",
+      "autor": "Carlos Alexandre Mattos Raposo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/206470390",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Borboleta de asas abertas pousada sobre uma pedra cinzenta. As asas são pretas, com uma grande faixa laranja nas anteriores e uma faixa amarelo-clara que cruza as quatro asas perto do corpo. Em volta há folhinhas verdes."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29073568/large.jpg",
+      "autor": "alessandradalia",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/18964193",
+      "largura": 1661,
+      "altura": 1084,
+      "descricao": "Borboleta pousada numa folha verde ao sol, de asas fechadas e vista de lado. O lado de baixo das asas é marrom-escuro, com manchas laranja e amarelas na ponta e uma faixa branca no meio, e as antenas longas têm a ponta clara."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115202147/large.jpeg",
+      "autor": "Douglas",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/16352975",
+      "largura": 570,
+      "altura": 380,
+      "descricao": "Borboleta de asas fechadas pousada sobre uma flor amarela, com as patas no miolo. As asas têm listras brancas e marrom-escuras, com um toque alaranjado, e o fundo é verde desfocado."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "comportamento",
+      "curto": "É uma imitadora: copia o desenho de asas de borboletas Heliconius, que os predadores evitam por terem gosto ruim.",
+      "longo": "Ela é considerada uma mímica batesiana das formas do sudeste do Brasil e do norte da Argentina de Heliconius erato e Heliconius melpomene. No mimetismo batesiano, uma espécie inofensiva se parece com outra que os predadores evitam.",
+      "fontes": [
+        {
+          "titulo": "Tree of Life Web Project",
+          "url": "http://tolweb.org/%22Eresia%22_lansdorfi",
+          "trecho": "A Batesian mimic of the southeastern Brazilian and northern Argentinian races of Heliconius erato and H. melpomene.",
+          "acessado_em": "2026-12-16"
+        },
+        {
+          "titulo": "Ecology and Evolution (Rossato et al., 2018)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5869215/",
+          "trecho": "Heliconius are unpalatable butterflies",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página da espécie no Tree of Life (Brower 2009) e resumo de Rossato et al. 2018 (Heliconius impalatáveis). A definição de mimetismo batesiano é explicação do termo; o TOL não diz que a própria E. lansdorfi é palatável. | validador: conferido na fonte (atômico) | validador: conferido na fonte (atômico)"
+      },
+      "id": "borboleta-lansdorfi-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365168808/large.jpeg",
+          "alt": "Borboleta de asas abertas pousada sobre uma pedra cinzenta. As asas são pretas, com uma grande faixa laranja nas anteriores e uma faixa amarelo-clara que cruza as quatro asas perto do corpo. Em volta há folhinhas verdes.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/206470390"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 É uma imitadora: copia o desenho de asas de borboletas Heliconius, que os predadores evitam por terem gosto ruim.",
+          "resposta": "📚 Fonte: Tree of Life Web Project\nhttp://tolweb.org/%22Eresia%22_lansdorfi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 É uma imitadora: copia o desenho de asas de borboletas Heliconius, que os predadores evitam por terem gosto ruim.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Ela é considerada uma mímica batesiana das formas do sudeste do Brasil e do norte da Argentina de Heliconius erato e Heliconius melpomene. No mimetismo batesiano, uma espécie inofensiva se parece com outra que os predadores evitam.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Ela é considerada uma mímica batesiana das formas do sudeste do Brasil e do norte da Argentina de Heliconius erato e Heliconius melpomene. No mimetismo batesiano, uma espécie inofensiva se parece com outra que os predadores evitam.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Ela é considerada uma mímica batesiana das formas do sudeste do Brasil e do norte da Argentina de Heliconius erato e Heliconius melpomene. No mimetismo batesiano, uma espécie inofensiva se parece com outra que os predadores evitam.\n\n📚 Fontes:\nTree of Life Web Project: http://tolweb.org/%22Eresia%22_lansdorfi\nEcology and Evolution (Rossato et al., 2018): https://pmc.ncbi.nlm.nih.gov/articles/PMC5869215/\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-lansdorfi-12",
+      "categoria": "reproducao",
+      "curto": "Um vídeo no Espírito Santo mostrou a borboleta pondo ovos numa planta inesperada: pode ter sido engano da fêmea.",
+      "longo": "Ela costuma pôr ovos em plantas da família Acanthaceae, mas foi filmada fazendo isso em Pilea microphylla, uma Urticaceae. Para os autores, pode ser um erro da fêmea ou o primeiro registro da espécie nessa família de plantas.",
+      "fontes": [
+        {
+          "titulo": "INMA (Braga & Ghilardi-Lopes, 2024)",
+          "url": "https://editora.inma.gov.br/index.php/mbml/article/download/24/26",
+          "trecho": "esta observação pode estar retratando um engano por parte da fêmea ao ovipositar [...] ou um primeiro registro de oviposição de E. lansdorfi em Urticaceae",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (Bol. Mus. Biol. Prof. Mello Leitão, série INMA, v. 1, n. 2) lido em texto: oviposição em Pilea microphylla registrada por vídeo no Parque do Museu, Santa Teresa (ES); \"costuma ovipositar sobre plantas da família Acanthaceae (Biezanko et al. 1974)\"."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29073568/large.jpg",
+          "alt": "Borboleta pousada numa folha verde ao sol, de asas fechadas e vista de lado. O lado de baixo das asas é marrom-escuro, com manchas laranja e amarelas na ponta e uma faixa branca no meio, e as antenas longas têm a ponta clara.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/18964193"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Um vídeo no Espírito Santo mostrou a borboleta pondo ovos numa planta inesperada: pode ter sido engano da fêmea.",
+          "resposta": "📚 Fonte: INMA (Braga & Ghilardi-Lopes, 2024)\nhttps://editora.inma.gov.br/index.php/mbml/article/download/24/26\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Um vídeo no Espírito Santo mostrou a borboleta pondo ovos numa planta inesperada: pode ter sido engano da fêmea.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Ela costuma pôr ovos em plantas da família Acanthaceae, mas foi filmada fazendo isso em Pilea microphylla, uma Urticaceae. Para os autores, pode ser um erro da fêmea ou o primeiro registro da espécie nessa família de plantas.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Ela costuma pôr ovos em plantas da família Acanthaceae, mas foi filmada fazendo isso em Pilea microphylla, uma Urticaceae. Para os autores, pode ser um erro da fêmea ou o primeiro registro da espécie nessa família de plantas.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Ela costuma pôr ovos em plantas da família Acanthaceae, mas foi filmada fazendo isso em Pilea microphylla, uma Urticaceae. Para os autores, pode ser um erro da fêmea ou o primeiro registro da espécie nessa família de plantas.\n\n📚 Fontes:\nINMA (Braga & Ghilardi-Lopes, 2024): https://editora.inma.gov.br/index.php/mbml/article/download/24/26\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "O próprio gênero dela está em dúvida: um estudo de DNA indica que talvez não seja uma Eresia de verdade.",
+      "longo": "Numa filogenia molecular de 2007, 'Eresia' lansdorfi e 'Eresia' levina ficaram fora do grupo que reúne as demais Eresia. Por isso o Tree of Life escreve o gênero entre aspas para essas duas espécies.",
+      "fontes": [
+        {
+          "titulo": "Tree of Life Web Project",
+          "url": "https://tolweb.org/Eresia",
+          "trecho": "\"Eresia\" levina and \"Eresia\" lansdorfi do not belong to the same clade as the remainder of Eresia s. s",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página do gênero Eresia no Tree of Life, citando Wahlberg & Freitas 2007 (Mol. Phylogenet. Evol. 44: 1257-1272); a página da espécie no TOL também usa '\"Eresia\" lansdorfi'. Não abri o artigo de 2007. O curto fala em 'estudos de DNA' porque é uma filogenia molecular. | validador: curto passou de 'estudos de DNA indicam' para 'um estudo de DNA indica' (o TOL cita uma análise só, Wahlberg & Freitas 2007)"
+      },
+      "id": "borboleta-lansdorfi-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115202147/large.jpeg",
+          "alt": "Borboleta de asas fechadas pousada sobre uma flor amarela, com as patas no miolo. As asas têm listras brancas e marrom-escuras, com um toque alaranjado, e o fundo é verde desfocado.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/16352975"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O próprio gênero dela está em dúvida: um estudo de DNA indica que talvez não seja uma Eresia de verdade.",
+          "resposta": "📚 Fonte: Tree of Life Web Project\nhttps://tolweb.org/Eresia\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 Douglas (CC BY)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 O próprio gênero dela está em dúvida: um estudo de DNA indica que talvez não seja uma Eresia de verdade.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Numa filogenia molecular de 2007, 'Eresia' lansdorfi e 'Eresia' levina ficaram fora do grupo que reúne as demais Eresia. Por isso o Tree of Life escreve o gênero entre aspas para essas duas espécies.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Numa filogenia molecular de 2007, 'Eresia' lansdorfi e 'Eresia' levina ficaram fora do grupo que reúne as demais Eresia. Por isso o Tree of Life escreve o gênero entre aspas para essas duas espécies.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Numa filogenia molecular de 2007, 'Eresia' lansdorfi e 'Eresia' levina ficaram fora do grupo que reúne as demais Eresia. Por isso o Tree of Life escreve o gênero entre aspas para essas duas espécies.\n\n📚 Fontes:\nTree of Life Web Project: https://tolweb.org/Eresia\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-lansdorfi-13",
+      "categoria": "alimentacao",
+      "curto": "Visita flores, mas foi rara num jardim botânico gaúcho: só 2 das 1.114 visitas de borboletas anotadas.",
+      "longo": "O estudo somou 108 horas de observação no Jardim Botânico da Universidade Federal de Santa Maria (RS), de março de 2006 a março de 2007. Foram 39 espécies de borboletas em flores de 43 espécies de plantas.",
+      "fontes": [
+        {
+          "titulo": "Biotemas (Lemes et al., 2008)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2008v21n4p91/18809",
+          "trecho": "Em 108h de observação, foram registradas 1114 visitas de 39 espécies de borboletas, associadas a 43 espécies de plantas (21 famílias)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF lido em texto: resumo (108 h, 1.114 visitas, 39 espécies, 43 plantas) e Tabela 1 (\"Eresia lansdorfi (Godart, 1819) 2\"; N = número de visitas). A espécie foi identificada em 892 das 1.114 visitas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365168808/large.jpeg",
+          "alt": "Borboleta de asas abertas pousada sobre uma pedra cinzenta. As asas são pretas, com uma grande faixa laranja nas anteriores e uma faixa amarelo-clara que cruza as quatro asas perto do corpo. Em volta há folhinhas verdes.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/206470390"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Visita flores, mas foi rara num jardim botânico gaúcho: só 2 das 1.114 visitas de borboletas anotadas.",
+          "resposta": "📚 Fonte: Biotemas (Lemes et al., 2008)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2008v21n4p91/18809\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Visita flores, mas foi rara num jardim botânico gaúcho: só 2 das 1.114 visitas de borboletas anotadas.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O estudo somou 108 horas de observação no Jardim Botânico da Universidade Federal de Santa Maria (RS), de março de 2006 a março de 2007. Foram 39 espécies de borboletas em flores de 43 espécies de plantas.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O estudo somou 108 horas de observação no Jardim Botânico da Universidade Federal de Santa Maria (RS), de março de 2006 a março de 2007. Foram 39 espécies de borboletas em flores de 43 espécies de plantas.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O estudo somou 108 horas de observação no Jardim Botânico da Universidade Federal de Santa Maria (RS), de março de 2006 a março de 2007. Foram 39 espécies de borboletas em flores de 43 espécies de plantas.\n\n📚 Fontes:\nBiotemas (Lemes et al., 2008): https://periodicos.ufsc.br/index.php/biotemas/article/download/2175-7925.2008v21n4p91/18809\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Algumas parentes do gênero Eresia imitam tão bem outras borboletas que acabam guardadas no lugar errado em museus.",
+      "longo": "Segundo o Tree of Life, algumas Eresia são provavelmente mímicas batesianas de borboletas ithomíneas e heliconíneas, e muitas vezes aparecem misturadas a esses grupos nas coleções de museus.",
+      "fontes": [
+        {
+          "titulo": "Tree of Life Web Project",
+          "url": "https://tolweb.org/Eresia",
+          "trecho": "Some species are remarkable (presumably) Batesian mimics of ithomiine and heliconiine butterflies, and can often be found incorrectly curated among those taxa in museum collections.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página do gênero Eresia no Tree of Life | validador: 'é comum no gênero' e 'copiam' sem o 'provavelmente' da fonte; reescrito com o que a página diz (algumas espécies, presumivelmente mímicas, muitas vezes guardadas entre ithomíneas e heliconíneas em museus), o que também tira a repetição com o fato 01"
+      },
+      "id": "borboleta-lansdorfi-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29073568/large.jpg",
+          "alt": "Borboleta pousada numa folha verde ao sol, de asas fechadas e vista de lado. O lado de baixo das asas é marrom-escuro, com manchas laranja e amarelas na ponta e uma faixa branca no meio, e as antenas longas têm a ponta clara.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/18964193"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Algumas parentes do gênero Eresia imitam tão bem outras borboletas que acabam guardadas no lugar errado em museus.",
+          "resposta": "📚 Fonte: Tree of Life Web Project\nhttps://tolweb.org/Eresia\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Algumas parentes do gênero Eresia imitam tão bem outras borboletas que acabam guardadas no lugar errado em museus.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Segundo o Tree of Life, algumas Eresia são provavelmente mímicas batesianas de borboletas ithomíneas e heliconíneas, e muitas vezes aparecem misturadas a esses grupos nas coleções de museus.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Segundo o Tree of Life, algumas Eresia são provavelmente mímicas batesianas de borboletas ithomíneas e heliconíneas, e muitas vezes aparecem misturadas a esses grupos nas coleções de museus.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Segundo o Tree of Life, algumas Eresia são provavelmente mímicas batesianas de borboletas ithomíneas e heliconíneas, e muitas vezes aparecem misturadas a esses grupos nas coleções de museus.\n\n📚 Fontes:\nTree of Life Web Project: https://tolweb.org/Eresia\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-lansdorfi-09",
+      "categoria": "curiosidade",
+      "curto": "Já foi registrada até num parque urbano no meio da cidade de São Paulo: o do Instituto Butantan.",
+      "longo": "Em censos visuais de agosto de 2017 a julho de 2019, pesquisadores contaram 324 espécies de borboletas no parque, cuja vegetação é formada principalmente por plantas exóticas e ornamentais. Esta espécie está na lista.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Vieira-Silva et al., 2023)",
+          "url": "https://www.scielo.br/j/paz/a/mLW6SPxRwPFX8qpttt3LxfC/abstract/?lang=en",
+          "trecho": "located in an urban area in the city of São Paulo, southeast Brazil ... a flora composed mainly of exotic and ornamental plants",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página do artigo no SciELO lida com WebFetch: 324 espécies, censos visuais de ago/2017 a jul/2019; 'Eresia lansdorfi (Godart, 1819)' na Tabela 1 (Nymphalidae). O trecho de prova é do resumo; a presença da espécie está só na tabela."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115202147/large.jpeg",
+          "alt": "Borboleta de asas fechadas pousada sobre uma flor amarela, com as patas no miolo. As asas têm listras brancas e marrom-escuras, com um toque alaranjado, e o fundo é verde desfocado.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/16352975"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Já foi registrada até num parque urbano no meio da cidade de São Paulo: o do Instituto Butantan.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Vieira-Silva et al., 2023)\nhttps://www.scielo.br/j/paz/a/mLW6SPxRwPFX8qpttt3LxfC/abstract/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 Douglas (CC BY)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Já foi registrada até num parque urbano no meio da cidade de São Paulo: o do Instituto Butantan.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Em censos visuais de agosto de 2017 a julho de 2019, pesquisadores contaram 324 espécies de borboletas no parque, cuja vegetação é formada principalmente por plantas exóticas e ornamentais. Esta espécie está na lista.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Em censos visuais de agosto de 2017 a julho de 2019, pesquisadores contaram 324 espécies de borboletas no parque, cuja vegetação é formada principalmente por plantas exóticas e ornamentais. Esta espécie está na lista.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Em censos visuais de agosto de 2017 a julho de 2019, pesquisadores contaram 324 espécies de borboletas no parque, cuja vegetação é formada principalmente por plantas exóticas e ornamentais. Esta espécie está na lista.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Vieira-Silva et al., 2023): https://www.scielo.br/j/paz/a/mLW6SPxRwPFX8qpttt3LxfC/abstract/?lang=en\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Num estudo brasileiro sobre o mimetismo das Heliconius, ela é citada como imitadora que ocorre em baixa densidade.",
+      "longo": "Num estudo sobre o anel de mimetismo 'postman' de Heliconius, os autores citam a espécie como membro raro do grupo. Para eles, ela pode ser uma mímica batesiana, por isso não a trataram como co-mímica mülleriana, em que todas as espécies do anel são impalatáveis.",
+      "fontes": [
+        {
+          "titulo": "Ecology and Evolution (Rossato et al., 2018)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5869215/",
+          "trecho": "there are other members of the postman mimicry ring that occur at low densities, for example, Eresia lansdorfi",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rossato et al. 2018, Discussão 4.1: 'it may be a Batesian mimic and was not considered a Müllerian co-mimic'. O estudo usou exemplares de vários estados do Brasil."
+      },
+      "id": "borboleta-lansdorfi-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365168808/large.jpeg",
+          "alt": "Borboleta de asas abertas pousada sobre uma pedra cinzenta. As asas são pretas, com uma grande faixa laranja nas anteriores e uma faixa amarelo-clara que cruza as quatro asas perto do corpo. Em volta há folhinhas verdes.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/206470390"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Num estudo brasileiro sobre o mimetismo das Heliconius, ela é citada como imitadora que ocorre em baixa densidade.",
+          "resposta": "📚 Fonte: Ecology and Evolution (Rossato et al., 2018)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5869215/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Num estudo brasileiro sobre o mimetismo das Heliconius, ela é citada como imitadora que ocorre em baixa densidade.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Num estudo sobre o anel de mimetismo 'postman' de Heliconius, os autores citam a espécie como membro raro do grupo. Para eles, ela pode ser uma mímica batesiana, por isso não a trataram como co-mímica mülleriana, em que todas as espécies do anel são impalatáveis.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Num estudo sobre o anel de mimetismo 'postman' de Heliconius, os autores citam a espécie como membro raro do grupo. Para eles, ela pode ser uma mímica batesiana, por isso não a trataram como co-mímica mülleriana, em que todas as espécies do anel são impalatáveis.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Num estudo sobre o anel de mimetismo 'postman' de Heliconius, os autores citam a espécie como membro raro do grupo. Para eles, ela pode ser uma mímica batesiana, por isso não a trataram como co-mímica mülleriana, em que todas as espécies do anel são impalatáveis.\n\n📚 Fontes:\nEcology and Evolution (Rossato et al., 2018): https://pmc.ncbi.nlm.nih.gov/articles/PMC5869215/\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-lansdorfi-14",
+      "categoria": "habitat",
+      "curto": "Em Uberlândia (MG), região de Cerrado, foi encontrada tanto em matas quanto em áreas urbanas.",
+      "longo": "A lista de borboletas da região reúne 251 espécies, com coletas concentradas principalmente em áreas de mata. Esta aparece com os códigos de mata mesófila ou de galeria e de área urbana.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Motta, 2002)",
+          "url": "https://doi.org/10.1590/s1519-69842002000100017",
+          "trecho": "Eresia lansdorfi (Godart, 1819) [1, 5; m, u]",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do SciELO lido em texto: Tabela 1, códigos m = \"mesophytic or gallery forest\", u = \"urban area\"; \"located in the cerrado region\"; resumo: 251 espécies, \"collecting concentrated mainly in forest areas\"."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29073568/large.jpg",
+          "alt": "Borboleta pousada numa folha verde ao sol, de asas fechadas e vista de lado. O lado de baixo das asas é marrom-escuro, com manchas laranja e amarelas na ponta e uma faixa branca no meio, e as antenas longas têm a ponta clara.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/18964193"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Em Uberlândia (MG), região de Cerrado, foi encontrada tanto em matas quanto em áreas urbanas.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Motta, 2002)\nhttps://doi.org/10.1590/s1519-69842002000100017\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Em Uberlândia (MG), região de Cerrado, foi encontrada tanto em matas quanto em áreas urbanas.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 A lista de borboletas da região reúne 251 espécies, com coletas concentradas principalmente em áreas de mata. Esta aparece com os códigos de mata mesófila ou de galeria e de área urbana.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 A lista de borboletas da região reúne 251 espécies, com coletas concentradas principalmente em áreas de mata. Esta aparece com os códigos de mata mesófila ou de galeria e de área urbana.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 A lista de borboletas da região reúne 251 espécies, com coletas concentradas principalmente em áreas de mata. Esta aparece com os códigos de mata mesófila ou de galeria e de área urbana.\n\n📚 Fontes:\nBrazilian Journal of Biology (Motta, 2002): https://doi.org/10.1590/s1519-69842002000100017\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Viu uma? Fotografe e registre no iNaturalist: já são mais de 2.100 observações dela no Brasil.",
+      "longo": "Cada observação no iNaturalist guarda a foto, a data e o local do encontro. Lá, ela aparece com o nome em inglês Lansdorf's Crescent.",
+      "fontes": [
+        {
+          "titulo": "iNaturalist",
+          "url": "https://www.inaturalist.org/taxa/423956-Eresia-lansdorfi",
+          "trecho": "Lansdorf's Crescent (Eresia lansdorfi)",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "API do iNaturalist em 16/12/2026: 2.155 observações no Brasil (place_id 6878), 2.427 no total; nome comum 'Lansdorf's Crescent'."
+      },
+      "id": "borboleta-lansdorfi-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115202147/large.jpeg",
+          "alt": "Borboleta de asas fechadas pousada sobre uma flor amarela, com as patas no miolo. As asas têm listras brancas e marrom-escuras, com um toque alaranjado, e o fundo é verde desfocado.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/16352975"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Viu uma? Fotografe e registre no iNaturalist: já são mais de 2.100 observações dela no Brasil.",
+          "resposta": "📚 Fonte: iNaturalist\nhttps://www.inaturalist.org/taxa/423956-Eresia-lansdorfi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 Douglas (CC BY)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Viu uma? Fotografe e registre no iNaturalist: já são mais de 2.100 observações dela no Brasil.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Cada observação no iNaturalist guarda a foto, a data e o local do encontro. Lá, ela aparece com o nome em inglês Lansdorf's Crescent.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Cada observação no iNaturalist guarda a foto, a data e o local do encontro. Lá, ela aparece com o nome em inglês Lansdorf's Crescent.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Cada observação no iNaturalist guarda a foto, a data e o local do encontro. Lá, ela aparece com o nome em inglês Lansdorf's Crescent.\n\n📚 Fontes:\niNaturalist: https://www.inaturalist.org/taxa/423956-Eresia-lansdorfi\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-lansdorfi-15",
+      "categoria": "ciencia",
+      "curto": "Fotos de visitantes ajudaram a registrá-la no parque de um museu em Santa Teresa (ES), e ela é marcada como espécie florestal.",
+      "longo": "O estudo usou 416 observações de 63 cidadãos cientistas, publicadas no iNaturalist e no Instagram. Elas mostraram 108 espécies e subespécies de borboletas no Parque do Museu, e esta teve 6 registros.",
+      "fontes": [
+        {
+          "titulo": "INMA (Braga & Ghilardi-Lopes, 2024)",
+          "url": "https://editora.inma.gov.br/index.php/mbml/article/download/24/26",
+          "trecho": "foram consideradas 416 observações realizadas por 63 cidadãos cientistas, as quais foram compartilhadas na plataforma iNaturalist e na rede social Instagram",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF lido em texto: resumo (416 observações, 63 pessoas, 108 espécies e subespécies) e Tabela 1, colunas \"N registros\" e \"Espécie florestal\": \"Eresia lansdorfi (Godart, 1819) 6 X\"."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365168808/large.jpeg",
+          "alt": "Borboleta de asas abertas pousada sobre uma pedra cinzenta. As asas são pretas, com uma grande faixa laranja nas anteriores e uma faixa amarelo-clara que cruza as quatro asas perto do corpo. Em volta há folhinhas verdes.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/206470390"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Fotos de visitantes ajudaram a registrá-la no parque de um museu em Santa Teresa (ES), e ela é marcada como espécie florestal.",
+          "resposta": "📚 Fonte: INMA (Braga & Ghilardi-Lopes, 2024)\nhttps://editora.inma.gov.br/index.php/mbml/article/download/24/26\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Fotos de visitantes ajudaram a registrá-la no parque de um museu em Santa Teresa (ES), e ela é marcada como espécie florestal.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O estudo usou 416 observações de 63 cidadãos cientistas, publicadas no iNaturalist e no Instagram. Elas mostraram 108 espécies e subespécies de borboletas no Parque do Museu, e esta teve 6 registros.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O estudo usou 416 observações de 63 cidadãos cientistas, publicadas no iNaturalist e no Instagram. Elas mostraram 108 espécies e subespécies de borboletas no Parque do Museu, e esta teve 6 registros.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O estudo usou 416 observações de 63 cidadãos cientistas, publicadas no iNaturalist e no Instagram. Elas mostraram 108 espécies e subespécies de borboletas no Parque do Museu, e esta teve 6 registros.\n\n📚 Fontes:\nINMA (Braga & Ghilardi-Lopes, 2024): https://editora.inma.gov.br/index.php/mbml/article/download/24/26\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Já foi registrada em matas de restinga e matas alagadiças da planície costeira do Rio Grande do Sul e de Santa Catarina.",
+      "longo": "Um inventário feito entre 2005 e 2011 registrou 225 espécies de borboletas em matas paludosas e de restinga, que fazem parte da Mata Atlântica. Esta espécie apareceu nos dois ambientes.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Bellaver et al., 2012)",
+          "url": "https://www.redalyc.org/pdf/1991/199125295024.pdf",
+          "trecho": "Melitaeini Eresia lansdorfi (Godart, 1819) X X",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF baixado e convertido: Tabela 1, colunas 'Mata paludosa' e 'Mata de Restinga', ambas com X; resumo: 225 espécies, 2005 a 2011; texto: matas paludosas e de restinga 'fazem parte do bioma Mata Atlântica'. 'Alagadiças' traduz 'paludosas'. | validador: curto 'Vive em' trocado por 'Já foi registrada em' (o inventário registra presença; a espécie também ocorre fora dessa planície, p. ex. Guarapuava e Misiones)"
+      },
+      "id": "borboleta-lansdorfi-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29073568/large.jpg",
+          "alt": "Borboleta pousada numa folha verde ao sol, de asas fechadas e vista de lado. O lado de baixo das asas é marrom-escuro, com manchas laranja e amarelas na ponta e uma faixa branca no meio, e as antenas longas têm a ponta clara.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/18964193"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Já foi registrada em matas de restinga e matas alagadiças da planície costeira do Rio Grande do Sul e de Santa Catarina.",
+          "resposta": "📚 Fonte: Biota Neotropica (Bellaver et al., 2012)\nhttps://www.redalyc.org/pdf/1991/199125295024.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Já foi registrada em matas de restinga e matas alagadiças da planície costeira do Rio Grande do Sul e de Santa Catarina.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Um inventário feito entre 2005 e 2011 registrou 225 espécies de borboletas em matas paludosas e de restinga, que fazem parte da Mata Atlântica. Esta espécie apareceu nos dois ambientes.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Um inventário feito entre 2005 e 2011 registrou 225 espécies de borboletas em matas paludosas e de restinga, que fazem parte da Mata Atlântica. Esta espécie apareceu nos dois ambientes.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Um inventário feito entre 2005 e 2011 registrou 225 espécies de borboletas em matas paludosas e de restinga, que fazem parte da Mata Atlântica. Esta espécie apareceu nos dois ambientes.\n\n📚 Fontes:\nBiota Neotropica (Bellaver et al., 2012): https://www.redalyc.org/pdf/1991/199125295024.pdf\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Ainda não tem avaliação de risco de extinção no Brasil: não está no Livro Vermelho nem na lista nacional de 2026.",
+      "longo": "A lista nacional da fauna ameaçada vigente, a Portaria MMA 1.704/2026, inclui outras borboletas da mesma família, as Nymphalidae, mas não esta. Também não há avaliação dela na lista do Livro Vermelho do ICMBio.",
+      "fontes": [
+        {
+          "titulo": "Portaria MMA 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf",
+          "trecho": "520 Invertebrados Insecta Lepidoptera Nymphalidae Actinote zikani CR",
+          "acessado_em": "2026-12-16"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Eresia erysice erysice (Geyer, 1832) ... status CR ... year 2012",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ausência conferida no texto local extraído da Portaria 1.704/2026 (busca por 'Eresia' e 'lansdorfi') e na cópia local da lista SiBBr drt1572557301581 (do gênero só Eresia erysice erysice). Os trechos mostram vizinhos, porque não se pode citar uma ausência. | validador: conferido na fonte (atômico)"
+      },
+      "id": "borboleta-lansdorfi-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115202147/large.jpeg",
+          "alt": "Borboleta de asas fechadas pousada sobre uma flor amarela, com as patas no miolo. As asas têm listras brancas e marrom-escuras, com um toque alaranjado, e o fundo é verde desfocado.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/16352975"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Ainda não tem avaliação de risco de extinção no Brasil: não está no Livro Vermelho nem na lista nacional de 2026.",
+          "resposta": "📚 Fonte: Portaria MMA 1.704/2026\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 Douglas (CC BY)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Ainda não tem avaliação de risco de extinção no Brasil: não está no Livro Vermelho nem na lista nacional de 2026.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 A lista nacional da fauna ameaçada vigente, a Portaria MMA 1.704/2026, inclui outras borboletas da mesma família, as Nymphalidae, mas não esta. Também não há avaliação dela na lista do Livro Vermelho do ICMBio.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 A lista nacional da fauna ameaçada vigente, a Portaria MMA 1.704/2026, inclui outras borboletas da mesma família, as Nymphalidae, mas não esta. Também não há avaliação dela na lista do Livro Vermelho do ICMBio.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 A lista nacional da fauna ameaçada vigente, a Portaria MMA 1.704/2026, inclui outras borboletas da mesma família, as Nymphalidae, mas não esta. Também não há avaliação dela na lista do Livro Vermelho do ICMBio.\n\n📚 Fontes:\nPortaria MMA 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-lansdorfi-16",
+      "categoria": "ciencia",
+      "curto": "Em um ano de coletas no campus da universidade de Santa Maria (RS), só apareceu uma: 1 entre 872 borboletas.",
+      "longo": "O levantamento, de setembro de 2005 a setembro de 2006, teve 113 horas de amostragem e registrou 89 espécies. Esta foi uma das espécies representadas por um único indivíduo.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sackis & Morais, 2008)",
+          "url": "http://www.redalyc.org/articulo.oa?id=199114297018",
+          "trecho": "No total de 113 horas de amostragem, foram registrados 872 indivíduos, distribuídos em 89 espécies",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "cópia em texto do PDF (lotes/fotos-tmp/_ag_onda02_erva4/vb-ufsm.txt): resumo e Tabela 1 (\"Eresia lansdorfi (Godart, 1819)Ac * 1\"; * = espécie representada por um único indivíduo, Ac = acidental)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365168808/large.jpeg",
+          "alt": "Borboleta de asas abertas pousada sobre uma pedra cinzenta. As asas são pretas, com uma grande faixa laranja nas anteriores e uma faixa amarelo-clara que cruza as quatro asas perto do corpo. Em volta há folhinhas verdes.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/206470390"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Em um ano de coletas no campus da universidade de Santa Maria (RS), só apareceu uma: 1 entre 872 borboletas.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sackis & Morais, 2008)\nhttp://www.redalyc.org/articulo.oa?id=199114297018\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Em um ano de coletas no campus da universidade de Santa Maria (RS), só apareceu uma: 1 entre 872 borboletas.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O levantamento, de setembro de 2005 a setembro de 2006, teve 113 horas de amostragem e registrou 89 espécies. Esta foi uma das espécies representadas por um único indivíduo.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O levantamento, de setembro de 2005 a setembro de 2006, teve 113 horas de amostragem e registrou 89 espécies. Esta foi uma das espécies representadas por um único indivíduo.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O levantamento, de setembro de 2005 a setembro de 2006, teve 113 horas de amostragem e registrou 89 espécies. Esta foi uma das espécies representadas por um único indivíduo.\n\n📚 Fontes:\nBiota Neotropica (Sackis & Morais, 2008): http://www.redalyc.org/articulo.oa?id=199114297018\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-lansdorfi-10",
+      "categoria": "habitat",
+      "curto": "Aparece na lista de 787 espécies de borboletas do Parque Nacional do Iguaçu e arredores, no Paraná.",
+      "longo": "O levantamento durou quase 16 anos, de 2007 a 2023. O parque é a segunda maior área protegida da Mata Atlântica e guarda a maior área de floresta estacional semidecidual do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Greve et al., 2023)",
+          "url": "https://www.scielo.br/j/bn/a/4Dy4kNhTkgbPr7RgjGJBj4g/",
+          "trecho": "Eresia lansdorfi (Godart, 1819) ... the second largest (1852.62 km²) protected area in the Atlantic Forest domain",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no SciELO lido com WebFetch: lista de espécies (Nymphalinae, Melitaeini) traz 'Eresia lansdorfi (Godart, 1819)'; resumo: 787 espécies, set/2007 a jul/2023 ('15 years and ten months'), 'harbors the largest area of semideciduous seasonal forest in Brazil'. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29073568/large.jpg",
+          "alt": "Borboleta pousada numa folha verde ao sol, de asas fechadas e vista de lado. O lado de baixo das asas é marrom-escuro, com manchas laranja e amarelas na ponta e uma faixa branca no meio, e as antenas longas têm a ponta clara.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/18964193"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Aparece na lista de 787 espécies de borboletas do Parque Nacional do Iguaçu e arredores, no Paraná.",
+          "resposta": "📚 Fonte: Biota Neotropica (Greve et al., 2023)\nhttps://www.scielo.br/j/bn/a/4Dy4kNhTkgbPr7RgjGJBj4g/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Aparece na lista de 787 espécies de borboletas do Parque Nacional do Iguaçu e arredores, no Paraná.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O levantamento durou quase 16 anos, de 2007 a 2023. O parque é a segunda maior área protegida da Mata Atlântica e guarda a maior área de floresta estacional semidecidual do Brasil.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O levantamento durou quase 16 anos, de 2007 a 2023. O parque é a segunda maior área protegida da Mata Atlântica e guarda a maior área de floresta estacional semidecidual do Brasil.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O levantamento durou quase 16 anos, de 2007 a 2023. O parque é a segunda maior área protegida da Mata Atlântica e guarda a maior área de floresta estacional semidecidual do Brasil.\n\n📚 Fontes:\nBiota Neotropica (Greve et al., 2023): https://www.scielo.br/j/bn/a/4Dy4kNhTkgbPr7RgjGJBj4g/\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Em Guarapuava, no Paraná, foi registrada tanto em coletas antigas, de 1944 a 2002, quanto nas recentes, de 2005 a 2010.",
+      "longo": "O inventário juntou 63 anos de registros e listou 689 espécies de borboletas na região. Delas, 264 só apareceram num dos dois períodos, mas esta borboleta está nos dois.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Dolibaina et al., 2011)",
+          "url": "https://www.redalyc.org/pdf/1991/199119839025.pdf",
+          "trecho": "Eresia lansdorfi (Godart, 1819) X X",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF baixado e convertido: Tabela 1 com colunas '1947 2002' e '2005 2010' (períodos 1944–2002 e 2005–2010 do resumo), X nas duas; resumo: 689 espécies, 264 registradas só num período."
+      },
+      "id": "borboleta-lansdorfi-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115202147/large.jpeg",
+          "alt": "Borboleta de asas fechadas pousada sobre uma flor amarela, com as patas no miolo. As asas têm listras brancas e marrom-escuras, com um toque alaranjado, e o fundo é verde desfocado.\n\nFoto: Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/16352975"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Em Guarapuava, no Paraná, foi registrada tanto em coletas antigas, de 1944 a 2002, quanto nas recentes, de 2005 a 2010.",
+          "resposta": "📚 Fonte: Biota Neotropica (Dolibaina et al., 2011)\nhttps://www.redalyc.org/pdf/1991/199119839025.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 Douglas (CC BY)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Em Guarapuava, no Paraná, foi registrada tanto em coletas antigas, de 1944 a 2002, quanto nas recentes, de 2005 a 2010.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O inventário juntou 63 anos de registros e listou 689 espécies de borboletas na região. Delas, 264 só apareceram num dos dois períodos, mas esta borboleta está nos dois.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O inventário juntou 63 anos de registros e listou 689 espécies de borboletas na região. Delas, 264 só apareceram num dos dois períodos, mas esta borboleta está nos dois.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 O inventário juntou 63 anos de registros e listou 689 espécies de borboletas na região. Delas, 264 só apareceram num dos dois períodos, mas esta borboleta está nos dois.\n\n📚 Fontes:\nBiota Neotropica (Dolibaina et al., 2011): https://www.redalyc.org/pdf/1991/199119839025.pdf\n📷 Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "borboleta-lansdorfi-11",
+      "categoria": "habitat",
+      "curto": "Está entre as 538 espécies de borboletas registradas na Baixada Santista, no litoral de São Paulo.",
+      "longo": "A lista juntou coletas de 1968 a 2009 com registros da literatura e de coleções. Segundo os autores, a região abriga cerca de 16% das borboletas do Brasil e 34% das conhecidas no estado de São Paulo.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Entomologia (Francini et al., 2011)",
+          "url": "https://www.scielo.br/j/rbent/a/7JVDstdJtQQMnVrCFTgnJNf/?lang=en",
+          "trecho": "A list with 538 species of butterflies recorded in the Baixada Santista, São Paulo (SE Brazil) is presented.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no SciELO lido com WebFetch: Apêndice I, Nymphalidae, Melitaeini, 'Eresia lansdorfi (Godart, 1819)'; coletas de 1968 a 2009; resumo: cerca de 16% da fauna de borboletas do Brasil e 34% da do estado de São Paulo; registros de literatura e coleções entomológicas. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365168808/large.jpeg",
+          "alt": "Borboleta de asas abertas pousada sobre uma pedra cinzenta. As asas são pretas, com uma grande faixa laranja nas anteriores e uma faixa amarelo-clara que cruza as quatro asas perto do corpo. Em volta há folhinhas verdes.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/206470390"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 Está entre as 538 espécies de borboletas registradas na Baixada Santista, no litoral de São Paulo.",
+          "resposta": "📚 Fonte: Revista Brasileira de Entomologia (Francini et al., 2011)\nhttps://www.scielo.br/j/rbent/a/7JVDstdJtQQMnVrCFTgnJNf/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/423956\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🦋 Borboleta (Eresia lansdorfi)\n\n💡 Está entre as 538 espécies de borboletas registradas na Baixada Santista, no litoral de São Paulo.",
+        "threads": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 A lista juntou coletas de 1968 a 2009 com registros da literatura e de coleções. Segundo os autores, a região abriga cerca de 16% das borboletas do Brasil e 34% das conhecidas no estado de São Paulo.",
+        "mastodon": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 A lista juntou coletas de 1968 a 2009 com registros da literatura e de coleções. Segundo os autores, a região abriga cerca de 16% das borboletas do Brasil e 34% das conhecidas no estado de São Paulo.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🦋 Borboleta\n🔬 Eresia lansdorfi\n🌳 Mata Atlântica · Cerrado\n\n💡 A lista juntou coletas de 1968 a 2009 com registros da literatura e de coleções. Segundo os autores, a região abriga cerca de 16% das borboletas do Brasil e 34% das conhecidas no estado de São Paulo.\n\n📚 Fontes:\nRevista Brasileira de Entomologia (Francini et al., 2011): https://www.scielo.br/j/rbent/a/7JVDstdJtQQMnVrCFTgnJNf/?lang=en\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 423956,
+  "ids": {
+    "jbrj": "150350",
+    "inaturalist": 423956,
+    "wikidata": "Q13573915"
+  }
+}

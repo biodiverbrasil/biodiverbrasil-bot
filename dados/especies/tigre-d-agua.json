@@ -1,0 +1,822 @@
+{
+  "id": "tigre-d-agua",
+  "nome": "tigre-d'água",
+  "artigo": "o",
+  "cientifico": "Trachemys dorbigni",
+  "grupo": "reptil",
+  "emoji": "🐢",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "tartaruga-tigre"
+  ],
+  "biomas": [
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Na dúvida, NE. Não consta do Anexo I da Portaria MMA 1.704/2026 (conferido no texto do PDF em lotes/fotos-tmp/portaria1704-cpb.txt) nem das planilhas de espécies NT e DD de 2026 do ICMBio (especies-nt-2026.xlsx e especies-dd-2026.xlsx, baixadas de https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/fauna-brasileira/lista-de-especies-quase-ameacadas-e-dados-insuficientes em 18/12/2026; só Trachemys adiutrix aparece na de NT). A única avaliação nacional achada é a do Livro Vermelho via SiBBr (cópia local fontes/sibbr-cache/drt1572557301581.json): NT, Quase Ameaçada, ano 2012. Como a planilha NT 2026 não a traz, a avaliação de 2012 parece superada, mas não achei a ficha SALVE com a categoria atual (provável LC): conferir no SALVE. Distribuição pelo cache do Catálogo da Fauna (fontes/jbrj-cache/fauna): nativa em AR, UY e, no Brasil, RS e SC; por isso endemica_brasil = false. Bioma: só Pampa, porque os estudos de campo lidos são de Pelotas, Capão do Leão e São Gabriel (RS); Mata Atlântica (SC e nordeste do RS) não foi conferida em fonte e ficou de fora."
+  },
+  "inaturalist_taxon_id": 39797,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174202528/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/104003064",
+      "largura": 1024,
+      "altura": 1024,
+      "descricao": "Um tigre-d'água meio enterrado num monte de terra arenosa clara, ao lado de um capinzal verde. A carapaça é escura e brilhante, com linhas amareladas entre as placas, e a cabeça tem listras amarelas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484034895/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/269223390",
+      "largura": 2048,
+      "altura": 1366,
+      "descricao": "Um tigre-d'água nada logo abaixo da superfície de uma água escura, entre folhas compridas de plantas aquáticas. Só a cabeça, com listras amarelas e alaranjadas, aparece com nitidez acima da carapaça esverdeada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648679191/large.jpg",
+      "autor": "Júlio Castellain",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/355714457",
+      "largura": 2048,
+      "altura": 1513,
+      "descricao": "Um tigre-d'água boia na água calma com a carapaça marrom-escura de fora e o pescoço esticado para cima. A cabeça escura tem listras amarelas finas e uma faixa larga amarelo-alaranjada atrás do olho."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "tigre-d-agua-01",
+      "categoria": "ciencia",
+      "curto": "Em 2023, cientistas descreveram uma espécie nova de verme achatado que vive dentro da bexiga urinária do tigre-d'água.",
+      "longo": "O parasita, batizado de Polystomoides santamariensis, foi achado por cistoscopia, um exame por dentro da bexiga, em tigres-d'água no Brasil. Ele se diferencia das espécies parentes pelos espinhos genitais mais longos.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Parasitol. Vet. (Lignon et al., 2023)",
+          "url": "https://europepmc.org/article/MED/37493724",
+          "trecho": "a new species of Polystomoides (Monogenoidea: Polystomatidae) parasitizing the urinary bladder of a freshwater turtle of the species T. dorbigni in Brazil is described",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (DOI 10.1590/s1984-29612023045) lido pela API do Europe PMC: espécie nova Polystomoides santamariensis na bexiga urinária de T. dorbigni, achada por cistoscopia investigativa; difere pelos espinhos genitais mais longos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174202528/large.jpg",
+          "alt": "Um tigre-d'água meio enterrado num monte de terra arenosa clara, ao lado de um capinzal verde. A carapaça é escura e brilhante, com linhas amareladas entre as placas, e a cabeça tem listras amarelas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/104003064"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Em 2023, cientistas descreveram uma espécie nova de verme achatado que vive dentro da bexiga urinária do tigre-d'água.",
+          "resposta": "📚 Fonte: Rev. Bras. Parasitol. Vet. (Lignon et al., 2023)\nhttps://europepmc.org/article/MED/37493724\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Em 2023, cientistas descreveram uma espécie nova de verme achatado que vive dentro da bexiga urinária do tigre-d'água.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 O parasita, batizado de Polystomoides santamariensis, foi achado por cistoscopia, um exame por dentro da bexiga, em tigres-d'água no Brasil. Ele se diferencia das espécies parentes pelos espinhos genitais mais longos.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 O parasita, batizado de Polystomoides santamariensis, foi achado por cistoscopia, um exame por dentro da bexiga, em tigres-d'água no Brasil. Ele se diferencia das espécies parentes pelos espinhos genitais mais longos.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 O parasita, batizado de Polystomoides santamariensis, foi achado por cistoscopia, um exame por dentro da bexiga, em tigres-d'água no Brasil. Ele se diferencia das espécies parentes pelos espinhos genitais mais longos.\n\n📚 Fontes:\nRev. Bras. Parasitol. Vet. (Lignon et al., 2023): https://europepmc.org/article/MED/37493724\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-02",
+      "categoria": "conservacao",
+      "curto": "Perto de Pelotas (RS), mais de 90% dos ninhos de um banhado estudado tiveram os ovos levados para o tráfico de animais.",
+      "longo": "Moradores contaram aos pesquisadores que retirar os ovos é comum na região e acontece todo ano, e que filhotes também são coletados no banhado. As estacas numeradas usadas para marcar os ninhos parecem ter ajudado os traficantes a encontrá-los.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Journal (Fagundes et al., 2010b)",
+          "url": "https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/589-10-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-ii-reproductive-ecology",
+          "trecho": "more than 90% of the nests had their eggs removed for wild-animal trafficking. Local residents reported that this practice is common in the region and occurs every year.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (Herpetological Journal 20: 195–199), seção Results: >90% dos ninhos com ovos retirados para o tráfico em meados de janeiro de 2007, prática anual segundo moradores, juvenis também coletados, estacas numeradas ajudaram os traficantes; banhado perto de Pelotas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484034895/large.jpg",
+          "alt": "Um tigre-d'água nada logo abaixo da superfície de uma água escura, entre folhas compridas de plantas aquáticas. Só a cabeça, com listras amarelas e alaranjadas, aparece com nitidez acima da carapaça esverdeada.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269223390"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Perto de Pelotas (RS), mais de 90% dos ninhos de um banhado estudado tiveram os ovos levados para o tráfico de animais.",
+          "resposta": "📚 Fonte: Herpetological Journal (Fagundes et al., 2010b)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Perto de Pelotas (RS), mais de 90% dos ninhos de um banhado estudado tiveram os ovos levados para o tráfico de animais.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Moradores contaram aos pesquisadores que retirar os ovos é comum na região e acontece todo ano, e que filhotes também são coletados no banhado. As estacas numeradas usadas para marcar os ninhos parecem ter ajudado os traficantes a encontrá-los.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Moradores contaram aos pesquisadores que retirar os ovos é comum na região e acontece todo ano, e que filhotes também são coletados no banhado. As estacas numeradas usadas para marcar os ninhos parecem ter ajudado os traficantes a encontrá-los.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Moradores contaram aos pesquisadores que retirar os ovos é comum na região e acontece todo ano, e que filhotes também são coletados no banhado. As estacas numeradas usadas para marcar os ninhos parecem ter ajudado os traficantes a encontrá-los.\n\n📚 Fontes:\nHerpetological Journal (Fagundes et al., 2010b): https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/589-10-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-ii-reproductive-ecology\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-03",
+      "categoria": "alimentacao",
+      "curto": "Plantas formaram cerca de 85% do volume do que comiam tigres-d'água atropelados no sul do Brasil, entre 26 itens diferentes.",
+      "longo": "A análise do estômago mostrou uma dieta onívora: plantas aquáticas, algas, caramujos, crustáceos, insetos e até anfíbios e peixes. Machos e fêmeas comeram plantas submersas, mas só as fêmeas comeram plantas que ficam na superfície da água.",
+      "fontes": [
+        {
+          "titulo": "Journal of Natural History (Hahn et al., 2014)",
+          "url": "http://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf",
+          "trecho": "We identified 26 different dietary items, and our results indicated that D’Orbigny’s slider is omnivorous in this area. ... Plant matter represented 85.3% of the total food volume",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (DOI 10.1080/00222933.2013.840400) no site da UFLA: 73 animais atropelados na BR-392, 26 itens, 85,3% de plantas; tabela 1 com Gastropoda, crustáceos, insetos, anuros (fêmeas) e Characiformes (machos); só fêmeas comeram macrófitas de superfície"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648679191/large.jpg",
+          "alt": "Um tigre-d'água boia na água calma com a carapaça marrom-escura de fora e o pescoço esticado para cima. A cabeça escura tem listras amarelas finas e uma faixa larga amarelo-alaranjada atrás do olho.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/355714457"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Plantas formaram cerca de 85% do volume do que comiam tigres-d'água atropelados no sul do Brasil, entre 26 itens diferentes.",
+          "resposta": "📚 Fonte: Journal of Natural History (Hahn et al., 2014)\nhttp://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Plantas formaram cerca de 85% do volume do que comiam tigres-d'água atropelados no sul do Brasil, entre 26 itens diferentes.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A análise do estômago mostrou uma dieta onívora: plantas aquáticas, algas, caramujos, crustáceos, insetos e até anfíbios e peixes. Machos e fêmeas comeram plantas submersas, mas só as fêmeas comeram plantas que ficam na superfície da água.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A análise do estômago mostrou uma dieta onívora: plantas aquáticas, algas, caramujos, crustáceos, insetos e até anfíbios e peixes. Machos e fêmeas comeram plantas submersas, mas só as fêmeas comeram plantas que ficam na superfície da água.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A análise do estômago mostrou uma dieta onívora: plantas aquáticas, algas, caramujos, crustáceos, insetos e até anfíbios e peixes. Machos e fêmeas comeram plantas submersas, mas só as fêmeas comeram plantas que ficam na superfície da água.\n\n📚 Fontes:\nJournal of Natural History (Hahn et al., 2014): http://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-04",
+      "categoria": "conservacao",
+      "curto": "Em canais urbanos de Pelotas (RS), metade dos tigres-d'água examinados tinha pedaços de plástico ou papel no estômago.",
+      "longo": "Na zona rural, só 3,6% dos animais tinham material sintético, e era apenas plástico. Os da cidade também tinham restos de comida humana, como feijão e melancia. Para os autores, a dieta pode refletir o esgoto e o lixo que chegam aos canais.",
+      "fontes": [
+        {
+          "titulo": "UFPel – Silveira et al., 2015",
+          "url": "https://anais-siiepe.ufpel.edu.br/2015/CB_00739.pdf",
+          "trecho": "Em relação ao material sintético, a FO foi de 50% no urbano e de 3,6% no rural, sendo que pedaços de plástico e de papel estiveram presentes nas tartarugas urbanas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo expandido da SIIEPE/UFPel 2015: 60 animais (32 de canais urbanos de Pelotas, 28 rurais do Capão do Leão); material sintético 50% urbano e 3,6% rural; feijão, escamas de tainha, sementes e melancia só no urbano; aporte de esgoto doméstico e lixo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174202528/large.jpg",
+          "alt": "Um tigre-d'água meio enterrado num monte de terra arenosa clara, ao lado de um capinzal verde. A carapaça é escura e brilhante, com linhas amareladas entre as placas, e a cabeça tem listras amarelas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/104003064"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Em canais urbanos de Pelotas (RS), metade dos tigres-d'água examinados tinha pedaços de plástico ou papel no estômago.",
+          "resposta": "📚 Fonte: UFPel – Silveira et al., 2015\nhttps://anais-siiepe.ufpel.edu.br/2015/CB_00739.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Em canais urbanos de Pelotas (RS), metade dos tigres-d'água examinados tinha pedaços de plástico ou papel no estômago.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Na zona rural, só 3,6% dos animais tinham material sintético, e era apenas plástico. Os da cidade também tinham restos de comida humana, como feijão e melancia. Para os autores, a dieta pode refletir o esgoto e o lixo que chegam aos canais.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Na zona rural, só 3,6% dos animais tinham material sintético, e era apenas plástico. Os da cidade também tinham restos de comida humana, como feijão e melancia. Para os autores, a dieta pode refletir o esgoto e o lixo que chegam aos canais.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Na zona rural, só 3,6% dos animais tinham material sintético, e era apenas plástico. Os da cidade também tinham restos de comida humana, como feijão e melancia. Para os autores, a dieta pode refletir o esgoto e o lixo que chegam aos canais.\n\n📚 Fontes:\nUFPel – Silveira et al., 2015: https://anais-siiepe.ufpel.edu.br/2015/CB_00739.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-05",
+      "categoria": "reproducao",
+      "curto": "Numa área protegida do extremo sul do Brasil, predadores destruíram 57 de 58 ninhos acompanhados: 98% deles.",
+      "longo": "A maioria dos ataques aconteceu nas primeiras 48 horas depois da postura. Armadilhas fotográficas e observações diretas identificaram seis espécies que atacam os ninhos, sem que nenhuma predominasse.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Gonçalves et al., 2007)",
+          "url": "https://www.scielo.br/j/rbzool/a/TS6CVCjZk4JVKMXtnRPdjgt/abstract/?lang=pt",
+          "trecho": "Dos 58 ninhos monitorados, 98% (n = 57) foram destruídos por predadores. Eventos de predação ocorreram predominantemente nas primeiras 48 horas após a oviposição",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Herpetological Journal (Fagundes et al., 2010b)",
+          "url": "https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/589-10-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-ii-reproductive-ecology",
+          "trecho": "In a conservation area, the predation rate recorded for T. dorbigni was about 98% (Gonçalves et al., 2007)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo no SciELO (temporada 2005/2006, extremo sul do Brasil): 57 de 58 ninhos predados, sobretudo nas primeiras 48 h, seis espécies predadoras sem prevalência; a área de conservação vem da citação em Fagundes et al. 2010b"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484034895/large.jpg",
+          "alt": "Um tigre-d'água nada logo abaixo da superfície de uma água escura, entre folhas compridas de plantas aquáticas. Só a cabeça, com listras amarelas e alaranjadas, aparece com nitidez acima da carapaça esverdeada.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269223390"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Numa área protegida do extremo sul do Brasil, predadores destruíram 57 de 58 ninhos acompanhados: 98% deles.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Gonçalves et al., 2007)\nhttps://www.scielo.br/j/rbzool/a/TS6CVCjZk4JVKMXtnRPdjgt/abstract/?lang=pt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Numa área protegida do extremo sul do Brasil, predadores destruíram 57 de 58 ninhos acompanhados: 98% deles.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A maioria dos ataques aconteceu nas primeiras 48 horas depois da postura. Armadilhas fotográficas e observações diretas identificaram seis espécies que atacam os ninhos, sem que nenhuma predominasse.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A maioria dos ataques aconteceu nas primeiras 48 horas depois da postura. Armadilhas fotográficas e observações diretas identificaram seis espécies que atacam os ninhos, sem que nenhuma predominasse.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A maioria dos ataques aconteceu nas primeiras 48 horas depois da postura. Armadilhas fotográficas e observações diretas identificaram seis espécies que atacam os ninhos, sem que nenhuma predominasse.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Gonçalves et al., 2007): https://www.scielo.br/j/rbzool/a/TS6CVCjZk4JVKMXtnRPdjgt/abstract/?lang=pt\nHerpetological Journal (Fagundes et al., 2010b): https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/589-10-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-ii-reproductive-ecology\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-06",
+      "categoria": "ciencia",
+      "curto": "Onde foi introduzido no sul do Brasil, nenhum tigre-d'água tinha sanguessugas, enquanto as tartarugas nativas tinham.",
+      "longo": "Num estudo com 62 tartarugas, as nativas tiveram prevalência de sanguessugas que sugam sangue 18 vezes maior que as invasoras. Para os autores, ter menos inimigos naturais pode ajudar o tigre-d'água a se espalhar onde foi introduzido.",
+      "fontes": [
+        {
+          "titulo": "Zoological Studies (Rocha et al., 2025)",
+          "url": "https://europepmc.org/article/MED/41347204",
+          "trecho": "native turtles exhibited an 18-fold higher prevalence of hematophagous leech than invasive species, with T. dorbigni being the only species in which no leech infestation was observed",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (DOI 10.6620/zs.2025.64-32) pela API do Europe PMC: 62 tartarugas no sul do Brasil, T. dorbigni e T. s. elegans tratadas como invasoras; nativas com prevalência 18 vezes maior; T. dorbigni sem sanguessugas; hipótese da liberação de inimigos. O local exato do estudo não está no resumo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648679191/large.jpg",
+          "alt": "Um tigre-d'água boia na água calma com a carapaça marrom-escura de fora e o pescoço esticado para cima. A cabeça escura tem listras amarelas finas e uma faixa larga amarelo-alaranjada atrás do olho.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/355714457"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Onde foi introduzido no sul do Brasil, nenhum tigre-d'água tinha sanguessugas, enquanto as tartarugas nativas tinham.",
+          "resposta": "📚 Fonte: Zoological Studies (Rocha et al., 2025)\nhttps://europepmc.org/article/MED/41347204\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Onde foi introduzido no sul do Brasil, nenhum tigre-d'água tinha sanguessugas, enquanto as tartarugas nativas tinham.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Num estudo com 62 tartarugas, as nativas tiveram prevalência de sanguessugas que sugam sangue 18 vezes maior que as invasoras. Para os autores, ter menos inimigos naturais pode ajudar o tigre-d'água a se espalhar onde foi introduzido.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Num estudo com 62 tartarugas, as nativas tiveram prevalência de sanguessugas que sugam sangue 18 vezes maior que as invasoras. Para os autores, ter menos inimigos naturais pode ajudar o tigre-d'água a se espalhar onde foi introduzido.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Num estudo com 62 tartarugas, as nativas tiveram prevalência de sanguessugas que sugam sangue 18 vezes maior que as invasoras. Para os autores, ter menos inimigos naturais pode ajudar o tigre-d'água a se espalhar onde foi introduzido.\n\n📚 Fontes:\nZoological Studies (Rocha et al., 2025): https://europepmc.org/article/MED/41347204\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-07",
+      "categoria": "aparencia",
+      "curto": "Com o tempo, os machos vão escurecendo: a carapaça passa por uma melanização progressiva, ganhando pigmento escuro.",
+      "longo": "Como em muitas espécies do gênero Trachemys, esse escurecimento dos machos parece vir depois de a cauda se alongar. A cauda maior é o primeiro sinal para separar machos de fêmeas.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Journal (Fagundes et al., 2010a)",
+          "url": "https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/588-09-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-i-sexual-size-dimorphism-and-population-estimates",
+          "trecho": "males of T. dorbigni show progressive melanization of the carapace. However, the melanization is thought to occur after the tail lengthens.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (Herpetological Journal 20: 185–193), Discussion: melanização progressiva da carapaça dos machos, como em muitas Trachemys, depois do alongamento da cauda; comprimento da cauda usado para determinar sexo e maturidade"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174202528/large.jpg",
+          "alt": "Um tigre-d'água meio enterrado num monte de terra arenosa clara, ao lado de um capinzal verde. A carapaça é escura e brilhante, com linhas amareladas entre as placas, e a cabeça tem listras amarelas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/104003064"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Com o tempo, os machos vão escurecendo: a carapaça passa por uma melanização progressiva, ganhando pigmento escuro.",
+          "resposta": "📚 Fonte: Herpetological Journal (Fagundes et al., 2010a)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Com o tempo, os machos vão escurecendo: a carapaça passa por uma melanização progressiva, ganhando pigmento escuro.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Como em muitas espécies do gênero Trachemys, esse escurecimento dos machos parece vir depois de a cauda se alongar. A cauda maior é o primeiro sinal para separar machos de fêmeas.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Como em muitas espécies do gênero Trachemys, esse escurecimento dos machos parece vir depois de a cauda se alongar. A cauda maior é o primeiro sinal para separar machos de fêmeas.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Como em muitas espécies do gênero Trachemys, esse escurecimento dos machos parece vir depois de a cauda se alongar. A cauda maior é o primeiro sinal para separar machos de fêmeas.\n\n📚 Fontes:\nHerpetological Journal (Fagundes et al., 2010a): https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/588-09-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-i-sexual-size-dimorphism-and-population-estimates\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-08",
+      "categoria": "cultura",
+      "curto": "Numa pesquisa nacional sobre quelônios criados como pet, o tigre-d'água foi o mais popular, com 12% das respostas.",
+      "longo": "O estudo ouviu pessoas pelo Brasil em entrevistas presenciais e online. Em dois centros de triagem do Sudeste, a entrada de quelônios sem documentação cresceu 175% em três anos, e os autores pedem mais fiscalização, inclusive na internet, e educação ambiental.",
+      "fontes": [
+        {
+          "titulo": "Anais da Academia Brasileira de Ciências (Gomes et al., 2026)",
+          "url": "https://europepmc.org/article/MED/42615682",
+          "trecho": "Trachemys dorbigni was the most popular pet nationwide (12%).",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (DOI 10.1590/0001-3765202620250923) pela API do Europe PMC: questionários presenciais e online pelo Brasil, T. dorbigni o pet mais popular no país (12%); aumento de 175% em três anos nas entradas de quelônios em dois CETAS do Sudeste; pede fiscalização, inclusive em ambientes digitais, e educação ambiental"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484034895/large.jpg",
+          "alt": "Um tigre-d'água nada logo abaixo da superfície de uma água escura, entre folhas compridas de plantas aquáticas. Só a cabeça, com listras amarelas e alaranjadas, aparece com nitidez acima da carapaça esverdeada.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269223390"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Numa pesquisa nacional sobre quelônios criados como pet, o tigre-d'água foi o mais popular, com 12% das respostas.",
+          "resposta": "📚 Fonte: Anais da Academia Brasileira de Ciências (Gomes et al., 2026)\nhttps://europepmc.org/article/MED/42615682\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Numa pesquisa nacional sobre quelônios criados como pet, o tigre-d'água foi o mais popular, com 12% das respostas.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 O estudo ouviu pessoas pelo Brasil em entrevistas presenciais e online. Em dois centros de triagem do Sudeste, a entrada de quelônios sem documentação cresceu 175% em três anos, e os autores pedem mais fiscalização, inclusive na internet, e educação ambiental.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 O estudo ouviu pessoas pelo Brasil em entrevistas presenciais e online. Em dois centros de triagem do Sudeste, a entrada de quelônios sem documentação cresceu 175% em três anos, e os autores pedem mais fiscalização, inclusive na internet, e educação ambiental.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 O estudo ouviu pessoas pelo Brasil em entrevistas presenciais e online. Em dois centros de triagem do Sudeste, a entrada de quelônios sem documentação cresceu 175% em três anos, e os autores pedem mais fiscalização, inclusive na internet, e educação ambiental.\n\n📚 Fontes:\nAnais da Academia Brasileira de Ciências (Gomes et al., 2026): https://europepmc.org/article/MED/42615682\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-09",
+      "categoria": "ciencia",
+      "curto": "No Zoológico de São Paulo, os ovos levaram de 54 dias, a 31,5 °C, a 120 dias, a 25 °C, para chocar.",
+      "longo": "No estudo, com 558 ovos de 70 ninhadas em 1992 e 1993, só houve eclosão entre 25 e 31,5 °C. O filhote faz pequenos cortes na casca com o carúnculo, o dente de ovo, e os alarga com a cabeça e as patas da frente; sair do ovo costuma levar de um a dois dias.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Molina & Gomes, 1998)",
+          "url": "https://www.scielo.br/j/rbzool/a/9C6MShs4kJ937sw4VgdNGFb/?lang=pt",
+          "trecho": "Hatching occurred when eggs were incubated between 25 and 31.5oC. Incubation time varied from 54 (at 31.5oC) to 120 days (at 25oC)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo no SciELO: 558 ovos de 70 ninhadas no Zoológico de São Paulo (1992–1993); eclosão entre 25 e 31,5 °C; 54 a 120 dias; carúnculo faz incisões alargadas por movimentos da cabeça e das patas dianteiras; eclosão de um a dois dias | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648679191/large.jpg",
+          "alt": "Um tigre-d'água boia na água calma com a carapaça marrom-escura de fora e o pescoço esticado para cima. A cabeça escura tem listras amarelas finas e uma faixa larga amarelo-alaranjada atrás do olho.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/355714457"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 No Zoológico de São Paulo, os ovos levaram de 54 dias, a 31,5 °C, a 120 dias, a 25 °C, para chocar.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Molina & Gomes, 1998)\nhttps://www.scielo.br/j/rbzool/a/9C6MShs4kJ937sw4VgdNGFb/?lang=pt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 No Zoológico de São Paulo, os ovos levaram de 54 dias, a 31,5 °C, a 120 dias, a 25 °C, para chocar.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 No estudo, com 558 ovos de 70 ninhadas em 1992 e 1993, só houve eclosão entre 25 e 31,5 °C. O filhote faz pequenos cortes na casca com o carúnculo, o dente de ovo, e os alarga com a cabeça e as patas da frente; sair do ovo costuma levar de um a dois dias.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 No estudo, com 558 ovos de 70 ninhadas em 1992 e 1993, só houve eclosão entre 25 e 31,5 °C. O filhote faz pequenos cortes na casca com o carúnculo, o dente de ovo, e os alarga com a cabeça e as patas da frente; sair do ovo costuma levar de um a dois dias.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 No estudo, com 558 ovos de 70 ninhadas em 1992 e 1993, só houve eclosão entre 25 e 31,5 °C. O filhote faz pequenos cortes na casca com o carúnculo, o dente de ovo, e os alarga com a cabeça e as patas da frente; sair do ovo costuma levar de um a dois dias.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Molina & Gomes, 1998): https://www.scielo.br/j/rbzool/a/9C6MShs4kJ937sw4VgdNGFb/?lang=pt\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-10",
+      "categoria": "recorde",
+      "curto": "É a espécie mais ao sul do gênero Trachemys, um dos gêneros de vertebrados com distribuição mais ampla do mundo.",
+      "longo": "O gênero reúne 26 espécies e subespécies. A parente Trachemys scripta é provavelmente a tartaruga mais conhecida do mundo, mas a biologia do tigre-d'água é bem menos estudada.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Journal (Fagundes et al., 2010a)",
+          "url": "https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/588-09-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-i-sexual-size-dimorphism-and-population-estimates",
+          "trecho": "Trachemys dorbigni is the southernmost species of its genus ... The genus Trachemys has one of the largest distributions of all vertebrate genera and comprises 26 distinct species and subspecies",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, resumo e Introduction: espécie mais austral do gênero; gênero com uma das maiores distribuições entre os vertebrados, 26 espécies e subespécies (Seidel 2002); T. scripta provavelmente a tartaruga mais conhecida do mundo; T. dorbigni bem menos conhecida"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174202528/large.jpg",
+          "alt": "Um tigre-d'água meio enterrado num monte de terra arenosa clara, ao lado de um capinzal verde. A carapaça é escura e brilhante, com linhas amareladas entre as placas, e a cabeça tem listras amarelas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/104003064"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 É a espécie mais ao sul do gênero Trachemys, um dos gêneros de vertebrados com distribuição mais ampla do mundo.",
+          "resposta": "📚 Fonte: Herpetological Journal (Fagundes et al., 2010a)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 É a espécie mais ao sul do gênero Trachemys, um dos gêneros de vertebrados com distribuição mais ampla do mundo.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 O gênero reúne 26 espécies e subespécies. A parente Trachemys scripta é provavelmente a tartaruga mais conhecida do mundo, mas a biologia do tigre-d'água é bem menos estudada.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 O gênero reúne 26 espécies e subespécies. A parente Trachemys scripta é provavelmente a tartaruga mais conhecida do mundo, mas a biologia do tigre-d'água é bem menos estudada.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 O gênero reúne 26 espécies e subespécies. A parente Trachemys scripta é provavelmente a tartaruga mais conhecida do mundo, mas a biologia do tigre-d'água é bem menos estudada.\n\n📚 Fontes:\nHerpetological Journal (Fagundes et al., 2010a): https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/588-09-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-i-sexual-size-dimorphism-and-population-estimates\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-11",
+      "categoria": "habitat",
+      "curto": "Para proteger 90% dos ninhos, seria preciso preservar uma faixa de 94 metros a partir da margem da água.",
+      "longo": "A estimativa, de Bager e Rosado (2010), é citada como alerta sobre a agricultura nas áreas de desova. No sul do Brasil, as fêmeas podem andar cerca de 500 metros na época de pôr ovos e tendem a voltar aos mesmos locais de ninho.",
+      "fontes": [
+        {
+          "titulo": "Biotemas (Silveira et al., 2012)",
+          "url": "https://doi.org/10.5007/2175-7925.2012v25n3p187",
+          "trecho": "é necessária a preservação de uma faixa com 94m de extensão (medidos a partir da margem dos corpos d’água) para que se proteja 90% dos seus ninhos",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Journal of Natural History (Hahn et al., 2014)",
+          "url": "http://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf",
+          "trecho": "In southern Brazil females can travel up to ~ 500 m during the nesting period and tend to display fidelity to their nesting sites",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Biotemas 25(3): 187–193 (PDF do periódico da UFSC), Introdução: atividades agrícolas como impacto nas áreas de desova e faixa de 94 m para proteger 90% dos ninhos (Bager e Rosado 2010); Hahn et al. 2014, Introduction: até ~500 m e fidelidade ao local de ninho (Bager et al. 2012)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484034895/large.jpg",
+          "alt": "Um tigre-d'água nada logo abaixo da superfície de uma água escura, entre folhas compridas de plantas aquáticas. Só a cabeça, com listras amarelas e alaranjadas, aparece com nitidez acima da carapaça esverdeada.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269223390"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Para proteger 90% dos ninhos, seria preciso preservar uma faixa de 94 metros a partir da margem da água.",
+          "resposta": "📚 Fonte: Biotemas (Silveira et al., 2012)\nhttps://doi.org/10.5007/2175-7925.2012v25n3p187\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Para proteger 90% dos ninhos, seria preciso preservar uma faixa de 94 metros a partir da margem da água.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A estimativa, de Bager e Rosado (2010), é citada como alerta sobre a agricultura nas áreas de desova. No sul do Brasil, as fêmeas podem andar cerca de 500 metros na época de pôr ovos e tendem a voltar aos mesmos locais de ninho.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A estimativa, de Bager e Rosado (2010), é citada como alerta sobre a agricultura nas áreas de desova. No sul do Brasil, as fêmeas podem andar cerca de 500 metros na época de pôr ovos e tendem a voltar aos mesmos locais de ninho.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A estimativa, de Bager e Rosado (2010), é citada como alerta sobre a agricultura nas áreas de desova. No sul do Brasil, as fêmeas podem andar cerca de 500 metros na época de pôr ovos e tendem a voltar aos mesmos locais de ninho.\n\n📚 Fontes:\nBiotemas (Silveira et al., 2012): https://doi.org/10.5007/2175-7925.2012v25n3p187\nJournal of Natural History (Hahn et al., 2014): http://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-12",
+      "categoria": "aparencia",
+      "curto": "Recém-nascido, o filhote tem cerca de 3,5 cm de carapaça e pesa perto de 11 gramas.",
+      "longo": "As medidas são de filhotes nascidos no Zoológico de São Paulo. No comércio ilegal, os filhotes são comprados assim, muitas vezes do tamanho de uma moeda, e muitos compradores não sabem que eles crescem e podem viver por décadas.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Molina & Gomes, 1998)",
+          "url": "https://www.scielo.br/j/rbzool/a/9C6MShs4kJ937sw4VgdNGFb/?lang=pt",
+          "trecho": "Average (x±sd) measures of newborn were 3.55±0.18cm of carapace length, 3.35±0.17cm of plastron length, and 10.73±1.36g of weight.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Semil-SP – Cetras",
+          "url": "https://semil.sp.gov.br/2025/05/cetras-sp-repatria-58-tigres-dagua-ao-sul-e-alerta-para-os-riscos-do-trafico-de-animais/",
+          "trecho": "foram comprados ainda filhotes, muitas vezes do tamanho de uma moeda. As pessoas não têm consciência de que eles crescem, exigem manejo específico e podem viver por décadas.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Molina & Gomes 1998 (resumo no SciELO): recém-nascidos com 3,55 cm de carapaça e 10,73 g; notícia da Semil-SP (maio de 2025), fala da chefe do Cetras-SP: filhotes do tamanho de uma moeda, crescem e podem viver por décadas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648679191/large.jpg",
+          "alt": "Um tigre-d'água boia na água calma com a carapaça marrom-escura de fora e o pescoço esticado para cima. A cabeça escura tem listras amarelas finas e uma faixa larga amarelo-alaranjada atrás do olho.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/355714457"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Recém-nascido, o filhote tem cerca de 3,5 cm de carapaça e pesa perto de 11 gramas.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Molina & Gomes, 1998)\nhttps://www.scielo.br/j/rbzool/a/9C6MShs4kJ937sw4VgdNGFb/?lang=pt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Recém-nascido, o filhote tem cerca de 3,5 cm de carapaça e pesa perto de 11 gramas.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 As medidas são de filhotes nascidos no Zoológico de São Paulo. No comércio ilegal, os filhotes são comprados assim, muitas vezes do tamanho de uma moeda, e muitos compradores não sabem que eles crescem e podem viver por décadas.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 As medidas são de filhotes nascidos no Zoológico de São Paulo. No comércio ilegal, os filhotes são comprados assim, muitas vezes do tamanho de uma moeda, e muitos compradores não sabem que eles crescem e podem viver por décadas.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 As medidas são de filhotes nascidos no Zoológico de São Paulo. No comércio ilegal, os filhotes são comprados assim, muitas vezes do tamanho de uma moeda, e muitos compradores não sabem que eles crescem e podem viver por décadas.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Molina & Gomes, 1998): https://www.scielo.br/j/rbzool/a/9C6MShs4kJ937sw4VgdNGFb/?lang=pt\nSemil-SP – Cetras: https://semil.sp.gov.br/2025/05/cetras-sp-repatria-58-tigres-dagua-ao-sul-e-alerta-para-os-riscos-do-trafico-de-animais/\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-13",
+      "categoria": "conservacao",
+      "curto": "Em 2025, São Paulo devolveu 58 tigres-d'água ao Rio Grande do Sul, que foram soltos no Lago Guaíba.",
+      "longo": "A maioria foi entregue por pessoas que os compraram filhotes no comércio ilegal. O tigre-d'água é a segunda espécie de réptil mais recebida pelo Cetras-SP, e fora da sua área de origem compete com espécies nativas quando é solto em parques urbanos.",
+      "fontes": [
+        {
+          "titulo": "Semil-SP – Cetras",
+          "url": "https://semil.sp.gov.br/2025/05/cetras-sp-repatria-58-tigres-dagua-ao-sul-e-alerta-para-os-riscos-do-trafico-de-animais/",
+          "trecho": "a repatriação de 58 tigres-d’água (Trachemys dorbigni) ao Rio Grande do Sul. ... Os animais foram soltos no Lago Guaíba, em Guaíba (RS), seu habitat natural.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "notícia da Semil-SP de maio de 2025: 58 tigres-d'água repatriados ao RS e soltos no Lago Guaíba; maioria entregue voluntariamente após compra ilegal de filhotes; segunda espécie de réptil mais recebida no Cetras-SP; compete com nativas quando solto em parques urbanos fora da área de ocorrência"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174202528/large.jpg",
+          "alt": "Um tigre-d'água meio enterrado num monte de terra arenosa clara, ao lado de um capinzal verde. A carapaça é escura e brilhante, com linhas amareladas entre as placas, e a cabeça tem listras amarelas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/104003064"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Em 2025, São Paulo devolveu 58 tigres-d'água ao Rio Grande do Sul, que foram soltos no Lago Guaíba.",
+          "resposta": "📚 Fonte: Semil-SP – Cetras\nhttps://semil.sp.gov.br/2025/05/cetras-sp-repatria-58-tigres-dagua-ao-sul-e-alerta-para-os-riscos-do-trafico-de-animais/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Em 2025, São Paulo devolveu 58 tigres-d'água ao Rio Grande do Sul, que foram soltos no Lago Guaíba.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A maioria foi entregue por pessoas que os compraram filhotes no comércio ilegal. O tigre-d'água é a segunda espécie de réptil mais recebida pelo Cetras-SP, e fora da sua área de origem compete com espécies nativas quando é solto em parques urbanos.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A maioria foi entregue por pessoas que os compraram filhotes no comércio ilegal. O tigre-d'água é a segunda espécie de réptil mais recebida pelo Cetras-SP, e fora da sua área de origem compete com espécies nativas quando é solto em parques urbanos.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A maioria foi entregue por pessoas que os compraram filhotes no comércio ilegal. O tigre-d'água é a segunda espécie de réptil mais recebida pelo Cetras-SP, e fora da sua área de origem compete com espécies nativas quando é solto em parques urbanos.\n\n📚 Fontes:\nSemil-SP – Cetras: https://semil.sp.gov.br/2025/05/cetras-sp-repatria-58-tigres-dagua-ao-sul-e-alerta-para-os-riscos-do-trafico-de-animais/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-14",
+      "categoria": "reproducao",
+      "curto": "Perto de Pelotas (RS), as fêmeas puseram de 4 a 15 ovos por ninho, com média de 8,2, a menor já registrada.",
+      "longo": "As desovas foram de 22 de outubro a 4 de janeiro, e 40,9% das fêmeas foram vistas na primeira quinzena de dezembro. Os ovos são elípticos, com casca parecida com pergaminho. Em outros dois estudos no RS, a média foi de 11,6 e 12,1 ovos.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Journal (Fagundes et al., 2010b)",
+          "url": "https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/589-10-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-ii-reproductive-ecology",
+          "trecho": "Intact clutches ranged from 4–15 eggs per nest (mean = 8.2±2.16). ... The mean clutch size of 8.2 eggs is the lowest reported so far for T. dorbigni",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, Results e Discussion: 4–15 ovos (média 8,2), ovos elípticos 'parchment-like', desova de 22/10 a 4/01, 40,9% na primeira quinzena de dezembro; médias de 11,6 (Krause et al. 1982) e 12,1 (Bager et al. 2007), estudos a menos de 100 km | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484034895/large.jpg",
+          "alt": "Um tigre-d'água nada logo abaixo da superfície de uma água escura, entre folhas compridas de plantas aquáticas. Só a cabeça, com listras amarelas e alaranjadas, aparece com nitidez acima da carapaça esverdeada.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269223390"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Perto de Pelotas (RS), as fêmeas puseram de 4 a 15 ovos por ninho, com média de 8,2, a menor já registrada.",
+          "resposta": "📚 Fonte: Herpetological Journal (Fagundes et al., 2010b)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Perto de Pelotas (RS), as fêmeas puseram de 4 a 15 ovos por ninho, com média de 8,2, a menor já registrada.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 As desovas foram de 22 de outubro a 4 de janeiro, e 40,9% das fêmeas foram vistas na primeira quinzena de dezembro. Os ovos são elípticos, com casca parecida com pergaminho. Em outros dois estudos no RS, a média foi de 11,6 e 12,1 ovos.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 As desovas foram de 22 de outubro a 4 de janeiro, e 40,9% das fêmeas foram vistas na primeira quinzena de dezembro. Os ovos são elípticos, com casca parecida com pergaminho. Em outros dois estudos no RS, a média foi de 11,6 e 12,1 ovos.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 As desovas foram de 22 de outubro a 4 de janeiro, e 40,9% das fêmeas foram vistas na primeira quinzena de dezembro. Os ovos são elípticos, com casca parecida com pergaminho. Em outros dois estudos no RS, a média foi de 11,6 e 12,1 ovos.\n\n📚 Fontes:\nHerpetological Journal (Fagundes et al., 2010b): https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/589-10-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-ii-reproductive-ecology\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-15",
+      "categoria": "alimentacao",
+      "curto": "Um estudo encontrou o mexilhão-dourado, um molusco exótico, na dieta do tigre-d'água, sinal de que ele é oportunista.",
+      "longo": "Em cativeiro, a espécie se mostrou onívora e generalista. Já na Argentina, um estudo de 1977 apontou hábitos sobretudo carnívoros.",
+      "fontes": [
+        {
+          "titulo": "Journal of Natural History (Hahn et al., 2014)",
+          "url": "http://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf",
+          "trecho": "Bujes et al. (2007) identified the exotic golden mussel Limnoperna fortunei in this turtle’s diet and suggested that D’Orbigny’s sliders are opportunistic.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hahn et al. 2014, Introduction: mexilhão-dourado exótico na dieta (Bujes et al. 2007), onívora e generalista em cativeiro (Lema & Ferreira 1990; Molina 1997), predominantemente carnívora na Argentina (Gallardo 1977)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648679191/large.jpg",
+          "alt": "Um tigre-d'água boia na água calma com a carapaça marrom-escura de fora e o pescoço esticado para cima. A cabeça escura tem listras amarelas finas e uma faixa larga amarelo-alaranjada atrás do olho.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/355714457"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Um estudo encontrou o mexilhão-dourado, um molusco exótico, na dieta do tigre-d'água, sinal de que ele é oportunista.",
+          "resposta": "📚 Fonte: Journal of Natural History (Hahn et al., 2014)\nhttp://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Um estudo encontrou o mexilhão-dourado, um molusco exótico, na dieta do tigre-d'água, sinal de que ele é oportunista.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Em cativeiro, a espécie se mostrou onívora e generalista. Já na Argentina, um estudo de 1977 apontou hábitos sobretudo carnívoros.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Em cativeiro, a espécie se mostrou onívora e generalista. Já na Argentina, um estudo de 1977 apontou hábitos sobretudo carnívoros.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Em cativeiro, a espécie se mostrou onívora e generalista. Já na Argentina, um estudo de 1977 apontou hábitos sobretudo carnívoros.\n\n📚 Fontes:\nJournal of Natural History (Hahn et al., 2014): http://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-16",
+      "categoria": "ciencia",
+      "curto": "Levado pelo comércio de animais, virou espécie invasora em partes do Nordeste e do Sudeste do Brasil.",
+      "longo": "Um estudo de 2021 concluiu que a atividade humana permite à espécie formar populações fora do clima de onde ela veio. A maioria dos locais invadidos fica em áreas desmatadas da Mata Atlântica, e o leste dos EUA e ilhas da América Central também teriam condições favoráveis.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (2021)",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0259626",
+          "trecho": "dorbigni was introduced in areas outside of its native distribution, becoming invasive at some locations in north-eastern and south-eastern Brazil.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo do artigo (XML do PLOS): invasora em locais do NE e SE do Brasil; atividade humana permite estabelecer populações fora do nicho climático original; maioria dos locais invadidos em áreas desmatadas da Mata Atlântica; áreas favoráveis no leste dos EUA, ilhas da América Central e costa leste e sudeste do Brasil | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174202528/large.jpg",
+          "alt": "Um tigre-d'água meio enterrado num monte de terra arenosa clara, ao lado de um capinzal verde. A carapaça é escura e brilhante, com linhas amareladas entre as placas, e a cabeça tem listras amarelas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/104003064"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Levado pelo comércio de animais, virou espécie invasora em partes do Nordeste e do Sudeste do Brasil.",
+          "resposta": "📚 Fonte: PLOS ONE (2021)\nhttps://journals.plos.org/plosone/article?id=10.1371/journal.pone.0259626\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Levado pelo comércio de animais, virou espécie invasora em partes do Nordeste e do Sudeste do Brasil.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Um estudo de 2021 concluiu que a atividade humana permite à espécie formar populações fora do clima de onde ela veio. A maioria dos locais invadidos fica em áreas desmatadas da Mata Atlântica, e o leste dos EUA e ilhas da América Central também teriam condições favoráveis.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Um estudo de 2021 concluiu que a atividade humana permite à espécie formar populações fora do clima de onde ela veio. A maioria dos locais invadidos fica em áreas desmatadas da Mata Atlântica, e o leste dos EUA e ilhas da América Central também teriam condições favoráveis.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Um estudo de 2021 concluiu que a atividade humana permite à espécie formar populações fora do clima de onde ela veio. A maioria dos locais invadidos fica em áreas desmatadas da Mata Atlântica, e o leste dos EUA e ilhas da América Central também teriam condições favoráveis.\n\n📚 Fontes:\nPLOS ONE (2021): https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0259626\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-17",
+      "categoria": "comportamento",
+      "curto": "As fêmeas cavam o ninho em terra, quase sempre de manhã, às vezes a mais de 160 metros da água.",
+      "longo": "Num banhado do RS, os ninhos ficaram em média a 60 metros da água e agrupados. Os mais perto da margem foram os mais atacados: dos 42 ninhos a mais de 75 metros da água, só um foi destruído.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Journal (Fagundes et al., 2010b)",
+          "url": "https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/589-10-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-ii-reproductive-ecology",
+          "trecho": "The distance of terrestrial nests from the marsh ranged between 0.4 m and 160.5 m (mean = 60.5 m) ... Although we found 42 nests further than 75.6 m away from water, only one of them was destroyed.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, Results: ninhos de 0,4 a 160,5 m (média 60,5 m), padrão agregado (R=0,73), construção mais frequente pela manhã, maior predação perto da água, 1 destruído entre 42 ninhos a mais de 75,6 m"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484034895/large.jpg",
+          "alt": "Um tigre-d'água nada logo abaixo da superfície de uma água escura, entre folhas compridas de plantas aquáticas. Só a cabeça, com listras amarelas e alaranjadas, aparece com nitidez acima da carapaça esverdeada.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269223390"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 As fêmeas cavam o ninho em terra, quase sempre de manhã, às vezes a mais de 160 metros da água.",
+          "resposta": "📚 Fonte: Herpetological Journal (Fagundes et al., 2010b)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 As fêmeas cavam o ninho em terra, quase sempre de manhã, às vezes a mais de 160 metros da água.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Num banhado do RS, os ninhos ficaram em média a 60 metros da água e agrupados. Os mais perto da margem foram os mais atacados: dos 42 ninhos a mais de 75 metros da água, só um foi destruído.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Num banhado do RS, os ninhos ficaram em média a 60 metros da água e agrupados. Os mais perto da margem foram os mais atacados: dos 42 ninhos a mais de 75 metros da água, só um foi destruído.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Num banhado do RS, os ninhos ficaram em média a 60 metros da água e agrupados. Os mais perto da margem foram os mais atacados: dos 42 ninhos a mais de 75 metros da água, só um foi destruído.\n\n📚 Fontes:\nHerpetological Journal (Fagundes et al., 2010b): https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/589-10-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-ii-reproductive-ecology\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-18",
+      "categoria": "habitat",
+      "curto": "É a tartaruga de água doce mais abundante do sul do Brasil e vive até em canais de esgoto e de arroz irrigado.",
+      "longo": "Ocupa açudes, rios, lagoas e banhados. No Rio Grande do Sul, é comum tanto em áreas urbanas quanto na zona rural.",
+      "fontes": [
+        {
+          "titulo": "Journal of Natural History (Hahn et al., 2014)",
+          "url": "http://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf",
+          "trecho": "D’Orbigny’s slider (Trachemys dorbigni) is the most abundant freshwater chelonian species in southern Brazil",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "UFPel – Silveira et al., 2015",
+          "url": "https://anais-siiepe.ufpel.edu.br/2015/CB_00739.pdf",
+          "trecho": "comumente encontrada em locais antrópicos urbanos como canais de esgoto, bem como na zona rural em canais de irrigação de água para plantações de arroz",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hahn et al. 2014, resumo: quelônio de água doce mais abundante do sul do Brasil; Silveira et al. 2015 (UFPel), Introdução: açudes, rios, lagoas e banhados; no RS, uma das mais abundantes, em canais de esgoto urbanos e canais de irrigação de arroz | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648679191/large.jpg",
+          "alt": "Um tigre-d'água boia na água calma com a carapaça marrom-escura de fora e o pescoço esticado para cima. A cabeça escura tem listras amarelas finas e uma faixa larga amarelo-alaranjada atrás do olho.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/355714457"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 É a tartaruga de água doce mais abundante do sul do Brasil e vive até em canais de esgoto e de arroz irrigado.",
+          "resposta": "📚 Fonte: Journal of Natural History (Hahn et al., 2014)\nhttp://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 É a tartaruga de água doce mais abundante do sul do Brasil e vive até em canais de esgoto e de arroz irrigado.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Ocupa açudes, rios, lagoas e banhados. No Rio Grande do Sul, é comum tanto em áreas urbanas quanto na zona rural.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Ocupa açudes, rios, lagoas e banhados. No Rio Grande do Sul, é comum tanto em áreas urbanas quanto na zona rural.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Ocupa açudes, rios, lagoas e banhados. No Rio Grande do Sul, é comum tanto em áreas urbanas quanto na zona rural.\n\n📚 Fontes:\nJournal of Natural History (Hahn et al., 2014): http://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf\nUFPel – Silveira et al., 2015: https://anais-siiepe.ufpel.edu.br/2015/CB_00739.pdf\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-19",
+      "categoria": "conservacao",
+      "curto": "Em quatro meses de temporada de desova, 73 tigres-d'água atropelados foram recolhidos numa rodovia federal do RS.",
+      "longo": "Os animais, mortos na BR-392 às margens do Canal São Gonçalo entre 2002 e 2003, serviram para estudar a dieta da espécie. Ela também é ameaçada pela fragmentação do habitat e pela exótica tartaruga-de-orelha-vermelha.",
+      "fontes": [
+        {
+          "titulo": "Journal of Natural History (Hahn et al., 2014)",
+          "url": "http://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf",
+          "trecho": "we collected road-killed animals (n = 73) on a federal highway (BR 392) between 2002 and 2003",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Hahn et al. 2014: 73 atropelados na BR-392, na estação de desova, de outubro de 2002 a janeiro de 2003, margens do Canal São Gonçalo (figura no RS); ameaçada pela exótica Trachemys scripta e pela fragmentação do habitat (Bujes 2010)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174202528/large.jpg",
+          "alt": "Um tigre-d'água meio enterrado num monte de terra arenosa clara, ao lado de um capinzal verde. A carapaça é escura e brilhante, com linhas amareladas entre as placas, e a cabeça tem listras amarelas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/104003064"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Em quatro meses de temporada de desova, 73 tigres-d'água atropelados foram recolhidos numa rodovia federal do RS.",
+          "resposta": "📚 Fonte: Journal of Natural History (Hahn et al., 2014)\nhttp://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Em quatro meses de temporada de desova, 73 tigres-d'água atropelados foram recolhidos numa rodovia federal do RS.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Os animais, mortos na BR-392 às margens do Canal São Gonçalo entre 2002 e 2003, serviram para estudar a dieta da espécie. Ela também é ameaçada pela fragmentação do habitat e pela exótica tartaruga-de-orelha-vermelha.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Os animais, mortos na BR-392 às margens do Canal São Gonçalo entre 2002 e 2003, serviram para estudar a dieta da espécie. Ela também é ameaçada pela fragmentação do habitat e pela exótica tartaruga-de-orelha-vermelha.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Os animais, mortos na BR-392 às margens do Canal São Gonçalo entre 2002 e 2003, serviram para estudar a dieta da espécie. Ela também é ameaçada pela fragmentação do habitat e pela exótica tartaruga-de-orelha-vermelha.\n\n📚 Fontes:\nJournal of Natural History (Hahn et al., 2014): http://www.ufla.br/ascom/wp-content/uploads/2014/02/Artigo-Biologia-1.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-20",
+      "categoria": "aparencia",
+      "curto": "As fêmeas são maiores que os machos: numa população do RS, pesaram em média 1 kg, contra cerca de 670 g deles.",
+      "longo": "As maiores fêmeas chegaram a 25,5 cm de carapaça e 2,5 kg. Como em muitas tartarugas da mesma família, ser maior provavelmente aumenta o potencial reprodutivo das fêmeas, segundo os autores.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Journal (Fagundes et al., 2010a)",
+          "url": "https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/588-09-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-i-sexual-size-dimorphism-and-population-estimates",
+          "trecho": "On average, females were larger and heavier than males in all morphometric measurements except for CPD",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, Table 2: massa média 1016,6 g (fêmeas) e 674 g (machos); máximos das fêmeas 255 mm de carapaça e 2527 g; Discussion: fêmeas maiores, como em muitos emidídeos, provavelmente para aumentar o potencial reprodutivo (Lovich & Gibbons 1992). População de um banhado urbano em Pelotas | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484034895/large.jpg",
+          "alt": "Um tigre-d'água nada logo abaixo da superfície de uma água escura, entre folhas compridas de plantas aquáticas. Só a cabeça, com listras amarelas e alaranjadas, aparece com nitidez acima da carapaça esverdeada.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269223390"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 As fêmeas são maiores que os machos: numa população do RS, pesaram em média 1 kg, contra cerca de 670 g deles.",
+          "resposta": "📚 Fonte: Herpetological Journal (Fagundes et al., 2010a)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 As fêmeas são maiores que os machos: numa população do RS, pesaram em média 1 kg, contra cerca de 670 g deles.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 As maiores fêmeas chegaram a 25,5 cm de carapaça e 2,5 kg. Como em muitas tartarugas da mesma família, ser maior provavelmente aumenta o potencial reprodutivo das fêmeas, segundo os autores.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 As maiores fêmeas chegaram a 25,5 cm de carapaça e 2,5 kg. Como em muitas tartarugas da mesma família, ser maior provavelmente aumenta o potencial reprodutivo das fêmeas, segundo os autores.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 As maiores fêmeas chegaram a 25,5 cm de carapaça e 2,5 kg. Como em muitas tartarugas da mesma família, ser maior provavelmente aumenta o potencial reprodutivo das fêmeas, segundo os autores.\n\n📚 Fontes:\nHerpetological Journal (Fagundes et al., 2010a): https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/588-09-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-i-sexual-size-dimorphism-and-population-estimates\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-21",
+      "categoria": "reproducao",
+      "curto": "Numa população do RS, só cerca de 35% das fêmeas desovaram na temporada, e ao menos 11,9% fizeram dois ninhos.",
+      "longo": "Mais da metade das fêmeas vistas em terra antes da desova voltou para a água sem fazer o ninho, e muitas tentaram de novo dias depois. Entre dois ninhos da mesma fêmea passaram de 10 a 43 dias.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Journal (Fagundes et al., 2010b)",
+          "url": "https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/589-10-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-ii-reproductive-ecology",
+          "trecho": "Only 35.3% of the females in the population nested during the breeding season; 11.9% of females nested twice.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, resumo e Results: 35,3% das fêmeas grávidas; 55,1% voltaram à água sem desovar, 37,9% delas tentaram de novo em até dois dias e 17,2% em três a oito dias; mínimo de 11,9% com duas posturas, intervalo de 10 a 43 dias | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648679191/large.jpg",
+          "alt": "Um tigre-d'água boia na água calma com a carapaça marrom-escura de fora e o pescoço esticado para cima. A cabeça escura tem listras amarelas finas e uma faixa larga amarelo-alaranjada atrás do olho.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/355714457"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Numa população do RS, só cerca de 35% das fêmeas desovaram na temporada, e ao menos 11,9% fizeram dois ninhos.",
+          "resposta": "📚 Fonte: Herpetological Journal (Fagundes et al., 2010b)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Numa população do RS, só cerca de 35% das fêmeas desovaram na temporada, e ao menos 11,9% fizeram dois ninhos.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Mais da metade das fêmeas vistas em terra antes da desova voltou para a água sem fazer o ninho, e muitas tentaram de novo dias depois. Entre dois ninhos da mesma fêmea passaram de 10 a 43 dias.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Mais da metade das fêmeas vistas em terra antes da desova voltou para a água sem fazer o ninho, e muitas tentaram de novo dias depois. Entre dois ninhos da mesma fêmea passaram de 10 a 43 dias.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Mais da metade das fêmeas vistas em terra antes da desova voltou para a água sem fazer o ninho, e muitas tentaram de novo dias depois. Entre dois ninhos da mesma fêmea passaram de 10 a 43 dias.\n\n📚 Fontes:\nHerpetological Journal (Fagundes et al., 2010b): https://www.thebhs.org/publications/the-herpetological-journal/volume-20-number-3-july-2010/589-10-i-trachemys-dorbigni-i-in-an-anthropic-environment-in-southern-brazil-ii-reproductive-ecology\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-22",
+      "categoria": "conservacao",
+      "curto": "Desde 2015, o Rio Grande do Sul proíbe o comércio de tartarugas de água doce, sejam elas nativas ou exóticas.",
+      "longo": "A portaria estadual também quer coibir a criação do gênero Trachemys no estado. A medida veio depois de um estudo técnico sobre riscos aos ambientes aquáticos, e o governo cita registros de tartarugas possivelmente híbridas do tigre-d'água com subespécies de Trachemys scripta.",
+      "fontes": [
+        {
+          "titulo": "Governo do Rio Grande do Sul",
+          "url": "https://estado.rs.gov.br/comercio-de-especies-exoticas-de-tartarugas-esta-proibido",
+          "trecho": "Está proibido o comércio das espécies e subespécies exóticas e nativas de tartarugas de água doce.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "notícia do governo do RS de 28/04/2015: portaria da Secretaria do Ambiente de abril de 2015 proíbe o comércio de tartarugas de água doce nativas e exóticas e visa coibir a criação do gênero Trachemys; cita estudo técnico de risco e registros de tartarugas 'potencialmente híbridas da espécie nativa T. dorbigni e as subespécies de T. scripta'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174202528/large.jpg",
+          "alt": "Um tigre-d'água meio enterrado num monte de terra arenosa clara, ao lado de um capinzal verde. A carapaça é escura e brilhante, com linhas amareladas entre as placas, e a cabeça tem listras amarelas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/104003064"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Desde 2015, o Rio Grande do Sul proíbe o comércio de tartarugas de água doce, sejam elas nativas ou exóticas.",
+          "resposta": "📚 Fonte: Governo do Rio Grande do Sul\nhttps://estado.rs.gov.br/comercio-de-especies-exoticas-de-tartarugas-esta-proibido\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Desde 2015, o Rio Grande do Sul proíbe o comércio de tartarugas de água doce, sejam elas nativas ou exóticas.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A portaria estadual também quer coibir a criação do gênero Trachemys no estado. A medida veio depois de um estudo técnico sobre riscos aos ambientes aquáticos, e o governo cita registros de tartarugas possivelmente híbridas do tigre-d'água com subespécies de Trachemys scripta.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A portaria estadual também quer coibir a criação do gênero Trachemys no estado. A medida veio depois de um estudo técnico sobre riscos aos ambientes aquáticos, e o governo cita registros de tartarugas possivelmente híbridas do tigre-d'água com subespécies de Trachemys scripta.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 A portaria estadual também quer coibir a criação do gênero Trachemys no estado. A medida veio depois de um estudo técnico sobre riscos aos ambientes aquáticos, e o governo cita registros de tartarugas possivelmente híbridas do tigre-d'água com subespécies de Trachemys scripta.\n\n📚 Fontes:\nGoverno do Rio Grande do Sul: https://estado.rs.gov.br/comercio-de-especies-exoticas-de-tartarugas-esta-proibido\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    },
+    {
+      "id": "tigre-d-agua-23",
+      "categoria": "como-ajudar",
+      "curto": "Não compre tigre-d'água nem outro animal silvestre sem origem legal: o tráfico só existe porque há quem compre.",
+      "longo": "O alerta é do Cetras-SP, que recebe muitos tigres-d'água comprados filhotes e depois entregues ou abandonados. Soltar o animal na natureza também não resolve: a soltura irregular é crime ambiental.",
+      "fontes": [
+        {
+          "titulo": "Semil-SP – Cetras",
+          "url": "https://semil.sp.gov.br/2025/05/cetras-sp-repatria-58-tigres-dagua-ao-sul-e-alerta-para-os-riscos-do-trafico-de-animais/",
+          "trecho": "O tráfico só existe porque há quem compre ... Além disso, a soltura irregular é crime ambiental.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "notícia da Semil-SP (maio de 2025): fala da chefe do Cetras-SP ('O tráfico só existe porque há quem compre'); adultos abandonados ou entregues voluntariamente; soltura irregular é crime ambiental"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484034895/large.jpg",
+          "alt": "Um tigre-d'água nada logo abaixo da superfície de uma água escura, entre folhas compridas de plantas aquáticas. Só a cabeça, com listras amarelas e alaranjadas, aparece com nitidez acima da carapaça esverdeada.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269223390"
+        },
+        "bluesky": {
+          "principal": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 Não compre tigre-d'água nem outro animal silvestre sem origem legal: o tráfico só existe porque há quem compre.",
+          "resposta": "📚 Fonte: Semil-SP – Cetras\nhttps://semil.sp.gov.br/2025/05/cetras-sp-repatria-58-tigres-dagua-ao-sul-e-alerta-para-os-riscos-do-trafico-de-animais/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/39797\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐢 Tigre-d'água (Trachemys dorbigni)\n\n💡 Não compre tigre-d'água nem outro animal silvestre sem origem legal: o tráfico só existe porque há quem compre.",
+        "threads": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 O alerta é do Cetras-SP, que recebe muitos tigres-d'água comprados filhotes e depois entregues ou abandonados. Soltar o animal na natureza também não resolve: a soltura irregular é crime ambiental.",
+        "mastodon": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 O alerta é do Cetras-SP, que recebe muitos tigres-d'água comprados filhotes e depois entregues ou abandonados. Soltar o animal na natureza também não resolve: a soltura irregular é crime ambiental.\n\n#BiodiversidadeBrasileira #Répteis #Pampa",
+        "instagram": "🐢 Tigre-d'água\n🔬 Trachemys dorbigni\n🌳 Pampa\n\n💡 O alerta é do Cetras-SP, que recebe muitos tigres-d'água comprados filhotes e depois entregues ou abandonados. Soltar o animal na natureza também não resolve: a soltura irregular é crime ambiental.\n\n📚 Fontes:\nSemil-SP – Cetras: https://semil.sp.gov.br/2025/05/cetras-sp-repatria-58-tigres-dagua-ao-sul-e-alerta-para-os-riscos-do-trafico-de-animais/\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Pampa"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "ids": {
+    "jbrj": "32588",
+    "inaturalist": 39797,
+    "wikidata": "Q2158286"
+  }
+}

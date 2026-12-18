@@ -240,7 +240,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "Resumo do artigo (lido pelo OpenAlex; artigo aberto na SciELO): abundância acompanha flores e frutos; néctar de Inga vera = 34% da dieta (N = 131 registros); frutos de Cecropia pachystachya e Ficus luschnathiana"
+        "nota": "Resumo do artigo (lido pelo OpenAlex; artigo aberto na SciELO): abundância acompanha flores e frutos; néctar de Inga vera = 34% da dieta (N = 131 registros); frutos de Cecropia pachystachya e Ficus luschnathiana | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -272,7 +272,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "WikiAves, introdução e Características: muito parecido com o periquito-rico exceto pela marca amarela no ombro; comum vê-lo em São Paulo junto com eles; faixa amarela nas coberteiras superiores das rêmiges secundárias; 22,0 a 23,5 cm; difícil diferenciação sexual"
+        "nota": "WikiAves, introdução e Características: muito parecido com o periquito-rico exceto pela marca amarela no ombro; comum vê-lo em São Paulo junto com eles; faixa amarela nas coberteiras superiores das rêmiges secundárias; 22,0 a 23,5 cm; difícil diferenciação sexual | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -336,7 +336,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "WikiAves, Distribuição e Subespécies: populações ferais sustentáveis em Miami, Los Angeles e São Francisco; populações ferais documentadas de B. c. behni no RS e no sul dos EUA"
+        "nota": "WikiAves, Distribuição e Subespécies: populações ferais sustentáveis em Miami, Los Angeles e São Francisco; populações ferais documentadas de B. c. behni no RS e no sul dos EUA | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -464,7 +464,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "Resumo do artigo (lido pelo OpenAlex): 10 espécies de psitacídeos do Cerrado no Brasil central; chamadas estereotipadas em A. aestiva e variáveis em B. chiriri; possível assinatura de grupo ou individual"
+        "nota": "Resumo do artigo (lido pelo OpenAlex): 10 espécies de psitacídeos do Cerrado no Brasil central; chamadas estereotipadas em A. aestiva e variáveis em B. chiriri; possível assinatura de grupo ou individual | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -592,7 +592,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "WikiAves, seção Predadores: carcará, murucututu-de-barriga-amarela e falcão-de-coleira (a página não detalha os registros)"
+        "nota": "WikiAves, seção Predadores: carcará, murucututu-de-barriga-amarela e falcão-de-coleira (a página não detalha os registros) | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -611,5 +611,103 @@
     }
   ],
   "atualizado_em": "2026-12-10",
-  "inaturalist_taxon_id": 19215
+  "inaturalist_taxon_id": 19215,
+  "ids": {
+    "jbrj": "229997",
+    "inaturalist": 19215,
+    "wikidata": "Q1071745"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 61.6,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Brotogeris chiriri)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 19,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra pequena",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "incubacao",
+        "valor": 26,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 5,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "onívoro",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Brotogeris chiriri)",
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Brotogeris chiriri)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
 }

@@ -1,0 +1,864 @@
+{
+  "id": "surucua-variado",
+  "nome": "surucuá-variado",
+  "artigo": "o",
+  "cientifico": "Trogon surrucura",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "surucuá-de-peito-azul",
+    "perua-choca",
+    "pata-choca",
+    "peito-de-moça"
+  ],
+  "biomas": [
+    "Mata Atlântica",
+    "Cerrado"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida na cópia local da lista do Livro Vermelho no SiBBr (drt1572557301581, item 'Trogon surrucura Vieillot, 1817', commonName 'surucuá-variado', status LC, ano 2014) em 18/12/2026. Não aparece no Anexo I da Portaria MMA 1.704/2026 (busca por 'Trogon' e 'surucu' nas cópias locais extraídas do PDF, lotes/fotos-tmp/_p1704.txt e portaria1704-cpb.txt: só Trogon collaris eytoni EN e Trogon muriciensis CR). Biomas: Mata Atlântica (TCC da Unesp e Oecologia Australis) e Cerrado (WikiAves: 'Habita matas e cerrados'); o Catálogo da Fauna (cache fontes/base/jbrj.jsonl) não traz domínios. Não pus Pampa: a espécie chega ao Rio Grande do Sul e ao norte do Uruguai, mas não achei fonte por bioma. Não endêmica: ocorre também no Paraguai, na Argentina e no Uruguai (TCC Unesp, citando Forshaw 2009)."
+  },
+  "nomes_indigenas": [
+    {
+      "nome": "surrucura",
+      "lingua": "guarani",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/surucua-variado",
+          "trecho": "do guarani surrucura = nome indígena para a ave",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "etimologia na página da espécie no WikiAves (lida pelo WebFetch; o curl deu 403, então o trecho não foi conferido no HTML bruto)"
+      }
+    }
+  ],
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349929144/large.jpeg",
+      "autor": "Cajá-manga",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/198525895",
+      "largura": 1606,
+      "altura": 1782,
+      "descricao": "Dois surucuás-variados pousados lado a lado num galho, entre folhas verdes. O da frente tem cabeça preta, peito azul-escuro, barriga vermelha e cauda branca por baixo, e segura no bico um inseto verde de asas claras; o de trás aparece de costas, mais escondido pela folhagem."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239893876/large.jpg",
+      "autor": "Paulo Mascaretti",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/140169703",
+      "largura": 1639,
+      "altura": 2048,
+      "descricao": "Um macho pousado de frente num galho fino e claro, com a cabeça virada de lado. A cabeça é preta, o peito azul-escuro, a barriga vermelho-viva e o olho tem um anel alaranjado; a cauda longa é cinza e branca por baixo, e o fundo é de folhas verdes desfocadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345562258/large.jpeg",
+      "autor": "Pedro Henrique Maloso Ramos",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/196300817",
+      "largura": 2048,
+      "altura": 1920,
+      "descricao": "Um macho visto de costas num galho, com as costas verde-azuladas brilhantes e a cauda longa azul. A cabeça é azul-escura, com anel alaranjado em volta do olho, e a asa dobrada é cinza; ao redor há folhas verdes serrilhadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324571371/large.jpeg",
+      "autor": "Rodrigo Paiva Lázaro",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/185806876",
+      "largura": 1578,
+      "altura": 2048,
+      "descricao": "Um macho visto de baixo, pousado num galho com líquen, de bico aberto e cabeça erguida. A barriga vermelha ocupa quase todo o corpo, o peito e a cabeça são azul-escuros e a cauda é branca por baixo, contra o céu azul e folhas secas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "surucua-variado-01",
+      "categoria": "alimentacao",
+      "curto": "Já foi fotografado comendo uma lagarta de Lonomia, cujo veneno pode ser fatal para pessoas.",
+      "longo": "Na reserva Serra Bonita, em Camacan (BA), um macho da subespécie aurantius foi registrado em 2009 comendo uma lagarta de Lonomia. Foi o primeiro relato publicado dessa interação. O contato acidental com essas lagartas pode ser fatal para humanos.",
+      "fontes": [
+        {
+          "titulo": "Oecologia Australis (Favalesso et al., 2020)",
+          "url": "https://revistas.ufrj.br/index.php/oa/article/view/25063/18511",
+          "trecho": "O primeiro relato de predação é inédito, sendo este realizado por um indivíduo macho da espécie de ave Trogon surrucura aurantius",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (texto extraído): registro em Serra Bonita, Camacan-BA, 04/10/2009; resumo: larvas de Lonomia 'podendo chegar a ser fatal aos seres humanos'; 'primeiro relato de interação predatória entre T. s. aurantius e Lonomia spp.'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349929144/large.jpeg",
+          "alt": "Dois surucuás-variados pousados lado a lado num galho, entre folhas verdes. O da frente tem cabeça preta, peito azul-escuro, barriga vermelha e cauda branca por baixo, e segura no bico um inseto verde de asas claras; o de trás aparece de costas, mais escondido pela folhagem.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198525895"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foi fotografado comendo uma lagarta de Lonomia, cujo veneno pode ser fatal para pessoas.",
+          "resposta": "📚 Fonte: Oecologia Australis (Favalesso et al., 2020)\nhttps://revistas.ufrj.br/index.php/oa/article/view/25063/18511\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Já foi fotografado comendo uma lagarta de Lonomia, cujo veneno pode ser fatal para pessoas.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na reserva Serra Bonita, em Camacan (BA), um macho da subespécie aurantius foi registrado em 2009 comendo uma lagarta de Lonomia. Foi o primeiro relato publicado dessa interação. O contato acidental com essas lagartas pode ser fatal para humanos.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na reserva Serra Bonita, em Camacan (BA), um macho da subespécie aurantius foi registrado em 2009 comendo uma lagarta de Lonomia. Foi o primeiro relato publicado dessa interação. O contato acidental com essas lagartas pode ser fatal para humanos.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na reserva Serra Bonita, em Camacan (BA), um macho da subespécie aurantius foi registrado em 2009 comendo uma lagarta de Lonomia. Foi o primeiro relato publicado dessa interação. O contato acidental com essas lagartas pode ser fatal para humanos.\n\n📚 Fontes:\nOecologia Australis (Favalesso et al., 2020): https://revistas.ufrj.br/index.php/oa/article/view/25063/18511\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-02",
+      "categoria": "reproducao",
+      "curto": "Um macho foi visto cavando o ninho num cupinzeiro de árvore, apoiado na própria cauda, enquanto a fêmea olhava.",
+      "longo": "Uma revisão sobre aves e cupins descreve um macho escavando um cupinzeiro arbóreo de cupins do gênero Nasutitermes. Ele usava a cauda como apoio, a ponto de gastar as penas dela. A fêmea ficou pousada numa árvore próxima, observando o trabalho.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Vasconcelos et al., 2015)",
+          "url": "https://www.scielo.br/j/bn/a/m38PqKCxGzFdVM5zf3rDFXM/?lang=en",
+          "trecho": "a male of the Surucua Trogon (Trogon surrucura surrucura) digging an arboreal termitarium of Nasutitermes sp.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção 3 do artigo: macho cavando cupinzeiro de Nasutitermes, 'used its tail as a support, worning its rectrices'; 'The female remained perched in a nearby tree and watched the work carried out by the male'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239893876/large.jpg",
+          "alt": "Um macho pousado de frente num galho fino e claro, com a cabeça virada de lado. A cabeça é preta, o peito azul-escuro, a barriga vermelho-viva e o olho tem um anel alaranjado; a cauda longa é cinza e branca por baixo, e o fundo é de folhas verdes desfocadas.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/140169703"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um macho foi visto cavando o ninho num cupinzeiro de árvore, apoiado na própria cauda, enquanto a fêmea olhava.",
+          "resposta": "📚 Fonte: Biota Neotropica (Vasconcelos et al., 2015)\nhttps://www.scielo.br/j/bn/a/m38PqKCxGzFdVM5zf3rDFXM/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Um macho foi visto cavando o ninho num cupinzeiro de árvore, apoiado na própria cauda, enquanto a fêmea olhava.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão sobre aves e cupins descreve um macho escavando um cupinzeiro arbóreo de cupins do gênero Nasutitermes. Ele usava a cauda como apoio, a ponto de gastar as penas dela. A fêmea ficou pousada numa árvore próxima, observando o trabalho.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão sobre aves e cupins descreve um macho escavando um cupinzeiro arbóreo de cupins do gênero Nasutitermes. Ele usava a cauda como apoio, a ponto de gastar as penas dela. A fêmea ficou pousada numa árvore próxima, observando o trabalho.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão sobre aves e cupins descreve um macho escavando um cupinzeiro arbóreo de cupins do gênero Nasutitermes. Ele usava a cauda como apoio, a ponto de gastar as penas dela. A fêmea ficou pousada numa árvore próxima, observando o trabalho.\n\n📚 Fontes:\nBiota Neotropica (Vasconcelos et al., 2015): https://www.scielo.br/j/bn/a/m38PqKCxGzFdVM5zf3rDFXM/?lang=en\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-03",
+      "categoria": "curiosidade",
+      "curto": "As duas formas da espécie, uma de barriga vermelha e outra de barriga laranja, já foram vistas formando casal.",
+      "longo": "No Parque Nacional do Itatiaia (RJ), um macho da forma de barriga laranja (aurantius) e uma fêmea da forma vermelha (surrucura) foram registrados fazendo ninho. Em 2014, na Serra da Cantareira, em São Paulo, um macho aurantius foi visto vocalizando junto a uma fêmea surrucura.",
+      "fontes": [
+        {
+          "titulo": "Unesp – TCC (Silva, 2015)",
+          "url": "https://repositorio.unesp.br/handle/11449/139049",
+          "trecho": "Silveira (2003) registrou um casal formado por um macho de T. s. aurantius e uma fêmea de T. s. surrucura nidificando no Parque Nacional de Itatiaia",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do TCC, Apêndice B: casal misto nidificando em Itatiaia (Silveira 2003); macho aurantius vocalizando junto a fêmea surrucura na Cantareira em 08/11/2014; cores do abdômen na Introdução"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345562258/large.jpeg",
+          "alt": "Um macho visto de costas num galho, com as costas verde-azuladas brilhantes e a cauda longa azul. A cabeça é azul-escura, com anel alaranjado em volta do olho, e a asa dobrada é cinza; ao redor há folhas verdes serrilhadas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/196300817"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 As duas formas da espécie, uma de barriga vermelha e outra de barriga laranja, já foram vistas formando casal.",
+          "resposta": "📚 Fonte: Unesp – TCC (Silva, 2015)\nhttps://repositorio.unesp.br/handle/11449/139049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 As duas formas da espécie, uma de barriga vermelha e outra de barriga laranja, já foram vistas formando casal.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Nacional do Itatiaia (RJ), um macho da forma de barriga laranja (aurantius) e uma fêmea da forma vermelha (surrucura) foram registrados fazendo ninho. Em 2014, na Serra da Cantareira, em São Paulo, um macho aurantius foi visto vocalizando junto a uma fêmea surrucura.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Nacional do Itatiaia (RJ), um macho da forma de barriga laranja (aurantius) e uma fêmea da forma vermelha (surrucura) foram registrados fazendo ninho. Em 2014, na Serra da Cantareira, em São Paulo, um macho aurantius foi visto vocalizando junto a uma fêmea surrucura.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Nacional do Itatiaia (RJ), um macho da forma de barriga laranja (aurantius) e uma fêmea da forma vermelha (surrucura) foram registrados fazendo ninho. Em 2014, na Serra da Cantareira, em São Paulo, um macho aurantius foi visto vocalizando junto a uma fêmea surrucura.\n\n📚 Fontes:\nUnesp – TCC (Silva, 2015): https://repositorio.unesp.br/handle/11449/139049\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-04",
+      "categoria": "habitat",
+      "curto": "Vive até dentro da cidade de São Paulo: na Serra da Cantareira, cerca de cinco casais apareciam em 3,2 km de trilha.",
+      "longo": "No Parque Estadual da Cantareira, onde é o único representante da sua ordem, a espécie foi considerada bastante comum num levantamento de 1992. Numa pesquisa de 2014 e 2015, era vista quase sempre nos mesmos locais, numa trilha que fica toda dentro do município de São Paulo.",
+      "fontes": [
+        {
+          "titulo": "Unesp – TCC (Silva, 2015)",
+          "url": "https://repositorio.unesp.br/handle/11449/139049",
+          "trecho": "ao longo do trecho de 3200m de ida era possível encontrar aproximadamente cinco casais",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do TCC: trilha da Pedra Grande, ~3.200 m, 'totalmente inserido no município de São Paulo'; 'único representante da Ordem', 'bastante comum' (Graham 1992); seção 4.3"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324571371/large.jpeg",
+          "alt": "Um macho visto de baixo, pousado num galho com líquen, de bico aberto e cabeça erguida. A barriga vermelha ocupa quase todo o corpo, o peito e a cabeça são azul-escuros e a cauda é branca por baixo, contra o céu azul e folhas secas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/185806876"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive até dentro da cidade de São Paulo: na Serra da Cantareira, cerca de cinco casais apareciam em 3,2 km de trilha.",
+          "resposta": "📚 Fonte: Unesp – TCC (Silva, 2015)\nhttps://repositorio.unesp.br/handle/11449/139049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Vive até dentro da cidade de São Paulo: na Serra da Cantareira, cerca de cinco casais apareciam em 3,2 km de trilha.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Estadual da Cantareira, onde é o único representante da sua ordem, a espécie foi considerada bastante comum num levantamento de 1992. Numa pesquisa de 2014 e 2015, era vista quase sempre nos mesmos locais, numa trilha que fica toda dentro do município de São Paulo.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Estadual da Cantareira, onde é o único representante da sua ordem, a espécie foi considerada bastante comum num levantamento de 1992. Numa pesquisa de 2014 e 2015, era vista quase sempre nos mesmos locais, numa trilha que fica toda dentro do município de São Paulo.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Estadual da Cantareira, onde é o único representante da sua ordem, a espécie foi considerada bastante comum num levantamento de 1992. Numa pesquisa de 2014 e 2015, era vista quase sempre nos mesmos locais, numa trilha que fica toda dentro do município de São Paulo.\n\n📚 Fontes:\nUnesp – TCC (Silva, 2015): https://repositorio.unesp.br/handle/11449/139049\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-05",
+      "categoria": "comportamento",
+      "curto": "Um surucuá-variado foi visto batendo uma lagarta contra o galho, um jeito de matar a presa ou tirar partes dela.",
+      "longo": "O comportamento foi registrado no macho que comeu a lagarta de Lonomia na Bahia. Chamado em inglês de 'beating', é comum em aves que comem lagartas e serve para matar a presa ou retirar partes indesejáveis antes de comê-la ou levá-la aos filhotes.",
+      "fontes": [
+        {
+          "titulo": "Oecologia Australis (Favalesso et al., 2020)",
+          "url": "https://revistas.ufrj.br/index.php/oa/article/view/25063/18511",
+          "trecho": "o T. s. aurantius foi encontrado golpeando a larva de Lonomia sp. contra o galho da árvore em que o mesmo estava empoleirado",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo: 'Como um comportamento normal de aves insetívoras que se alimentam de larvas de Lepidoptera'; finalidade 'matar e/ou retirar porções indesejáveis das larvas que serão consumidas pelo adulto ou fornecidas aos filhotes'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349929144/large.jpeg",
+          "alt": "Dois surucuás-variados pousados lado a lado num galho, entre folhas verdes. O da frente tem cabeça preta, peito azul-escuro, barriga vermelha e cauda branca por baixo, e segura no bico um inseto verde de asas claras; o de trás aparece de costas, mais escondido pela folhagem.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198525895"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um surucuá-variado foi visto batendo uma lagarta contra o galho, um jeito de matar a presa ou tirar partes dela.",
+          "resposta": "📚 Fonte: Oecologia Australis (Favalesso et al., 2020)\nhttps://revistas.ufrj.br/index.php/oa/article/view/25063/18511\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Um surucuá-variado foi visto batendo uma lagarta contra o galho, um jeito de matar a presa ou tirar partes dela.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento foi registrado no macho que comeu a lagarta de Lonomia na Bahia. Chamado em inglês de 'beating', é comum em aves que comem lagartas e serve para matar a presa ou retirar partes indesejáveis antes de comê-la ou levá-la aos filhotes.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento foi registrado no macho que comeu a lagarta de Lonomia na Bahia. Chamado em inglês de 'beating', é comum em aves que comem lagartas e serve para matar a presa ou retirar partes indesejáveis antes de comê-la ou levá-la aos filhotes.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento foi registrado no macho que comeu a lagarta de Lonomia na Bahia. Chamado em inglês de 'beating', é comum em aves que comem lagartas e serve para matar a presa ou retirar partes indesejáveis antes de comê-la ou levá-la aos filhotes.\n\n📚 Fontes:\nOecologia Australis (Favalesso et al., 2020): https://revistas.ufrj.br/index.php/oa/article/view/25063/18511\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-06",
+      "categoria": "alimentacao",
+      "curto": "Além de insetos e frutos, já foi registrado levando pererecas para os filhotes no ninho.",
+      "longo": "Um levantamento de 2015 encontrou na literatura a predação de três espécies de pererecas da família Hylidae, todas levadas para filhotes no ninho. Na mesma lista aparecem cupins, gafanhotos, aranhas, cigarras e formigas.",
+      "fontes": [
+        {
+          "titulo": "Unesp – TCC (Silva, 2015)",
+          "url": "https://repositorio.unesp.br/handle/11449/139049",
+          "trecho": "registros de predação de três espécies de anuros da família Hylidae (Hypsiboas albomarginatus, Hypsiboas bischoffi e Phyllomedusa distincta), todos levados para filhotes no ninho",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do TCC, seção 4.2 (cita Toledo et al. 2004 e Forshaw 2009 para cupins, gafanhotos, aranhas, cigarras e formigas) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239893876/large.jpg",
+          "alt": "Um macho pousado de frente num galho fino e claro, com a cabeça virada de lado. A cabeça é preta, o peito azul-escuro, a barriga vermelho-viva e o olho tem um anel alaranjado; a cauda longa é cinza e branca por baixo, e o fundo é de folhas verdes desfocadas.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/140169703"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de insetos e frutos, já foi registrado levando pererecas para os filhotes no ninho.",
+          "resposta": "📚 Fonte: Unesp – TCC (Silva, 2015)\nhttps://repositorio.unesp.br/handle/11449/139049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Além de insetos e frutos, já foi registrado levando pererecas para os filhotes no ninho.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento de 2015 encontrou na literatura a predação de três espécies de pererecas da família Hylidae, todas levadas para filhotes no ninho. Na mesma lista aparecem cupins, gafanhotos, aranhas, cigarras e formigas.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento de 2015 encontrou na literatura a predação de três espécies de pererecas da família Hylidae, todas levadas para filhotes no ninho. Na mesma lista aparecem cupins, gafanhotos, aranhas, cigarras e formigas.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento de 2015 encontrou na literatura a predação de três espécies de pererecas da família Hylidae, todas levadas para filhotes no ninho. Na mesma lista aparecem cupins, gafanhotos, aranhas, cigarras e formigas.\n\n📚 Fontes:\nUnesp – TCC (Silva, 2015): https://repositorio.unesp.br/handle/11449/139049\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-07",
+      "categoria": "conservacao",
+      "curto": "Num estudo na Mata Atlântica, só foi encontrado em fragmentos de floresta a partir de 63 hectares.",
+      "longo": "A espécie é apontada como sensível à fragmentação, principalmente pelo tamanho e pelo hábito alimentar. Um estudo constatou que ela não usou corredores nem florestas secundárias jovens, e ela é mais encontrada em reservas florestais maiores.",
+      "fontes": [
+        {
+          "titulo": "Unesp – TCC (Silva, 2015)",
+          "url": "https://repositorio.unesp.br/handle/11449/139049",
+          "trecho": "outro estudo verificou que a espécie só foi registrada em fragmentos a partir de 63 hectares (UEZU et al., 2005)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do TCC, Introdução (cita Uezu et al. 2005, 'Atlantic Forest bird species', e Boscolo et al. 2006); o artigo original da Biological Conservation deu 403 e não foi aberto | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345562258/large.jpeg",
+          "alt": "Um macho visto de costas num galho, com as costas verde-azuladas brilhantes e a cauda longa azul. A cabeça é azul-escura, com anel alaranjado em volta do olho, e a asa dobrada é cinza; ao redor há folhas verdes serrilhadas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/196300817"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo na Mata Atlântica, só foi encontrado em fragmentos de floresta a partir de 63 hectares.",
+          "resposta": "📚 Fonte: Unesp – TCC (Silva, 2015)\nhttps://repositorio.unesp.br/handle/11449/139049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Num estudo na Mata Atlântica, só foi encontrado em fragmentos de floresta a partir de 63 hectares.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie é apontada como sensível à fragmentação, principalmente pelo tamanho e pelo hábito alimentar. Um estudo constatou que ela não usou corredores nem florestas secundárias jovens, e ela é mais encontrada em reservas florestais maiores.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie é apontada como sensível à fragmentação, principalmente pelo tamanho e pelo hábito alimentar. Um estudo constatou que ela não usou corredores nem florestas secundárias jovens, e ela é mais encontrada em reservas florestais maiores.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie é apontada como sensível à fragmentação, principalmente pelo tamanho e pelo hábito alimentar. Um estudo constatou que ela não usou corredores nem florestas secundárias jovens, e ela é mais encontrada em reservas florestais maiores.\n\n📚 Fontes:\nUnesp – TCC (Silva, 2015): https://repositorio.unesp.br/handle/11449/139049\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-08",
+      "categoria": "aparencia",
+      "curto": "O macho tem cabeça, pescoço e peito azul-escuro metálico; a fêmea é cinza opaca, com barrinhas pretas nas asas.",
+      "longo": "Na forma típica, o macho tem o azul-escuro metálico na cabeça, no pescoço e no peito. A plumagem da fêmea é cinza opaca, com pequenas barras pretas nas asas. A ave mede de 26 a 28 cm e pesa de 70 a 78 g.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/surucua-variado",
+          "trecho": "A plumagem da fêmea é cinza opaco com pequenas barras pretas nas asas.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página do WikiAves pelo WebFetch: 'apresenta a cabeça, pescoço e peito na coloração azul-escuro metálico' (subespécie nominal); 'Mede entre 26 e 28 centímetros e pesa entre 70 e 78 gramas' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324571371/large.jpeg",
+          "alt": "Um macho visto de baixo, pousado num galho com líquen, de bico aberto e cabeça erguida. A barriga vermelha ocupa quase todo o corpo, o peito e a cabeça são azul-escuros e a cauda é branca por baixo, contra o céu azul e folhas secas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/185806876"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho tem cabeça, pescoço e peito azul-escuro metálico; a fêmea é cinza opaca, com barrinhas pretas nas asas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/surucua-variado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 O macho tem cabeça, pescoço e peito azul-escuro metálico; a fêmea é cinza opaca, com barrinhas pretas nas asas.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na forma típica, o macho tem o azul-escuro metálico na cabeça, no pescoço e no peito. A plumagem da fêmea é cinza opaca, com pequenas barras pretas nas asas. A ave mede de 26 a 28 cm e pesa de 70 a 78 g.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na forma típica, o macho tem o azul-escuro metálico na cabeça, no pescoço e no peito. A plumagem da fêmea é cinza opaca, com pequenas barras pretas nas asas. A ave mede de 26 a 28 cm e pesa de 70 a 78 g.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na forma típica, o macho tem o azul-escuro metálico na cabeça, no pescoço e no peito. A plumagem da fêmea é cinza opaca, com pequenas barras pretas nas asas. A ave mede de 26 a 28 cm e pesa de 70 a 78 g.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/surucua-variado\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-09",
+      "categoria": "comportamento",
+      "curto": "Caça em voo: pairando no ar, pega insetos em folhas verdes e raramente volta ao poleiro de onde saiu.",
+      "longo": "Na Serra da Cantareira (SP), a manobra de investir e pairar apareceu em 65% das 23 tentativas de captura observadas, e 56,5% das presas foram pegas em folhas verdes. Em 92% dos casos, a ave pousou em outro lugar depois da captura.",
+      "fontes": [
+        {
+          "titulo": "Unesp – TCC (Silva, 2015)",
+          "url": "https://repositorio.unesp.br/handle/11449/139049",
+          "trecho": "capturou presas preferencialmente em folhas verdes, utilizou-se da manobra investir-pairar na maior parte dos eventos de forrageamento, e não retornou aos poleiros de partida em 92% dos casos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo e seção 4.1 do TCC: investir-pairar 65% (n=23), folhas verdes 56,5%, retorno ao poleiro só em 8%"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349929144/large.jpeg",
+          "alt": "Dois surucuás-variados pousados lado a lado num galho, entre folhas verdes. O da frente tem cabeça preta, peito azul-escuro, barriga vermelha e cauda branca por baixo, e segura no bico um inseto verde de asas claras; o de trás aparece de costas, mais escondido pela folhagem.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198525895"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça em voo: pairando no ar, pega insetos em folhas verdes e raramente volta ao poleiro de onde saiu.",
+          "resposta": "📚 Fonte: Unesp – TCC (Silva, 2015)\nhttps://repositorio.unesp.br/handle/11449/139049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Caça em voo: pairando no ar, pega insetos em folhas verdes e raramente volta ao poleiro de onde saiu.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Serra da Cantareira (SP), a manobra de investir e pairar apareceu em 65% das 23 tentativas de captura observadas, e 56,5% das presas foram pegas em folhas verdes. Em 92% dos casos, a ave pousou em outro lugar depois da captura.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Serra da Cantareira (SP), a manobra de investir e pairar apareceu em 65% das 23 tentativas de captura observadas, e 56,5% das presas foram pegas em folhas verdes. Em 92% dos casos, a ave pousou em outro lugar depois da captura.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Serra da Cantareira (SP), a manobra de investir e pairar apareceu em 65% das 23 tentativas de captura observadas, e 56,5% das presas foram pegas em folhas verdes. Em 92% dos casos, a ave pousou em outro lugar depois da captura.\n\n📚 Fontes:\nUnesp – TCC (Silva, 2015): https://repositorio.unesp.br/handle/11449/139049\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-10",
+      "categoria": "ciencia",
+      "curto": "Fotos de observadores de aves no WikiAves ajudaram a revelar a dieta dele: 138 imagens com presa no bico.",
+      "longo": "Uma pesquisa da Unesp de 2015 conferiu as fotos da espécie no WikiAves e achou 138 com alguma presa no bico. Dos itens identificáveis, 102 eram de origem animal, quase todos artrópodes, como esperanças e lagartas, e 22 eram de origem vegetal.",
+      "fontes": [
+        {
+          "titulo": "Unesp – TCC (Silva, 2015)",
+          "url": "https://repositorio.unesp.br/handle/11449/139049",
+          "trecho": "Foram levantadas 138 fotos em que indivíduos de Trogon surrucura estavam com alguma presa no bico.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "TCC, Métodos 3.2 (todas as fotos do WikiAves até 20/04/2015) e seção 4.2: 102 animais (101 artrópodes), 22 vegetais; Tettigoniidae (esperanças) e Lepidoptera 'muito frequente'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239893876/large.jpg",
+          "alt": "Um macho pousado de frente num galho fino e claro, com a cabeça virada de lado. A cabeça é preta, o peito azul-escuro, a barriga vermelho-viva e o olho tem um anel alaranjado; a cauda longa é cinza e branca por baixo, e o fundo é de folhas verdes desfocadas.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/140169703"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Fotos de observadores de aves no WikiAves ajudaram a revelar a dieta dele: 138 imagens com presa no bico.",
+          "resposta": "📚 Fonte: Unesp – TCC (Silva, 2015)\nhttps://repositorio.unesp.br/handle/11449/139049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Fotos de observadores de aves no WikiAves ajudaram a revelar a dieta dele: 138 imagens com presa no bico.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma pesquisa da Unesp de 2015 conferiu as fotos da espécie no WikiAves e achou 138 com alguma presa no bico. Dos itens identificáveis, 102 eram de origem animal, quase todos artrópodes, como esperanças e lagartas, e 22 eram de origem vegetal.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma pesquisa da Unesp de 2015 conferiu as fotos da espécie no WikiAves e achou 138 com alguma presa no bico. Dos itens identificáveis, 102 eram de origem animal, quase todos artrópodes, como esperanças e lagartas, e 22 eram de origem vegetal.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma pesquisa da Unesp de 2015 conferiu as fotos da espécie no WikiAves e achou 138 com alguma presa no bico. Dos itens identificáveis, 102 eram de origem animal, quase todos artrópodes, como esperanças e lagartas, e 22 eram de origem vegetal.\n\n📚 Fontes:\nUnesp – TCC (Silva, 2015): https://repositorio.unesp.br/handle/11449/139049\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-11",
+      "categoria": "papel-ecologico",
+      "curto": "Pitanga, juçara e embaúba estão entre os frutos que come; a família dos surucuás é importante dispersora de sementes.",
+      "longo": "Um levantamento de 2015 listou frutos de embaúba, pitanga e palmito-juçara na dieta da espécie, e há registro de adultos alimentando filhotes com frutos de canela-preta. Os frugívoros mantêm as florestas ao dispersar as sementes dos frutos que comem.",
+      "fontes": [
+        {
+          "titulo": "Unesp – TCC (Silva, 2015)",
+          "url": "https://repositorio.unesp.br/handle/11449/139049",
+          "trecho": "há registros de Trogon surrucura alimentando filhotes com frutos de Nectandra megapotamica (canela-preta)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "TCC, resumo ('Os frugívoros desempenham papel fundamental na manutenção das florestas ao dispersarem as sementes'; 'a família Trogonidae é uma importante representante de tal relação ecológica') e seção 4.2/Apêndice A (Cecropia, Eugenia uniflora, Euterpe edulis, Nectandra megapotamica)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345562258/large.jpeg",
+          "alt": "Um macho visto de costas num galho, com as costas verde-azuladas brilhantes e a cauda longa azul. A cabeça é azul-escura, com anel alaranjado em volta do olho, e a asa dobrada é cinza; ao redor há folhas verdes serrilhadas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/196300817"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pitanga, juçara e embaúba estão entre os frutos que come; a família dos surucuás é importante dispersora de sementes.",
+          "resposta": "📚 Fonte: Unesp – TCC (Silva, 2015)\nhttps://repositorio.unesp.br/handle/11449/139049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Pitanga, juçara e embaúba estão entre os frutos que come; a família dos surucuás é importante dispersora de sementes.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento de 2015 listou frutos de embaúba, pitanga e palmito-juçara na dieta da espécie, e há registro de adultos alimentando filhotes com frutos de canela-preta. Os frugívoros mantêm as florestas ao dispersar as sementes dos frutos que comem.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento de 2015 listou frutos de embaúba, pitanga e palmito-juçara na dieta da espécie, e há registro de adultos alimentando filhotes com frutos de canela-preta. Os frugívoros mantêm as florestas ao dispersar as sementes dos frutos que comem.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento de 2015 listou frutos de embaúba, pitanga e palmito-juçara na dieta da espécie, e há registro de adultos alimentando filhotes com frutos de canela-preta. Os frugívoros mantêm as florestas ao dispersar as sementes dos frutos que comem.\n\n📚 Fontes:\nUnesp – TCC (Silva, 2015): https://repositorio.unesp.br/handle/11449/139049\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-12",
+      "categoria": "reproducao",
+      "curto": "A fêmea põe de 2 a 4 ovos brancos, e macho e fêmea chocam por 16 a 19 dias.",
+      "longo": "O ninho fica dentro de cupinzeiros de árvore, escavados pelo casal. A incubação dura de 16 a 19 dias e é feita pelos dois pais, e os filhotes deixam o ninho com cerca de 20 dias.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/surucua-variado",
+          "trecho": "A incubação dura entre 16 e 19 dias e é feita por ambos os pais.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Oecologia Australis (Favalesso et al., 2020)",
+          "url": "https://revistas.ufrj.br/index.php/oa/article/view/25063/18511",
+          "trecho": "A nidificação ocorre dentro de cupinzeiros arbóreos a partir de uma escavação feita pelo casal dentro de uma árvore oca, com ovoposição entre 2 e 4 ovos e incubação entre 16 e 19 dias",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (WebFetch): 'A fêmea põe de 2 a 4 ovos brancos', incubação por ambos os pais, saída do ninho 'em torno de 20 dias'; Oecologia Australis (citando Johnsgard 2000) confirma 2–4 ovos e 16–19 dias"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324571371/large.jpeg",
+          "alt": "Um macho visto de baixo, pousado num galho com líquen, de bico aberto e cabeça erguida. A barriga vermelha ocupa quase todo o corpo, o peito e a cabeça são azul-escuros e a cauda é branca por baixo, contra o céu azul e folhas secas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/185806876"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea põe de 2 a 4 ovos brancos, e macho e fêmea chocam por 16 a 19 dias.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/surucua-variado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 A fêmea põe de 2 a 4 ovos brancos, e macho e fêmea chocam por 16 a 19 dias.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho fica dentro de cupinzeiros de árvore, escavados pelo casal. A incubação dura de 16 a 19 dias e é feita pelos dois pais, e os filhotes deixam o ninho com cerca de 20 dias.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho fica dentro de cupinzeiros de árvore, escavados pelo casal. A incubação dura de 16 a 19 dias e é feita pelos dois pais, e os filhotes deixam o ninho com cerca de 20 dias.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho fica dentro de cupinzeiros de árvore, escavados pelo casal. A incubação dura de 16 a 19 dias e é feita pelos dois pais, e os filhotes deixam o ninho com cerca de 20 dias.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/surucua-variado\nOecologia Australis (Favalesso et al., 2020): https://revistas.ufrj.br/index.php/oa/article/view/25063/18511\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-13",
+      "categoria": "cultura",
+      "curto": "O nome científico junta o grego trôgón, de 'roer' ou 'devorar', ao guarani surrucura, nome indígena da ave.",
+      "longo": "Trogon vem do grego trôgón, ligado a roer e devorar. Surrucura vem do guarani e é registrado como o nome indígena para esta ave.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/surucua-variado",
+          "trecho": "do grego trôgón, trogo = devorar, roer, para roer ou para ser roído",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (WebFetch), seção de nome: grego trôgón; 'do guarani surrucura = nome indígena para a ave' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349929144/large.jpeg",
+          "alt": "Dois surucuás-variados pousados lado a lado num galho, entre folhas verdes. O da frente tem cabeça preta, peito azul-escuro, barriga vermelha e cauda branca por baixo, e segura no bico um inseto verde de asas claras; o de trás aparece de costas, mais escondido pela folhagem.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198525895"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico junta o grego trôgón, de 'roer' ou 'devorar', ao guarani surrucura, nome indígena da ave.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/surucua-variado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 O nome científico junta o grego trôgón, de 'roer' ou 'devorar', ao guarani surrucura, nome indígena da ave.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Trogon vem do grego trôgón, ligado a roer e devorar. Surrucura vem do guarani e é registrado como o nome indígena para esta ave.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Trogon vem do grego trôgón, ligado a roer e devorar. Surrucura vem do guarani e é registrado como o nome indígena para esta ave.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Trogon vem do grego trôgón, ligado a roer e devorar. Surrucura vem do guarani e é registrado como o nome indígena para esta ave.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/surucua-variado\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-14",
+      "categoria": "alimentacao",
+      "curto": "Come frutos, mas é mais caçador de insetos: frutos foram só 25% dos registros de alimentação num estudo.",
+      "longo": "No Parque Estadual Intervales (SP), um estudo comparou três espécies de surucuá. O surucuá-variado ficou perto do extremo insetívoro, e a proporção de frutos e artrópodes não mudou entre a estação chuvosa e a seca.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Pizo, 2007)",
+          "url": "https://www.scielo.br/j/rbzool/a/hbYvBcykv7vqPMZdX68WXQB/?lang=en",
+          "trecho": "this proportion dropped to 25% in T. surrucura (75 g)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no SciELO: 'T. surrucura and T. rufus is next to the insectivorous end'; proporção 'did not differ between the wet and dry seasons for any species'; Intervales, observação direta"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239893876/large.jpg",
+          "alt": "Um macho pousado de frente num galho fino e claro, com a cabeça virada de lado. A cabeça é preta, o peito azul-escuro, a barriga vermelho-viva e o olho tem um anel alaranjado; a cauda longa é cinza e branca por baixo, e o fundo é de folhas verdes desfocadas.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/140169703"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Come frutos, mas é mais caçador de insetos: frutos foram só 25% dos registros de alimentação num estudo.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Pizo, 2007)\nhttps://www.scielo.br/j/rbzool/a/hbYvBcykv7vqPMZdX68WXQB/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Come frutos, mas é mais caçador de insetos: frutos foram só 25% dos registros de alimentação num estudo.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Estadual Intervales (SP), um estudo comparou três espécies de surucuá. O surucuá-variado ficou perto do extremo insetívoro, e a proporção de frutos e artrópodes não mudou entre a estação chuvosa e a seca.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Estadual Intervales (SP), um estudo comparou três espécies de surucuá. O surucuá-variado ficou perto do extremo insetívoro, e a proporção de frutos e artrópodes não mudou entre a estação chuvosa e a seca.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Estadual Intervales (SP), um estudo comparou três espécies de surucuá. O surucuá-variado ficou perto do extremo insetívoro, e a proporção de frutos e artrópodes não mudou entre a estação chuvosa e a seca.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Pizo, 2007): https://www.scielo.br/j/rbzool/a/hbYvBcykv7vqPMZdX68WXQB/?lang=en\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-15",
+      "categoria": "aparencia",
+      "curto": "Há duas formas: uma de barriga vermelha, do Rio Grande do Sul a Goiás, e outra de barriga laranja, da Bahia ao Rio.",
+      "longo": "A forma surrucura tem barriga vermelha e anel vermelho-alaranjado em volta do olho, e ocorre de SP ao RS, chegando a Goiás e Mato Grosso do Sul. A aurantius tem barriga alaranjada e anel amarelo-alaranjado, e vive do extremo sul da Bahia ao Rio de Janeiro e no leste de Minas.",
+      "fontes": [
+        {
+          "titulo": "Unesp – TCC (Silva, 2015)",
+          "url": "https://repositorio.unesp.br/handle/11449/139049",
+          "trecho": "Apresentam diferenças na coloração, principalmente, do abdômen, sendo vermelho na primeira e alaranjado na segunda.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "TCC, Introdução (citando Forshaw 2009): cores do abdômen e do anel perioftálmico e distribuição de cada subespécie | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345562258/large.jpeg",
+          "alt": "Um macho visto de costas num galho, com as costas verde-azuladas brilhantes e a cauda longa azul. A cabeça é azul-escura, com anel alaranjado em volta do olho, e a asa dobrada é cinza; ao redor há folhas verdes serrilhadas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/196300817"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Há duas formas: uma de barriga vermelha, do Rio Grande do Sul a Goiás, e outra de barriga laranja, da Bahia ao Rio.",
+          "resposta": "📚 Fonte: Unesp – TCC (Silva, 2015)\nhttps://repositorio.unesp.br/handle/11449/139049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Há duas formas: uma de barriga vermelha, do Rio Grande do Sul a Goiás, e outra de barriga laranja, da Bahia ao Rio.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma surrucura tem barriga vermelha e anel vermelho-alaranjado em volta do olho, e ocorre de SP ao RS, chegando a Goiás e Mato Grosso do Sul. A aurantius tem barriga alaranjada e anel amarelo-alaranjado, e vive do extremo sul da Bahia ao Rio de Janeiro e no leste de Minas.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma surrucura tem barriga vermelha e anel vermelho-alaranjado em volta do olho, e ocorre de SP ao RS, chegando a Goiás e Mato Grosso do Sul. A aurantius tem barriga alaranjada e anel amarelo-alaranjado, e vive do extremo sul da Bahia ao Rio de Janeiro e no leste de Minas.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A forma surrucura tem barriga vermelha e anel vermelho-alaranjado em volta do olho, e ocorre de SP ao RS, chegando a Goiás e Mato Grosso do Sul. A aurantius tem barriga alaranjada e anel amarelo-alaranjado, e vive do extremo sul da Bahia ao Rio de Janeiro e no leste de Minas.\n\n📚 Fontes:\nUnesp – TCC (Silva, 2015): https://repositorio.unesp.br/handle/11449/139049\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-16",
+      "categoria": "comportamento",
+      "curto": "Na época de reprodução, o macho fica muito territorial, e há exibições em voo com asas abertas e cauda em leque.",
+      "longo": "Durante a reprodução, o macho mostra comportamento muito territorialista. Nas exibições aéreas, as asas abertas e a cauda aberta em leque ficam à mostra.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/surucua-variado",
+          "trecho": "Durante a época de reprodução, o macho apresenta comportamento muito territorialista",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (WebFetch), Hábitos: 'Belas exibições aéreas são realizadas, e nelas, as asas abertas e a cauda em leque são expostas' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324571371/large.jpeg",
+          "alt": "Um macho visto de baixo, pousado num galho com líquen, de bico aberto e cabeça erguida. A barriga vermelha ocupa quase todo o corpo, o peito e a cabeça são azul-escuros e a cauda é branca por baixo, contra o céu azul e folhas secas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/185806876"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de reprodução, o macho fica muito territorial, e há exibições em voo com asas abertas e cauda em leque.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/surucua-variado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Na época de reprodução, o macho fica muito territorial, e há exibições em voo com asas abertas e cauda em leque.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Durante a reprodução, o macho mostra comportamento muito territorialista. Nas exibições aéreas, as asas abertas e a cauda aberta em leque ficam à mostra.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Durante a reprodução, o macho mostra comportamento muito territorialista. Nas exibições aéreas, as asas abertas e a cauda aberta em leque ficam à mostra.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Durante a reprodução, o macho mostra comportamento muito territorialista. Nas exibições aéreas, as asas abertas e a cauda aberta em leque ficam à mostra.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/surucua-variado\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-17",
+      "categoria": "curiosidade",
+      "curto": "Na estação seca, o cardápio fica mais variado e inclui até flores de ipomeia.",
+      "longo": "Numa análise de fotos do WikiAves, os itens consumidos no inverno foram mais variados, com flores do gênero Ipomoea e mais frutos. No verão, as fotos mostraram só insetos.",
+      "fontes": [
+        {
+          "titulo": "Unesp – TCC (Silva, 2015)",
+          "url": "https://repositorio.unesp.br/handle/11449/139049",
+          "trecho": "a variedade de itens na estação seca foi maior, podendo ser registrados nesse período itens como flores, além de mais frutos que na estação úmida",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "TCC, seção 4.2 e Tabela 3 (inverno: 12 insetos, 6 frutos, 1 flor, 1 molusco; verão: 37 insetos); Ipomoea no Apêndice A. Atenção: Pizo (2007) não achou diferença sazonal com outro método"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349929144/large.jpeg",
+          "alt": "Dois surucuás-variados pousados lado a lado num galho, entre folhas verdes. O da frente tem cabeça preta, peito azul-escuro, barriga vermelha e cauda branca por baixo, e segura no bico um inseto verde de asas claras; o de trás aparece de costas, mais escondido pela folhagem.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198525895"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na estação seca, o cardápio fica mais variado e inclui até flores de ipomeia.",
+          "resposta": "📚 Fonte: Unesp – TCC (Silva, 2015)\nhttps://repositorio.unesp.br/handle/11449/139049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Na estação seca, o cardápio fica mais variado e inclui até flores de ipomeia.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa análise de fotos do WikiAves, os itens consumidos no inverno foram mais variados, com flores do gênero Ipomoea e mais frutos. No verão, as fotos mostraram só insetos.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa análise de fotos do WikiAves, os itens consumidos no inverno foram mais variados, com flores do gênero Ipomoea e mais frutos. No verão, as fotos mostraram só insetos.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa análise de fotos do WikiAves, os itens consumidos no inverno foram mais variados, com flores do gênero Ipomoea e mais frutos. No verão, as fotos mostraram só insetos.\n\n📚 Fontes:\nUnesp – TCC (Silva, 2015): https://repositorio.unesp.br/handle/11449/139049\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-18",
+      "categoria": "habitat",
+      "curto": "Vive do leste do Brasil ao leste do Paraguai, nordeste da Argentina e norte do Uruguai, em matas de até 2.000 m.",
+      "longo": "Ocorre em florestas primárias e secundárias, em altitudes de até 2.000 metros. Segundo o WikiAves, habita matas e cerrados.",
+      "fontes": [
+        {
+          "titulo": "Unesp – TCC (Silva, 2015)",
+          "url": "https://repositorio.unesp.br/handle/11449/139049",
+          "trecho": "Brasil oriental a Paraguai oriental, nordeste da Argentina (FORSHAW, 2009) e ao norte do Uruguai",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/surucua-variado",
+          "trecho": "Habita matas e cerrados",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "TCC, Apêndice B: 'em altitudes de até 2000m, em florestas primárias e secundárias (FORSHAW, 2009)'; WikiAves (WebFetch), Hábitos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239893876/large.jpg",
+          "alt": "Um macho pousado de frente num galho fino e claro, com a cabeça virada de lado. A cabeça é preta, o peito azul-escuro, a barriga vermelho-viva e o olho tem um anel alaranjado; a cauda longa é cinza e branca por baixo, e o fundo é de folhas verdes desfocadas.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/140169703"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive do leste do Brasil ao leste do Paraguai, nordeste da Argentina e norte do Uruguai, em matas de até 2.000 m.",
+          "resposta": "📚 Fonte: Unesp – TCC (Silva, 2015)\nhttps://repositorio.unesp.br/handle/11449/139049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Vive do leste do Brasil ao leste do Paraguai, nordeste da Argentina e norte do Uruguai, em matas de até 2.000 m.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre em florestas primárias e secundárias, em altitudes de até 2.000 metros. Segundo o WikiAves, habita matas e cerrados.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre em florestas primárias e secundárias, em altitudes de até 2.000 metros. Segundo o WikiAves, habita matas e cerrados.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocorre em florestas primárias e secundárias, em altitudes de até 2.000 metros. Segundo o WikiAves, habita matas e cerrados.\n\n📚 Fontes:\nUnesp – TCC (Silva, 2015): https://repositorio.unesp.br/handle/11449/139049\nWikiAves: https://www.wikiaves.com.br/wiki/surucua-variado\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-19",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçado no Brasil, mas, como outros surucuás, é sensível a mudanças no ambiente e indica mata de qualidade.",
+      "longo": "Na avaliação nacional do ICMBio de 2014, ficou como Pouco Preocupante. Os surucuás são apontados como bioindicadores da qualidade do habitat, porque exigem áreas grandes e mata de alta qualidade.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Trogon surrucura Vieillot, 1817 ... status LC ... Pouco Preocupante ... year 2014",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Unesp – TCC (Silva, 2015)",
+          "url": "https://repositorio.unesp.br/handle/11449/139049",
+          "trecho": "exigências de habitat como grandes áreas, mata de alta qualidade e em avançado estágio de regeneração, sendo por isso bioindicadores de qualidade do habitat",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "cópia local do SiBBr (fontes/sibbr-cache/drt1572557301581.json, item 443985); TCC, Justificativa (sobre a família Trogonidae)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345562258/large.jpeg",
+          "alt": "Um macho visto de costas num galho, com as costas verde-azuladas brilhantes e a cauda longa azul. A cabeça é azul-escura, com anel alaranjado em volta do olho, e a asa dobrada é cinza; ao redor há folhas verdes serrilhadas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/196300817"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçado no Brasil, mas, como outros surucuás, é sensível a mudanças no ambiente e indica mata de qualidade.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Não está ameaçado no Brasil, mas, como outros surucuás, é sensível a mudanças no ambiente e indica mata de qualidade.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio de 2014, ficou como Pouco Preocupante. Os surucuás são apontados como bioindicadores da qualidade do habitat, porque exigem áreas grandes e mata de alta qualidade.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio de 2014, ficou como Pouco Preocupante. Os surucuás são apontados como bioindicadores da qualidade do habitat, porque exigem áreas grandes e mata de alta qualidade.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio de 2014, ficou como Pouco Preocupante. Os surucuás são apontados como bioindicadores da qualidade do habitat, porque exigem áreas grandes e mata de alta qualidade.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nUnesp – TCC (Silva, 2015): https://repositorio.unesp.br/handle/11449/139049\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-20",
+      "categoria": "comportamento",
+      "curto": "Passa longos períodos descansando num poleiro, mas o canto pode ser ouvido durante todo o dia.",
+      "longo": "Mesmo parado por bastante tempo no mesmo poleiro, ele se faz notar pela voz: o canto pode ser ouvido ao longo de todo o dia.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/surucua-variado",
+          "trecho": "passa longos períodos de descanso em um poleiro",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (WebFetch): 'passa longos períodos de descanso em um poleiro' e 'seu canto pode ser ouvido durante todo o dia'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324571371/large.jpeg",
+          "alt": "Um macho visto de baixo, pousado num galho com líquen, de bico aberto e cabeça erguida. A barriga vermelha ocupa quase todo o corpo, o peito e a cabeça são azul-escuros e a cauda é branca por baixo, contra o céu azul e folhas secas.\n\nFoto: Rodrigo Paiva Lázaro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/185806876"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Passa longos períodos descansando num poleiro, mas o canto pode ser ouvido durante todo o dia.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/surucua-variado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Rodrigo Paiva Lázaro (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Passa longos períodos descansando num poleiro, mas o canto pode ser ouvido durante todo o dia.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo parado por bastante tempo no mesmo poleiro, ele se faz notar pela voz: o canto pode ser ouvido ao longo de todo o dia.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo parado por bastante tempo no mesmo poleiro, ele se faz notar pela voz: o canto pode ser ouvido ao longo de todo o dia.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo parado por bastante tempo no mesmo poleiro, ele se faz notar pela voz: o canto pode ser ouvido ao longo de todo o dia.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/surucua-variado\n📷 Rodrigo Paiva Lázaro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-21",
+      "categoria": "cultura",
+      "curto": "Também é chamado de surucuá-de-peito-azul, perua-choca, peito-de-moça e, em Minas Gerais, pata-choca.",
+      "longo": "Esses nomes populares estão registrados no WikiAves. Em inglês, a ave é chamada de Surucua Trogon.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/surucua-variado",
+          "trecho": "Também conhecido como surucuá-de-peito-azul, perua-choca, pata-choca (Minas Gerais) e peito-de-moça.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (WebFetch), nomes populares e nome em inglês 'Surucua Trogon'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349929144/large.jpeg",
+          "alt": "Dois surucuás-variados pousados lado a lado num galho, entre folhas verdes. O da frente tem cabeça preta, peito azul-escuro, barriga vermelha e cauda branca por baixo, e segura no bico um inseto verde de asas claras; o de trás aparece de costas, mais escondido pela folhagem.\n\nFoto: Cajá-manga (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198525895"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado de surucuá-de-peito-azul, perua-choca, peito-de-moça e, em Minas Gerais, pata-choca.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/surucua-variado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Cajá-manga (CC BY)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Também é chamado de surucuá-de-peito-azul, perua-choca, peito-de-moça e, em Minas Gerais, pata-choca.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Esses nomes populares estão registrados no WikiAves. Em inglês, a ave é chamada de Surucua Trogon.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Esses nomes populares estão registrados no WikiAves. Em inglês, a ave é chamada de Surucua Trogon.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Esses nomes populares estão registrados no WikiAves. Em inglês, a ave é chamada de Surucua Trogon.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/surucua-variado\n📷 Cajá-manga (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "surucua-variado-22",
+      "categoria": "como-ajudar",
+      "curto": "Viu e fotografou um surucuá? Publicar o registro no WikiAves pode alimentar pesquisas, como a que estudou sua dieta.",
+      "longo": "Um trabalho de conclusão de curso da Unesp usou as fotos da espécie publicadas por observadores no WikiAves para levantar o que ela come e comparar os itens do inverno e do verão.",
+      "fontes": [
+        {
+          "titulo": "Unesp – TCC (Silva, 2015)",
+          "url": "https://repositorio.unesp.br/handle/11449/139049",
+          "trecho": "no site Wikiaves (www.wikiaves.com.br), onde foram verificadas todas as fotos correspondentes à espécie, de todas as localidades e das duas subespécies",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "TCC, Métodos 3.2 e 3.3 (comparação inverno/verão com fotos do WikiAves)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239893876/large.jpg",
+          "alt": "Um macho pousado de frente num galho fino e claro, com a cabeça virada de lado. A cabeça é preta, o peito azul-escuro, a barriga vermelho-viva e o olho tem um anel alaranjado; a cauda longa é cinza e branca por baixo, e o fundo é de folhas verdes desfocadas.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/140169703"
+        },
+        "bluesky": {
+          "principal": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Viu e fotografou um surucuá? Publicar o registro no WikiAves pode alimentar pesquisas, como a que estudou sua dieta.",
+          "resposta": "📚 Fonte: Unesp – TCC (Silva, 2015)\nhttps://repositorio.unesp.br/handle/11449/139049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20763\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Surucuá-variado (Trogon surrucura)\n\n💡 Viu e fotografou um surucuá? Publicar o registro no WikiAves pode alimentar pesquisas, como a que estudou sua dieta.",
+        "threads": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um trabalho de conclusão de curso da Unesp usou as fotos da espécie publicadas por observadores no WikiAves para levantar o que ela come e comparar os itens do inverno e do verão.",
+        "mastodon": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um trabalho de conclusão de curso da Unesp usou as fotos da espécie publicadas por observadores no WikiAves para levantar o que ela come e comparar os itens do inverno e do verão.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Surucuá-variado\n🔬 Trogon surrucura\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um trabalho de conclusão de curso da Unesp usou as fotos da espécie publicadas por observadores no WikiAves para levantar o que ela come e comparar os itens do inverno e do verão.\n\n📚 Fontes:\nUnesp – TCC (Silva, 2015): https://repositorio.unesp.br/handle/11449/139049\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 20763,
+  "ids": {
+    "jbrj": "230338",
+    "inaturalist": 20763,
+    "wikidata": "Q1267847"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 73.29,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Trogon surrucura)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Trogon surrucura)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

@@ -70,7 +70,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "ficha SALVE (PDF da Embrapa Infoteca), seções Justificativa e Distribuição: maior distribuição entre crocodilianos da América Latina; extensão de ocorrência no Brasil de 5.039.533 km² (5.525.664 km² na justificativa)"
+        "nota": "ficha SALVE (PDF da Embrapa Infoteca), seções Justificativa e Distribuição: maior distribuição entre crocodilianos da América Latina; extensão de ocorrência no Brasil de 5.039.533 km² (5.525.664 km² na justificativa) | validador: conferido na fonte (atômico)"
       },
       "id": "jacare-tinga-01",
       "posts": {
@@ -178,7 +178,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "SALVE (Justificativa e História natural) e reportagem do Portal Amazônia de 14/07/2021"
+        "nota": "SALVE (Justificativa e História natural) e reportagem do Portal Amazônia de 14/07/2021 | validador: conferido na fonte (atômico)"
       },
       "id": "jacare-tinga-04",
       "posts": {
@@ -248,7 +248,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "ADW (Physical description) e ((o))eco (18/01/2013). As fontes não ligam explicitamente o nome 'de-óculos' à ponte óssea, por isso o texto só põe os dois fatos lado a lado"
+        "nota": "ADW (Physical description) e ((o))eco (18/01/2013). As fontes não ligam explicitamente o nome 'de-óculos' à ponte óssea, por isso o texto só põe os dois fatos lado a lado | validador: conferido na fonte (atômico)"
       },
       "id": "jacare-tinga-06",
       "posts": {
@@ -414,7 +414,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "ADW: 'surprisingly unaggressive and tolerant of temporarily dense concentrations during the dry season' e o trecho sobre canibalismo"
+        "nota": "ADW: 'surprisingly unaggressive and tolerant of temporarily dense concentrations during the dry season' e o trecho sobre canibalismo | validador: conferido na fonte (atômico)"
       },
       "id": "jacare-tinga-11",
       "posts": {
@@ -452,7 +452,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "SALVE (História natural) e ADW (Parental investment)"
+        "nota": "SALVE (História natural) e ADW (Parental investment) | validador: conferido na fonte (atômico)"
       },
       "id": "jacare-tinga-12",
       "posts": {
@@ -746,7 +746,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "reportagem do Portal Amazônia (14/07/2021) sobre jacaretingas nos igarapés urbanos de Manaus"
+        "nota": "reportagem do Portal Amazônia (14/07/2021) sobre jacaretingas nos igarapés urbanos de Manaus | validador: conferido na fonte (atômico)"
       },
       "id": "jacare-tinga-21",
       "posts": {
@@ -830,5 +830,86 @@
     }
   ],
   "atualizado_em": "2026-12-10",
-  "inaturalist_taxon_id": 116517
+  "inaturalist_taxon_id": 116517,
+  "ids": {
+    "jbrj": "91333",
+    "inaturalist": 116517,
+    "wikidata": "Q272582"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 10.9,
+        "unidade": "kg",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 40,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra média",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "incubacao",
+        "valor": 84,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente animais",
+      "fontes": [
+        {
+          "titulo": "SeaLifeBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "outro",
+      "fontes": [
+        {
+          "titulo": "SeaLifeBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
 }

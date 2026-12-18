@@ -1,0 +1,625 @@
+{
+  "id": "pingo-de-sangue",
+  "nome": "pingo-de-sangue",
+  "artigo": "o",
+  "cientifico": "Ruellia brevifolia",
+  "grupo": "planta",
+  "emoji": "🌺",
+  "tipo": "conhecida",
+  "outros_nomes": [],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada vigente (Portaria GM/MMA 1.783/2026), conferida na cópia local da lista do SiBBr com as 3.730 espécies (fontes/sibbr-cache/drt1793739037521.json): não há nenhuma Ruellia. Sem avaliação LC do CNCFlora aberta, por isso NE. Nome aceito, biomas (Amazônia, Cerrado, Mata Atlântica), 'Não endemica' e 'Nativa' pelo web service v2 do JBRJ (Flora e Funga do Brasil, FB4199, taxonomicstatus NOME_ACEITO); o mesmo serviço registra o nome popular 'pingo-de-sangue' para o Sudeste."
+  },
+  "fatos": [
+    {
+      "id": "pingo-de-sangue-01",
+      "categoria": "reproducao",
+      "curto": "Tem dois tipos de flor: vermelhas e abertas na época das chuvas, e fechadas, que se autopolinizam, na seca.",
+      "longo": "As flores fechadas (cleistógamas) parecem botões das flores vermelhas, mas são pálidas e menores, e formam sementes mesmo sem se abrir. Assim, a planta forma sementes justamente no período mais difícil do ano.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Sigrist & Sazima, 2002)",
+          "url": "https://doi.org/10.1590/S0100-84042002000100006",
+          "trecho": "produces chasmogamous (CH) and cleistogamous (CL) flowers during the rainy and the dry season, respectively. Cleistogamy is of the \"clymatic\" type, and produces seeds in the most stressful period of the year",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo no SciELO (resumo e resultados): flores CL parecem botões de CH, com cor pálida e corola e estames reduzidos; populações de Campinas (SP) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30831327/large.jpg",
+          "alt": "Uma flor tubular vermelho-alaranjada, com a boca aberta em cinco lobos, pende de um ramo com folhas verdes pontudas. Ao fundo, folhagem de mata desfocada.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19978154"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Tem dois tipos de flor: vermelhas e abertas na época das chuvas, e fechadas, que se autopolinizam, na seca.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Sigrist & Sazima, 2002)\nhttps://doi.org/10.1590/S0100-84042002000100006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 Tem dois tipos de flor: vermelhas e abertas na época das chuvas, e fechadas, que se autopolinizam, na seca.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As flores fechadas (cleistógamas) parecem botões das flores vermelhas, mas são pálidas e menores, e formam sementes mesmo sem se abrir. Assim, a planta forma sementes justamente no período mais difícil do ano.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As flores fechadas (cleistógamas) parecem botões das flores vermelhas, mas são pálidas e menores, e formam sementes mesmo sem se abrir. Assim, a planta forma sementes justamente no período mais difícil do ano.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As flores fechadas (cleistógamas) parecem botões das flores vermelhas, mas são pálidas e menores, e formam sementes mesmo sem se abrir. Assim, a planta forma sementes justamente no período mais difícil do ano.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Sigrist & Sazima, 2002): https://doi.org/10.1590/S0100-84042002000100006\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-02",
+      "categoria": "curiosidade",
+      "curto": "Os frutos são cápsulas secas que amadurecem em 30 a 40 dias e se abrem de forma explosiva.",
+      "longo": "Num estudo em Campinas (SP), os frutos do pingo-de-sangue, cápsulas secas, levaram cerca de 30 a 40 dias para amadurecer e depois se abriram explosivamente.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Sigrist & Sazima, 2002)",
+          "url": "https://doi.org/10.1590/S0100-84042002000100006",
+          "trecho": "Os frutos são secos, do tipo cápsulas loculicidas, que amadurecem em ca. de 30-40 dias e abrem explosivamente",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo no SciELO, Resultados (cita Witztum & Schulgasser 1995) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469883790/large.jpeg",
+          "alt": "Close de uma flor tubular vermelho-rosada, com a ponta aberta em lobos curvados, pendurada na ponta de um ramo fino. Há pequenos insetos escuros pousados no tubo da flor, e o fundo é verde desfocado.\n\nFoto: Paula Romano (CC0), via iNaturalist: https://www.inaturalist.org/observations/261538701"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Os frutos são cápsulas secas que amadurecem em 30 a 40 dias e se abrem de forma explosiva.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Sigrist & Sazima, 2002)\nhttps://doi.org/10.1590/S0100-84042002000100006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 Paula Romano (CC0)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 Os frutos são cápsulas secas que amadurecem em 30 a 40 dias e se abrem de forma explosiva.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Num estudo em Campinas (SP), os frutos do pingo-de-sangue, cápsulas secas, levaram cerca de 30 a 40 dias para amadurecer e depois se abriram explosivamente.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Num estudo em Campinas (SP), os frutos do pingo-de-sangue, cápsulas secas, levaram cerca de 30 a 40 dias para amadurecer e depois se abriram explosivamente.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Num estudo em Campinas (SP), os frutos do pingo-de-sangue, cápsulas secas, levaram cerca de 30 a 40 dias para amadurecer e depois se abriram explosivamente.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Sigrist & Sazima, 2002): https://doi.org/10.1590/S0100-84042002000100006\n📷 Paula Romano (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-03",
+      "categoria": "papel-ecologico",
+      "curto": "Numa mata de Viçosa (MG), é uma das principais fontes de néctar para os beija-flores na estação seca.",
+      "longo": "Num estudo sobre beija-flores e suas flores num fragmento florestal de Viçosa, o pingo-de-sangue e a Geissomeria schottiana, outra planta da mesma família, apareceram como as principais fontes de néctar dessas aves durante a seca.",
+      "fontes": [
+        {
+          "titulo": "Lundiana – UFMG (Abreu & Vieira, 2004)",
+          "url": "https://periodicos.ufmg.br/index.php/lundiana/article/download/22014/17740",
+          "trecho": "During the dry season, Geissomeria schottiana and Ruellia brevifolia seemed to be the main nectar sources for the hummingbirds.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo lido em texto (resumo em inglês); Geissomeria schottiana também é Acanthaceae (tabela do artigo e Lima & Vieira 2006) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659824168/large.jpg",
+          "alt": "Vista de cima de folhas largas e verdes, várias com manchas e furos, no meio das quais aparecem três botões florais vermelhos e alongados.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/357416195"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Numa mata de Viçosa (MG), é uma das principais fontes de néctar para os beija-flores na estação seca.",
+          "resposta": "📚 Fonte: Lundiana – UFMG (Abreu & Vieira, 2004)\nhttps://periodicos.ufmg.br/index.php/lundiana/article/download/22014/17740\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 Numa mata de Viçosa (MG), é uma das principais fontes de néctar para os beija-flores na estação seca.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Num estudo sobre beija-flores e suas flores num fragmento florestal de Viçosa, o pingo-de-sangue e a Geissomeria schottiana, outra planta da mesma família, apareceram como as principais fontes de néctar dessas aves durante a seca.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Num estudo sobre beija-flores e suas flores num fragmento florestal de Viçosa, o pingo-de-sangue e a Geissomeria schottiana, outra planta da mesma família, apareceram como as principais fontes de néctar dessas aves durante a seca.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Num estudo sobre beija-flores e suas flores num fragmento florestal de Viçosa, o pingo-de-sangue e a Geissomeria schottiana, outra planta da mesma família, apareceram como as principais fontes de néctar dessas aves durante a seca.\n\n📚 Fontes:\nLundiana – UFMG (Abreu & Vieira, 2004): https://periodicos.ufmg.br/index.php/lundiana/article/download/22014/17740\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-04",
+      "categoria": "papel-ecologico",
+      "curto": "Seus principais polinizadores são um beija-flor, o Amazilia lactea, e duas borboletas.",
+      "longo": "As borboletas são Heliconius ethilla narcaea e Phoebis argante. O beija-flor só aparecia quando havia muitas flores abertas no grupo de plantas, nos picos de floração.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Sigrist & Sazima, 2002)",
+          "url": "https://doi.org/10.1590/S0100-84042002000100006",
+          "trecho": "The hummingbird Amazilia lactea and the butterflies Heliconius etilla narcaea and Phoebis argante are the major pollinators of R. brevifolia.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo e resultados no SciELO: 'Os beija-flores realizaram visitas apenas quando havia muitas flores no agrupamento' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396792542/large.jpeg",
+          "alt": "Ramos finos e verdes de um arbusto baixo, com folhas pontudas e um botão de flor vermelho e alongado no meio. O chão ao fundo tem folhas secas e plantas pequenas.\n\nFoto: Vitor dos Santos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/223913145"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Seus principais polinizadores são um beija-flor, o Amazilia lactea, e duas borboletas.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Sigrist & Sazima, 2002)\nhttps://doi.org/10.1590/S0100-84042002000100006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 Vitor dos Santos (CC BY)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 Seus principais polinizadores são um beija-flor, o Amazilia lactea, e duas borboletas.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As borboletas são Heliconius ethilla narcaea e Phoebis argante. O beija-flor só aparecia quando havia muitas flores abertas no grupo de plantas, nos picos de floração.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As borboletas são Heliconius ethilla narcaea e Phoebis argante. O beija-flor só aparecia quando havia muitas flores abertas no grupo de plantas, nos picos de floração.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As borboletas são Heliconius ethilla narcaea e Phoebis argante. O beija-flor só aparecia quando havia muitas flores abertas no grupo de plantas, nos picos de floração.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Sigrist & Sazima, 2002): https://doi.org/10.1590/S0100-84042002000100006\n📷 Vitor dos Santos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-05",
+      "categoria": "curiosidade",
+      "curto": "Algumas abelhas 'roubam' o néctar: entram na flor sem tocar no estigma ou furam a base da corola.",
+      "longo": "No estudo em Campinas (SP), cinco espécies de abelhas pegavam néctar sem polinizar. Uma abelha do gênero Xylocopa pousava do lado de fora e perfurava a base da flor. Duas borboletas pequenas também tomavam néctar sem tocar os órgãos reprodutivos.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Sigrist & Sazima, 2002)",
+          "url": "https://doi.org/10.1590/S0100-84042002000100006",
+          "trecho": "Cinco espécies de abelhas entravam na flor, pilhavam néctar e não contatavam o estigma",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo no SciELO: 'Xylocopa sp. pousava externamente sobre a corola, perfurando-a na base para retirar néctar'; Aeria olena e Eurema arbela, pelo pequeno porte, eram pilhadoras | validador: parcial; a abelha que fura a corola (Xylocopa) pousa do lado de fora, não é uma das que entram na flor"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30831327/large.jpg",
+          "alt": "Uma flor tubular vermelho-alaranjada, com a boca aberta em cinco lobos, pende de um ramo com folhas verdes pontudas. Ao fundo, folhagem de mata desfocada.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19978154"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Algumas abelhas 'roubam' o néctar: entram na flor sem tocar no estigma ou furam a base da corola.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Sigrist & Sazima, 2002)\nhttps://doi.org/10.1590/S0100-84042002000100006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 Algumas abelhas 'roubam' o néctar: entram na flor sem tocar no estigma ou furam a base da corola.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 No estudo em Campinas (SP), cinco espécies de abelhas pegavam néctar sem polinizar. Uma abelha do gênero Xylocopa pousava do lado de fora e perfurava a base da flor. Duas borboletas pequenas também tomavam néctar sem tocar os órgãos reprodutivos.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 No estudo em Campinas (SP), cinco espécies de abelhas pegavam néctar sem polinizar. Uma abelha do gênero Xylocopa pousava do lado de fora e perfurava a base da flor. Duas borboletas pequenas também tomavam néctar sem tocar os órgãos reprodutivos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 No estudo em Campinas (SP), cinco espécies de abelhas pegavam néctar sem polinizar. Uma abelha do gênero Xylocopa pousava do lado de fora e perfurava a base da flor. Duas borboletas pequenas também tomavam néctar sem tocar os órgãos reprodutivos.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Sigrist & Sazima, 2002): https://doi.org/10.1590/S0100-84042002000100006\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-06",
+      "categoria": "aparencia",
+      "curto": "A flor é um tubo vermelho de 2 a 3 cm, sem perfume, amarelo-claro por dentro e com nervuras avermelhadas.",
+      "longo": "A corola mede de 20 a 32 mm, é estreita na base, alarga no meio e termina em cinco lobos pequenos. Os estudos a classificam como ornitófila, isto é, uma flor polinizada por aves.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Sigrist & Sazima, 2002)",
+          "url": "https://doi.org/10.1590/S0100-84042002000100006",
+          "trecho": "Externamente a corola é vermelha (figura 3), sendo o interior amarelo claro com nervuras avermelhadas.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Revista Brasileira de Botânica (Lima & Vieira, 2006)",
+          "url": "https://circuitoap.ufv.br/wp-content/uploads/2017/03/Fenologia-de-floracao-e-sistema-reprodutivo-de-tres-especies-de-Ruellia-em-fragmento-florestal-de-Vicosa.pdf",
+          "trecho": "Ruellia brevifolia (Pohl) C. Ezcurra é ornitófila",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo no SciELO: corola de 20 a 32 mm, flores CH 'inodoras'; palavras-chave 'ornithophily' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469883790/large.jpeg",
+          "alt": "Close de uma flor tubular vermelho-rosada, com a ponta aberta em lobos curvados, pendurada na ponta de um ramo fino. Há pequenos insetos escuros pousados no tubo da flor, e o fundo é verde desfocado.\n\nFoto: Paula Romano (CC0), via iNaturalist: https://www.inaturalist.org/observations/261538701"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A flor é um tubo vermelho de 2 a 3 cm, sem perfume, amarelo-claro por dentro e com nervuras avermelhadas.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Sigrist & Sazima, 2002)\nhttps://doi.org/10.1590/S0100-84042002000100006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 Paula Romano (CC0)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 A flor é um tubo vermelho de 2 a 3 cm, sem perfume, amarelo-claro por dentro e com nervuras avermelhadas.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A corola mede de 20 a 32 mm, é estreita na base, alarga no meio e termina em cinco lobos pequenos. Os estudos a classificam como ornitófila, isto é, uma flor polinizada por aves.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A corola mede de 20 a 32 mm, é estreita na base, alarga no meio e termina em cinco lobos pequenos. Os estudos a classificam como ornitófila, isto é, uma flor polinizada por aves.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A corola mede de 20 a 32 mm, é estreita na base, alarga no meio e termina em cinco lobos pequenos. Os estudos a classificam como ornitófila, isto é, uma flor polinizada por aves.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Sigrist & Sazima, 2002): https://doi.org/10.1590/S0100-84042002000100006\nRevista Brasileira de Botânica (Lima & Vieira, 2006): https://circuitoap.ufv.br/wp-content/uploads/2017/03/Fenologia-de-floracao-e-sistema-reprodutivo-de-tres-especies-de-Ruellia-em-fragmento-florestal-de-Vicosa.pdf\n📷 Paula Romano (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-07",
+      "categoria": "ciencia",
+      "curto": "Cada flor começa 'fêmea': o estigma já recebe pólen, mas as anteras só se abrem de duas a quatro horas depois.",
+      "longo": "Essa fase feminina inicial (protoginia) e, em muitas flores, a distância entre anteras e estigma favorecem o cruzamento entre plantas diferentes. Cada flor aberta dura dois dias.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Sigrist & Sazima, 2002)",
+          "url": "https://doi.org/10.1590/S0100-84042002000100006",
+          "trecho": "Durante este período as anteras estão fechadas, mas o estigma está receptivo, caracterizando a fase feminina da flor. Duas a quatro horas após o início da antese as anteras estão abertas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo no SciELO: protoginia e hercogamia favorecem alogamia; flores CH duram dois dias | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659824168/large.jpg",
+          "alt": "Vista de cima de folhas largas e verdes, várias com manchas e furos, no meio das quais aparecem três botões florais vermelhos e alongados.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/357416195"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Cada flor começa 'fêmea': o estigma já recebe pólen, mas as anteras só se abrem de duas a quatro horas depois.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Sigrist & Sazima, 2002)\nhttps://doi.org/10.1590/S0100-84042002000100006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 Cada flor começa 'fêmea': o estigma já recebe pólen, mas as anteras só se abrem de duas a quatro horas depois.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Essa fase feminina inicial (protoginia) e, em muitas flores, a distância entre anteras e estigma favorecem o cruzamento entre plantas diferentes. Cada flor aberta dura dois dias.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Essa fase feminina inicial (protoginia) e, em muitas flores, a distância entre anteras e estigma favorecem o cruzamento entre plantas diferentes. Cada flor aberta dura dois dias.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Essa fase feminina inicial (protoginia) e, em muitas flores, a distância entre anteras e estigma favorecem o cruzamento entre plantas diferentes. Cada flor aberta dura dois dias.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Sigrist & Sazima, 2002): https://doi.org/10.1590/S0100-84042002000100006\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-08",
+      "categoria": "habitat",
+      "curto": "Forma moitas densas em lugares abertos, mas sombreados, como bordas de mata.",
+      "longo": "Em Campinas (SP), as populações estudadas cresciam agrupadas na borda sombreada de uma mata semidecídua e numa área sombreada de fazenda. Em Viçosa (MG), foi achada principalmente em locais abertos a parcialmente sombreados, em geral em grupos.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Sigrist & Sazima, 2002)",
+          "url": "https://doi.org/10.1590/S0100-84042002000100006",
+          "trecho": "R. brevifolia is a shrublet that grows in dense clumps in open but shaded areas.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Revista Brasileira de Botânica (Lima & Vieira, 2006)",
+          "url": "https://circuitoap.ufv.br/wp-content/uploads/2017/03/Fenologia-de-floracao-e-sistema-reprodutivo-de-tres-especies-de-Ruellia-em-fragmento-florestal-de-Vicosa.pdf",
+          "trecho": "foi encontrada principalmente em locais abertos a parcialmente sombreados e os indivíduos, geralmente, encontravam-se agrupados",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sigrist & Sazima (resumo e área de estudo: Reserva Municipal de Santa Genebra e Fazenda Barro Preto, Campinas) e Lima & Vieira 2006 (PDF lido em texto) | validador: o trecho e a frase de Viçosa eram de outra espécie (Ruellia subsessilis); trocados pelo que o artigo diz de R. brevifolia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396792542/large.jpeg",
+          "alt": "Ramos finos e verdes de um arbusto baixo, com folhas pontudas e um botão de flor vermelho e alongado no meio. O chão ao fundo tem folhas secas e plantas pequenas.\n\nFoto: Vitor dos Santos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/223913145"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Forma moitas densas em lugares abertos, mas sombreados, como bordas de mata.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Sigrist & Sazima, 2002)\nhttps://doi.org/10.1590/S0100-84042002000100006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 Vitor dos Santos (CC BY)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 Forma moitas densas em lugares abertos, mas sombreados, como bordas de mata.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Em Campinas (SP), as populações estudadas cresciam agrupadas na borda sombreada de uma mata semidecídua e numa área sombreada de fazenda. Em Viçosa (MG), foi achada principalmente em locais abertos a parcialmente sombreados, em geral em grupos.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Em Campinas (SP), as populações estudadas cresciam agrupadas na borda sombreada de uma mata semidecídua e numa área sombreada de fazenda. Em Viçosa (MG), foi achada principalmente em locais abertos a parcialmente sombreados, em geral em grupos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Em Campinas (SP), as populações estudadas cresciam agrupadas na borda sombreada de uma mata semidecídua e numa área sombreada de fazenda. Em Viçosa (MG), foi achada principalmente em locais abertos a parcialmente sombreados, em geral em grupos.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Sigrist & Sazima, 2002): https://doi.org/10.1590/S0100-84042002000100006\nRevista Brasileira de Botânica (Lima & Vieira, 2006): https://circuitoap.ufv.br/wp-content/uploads/2017/03/Fenologia-de-floracao-e-sistema-reprodutivo-de-tres-especies-de-Ruellia-em-fragmento-florestal-de-Vicosa.pdf\n📷 Vitor dos Santos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-09",
+      "categoria": "reproducao",
+      "curto": "Também se espalha sem sementes, por ramos rasteiros de 30 a 60 cm que criam raízes.",
+      "longo": "A reprodução vegetativa é comum e acontece por estolões. Em Viçosa (MG), pesquisadoras viram ainda pedaços de ramos se soltarem da planta-mãe e formarem raízes.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Sigrist & Sazima, 2002)",
+          "url": "https://doi.org/10.1590/S0100-84042002000100006",
+          "trecho": "A reprodução vegetativa é comum e ocorre por meio de estolões com 30 a 60 cm de comprimento.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Revista Brasileira de Botânica (Lima & Vieira, 2006)",
+          "url": "https://circuitoap.ufv.br/wp-content/uploads/2017/03/Fenologia-de-floracao-e-sistema-reprodutivo-de-tres-especies-de-Ruellia-em-fragmento-florestal-de-Vicosa.pdf",
+          "trecho": "pedaços de ramos separam-se das plantas-mãe e desenvolvem raízes adventícias",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sigrist & Sazima (resultados) e Lima & Vieira 2006 (resumo, válido para as três Ruellia estudadas, incluindo R. brevifolia) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30831327/large.jpg",
+          "alt": "Uma flor tubular vermelho-alaranjada, com a boca aberta em cinco lobos, pende de um ramo com folhas verdes pontudas. Ao fundo, folhagem de mata desfocada.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19978154"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Também se espalha sem sementes, por ramos rasteiros de 30 a 60 cm que criam raízes.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Sigrist & Sazima, 2002)\nhttps://doi.org/10.1590/S0100-84042002000100006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 Também se espalha sem sementes, por ramos rasteiros de 30 a 60 cm que criam raízes.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A reprodução vegetativa é comum e acontece por estolões. Em Viçosa (MG), pesquisadoras viram ainda pedaços de ramos se soltarem da planta-mãe e formarem raízes.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A reprodução vegetativa é comum e acontece por estolões. Em Viçosa (MG), pesquisadoras viram ainda pedaços de ramos se soltarem da planta-mãe e formarem raízes.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A reprodução vegetativa é comum e acontece por estolões. Em Viçosa (MG), pesquisadoras viram ainda pedaços de ramos se soltarem da planta-mãe e formarem raízes.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Sigrist & Sazima, 2002): https://doi.org/10.1590/S0100-84042002000100006\nRevista Brasileira de Botânica (Lima & Vieira, 2006): https://circuitoap.ufv.br/wp-content/uploads/2017/03/Fenologia-de-floracao-e-sistema-reprodutivo-de-tres-especies-de-Ruellia-em-fragmento-florestal-de-Vicosa.pdf\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-10",
+      "categoria": "cultura",
+      "curto": "É cultivada como planta ornamental em várias regiões quentes do mundo.",
+      "longo": "A espécie tem ampla distribuição nas regiões tropicais do sul da América do Sul. Ela e várias outras Ruellia brasileiras são usadas como ornamentais.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Sigrist & Sazima, 2002)",
+          "url": "https://doi.org/10.1590/S0100-84042002000100006",
+          "trecho": "sendo cultivada como planta ornamental em diversas regiões quentes do mundo (Ezcurra 1989)",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Revista Brasileira de Botânica (Lima & Vieira, 2006)",
+          "url": "https://circuitoap.ufv.br/wp-content/uploads/2017/03/Fenologia-de-floracao-e-sistema-reprodutivo-de-tres-especies-de-Ruellia-em-fragmento-florestal-de-Vicosa.pdf",
+          "trecho": "R. brevifolia e várias outras espécies brasileiras desse gênero têm sido utilizadas como ornamentais",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introduções dos dois artigos (citam Ezcurra 1989 e Lorenzi & Souza 2001) | validador: tirado 'natural' de 'ampla distribuição natural', que a fonte não diz"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469883790/large.jpeg",
+          "alt": "Close de uma flor tubular vermelho-rosada, com a ponta aberta em lobos curvados, pendurada na ponta de um ramo fino. Há pequenos insetos escuros pousados no tubo da flor, e o fundo é verde desfocado.\n\nFoto: Paula Romano (CC0), via iNaturalist: https://www.inaturalist.org/observations/261538701"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 É cultivada como planta ornamental em várias regiões quentes do mundo.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Sigrist & Sazima, 2002)\nhttps://doi.org/10.1590/S0100-84042002000100006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 Paula Romano (CC0)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 É cultivada como planta ornamental em várias regiões quentes do mundo.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A espécie tem ampla distribuição nas regiões tropicais do sul da América do Sul. Ela e várias outras Ruellia brasileiras são usadas como ornamentais.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A espécie tem ampla distribuição nas regiões tropicais do sul da América do Sul. Ela e várias outras Ruellia brasileiras são usadas como ornamentais.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A espécie tem ampla distribuição nas regiões tropicais do sul da América do Sul. Ela e várias outras Ruellia brasileiras são usadas como ornamentais.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Sigrist & Sazima, 2002): https://doi.org/10.1590/S0100-84042002000100006\nRevista Brasileira de Botânica (Lima & Vieira, 2006): https://circuitoap.ufv.br/wp-content/uploads/2017/03/Fenologia-de-floracao-e-sistema-reprodutivo-de-tres-especies-de-Ruellia-em-fragmento-florestal-de-Vicosa.pdf\n📷 Paula Romano (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-11",
+      "categoria": "ciencia",
+      "curto": "Cada flor tem pouco néctar, o que provavelmente faz o beija-flor visitar várias e cruzar pólen entre plantas.",
+      "longo": "O volume médio foi de cerca de 5 microlitros por flor, com uns 30% de açúcar. Para as autoras, o pouco néctar e o hábito do Amazilia lactea de fazer uma rota fixa entre as flores provavelmente favorecem a polinização cruzada.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Sigrist & Sazima, 2002)",
+          "url": "https://doi.org/10.1590/S0100-84042002000100006",
+          "trecho": "It seems plausible that both the small nectar volume per flower and the trap-line foraging strategy of A. lactea promote mainly outcrossing.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no SciELO: néctar 5,2 ± 2,36 µl, concentração cerca de 30%; 'trap-line' = rota fixa de forrageamento | validador: causa dada como certa virou 'provavelmente', como nas autoras ('provavelmente, promovem'; 'it seems plausible')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659824168/large.jpg",
+          "alt": "Vista de cima de folhas largas e verdes, várias com manchas e furos, no meio das quais aparecem três botões florais vermelhos e alongados.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/357416195"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Cada flor tem pouco néctar, o que provavelmente faz o beija-flor visitar várias e cruzar pólen entre plantas.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Sigrist & Sazima, 2002)\nhttps://doi.org/10.1590/S0100-84042002000100006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 Cada flor tem pouco néctar, o que provavelmente faz o beija-flor visitar várias e cruzar pólen entre plantas.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O volume médio foi de cerca de 5 microlitros por flor, com uns 30% de açúcar. Para as autoras, o pouco néctar e o hábito do Amazilia lactea de fazer uma rota fixa entre as flores provavelmente favorecem a polinização cruzada.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O volume médio foi de cerca de 5 microlitros por flor, com uns 30% de açúcar. Para as autoras, o pouco néctar e o hábito do Amazilia lactea de fazer uma rota fixa entre as flores provavelmente favorecem a polinização cruzada.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O volume médio foi de cerca de 5 microlitros por flor, com uns 30% de açúcar. Para as autoras, o pouco néctar e o hábito do Amazilia lactea de fazer uma rota fixa entre as flores provavelmente favorecem a polinização cruzada.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Sigrist & Sazima, 2002): https://doi.org/10.1590/S0100-84042002000100006\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-12",
+      "categoria": "aparencia",
+      "curto": "É um subarbusto perene que pode chegar a 2 metros de altura.",
+      "longo": "As flores nascem em inflorescências nas axilas das folhas. Em Viçosa (MG), as plantas estudadas tinham cerca de 1 metro de altura.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Sigrist & Sazima, 2002)",
+          "url": "https://doi.org/10.1590/S0100-84042002000100006",
+          "trecho": "É um subarbusto perene com até 2,0 m de altura.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Revista Brasileira de Botânica (Lima & Vieira, 2006)",
+          "url": "https://circuitoap.ufv.br/wp-content/uploads/2017/03/Fenologia-de-floracao-e-sistema-reprodutivo-de-tres-especies-de-Ruellia-em-fragmento-florestal-de-Vicosa.pdf",
+          "trecho": "herbácea, com cerca de 1,0 m de altura, e suas inflorescências são axilares",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sigrist & Sazima (resultados) e Lima & Vieira 2006 (Espécies estudadas) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396792542/large.jpeg",
+          "alt": "Ramos finos e verdes de um arbusto baixo, com folhas pontudas e um botão de flor vermelho e alongado no meio. O chão ao fundo tem folhas secas e plantas pequenas.\n\nFoto: Vitor dos Santos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/223913145"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 É um subarbusto perene que pode chegar a 2 metros de altura.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Sigrist & Sazima, 2002)\nhttps://doi.org/10.1590/S0100-84042002000100006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 Vitor dos Santos (CC BY)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 É um subarbusto perene que pode chegar a 2 metros de altura.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As flores nascem em inflorescências nas axilas das folhas. Em Viçosa (MG), as plantas estudadas tinham cerca de 1 metro de altura.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As flores nascem em inflorescências nas axilas das folhas. Em Viçosa (MG), as plantas estudadas tinham cerca de 1 metro de altura.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 As flores nascem em inflorescências nas axilas das folhas. Em Viçosa (MG), as plantas estudadas tinham cerca de 1 metro de altura.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Sigrist & Sazima, 2002): https://doi.org/10.1590/S0100-84042002000100006\nRevista Brasileira de Botânica (Lima & Vieira, 2006): https://circuitoap.ufv.br/wp-content/uploads/2017/03/Fenologia-de-floracao-e-sistema-reprodutivo-de-tres-especies-de-Ruellia-em-fragmento-florestal-de-Vicosa.pdf\n📷 Vitor dos Santos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-13",
+      "categoria": "habitat",
+      "curto": "É nativa de três biomas brasileiros: Amazônia, Cerrado e Mata Atlântica, e ocorre em 16 estados e no Distrito Federal.",
+      "longo": "Segundo a Flora e Funga do Brasil, cresce no chão, em cerrado, matas ciliares, florestas estacionais e florestas pluviais, e também aparece em áreas alteradas pelo ser humano. Não é exclusiva do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Fernandes, Kameyama, Ezcurra, Indriunas & Pessoa",
+          "url": "https://floradobrasil.jbrj.gov.br/FB4199",
+          "trecho": "\"endemism\":\"Não endemica\",\"phytogeographicDomain\":[\"Amazônia\",\"Cerrado\",\"Mata Atlântica\"]",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "web service v2 do JBRJ (FB4199, NOME_ACEITO): 17 UFs (AC, AM, BA, CE, DF, ES, GO, MG, MS, MT, PA, PR, RJ, RO, RS, SC, SP), 'Nativa', vegetação: Área Antrópica, Cerrado (lato sensu), Floresta Ciliar ou Galeria, Floresta Estacional Semidecidual, Floresta Ombrófila; hábitat Terrícola | validador: parcial; a ficha lista 16 estados mais o DF, não 17 estados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30831327/large.jpg",
+          "alt": "Uma flor tubular vermelho-alaranjada, com a boca aberta em cinco lobos, pende de um ramo com folhas verdes pontudas. Ao fundo, folhagem de mata desfocada.\n\nFoto: alessandradalia (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19978154"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 É nativa de três biomas brasileiros: Amazônia, Cerrado e Mata Atlântica, e ocorre em 16 estados e no Distrito Federal.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Fernandes, Kameyama, Ezcurra, Indriunas & Pessoa\nhttps://floradobrasil.jbrj.gov.br/FB4199\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 alessandradalia (CC BY-SA)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 É nativa de três biomas brasileiros: Amazônia, Cerrado e Mata Atlântica, e ocorre em 16 estados e no Distrito Federal.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Segundo a Flora e Funga do Brasil, cresce no chão, em cerrado, matas ciliares, florestas estacionais e florestas pluviais, e também aparece em áreas alteradas pelo ser humano. Não é exclusiva do Brasil.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Segundo a Flora e Funga do Brasil, cresce no chão, em cerrado, matas ciliares, florestas estacionais e florestas pluviais, e também aparece em áreas alteradas pelo ser humano. Não é exclusiva do Brasil.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Segundo a Flora e Funga do Brasil, cresce no chão, em cerrado, matas ciliares, florestas estacionais e florestas pluviais, e também aparece em áreas alteradas pelo ser humano. Não é exclusiva do Brasil.\n\n📚 Fontes:\nFlora e Funga do Brasil – Fernandes, Kameyama, Ezcurra, Indriunas & Pessoa: https://floradobrasil.jbrj.gov.br/FB4199\n📷 alessandradalia (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-14",
+      "categoria": "reproducao",
+      "curto": "Em Viçosa (MG), floresce principalmente de fevereiro a julho, com o pico em março.",
+      "longo": "É autocompatível: pode formar sementes com o próprio pólen. Num estudo em Campinas (SP), as populações tinham flores o ano todo, as vermelhas mais nas chuvas e as fechadas mais na seca.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Lima & Vieira, 2006)",
+          "url": "https://circuitoap.ufv.br/wp-content/uploads/2017/03/Fenologia-de-floracao-e-sistema-reprodutivo-de-tres-especies-de-Ruellia-em-fragmento-florestal-de-Vicosa.pdf",
+          "trecho": "Ruellia brevifolia produziu flores, principalmente, de fevereiro a julho, com o pico em março.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Revista Brasileira de Botânica (Sigrist & Sazima, 2002)",
+          "url": "https://doi.org/10.1590/S0100-84042002000100006",
+          "trecho": "As populações apresentam flores ao longo do ano, sendo que as flores CH ocorrem principalmente na estação úmida e as flores CL predominam durante a estação seca",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lima & Vieira 2006 (resumo: floração e autocompatibilidade) e Sigrist & Sazima 2002 (resultados) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469883790/large.jpeg",
+          "alt": "Close de uma flor tubular vermelho-rosada, com a ponta aberta em lobos curvados, pendurada na ponta de um ramo fino. Há pequenos insetos escuros pousados no tubo da flor, e o fundo é verde desfocado.\n\nFoto: Paula Romano (CC0), via iNaturalist: https://www.inaturalist.org/observations/261538701"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Em Viçosa (MG), floresce principalmente de fevereiro a julho, com o pico em março.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Lima & Vieira, 2006)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 Paula Romano (CC0)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 Em Viçosa (MG), floresce principalmente de fevereiro a julho, com o pico em março.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 É autocompatível: pode formar sementes com o próprio pólen. Num estudo em Campinas (SP), as populações tinham flores o ano todo, as vermelhas mais nas chuvas e as fechadas mais na seca.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 É autocompatível: pode formar sementes com o próprio pólen. Num estudo em Campinas (SP), as populações tinham flores o ano todo, as vermelhas mais nas chuvas e as fechadas mais na seca.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 É autocompatível: pode formar sementes com o próprio pólen. Num estudo em Campinas (SP), as populações tinham flores o ano todo, as vermelhas mais nas chuvas e as fechadas mais na seca.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Lima & Vieira, 2006): https://circuitoap.ufv.br/wp-content/uploads/2017/03/Fenologia-de-floracao-e-sistema-reprodutivo-de-tres-especies-de-Ruellia-em-fragmento-florestal-de-Vicosa.pdf\nRevista Brasileira de Botânica (Sigrist & Sazima, 2002): https://doi.org/10.1590/S0100-84042002000100006\n📷 Paula Romano (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-15",
+      "categoria": "cultura",
+      "curto": "O nome popular pingo-de-sangue está registrado no catálogo oficial da flora brasileira para a região Sudeste.",
+      "longo": "A Flora e Funga do Brasil, catálogo oficial das plantas do país, lista 'pingo-de-sangue' como nome popular da espécie no Sudeste.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Fernandes, Kameyama, Ezcurra, Indriunas & Pessoa",
+          "url": "https://floradobrasil.jbrj.gov.br/FB4199",
+          "trecho": "\"vernacularname\":\"pingo-de-sangue\",\"language_vernacularname\":\"PORTUGUES\",\"locality_vernacularname\":\"Sudeste\"",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "web service v2 do JBRJ (FB4199), campo vernacular_name. — | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659824168/large.jpg",
+          "alt": "Vista de cima de folhas largas e verdes, várias com manchas e furos, no meio das quais aparecem três botões florais vermelhos e alongados.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/357416195"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 O nome popular pingo-de-sangue está registrado no catálogo oficial da flora brasileira para a região Sudeste.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Fernandes, Kameyama, Ezcurra, Indriunas & Pessoa\nhttps://floradobrasil.jbrj.gov.br/FB4199\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 O nome popular pingo-de-sangue está registrado no catálogo oficial da flora brasileira para a região Sudeste.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A Flora e Funga do Brasil, catálogo oficial das plantas do país, lista 'pingo-de-sangue' como nome popular da espécie no Sudeste.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A Flora e Funga do Brasil, catálogo oficial das plantas do país, lista 'pingo-de-sangue' como nome popular da espécie no Sudeste.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 A Flora e Funga do Brasil, catálogo oficial das plantas do país, lista 'pingo-de-sangue' como nome popular da espécie no Sudeste.\n\n📚 Fontes:\nFlora e Funga do Brasil – Fernandes, Kameyama, Ezcurra, Indriunas & Pessoa: https://floradobrasil.jbrj.gov.br/FB4199\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "pingo-de-sangue-16",
+      "categoria": "conservacao",
+      "curto": "Não está na lista nacional de plantas ameaçadas, e produz sementes quase o ano todo, mesmo em áreas alteradas.",
+      "longo": "Alternando flores abertas e fechadas, a planta forma sementes em praticamente todo o ano. Para as pesquisadoras, isso é vantajoso para uma espécie que ocupa áreas abertas e sujeitas a alterações, inclusive pela ação humana.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (Sigrist & Sazima, 2002)",
+          "url": "https://doi.org/10.1590/S0100-84042002000100006",
+          "trecho": "havendo formação de sementes durante praticamente todo o ano, o que é vantajoso para esta espécie que ocupa áreas relativamente abertas e sujeitas a diversos tipos de alterações, incluindo impacto antrópico",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf",
+          "trecho": "LISTA NACIONAL OFICIAL DAS ESPÉCIES DA FLORA AMEAÇADAS DE EXTINÇÃO",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sigrist & Sazima (discussão, no SciELO); ausência na lista conferida na cópia local do SiBBr (fontes/sibbr-cache/drt1793739037521.json), não no PDF da portaria | validador: conferido na fonte (atômico); ausência de Ruellia conferida também no texto extraído da portaria; o trecho dela era um resumo, trocado pelo título do anexo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396792542/large.jpeg",
+          "alt": "Ramos finos e verdes de um arbusto baixo, com folhas pontudas e um botão de flor vermelho e alongado no meio. O chão ao fundo tem folhas secas e plantas pequenas.\n\nFoto: Vitor dos Santos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/223913145"
+        },
+        "bluesky": {
+          "principal": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Não está na lista nacional de plantas ameaçadas, e produz sementes quase o ano todo, mesmo em áreas alteradas.",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (Sigrist & Sazima, 2002)\nhttps://doi.org/10.1590/S0100-84042002000100006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/168209\n📷 Vitor dos Santos (CC BY)"
+        },
+        "x": "🌺 Pingo-de-sangue (Ruellia brevifolia)\n\n💡 Não está na lista nacional de plantas ameaçadas, e produz sementes quase o ano todo, mesmo em áreas alteradas.",
+        "threads": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Alternando flores abertas e fechadas, a planta forma sementes em praticamente todo o ano. Para as pesquisadoras, isso é vantajoso para uma espécie que ocupa áreas abertas e sujeitas a alterações, inclusive pela ação humana.",
+        "mastodon": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Alternando flores abertas e fechadas, a planta forma sementes em praticamente todo o ano. Para as pesquisadoras, isso é vantajoso para uma espécie que ocupa áreas abertas e sujeitas a alterações, inclusive pela ação humana.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌺 Pingo-de-sangue\n🔬 Ruellia brevifolia\n🌳 Amazônia · Cerrado · Mata Atlântica\n\n💡 Alternando flores abertas e fechadas, a planta forma sementes em praticamente todo o ano. Para as pesquisadoras, isso é vantajoso para uma espécie que ocupa áreas abertas e sujeitas a alterações, inclusive pela ação humana.\n\n📚 Fontes:\nRevista Brasileira de Botânica (Sigrist & Sazima, 2002): https://doi.org/10.1590/S0100-84042002000100006\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n📷 Vitor dos Santos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30831327/large.jpg",
+      "autor": "alessandradalia",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/19978154",
+      "largura": 2048,
+      "altura": 1298,
+      "descricao": "Uma flor tubular vermelho-alaranjada, com a boca aberta em cinco lobos, pende de um ramo com folhas verdes pontudas. Ao fundo, folhagem de mata desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469883790/large.jpeg",
+      "autor": "Paula Romano",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/261538701",
+      "largura": 1500,
+      "altura": 1200,
+      "descricao": "Close de uma flor tubular vermelho-rosada, com a ponta aberta em lobos curvados, pendurada na ponta de um ramo fino. Há pequenos insetos escuros pousados no tubo da flor, e o fundo é verde desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659824168/large.jpg",
+      "autor": "Thomaz Ricardo Favreto Sinani",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/357416195",
+      "largura": 537,
+      "altura": 537,
+      "descricao": "Vista de cima de folhas largas e verdes, várias com manchas e furos, no meio das quais aparecem três botões florais vermelhos e alongados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396792542/large.jpeg",
+      "autor": "Vitor dos Santos",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/223913145",
+      "largura": 1153,
+      "altura": 2048,
+      "descricao": "Ramos finos e verdes de um arbusto baixo, com folhas pontudas e um botão de flor vermelho e alongado no meio. O chão ao fundo tem folhas secas e plantas pequenas."
+    }
+  ],
+  "inaturalist_taxon_id": 168209,
+  "ids": {
+    "jbrj": "4199",
+    "inaturalist": 168209,
+    "wikidata": "Q3005936"
+  }
+}

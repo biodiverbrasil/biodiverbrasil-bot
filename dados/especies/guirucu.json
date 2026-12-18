@@ -1,0 +1,721 @@
+{
+  "id": "guirucu",
+  "nome": "guiruçu",
+  "artigo": "a",
+  "cientifico": "Schwarziana quadripunctata",
+  "grupo": "inseto",
+  "emoji": "🐝",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "iruçu-da-terra",
+    "abelha-do-chão",
+    "abelha-mulata",
+    "mombuquinha",
+    "mulatinha"
+  ],
+  "biomas": [
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, registrada no Livro Vermelho da Fauna Brasileira Ameaçada de Extinção, conferida na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json, item 443234: status LC, 'Pouco Preocupante', ano 2014) em 18/12/2026. Não consta como ameaçada na Portaria MMA 1.704/2026, segundo a pista da base (status_nacional_pista LC)."
+  },
+  "fatos": [
+    {
+      "id": "guirucu-01",
+      "categoria": "reproducao",
+      "curto": "A maioria das rainhas dessa abelha nasce pequena: 86% das rainhas criadas eram anãs, saídas de células de operária.",
+      "longo": "Num estudo com 54 colônias de São Paulo e do Paraná, só 0,6% das fêmeas criadas em células de operária viraram rainhas anãs. Mesmo assim, elas foram 86% de todas as rainhas produzidas.",
+      "fontes": [
+        {
+          "titulo": "Biology Letters (Wenseleers et al., 2005)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1626201",
+          "trecho": "only 0.6% (68/11 563) of females reared in worker cells were dwarf queens ... this represented the majority, 86%, of all queens reared",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo completo no PMC: 0,6% das fêmeas de células de operária eram rainhas anãs, 86% de todas as rainhas; 54 colônias de SP e PR"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589868153/large.jpg",
+          "alt": "Três abelhas pretas, com pequenas manchas amarelas, na entrada do ninho no chão: um anel de terra alaranjada em volta de um buraco. Duas estão dentro da abertura e uma terceira pousa na grama ao lado, com as asas escuras dobradas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325765549"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A maioria das rainhas dessa abelha nasce pequena: 86% das rainhas criadas eram anãs, saídas de células de operária.",
+          "resposta": "📚 Fonte: Biology Letters (Wenseleers et al., 2005)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC1626201\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 A maioria das rainhas dessa abelha nasce pequena: 86% das rainhas criadas eram anãs, saídas de células de operária.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com 54 colônias de São Paulo e do Paraná, só 0,6% das fêmeas criadas em células de operária viraram rainhas anãs. Mesmo assim, elas foram 86% de todas as rainhas produzidas.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com 54 colônias de São Paulo e do Paraná, só 0,6% das fêmeas criadas em células de operária viraram rainhas anãs. Mesmo assim, elas foram 86% de todas as rainhas produzidas.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com 54 colônias de São Paulo e do Paraná, só 0,6% das fêmeas criadas em células de operária viraram rainhas anãs. Mesmo assim, elas foram 86% de todas as rainhas produzidas.\n\n📚 Fontes:\nBiology Letters (Wenseleers et al., 2005): https://pmc.ncbi.nlm.nih.gov/articles/PMC1626201\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-02",
+      "categoria": "ciencia",
+      "curto": "Num dia de tempestade magnética, as guiruçus mudaram a direção em que saíam voando do ninho.",
+      "longo": "Em seis dias de testes, nem as variações do campo magnético da Terra nem um campo aplicado cerca de dez vezes mais forte mudaram a direção de saída. Só num dia de tempestade magnética a resposta foi estatisticamente significativa. Os autores sugerem que nanopartículas magnéticas dessas abelhas podem estar envolvidas.",
+      "fontes": [
+        {
+          "titulo": "Naturwissenschaften (Esquivel et al., 2007)",
+          "url": "https://europepmc.org/article/MED/17028885",
+          "trecho": "A surprising statistically significant response was obtained on a unique magnetic storm day.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido no Europe PMC: seis experimentos, campo aplicado ~10x o geomagnético sem efeito, resposta significativa no dia de tempestade magnética; nanopartículas 'could be involved' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98120882/large.jpg",
+          "alt": "Uma abelha vista de cima sobre um cacho de flores esverdeadas, com o abdome preto e listrado, manchas amarelas no tórax e as asas transparentes abertas. Há grãos de pólen alaranjados nas pernas, e o fundo é escuro e desfocado.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/61326267"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num dia de tempestade magnética, as guiruçus mudaram a direção em que saíam voando do ninho.",
+          "resposta": "📚 Fonte: Naturwissenschaften (Esquivel et al., 2007)\nhttps://europepmc.org/article/MED/17028885\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 Num dia de tempestade magnética, as guiruçus mudaram a direção em que saíam voando do ninho.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em seis dias de testes, nem as variações do campo magnético da Terra nem um campo aplicado cerca de dez vezes mais forte mudaram a direção de saída. Só num dia de tempestade magnética a resposta foi estatisticamente significativa. Os autores sugerem que nanopartículas magnéticas dessas abelhas podem estar envolvidas.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em seis dias de testes, nem as variações do campo magnético da Terra nem um campo aplicado cerca de dez vezes mais forte mudaram a direção de saída. Só num dia de tempestade magnética a resposta foi estatisticamente significativa. Os autores sugerem que nanopartículas magnéticas dessas abelhas podem estar envolvidas.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em seis dias de testes, nem as variações do campo magnético da Terra nem um campo aplicado cerca de dez vezes mais forte mudaram a direção de saída. Só num dia de tempestade magnética a resposta foi estatisticamente significativa. Os autores sugerem que nanopartículas magnéticas dessas abelhas podem estar envolvidas.\n\n📚 Fontes:\nNaturwissenschaften (Esquivel et al., 2007): https://europepmc.org/article/MED/17028885\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-03",
+      "categoria": "habitat",
+      "curto": "O ninho fica todo debaixo da terra, de 30 centímetros a 3 metros de profundidade.",
+      "longo": "A entrada é um tubo estreito e sinuoso que leva à câmara principal. Ali ficam de cinco a oito favos de cria horizontais, com os mais novos no topo, rodeados de 20 a 50 potes de alimento.",
+      "fontes": [
+        {
+          "titulo": "Animal Behaviour (Tóth et al., 2003)",
+          "url": "https://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf",
+          "trecho": "nests exclusively underground, 0.3–3.0 m below the surface ... through a narrow, winding tube leading to the main nesting chamber",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, seção Study Animals: ninho só subterrâneo a 0,3–3,0 m, tubo estreito e sinuoso, 5–8 favos horizontais, 20–50 potes | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460288455/large.jpg",
+          "alt": "Uma abelha de cabeça e tórax pretos, com finas linhas amarelas e abdome castanho-avermelhado, pousada em flores amarelo-claras de pétalas finas. As asas escuras têm reflexos avermelhados, e o fundo tem folhas verdes desfocadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256694370"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho fica todo debaixo da terra, de 30 centímetros a 3 metros de profundidade.",
+          "resposta": "📚 Fonte: Animal Behaviour (Tóth et al., 2003)\nhttps://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 O ninho fica todo debaixo da terra, de 30 centímetros a 3 metros de profundidade.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A entrada é um tubo estreito e sinuoso que leva à câmara principal. Ali ficam de cinco a oito favos de cria horizontais, com os mais novos no topo, rodeados de 20 a 50 potes de alimento.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A entrada é um tubo estreito e sinuoso que leva à câmara principal. Ali ficam de cinco a oito favos de cria horizontais, com os mais novos no topo, rodeados de 20 a 50 potes de alimento.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A entrada é um tubo estreito e sinuoso que leva à câmara principal. Ali ficam de cinco a oito favos de cria horizontais, com os mais novos no topo, rodeados de 20 a 50 potes de alimento.\n\n📚 Fontes:\nAnimal Behaviour (Tóth et al., 2003): https://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-04",
+      "categoria": "comportamento",
+      "curto": "Rainhas anãs chefiavam 12 de 54 colônias estudadas, cerca de 22% delas.",
+      "longo": "As anãs saem de células de operária. Pelo peso menor dos ovários, os pesquisadores concluíram que elas põem menos ovos que as rainhas normais, mas ainda assim estavam à frente de parte das colônias.",
+      "fontes": [
+        {
+          "titulo": "Biology Letters (Wenseleers et al., 2005)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1626201",
+          "trecho": "dwarf queens were heading 12 (22%) out of the 54 colonies inspected",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no PMC: 12 de 54 colônias (22%) com rainha anã; 'Judging from their lower ovary weight, dwarf queens were also less fecund'. A Wikipédia diz 17%; usei o número do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422754732/large.jpeg",
+          "alt": "Duas abelhas pretas, com manchas amarelo-esverdeadas, na abertura de uma entrada de ninho feita de terra acinzentada, em forma de funil. Em volta há musgo, folhas secas e gravetos avermelhados.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/237536970"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Rainhas anãs chefiavam 12 de 54 colônias estudadas, cerca de 22% delas.",
+          "resposta": "📚 Fonte: Biology Letters (Wenseleers et al., 2005)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC1626201\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 Rainhas anãs chefiavam 12 de 54 colônias estudadas, cerca de 22% delas.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As anãs saem de células de operária. Pelo peso menor dos ovários, os pesquisadores concluíram que elas põem menos ovos que as rainhas normais, mas ainda assim estavam à frente de parte das colônias.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As anãs saem de células de operária. Pelo peso menor dos ovários, os pesquisadores concluíram que elas põem menos ovos que as rainhas normais, mas ainda assim estavam à frente de parte das colônias.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As anãs saem de células de operária. Pelo peso menor dos ovários, os pesquisadores concluíram que elas põem menos ovos que as rainhas normais, mas ainda assim estavam à frente de parte das colônias.\n\n📚 Fontes:\nBiology Letters (Wenseleers et al., 2005): https://pmc.ncbi.nlm.nih.gov/articles/PMC1626201\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-05",
+      "categoria": "curiosidade",
+      "curto": "Às vezes o ninho acumula muito lixo pastoso com forte cheiro de fezes, até de fezes humanas.",
+      "longo": "Pesquisadoras da USP acharam muitos grãos de pólen nesse material, sinal de que é refugo da própria colônia. Em duas amostras de um ninho com pouco cheiro, analisadas pela CETESB, uma não tinha coliformes fecais e a outra tinha muito poucos.",
+      "fontes": [
+        {
+          "titulo": "Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)",
+          "url": "https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf",
+          "trecho": "às vezes está presente uma grande quantidade de \"batume\" com forte odor de fezes de vertebrados, inclusive de fezes humanas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "livro de Paulo Nogueira-Neto (PDF do Laboratório de Abelhas da USP), cap. 25 'Hábitos anti-higiênicos': batume com odor de fezes; Malagodi-Braga & Kleinert (1992) acharam muito pólen; 2 amostras na CETESB, uma sem coliformes e outra com 4 NMP/g"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589868153/large.jpg",
+          "alt": "Três abelhas pretas, com pequenas manchas amarelas, na entrada do ninho no chão: um anel de terra alaranjada em volta de um buraco. Duas estão dentro da abertura e uma terceira pousa na grama ao lado, com as asas escuras dobradas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325765549"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Às vezes o ninho acumula muito lixo pastoso com forte cheiro de fezes, até de fezes humanas.",
+          "resposta": "📚 Fonte: Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)\nhttps://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 Às vezes o ninho acumula muito lixo pastoso com forte cheiro de fezes, até de fezes humanas.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadoras da USP acharam muitos grãos de pólen nesse material, sinal de que é refugo da própria colônia. Em duas amostras de um ninho com pouco cheiro, analisadas pela CETESB, uma não tinha coliformes fecais e a outra tinha muito poucos.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadoras da USP acharam muitos grãos de pólen nesse material, sinal de que é refugo da própria colônia. Em duas amostras de um ninho com pouco cheiro, analisadas pela CETESB, uma não tinha coliformes fecais e a outra tinha muito poucos.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadoras da USP acharam muitos grãos de pólen nesse material, sinal de que é refugo da própria colônia. Em duas amostras de um ninho com pouco cheiro, analisadas pela CETESB, uma não tinha coliformes fecais e a outra tinha muito poucos.\n\n📚 Fontes:\nVida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997): https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-06",
+      "categoria": "ciencia",
+      "curto": "Testes de DNA mostraram que quem produz os machos da colônia é a rainha, e não as operárias.",
+      "longo": "Como a rainha acasala uma vez só, as operárias são mais aparentadas aos filhos umas das outras do que aos filhos da rainha. Mesmo assim, as análises genéticas mostraram que os machos vêm da rainha.",
+      "fontes": [
+        {
+          "titulo": "Animal Behaviour (Tóth et al., 2003)",
+          "url": "https://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf",
+          "trecho": "even though workers are more related to other workers' sons than to queen's sons, it is the queen who produces the males",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo e resultados do PDF: microssatélites, rainha com acasalamento único (parentesco entre operárias 0,75), machos produzidos pela rainha"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98120882/large.jpg",
+          "alt": "Uma abelha vista de cima sobre um cacho de flores esverdeadas, com o abdome preto e listrado, manchas amarelas no tórax e as asas transparentes abertas. Há grãos de pólen alaranjados nas pernas, e o fundo é escuro e desfocado.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/61326267"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Testes de DNA mostraram que quem produz os machos da colônia é a rainha, e não as operárias.",
+          "resposta": "📚 Fonte: Animal Behaviour (Tóth et al., 2003)\nhttps://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 Testes de DNA mostraram que quem produz os machos da colônia é a rainha, e não as operárias.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Como a rainha acasala uma vez só, as operárias são mais aparentadas aos filhos umas das outras do que aos filhos da rainha. Mesmo assim, as análises genéticas mostraram que os machos vêm da rainha.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Como a rainha acasala uma vez só, as operárias são mais aparentadas aos filhos umas das outras do que aos filhos da rainha. Mesmo assim, as análises genéticas mostraram que os machos vêm da rainha.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Como a rainha acasala uma vez só, as operárias são mais aparentadas aos filhos umas das outras do que aos filhos da rainha. Mesmo assim, as análises genéticas mostraram que os machos vêm da rainha.\n\n📚 Fontes:\nAnimal Behaviour (Tóth et al., 2003): https://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-07",
+      "categoria": "comportamento",
+      "curto": "Operárias às vezes deixam um ovo na célula de cria antes da rainha, e a rainha come esse ovo.",
+      "longo": "Depois que as operárias despejam o alimento das larvas na célula, uma delas pode pôr um ovo na borda. A rainha inspeciona a célula, come esse ovo, muitas vezes bebe um pouco do alimento e só então põe o seu.",
+      "fontes": [
+        {
+          "titulo": "Animal Behaviour (Tóth et al., 2003)",
+          "url": "https://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf",
+          "trecho": "a trophic egg may be deposited on the inner rim of the cell. The queen inspects the cell, eats the worker egg if there is one",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, descrição do processo de aprovisionamento e postura (POP): ovo trófico da operária, comido pela rainha, que bebe alimento larval e depois põe o ovo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460288455/large.jpg",
+          "alt": "Uma abelha de cabeça e tórax pretos, com finas linhas amarelas e abdome castanho-avermelhado, pousada em flores amarelo-claras de pétalas finas. As asas escuras têm reflexos avermelhados, e o fundo tem folhas verdes desfocadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256694370"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Operárias às vezes deixam um ovo na célula de cria antes da rainha, e a rainha come esse ovo.",
+          "resposta": "📚 Fonte: Animal Behaviour (Tóth et al., 2003)\nhttps://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 Operárias às vezes deixam um ovo na célula de cria antes da rainha, e a rainha come esse ovo.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois que as operárias despejam o alimento das larvas na célula, uma delas pode pôr um ovo na borda. A rainha inspeciona a célula, come esse ovo, muitas vezes bebe um pouco do alimento e só então põe o seu.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois que as operárias despejam o alimento das larvas na célula, uma delas pode pôr um ovo na borda. A rainha inspeciona a célula, come esse ovo, muitas vezes bebe um pouco do alimento e só então põe o seu.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois que as operárias despejam o alimento das larvas na célula, uma delas pode pôr um ovo na borda. A rainha inspeciona a célula, come esse ovo, muitas vezes bebe um pouco do alimento e só então põe o seu.\n\n📚 Fontes:\nAnimal Behaviour (Tóth et al., 2003): https://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-08",
+      "categoria": "habitat",
+      "curto": "Colônias de abelhas de ninho subterrâneo, como ela, ocupam sobretudo câmaras antigas cavadas por formigas saúvas.",
+      "longo": "Paulo Nogueira-Neto observou que essas colônias vivem em 'panelas' de formigueiros antigos. Por isso, segundo ele, só ocorrem em solos onde as formigas conseguem construir, e parece inútil procurá-las em terras pantanosas ou que alagam com frequência.",
+      "fontes": [
+        {
+          "titulo": "Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)",
+          "url": "https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf",
+          "trecho": "colônias subterrâneas, que na natureza vivem sobretudo em antigas \"panelas\" ou câmaras escavadas por formigas saúvas (Atta spp)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "livro de Nogueira-Neto: trechos sobre colônias subterrâneas em panelas de saúvas e solos pantanosos, no mesmo contexto em que cita a guiruçu (afirmação vale para abelhas de ninho subterrâneo em geral; o texto diz isso) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422754732/large.jpeg",
+          "alt": "Duas abelhas pretas, com manchas amarelo-esverdeadas, na abertura de uma entrada de ninho feita de terra acinzentada, em forma de funil. Em volta há musgo, folhas secas e gravetos avermelhados.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/237536970"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Colônias de abelhas de ninho subterrâneo, como ela, ocupam sobretudo câmaras antigas cavadas por formigas saúvas.",
+          "resposta": "📚 Fonte: Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)\nhttps://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 Colônias de abelhas de ninho subterrâneo, como ela, ocupam sobretudo câmaras antigas cavadas por formigas saúvas.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Paulo Nogueira-Neto observou que essas colônias vivem em 'panelas' de formigueiros antigos. Por isso, segundo ele, só ocorrem em solos onde as formigas conseguem construir, e parece inútil procurá-las em terras pantanosas ou que alagam com frequência.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Paulo Nogueira-Neto observou que essas colônias vivem em 'panelas' de formigueiros antigos. Por isso, segundo ele, só ocorrem em solos onde as formigas conseguem construir, e parece inútil procurá-las em terras pantanosas ou que alagam com frequência.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Paulo Nogueira-Neto observou que essas colônias vivem em 'panelas' de formigueiros antigos. Por isso, segundo ele, só ocorrem em solos onde as formigas conseguem construir, e parece inútil procurá-las em terras pantanosas ou que alagam com frequência.\n\n📚 Fontes:\nVida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997): https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-09",
+      "categoria": "ciencia",
+      "curto": "As antenas concentram cerca de 45% do material magnético encontrado no corpo dessa abelha.",
+      "longo": "Medições com magnetômetro dividiram o material assim: cerca de 45% no par de antenas, 23% na cabeça, 19% no abdome e 15% no tórax. O resultado foi discutido à luz da hipótese de que as antenas funcionem como sensor magnético.",
+      "fontes": [
+        {
+          "titulo": "Biometals (Lucano et al., 2006)",
+          "url": "https://europepmc.org/article/MED/16799867",
+          "trecho": "23+/-3%, 45+/-5%, 15+/-2% and 19+/-4% magnetic material contributions of head, pair of antennae, thorax and abdomen",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no Europe PMC: SQUID e ressonância ferromagnética; 45% antenas, 23% cabeça, 15% tórax, 19% abdome; hipótese das antenas como magnetossensor | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589868153/large.jpg",
+          "alt": "Três abelhas pretas, com pequenas manchas amarelas, na entrada do ninho no chão: um anel de terra alaranjada em volta de um buraco. Duas estão dentro da abertura e uma terceira pousa na grama ao lado, com as asas escuras dobradas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325765549"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As antenas concentram cerca de 45% do material magnético encontrado no corpo dessa abelha.",
+          "resposta": "📚 Fonte: Biometals (Lucano et al., 2006)\nhttps://europepmc.org/article/MED/16799867\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 As antenas concentram cerca de 45% do material magnético encontrado no corpo dessa abelha.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Medições com magnetômetro dividiram o material assim: cerca de 45% no par de antenas, 23% na cabeça, 19% no abdome e 15% no tórax. O resultado foi discutido à luz da hipótese de que as antenas funcionem como sensor magnético.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Medições com magnetômetro dividiram o material assim: cerca de 45% no par de antenas, 23% na cabeça, 19% no abdome e 15% no tórax. O resultado foi discutido à luz da hipótese de que as antenas funcionem como sensor magnético.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Medições com magnetômetro dividiram o material assim: cerca de 45% no par de antenas, 23% na cabeça, 19% no abdome e 15% no tórax. O resultado foi discutido à luz da hipótese de que as antenas funcionem como sensor magnético.\n\n📚 Fontes:\nBiometals (Lucano et al., 2006): https://europepmc.org/article/MED/16799867\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-10",
+      "categoria": "cultura",
+      "curto": "Para cavar ninhos subterrâneos sem perder o rumo, meladores enfiavam um arame fino ou um cipó no túnel de entrada.",
+      "longo": "Meladores paulistas e mineiros contaram a Paulo Nogueira-Neto que era preciso cavar com muita calma. Para o pesquisador, uma distração bastava para perder o caminho do canal até o ninho.",
+      "fontes": [
+        {
+          "titulo": "Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)",
+          "url": "https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf",
+          "trecho": "Para capturar uma colônia subterrânea, os meladores caipiras introduzem na galeria de acesso ao ninho um fio de arame fino ou cipó",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "livro de Nogueira-Neto, trecho sobre captura de colônias subterrâneas, no parágrafo que cita a guiruçu (von Ihering 1940) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98120882/large.jpg",
+          "alt": "Uma abelha vista de cima sobre um cacho de flores esverdeadas, com o abdome preto e listrado, manchas amarelas no tórax e as asas transparentes abertas. Há grãos de pólen alaranjados nas pernas, e o fundo é escuro e desfocado.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/61326267"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Para cavar ninhos subterrâneos sem perder o rumo, meladores enfiavam um arame fino ou um cipó no túnel de entrada.",
+          "resposta": "📚 Fonte: Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)\nhttps://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 Para cavar ninhos subterrâneos sem perder o rumo, meladores enfiavam um arame fino ou um cipó no túnel de entrada.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Meladores paulistas e mineiros contaram a Paulo Nogueira-Neto que era preciso cavar com muita calma. Para o pesquisador, uma distração bastava para perder o caminho do canal até o ninho.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Meladores paulistas e mineiros contaram a Paulo Nogueira-Neto que era preciso cavar com muita calma. Para o pesquisador, uma distração bastava para perder o caminho do canal até o ninho.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Meladores paulistas e mineiros contaram a Paulo Nogueira-Neto que era preciso cavar com muita calma. Para o pesquisador, uma distração bastava para perder o caminho do canal até o ninho.\n\n📚 Fontes:\nVida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997): https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-11",
+      "categoria": "ciencia",
+      "curto": "A mistura de substâncias que cobre o corpo muda de colônia para colônia, com a idade e entre operárias e rainhas virgens.",
+      "longo": "Pesquisadores analisaram os hidrocarbonetos da cutícula, a camada externa do corpo, e acharam cadeias de 19 a 33 átomos de carbono. As misturas diferiam entre colônias, entre operárias de idades diferentes e entre operárias e rainhas virgens.",
+      "fontes": [
+        {
+          "titulo": "Genetics and Molecular Research (Nunes et al., 2009)",
+          "url": "https://europepmc.org/article/MED/19551647",
+          "trecho": "There were significant differences between bees from different colonies, workers of different age and between workers and virgin queens.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no Europe PMC: alcanos, alcanos ramificados e alcenos de 19 a 33 carbonos; diferenças entre colônias, idades e castas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460288455/large.jpg",
+          "alt": "Uma abelha de cabeça e tórax pretos, com finas linhas amarelas e abdome castanho-avermelhado, pousada em flores amarelo-claras de pétalas finas. As asas escuras têm reflexos avermelhados, e o fundo tem folhas verdes desfocadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256694370"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A mistura de substâncias que cobre o corpo muda de colônia para colônia, com a idade e entre operárias e rainhas virgens.",
+          "resposta": "📚 Fonte: Genetics and Molecular Research (Nunes et al., 2009)\nhttps://europepmc.org/article/MED/19551647\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 A mistura de substâncias que cobre o corpo muda de colônia para colônia, com a idade e entre operárias e rainhas virgens.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores analisaram os hidrocarbonetos da cutícula, a camada externa do corpo, e acharam cadeias de 19 a 33 átomos de carbono. As misturas diferiam entre colônias, entre operárias de idades diferentes e entre operárias e rainhas virgens.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores analisaram os hidrocarbonetos da cutícula, a camada externa do corpo, e acharam cadeias de 19 a 33 átomos de carbono. As misturas diferiam entre colônias, entre operárias de idades diferentes e entre operárias e rainhas virgens.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores analisaram os hidrocarbonetos da cutícula, a camada externa do corpo, e acharam cadeias de 19 a 33 átomos de carbono. As misturas diferiam entre colônias, entre operárias de idades diferentes e entre operárias e rainhas virgens.\n\n📚 Fontes:\nGenetics and Molecular Research (Nunes et al., 2009): https://europepmc.org/article/MED/19551647\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-12",
+      "categoria": "reproducao",
+      "curto": "As células onde se criam rainhas costumam ficar no meio dos favos, e não na borda, como em outras abelhas do grupo.",
+      "longo": "Segundo João M. F. Camargo (1974), citado por Nogueira-Neto, essas células reais são relativamente pequenas e ficam no interior do favo, num padrão que lembra mais o do gênero Melipona que o dos Trigonini.",
+      "fontes": [
+        {
+          "titulo": "Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)",
+          "url": "https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf",
+          "trecho": "as células reais geralmente não estão na periferia dos favos de cria, ao contrário do que costuma ocorrer nos Trigonini",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "livro de Nogueira-Neto, capítulo das castas, citando Camargo 1974 p.464: células reais pequenas, no interior do favo, 'assemelhando-se mais ao tipo Melipona'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422754732/large.jpeg",
+          "alt": "Duas abelhas pretas, com manchas amarelo-esverdeadas, na abertura de uma entrada de ninho feita de terra acinzentada, em forma de funil. Em volta há musgo, folhas secas e gravetos avermelhados.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/237536970"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As células onde se criam rainhas costumam ficar no meio dos favos, e não na borda, como em outras abelhas do grupo.",
+          "resposta": "📚 Fonte: Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)\nhttps://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 As células onde se criam rainhas costumam ficar no meio dos favos, e não na borda, como em outras abelhas do grupo.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo João M. F. Camargo (1974), citado por Nogueira-Neto, essas células reais são relativamente pequenas e ficam no interior do favo, num padrão que lembra mais o do gênero Melipona que o dos Trigonini.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo João M. F. Camargo (1974), citado por Nogueira-Neto, essas células reais são relativamente pequenas e ficam no interior do favo, num padrão que lembra mais o do gênero Melipona que o dos Trigonini.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo João M. F. Camargo (1974), citado por Nogueira-Neto, essas células reais são relativamente pequenas e ficam no interior do favo, num padrão que lembra mais o do gênero Melipona que o dos Trigonini.\n\n📚 Fontes:\nVida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997): https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-13",
+      "categoria": "comportamento",
+      "curto": "Rainhas virgens podem ficar presas em câmaras dentro do ninho; um estudo observou 44 delas.",
+      "longo": "Nessa pesquisa, as rainhas miniatura eram mais numerosas que as de tamanho normal, e as duas formas foram achadas nessas 'prisões'. A presença de rainhas virgens pareceu deixar as colônias agitadas.",
+      "fontes": [
+        {
+          "titulo": "Genetics and Molecular Research (Nogueira-Ferreira et al., 2009)",
+          "url": "https://europepmc.org/article/MED/19554769",
+          "trecho": "Forty-four virgin queens of S. quadripunctata were observed ... Miniature queens were more abundant than normal-size queens; both were found in prison chambers.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no Europe PMC: 44 rainhas virgens, miniaturas mais abundantes, ambas em câmaras-prisão; virgens 'appeared to make the colonies nervous'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589868153/large.jpg",
+          "alt": "Três abelhas pretas, com pequenas manchas amarelas, na entrada do ninho no chão: um anel de terra alaranjada em volta de um buraco. Duas estão dentro da abertura e uma terceira pousa na grama ao lado, com as asas escuras dobradas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325765549"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Rainhas virgens podem ficar presas em câmaras dentro do ninho; um estudo observou 44 delas.",
+          "resposta": "📚 Fonte: Genetics and Molecular Research (Nogueira-Ferreira et al., 2009)\nhttps://europepmc.org/article/MED/19554769\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 Rainhas virgens podem ficar presas em câmaras dentro do ninho; um estudo observou 44 delas.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessa pesquisa, as rainhas miniatura eram mais numerosas que as de tamanho normal, e as duas formas foram achadas nessas 'prisões'. A presença de rainhas virgens pareceu deixar as colônias agitadas.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessa pesquisa, as rainhas miniatura eram mais numerosas que as de tamanho normal, e as duas formas foram achadas nessas 'prisões'. A presença de rainhas virgens pareceu deixar as colônias agitadas.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessa pesquisa, as rainhas miniatura eram mais numerosas que as de tamanho normal, e as duas formas foram achadas nessas 'prisões'. A presença de rainhas virgens pareceu deixar as colônias agitadas.\n\n📚 Fontes:\nGenetics and Molecular Research (Nogueira-Ferreira et al., 2009): https://europepmc.org/article/MED/19554769\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-14",
+      "categoria": "curiosidade",
+      "curto": "Em volta do ninho há uma capa externa que, com o tempo, fica mais dura e mais grossa.",
+      "longo": "Essa capa fica afastada das paredes da cavidade, e por dentro há outra, de lâminas mais finas. As várias camadas protetoras dão ao ninho a aparência de uma bola.",
+      "fontes": [
+        {
+          "titulo": "Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)",
+          "url": "https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf",
+          "trecho": "um invólucro externo que no decorrer do tempo se torna mais duro e espesso. Está afastado das paredes da cavidade subterrânea.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Animal Behaviour (Tóth et al., 2003)",
+          "url": "https://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf",
+          "trecho": "The nesting chamber is surrounded by several protective sheaths, giving the nest the appearance of a ball.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Nogueira-Neto (citando Camargo 1974): invólucro externo endurece e engrossa, afastado da parede, e invólucro interno de lamelas finas; Tóth et al.: bainhas protetoras, aparência de bola"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98120882/large.jpg",
+          "alt": "Uma abelha vista de cima sobre um cacho de flores esverdeadas, com o abdome preto e listrado, manchas amarelas no tórax e as asas transparentes abertas. Há grãos de pólen alaranjados nas pernas, e o fundo é escuro e desfocado.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/61326267"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em volta do ninho há uma capa externa que, com o tempo, fica mais dura e mais grossa.",
+          "resposta": "📚 Fonte: Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)\nhttps://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 Em volta do ninho há uma capa externa que, com o tempo, fica mais dura e mais grossa.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa capa fica afastada das paredes da cavidade, e por dentro há outra, de lâminas mais finas. As várias camadas protetoras dão ao ninho a aparência de uma bola.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa capa fica afastada das paredes da cavidade, e por dentro há outra, de lâminas mais finas. As várias camadas protetoras dão ao ninho a aparência de uma bola.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa capa fica afastada das paredes da cavidade, e por dentro há outra, de lâminas mais finas. As várias camadas protetoras dão ao ninho a aparência de uma bola.\n\n📚 Fontes:\nVida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997): https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\nAnimal Behaviour (Tóth et al., 2003): https://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-15",
+      "categoria": "curiosidade",
+      "curto": "Uma colônia tem uma rainha funcional e de 800 a 2.500 operárias, às vezes com machos e algumas rainhas virgens.",
+      "longo": "Por causa das capas protetoras em volta da câmara, o ninho pode ser retirado da terra inteiro, sem danificar os favos e os potes nem perder muitas abelhas. Foi assim que pesquisadores levaram colônias de Cotia (SP) para o laboratório da USP.",
+      "fontes": [
+        {
+          "titulo": "Animal Behaviour (Tóth et al., 2003)",
+          "url": "https://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf",
+          "trecho": "A colony consists of one functional queen, up to 800–2500 workers, and sometimes males and a few virgin queens.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo, Study Animals: composição da colônia, coleta em uma peça e ninhos escavados perto de Cotia levados ao laboratório da USP"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460288455/large.jpg",
+          "alt": "Uma abelha de cabeça e tórax pretos, com finas linhas amarelas e abdome castanho-avermelhado, pousada em flores amarelo-claras de pétalas finas. As asas escuras têm reflexos avermelhados, e o fundo tem folhas verdes desfocadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256694370"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma colônia tem uma rainha funcional e de 800 a 2.500 operárias, às vezes com machos e algumas rainhas virgens.",
+          "resposta": "📚 Fonte: Animal Behaviour (Tóth et al., 2003)\nhttps://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 Uma colônia tem uma rainha funcional e de 800 a 2.500 operárias, às vezes com machos e algumas rainhas virgens.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Por causa das capas protetoras em volta da câmara, o ninho pode ser retirado da terra inteiro, sem danificar os favos e os potes nem perder muitas abelhas. Foi assim que pesquisadores levaram colônias de Cotia (SP) para o laboratório da USP.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Por causa das capas protetoras em volta da câmara, o ninho pode ser retirado da terra inteiro, sem danificar os favos e os potes nem perder muitas abelhas. Foi assim que pesquisadores levaram colônias de Cotia (SP) para o laboratório da USP.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Por causa das capas protetoras em volta da câmara, o ninho pode ser retirado da terra inteiro, sem danificar os favos e os potes nem perder muitas abelhas. Foi assim que pesquisadores levaram colônias de Cotia (SP) para o laboratório da USP.\n\n📚 Fontes:\nAnimal Behaviour (Tóth et al., 2003): https://strassmannandquellerlab.com/wp-content/uploads/2011/07/tothschwarziana.pdf\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-16",
+      "categoria": "ciencia",
+      "curto": "As rainhas anãs foram a primeira prova clara de que um inseto social pode escapar do destino de operária imposto pela colônia.",
+      "longo": "Em insetos sociais, as operárias adultas podem fazer uma larva virar operária só limitando a comida dela. Na guiruçu, algumas fêmeas criadas em células de operária viram rainhas anãs mesmo assim.",
+      "fontes": [
+        {
+          "titulo": "Biology Letters (Wenseleers et al., 2005)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1626201",
+          "trecho": "our study is the first to conclusively demonstrate that social insects can evade a socially imposed worker-caste fate",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo no PMC: conclusão principal e frase 'the adult workers can force immature females to develop as workers simply by limiting their food intake' (afirmação geral sobre himenópteros eussociais)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422754732/large.jpeg",
+          "alt": "Duas abelhas pretas, com manchas amarelo-esverdeadas, na abertura de uma entrada de ninho feita de terra acinzentada, em forma de funil. Em volta há musgo, folhas secas e gravetos avermelhados.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/237536970"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As rainhas anãs foram a primeira prova clara de que um inseto social pode escapar do destino de operária imposto pela colônia.",
+          "resposta": "📚 Fonte: Biology Letters (Wenseleers et al., 2005)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC1626201\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 As rainhas anãs foram a primeira prova clara de que um inseto social pode escapar do destino de operária imposto pela colônia.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em insetos sociais, as operárias adultas podem fazer uma larva virar operária só limitando a comida dela. Na guiruçu, algumas fêmeas criadas em células de operária viram rainhas anãs mesmo assim.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em insetos sociais, as operárias adultas podem fazer uma larva virar operária só limitando a comida dela. Na guiruçu, algumas fêmeas criadas em células de operária viram rainhas anãs mesmo assim.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em insetos sociais, as operárias adultas podem fazer uma larva virar operária só limitando a comida dela. Na guiruçu, algumas fêmeas criadas em células de operária viram rainhas anãs mesmo assim.\n\n📚 Fontes:\nBiology Letters (Wenseleers et al., 2005): https://pmc.ncbi.nlm.nih.gov/articles/PMC1626201\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-17",
+      "categoria": "habitat",
+      "curto": "Fora do Brasil, ocorre no Paraguai e na província argentina de Misiones.",
+      "longo": "O catálogo de abelhas da Argentina registra a espécie em Misiones e cita também Brasil e Paraguai. Lá ela é descrita como abelha social que faz ninho em cavidades que já existem.",
+      "fontes": [
+        {
+          "titulo": "Biodiversidad de Argentina (UNLP)",
+          "url": "https://www.biodar.unlp.edu.ar/apidae/es/info/152.html",
+          "trecho": "Misiones ... Brasil y Paraguay ... Abejas sociales que nidifican en cavidades preexistentes",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ficha do Biodar (UNLP): distribuição Argentina (Misiones), outra distribuição Brasil e Paraguai; nidificação em cavidades preexistentes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589868153/large.jpg",
+          "alt": "Três abelhas pretas, com pequenas manchas amarelas, na entrada do ninho no chão: um anel de terra alaranjada em volta de um buraco. Duas estão dentro da abertura e uma terceira pousa na grama ao lado, com as asas escuras dobradas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/325765549"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora do Brasil, ocorre no Paraguai e na província argentina de Misiones.",
+          "resposta": "📚 Fonte: Biodiversidad de Argentina (UNLP)\nhttps://www.biodar.unlp.edu.ar/apidae/es/info/152.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 Fora do Brasil, ocorre no Paraguai e na província argentina de Misiones.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O catálogo de abelhas da Argentina registra a espécie em Misiones e cita também Brasil e Paraguai. Lá ela é descrita como abelha social que faz ninho em cavidades que já existem.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O catálogo de abelhas da Argentina registra a espécie em Misiones e cita também Brasil e Paraguai. Lá ela é descrita como abelha social que faz ninho em cavidades que já existem.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O catálogo de abelhas da Argentina registra a espécie em Misiones e cita também Brasil e Paraguai. Lá ela é descrita como abelha social que faz ninho em cavidades que já existem.\n\n📚 Fontes:\nBiodiversidad de Argentina (UNLP): https://www.biodar.unlp.edu.ar/apidae/es/info/152.html\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-18",
+      "categoria": "conservacao",
+      "curto": "No Paraná, a guiruçu foi encontrada em matas replantadas depois da mineração de xisto.",
+      "longo": "Um estudo de 2011 a 2016 comparou restos de Mata Atlântica com áreas reflorestadas após a extração de xisto. A guiruçu estava entre as espécies achadas nas áreas restauradas, o que os autores tomam como reforço da importância do reflorestamento.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Entomology (2022)",
+          "url": "https://europepmc.org/article/MED/35165852",
+          "trecho": "reinforcing the importance of reforestation for conservation, notably endangered species, such as Oxytrigona sp., Schwarziana quadripunctata (Lepeletier) ... all found in the restored areas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no Europe PMC: 7 locais monitorados 2011–2016, Mata Atlântica do Paraná e áreas reflorestadas após mineração de xisto; S. quadripunctata achada nas áreas restauradas. Os autores a chamam de 'endangered', mas a avaliação nacional é LC: não usei esse termo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98120882/large.jpg",
+          "alt": "Uma abelha vista de cima sobre um cacho de flores esverdeadas, com o abdome preto e listrado, manchas amarelas no tórax e as asas transparentes abertas. Há grãos de pólen alaranjados nas pernas, e o fundo é escuro e desfocado.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/61326267"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Paraná, a guiruçu foi encontrada em matas replantadas depois da mineração de xisto.",
+          "resposta": "📚 Fonte: Neotropical Entomology (2022)\nhttps://europepmc.org/article/MED/35165852\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 No Paraná, a guiruçu foi encontrada em matas replantadas depois da mineração de xisto.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2011 a 2016 comparou restos de Mata Atlântica com áreas reflorestadas após a extração de xisto. A guiruçu estava entre as espécies achadas nas áreas restauradas, o que os autores tomam como reforço da importância do reflorestamento.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2011 a 2016 comparou restos de Mata Atlântica com áreas reflorestadas após a extração de xisto. A guiruçu estava entre as espécies achadas nas áreas restauradas, o que os autores tomam como reforço da importância do reflorestamento.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2011 a 2016 comparou restos de Mata Atlântica com áreas reflorestadas após a extração de xisto. A guiruçu estava entre as espécies achadas nas áreas restauradas, o que os autores tomam como reforço da importância do reflorestamento.\n\n📚 Fontes:\nNeotropical Entomology (2022): https://europepmc.org/article/MED/35165852\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-19",
+      "categoria": "curiosidade",
+      "curto": "No laboratório, colônias viveram mais tempo quando a colmeia de observação ficava dentro de uma caixa cheia de terra.",
+      "longo": "Segundo Paulo Nogueira-Neto, dificilmente sobrevive uma colônia de espécie de ninho subterrâneo que não esteja debaixo de terra ou de areia.",
+      "fontes": [
+        {
+          "titulo": "Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)",
+          "url": "https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf",
+          "trecho": "Há colônias de GUIRUÇU (Schwarziana quadripunctata) que vivem por mais tempo sobre uma bancada num laboratório, se a colmeia de observação está dentro de uma caixa maior cheia de terra.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "livro de Nogueira-Neto, seção 'Os abrigos subterrâneos'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460288455/large.jpg",
+          "alt": "Uma abelha de cabeça e tórax pretos, com finas linhas amarelas e abdome castanho-avermelhado, pousada em flores amarelo-claras de pétalas finas. As asas escuras têm reflexos avermelhados, e o fundo tem folhas verdes desfocadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256694370"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No laboratório, colônias viveram mais tempo quando a colmeia de observação ficava dentro de uma caixa cheia de terra.",
+          "resposta": "📚 Fonte: Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)\nhttps://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 No laboratório, colônias viveram mais tempo quando a colmeia de observação ficava dentro de uma caixa cheia de terra.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo Paulo Nogueira-Neto, dificilmente sobrevive uma colônia de espécie de ninho subterrâneo que não esteja debaixo de terra ou de areia.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo Paulo Nogueira-Neto, dificilmente sobrevive uma colônia de espécie de ninho subterrâneo que não esteja debaixo de terra ou de areia.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo Paulo Nogueira-Neto, dificilmente sobrevive uma colônia de espécie de ninho subterrâneo que não esteja debaixo de terra ou de areia.\n\n📚 Fontes:\nVida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997): https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guirucu-20",
+      "categoria": "cultura",
+      "curto": "Também chamada de iruçu-da-terra, ela já aparecia no 'Dicionário dos Animais do Brasil', de R. von Ihering, de 1940.",
+      "longo": "Paulo Nogueira-Neto conta que von Ihering escreveu sobre duas abelhas subterrâneas, a guira e a guiruçu, que hoje se chama Schwarziana quadripunctata.",
+      "fontes": [
+        {
+          "titulo": "Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)",
+          "url": "https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf",
+          "trecho": "escreveu sobre duas abelhas subterrâneas (GUIRA, para o referido autor IRUÇU, hoje Geotrigona inusitata e GUIRUÇU, hoje Schwarziana quadripunctata)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "livro de Nogueira-Neto: R. von Ihering (1940 p.406-407), 'Dicionário dos Animais do Brasil'; nome 'GUIRUÇU ou IRUÇU DA TERRA' na lista de espécies para a colmeia PNN mediana"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422754732/large.jpeg",
+          "alt": "Duas abelhas pretas, com manchas amarelo-esverdeadas, na abertura de uma entrada de ninho feita de terra acinzentada, em forma de funil. Em volta há musgo, folhas secas e gravetos avermelhados.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/237536970"
+        },
+        "bluesky": {
+          "principal": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Também chamada de iruçu-da-terra, ela já aparecia no 'Dicionário dos Animais do Brasil', de R. von Ihering, de 1940.",
+          "resposta": "📚 Fonte: Vida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997)\nhttps://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/965837\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐝 Guiruçu (Schwarziana quadripunctata)\n\n💡 Também chamada de iruçu-da-terra, ela já aparecia no 'Dicionário dos Animais do Brasil', de R. von Ihering, de 1940.",
+        "threads": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Paulo Nogueira-Neto conta que von Ihering escreveu sobre duas abelhas subterrâneas, a guira e a guiruçu, que hoje se chama Schwarziana quadripunctata.",
+        "mastodon": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Paulo Nogueira-Neto conta que von Ihering escreveu sobre duas abelhas subterrâneas, a guira e a guiruçu, que hoje se chama Schwarziana quadripunctata.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guiruçu\n🔬 Schwarziana quadripunctata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Paulo Nogueira-Neto conta que von Ihering escreveu sobre duas abelhas subterrâneas, a guira e a guiruçu, que hoje se chama Schwarziana quadripunctata.\n\n📚 Fontes:\nVida e Criação de Abelhas Indígenas Sem Ferrão (Nogueira-Neto, 1997): https://ecologia.ib.usp.br/beelab/antigo/pdfs/livro_pnn.pdf\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589868153/large.jpg",
+      "autor": "Bruno Henrique Aranda",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/325765549",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Três abelhas pretas, com pequenas manchas amarelas, na entrada do ninho no chão: um anel de terra alaranjada em volta de um buraco. Duas estão dentro da abertura e uma terceira pousa na grama ao lado, com as asas escuras dobradas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98120882/large.jpg",
+      "autor": "Fernando Sessegolo",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/61326267",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma abelha vista de cima sobre um cacho de flores esverdeadas, com o abdome preto e listrado, manchas amarelas no tórax e as asas transparentes abertas. Há grãos de pólen alaranjados nas pernas, e o fundo é escuro e desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460288455/large.jpg",
+      "autor": "Reinaldo de Oliveira Elias",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/256694370",
+      "largura": 1778,
+      "altura": 1778,
+      "descricao": "Uma abelha de cabeça e tórax pretos, com finas linhas amarelas e abdome castanho-avermelhado, pousada em flores amarelo-claras de pétalas finas. As asas escuras têm reflexos avermelhados, e o fundo tem folhas verdes desfocadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422754732/large.jpeg",
+      "autor": "Carlos Alexandre Mattos Raposo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/237536970",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Duas abelhas pretas, com manchas amarelo-esverdeadas, na abertura de uma entrada de ninho feita de terra acinzentada, em forma de funil. Em volta há musgo, folhas secas e gravetos avermelhados."
+    }
+  ],
+  "inaturalist_taxon_id": 965837,
+  "ids": {
+    "jbrj": "24152",
+    "inaturalist": 965837,
+    "wikidata": "Q775397"
+  }
+}

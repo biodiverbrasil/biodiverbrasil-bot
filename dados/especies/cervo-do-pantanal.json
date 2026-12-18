@@ -1,0 +1,813 @@
+{
+  "id": "cervo-do-pantanal",
+  "nome": "cervo-do-pantanal",
+  "artigo": "o",
+  "cientifico": "Blastocerus dichotomus",
+  "grupo": "mamifero",
+  "emoji": "🦌",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "guaçu-puçu",
+    "suaçuapara",
+    "suçuapara",
+    "cervo",
+    "veado-galheiro",
+    "ciervo de los pantanos (espanhol)",
+    "marsh deer (inglês)"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "VU",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Vulnerável (VU) no Anexo I da Portaria MMA 1.704/2026 (lista nacional da fauna ameaçada vigente), item nº 570 (Mamíferos / Artiodactyla / Cervidae / Blastocerus dichotomus / VU; na extração do PDF o número vem antes da espécie). A avaliação nacional de 2012 deu VU A4ade (cópia local do Livro Vermelho em fontes/sibbr-cache/drt1572557301581.json, item 451823; e texto do Livro Vermelho da Fauna Brasileira Ameaçada, ICMBio: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf). Listas estaduais: CR em MA, MG, PR e RS; EN em SP. Biomas pela Lista de Mamíferos do Brasil (SBMz v2025-1, via fontes/base/atributos.jsonl): Amazônia, Cerrado, Mata Atlântica e Pantanal; não endêmica (SBMz e Livro Vermelho: 'ENDÊMICA do brasil: Não'). Falta conferir os biomas no Catálogo Taxonômico da Fauna."
+  },
+  "inaturalist_taxon_id": 42228,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597676814/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/329691903",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Cabeça e pescoço de um cervo-do-pantanal macho entre capim alto e verde, com galhada grande e ramificada. O pelo é castanho-avermelhado, com uma mancha branca sob o queixo, e o focinho é preto."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599202291/large.jpg",
+      "autor": "Francisco V. Bezerra Neto",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/330443940",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um cervo-do-pantanal macho deitado no chão de terra seca, olhando para a câmera, com chifres finos de poucas pontas. O pelo é alaranjado e as pernas dobradas estão sujas de barro; atrás há um barranco com capim seco."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110501365/large.jpg",
+      "autor": "Morten Ross",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/68270330",
+      "largura": 2048,
+      "altura": 1308,
+      "descricao": "Um cervo-do-pantanal de frente, quase escondido no capim alto e verde, com orelhas grandes e arredondadas e dois chifres curtos, com poucas pontas. Os olhos escuros e o focinho preto estão voltados para a câmera."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205917559/large.jpg",
+      "autor": "Whaldener Endo",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/121671227",
+      "largura": 2048,
+      "altura": 1304,
+      "descricao": "Uma fêmea de cervo-do-pantanal, sem chifres, em pé num campo aberto com capim verde e trechos secos, virando a cabeça para trás. O pelo é castanho-avermelhado e a parte de baixo das pernas é escura."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "cervo-do-pantanal-01",
+      "categoria": "aparencia",
+      "curto": "Os dois dedos de cada casco são unidos por uma membrana forte e se abrem até 10 cm, mais que em qualquer outro cervo sul-americano.",
+      "longo": "Cada dedo mede de 7 a 8 cm. A membrana aumenta a área que toca o solo lamacento, e a ficha científica da espécie a descreve como bem adaptada à vida nos alagados.",
+      "fontes": [
+        {
+          "titulo": "Mammalian Species (Pinder & Grosse, 1991)",
+          "url": "https://zenodo.org/records/12752139",
+          "trecho": "The two toes of the hoof are bound by a strong membrane, and can be spread up to 10 em apart. No other South American deer attains such interdigital amplitude",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pinder & Grosse 1991 (Mammalian Species 380, tratamento no Zenodo/Plazi): Diagnosis (membrana, 10 cm, nenhum outro cervo sul-americano) e Form and Function (dedos de 70-80 mm, membrana aumenta a superfície no solo lamacento, 'well adapted to life in marshy habitats'). O 'em' do texto é erro de OCR para 'cm'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597676814/large.jpg",
+          "alt": "Cabeça e pescoço de um cervo-do-pantanal macho entre capim alto e verde, com galhada grande e ramificada. O pelo é castanho-avermelhado, com uma mancha branca sob o queixo, e o focinho é preto.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/329691903"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os dois dedos de cada casco são unidos por uma membrana forte e se abrem até 10 cm, mais que em qualquer outro cervo sul-americano.",
+          "resposta": "📚 Fonte: Mammalian Species (Pinder & Grosse, 1991)\nhttps://zenodo.org/records/12752139\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Os dois dedos de cada casco são unidos por uma membrana forte e se abrem até 10 cm, mais que em qualquer outro cervo sul-americano.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Cada dedo mede de 7 a 8 cm. A membrana aumenta a área que toca o solo lamacento, e a ficha científica da espécie a descreve como bem adaptada à vida nos alagados.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Cada dedo mede de 7 a 8 cm. A membrana aumenta a área que toca o solo lamacento, e a ficha científica da espécie a descreve como bem adaptada à vida nos alagados.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Cada dedo mede de 7 a 8 cm. A membrana aumenta a área que toca o solo lamacento, e a ficha científica da espécie a descreve como bem adaptada à vida nos alagados.\n\n📚 Fontes:\nMammalian Species (Pinder & Grosse, 1991): https://zenodo.org/records/12752139\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-02",
+      "categoria": "recorde",
+      "curto": "É o maior cervídeo da América do Sul: as fêmeas pesam cerca de 100 kg e os machos, uns 130 kg.",
+      "longo": "Os adultos têm em média 1,3 m de altura na cernelha (a altura do ombro). O plano de ação do ICMBio também o aponta como um dos maiores mamíferos brasileiros.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cervídeos",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf",
+          "trecho": "o cervo-do-pantanal é o maior cervídeo da América do Sul, com as fêmeas pesando cerca de 100 Kg e os machos aproximadamente 130 Kg",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cervídeos (ICMBio, 2012), item 3.1.2 (Duarte 1996): 100 kg fêmeas, 130 kg machos, cernelha média 1,3 m; item 3.1.1: 'um dos maiores mamíferos brasileiros'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599202291/large.jpg",
+          "alt": "Um cervo-do-pantanal macho deitado no chão de terra seca, olhando para a câmera, com chifres finos de poucas pontas. O pelo é alaranjado e as pernas dobradas estão sujas de barro; atrás há um barranco com capim seco.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330443940"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 É o maior cervídeo da América do Sul: as fêmeas pesam cerca de 100 kg e os machos, uns 130 kg.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cervídeos\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 É o maior cervídeo da América do Sul: as fêmeas pesam cerca de 100 kg e os machos, uns 130 kg.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os adultos têm em média 1,3 m de altura na cernelha (a altura do ombro). O plano de ação do ICMBio também o aponta como um dos maiores mamíferos brasileiros.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os adultos têm em média 1,3 m de altura na cernelha (a altura do ombro). O plano de ação do ICMBio também o aponta como um dos maiores mamíferos brasileiros.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os adultos têm em média 1,3 m de altura na cernelha (a altura do ombro). O plano de ação do ICMBio também o aponta como um dos maiores mamíferos brasileiros.\n\n📚 Fontes:\nICMBio – PAN Cervídeos: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-03",
+      "categoria": "conservacao",
+      "curto": "Monitorados por rádio, os cervos perto da usina de Porto Primavera, no rio Paraná, tiveram a mortalidade quadruplicada pelo impacto da obra.",
+      "longo": "Antes, a região tinha uma população contínua de cerca de mil cervos nas várzeas. Depois que o reservatório chegou às cotas de alagamento, restavam só 44,6% deles. As barragens eliminam as várzeas onde a espécie vive.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cervídeos",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf",
+          "trecho": "Mediante o monitoramento por telemetria foi possível observar que o impacto de Porto Primavera quadruplicou o índice de mortalidade de cervos na região",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cervídeos, 3.1.3 Ameaças: população contínua de ~1000 animais (0,5/km²), mortalidade quadruplicada (Duarte et al. 2003), restaram 44,6% (Tomas et al. 2003); 'As barragens eliminam os ambientes de várzea'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110501365/large.jpg",
+          "alt": "Um cervo-do-pantanal de frente, quase escondido no capim alto e verde, com orelhas grandes e arredondadas e dois chifres curtos, com poucas pontas. Os olhos escuros e o focinho preto estão voltados para a câmera.\n\nFoto: Morten Ross (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68270330"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Monitorados por rádio, os cervos perto da usina de Porto Primavera, no rio Paraná, tiveram a mortalidade quadruplicada pelo impacto da obra.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cervídeos\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Morten Ross (CC BY)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Monitorados por rádio, os cervos perto da usina de Porto Primavera, no rio Paraná, tiveram a mortalidade quadruplicada pelo impacto da obra.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Antes, a região tinha uma população contínua de cerca de mil cervos nas várzeas. Depois que o reservatório chegou às cotas de alagamento, restavam só 44,6% deles. As barragens eliminam as várzeas onde a espécie vive.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Antes, a região tinha uma população contínua de cerca de mil cervos nas várzeas. Depois que o reservatório chegou às cotas de alagamento, restavam só 44,6% deles. As barragens eliminam as várzeas onde a espécie vive.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Antes, a região tinha uma população contínua de cerca de mil cervos nas várzeas. Depois que o reservatório chegou às cotas de alagamento, restavam só 44,6% deles. As barragens eliminam as várzeas onde a espécie vive.\n\n📚 Fontes:\nICMBio – PAN Cervídeos: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n📷 Morten Ross (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-04",
+      "categoria": "reproducao",
+      "curto": "Diferente de outros cervídeos, o filhote nasce sem pintas claras, com a pelagem parecida com a do adulto.",
+      "longo": "Com cinco dias de vida, o filhote já consegue seguir a mãe. Uma ficha científica de 1991 nota que alguns recém-nascidos podem mostrar vestígios de manchas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cervídeos",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf",
+          "trecho": "distintamente de outros cervídeos, os jovens nascem sem pintas claras, tendo a pelagem semelhante a do adulto",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Mammalian Species (Pinder & Grosse, 1991)",
+          "url": "https://zenodo.org/records/12752139",
+          "trecho": "Newborns have no white spots, but may show vestiges of the maculation (...) Fawns that are 5 days of age are able to follow their mothers",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cervídeos, Reprodução (Duarte & Garcia 1997); Pinder & Grosse 1991, Ontogeny and Reproduction (Nogueira-Neto 1973 para os 5 dias)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205917559/large.jpg",
+          "alt": "Uma fêmea de cervo-do-pantanal, sem chifres, em pé num campo aberto com capim verde e trechos secos, virando a cabeça para trás. O pelo é castanho-avermelhado e a parte de baixo das pernas é escura.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121671227"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Diferente de outros cervídeos, o filhote nasce sem pintas claras, com a pelagem parecida com a do adulto.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cervídeos\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Diferente de outros cervídeos, o filhote nasce sem pintas claras, com a pelagem parecida com a do adulto.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Com cinco dias de vida, o filhote já consegue seguir a mãe. Uma ficha científica de 1991 nota que alguns recém-nascidos podem mostrar vestígios de manchas.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Com cinco dias de vida, o filhote já consegue seguir a mãe. Uma ficha científica de 1991 nota que alguns recém-nascidos podem mostrar vestígios de manchas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Com cinco dias de vida, o filhote já consegue seguir a mãe. Uma ficha científica de 1991 nota que alguns recém-nascidos podem mostrar vestígios de manchas.\n\n📚 Fontes:\nICMBio – PAN Cervídeos: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\nMammalian Species (Pinder & Grosse, 1991): https://zenodo.org/records/12752139\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-05",
+      "categoria": "habitat",
+      "curto": "O Pantanal guarda cerca de 88% de todos os cervos-do-pantanal, numa população estimada em 44 mil animais.",
+      "longo": "No Brasil, a estimativa é de 25 mil indivíduos maduros. Outras concentrações importantes ficam na Ilha do Bananal e no rio Araguaia, no rio Guaporé, em Rondônia, e nas várzeas que restam do rio Paraná.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf",
+          "trecho": "na população do Pantanal, que representa 88% da população total da espécie",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho da Fauna Brasileira Ameaçada (ICMBio), ficha de B. dichotomus: justificativa (88%, 25.000 maduros), População (44.000 no Pantanal) e Distribuição (maiores concentrações)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597676814/large.jpg",
+          "alt": "Cabeça e pescoço de um cervo-do-pantanal macho entre capim alto e verde, com galhada grande e ramificada. O pelo é castanho-avermelhado, com uma mancha branca sob o queixo, e o focinho é preto.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/329691903"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 O Pantanal guarda cerca de 88% de todos os cervos-do-pantanal, numa população estimada em 44 mil animais.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 O Pantanal guarda cerca de 88% de todos os cervos-do-pantanal, numa população estimada em 44 mil animais.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 No Brasil, a estimativa é de 25 mil indivíduos maduros. Outras concentrações importantes ficam na Ilha do Bananal e no rio Araguaia, no rio Guaporé, em Rondônia, e nas várzeas que restam do rio Paraná.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 No Brasil, a estimativa é de 25 mil indivíduos maduros. Outras concentrações importantes ficam na Ilha do Bananal e no rio Araguaia, no rio Guaporé, em Rondônia, e nas várzeas que restam do rio Paraná.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 No Brasil, a estimativa é de 25 mil indivíduos maduros. Outras concentrações importantes ficam na Ilha do Bananal e no rio Araguaia, no rio Guaporé, em Rondônia, e nas várzeas que restam do rio Paraná.\n\n📚 Fontes:\nICMBio – Livro Vermelho: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-06",
+      "categoria": "aparencia",
+      "curto": "Só os machos têm chifres: podem medir até 60 cm e ter até dez pontas cada um.",
+      "longo": "O chifre se divide em dois ramos logo na base, e cada ramo volta a se dividir. O número de pontas depende da idade e da alimentação do animal.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cervídeos",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf",
+          "trecho": "Os chifres são ramificados e podem chegar a apresentar até dez pontas cada, conforme sua idade e o nível de sua alimentação",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Mammalian Species (Pinder & Grosse, 1991)",
+          "url": "https://zenodo.org/records/12752139",
+          "trecho": "Antlers are present only in males, can be up to 600 mm in length along the beam",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cervídeos 3.1.2 (até dez pontas, dois ramos principais na base); Pinder & Grosse 1991 (só machos, 600 mm, 'main beam bifurcates near the base, and each prong is again bifurcated'). A mesma ficha cita até 28 pontas em animais velhos; usei o valor mais conservador."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599202291/large.jpg",
+          "alt": "Um cervo-do-pantanal macho deitado no chão de terra seca, olhando para a câmera, com chifres finos de poucas pontas. O pelo é alaranjado e as pernas dobradas estão sujas de barro; atrás há um barranco com capim seco.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330443940"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Só os machos têm chifres: podem medir até 60 cm e ter até dez pontas cada um.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cervídeos\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Só os machos têm chifres: podem medir até 60 cm e ter até dez pontas cada um.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 O chifre se divide em dois ramos logo na base, e cada ramo volta a se dividir. O número de pontas depende da idade e da alimentação do animal.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 O chifre se divide em dois ramos logo na base, e cada ramo volta a se dividir. O número de pontas depende da idade e da alimentação do animal.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 O chifre se divide em dois ramos logo na base, e cada ramo volta a se dividir. O número de pontas depende da idade e da alimentação do animal.\n\n📚 Fontes:\nICMBio – PAN Cervídeos: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\nMammalian Species (Pinder & Grosse, 1991): https://zenodo.org/records/12752139\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-07",
+      "categoria": "ciencia",
+      "curto": "Pesquisadores da UFRGS usaram drones para estimar quantos cervos-do-pantanal vivem em áreas do norte do Pantanal.",
+      "longo": "Acharam mais cervos onde a vegetação estava mais verde, com mais forragem, e perto de corpos d'água permanentes, mas nenhuma relação com a presença da onça-pintada, o principal predador. Os drones surgem como alternativa acessível e segura aos voos com aviões tripulados.",
+      "fontes": [
+        {
+          "titulo": "UFRGS Ciência",
+          "url": "https://www.ufrgs.br/ciencia/?p=7332",
+          "trecho": "altos níveis de verdura da vegetação, ou seja, oferta de forragem para a espécie, e com os corpos d'água permanentes",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Matéria da UFRGS Ciência (2023) sobre a tese de Ismael Verrastro Brack: espécie escolhida em 2017 no norte do Pantanal; abundância ligada à verdura da vegetação e à água permanente, 'mas não com a ocorrência do seu principal predador, a onça-pintada'; drones como 'alternativa acessível e segura' a aviões tripulados. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110501365/large.jpg",
+          "alt": "Um cervo-do-pantanal de frente, quase escondido no capim alto e verde, com orelhas grandes e arredondadas e dois chifres curtos, com poucas pontas. Os olhos escuros e o focinho preto estão voltados para a câmera.\n\nFoto: Morten Ross (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68270330"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Pesquisadores da UFRGS usaram drones para estimar quantos cervos-do-pantanal vivem em áreas do norte do Pantanal.",
+          "resposta": "📚 Fonte: UFRGS Ciência\nhttps://www.ufrgs.br/ciencia/?p=7332\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Morten Ross (CC BY)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Pesquisadores da UFRGS usaram drones para estimar quantos cervos-do-pantanal vivem em áreas do norte do Pantanal.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Acharam mais cervos onde a vegetação estava mais verde, com mais forragem, e perto de corpos d'água permanentes, mas nenhuma relação com a presença da onça-pintada, o principal predador. Os drones surgem como alternativa acessível e segura aos voos com aviões tripulados.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Acharam mais cervos onde a vegetação estava mais verde, com mais forragem, e perto de corpos d'água permanentes, mas nenhuma relação com a presença da onça-pintada, o principal predador. Os drones surgem como alternativa acessível e segura aos voos com aviões tripulados.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Acharam mais cervos onde a vegetação estava mais verde, com mais forragem, e perto de corpos d'água permanentes, mas nenhuma relação com a presença da onça-pintada, o principal predador. Os drones surgem como alternativa acessível e segura aos voos com aviões tripulados.\n\n📚 Fontes:\nUFRGS Ciência: https://www.ufrgs.br/ciencia/?p=7332\n📷 Morten Ross (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-08",
+      "categoria": "alimentacao",
+      "curto": "No Pantanal, 41 espécies de plantas já foram achadas na dieta dele, a maioria aquáticas ou tolerantes a alagamento.",
+      "longo": "A mais consumida foi a planta aquática Nymphaea amazonum, e os brotos de Ludwigia nervosa e Mimosa pellita também apareceram muito. Ele é classificado como 'pastador-podador', porque boa parte da dieta são brotos de arbustos e de plantas aquáticas de folha larga.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cervídeos",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf",
+          "trecho": "No Pantanal foram identificadas 41 espécies vegetais que compõem a dieta de cervo-do-pantanal, sendo 32 consumidas durante a estação de cheias e 31 na estação seca",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cervídeos, Alimentação (Tomas & Salis 2000): 41 espécies, maioria aquáticas ou tolerantes à inundação, Nymphaea amazonum a mais consumida, brotos de Ludwigia nervosa e Mimosa pellita; 'pastador-podador'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205917559/large.jpg",
+          "alt": "Uma fêmea de cervo-do-pantanal, sem chifres, em pé num campo aberto com capim verde e trechos secos, virando a cabeça para trás. O pelo é castanho-avermelhado e a parte de baixo das pernas é escura.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121671227"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 No Pantanal, 41 espécies de plantas já foram achadas na dieta dele, a maioria aquáticas ou tolerantes a alagamento.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cervídeos\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 No Pantanal, 41 espécies de plantas já foram achadas na dieta dele, a maioria aquáticas ou tolerantes a alagamento.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A mais consumida foi a planta aquática Nymphaea amazonum, e os brotos de Ludwigia nervosa e Mimosa pellita também apareceram muito. Ele é classificado como 'pastador-podador', porque boa parte da dieta são brotos de arbustos e de plantas aquáticas de folha larga.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A mais consumida foi a planta aquática Nymphaea amazonum, e os brotos de Ludwigia nervosa e Mimosa pellita também apareceram muito. Ele é classificado como 'pastador-podador', porque boa parte da dieta são brotos de arbustos e de plantas aquáticas de folha larga.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A mais consumida foi a planta aquática Nymphaea amazonum, e os brotos de Ludwigia nervosa e Mimosa pellita também apareceram muito. Ele é classificado como 'pastador-podador', porque boa parte da dieta são brotos de arbustos e de plantas aquáticas de folha larga.\n\n📚 Fontes:\nICMBio – PAN Cervídeos: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-09",
+      "categoria": "comportamento",
+      "curto": "Onde é caçado, como na planície do rio Paraná, o cervo-do-pantanal pode passar a ser ativo à noite.",
+      "longo": "Vários estudos o descrevem como mais ativo de dia. No Pantanal, onde a espécie não é caçada, essa mudança para a noite pode não acontecer.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cervídeos",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf",
+          "trecho": "o cervo-do-pantanal pode tornar-se noturno em locais onde ocorre caça ou perseguição, como a planície do rio Paraná. Tal fato pode não ocorrer no Pantanal",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cervídeos, Comportamento (Nogueira-Neto 1973; vários autores o dão como mais diurno). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597676814/large.jpg",
+          "alt": "Cabeça e pescoço de um cervo-do-pantanal macho entre capim alto e verde, com galhada grande e ramificada. O pelo é castanho-avermelhado, com uma mancha branca sob o queixo, e o focinho é preto.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/329691903"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Onde é caçado, como na planície do rio Paraná, o cervo-do-pantanal pode passar a ser ativo à noite.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cervídeos\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Onde é caçado, como na planície do rio Paraná, o cervo-do-pantanal pode passar a ser ativo à noite.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Vários estudos o descrevem como mais ativo de dia. No Pantanal, onde a espécie não é caçada, essa mudança para a noite pode não acontecer.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Vários estudos o descrevem como mais ativo de dia. No Pantanal, onde a espécie não é caçada, essa mudança para a noite pode não acontecer.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Vários estudos o descrevem como mais ativo de dia. No Pantanal, onde a espécie não é caçada, essa mudança para a noite pode não acontecer.\n\n📚 Fontes:\nICMBio – PAN Cervídeos: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-10",
+      "categoria": "comportamento",
+      "curto": "Pesquisadores registraram cervos atravessando o rio Paraná de uma margem à outra, nos dois sentidos.",
+      "longo": "Segundo o plano de ação do ICMBio, essa habilidade pode explicar em parte a baixa variabilidade genética encontrada na mesma população, e é muito útil para a conservação da espécie.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cervídeos",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf",
+          "trecho": "registrou animais cruzando as margens do rio Paraná, em ambas as direções",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cervídeos, Comportamento (Piovezan 2004; Oliveira et al. 2005); o mesmo trecho está no Livro Vermelho."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599202291/large.jpg",
+          "alt": "Um cervo-do-pantanal macho deitado no chão de terra seca, olhando para a câmera, com chifres finos de poucas pontas. O pelo é alaranjado e as pernas dobradas estão sujas de barro; atrás há um barranco com capim seco.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330443940"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Pesquisadores registraram cervos atravessando o rio Paraná de uma margem à outra, nos dois sentidos.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cervídeos\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Pesquisadores registraram cervos atravessando o rio Paraná de uma margem à outra, nos dois sentidos.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Segundo o plano de ação do ICMBio, essa habilidade pode explicar em parte a baixa variabilidade genética encontrada na mesma população, e é muito útil para a conservação da espécie.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Segundo o plano de ação do ICMBio, essa habilidade pode explicar em parte a baixa variabilidade genética encontrada na mesma população, e é muito útil para a conservação da espécie.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Segundo o plano de ação do ICMBio, essa habilidade pode explicar em parte a baixa variabilidade genética encontrada na mesma população, e é muito útil para a conservação da espécie.\n\n📚 Fontes:\nICMBio – PAN Cervídeos: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-11",
+      "categoria": "curiosidade",
+      "curto": "Até 1967 foi muito caçado pelo couro, usado em material de montaria e em roupas para o campo.",
+      "longo": "Um relato antigo conta que milhares de peles saíam todo ano de Mato Grosso para mercados de Montevidéu. Hoje a caça continua, sobretudo para levar como troféu a cabeça de machos com chifres grandes.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf",
+          "trecho": "Até 1967, o cervo-do-pantanal foi ostensivamente caçado, uma vez que o seu couro era apreciado para a confecção de material de montaria e vestimentas para uso no campo",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Mammalian Species (Pinder & Grosse, 1991)",
+          "url": "https://zenodo.org/records/12752139",
+          "trecho": "thousands of marsh deer skins were shipped annually from Mato Grosso to markets in Montevideo",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho, Ameaças (caça até 1967; hoje 'especialmente para a obtenção do troféu'); Pinder & Grosse 1991, Ecology, citando Miller 1930 (peles para Montevidéu)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110501365/large.jpg",
+          "alt": "Um cervo-do-pantanal de frente, quase escondido no capim alto e verde, com orelhas grandes e arredondadas e dois chifres curtos, com poucas pontas. Os olhos escuros e o focinho preto estão voltados para a câmera.\n\nFoto: Morten Ross (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68270330"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Até 1967 foi muito caçado pelo couro, usado em material de montaria e em roupas para o campo.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Morten Ross (CC BY)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Até 1967 foi muito caçado pelo couro, usado em material de montaria e em roupas para o campo.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Um relato antigo conta que milhares de peles saíam todo ano de Mato Grosso para mercados de Montevidéu. Hoje a caça continua, sobretudo para levar como troféu a cabeça de machos com chifres grandes.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Um relato antigo conta que milhares de peles saíam todo ano de Mato Grosso para mercados de Montevidéu. Hoje a caça continua, sobretudo para levar como troféu a cabeça de machos com chifres grandes.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Um relato antigo conta que milhares de peles saíam todo ano de Mato Grosso para mercados de Montevidéu. Hoje a caça continua, sobretudo para levar como troféu a cabeça de machos com chifres grandes.\n\n📚 Fontes:\nICMBio – Livro Vermelho: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf\nMammalian Species (Pinder & Grosse, 1991): https://zenodo.org/records/12752139\n📷 Morten Ross (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-12",
+      "categoria": "habitat",
+      "curto": "Evita a floresta e escolhe áreas com água parada de 30 a 60 cm de fundura, o que permite contá-lo a partir do ar.",
+      "longo": "Os melhores ambientes têm ciperáceas e capins dos gêneros Paspalum e Sorgastrum. Se não for caçado, pode usar áreas alteradas: no Rio Grande do Sul, usava plantações de arroz e milho num banhado drenado.",
+      "fontes": [
+        {
+          "titulo": "Mammalian Species (Pinder & Grosse, 1991)",
+          "url": "https://zenodo.org/records/12752139",
+          "trecho": "They avoid forest, selecting areas with standing water 30-60 ern in depth. This characteristic allows them to be censused from the air",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pinder & Grosse 1991, Ecology (Schaller & Vasconcelos 1978; Voss et al. 1981 para arroz e milho no RS). 'ern' = erro de OCR para 'cm'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205917559/large.jpg",
+          "alt": "Uma fêmea de cervo-do-pantanal, sem chifres, em pé num campo aberto com capim verde e trechos secos, virando a cabeça para trás. O pelo é castanho-avermelhado e a parte de baixo das pernas é escura.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121671227"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Evita a floresta e escolhe áreas com água parada de 30 a 60 cm de fundura, o que permite contá-lo a partir do ar.",
+          "resposta": "📚 Fonte: Mammalian Species (Pinder & Grosse, 1991)\nhttps://zenodo.org/records/12752139\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Evita a floresta e escolhe áreas com água parada de 30 a 60 cm de fundura, o que permite contá-lo a partir do ar.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os melhores ambientes têm ciperáceas e capins dos gêneros Paspalum e Sorgastrum. Se não for caçado, pode usar áreas alteradas: no Rio Grande do Sul, usava plantações de arroz e milho num banhado drenado.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os melhores ambientes têm ciperáceas e capins dos gêneros Paspalum e Sorgastrum. Se não for caçado, pode usar áreas alteradas: no Rio Grande do Sul, usava plantações de arroz e milho num banhado drenado.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os melhores ambientes têm ciperáceas e capins dos gêneros Paspalum e Sorgastrum. Se não for caçado, pode usar áreas alteradas: no Rio Grande do Sul, usava plantações de arroz e milho num banhado drenado.\n\n📚 Fontes:\nMammalian Species (Pinder & Grosse, 1991): https://zenodo.org/records/12752139\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-13",
+      "categoria": "conservacao",
+      "curto": "Viroses como a língua-azul podem matar até 90% dos cervídeos de cativeiro que têm contato com o vírus.",
+      "longo": "Na avaliação do ICMBio, estudos sugeriam que o vírus ainda não estava no Pantanal, mas que a chegada seria inevitável com o trânsito de bovinos de áreas contaminadas. Como é transmitido por insetos picadores, ele poderia se espalhar depressa ali.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf",
+          "trecho": "têm sido um fator de mortalidade relevante em populações em cativeiro de cervídeos, podendo chegar a 90% de mortalidade em animais que tem contato com o vírus",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho, Ameaças: orbiviroses (língua-azul, doença epizoótica hemorrágica), até 90% em cativeiro; sorologia em veado-campeiro no Pantanal sugere ausência do vírus, 'mas a chegada dele é inevitável' pela movimentação de bovinos; transmissão por insetos picadores, 'ampla e rápida disseminação'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597676814/large.jpg",
+          "alt": "Cabeça e pescoço de um cervo-do-pantanal macho entre capim alto e verde, com galhada grande e ramificada. O pelo é castanho-avermelhado, com uma mancha branca sob o queixo, e o focinho é preto.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/329691903"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Viroses como a língua-azul podem matar até 90% dos cervídeos de cativeiro que têm contato com o vírus.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Viroses como a língua-azul podem matar até 90% dos cervídeos de cativeiro que têm contato com o vírus.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Na avaliação do ICMBio, estudos sugeriam que o vírus ainda não estava no Pantanal, mas que a chegada seria inevitável com o trânsito de bovinos de áreas contaminadas. Como é transmitido por insetos picadores, ele poderia se espalhar depressa ali.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Na avaliação do ICMBio, estudos sugeriam que o vírus ainda não estava no Pantanal, mas que a chegada seria inevitável com o trânsito de bovinos de áreas contaminadas. Como é transmitido por insetos picadores, ele poderia se espalhar depressa ali.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Na avaliação do ICMBio, estudos sugeriam que o vírus ainda não estava no Pantanal, mas que a chegada seria inevitável com o trânsito de bovinos de áreas contaminadas. Como é transmitido por insetos picadores, ele poderia se espalhar depressa ali.\n\n📚 Fontes:\nICMBio – Livro Vermelho: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-14",
+      "categoria": "cultura",
+      "curto": "Guaçu-puçu, cervo e veado-galheiro são outros nomes dele; em espanhol, é o 'ciervo de los pantanos'.",
+      "longo": "Segundo uma ficha científica de 1991, indígenas usavam 'suaçuapara' como nome geral para vários veados, e os kayapós chamam o cervo-do-pantanal de 'adioti'.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf",
+          "trecho": "Nomes comuns: cervo-do-pantanal, guaçu-puçu, duaçuapara",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Mammalian Species (Pinder & Grosse, 1991)",
+          "url": "https://zenodo.org/records/12752139",
+          "trecho": "The Kayape Indians refer to the marsh deer as \"adioti\" (de Carvalho, 1960). Other regional and current common names include veado galheiro, cervo, cervo-do-pantanal, ciervo, ciervo de los pantanos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho (nomes comuns) e Pinder & Grosse 1991, Remarks. O texto do Zenodo vem de OCR: 'Kayape' foi lido como kayapó e 'suaeuapara' como suaçuapara (forma que também está na base). Conferir a grafia de 'adioti' no original antes de publicar."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599202291/large.jpg",
+          "alt": "Um cervo-do-pantanal macho deitado no chão de terra seca, olhando para a câmera, com chifres finos de poucas pontas. O pelo é alaranjado e as pernas dobradas estão sujas de barro; atrás há um barranco com capim seco.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330443940"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Guaçu-puçu, cervo e veado-galheiro são outros nomes dele; em espanhol, é o 'ciervo de los pantanos'.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Guaçu-puçu, cervo e veado-galheiro são outros nomes dele; em espanhol, é o 'ciervo de los pantanos'.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Segundo uma ficha científica de 1991, indígenas usavam 'suaçuapara' como nome geral para vários veados, e os kayapós chamam o cervo-do-pantanal de 'adioti'.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Segundo uma ficha científica de 1991, indígenas usavam 'suaçuapara' como nome geral para vários veados, e os kayapós chamam o cervo-do-pantanal de 'adioti'.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Segundo uma ficha científica de 1991, indígenas usavam 'suaçuapara' como nome geral para vários veados, e os kayapós chamam o cervo-do-pantanal de 'adioti'.\n\n📚 Fontes:\nICMBio – Livro Vermelho: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf\nMammalian Species (Pinder & Grosse, 1991): https://zenodo.org/records/12752139\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-15",
+      "categoria": "reproducao",
+      "curto": "A gestação dura de 251 a 271 dias, e em geral nasce um só filhote por vez.",
+      "longo": "Em dez anos de um programa de criação em cativeiro, 122 nascimentos foram observados e nenhum foi de gêmeos. As fêmeas não têm época fixa para se reproduzir e podem entrar no cio logo após o parto.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cervídeos",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf",
+          "trecho": "São poliéstricas e apresentam cio pós-parto, possuindo uma gestação com duração entre 251 a 271 dias",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cervídeos, Reprodução (Frädrich 1987; Polegato 2008): sem sazonalidade, cio pós-parto, 251-271 dias, um filhote; 122 nascimentos sem gêmeos no Programa Ex Situ de Porto Primavera (Zanetti com. pess.). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110501365/large.jpg",
+          "alt": "Um cervo-do-pantanal de frente, quase escondido no capim alto e verde, com orelhas grandes e arredondadas e dois chifres curtos, com poucas pontas. Os olhos escuros e o focinho preto estão voltados para a câmera.\n\nFoto: Morten Ross (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68270330"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A gestação dura de 251 a 271 dias, e em geral nasce um só filhote por vez.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cervídeos\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Morten Ross (CC BY)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 A gestação dura de 251 a 271 dias, e em geral nasce um só filhote por vez.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Em dez anos de um programa de criação em cativeiro, 122 nascimentos foram observados e nenhum foi de gêmeos. As fêmeas não têm época fixa para se reproduzir e podem entrar no cio logo após o parto.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Em dez anos de um programa de criação em cativeiro, 122 nascimentos foram observados e nenhum foi de gêmeos. As fêmeas não têm época fixa para se reproduzir e podem entrar no cio logo após o parto.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Em dez anos de um programa de criação em cativeiro, 122 nascimentos foram observados e nenhum foi de gêmeos. As fêmeas não têm época fixa para se reproduzir e podem entrar no cio logo após o parto.\n\n📚 Fontes:\nICMBio – PAN Cervídeos: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n📷 Morten Ross (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-16",
+      "categoria": "ciencia",
+      "curto": "Os primeiros fósseis conhecidos da espécie vieram das cavernas de Lagoa Santa, no Brasil, e são do Pleistoceno.",
+      "longo": "Depois, restos dele foram achados também na província de Buenos Aires, na Argentina, e um crânio do Pleistoceno foi identificado em Vitória do Palmar, no Rio Grande do Sul.",
+      "fontes": [
+        {
+          "titulo": "Mammalian Species (Pinder & Grosse, 1991)",
+          "url": "https://zenodo.org/records/12752139",
+          "trecho": "Fossil marsh deer were first known from Pleistocene remains found in the caverns of Lagoa Santa, Brazil",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pinder & Grosse 1991, Fossil Record (Paula-Couto 1950, 1953; Winge 1915; Ameghino 1917; Souza Cunha & Magalhães 1981)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205917559/large.jpg",
+          "alt": "Uma fêmea de cervo-do-pantanal, sem chifres, em pé num campo aberto com capim verde e trechos secos, virando a cabeça para trás. O pelo é castanho-avermelhado e a parte de baixo das pernas é escura.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121671227"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Os primeiros fósseis conhecidos da espécie vieram das cavernas de Lagoa Santa, no Brasil, e são do Pleistoceno.",
+          "resposta": "📚 Fonte: Mammalian Species (Pinder & Grosse, 1991)\nhttps://zenodo.org/records/12752139\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Os primeiros fósseis conhecidos da espécie vieram das cavernas de Lagoa Santa, no Brasil, e são do Pleistoceno.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Depois, restos dele foram achados também na província de Buenos Aires, na Argentina, e um crânio do Pleistoceno foi identificado em Vitória do Palmar, no Rio Grande do Sul.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Depois, restos dele foram achados também na província de Buenos Aires, na Argentina, e um crânio do Pleistoceno foi identificado em Vitória do Palmar, no Rio Grande do Sul.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Depois, restos dele foram achados também na província de Buenos Aires, na Argentina, e um crânio do Pleistoceno foi identificado em Vitória do Palmar, no Rio Grande do Sul.\n\n📚 Fontes:\nMammalian Species (Pinder & Grosse, 1991): https://zenodo.org/records/12752139\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-17",
+      "categoria": "aparencia",
+      "curto": "A pelagem muda com a estação: é marrom-avermelhada no inverno e castanho-ruiva viva no verão.",
+      "longo": "Tem um anel branco em volta dos olhos e pelos brancos dentro das orelhas e na parte interna das pernas. As longas pernas são pretas na parte de baixo. Já se conhecem indivíduos albinos.",
+      "fontes": [
+        {
+          "titulo": "Mammalian Species (Pinder & Grosse, 1991)",
+          "url": "https://zenodo.org/records/12752139",
+          "trecho": "During the winter the coat is brownish red (...) In the summer, the coat color is bright rufous chestnut. There is a white ring around the eyes",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "ICMBio – PAN Cervídeos",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf",
+          "trecho": "Possui longas pernas, que são negras na porção distal",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pinder & Grosse 1991, General Characters (cores por estação, anel branco, pelos brancos nas orelhas e pernas, 'Albinos are known'); PAN Cervídeos 3.1.2 (pernas negras na porção distal). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597676814/large.jpg",
+          "alt": "Cabeça e pescoço de um cervo-do-pantanal macho entre capim alto e verde, com galhada grande e ramificada. O pelo é castanho-avermelhado, com uma mancha branca sob o queixo, e o focinho é preto.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/329691903"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A pelagem muda com a estação: é marrom-avermelhada no inverno e castanho-ruiva viva no verão.",
+          "resposta": "📚 Fonte: Mammalian Species (Pinder & Grosse, 1991)\nhttps://zenodo.org/records/12752139\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 A pelagem muda com a estação: é marrom-avermelhada no inverno e castanho-ruiva viva no verão.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Tem um anel branco em volta dos olhos e pelos brancos dentro das orelhas e na parte interna das pernas. As longas pernas são pretas na parte de baixo. Já se conhecem indivíduos albinos.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Tem um anel branco em volta dos olhos e pelos brancos dentro das orelhas e na parte interna das pernas. As longas pernas são pretas na parte de baixo. Já se conhecem indivíduos albinos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Tem um anel branco em volta dos olhos e pelos brancos dentro das orelhas e na parte interna das pernas. As longas pernas são pretas na parte de baixo. Já se conhecem indivíduos albinos.\n\n📚 Fontes:\nMammalian Species (Pinder & Grosse, 1991): https://zenodo.org/records/12752139\nICMBio – PAN Cervídeos: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-18",
+      "categoria": "habitat",
+      "curto": "Em cheias longas, alguns cervos ficam presos em pequenos trechos de terra alta e morrem de fome.",
+      "longo": "O registro é de Schaller e Vasconcelos (1978), citado na ficha científica da espécie de 1991.",
+      "fontes": [
+        {
+          "titulo": "Mammalian Species (Pinder & Grosse, 1991)",
+          "url": "https://zenodo.org/records/12752139",
+          "trecho": "A number of them die of starvation during long-lasting floods, when many are trapped on small fragments of high terrain",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pinder & Grosse 1991, Ecology (Schaller & Vasconcelos 1978). O trecho não diz o lugar, por isso o texto não cita o Pantanal."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599202291/large.jpg",
+          "alt": "Um cervo-do-pantanal macho deitado no chão de terra seca, olhando para a câmera, com chifres finos de poucas pontas. O pelo é alaranjado e as pernas dobradas estão sujas de barro; atrás há um barranco com capim seco.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330443940"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Em cheias longas, alguns cervos ficam presos em pequenos trechos de terra alta e morrem de fome.",
+          "resposta": "📚 Fonte: Mammalian Species (Pinder & Grosse, 1991)\nhttps://zenodo.org/records/12752139\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Em cheias longas, alguns cervos ficam presos em pequenos trechos de terra alta e morrem de fome.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 O registro é de Schaller e Vasconcelos (1978), citado na ficha científica da espécie de 1991.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 O registro é de Schaller e Vasconcelos (1978), citado na ficha científica da espécie de 1991.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 O registro é de Schaller e Vasconcelos (1978), citado na ficha científica da espécie de 1991.\n\n📚 Fontes:\nMammalian Species (Pinder & Grosse, 1991): https://zenodo.org/records/12752139\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-19",
+      "categoria": "conservacao",
+      "curto": "Em 1998, cervos foram soltos na Estação Ecológica de Jataí (SP), no primeiro trabalho de reintrodução da espécie registrado.",
+      "longo": "Dos cinco animais soltos, três fêmeas morreram; os outros foram acompanhados por rádio até abril de 2000. A meta era ver se pequenas várzeas podem abrigar populações. Numa fazenda em Colômbia (SP), todos os soltos no mesmo ano morreram em até 30 dias.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cervídeos",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf",
+          "trecho": "o experimento realizado na estação Ecológica de Jataí foi o primeiro trabalho de reintrodução do animal registrado",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Cervídeos, Projetos de Reintrodução (Figueira 2002; Figueira et al. 2005): 5 animais (2M, 3F), 3 fêmeas mortas, monitoramento de dez/1998 a abr/2000; Fazenda Continental (Colômbia, SP): todos morreram entre 1 e 30 dias. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110501365/large.jpg",
+          "alt": "Um cervo-do-pantanal de frente, quase escondido no capim alto e verde, com orelhas grandes e arredondadas e dois chifres curtos, com poucas pontas. Os olhos escuros e o focinho preto estão voltados para a câmera.\n\nFoto: Morten Ross (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68270330"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Em 1998, cervos foram soltos na Estação Ecológica de Jataí (SP), no primeiro trabalho de reintrodução da espécie registrado.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cervídeos\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Morten Ross (CC BY)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Em 1998, cervos foram soltos na Estação Ecológica de Jataí (SP), no primeiro trabalho de reintrodução da espécie registrado.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Dos cinco animais soltos, três fêmeas morreram; os outros foram acompanhados por rádio até abril de 2000. A meta era ver se pequenas várzeas podem abrigar populações. Numa fazenda em Colômbia (SP), todos os soltos no mesmo ano morreram em até 30 dias.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Dos cinco animais soltos, três fêmeas morreram; os outros foram acompanhados por rádio até abril de 2000. A meta era ver se pequenas várzeas podem abrigar populações. Numa fazenda em Colômbia (SP), todos os soltos no mesmo ano morreram em até 30 dias.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Dos cinco animais soltos, três fêmeas morreram; os outros foram acompanhados por rádio até abril de 2000. A meta era ver se pequenas várzeas podem abrigar populações. Numa fazenda em Colômbia (SP), todos os soltos no mesmo ano morreram em até 30 dias.\n\n📚 Fontes:\nICMBio – PAN Cervídeos: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-livro.pdf\n📷 Morten Ross (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cervo-do-pantanal-20",
+      "categoria": "como-ajudar",
+      "curto": "Ao dirigir por estradas que cortam várzeas, vá devagar: atropelamentos estão entre as ameaças ao cervo-do-pantanal.",
+      "longo": "A avaliação do ICMBio cita atropelamentos em estradas e rodovias que atravessam as várzeas onde a espécie vive. Ataques de cães ferais ou domésticos também estão na lista de ameaças.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf",
+          "trecho": "atropelamentos em estradas secundárias ou rodovias que atravessam várzeas onde a espécie ocorre; ataques de cães ferais ou domésticos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Livro Vermelho, Ameaças (Tiepolo et al.). A ação 'vá devagar' é a da lista do guia (reduzir a velocidade em estradas de área de fauna)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205917559/large.jpg",
+          "alt": "Uma fêmea de cervo-do-pantanal, sem chifres, em pé num campo aberto com capim verde e trechos secos, virando a cabeça para trás. O pelo é castanho-avermelhado e a parte de baixo das pernas é escura.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121671227"
+        },
+        "bluesky": {
+          "principal": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 Ao dirigir por estradas que cortam várzeas, vá devagar: atropelamentos estão entre as ameaças ao cervo-do-pantanal.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42228\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cervo-do-pantanal (Blastocerus dichotomus)\n\n💡 Ao dirigir por estradas que cortam várzeas, vá devagar: atropelamentos estão entre as ameaças ao cervo-do-pantanal.",
+        "threads": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A avaliação do ICMBio cita atropelamentos em estradas e rodovias que atravessam as várzeas onde a espécie vive. Ataques de cães ferais ou domésticos também estão na lista de ameaças.",
+        "mastodon": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A avaliação do ICMBio cita atropelamentos em estradas e rodovias que atravessam as várzeas onde a espécie vive. Ataques de cães ferais ou domésticos também estão na lista de ameaças.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cervo-do-pantanal\n🔬 Blastocerus dichotomus\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Vulnerável no Brasil\n\n💡 A avaliação do ICMBio cita atropelamentos em estradas e rodovias que atravessam as várzeas onde a espécie vive. Ataques de cães ferais ou domésticos também estão na lista de ameaças.\n\n📚 Fontes:\nICMBio – Livro Vermelho: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118730/1/Blasto.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "ids": {
+    "jbrj": "49701",
+    "inaturalist": 42228,
+    "wikidata": "Q504501"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 102.5,
+        "unidade": "kg",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "gestacao",
+        "valor": 270,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 1,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "herbívoro pastador",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

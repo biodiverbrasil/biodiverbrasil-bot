@@ -707,5 +707,58 @@
     }
   ],
   "atualizado_em": "2026-12-10",
-  "inaturalist_taxon_id": 43662
+  "inaturalist_taxon_id": 43662,
+  "ids": {
+    "jbrj": "35636",
+    "inaturalist": 43662,
+    "wikidata": "Q1350660"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 1.01,
+        "unidade": "kg",
+        "nota": "inferido de valores típicos do gênero ou família",
+        "fontes": [
+          {
+            "titulo": "EltonTraits 1.0",
+            "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+            "licenca": "CC0 1.0 (registro do figshare)",
+            "versao": "1.0 (2014; figshare 2016)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "frugívoro, folívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "diurna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
 }

@@ -1,0 +1,907 @@
+{
+  "id": "lagartixa-do-lajedo",
+  "nome": "lagartixa-do-lajedo",
+  "artigo": "a",
+  "cientifico": "Tropidurus semitaeniatus",
+  "grupo": "reptil",
+  "emoji": "🦎",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "lagartixa-do-lajeiro",
+    "calango-de-lajeiro",
+    "catende"
+  ],
+  "biomas": [
+    "Caatinga",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida na cópia local da lista do SiBBr drt1572557301581 (fontes/sibbr-cache, item 449718: status LC, statusSource 'Pouco Preocupante', year 2014). Não consta do Anexo I da Portaria MMA 1.704/2026 (busca por 'Tropidurus' no texto extraído, lotes/fotos-tmp/_scripts_agente_onda01_c/p1704.txt: só aparecem T. callathelys, T. chromatops, T. erythrocephalus, T. hygomi e T. mucujensis). Biomas com fonte lida: Caatinga (Werneck et al. 2015, BMC Evol. Biol.: 'can be considered endemic to this semiarid biome'; Passos 2014, UERJ: 'endêmico da região nordeste do Brasil, com ampla distribuição no domínio da Caatinga') e Mata Atlântica (Caldas et al. 2015, Neotropical Biology and Conservation: estudo no Parque Nacional Serra de Itabaiana, SE, 'em área de Mata Atlântica'; o mesmo artigo diz que a espécie 'habita toda a Caatinga e locais próximos ao litoral'). Endêmica do Brasil: a Reptile Database dá a distribuição só no leste do Brasil (CE, RN, PB, PE, AL, SE, BA, PI). A base (visao.jsonl) também lista o MA, que não achei em fonte lida. Biomas e endemismo ainda precisam ser conferidos no Catálogo Taxonômico da Fauna (etapa do Painel)."
+  },
+  "inaturalist_taxon_id": 38975,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661643147/large.jpg",
+      "autor": "vitordematos12",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/362516960",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma lagartixa escura, com listras claras ao longo do corpo, sobe uma rocha alaranjada segurando na boca um fruto pequeno de cor rosa-avermelhada. Em volta há terra escura, galhos secos e sombras de ramos sobre a pedra."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29844927/large.jpeg",
+      "autor": "B. Phalan",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/19359039",
+      "largura": 2048,
+      "altura": 1356,
+      "descricao": "Vista de cima de uma lagartixa de corpo achatado parada sobre uma rocha cinza e áspera, com as patas abertas e a cauda longa e fina estendida. O dorso tem faixas escuras, uma listra alaranjada e reflexos azulados, e a barriga é clara."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30023197/large.jpeg",
+      "autor": "Ericson Cernawsky Igual",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/19509772",
+      "largura": 1440,
+      "altura": 1080,
+      "descricao": "Uma lagartixa pequena e escura, com uma listra amarelada de cada lado do dorso e pontinhos claros, está sobre uma laje de pedra clara e granulada. A cauda faz uma curva para o lado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353144771/large.jpg",
+      "autor": "Salomão Janderson Ferreira Bispo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/200187347",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma lagartixa de perfil sobre a borda de uma pedra cinza, com o corpo baixo e a cauda comprida estendida para trás. Tem o dorso marrom-escuro com uma listra clara na lateral, e ao fundo há folhas verdes desfocadas."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Em lajedos da Caatinga, ela poliniza as flores de um cacto e também espalha as sementes dos frutos dele.",
+      "longo": "O cacto é o Melocactus ernestii. Um estudo de 2014 chamou essa relação de mutualismo duplo, porque a lagartixa ajuda o cacto na polinização e na dispersão das sementes. A falta de água no ambiente pode levar os lagartos a comer frutos como fonte de água e nutrientes.",
+      "fontes": [
+        {
+          "titulo": "Plant Ecology (Gomes et al., 2021)",
+          "url": "https://media.rufford.org/media/project_reports/Plant_Ecol.pdf",
+          "trecho": "In a study carried out on rocky outcrops in the Caatinga, Gomes et al. (2014b) described T. semitaeniatus as a double mutualist of M. ernestii subsp. ernestii.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Plant Ecology (Gomes et al., 2021)",
+          "url": "https://media.rufford.org/media/project_reports/Plant_Ecol.pdf",
+          "trecho": "water scarcity of the environment is a condition that may lead to the consumption of fruits by lizards as sources of water and nutrients",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF de Gomes et al. 2021 (Plant Ecology, cópia aberta no site da Rufford), Discussão: cita Gomes, Quirino & Machado 2014b (Plant Biol 16:315–322, 'Pollination and seed dispersal of Melocactus ernestii ... by lizards: an example of double mutualism', título na lista de referências) e a escassez de água como motivo para comer frutos. O artigo de 2014 em si não foi aberto. | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661643147/large.jpg",
+          "alt": "Uma lagartixa escura, com listras claras ao longo do corpo, sobe uma rocha alaranjada segurando na boca um fruto pequeno de cor rosa-avermelhada. Em volta há terra escura, galhos secos e sombras de ramos sobre a pedra.\n\nFoto: vitordematos12 (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/362516960"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em lajedos da Caatinga, ela poliniza as flores de um cacto e também espalha as sementes dos frutos dele.",
+          "resposta": "📚 Fonte: Plant Ecology (Gomes et al., 2021)\nhttps://media.rufford.org/media/project_reports/Plant_Ecol.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 vitordematos12 (CC BY-SA)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Em lajedos da Caatinga, ela poliniza as flores de um cacto e também espalha as sementes dos frutos dele.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O cacto é o Melocactus ernestii. Um estudo de 2014 chamou essa relação de mutualismo duplo, porque a lagartixa ajuda o cacto na polinização e na dispersão das sementes. A falta de água no ambiente pode levar os lagartos a comer frutos como fonte de água e nutrientes.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O cacto é o Melocactus ernestii. Um estudo de 2014 chamou essa relação de mutualismo duplo, porque a lagartixa ajuda o cacto na polinização e na dispersão das sementes. A falta de água no ambiente pode levar os lagartos a comer frutos como fonte de água e nutrientes.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O cacto é o Melocactus ernestii. Um estudo de 2014 chamou essa relação de mutualismo duplo, porque a lagartixa ajuda o cacto na polinização e na dispersão das sementes. A falta de água no ambiente pode levar os lagartos a comer frutos como fonte de água e nutrientes.\n\n📚 Fontes:\nPlant Ecology (Gomes et al., 2021): https://media.rufford.org/media/project_reports/Plant_Ecol.pdf\nPlant Ecology (Gomes et al., 2021): https://media.rufford.org/media/project_reports/Plant_Ecol.pdf\n📷 vitordematos12 (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Tem o corpo e a cabeça extremamente achatados, o que a deixa entrar com facilidade em fendas estreitas das rochas.",
+      "longo": "Esse achatamento extremo é uma marca do grupo de espécies a que ela pertence. Nas fissuras estreitas dos afloramentos rochosos, ela encontra refúgio contra predadores.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Biology and Conservation (Caldas et al., 2015)",
+          "url": "https://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474",
+          "trecho": "Representantes desse grupo são caracterizados por um achatamento extremo do corpo e da cabeça ... A forma achatada permite que os indivíduos dessa espécie se refugiem com facilidade em fendas estreitas nas rochas.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Dissertação UERJ (Passos, 2014)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf",
+          "trecho": "estes atributos permitem o uso eficiente das estreitas fissuras rochosas, onde eles encontram refúgio contra predadores",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Caldas et al. 2015, Introdução (grupo semitaeniatus, Frost et al. 2001); Passos 2014, seção 1.1 (achatamento dorso-ventral e uso das fissuras como refúgio) | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29844927/large.jpeg",
+          "alt": "Vista de cima de uma lagartixa de corpo achatado parada sobre uma rocha cinza e áspera, com as patas abertas e a cauda longa e fina estendida. O dorso tem faixas escuras, uma listra alaranjada e reflexos azulados, e a barriga é clara.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/19359039"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem o corpo e a cabeça extremamente achatados, o que a deixa entrar com facilidade em fendas estreitas das rochas.",
+          "resposta": "📚 Fonte: Neotropical Biology and Conservation (Caldas et al., 2015)\nhttps://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Tem o corpo e a cabeça extremamente achatados, o que a deixa entrar com facilidade em fendas estreitas das rochas.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse achatamento extremo é uma marca do grupo de espécies a que ela pertence. Nas fissuras estreitas dos afloramentos rochosos, ela encontra refúgio contra predadores.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse achatamento extremo é uma marca do grupo de espécies a que ela pertence. Nas fissuras estreitas dos afloramentos rochosos, ela encontra refúgio contra predadores.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse achatamento extremo é uma marca do grupo de espécies a que ela pertence. Nas fissuras estreitas dos afloramentos rochosos, ela encontra refúgio contra predadores.\n\n📚 Fontes:\nNeotropical Biology and Conservation (Caldas et al., 2015): https://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474\nDissertação UERJ (Passos, 2014): https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Sementes de um cacto ameaçado que passaram pelo intestino dela germinaram 85%; as tiradas direto do fruto, só 41%.",
+      "longo": "Num estudo de um ano em Tacima (PB) com o cacto Melocactus lanssensianus, classificado como em perigo, foram achadas 122 sementes inteiras em 20 fezes da lagartixa. Sementes lavadas à mão, sem a polpa, também germinaram bem (90,5%). Os autores a apontam como dispersora eficaz do cacto.",
+      "fontes": [
+        {
+          "titulo": "Plant Ecology (Gomes et al., 2021)",
+          "url": "https://media.rufford.org/media/project_reports/Plant_Ecol.pdf",
+          "trecho": "85% of seeds found in T. semitaeniatus feces germinated compared to 41% of the control seeds",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Plant Ecology (Gomes et al., 2021)",
+          "url": "https://media.rufford.org/media/project_reports/Plant_Ecol.pdf",
+          "trecho": "specifically from T. semitaeniatus (N = 20 scats; 122 seeds) ... Frequency, pattern of visits and germination rates indicate T. semitaeniatus is an effective seed disperser of M. lanssensianus.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Plant Ecology (Gomes et al., 2021)",
+          "url": "https://media.rufford.org/media/project_reports/Plant_Ecol.pdf",
+          "trecho": "The highest germinability was observed for washed seeds (90.5%)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gomes et al. 2021, Plant Ecology (DOI 10.1007/s11258-021-01185-7), resumo e Study site (Fazenda Pão de Açúcar, Tacima, PB); cacto 'endangered (EN) on IUCN Red List' e em perigo na lista brasileira, segundo a Introdução | validador: o 41% é só das sementes tiradas direto do fruto; as lavadas, que também não passaram pelo intestino, germinaram 90,5%"
+      },
+      "id": "lagartixa-do-lajedo-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30023197/large.jpeg",
+          "alt": "Uma lagartixa pequena e escura, com uma listra amarelada de cada lado do dorso e pontinhos claros, está sobre uma laje de pedra clara e granulada. A cauda faz uma curva para o lado.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19509772"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Sementes de um cacto ameaçado que passaram pelo intestino dela germinaram 85%; as tiradas direto do fruto, só 41%.",
+          "resposta": "📚 Fonte: Plant Ecology (Gomes et al., 2021)\nhttps://media.rufford.org/media/project_reports/Plant_Ecol.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Sementes de um cacto ameaçado que passaram pelo intestino dela germinaram 85%; as tiradas direto do fruto, só 41%.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de um ano em Tacima (PB) com o cacto Melocactus lanssensianus, classificado como em perigo, foram achadas 122 sementes inteiras em 20 fezes da lagartixa. Sementes lavadas à mão, sem a polpa, também germinaram bem (90,5%). Os autores a apontam como dispersora eficaz do cacto.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de um ano em Tacima (PB) com o cacto Melocactus lanssensianus, classificado como em perigo, foram achadas 122 sementes inteiras em 20 fezes da lagartixa. Sementes lavadas à mão, sem a polpa, também germinaram bem (90,5%). Os autores a apontam como dispersora eficaz do cacto.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de um ano em Tacima (PB) com o cacto Melocactus lanssensianus, classificado como em perigo, foram achadas 122 sementes inteiras em 20 fezes da lagartixa. Sementes lavadas à mão, sem a polpa, também germinaram bem (90,5%). Os autores a apontam como dispersora eficaz do cacto.\n\n📚 Fontes:\nPlant Ecology (Gomes et al., 2021): https://media.rufford.org/media/project_reports/Plant_Ecol.pdf\nPlant Ecology (Gomes et al., 2021): https://media.rufford.org/media/project_reports/Plant_Ecol.pdf\nPlant Ecology (Gomes et al., 2021): https://media.rufford.org/media/project_reports/Plant_Ecol.pdf\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Põe quase sempre só 2 ovos por vez: num estudo no Rio Grande do Norte, 96% das fêmeas tinham ninhadas de dois.",
+      "longo": "A média foi de 2,1 ovos, enquanto a parente Tropidurus hispidus, na mesma área, punha cerca de 8. Uma explicação proposta é que menos ovos tornam mais fácil fugir de predadores para dentro das fendas das rochas.",
+      "fontes": [
+        {
+          "titulo": "Rev. Chilena de Historia Natural (Ribeiro et al., 2012)",
+          "url": "https://www.redalyc.org/pdf/3699/369944302005.pdf",
+          "trecho": "Mean clutch size (± SD) was 8.1 ± 2.0 and 2.1 ± 0.6 eggs in T. hispidus and T. semitaeniatus ... in T. semitaeniatus, 96 % of females had clutches with two eggs.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Rev. Chilena de Historia Natural (Ribeiro et al., 2012)",
+          "url": "https://www.redalyc.org/pdf/3699/369944302005.pdf",
+          "trecho": "production of a smaller number of eggs per clutch would enhance efficiency in the use of rock crevices during escape from predators",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ribeiro, Silva & Freire 2012, resumo, Resultados e Discussão (ESEC Seridó, RN; explicação de Vitt 1981 para a ninhada pequena) | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353144771/large.jpg",
+          "alt": "Uma lagartixa de perfil sobre a borda de uma pedra cinza, com o corpo baixo e a cauda comprida estendida para trás. Tem o dorso marrom-escuro com uma listra clara na lateral, e ao fundo há folhas verdes desfocadas.\n\nFoto: Salomão Janderson Ferreira Bispo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/200187347"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe quase sempre só 2 ovos por vez: num estudo no Rio Grande do Norte, 96% das fêmeas tinham ninhadas de dois.",
+          "resposta": "📚 Fonte: Rev. Chilena de Historia Natural (Ribeiro et al., 2012)\nhttps://www.redalyc.org/pdf/3699/369944302005.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 Salomão Janderson Ferreira Bispo (CC BY)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Põe quase sempre só 2 ovos por vez: num estudo no Rio Grande do Norte, 96% das fêmeas tinham ninhadas de dois.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A média foi de 2,1 ovos, enquanto a parente Tropidurus hispidus, na mesma área, punha cerca de 8. Uma explicação proposta é que menos ovos tornam mais fácil fugir de predadores para dentro das fendas das rochas.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A média foi de 2,1 ovos, enquanto a parente Tropidurus hispidus, na mesma área, punha cerca de 8. Uma explicação proposta é que menos ovos tornam mais fácil fugir de predadores para dentro das fendas das rochas.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A média foi de 2,1 ovos, enquanto a parente Tropidurus hispidus, na mesma área, punha cerca de 8. Uma explicação proposta é que menos ovos tornam mais fácil fugir de predadores para dentro das fendas das rochas.\n\n📚 Fontes:\nRev. Chilena de Historia Natural (Ribeiro et al., 2012): https://www.redalyc.org/pdf/3699/369944302005.pdf\nRev. Chilena de Historia Natural (Ribeiro et al., 2012): https://www.redalyc.org/pdf/3699/369944302005.pdf\n📷 Salomão Janderson Ferreira Bispo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Num parque de Sergipe, as rochas que ela usa chegaram à máxima de 49,1 °C; a do ar foi de 39,1 °C.",
+      "longo": "No Parque Nacional Serra de Itabaiana, as rochas ficaram mais quentes que o ar em quase todos os dias do ano. A lagartixa fica perto do chão: 72% dos registros de uso vertical foram a até 39 cm de altura.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Biology and Conservation (Caldas et al., 2015)",
+          "url": "https://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474",
+          "trecho": "estas mantiveram temperaturas superiores às do ar ao longo de quase todos os dias do ano, registrando máximas de até 49,1°, contra 39,1° do ar.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Neotropical Biology and Conservation (Caldas et al., 2015)",
+          "url": "https://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474",
+          "trecho": "Tropidurus semitaeniatus também usou o espaço vertical, posicionando-se em alturas que não superaram os 39 cm (72%, n = 799)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Caldas et al. 2015, Resultados e Discussão (PARNA Serra de Itabaiana, SE, jan–dez/2008) | validador: 'enquanto o ar marcava' sugeria medidas simultâneas; a fonte dá as máximas de cada um"
+      },
+      "id": "lagartixa-do-lajedo-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661643147/large.jpg",
+          "alt": "Uma lagartixa escura, com listras claras ao longo do corpo, sobe uma rocha alaranjada segurando na boca um fruto pequeno de cor rosa-avermelhada. Em volta há terra escura, galhos secos e sombras de ramos sobre a pedra.\n\nFoto: vitordematos12 (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/362516960"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num parque de Sergipe, as rochas que ela usa chegaram à máxima de 49,1 °C; a do ar foi de 39,1 °C.",
+          "resposta": "📚 Fonte: Neotropical Biology and Conservation (Caldas et al., 2015)\nhttps://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 vitordematos12 (CC BY-SA)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Num parque de Sergipe, as rochas que ela usa chegaram à máxima de 49,1 °C; a do ar foi de 39,1 °C.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Nacional Serra de Itabaiana, as rochas ficaram mais quentes que o ar em quase todos os dias do ano. A lagartixa fica perto do chão: 72% dos registros de uso vertical foram a até 39 cm de altura.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Nacional Serra de Itabaiana, as rochas ficaram mais quentes que o ar em quase todos os dias do ano. A lagartixa fica perto do chão: 72% dos registros de uso vertical foram a até 39 cm de altura.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Nacional Serra de Itabaiana, as rochas ficaram mais quentes que o ar em quase todos os dias do ano. A lagartixa fica perto do chão: 72% dos registros de uso vertical foram a até 39 cm de altura.\n\n📚 Fontes:\nNeotropical Biology and Conservation (Caldas et al., 2015): https://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474\nNeotropical Biology and Conservation (Caldas et al., 2015): https://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474\n📷 vitordematos12 (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Também é chamada de calango-de-lajeiro e catende; lajeiro é um nome local dos afloramentos de rocha onde ela vive.",
+      "longo": "Outros nomes registrados são lagartixa-do-lajeiro e, simplesmente, lagartixa. No Ceará, os afloramentos rochosos da Caatinga são chamados localmente de lajeiros. Em inglês, ela é conhecida como striped lava lizard.",
+      "fontes": [
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=semitaeniatus",
+          "trecho": "Portuguese: Calango-do-Lageiro, Catende, Lagartixa, Lagartixa-do-Lajedo, Lagartixa-do-Lajeiro",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Dissertação UERJ (Passos, 2014)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf",
+          "trecho": "popularmente conhecido como ‘calango-de-lajeiro’ ... esparsas exposições de afloramentos rochosos, localmente denominados “lajeiros”",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptile Database, Common Names (inclui 'E: Striped Lava Lizard'); Passos 2014, seções 1.1 e 1.2 (área de estudo em Pentecoste, CE) | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29844927/large.jpeg",
+          "alt": "Vista de cima de uma lagartixa de corpo achatado parada sobre uma rocha cinza e áspera, com as patas abertas e a cauda longa e fina estendida. O dorso tem faixas escuras, uma listra alaranjada e reflexos azulados, e a barriga é clara.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/19359039"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamada de calango-de-lajeiro e catende; lajeiro é um nome local dos afloramentos de rocha onde ela vive.",
+          "resposta": "📚 Fonte: The Reptile Database\nhttps://reptile-database.reptarium.cz/species?genus=Tropidurus&species=semitaeniatus\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Também é chamada de calango-de-lajeiro e catende; lajeiro é um nome local dos afloramentos de rocha onde ela vive.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros nomes registrados são lagartixa-do-lajeiro e, simplesmente, lagartixa. No Ceará, os afloramentos rochosos da Caatinga são chamados localmente de lajeiros. Em inglês, ela é conhecida como striped lava lizard.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros nomes registrados são lagartixa-do-lajeiro e, simplesmente, lagartixa. No Ceará, os afloramentos rochosos da Caatinga são chamados localmente de lajeiros. Em inglês, ela é conhecida como striped lava lizard.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros nomes registrados são lagartixa-do-lajeiro e, simplesmente, lagartixa. No Ceará, os afloramentos rochosos da Caatinga são chamados localmente de lajeiros. Em inglês, ela é conhecida como striped lava lizard.\n\n📚 Fontes:\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=semitaeniatus\nDissertação UERJ (Passos, 2014): https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Come o arilo alaranjado ou vermelho das sementes da imburana e deixa a semente a até 5,5 m da árvore.",
+      "longo": "Em maio de 2008, na Estação Ecológica do Seridó (RN), lagartixas mordiam as sementes da imburana assim que caíam na rocha. Elas comiam o arilo, mas não a semente, que foi levada de 2,1 a 5,5 m da árvore-mãe. Isso pode reduzir a competição entre as mudas debaixo da árvore.",
+      "fontes": [
+        {
+          "titulo": "Cuadernos de Herpetología (Ribeiro et al., 2008)",
+          "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/6468/Documento_completo.pdf?sequence=1&isAllowed=y",
+          "trecho": "Lizards ate the aril but not the seeds. ... Seed dispersal distance by lizards ranged from 210 to 550 cm from the parent tree.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ribeiro, Gogliath & Freire 2008, nota completa: Commiphora leptophloeos 'popularly known as imburana', arilo 'orange or red', observação de 09/05/2008 na ESEC Seridó, sementes mordidas ao cair na superfície da rocha, redução da competição sob a planta-mãe | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30023197/large.jpeg",
+          "alt": "Uma lagartixa pequena e escura, com uma listra amarelada de cada lado do dorso e pontinhos claros, está sobre uma laje de pedra clara e granulada. A cauda faz uma curva para o lado.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19509772"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Come o arilo alaranjado ou vermelho das sementes da imburana e deixa a semente a até 5,5 m da árvore.",
+          "resposta": "📚 Fonte: Cuadernos de Herpetología (Ribeiro et al., 2008)\nhttps://sedici.unlp.edu.ar/bitstream/handle/10915/6468/Documento_completo.pdf?sequence=1&isAllowed=y\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Come o arilo alaranjado ou vermelho das sementes da imburana e deixa a semente a até 5,5 m da árvore.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em maio de 2008, na Estação Ecológica do Seridó (RN), lagartixas mordiam as sementes da imburana assim que caíam na rocha. Elas comiam o arilo, mas não a semente, que foi levada de 2,1 a 5,5 m da árvore-mãe. Isso pode reduzir a competição entre as mudas debaixo da árvore.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em maio de 2008, na Estação Ecológica do Seridó (RN), lagartixas mordiam as sementes da imburana assim que caíam na rocha. Elas comiam o arilo, mas não a semente, que foi levada de 2,1 a 5,5 m da árvore-mãe. Isso pode reduzir a competição entre as mudas debaixo da árvore.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em maio de 2008, na Estação Ecológica do Seridó (RN), lagartixas mordiam as sementes da imburana assim que caíam na rocha. Elas comiam o arilo, mas não a semente, que foi levada de 2,1 a 5,5 m da árvore-mãe. Isso pode reduzir a competição entre as mudas debaixo da árvore.\n\n📚 Fontes:\nCuadernos de Herpetología (Ribeiro et al., 2008): https://sedici.unlp.edu.ar/bitstream/handle/10915/6468/Documento_completo.pdf?sequence=1&isAllowed=y\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Nas horas mais frias, no começo da manhã e no fim da tarde, prefere fugir para dentro das fendas das rochas.",
+      "longo": "Num ano de observação em Sergipe, com 2.651 registros, a maior parte das fugas foi pela superfície da própria rocha. As fendas foram usadas sobretudo quando a rocha e o ar estavam mais frios. Os autores concluem que ela escolhe o refúgio conforme suas necessidades térmicas do dia.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Biology and Conservation (Caldas et al., 2015)",
+          "url": "https://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474",
+          "trecho": "Nos momentos mais frios do dia, os lagartos preferiam fugir para fendas de rochas ... escolhe refúgios de acordo com suas necessidades térmicas diárias.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Caldas et al. 2015, resumo e Resultados: 2.651 registros; fendas (8,5%) usadas após a aproximação do observador no início da manhã e no fim da tarde, com rochas e ar mais frios | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353144771/large.jpg",
+          "alt": "Uma lagartixa de perfil sobre a borda de uma pedra cinza, com o corpo baixo e a cauda comprida estendida para trás. Tem o dorso marrom-escuro com uma listra clara na lateral, e ao fundo há folhas verdes desfocadas.\n\nFoto: Salomão Janderson Ferreira Bispo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/200187347"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas horas mais frias, no começo da manhã e no fim da tarde, prefere fugir para dentro das fendas das rochas.",
+          "resposta": "📚 Fonte: Neotropical Biology and Conservation (Caldas et al., 2015)\nhttps://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 Salomão Janderson Ferreira Bispo (CC BY)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Nas horas mais frias, no começo da manhã e no fim da tarde, prefere fugir para dentro das fendas das rochas.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num ano de observação em Sergipe, com 2.651 registros, a maior parte das fugas foi pela superfície da própria rocha. As fendas foram usadas sobretudo quando a rocha e o ar estavam mais frios. Os autores concluem que ela escolhe o refúgio conforme suas necessidades térmicas do dia.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num ano de observação em Sergipe, com 2.651 registros, a maior parte das fugas foi pela superfície da própria rocha. As fendas foram usadas sobretudo quando a rocha e o ar estavam mais frios. Os autores concluem que ela escolhe o refúgio conforme suas necessidades térmicas do dia.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num ano de observação em Sergipe, com 2.651 registros, a maior parte das fugas foi pela superfície da própria rocha. As fendas foram usadas sobretudo quando a rocha e o ar estavam mais frios. Os autores concluem que ela escolhe o refúgio conforme suas necessidades térmicas do dia.\n\n📚 Fontes:\nNeotropical Biology and Conservation (Caldas et al., 2015): https://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474\n📷 Salomão Janderson Ferreira Bispo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Usa um espaço minúsculo: num estudo no Ceará, a área de vida média foi de cerca de 7 m² nas fêmeas e 21 m² nos machos.",
+      "longo": "Em Pentecoste (CE), a área dos machos foi cerca de três vezes maior que a das fêmeas, mas a diferença não foi estatisticamente significativa. O autor liga esse uso do espaço à extrema dependência de ambientes rochosos e à pouca oferta de habitat adequado.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UERJ (Passos, 2014)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf",
+          "trecho": "O tamanho médio da área de vida dos T. semitaeniatus machos adultos (20,6 ± 26,81 m2 ...) foi cerca de três vezes maior do que o das fêmeas adultas (6,8 ± 7,54 m2",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Passos 2014, Resultados 2.3 (teste t, p = 0,09: sem diferença intersexual) e Resumo ('extrema especificidade por ambientes rochosos e a disponibilidade limitada de habitats adequados') | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661643147/large.jpg",
+          "alt": "Uma lagartixa escura, com listras claras ao longo do corpo, sobe uma rocha alaranjada segurando na boca um fruto pequeno de cor rosa-avermelhada. Em volta há terra escura, galhos secos e sombras de ramos sobre a pedra.\n\nFoto: vitordematos12 (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/362516960"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Usa um espaço minúsculo: num estudo no Ceará, a área de vida média foi de cerca de 7 m² nas fêmeas e 21 m² nos machos.",
+          "resposta": "📚 Fonte: Dissertação UERJ (Passos, 2014)\nhttps://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 vitordematos12 (CC BY-SA)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Usa um espaço minúsculo: num estudo no Ceará, a área de vida média foi de cerca de 7 m² nas fêmeas e 21 m² nos machos.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Pentecoste (CE), a área dos machos foi cerca de três vezes maior que a das fêmeas, mas a diferença não foi estatisticamente significativa. O autor liga esse uso do espaço à extrema dependência de ambientes rochosos e à pouca oferta de habitat adequado.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Pentecoste (CE), a área dos machos foi cerca de três vezes maior que a das fêmeas, mas a diferença não foi estatisticamente significativa. O autor liga esse uso do espaço à extrema dependência de ambientes rochosos e à pouca oferta de habitat adequado.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Pentecoste (CE), a área dos machos foi cerca de três vezes maior que a das fêmeas, mas a diferença não foi estatisticamente significativa. O autor liga esse uso do espaço à extrema dependência de ambientes rochosos e à pouca oferta de habitat adequado.\n\n📚 Fontes:\nDissertação UERJ (Passos, 2014): https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf\n📷 vitordematos12 (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Na seca, cupins e formigas são suas presas mais importantes; nas chuvas, formigas e lagartas.",
+      "longo": "Na Estação Ecológica do Seridó (RN), cupins (30,3%) e formigas (28,2%) lideraram na seca, e formigas (46,1%) e larvas de borboletas e mariposas (38,0%) nas chuvas. Ela também come folhas, o item vegetal mais importante nas duas estações.",
+      "fontes": [
+        {
+          "titulo": "Iheringia (Ribeiro & Freire, 2011)",
+          "url": "https://www.scielo.br/j/isz/a/FPYdQXvfVbcZZzpDCY7Bcrv/?lang=en",
+          "trecho": "the most important food items were isopterans (30.3%) and ants (28.2%) ... in the wet season, ants (46.1%) and lepidopteran larvae (38.0%)",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Iheringia (Ribeiro & Freire, 2011)",
+          "url": "https://www.scielo.br/j/isz/a/FPYdQXvfVbcZZzpDCY7Bcrv/?lang=en",
+          "trecho": "Leaves were the most important plant items in both seasons (Tab. II).",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ribeiro & Freire 2011, Iheringia Sér. Zool. 101(3), Resultados para T. semitaeniatus (ESEC Seridó, out/2007–mai/2008; 50 exemplares) | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29844927/large.jpeg",
+          "alt": "Vista de cima de uma lagartixa de corpo achatado parada sobre uma rocha cinza e áspera, com as patas abertas e a cauda longa e fina estendida. O dorso tem faixas escuras, uma listra alaranjada e reflexos azulados, e a barriga é clara.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/19359039"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na seca, cupins e formigas são suas presas mais importantes; nas chuvas, formigas e lagartas.",
+          "resposta": "📚 Fonte: Iheringia (Ribeiro & Freire, 2011)\nhttps://www.scielo.br/j/isz/a/FPYdQXvfVbcZZzpDCY7Bcrv/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Na seca, cupins e formigas são suas presas mais importantes; nas chuvas, formigas e lagartas.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Estação Ecológica do Seridó (RN), cupins (30,3%) e formigas (28,2%) lideraram na seca, e formigas (46,1%) e larvas de borboletas e mariposas (38,0%) nas chuvas. Ela também come folhas, o item vegetal mais importante nas duas estações.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Estação Ecológica do Seridó (RN), cupins (30,3%) e formigas (28,2%) lideraram na seca, e formigas (46,1%) e larvas de borboletas e mariposas (38,0%) nas chuvas. Ela também come folhas, o item vegetal mais importante nas duas estações.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Estação Ecológica do Seridó (RN), cupins (30,3%) e formigas (28,2%) lideraram na seca, e formigas (46,1%) e larvas de borboletas e mariposas (38,0%) nas chuvas. Ela também come folhas, o item vegetal mais importante nas duas estações.\n\n📚 Fontes:\nIheringia (Ribeiro & Freire, 2011): https://www.scielo.br/j/isz/a/FPYdQXvfVbcZZzpDCY7Bcrv/?lang=en\nIheringia (Ribeiro & Freire, 2011): https://www.scielo.br/j/isz/a/FPYdQXvfVbcZZzpDCY7Bcrv/?lang=en\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Ela faz parte de um grupo de lagartixas das rochas da Caatinga que começou a se diversificar há cerca de 4,4 milhões de anos.",
+      "longo": "Um estudo genético de 2015 achou muita diversidade escondida no grupo, com linhagens microendêmicas ligadas a terras altas antigas, e sugeriu cinco entidades evolutivas, ainda com apoio baixo. O rio São Francisco e seus antigos cursos tiveram papel importante nessa diversificação.",
+      "fontes": [
+        {
+          "titulo": "BMC Evolutionary Biology (Werneck et al., 2015)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4494643/",
+          "trecho": "The initial diversification of the species group, as inferred from the mtDNA data set, took place at 4.38 million years ago",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "BMC Evolutionary Biology (Werneck et al., 2015)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4494643/",
+          "trecho": "Species delimitation detected five evolutionary entities within the T. semitaeniatus species group, albeit with low support.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Werneck et al. 2015, resumo e Resultados: 'high cryptic genetic diversity', 'unique microendemic lineages associated with older highlands', papel do rio São Francisco e paleocursos; as 5 entidades são do grupo de espécies (T. pinima, T. helenae, T. semitaeniatus s.s. e linhagens microendêmicas), não só da espécie | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30023197/large.jpeg",
+          "alt": "Uma lagartixa pequena e escura, com uma listra amarelada de cada lado do dorso e pontinhos claros, está sobre uma laje de pedra clara e granulada. A cauda faz uma curva para o lado.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19509772"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela faz parte de um grupo de lagartixas das rochas da Caatinga que começou a se diversificar há cerca de 4,4 milhões de anos.",
+          "resposta": "📚 Fonte: BMC Evolutionary Biology (Werneck et al., 2015)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4494643/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Ela faz parte de um grupo de lagartixas das rochas da Caatinga que começou a se diversificar há cerca de 4,4 milhões de anos.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo genético de 2015 achou muita diversidade escondida no grupo, com linhagens microendêmicas ligadas a terras altas antigas, e sugeriu cinco entidades evolutivas, ainda com apoio baixo. O rio São Francisco e seus antigos cursos tiveram papel importante nessa diversificação.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo genético de 2015 achou muita diversidade escondida no grupo, com linhagens microendêmicas ligadas a terras altas antigas, e sugeriu cinco entidades evolutivas, ainda com apoio baixo. O rio São Francisco e seus antigos cursos tiveram papel importante nessa diversificação.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo genético de 2015 achou muita diversidade escondida no grupo, com linhagens microendêmicas ligadas a terras altas antigas, e sugeriu cinco entidades evolutivas, ainda com apoio baixo. O rio São Francisco e seus antigos cursos tiveram papel importante nessa diversificação.\n\n📚 Fontes:\nBMC Evolutionary Biology (Werneck et al., 2015): https://pmc.ncbi.nlm.nih.gov/articles/PMC4494643/\nBMC Evolutionary Biology (Werneck et al., 2015): https://pmc.ncbi.nlm.nih.gov/articles/PMC4494643/\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "A área de um macho pode se sobrepor à de até sete fêmeas, e machos maiores se associam a mais fêmeas.",
+      "longo": "No Ceará, cada macho estava associado em média a 1,5 fêmea. Pela sobreposição das áreas de vida, o autor sugere um sistema de acasalamento poligínico, em que um macho se associa a mais de uma fêmea.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UERJ (Passos, 2014)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf",
+          "trecho": "Os machos estiveram associados em média com 1,5 fêmeas, possuindo de zero a sete áreas de vida de fêmeas sobrepostas com suas áreas de vida.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Dissertação UERJ (Passos, 2014)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf",
+          "trecho": "Os resultados de sobreposição de áreas de vida sugerem que T. semitaeniatus possui sistema de acasalamento poligínico",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Passos 2014, Resumo ('O número de áreas de vida de fêmeas sobrepostas às áreas de vida de machos esteve positivamente associado ao tamanho dos machos') e Discussão 3.6 (Pentecoste, CE) | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353144771/large.jpg",
+          "alt": "Uma lagartixa de perfil sobre a borda de uma pedra cinza, com o corpo baixo e a cauda comprida estendida para trás. Tem o dorso marrom-escuro com uma listra clara na lateral, e ao fundo há folhas verdes desfocadas.\n\nFoto: Salomão Janderson Ferreira Bispo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/200187347"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A área de um macho pode se sobrepor à de até sete fêmeas, e machos maiores se associam a mais fêmeas.",
+          "resposta": "📚 Fonte: Dissertação UERJ (Passos, 2014)\nhttps://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 Salomão Janderson Ferreira Bispo (CC BY)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 A área de um macho pode se sobrepor à de até sete fêmeas, e machos maiores se associam a mais fêmeas.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Ceará, cada macho estava associado em média a 1,5 fêmea. Pela sobreposição das áreas de vida, o autor sugere um sistema de acasalamento poligínico, em que um macho se associa a mais de uma fêmea.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Ceará, cada macho estava associado em média a 1,5 fêmea. Pela sobreposição das áreas de vida, o autor sugere um sistema de acasalamento poligínico, em que um macho se associa a mais de uma fêmea.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Ceará, cada macho estava associado em média a 1,5 fêmea. Pela sobreposição das áreas de vida, o autor sugere um sistema de acasalamento poligínico, em que um macho se associa a mais de uma fêmea.\n\n📚 Fontes:\nDissertação UERJ (Passos, 2014): https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf\nDissertação UERJ (Passos, 2014): https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf\n📷 Salomão Janderson Ferreira Bispo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "As fêmeas fazem desovas comunais, e as fendas das rochas servem tanto de esconderijo quanto de lugar para os ovos.",
+      "longo": "Num estudo no Ceará, as áreas de vida das fêmeas se sobrepuseram mais entre si do que as dos machos. O autor sugere que a oferta de fissuras, usadas também para pôr os ovos, ajuda a explicar essa sobreposição.",
+      "fontes": [
+        {
+          "titulo": "Dissertação UERJ (Passos, 2014)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf",
+          "trecho": "o reduzido tamanho de ninhada, com apenas dois ovos (Vitt 1981; Vitt e Price 1982), e a realização de desovas em oviposições comunais (Vitt e Goldberg 1983)",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Dissertação UERJ (Passos, 2014)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf",
+          "trecho": "o uso de fissuras rochosas serve não somente como refúgio contra predadores, mas também como sítios de oviposição (Vitt e Goldberg 1983)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Passos 2014, seção 1.1 e Discussão 3.6 (citando Vitt & Goldberg 1983); Resumo: proporção de sobreposição maior entre pares de fêmeas e menor entre pares de machos | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661643147/large.jpg",
+          "alt": "Uma lagartixa escura, com listras claras ao longo do corpo, sobe uma rocha alaranjada segurando na boca um fruto pequeno de cor rosa-avermelhada. Em volta há terra escura, galhos secos e sombras de ramos sobre a pedra.\n\nFoto: vitordematos12 (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/362516960"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas fazem desovas comunais, e as fendas das rochas servem tanto de esconderijo quanto de lugar para os ovos.",
+          "resposta": "📚 Fonte: Dissertação UERJ (Passos, 2014)\nhttps://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 vitordematos12 (CC BY-SA)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 As fêmeas fazem desovas comunais, e as fendas das rochas servem tanto de esconderijo quanto de lugar para os ovos.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Ceará, as áreas de vida das fêmeas se sobrepuseram mais entre si do que as dos machos. O autor sugere que a oferta de fissuras, usadas também para pôr os ovos, ajuda a explicar essa sobreposição.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Ceará, as áreas de vida das fêmeas se sobrepuseram mais entre si do que as dos machos. O autor sugere que a oferta de fissuras, usadas também para pôr os ovos, ajuda a explicar essa sobreposição.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Ceará, as áreas de vida das fêmeas se sobrepuseram mais entre si do que as dos machos. O autor sugere que a oferta de fissuras, usadas também para pôr os ovos, ajuda a explicar essa sobreposição.\n\n📚 Fontes:\nDissertação UERJ (Passos, 2014): https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf\nDissertação UERJ (Passos, 2014): https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf\n📷 vitordematos12 (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Vive na Caatinga, que entre os grandes biomas brasileiros é o que tem a menor porcentagem de áreas protegidas por lei.",
+      "longo": "Um estudo genético de 2015 achou linhagens escondidas no grupo da lagartixa-do-lajedo. Os autores dizem que rever a classificação do grupo vai exigir reavaliar a conservação das espécies, que por ora não parecem sob grande ameaça.",
+      "fontes": [
+        {
+          "titulo": "BMC Evolutionary Biology (Werneck et al., 2015)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4494643/",
+          "trecho": "the Caatinga has the smallest percentage of areas under legal protection among any major Brazilian biome",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "BMC Evolutionary Biology (Werneck et al., 2015)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4494643/",
+          "trecho": "will also require conservation reassessment of its constituent taxa",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "BMC Evolutionary Biology (Werneck et al., 2015)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4494643/",
+          "trecho": "species in this group do not seem to be under major population viability threats at present time",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Werneck et al. 2015, Introdução/Discussão (proteção legal da Caatinga; reavaliação de conservação dos táxons do grupo após a revisão taxonômica) | validador: a reavaliação viria da revisão da classificação, e faltava dizer que o grupo não parece sob grande ameaça hoje"
+      },
+      "id": "lagartixa-do-lajedo-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29844927/large.jpeg",
+          "alt": "Vista de cima de uma lagartixa de corpo achatado parada sobre uma rocha cinza e áspera, com as patas abertas e a cauda longa e fina estendida. O dorso tem faixas escuras, uma listra alaranjada e reflexos azulados, e a barriga é clara.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/19359039"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive na Caatinga, que entre os grandes biomas brasileiros é o que tem a menor porcentagem de áreas protegidas por lei.",
+          "resposta": "📚 Fonte: BMC Evolutionary Biology (Werneck et al., 2015)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4494643/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Vive na Caatinga, que entre os grandes biomas brasileiros é o que tem a menor porcentagem de áreas protegidas por lei.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo genético de 2015 achou linhagens escondidas no grupo da lagartixa-do-lajedo. Os autores dizem que rever a classificação do grupo vai exigir reavaliar a conservação das espécies, que por ora não parecem sob grande ameaça.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo genético de 2015 achou linhagens escondidas no grupo da lagartixa-do-lajedo. Os autores dizem que rever a classificação do grupo vai exigir reavaliar a conservação das espécies, que por ora não parecem sob grande ameaça.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo genético de 2015 achou linhagens escondidas no grupo da lagartixa-do-lajedo. Os autores dizem que rever a classificação do grupo vai exigir reavaliar a conservação das espécies, que por ora não parecem sob grande ameaça.\n\n📚 Fontes:\nBMC Evolutionary Biology (Werneck et al., 2015): https://pmc.ncbi.nlm.nih.gov/articles/PMC4494643/\nBMC Evolutionary Biology (Werneck et al., 2015): https://pmc.ncbi.nlm.nih.gov/articles/PMC4494643/\nBMC Evolutionary Biology (Werneck et al., 2015): https://pmc.ncbi.nlm.nih.gov/articles/PMC4494643/\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Num parque nacional em Sergipe, foi vista ocupando pontes de madeira e o concreto de casas abandonadas.",
+      "longo": "No Parque Nacional Serra de Itabaiana, 4,5% dos registros foram sobre concreto de construções do parque. Os pesquisadores dizem que ainda é cedo para afirmar que mudanças feitas por humanos favoreçam a espécie.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Biology and Conservation (Caldas et al., 2015)",
+          "url": "https://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474",
+          "trecho": "T. semitaeniatus foi visto colonizando alguns ambientes como pontes de madeira e substratos de concreto de residências abandonadas.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Caldas et al. 2015, Resultados (concreto de construções antrópicas: 4,48%, n = 119) e Discussão ('Ainda é cedo para afirmar que mudanças antrópicas poderiam favorecer essa espécie') | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30023197/large.jpeg",
+          "alt": "Uma lagartixa pequena e escura, com uma listra amarelada de cada lado do dorso e pontinhos claros, está sobre uma laje de pedra clara e granulada. A cauda faz uma curva para o lado.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19509772"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num parque nacional em Sergipe, foi vista ocupando pontes de madeira e o concreto de casas abandonadas.",
+          "resposta": "📚 Fonte: Neotropical Biology and Conservation (Caldas et al., 2015)\nhttps://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Num parque nacional em Sergipe, foi vista ocupando pontes de madeira e o concreto de casas abandonadas.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Nacional Serra de Itabaiana, 4,5% dos registros foram sobre concreto de construções do parque. Os pesquisadores dizem que ainda é cedo para afirmar que mudanças feitas por humanos favoreçam a espécie.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Nacional Serra de Itabaiana, 4,5% dos registros foram sobre concreto de construções do parque. Os pesquisadores dizem que ainda é cedo para afirmar que mudanças feitas por humanos favoreçam a espécie.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Parque Nacional Serra de Itabaiana, 4,5% dos registros foram sobre concreto de construções do parque. Os pesquisadores dizem que ainda é cedo para afirmar que mudanças feitas por humanos favoreçam a espécie.\n\n📚 Fontes:\nNeotropical Biology and Conservation (Caldas et al., 2015): https://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Plantas formam quase 30% do volume da dieta dela na Caatinga, segundo um estudo de 1995.",
+      "longo": "O dado é de Laurie Vitt e foi citado por pesquisadores que a viram comendo arilos de sementes. Eles lembram que arilos costumam ser ricos em gordura e podem ser um alimento nutritivo no semiárido, onde os recursos podem ser limitados.",
+      "fontes": [
+        {
+          "titulo": "Cuadernos de Herpetología (Ribeiro et al., 2008)",
+          "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/6468/Documento_completo.pdf?sequence=1&isAllowed=y",
+          "trecho": "plant material constitutes nearly 30% by volume of the diet of T. semitaeniatus and more than 63% of the diet of T. hispidus in caatinga (Vitt, 1995)",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Cuadernos de Herpetología (Ribeiro et al., 2008)",
+          "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/6468/Documento_completo.pdf?sequence=1&isAllowed=y",
+          "trecho": "Seed arils are generally rich in lipids and likely offer a highly nutritious food source to the lizards, particularly in semi-arid environments where resources may be limited",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ribeiro, Gogliath & Freire 2008, texto da nota (citando Vitt 1995 e Horvitz 1981); o estudo de Vitt 1995 não foi aberto | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353144771/large.jpg",
+          "alt": "Uma lagartixa de perfil sobre a borda de uma pedra cinza, com o corpo baixo e a cauda comprida estendida para trás. Tem o dorso marrom-escuro com uma listra clara na lateral, e ao fundo há folhas verdes desfocadas.\n\nFoto: Salomão Janderson Ferreira Bispo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/200187347"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Plantas formam quase 30% do volume da dieta dela na Caatinga, segundo um estudo de 1995.",
+          "resposta": "📚 Fonte: Cuadernos de Herpetología (Ribeiro et al., 2008)\nhttps://sedici.unlp.edu.ar/bitstream/handle/10915/6468/Documento_completo.pdf?sequence=1&isAllowed=y\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 Salomão Janderson Ferreira Bispo (CC BY)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Plantas formam quase 30% do volume da dieta dela na Caatinga, segundo um estudo de 1995.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de Laurie Vitt e foi citado por pesquisadores que a viram comendo arilos de sementes. Eles lembram que arilos costumam ser ricos em gordura e podem ser um alimento nutritivo no semiárido, onde os recursos podem ser limitados.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de Laurie Vitt e foi citado por pesquisadores que a viram comendo arilos de sementes. Eles lembram que arilos costumam ser ricos em gordura e podem ser um alimento nutritivo no semiárido, onde os recursos podem ser limitados.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de Laurie Vitt e foi citado por pesquisadores que a viram comendo arilos de sementes. Eles lembram que arilos costumam ser ricos em gordura e podem ser um alimento nutritivo no semiárido, onde os recursos podem ser limitados.\n\n📚 Fontes:\nCuadernos de Herpetología (Ribeiro et al., 2008): https://sedici.unlp.edu.ar/bitstream/handle/10915/6468/Documento_completo.pdf?sequence=1&isAllowed=y\nCuadernos de Herpetología (Ribeiro et al., 2008): https://sedici.unlp.edu.ar/bitstream/handle/10915/6468/Documento_completo.pdf?sequence=1&isAllowed=y\n📷 Salomão Janderson Ferreira Bispo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Caça de tocaia, mas se mexe mais que a parente Tropidurus hispidus e dá botes rápidos até em moscas.",
+      "longo": "No Seridó (RN), em observações de 10 minutos, ela fez mais movimentos e atacou mais presas que a T. hispidus, sobretudo na estação chuvosa. Mesmo assim, ficou parada, em média, mais de 580 dos 600 segundos.",
+      "fontes": [
+        {
+          "titulo": "Zoologia (Kolodiuk et al., 2009)",
+          "url": "https://scielo.br/j/zool/a/gjfQB7qf9XNdDk7g9yXFgSs/?lang=en",
+          "trecho": "Tropidurus semitaeniatus displayed a larger mean number of movements (9.8 ± 1.2) and attacks on preys (1.7 ± 0.3)",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Iheringia (Ribeiro & Freire, 2011)",
+          "url": "https://www.scielo.br/j/isz/a/FPYdQXvfVbcZZzpDCY7Bcrv/?lang=en",
+          "trecho": "Although both lizards are sit-and-wait foragers, T. semitaeniatus is more active than T. hispidus ... also uses rapid movements to attack highly mobile prey such as flies",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Kolodiuk, Ribeiro & Freire 2009, resumo (ESEC Seridó; amostras focais de 10 min; 587 ± 2,1 s parada); Ribeiro & Freire 2011, resumo e Discussão. Atenção: os Resultados de Kolodiuk dão 11,2 movimentos e 1,5 ataques, diferentes do resumo; usei os números do resumo, que é o trecho citado | validador: retirados os números em que resumo (9,8 e 1,7) e Resultados (11,2 e 1,5) divergem; 'mais de 580 s' vale para os dois (587 e 583,4)"
+      },
+      "id": "lagartixa-do-lajedo-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661643147/large.jpg",
+          "alt": "Uma lagartixa escura, com listras claras ao longo do corpo, sobe uma rocha alaranjada segurando na boca um fruto pequeno de cor rosa-avermelhada. Em volta há terra escura, galhos secos e sombras de ramos sobre a pedra.\n\nFoto: vitordematos12 (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/362516960"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça de tocaia, mas se mexe mais que a parente Tropidurus hispidus e dá botes rápidos até em moscas.",
+          "resposta": "📚 Fonte: Zoologia (Kolodiuk et al., 2009)\nhttps://scielo.br/j/zool/a/gjfQB7qf9XNdDk7g9yXFgSs/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 vitordematos12 (CC BY-SA)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Caça de tocaia, mas se mexe mais que a parente Tropidurus hispidus e dá botes rápidos até em moscas.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Seridó (RN), em observações de 10 minutos, ela fez mais movimentos e atacou mais presas que a T. hispidus, sobretudo na estação chuvosa. Mesmo assim, ficou parada, em média, mais de 580 dos 600 segundos.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Seridó (RN), em observações de 10 minutos, ela fez mais movimentos e atacou mais presas que a T. hispidus, sobretudo na estação chuvosa. Mesmo assim, ficou parada, em média, mais de 580 dos 600 segundos.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Seridó (RN), em observações de 10 minutos, ela fez mais movimentos e atacou mais presas que a T. hispidus, sobretudo na estação chuvosa. Mesmo assim, ficou parada, em média, mais de 580 dos 600 segundos.\n\n📚 Fontes:\nZoologia (Kolodiuk et al., 2009): https://scielo.br/j/zool/a/gjfQB7qf9XNdDk7g9yXFgSs/?lang=en\nIheringia (Ribeiro & Freire, 2011): https://www.scielo.br/j/isz/a/FPYdQXvfVbcZZzpDCY7Bcrv/?lang=en\n📷 vitordematos12 (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Os machos são maiores que as fêmeas e podem chegar a 20 cm de comprimento total.",
+      "longo": "Em Pentecoste (CE), o corpo dos machos, medido do focinho à cloaca, teve em média 7,7 cm, contra 6,6 cm das fêmeas e 4,8 cm dos jovens. É considerada uma espécie relativamente pequena.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Biology and Conservation (Caldas et al., 2015)",
+          "url": "https://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474",
+          "trecho": "É uma espécie relativamente pequena, com os machos podendo alcançar 20 cm de comprimento total (Freitas e Silva, 2007).",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Dissertação UERJ (Passos, 2014)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf",
+          "trecho": "Os machos (76,8 ± 6,7 mm; 61,0 – 83,4 mm; n = 10) foram maiores do que as fêmeas (66,2 ± 3,8 mm ...) que, por sua vez, foram maiores que os jovens (47,5 ± 7,7 mm",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Caldas et al. 2015, Introdução; Passos 2014, Resultados 2.2 (comprimento rostro-cloacal) | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29844927/large.jpeg",
+          "alt": "Vista de cima de uma lagartixa de corpo achatado parada sobre uma rocha cinza e áspera, com as patas abertas e a cauda longa e fina estendida. O dorso tem faixas escuras, uma listra alaranjada e reflexos azulados, e a barriga é clara.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/19359039"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos são maiores que as fêmeas e podem chegar a 20 cm de comprimento total.",
+          "resposta": "📚 Fonte: Neotropical Biology and Conservation (Caldas et al., 2015)\nhttps://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 Os machos são maiores que as fêmeas e podem chegar a 20 cm de comprimento total.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Pentecoste (CE), o corpo dos machos, medido do focinho à cloaca, teve em média 7,7 cm, contra 6,6 cm das fêmeas e 4,8 cm dos jovens. É considerada uma espécie relativamente pequena.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Pentecoste (CE), o corpo dos machos, medido do focinho à cloaca, teve em média 7,7 cm, contra 6,6 cm das fêmeas e 4,8 cm dos jovens. É considerada uma espécie relativamente pequena.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Pentecoste (CE), o corpo dos machos, medido do focinho à cloaca, teve em média 7,7 cm, contra 6,6 cm das fêmeas e 4,8 cm dos jovens. É considerada uma espécie relativamente pequena.\n\n📚 Fontes:\nNeotropical Biology and Conservation (Caldas et al., 2015): https://revistas.unisinos.br/index.php/neotropical/article/download/nbc.2015.102.04/4696/31474\nDissertação UERJ (Passos, 2014): https://www.bdtd.uerj.br:8443/bitstream/1/5839/1/DanielPassos_2014_Dissert_Final_.pdf\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "O nome científico vem do latim semi, metade, e taeniatus, que tem fita ou faixa.",
+      "longo": "Ela foi descrita por Spix em 1825 como Agama semitaeniatus, com localidade-tipo na Bahia. Depois passou pelo gênero Platynotus, nome que já pertencia a um gênero de besouros.",
+      "fontes": [
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=semitaeniatus",
+          "trecho": "Named after Latin semi-, half, partly + Latin taeniatus, having a, provided with a ribbon, tape or band.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=semitaeniatus",
+          "trecho": "Agama semitaeniatus SPIX 1825: 13 ... Platynotus semitaeniatus WAGLER 1830 ... RODRIGUES (1984) noted that Platynotus is pre-occupied by a genus in Coleoptera.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reptile Database: Etymology, Synonym, Type locality ('in campis montosis Sincura provincie Bahiae'; Sincorá Velho, Bahia, segundo Rodrigues 1984) e Comment | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30023197/large.jpeg",
+          "alt": "Uma lagartixa pequena e escura, com uma listra amarelada de cada lado do dorso e pontinhos claros, está sobre uma laje de pedra clara e granulada. A cauda faz uma curva para o lado.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/19509772"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico vem do latim semi, metade, e taeniatus, que tem fita ou faixa.",
+          "resposta": "📚 Fonte: The Reptile Database\nhttps://reptile-database.reptarium.cz/species?genus=Tropidurus&species=semitaeniatus\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 O nome científico vem do latim semi, metade, e taeniatus, que tem fita ou faixa.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela foi descrita por Spix em 1825 como Agama semitaeniatus, com localidade-tipo na Bahia. Depois passou pelo gênero Platynotus, nome que já pertencia a um gênero de besouros.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela foi descrita por Spix em 1825 como Agama semitaeniatus, com localidade-tipo na Bahia. Depois passou pelo gênero Platynotus, nome que já pertencia a um gênero de besouros.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela foi descrita por Spix em 1825 como Agama semitaeniatus, com localidade-tipo na Bahia. Depois passou pelo gênero Platynotus, nome que já pertencia a um gênero de besouros.\n\n📚 Fontes:\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=semitaeniatus\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Tropidurus&species=semitaeniatus\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "As fêmeas se reproduzem do meio da seca ao começo das chuvas, mas os machos têm espermatozoides o ano todo.",
+      "longo": "No Seridó (RN), a atividade reprodutiva das fêmeas foi influenciada pela chuva. Os autores sugerem que o ciclo acompanha condições boas para o desenvolvimento dos embriões e para a sobrevivência dos filhotes, sobretudo na estação chuvosa, que pode oferecer mais alimento.",
+      "fontes": [
+        {
+          "titulo": "Rev. Chilena de Historia Natural (Ribeiro et al., 2012)",
+          "url": "https://www.redalyc.org/pdf/3699/369944302005.pdf",
+          "trecho": "the females were reproductively active from the middle of the dry season to the beginning of the rainy season ... males exhibited spermatozoa in their testes throughout the year",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ribeiro, Silva & Freire 2012, resumo (ESEC Seridó, out/2006–mai/2008; vale para T. hispidus e T. semitaeniatus) | validador: conferido na fonte (atômico)"
+      },
+      "id": "lagartixa-do-lajedo-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353144771/large.jpg",
+          "alt": "Uma lagartixa de perfil sobre a borda de uma pedra cinza, com o corpo baixo e a cauda comprida estendida para trás. Tem o dorso marrom-escuro com uma listra clara na lateral, e ao fundo há folhas verdes desfocadas.\n\nFoto: Salomão Janderson Ferreira Bispo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/200187347"
+        },
+        "bluesky": {
+          "principal": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas se reproduzem do meio da seca ao começo das chuvas, mas os machos têm espermatozoides o ano todo.",
+          "resposta": "📚 Fonte: Rev. Chilena de Historia Natural (Ribeiro et al., 2012)\nhttps://www.redalyc.org/pdf/3699/369944302005.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/38975\n📷 Salomão Janderson Ferreira Bispo (CC BY)"
+        },
+        "x": "🦎 Lagartixa-do-lajedo (Tropidurus semitaeniatus)\n\n💡 As fêmeas se reproduzem do meio da seca ao começo das chuvas, mas os machos têm espermatozoides o ano todo.",
+        "threads": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Seridó (RN), a atividade reprodutiva das fêmeas foi influenciada pela chuva. Os autores sugerem que o ciclo acompanha condições boas para o desenvolvimento dos embriões e para a sobrevivência dos filhotes, sobretudo na estação chuvosa, que pode oferecer mais alimento.",
+        "mastodon": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Seridó (RN), a atividade reprodutiva das fêmeas foi influenciada pela chuva. Os autores sugerem que o ciclo acompanha condições boas para o desenvolvimento dos embriões e para a sobrevivência dos filhotes, sobretudo na estação chuvosa, que pode oferecer mais alimento.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Lagartixa-do-lajedo\n🔬 Tropidurus semitaeniatus\n🌳 Caatinga · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Seridó (RN), a atividade reprodutiva das fêmeas foi influenciada pela chuva. Os autores sugerem que o ciclo acompanha condições boas para o desenvolvimento dos embriões e para a sobrevivência dos filhotes, sobretudo na estação chuvosa, que pode oferecer mais alimento.\n\n📚 Fontes:\nRev. Chilena de Historia Natural (Ribeiro et al., 2012): https://www.redalyc.org/pdf/3699/369944302005.pdf\n📷 Salomão Janderson Ferreira Bispo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "ids": {
+    "jbrj": "79815",
+    "inaturalist": 38975,
+    "wikidata": "Q3540757"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 35.8,
+        "unidade": "g",
+        "nota": "estimada por equação alométrica comprimento→massa (Feldman et al. 2016, equação de Tropiduridae (Sensu stricto)); não é pesagem",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento_rostro_cloaca",
+        "valor": 10,
+        "unidade": "cm",
+        "nota": "convertido de mm",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 2.02,
+        "unidade": "ovos ou filhotes por ninhada",
+        "nota": "média da faixa 1.63–2.4 da fonte",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "onívoro",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "saxícola (rochas)",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "diurna",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "nota": "categoria única da fonte (Diurnal/Nocturnal/Cathemeral/Crepuscular): falso = não é a principal",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

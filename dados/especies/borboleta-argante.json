@@ -1,0 +1,763 @@
+{
+  "id": "borboleta-argante",
+  "nome": "borboleta-argante",
+  "artigo": "a",
+  "cientifico": "Phoebis argante",
+  "grupo": "inseto",
+  "emoji": "🦋",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "mariposa",
+    "borboleta"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Não avaliada (NE): o gênero Phoebis e a família Pieridae não aparecem no texto da Portaria MMA 1.704/2026 (busca por 'phoebis' e 'pieridae' na cópia local lotes/fotos-tmp/_p1704.txt, 18/12/2026), e a espécie não está na cópia local da lista do Livro Vermelho do ICMBio no SiBBr (fontes/sibbr-cache/drt1572557301581.json, busca por 'Phoebis'). A base não trazia pista de status. Nome popular: o Catálogo Taxonômico da Fauna do Brasil (id 150963) só dá 'mariposa' e 'borboleta', genéricos (e 'mariposa' é enganoso: é uma borboleta da família Pieridae); não achei nome popular específico em português com fonte, por isso usei 'borboleta-argante' (do epíteto). Em inglês é 'apricot sulphur'. Biomas: o Catálogo da Fauna não traz domínios para a espécie; usei Amazônia e Mata Atlântica pelos exemplares listados por D'Almeida (1940): Pará (Óbidos, rio Cuminá, Belém), Acre (Xapuri) e Rio de Janeiro (Jacarepaguá, Angra dos Reis, Niterói); há também exemplares de São Paulo (Presidente Venceslau) e do Rio Grande do Sul (Colônia Guarani). Não pus Cerrado, Caatinga, Pantanal nem Pampa por falta de fonte que eu tenha aberto. Endemismo: não endêmica (ocorre do sul dos EUA ao norte da Argentina, D'Almeida 1940)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110333639/large.jpg",
+      "autor": "Dan Riley",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/68182760",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Dezenas de borboletas pousadas juntas no chão de terra entre folhas secas, todas de asas fechadas. Algumas são amarelo-ouro ou alaranjadas e muitas são verde-claras, num grupo misto."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160176874/large.jpeg",
+      "autor": "Carlos Otávio Gussoni",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/96418233",
+      "largura": 2022,
+      "altura": 1444,
+      "descricao": "Uma borboleta amarela de asas fechadas, com pequenas manchas marrons, pousa numa flor de longos filamentos brancos. Em volta há folhas verde-escuras e um cacho de botões verdes."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758523553/large.jpg",
+      "autor": "Lindolfo Souto",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/412249592",
+      "largura": 2048,
+      "altura": 1404,
+      "descricao": "Um grupo de borboletas amarelas pousadas no barro úmido à beira de um riacho, quase todas de asas fechadas. Uma delas voa de asas abertas, mostrando o lado de cima amarelo-laranja."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533005156/large.jpg",
+      "autor": "Laura Gaudette",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/296045139",
+      "largura": 1881,
+      "altura": 1881,
+      "descricao": "Close de várias borboletas amarelas de asas fechadas, pousadas lado a lado na areia grossa. A face de baixo das asas tem pequenas manchas e riscos marrons, e numa delas aparece uma borda laranja."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "ciencia",
+      "curto": "Num teste na Costa Rica, lagartinhas recém-nascidas que só tinham folhas velhas da planta morreram todas em dois dias.",
+      "longo": "Dez lagartas recém-saídas do ovo receberam folhas maduras de Cassia fructicosa no fim da estação seca: algumas roeram as bordas, mas todas morreram em dois dias. Outras dez, criadas nos brotos onde os ovos tinham sido postos, se desenvolveram normalmente.",
+      "fontes": [
+        {
+          "titulo": "Journal of the Lepidopterists' Society (Young, 1983)",
+          "url": "https://images.peabody.yale.edu/lepsoc/jls/1980s/1983/1983-37(4)313-Young.pdf",
+          "trecho": "When 10 newly hatched first-instar larvae of P. argante were offered the old leaves of C. fructicosa ... some larvae nibbled at the edges of leaves, but all died within two days.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF de Young 1983 (J. Lepid. Soc. 37(4): 313-317), extraído com pdftotext: teste com 10 larvas em folhas velhas (todas morreram em 2 dias) e 10 em brotos (todas normais), Finca La Tigra, Costa Rica | validador: conferido na fonte (atômico)"
+      },
+      "id": "borboleta-argante-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110333639/large.jpg",
+          "alt": "Dezenas de borboletas pousadas juntas no chão de terra entre folhas secas, todas de asas fechadas. Algumas são amarelo-ouro ou alaranjadas e muitas são verde-claras, num grupo misto.\n\nFoto: Dan Riley (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68182760"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Num teste na Costa Rica, lagartinhas recém-nascidas que só tinham folhas velhas da planta morreram todas em dois dias.",
+          "resposta": "📚 Fonte: Journal of the Lepidopterists' Society (Young, 1983)\nhttps://images.peabody.yale.edu/lepsoc/jls/1980s/1983/1983-37(4)313-Young.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Dan Riley (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 Num teste na Costa Rica, lagartinhas recém-nascidas que só tinham folhas velhas da planta morreram todas em dois dias.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Dez lagartas recém-saídas do ovo receberam folhas maduras de Cassia fructicosa no fim da estação seca: algumas roeram as bordas, mas todas morreram em dois dias. Outras dez, criadas nos brotos onde os ovos tinham sido postos, se desenvolveram normalmente.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Dez lagartas recém-saídas do ovo receberam folhas maduras de Cassia fructicosa no fim da estação seca: algumas roeram as bordas, mas todas morreram em dois dias. Outras dez, criadas nos brotos onde os ovos tinham sido postos, se desenvolveram normalmente.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Dez lagartas recém-saídas do ovo receberam folhas maduras de Cassia fructicosa no fim da estação seca: algumas roeram as bordas, mas todas morreram em dois dias. Outras dez, criadas nos brotos onde os ovos tinham sido postos, se desenvolveram normalmente.\n\n📚 Fontes:\nJournal of the Lepidopterists' Society (Young, 1983): https://images.peabody.yale.edu/lepsoc/jls/1980s/1983/1983-37(4)313-Young.pdf\n📷 Dan Riley (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "O macho tem as asas de um amarelo-laranja vivo, com um reflexo róseo-violáceo por toda a superfície.",
+      "longo": "A descrição é de uma revisão do gênero publicada pelo Museu Paulista em 1940. A fêmea, segundo o mesmo trabalho, é de um amarelo-alaranjado bem mais claro, com uma borda escura estreita na ponta das asas da frente.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Zoologia (D'Almeida, 1940)",
+          "url": "https://periodicos.usp.br/azmz/article/download/207319/190641/602818",
+          "trecho": "Macho. Asas anteriores com 33 mm. de comprimento. Asas inteiramente de um amarelo laranja vivo com reflexo de um roseo violaceo sobre toda a superficie",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "D'Almeida 1940, Revisão do gênero Phoebis (Arq. Zool. Est. S. Paulo 1: 67-152), descrição do macho e da fêmea de P. argante argante (p. 93-94); PDF do portal de periódicos da USP extraído com pdftotext (OCR sem acentos)"
+      },
+      "id": "borboleta-argante-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160176874/large.jpeg",
+          "alt": "Uma borboleta amarela de asas fechadas, com pequenas manchas marrons, pousa numa flor de longos filamentos brancos. Em volta há folhas verde-escuras e um cacho de botões verdes.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/96418233"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 O macho tem as asas de um amarelo-laranja vivo, com um reflexo róseo-violáceo por toda a superfície.",
+          "resposta": "📚 Fonte: Arquivos de Zoologia (D'Almeida, 1940)\nhttps://periodicos.usp.br/azmz/article/download/207319/190641/602818\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 O macho tem as asas de um amarelo-laranja vivo, com um reflexo róseo-violáceo por toda a superfície.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A descrição é de uma revisão do gênero publicada pelo Museu Paulista em 1940. A fêmea, segundo o mesmo trabalho, é de um amarelo-alaranjado bem mais claro, com uma borda escura estreita na ponta das asas da frente.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A descrição é de uma revisão do gênero publicada pelo Museu Paulista em 1940. A fêmea, segundo o mesmo trabalho, é de um amarelo-alaranjado bem mais claro, com uma borda escura estreita na ponta das asas da frente.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A descrição é de uma revisão do gênero publicada pelo Museu Paulista em 1940. A fêmea, segundo o mesmo trabalho, é de um amarelo-alaranjado bem mais claro, com uma borda escura estreita na ponta das asas da frente.\n\n📚 Fontes:\nArquivos de Zoologia (D'Almeida, 1940): https://periodicos.usp.br/azmz/article/download/207319/190641/602818\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Os machos se juntam em grandes grupos, com outras espécies de borboletas, para beber água com minerais na areia úmida.",
+      "longo": "Entre as companheiras desses grupos estão espécies como Phoebis sennae, Rhabdodryas trite e Aphrissa statira. Fora dessas reuniões, ela costuma ser solitária.",
+      "fontes": [
+        {
+          "titulo": "UWI – Guia de animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf",
+          "trecho": "Males habitually gather in large groups along with other species ... to feed by drinking water that contain minerals from damp sand",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia online da University of the West Indies (Wiltshire, 2016), seções Food and Feeding e Population Ecology and Behaviour | validador: conferido na fonte (atômico)"
+      },
+      "id": "borboleta-argante-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758523553/large.jpg",
+          "alt": "Um grupo de borboletas amarelas pousadas no barro úmido à beira de um riacho, quase todas de asas fechadas. Uma delas voa de asas abertas, mostrando o lado de cima amarelo-laranja.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/412249592"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Os machos se juntam em grandes grupos, com outras espécies de borboletas, para beber água com minerais na areia úmida.",
+          "resposta": "📚 Fonte: UWI – Guia de animais de Trinidad e Tobago\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 Os machos se juntam em grandes grupos, com outras espécies de borboletas, para beber água com minerais na areia úmida.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Entre as companheiras desses grupos estão espécies como Phoebis sennae, Rhabdodryas trite e Aphrissa statira. Fora dessas reuniões, ela costuma ser solitária.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Entre as companheiras desses grupos estão espécies como Phoebis sennae, Rhabdodryas trite e Aphrissa statira. Fora dessas reuniões, ela costuma ser solitária.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Entre as companheiras desses grupos estão espécies como Phoebis sennae, Rhabdodryas trite e Aphrissa statira. Fora dessas reuniões, ela costuma ser solitária.\n\n📚 Fontes:\nUWI – Guia de animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Não há cortejo: o acasalamento começa quando o macho intercepta a fêmea em pleno voo.",
+      "longo": "A informação é de um guia de animais da Universidade das Índias Ocidentais, em Trinidad e Tobago. O guia lembra que ela passa por quatro fases: ovo, lagarta, crisálida e adulto.",
+      "fontes": [
+        {
+          "titulo": "UWI – Guia de animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf",
+          "trecho": "Copulation in these butterflies occur by the males intercepting the females in mid-flight. No courtship takes place.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia UWI (Wiltshire, 2016), seção Reproduction: interceptação em voo, sem corte; quatro fases (egg, caterpillar, pupa, adult) | validador: conferido na fonte (atômico)"
+      },
+      "id": "borboleta-argante-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533005156/large.jpg",
+          "alt": "Close de várias borboletas amarelas de asas fechadas, pousadas lado a lado na areia grossa. A face de baixo das asas tem pequenas manchas e riscos marrons, e numa delas aparece uma borda laranja.\n\nFoto: Laura Gaudette (CC BY), via iNaturalist: https://www.inaturalist.org/observations/296045139"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Não há cortejo: o acasalamento começa quando o macho intercepta a fêmea em pleno voo.",
+          "resposta": "📚 Fonte: UWI – Guia de animais de Trinidad e Tobago\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Laura Gaudette (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 Não há cortejo: o acasalamento começa quando o macho intercepta a fêmea em pleno voo.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A informação é de um guia de animais da Universidade das Índias Ocidentais, em Trinidad e Tobago. O guia lembra que ela passa por quatro fases: ovo, lagarta, crisálida e adulto.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A informação é de um guia de animais da Universidade das Índias Ocidentais, em Trinidad e Tobago. O guia lembra que ela passa por quatro fases: ovo, lagarta, crisálida e adulto.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A informação é de um guia de animais da Universidade das Índias Ocidentais, em Trinidad e Tobago. O guia lembra que ela passa por quatro fases: ovo, lagarta, crisálida e adulto.\n\n📚 Fontes:\nUWI – Guia de animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\n📷 Laura Gaudette (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "No Rio de Janeiro, costuma ter 12 gerações por ano e voa durante o ano inteiro.",
+      "longo": "Segundo a revisão de 1940, no Rio ela é muito comum de janeiro ao começo de abril e de maio a junho, fica mais rara até quase o fim de agosto e volta a ser comum daí até dezembro.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Zoologia (D'Almeida, 1940)",
+          "url": "https://periodicos.usp.br/azmz/article/download/207319/190641/602818",
+          "trecho": "Argante da geralmente no Rio 12 gerações por ano. Voa durante todo o ano, sendo muito comum em Janeiro, fevereiro, ate começos de abril",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "D'Almeida 1940, p. 104: 12 gerações por ano no Rio, voa o ano todo, meses de maior e menor abundância"
+      },
+      "id": "borboleta-argante-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110333639/large.jpg",
+          "alt": "Dezenas de borboletas pousadas juntas no chão de terra entre folhas secas, todas de asas fechadas. Algumas são amarelo-ouro ou alaranjadas e muitas são verde-claras, num grupo misto.\n\nFoto: Dan Riley (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68182760"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 No Rio de Janeiro, costuma ter 12 gerações por ano e voa durante o ano inteiro.",
+          "resposta": "📚 Fonte: Arquivos de Zoologia (D'Almeida, 1940)\nhttps://periodicos.usp.br/azmz/article/download/207319/190641/602818\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Dan Riley (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 No Rio de Janeiro, costuma ter 12 gerações por ano e voa durante o ano inteiro.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Segundo a revisão de 1940, no Rio ela é muito comum de janeiro ao começo de abril e de maio a junho, fica mais rara até quase o fim de agosto e volta a ser comum daí até dezembro.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Segundo a revisão de 1940, no Rio ela é muito comum de janeiro ao começo de abril e de maio a junho, fica mais rara até quase o fim de agosto e volta a ser comum daí até dezembro.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Segundo a revisão de 1940, no Rio ela é muito comum de janeiro ao começo de abril e de maio a junho, fica mais rara até quase o fim de agosto e volta a ser comum daí até dezembro.\n\n📚 Fontes:\nArquivos de Zoologia (D'Almeida, 1940): https://periodicos.usp.br/azmz/article/download/207319/190641/602818\n📷 Dan Riley (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "A crisálida pode ter duas cores bem diferentes: verde ou de um rosa puxado para o púrpura.",
+      "longo": "Na revisão de 1940, as crisálidas róseo-purpúreas mediam de 28 a 29 mm de comprimento, e as verde-claras, 30 mm, com manchas marrons.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Zoologia (D'Almeida, 1940)",
+          "url": "https://periodicos.usp.br/azmz/article/download/207319/190641/602818",
+          "trecho": "A crisalida apresenta duas sortes de coloração, uma verde, outra de um roseo tirante ao purpurino.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "D'Almeida 1940, p. 102: crisálida verde (30 mm, manchada de bruno) ou róseo-purpúrea (28-29 mm) | validador: conferido na fonte (atômico)"
+      },
+      "id": "borboleta-argante-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160176874/large.jpeg",
+          "alt": "Uma borboleta amarela de asas fechadas, com pequenas manchas marrons, pousa numa flor de longos filamentos brancos. Em volta há folhas verde-escuras e um cacho de botões verdes.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/96418233"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A crisálida pode ter duas cores bem diferentes: verde ou de um rosa puxado para o púrpura.",
+          "resposta": "📚 Fonte: Arquivos de Zoologia (D'Almeida, 1940)\nhttps://periodicos.usp.br/azmz/article/download/207319/190641/602818\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 A crisálida pode ter duas cores bem diferentes: verde ou de um rosa puxado para o púrpura.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Na revisão de 1940, as crisálidas róseo-purpúreas mediam de 28 a 29 mm de comprimento, e as verde-claras, 30 mm, com manchas marrons.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Na revisão de 1940, as crisálidas róseo-purpúreas mediam de 28 a 29 mm de comprimento, e as verde-claras, 30 mm, com manchas marrons.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Na revisão de 1940, as crisálidas róseo-purpúreas mediam de 28 a 29 mm de comprimento, e as verde-claras, 30 mm, com manchas marrons.\n\n📚 Fontes:\nArquivos de Zoologia (D'Almeida, 1940): https://periodicos.usp.br/azmz/article/download/207319/190641/602818\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Na seca, a fêmea percorre os galhos atrás de brotos novos e põe os ovos só neles, sem nem examinar as folhas velhas.",
+      "longo": "Num estudo na Costa Rica, os brotos escolhidos tinham de 4 a 10 mm, e uma fêmea podia deixar de 1 a 6 ovos numa mesma árvore por visita. Na estação chuvosa, ela também põe ovos em folhas novas já abertas.",
+      "fontes": [
+        {
+          "titulo": "Journal of the Lepidopterists' Society (Young, 1983)",
+          "url": "https://images.peabody.yale.edu/lepsoc/jls/1980s/1983/1983-37(4)313-Young.pdf",
+          "trecho": "A female butterfly weaves through the branches of the tree until it finds a new leaf bud and carefully places an egg on it",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Young 1983: brotos de 4-10 mm (n = 30), 1 a 6 ovos por árvore numa visita, borboletas nem 'inspecionam' as folhas velhas; na chuva, ovos em folhas novas expandidas"
+      },
+      "id": "borboleta-argante-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758523553/large.jpg",
+          "alt": "Um grupo de borboletas amarelas pousadas no barro úmido à beira de um riacho, quase todas de asas fechadas. Uma delas voa de asas abertas, mostrando o lado de cima amarelo-laranja.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/412249592"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Na seca, a fêmea percorre os galhos atrás de brotos novos e põe os ovos só neles, sem nem examinar as folhas velhas.",
+          "resposta": "📚 Fonte: Journal of the Lepidopterists' Society (Young, 1983)\nhttps://images.peabody.yale.edu/lepsoc/jls/1980s/1983/1983-37(4)313-Young.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 Na seca, a fêmea percorre os galhos atrás de brotos novos e põe os ovos só neles, sem nem examinar as folhas velhas.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Num estudo na Costa Rica, os brotos escolhidos tinham de 4 a 10 mm, e uma fêmea podia deixar de 1 a 6 ovos numa mesma árvore por visita. Na estação chuvosa, ela também põe ovos em folhas novas já abertas.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Num estudo na Costa Rica, os brotos escolhidos tinham de 4 a 10 mm, e uma fêmea podia deixar de 1 a 6 ovos numa mesma árvore por visita. Na estação chuvosa, ela também põe ovos em folhas novas já abertas.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Num estudo na Costa Rica, os brotos escolhidos tinham de 4 a 10 mm, e uma fêmea podia deixar de 1 a 6 ovos numa mesma árvore por visita. Na estação chuvosa, ela também põe ovos em folhas novas já abertas.\n\n📚 Fontes:\nJournal of the Lepidopterists' Society (Young, 1983): https://images.peabody.yale.edu/lepsoc/jls/1980s/1983/1983-37(4)313-Young.pdf\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Voa rápido e é conhecida como migrante: no Panamá, atravessa regularmente um lago do Canal rumo ao sul.",
+      "longo": "Um guia da Universidade das Índias Ocidentais registra essa migração regular sobre um lago do Canal do Panamá, em direção ao sul, citando um livro sobre migração animal (Dingle, 2014).",
+      "fontes": [
+        {
+          "titulo": "UWI – Guia de animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf",
+          "trecho": "These butterflies are swift flying and are known to be migrants. ... Regular migration is seen across Lake Gutan in the Panama Canal heading in the southerly direction",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia UWI (Wiltshire, 2016), seção Distribution, citando Dingle 2014"
+      },
+      "id": "borboleta-argante-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533005156/large.jpg",
+          "alt": "Close de várias borboletas amarelas de asas fechadas, pousadas lado a lado na areia grossa. A face de baixo das asas tem pequenas manchas e riscos marrons, e numa delas aparece uma borda laranja.\n\nFoto: Laura Gaudette (CC BY), via iNaturalist: https://www.inaturalist.org/observations/296045139"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Voa rápido e é conhecida como migrante: no Panamá, atravessa regularmente um lago do Canal rumo ao sul.",
+          "resposta": "📚 Fonte: UWI – Guia de animais de Trinidad e Tobago\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Laura Gaudette (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 Voa rápido e é conhecida como migrante: no Panamá, atravessa regularmente um lago do Canal rumo ao sul.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Um guia da Universidade das Índias Ocidentais registra essa migração regular sobre um lago do Canal do Panamá, em direção ao sul, citando um livro sobre migração animal (Dingle, 2014).",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Um guia da Universidade das Índias Ocidentais registra essa migração regular sobre um lago do Canal do Panamá, em direção ao sul, citando um livro sobre migração animal (Dingle, 2014).\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Um guia da Universidade das Índias Ocidentais registra essa migração regular sobre um lago do Canal do Panamá, em direção ao sul, citando um livro sobre migração animal (Dingle, 2014).\n\n📚 Fontes:\nUWI – Guia de animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\n📷 Laura Gaudette (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Machos e fêmeas já diferem na crisálida: no Equador, as de fêmeas tinham manchas pretas e as de machos eram verde-amareladas.",
+      "longo": "Os autores do estudo, de 2024, sugerem que essa diferença pode ajudar na camuflagem numa fase vulnerável ou ter relação com o padrão das asas do adulto.",
+      "fontes": [
+        {
+          "titulo": "Revista Chilena de Entomología (Padrón & Crespo-Ramírez, 2024)",
+          "url": "https://doaj.org/article/e23697938ecd45cbbb7a301c0bf95910",
+          "trecho": "female pupae displayed a heterogeneous color pattern with black spots, while male pupae were uniformly yellowish-green",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Padrón & Crespo-Ramírez 2024 (Rev. Chil. Entomol. 50(3): 487-498, DOI 10.35249/rche.50.3.24.08), lido pela API do DOAJ (a página do DOAJ deu 403 e o texto completo no biotaxa.org redirecionou para outro site)"
+      },
+      "id": "borboleta-argante-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110333639/large.jpg",
+          "alt": "Dezenas de borboletas pousadas juntas no chão de terra entre folhas secas, todas de asas fechadas. Algumas são amarelo-ouro ou alaranjadas e muitas são verde-claras, num grupo misto.\n\nFoto: Dan Riley (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68182760"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Machos e fêmeas já diferem na crisálida: no Equador, as de fêmeas tinham manchas pretas e as de machos eram verde-amareladas.",
+          "resposta": "📚 Fonte: Revista Chilena de Entomología (Padrón & Crespo-Ramírez, 2024)\nhttps://doaj.org/article/e23697938ecd45cbbb7a301c0bf95910\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Dan Riley (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 Machos e fêmeas já diferem na crisálida: no Equador, as de fêmeas tinham manchas pretas e as de machos eram verde-amareladas.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Os autores do estudo, de 2024, sugerem que essa diferença pode ajudar na camuflagem numa fase vulnerável ou ter relação com o padrão das asas do adulto.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Os autores do estudo, de 2024, sugerem que essa diferença pode ajudar na camuflagem numa fase vulnerável ou ter relação com o padrão das asas do adulto.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Os autores do estudo, de 2024, sugerem que essa diferença pode ajudar na camuflagem numa fase vulnerável ou ter relação com o padrão das asas do adulto.\n\n📚 Fontes:\nRevista Chilena de Entomología (Padrón & Crespo-Ramírez, 2024): https://doaj.org/article/e23697938ecd45cbbb7a301c0bf95910\n📷 Dan Riley (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "As lagartas só comem folhas novas, e a fêmea põe os ovos um a um nos brotos de leguminosas, sobretudo de ingazeiros.",
+      "longo": "A revisão do gênero publicada em 1940 cita também uma planta da família das caparáceas entre as escolhidas. No Equador, um estudo de 2024 identificou o ingá Inga edulis como planta hospedeira.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Zoologia (D'Almeida, 1940)",
+          "url": "https://periodicos.usp.br/azmz/article/download/207319/190641/602818",
+          "trecho": "A femea poe seus ovos soladamente nos renovos de uma Capparidaceae e de diversas leguminosas, sobretudo dos ingazeiros.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Revista Chilena de Entomología (Padrón & Crespo-Ramírez, 2024)",
+          "url": "https://doaj.org/article/e23697938ecd45cbbb7a301c0bf95910",
+          "trecho": "The host plant is identified as Inga edulis Mart. (Fabaceae), a leguminous tree widely distributed in the Neotropics",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "D'Almeida 1940, p. 100-101 ('elas só se alimentam das folhas novas'; ovos nos renovos de Capparidaceae e leguminosas, sobretudo ingazeiros); resumo de Padrón & Crespo-Ramírez 2024 pela API do DOAJ"
+      },
+      "id": "borboleta-argante-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160176874/large.jpeg",
+          "alt": "Uma borboleta amarela de asas fechadas, com pequenas manchas marrons, pousa numa flor de longos filamentos brancos. Em volta há folhas verde-escuras e um cacho de botões verdes.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/96418233"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 As lagartas só comem folhas novas, e a fêmea põe os ovos um a um nos brotos de leguminosas, sobretudo de ingazeiros.",
+          "resposta": "📚 Fonte: Arquivos de Zoologia (D'Almeida, 1940)\nhttps://periodicos.usp.br/azmz/article/download/207319/190641/602818\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 As lagartas só comem folhas novas, e a fêmea põe os ovos um a um nos brotos de leguminosas, sobretudo de ingazeiros.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A revisão do gênero publicada em 1940 cita também uma planta da família das caparáceas entre as escolhidas. No Equador, um estudo de 2024 identificou o ingá Inga edulis como planta hospedeira.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A revisão do gênero publicada em 1940 cita também uma planta da família das caparáceas entre as escolhidas. No Equador, um estudo de 2024 identificou o ingá Inga edulis como planta hospedeira.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A revisão do gênero publicada em 1940 cita também uma planta da família das caparáceas entre as escolhidas. No Equador, um estudo de 2024 identificou o ingá Inga edulis como planta hospedeira.\n\n📚 Fontes:\nArquivos de Zoologia (D'Almeida, 1940): https://periodicos.usp.br/azmz/article/download/207319/190641/602818\nRevista Chilena de Entomología (Padrón & Crespo-Ramírez, 2024): https://doaj.org/article/e23697938ecd45cbbb7a301c0bf95910\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Não está na Lista Vermelha da IUCN, mas, como outras espécies, perde habitat com a ocupação humana.",
+      "longo": "É o que diz um guia de 2016 da Universidade das Índias Ocidentais. No Brasil, a espécie não aparece na lista nacional de fauna ameaçada de 2026.",
+      "fontes": [
+        {
+          "titulo": "UWI – Guia de animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf",
+          "trecho": "Phoebis argante is not listed on the IUCN red list. Along with other species Phoebis argante suffer from removal of habitat due to development by humans.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Portaria MMA 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf",
+          "trecho": "reconhece como espécies da fauna brasileira ameaçadas de extinção aquelas constantes da \"Lista Nacional Oficial de Espécies da Fauna Ameaçadas de Extinção\"",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia UWI, seção Applied Ecology; ausência de 'Phoebis' e 'Pieridae' no texto da Portaria 1.704/2026 (cópia local lotes/fotos-tmp/_p1704.txt) | validador: conferido na fonte (atômico)"
+      },
+      "id": "borboleta-argante-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758523553/large.jpg",
+          "alt": "Um grupo de borboletas amarelas pousadas no barro úmido à beira de um riacho, quase todas de asas fechadas. Uma delas voa de asas abertas, mostrando o lado de cima amarelo-laranja.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/412249592"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Não está na Lista Vermelha da IUCN, mas, como outras espécies, perde habitat com a ocupação humana.",
+          "resposta": "📚 Fonte: UWI – Guia de animais de Trinidad e Tobago\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 Não está na Lista Vermelha da IUCN, mas, como outras espécies, perde habitat com a ocupação humana.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 É o que diz um guia de 2016 da Universidade das Índias Ocidentais. No Brasil, a espécie não aparece na lista nacional de fauna ameaçada de 2026.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 É o que diz um guia de 2016 da Universidade das Índias Ocidentais. No Brasil, a espécie não aparece na lista nacional de fauna ameaçada de 2026.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 É o que diz um guia de 2016 da Universidade das Índias Ocidentais. No Brasil, a espécie não aparece na lista nacional de fauna ameaçada de 2026.\n\n📚 Fontes:\nUWI – Guia de animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\nPortaria MMA 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "O desenho da parte de baixo das asas pode imitar folhas e flores, e essa camuflagem a deixa quase invisível.",
+      "longo": "A informação é do guia da Universidade das Índias Ocidentais, que cita um livro sobre as borboletas do Caribe e da Flórida (Stiling, 1999).",
+      "fontes": [
+        {
+          "titulo": "UWI – Guia de animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf",
+          "trecho": "Phoebis argante camouflage with its surroundings to a point that it's almost invisible. The design on the underside of the wings can imitate various types of tree leaves and flowers",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia UWI, seção Population Ecology and Behaviour (Stiling 1999)"
+      },
+      "id": "borboleta-argante-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533005156/large.jpg",
+          "alt": "Close de várias borboletas amarelas de asas fechadas, pousadas lado a lado na areia grossa. A face de baixo das asas tem pequenas manchas e riscos marrons, e numa delas aparece uma borda laranja.\n\nFoto: Laura Gaudette (CC BY), via iNaturalist: https://www.inaturalist.org/observations/296045139"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 O desenho da parte de baixo das asas pode imitar folhas e flores, e essa camuflagem a deixa quase invisível.",
+          "resposta": "📚 Fonte: UWI – Guia de animais de Trinidad e Tobago\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Laura Gaudette (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 O desenho da parte de baixo das asas pode imitar folhas e flores, e essa camuflagem a deixa quase invisível.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A informação é do guia da Universidade das Índias Ocidentais, que cita um livro sobre as borboletas do Caribe e da Flórida (Stiling, 1999).",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A informação é do guia da Universidade das Índias Ocidentais, que cita um livro sobre as borboletas do Caribe e da Flórida (Stiling, 1999).\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A informação é do guia da Universidade das Índias Ocidentais, que cita um livro sobre as borboletas do Caribe e da Flórida (Stiling, 1999).\n\n📚 Fontes:\nUWI – Guia de animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\n📷 Laura Gaudette (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "No Equador, vespas parasitoides saíram de lagartas dela ainda nas primeiras fases de vida.",
+      "longo": "As vespas, da subfamília Microgastrinae (família Braconidae), se desenvolvem dentro da lagarta. Foram obtidas de lagartas do primeiro e do segundo estádio, as fases entre as primeiras mudas de pele.",
+      "fontes": [
+        {
+          "titulo": "Revista Chilena de Entomología (Padrón & Crespo-Ramírez, 2024)",
+          "url": "https://doaj.org/article/e23697938ecd45cbbb7a301c0bf95910",
+          "trecho": "koinobiont endoparasitoid wasps, from the subfamily Microgastrinae (Braconidae), were obtained from first and second instar larvae",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Padrón & Crespo-Ramírez 2024 (província de Azuay, Equador) pela API do DOAJ; 'endoparasitoide' = se desenvolve dentro do hospedeiro"
+      },
+      "id": "borboleta-argante-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110333639/large.jpg",
+          "alt": "Dezenas de borboletas pousadas juntas no chão de terra entre folhas secas, todas de asas fechadas. Algumas são amarelo-ouro ou alaranjadas e muitas são verde-claras, num grupo misto.\n\nFoto: Dan Riley (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68182760"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 No Equador, vespas parasitoides saíram de lagartas dela ainda nas primeiras fases de vida.",
+          "resposta": "📚 Fonte: Revista Chilena de Entomología (Padrón & Crespo-Ramírez, 2024)\nhttps://doaj.org/article/e23697938ecd45cbbb7a301c0bf95910\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Dan Riley (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 No Equador, vespas parasitoides saíram de lagartas dela ainda nas primeiras fases de vida.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 As vespas, da subfamília Microgastrinae (família Braconidae), se desenvolvem dentro da lagarta. Foram obtidas de lagartas do primeiro e do segundo estádio, as fases entre as primeiras mudas de pele.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 As vespas, da subfamília Microgastrinae (família Braconidae), se desenvolvem dentro da lagarta. Foram obtidas de lagartas do primeiro e do segundo estádio, as fases entre as primeiras mudas de pele.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 As vespas, da subfamília Microgastrinae (família Braconidae), se desenvolvem dentro da lagarta. Foram obtidas de lagartas do primeiro e do segundo estádio, as fases entre as primeiras mudas de pele.\n\n📚 Fontes:\nRevista Chilena de Entomología (Padrón & Crespo-Ramírez, 2024): https://doaj.org/article/e23697938ecd45cbbb7a301c0bf95910\n📷 Dan Riley (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "O ovo, de cerca de 1,5 mm, é branco quando posto e depois fica amarelo-alaranjado.",
+      "longo": "A lagartinha também nasce com cerca de 1,5 mm, amarelo-pálida e com pelos longos esbranquiçados. Os dados são da revisão do gênero publicada em 1940.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Zoologia (D'Almeida, 1940)",
+          "url": "https://periodicos.usp.br/azmz/article/download/207319/190641/602818",
+          "trecho": "Os ovos de Phoebis argante argante sao brancos logo apos a postura, tornando-se de um amarelo alaranjado mais tarde",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "D'Almeida 1940, p. 100: ovo ~1,5 mm, branco e depois amarelo-alaranjado; lagartinha nasce com 1,5 mm, amarelo-pálida, com longos pelos esbranquiçados | validador: conferido na fonte (atômico)"
+      },
+      "id": "borboleta-argante-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160176874/large.jpeg",
+          "alt": "Uma borboleta amarela de asas fechadas, com pequenas manchas marrons, pousa numa flor de longos filamentos brancos. Em volta há folhas verde-escuras e um cacho de botões verdes.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/96418233"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 O ovo, de cerca de 1,5 mm, é branco quando posto e depois fica amarelo-alaranjado.",
+          "resposta": "📚 Fonte: Arquivos de Zoologia (D'Almeida, 1940)\nhttps://periodicos.usp.br/azmz/article/download/207319/190641/602818\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 O ovo, de cerca de 1,5 mm, é branco quando posto e depois fica amarelo-alaranjado.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A lagartinha também nasce com cerca de 1,5 mm, amarelo-pálida e com pelos longos esbranquiçados. Os dados são da revisão do gênero publicada em 1940.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A lagartinha também nasce com cerca de 1,5 mm, amarelo-pálida e com pelos longos esbranquiçados. Os dados são da revisão do gênero publicada em 1940.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A lagartinha também nasce com cerca de 1,5 mm, amarelo-pálida e com pelos longos esbranquiçados. Os dados são da revisão do gênero publicada em 1940.\n\n📚 Fontes:\nArquivos de Zoologia (D'Almeida, 1940): https://periodicos.usp.br/azmz/article/download/207319/190641/602818\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Ocorre do sul dos Estados Unidos ao norte da Argentina, tanto em regiões de montanha quanto em planícies baixas.",
+      "longo": "Na revisão de 1940, ela aparece como muito comum em quase toda a área onde voa, em planícies alagadiças ou não. No Brasil, o autor tinha exemplares do Pará, do Rio de Janeiro e de São Paulo.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Zoologia (D'Almeida, 1940)",
+          "url": "https://periodicos.usp.br/azmz/article/download/207319/190641/602818",
+          "trecho": "Phoebis argante e uma especie espalhada por toda a America desde o sul dos Estados Unidos da America do Norte ate o norte da Argentina.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "D'Almeida 1940, p. 104: distribuição, regiões montanhosas e planícies baixas, alagadiças ou não; exemplares do Pará (Óbidos, rio Cuminá, Belém), RJ e SP"
+      },
+      "id": "borboleta-argante-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758523553/large.jpg",
+          "alt": "Um grupo de borboletas amarelas pousadas no barro úmido à beira de um riacho, quase todas de asas fechadas. Uma delas voa de asas abertas, mostrando o lado de cima amarelo-laranja.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/412249592"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Ocorre do sul dos Estados Unidos ao norte da Argentina, tanto em regiões de montanha quanto em planícies baixas.",
+          "resposta": "📚 Fonte: Arquivos de Zoologia (D'Almeida, 1940)\nhttps://periodicos.usp.br/azmz/article/download/207319/190641/602818\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 Ocorre do sul dos Estados Unidos ao norte da Argentina, tanto em regiões de montanha quanto em planícies baixas.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Na revisão de 1940, ela aparece como muito comum em quase toda a área onde voa, em planícies alagadiças ou não. No Brasil, o autor tinha exemplares do Pará, do Rio de Janeiro e de São Paulo.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Na revisão de 1940, ela aparece como muito comum em quase toda a área onde voa, em planícies alagadiças ou não. No Brasil, o autor tinha exemplares do Pará, do Rio de Janeiro e de São Paulo.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Na revisão de 1940, ela aparece como muito comum em quase toda a área onde voa, em planícies alagadiças ou não. No Brasil, o autor tinha exemplares do Pará, do Rio de Janeiro e de São Paulo.\n\n📚 Fontes:\nArquivos de Zoologia (D'Almeida, 1940): https://periodicos.usp.br/azmz/article/download/207319/190641/602818\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "As fêmeas se alimentam principalmente do néctar de flores, como as de lantana e de impatiens.",
+      "longo": "Os adultos sugam líquidos com a probóscide, uma língua em forma de tubo que se desenrola para beber e se enrola de novo depois. Além de néctar, tomam minerais do barro e do solo úmido.",
+      "fontes": [
+        {
+          "titulo": "UWI – Guia de animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf",
+          "trecho": "The females mostly feed on the nectar from flowers including Lantana and Impatiens.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia UWI, seção Food and Feeding: probóscide que desenrola e enrola; néctar e minerais de lama ou solo úmido; fêmeas em Lantana e Impatiens"
+      },
+      "id": "borboleta-argante-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533005156/large.jpg",
+          "alt": "Close de várias borboletas amarelas de asas fechadas, pousadas lado a lado na areia grossa. A face de baixo das asas tem pequenas manchas e riscos marrons, e numa delas aparece uma borda laranja.\n\nFoto: Laura Gaudette (CC BY), via iNaturalist: https://www.inaturalist.org/observations/296045139"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 As fêmeas se alimentam principalmente do néctar de flores, como as de lantana e de impatiens.",
+          "resposta": "📚 Fonte: UWI – Guia de animais de Trinidad e Tobago\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Laura Gaudette (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 As fêmeas se alimentam principalmente do néctar de flores, como as de lantana e de impatiens.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Os adultos sugam líquidos com a probóscide, uma língua em forma de tubo que se desenrola para beber e se enrola de novo depois. Além de néctar, tomam minerais do barro e do solo úmido.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Os adultos sugam líquidos com a probóscide, uma língua em forma de tubo que se desenrola para beber e se enrola de novo depois. Além de néctar, tomam minerais do barro e do solo úmido.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Os adultos sugam líquidos com a probóscide, uma língua em forma de tubo que se desenrola para beber e se enrola de novo depois. Além de néctar, tomam minerais do barro e do solo úmido.\n\n📚 Fontes:\nUWI – Guia de animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\n📷 Laura Gaudette (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Quase nunca abre as asas: elas ficam fechadas, a não ser em voo ou durante o acasalamento.",
+      "longo": "O guia da Universidade das Índias Ocidentais diz isso das \"sulphur butterflies\", nome em inglês do grupo dela, e dá para a espécie uma envergadura de cerca de 53 a 65 mm.",
+      "fontes": [
+        {
+          "titulo": "UWI – Guia de animais de Trinidad e Tobago",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf",
+          "trecho": "The wingspan is approximately 53-65mm (Opler, 1998). Sulphur butterflies rarely open their wings, except in flight or when mating.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "guia UWI, seção Traits (Opler 1998)"
+      },
+      "id": "borboleta-argante-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110333639/large.jpg",
+          "alt": "Dezenas de borboletas pousadas juntas no chão de terra entre folhas secas, todas de asas fechadas. Algumas são amarelo-ouro ou alaranjadas e muitas são verde-claras, num grupo misto.\n\nFoto: Dan Riley (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68182760"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Quase nunca abre as asas: elas ficam fechadas, a não ser em voo ou durante o acasalamento.",
+          "resposta": "📚 Fonte: UWI – Guia de animais de Trinidad e Tobago\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Dan Riley (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 Quase nunca abre as asas: elas ficam fechadas, a não ser em voo ou durante o acasalamento.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 O guia da Universidade das Índias Ocidentais diz isso das \"sulphur butterflies\", nome em inglês do grupo dela, e dá para a espécie uma envergadura de cerca de 53 a 65 mm.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 O guia da Universidade das Índias Ocidentais diz isso das \"sulphur butterflies\", nome em inglês do grupo dela, e dá para a espécie uma envergadura de cerca de 53 a 65 mm.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 O guia da Universidade das Índias Ocidentais diz isso das \"sulphur butterflies\", nome em inglês do grupo dela, e dá para a espécie uma envergadura de cerca de 53 a 65 mm.\n\n📚 Fontes:\nUWI – Guia de animais de Trinidad e Tobago: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Phoebis_argante%20-%20Apricot%20Sulphur%20Butterfly.pdf\n📷 Dan Riley (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Foi descrita pela ciência em 1775, por Fabricius, a partir de um macho do Brasil.",
+      "longo": "Na época recebeu o nome Papilio argante. Depois passou por outros gêneros, como Colias, Callidryas e Catopsilia, até ficar em Phoebis.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Zoologia (D'Almeida, 1940)",
+          "url": "https://periodicos.usp.br/azmz/article/download/207319/190641/602818",
+          "trecho": "Papilio argante Fabricius, 1775, Syst. Ent., p. 470, n. 116 (macho), (Brasil)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "D'Almeida 1940, sinonímia de P. argante argante (Papilio argante, Colias argante, Callidryas argante, Catopsilia argante, Phoebis argante)"
+      },
+      "id": "borboleta-argante-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160176874/large.jpeg",
+          "alt": "Uma borboleta amarela de asas fechadas, com pequenas manchas marrons, pousa numa flor de longos filamentos brancos. Em volta há folhas verde-escuras e um cacho de botões verdes.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/96418233"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Foi descrita pela ciência em 1775, por Fabricius, a partir de um macho do Brasil.",
+          "resposta": "📚 Fonte: Arquivos de Zoologia (D'Almeida, 1940)\nhttps://periodicos.usp.br/azmz/article/download/207319/190641/602818\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 Foi descrita pela ciência em 1775, por Fabricius, a partir de um macho do Brasil.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Na época recebeu o nome Papilio argante. Depois passou por outros gêneros, como Colias, Callidryas e Catopsilia, até ficar em Phoebis.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Na época recebeu o nome Papilio argante. Depois passou por outros gêneros, como Colias, Callidryas e Catopsilia, até ficar em Phoebis.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Na época recebeu o nome Papilio argante. Depois passou por outros gêneros, como Colias, Callidryas e Catopsilia, até ficar em Phoebis.\n\n📚 Fontes:\nArquivos de Zoologia (D'Almeida, 1940): https://periodicos.usp.br/azmz/article/download/207319/190641/602818\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Do ovo à borboleta adulta leva cerca de 40 dias na Costa Rica; no Equador, a média foi de 48 dias.",
+      "longo": "Na Costa Rica, 22 desses dias são de fase de lagarta, e ovos postos no fim de fevereiro em geral eclodem em menos de 10 dias. O dado do Equador vem de um estudo de 2024 na floresta seca dos Andes ocidentais.",
+      "fontes": [
+        {
+          "titulo": "Journal of the Lepidopterists' Society (Young, 1983)",
+          "url": "https://images.peabody.yale.edu/lepsoc/jls/1980s/1983/1983-37(4)313-Young.pdf",
+          "trecho": "P. argante possesses an egg-to-adult developmental period of about 40 days, including a larval period of 22 days",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Revista Chilena de Entomología (Padrón & Crespo-Ramírez, 2024)",
+          "url": "https://doaj.org/article/e23697938ecd45cbbb7a301c0bf95910",
+          "trecho": "The development time from oviposition to adult averaged 48 days.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Young 1983 (Costa Rica: ~40 dias, larva 22 dias, ovos de fim de fevereiro eclodem em menos de 10 dias); Padrón & Crespo-Ramírez 2024 (Azuay, Equador: média de 48 dias)"
+      },
+      "id": "borboleta-argante-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758523553/large.jpg",
+          "alt": "Um grupo de borboletas amarelas pousadas no barro úmido à beira de um riacho, quase todas de asas fechadas. Uma delas voa de asas abertas, mostrando o lado de cima amarelo-laranja.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/412249592"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Do ovo à borboleta adulta leva cerca de 40 dias na Costa Rica; no Equador, a média foi de 48 dias.",
+          "resposta": "📚 Fonte: Journal of the Lepidopterists' Society (Young, 1983)\nhttps://images.peabody.yale.edu/lepsoc/jls/1980s/1983/1983-37(4)313-Young.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 Do ovo à borboleta adulta leva cerca de 40 dias na Costa Rica; no Equador, a média foi de 48 dias.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Na Costa Rica, 22 desses dias são de fase de lagarta, e ovos postos no fim de fevereiro em geral eclodem em menos de 10 dias. O dado do Equador vem de um estudo de 2024 na floresta seca dos Andes ocidentais.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Na Costa Rica, 22 desses dias são de fase de lagarta, e ovos postos no fim de fevereiro em geral eclodem em menos de 10 dias. O dado do Equador vem de um estudo de 2024 na floresta seca dos Andes ocidentais.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Na Costa Rica, 22 desses dias são de fase de lagarta, e ovos postos no fim de fevereiro em geral eclodem em menos de 10 dias. O dado do Equador vem de um estudo de 2024 na floresta seca dos Andes ocidentais.\n\n📚 Fontes:\nJournal of the Lepidopterists' Society (Young, 1983): https://images.peabody.yale.edu/lepsoc/jls/1980s/1983/1983-37(4)313-Young.pdf\nRevista Chilena de Entomología (Padrón & Crespo-Ramírez, 2024): https://doaj.org/article/e23697938ecd45cbbb7a301c0bf95910\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "A lagarta crescida mede cerca de 38 a 39 mm e é verde ou verde-amarelada, salpicada de grânulos claros.",
+      "longo": "Ela tem uma listra branca ou amarelada em cada lado do corpo e pelos curtos avermelhados no dorso. Perto de virar crisálida, surgem manchas marrons nas costas.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Zoologia (D'Almeida, 1940)",
+          "url": "https://periodicos.usp.br/azmz/article/download/207319/190641/602818",
+          "trecho": "As lagartas adultas (depois da quarta muda) medem de 38 a 39 mm. de comprimento, ora sao verdes, ora de um verde amarelado",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "D'Almeida 1940, p. 101: 38-39 mm, verde ou verde-amarelada, granulações esbranquiçadas ou amareladas, listra lateral branca ou amarelada, pelos curtos avermelhados no dorso, manchas brunas no dorso perto da ninfose"
+      },
+      "id": "borboleta-argante-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533005156/large.jpg",
+          "alt": "Close de várias borboletas amarelas de asas fechadas, pousadas lado a lado na areia grossa. A face de baixo das asas tem pequenas manchas e riscos marrons, e numa delas aparece uma borda laranja.\n\nFoto: Laura Gaudette (CC BY), via iNaturalist: https://www.inaturalist.org/observations/296045139"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 A lagarta crescida mede cerca de 38 a 39 mm e é verde ou verde-amarelada, salpicada de grânulos claros.",
+          "resposta": "📚 Fonte: Arquivos de Zoologia (D'Almeida, 1940)\nhttps://periodicos.usp.br/azmz/article/download/207319/190641/602818\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Laura Gaudette (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 A lagarta crescida mede cerca de 38 a 39 mm e é verde ou verde-amarelada, salpicada de grânulos claros.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Ela tem uma listra branca ou amarelada em cada lado do corpo e pelos curtos avermelhados no dorso. Perto de virar crisálida, surgem manchas marrons nas costas.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Ela tem uma listra branca ou amarelada em cada lado do corpo e pelos curtos avermelhados no dorso. Perto de virar crisálida, surgem manchas marrons nas costas.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Ela tem uma listra branca ou amarelada em cada lado do corpo e pelos curtos avermelhados no dorso. Perto de virar crisálida, surgem manchas marrons nas costas.\n\n📚 Fontes:\nArquivos de Zoologia (D'Almeida, 1940): https://periodicos.usp.br/azmz/article/download/207319/190641/602818\n📷 Laura Gaudette (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Pesquisadores no Equador indicam o ingá Inga edulis, planta da lagarta, para replantio em jardins e áreas verdes.",
+      "longo": "Segundo os autores, a árvore tem usos culturais, ajuda a evitar a erosão do solo e é importante como habitat para insetos polinizadores.",
+      "fontes": [
+        {
+          "titulo": "Revista Chilena de Entomología (Padrón & Crespo-Ramírez, 2024)",
+          "url": "https://doaj.org/article/e23697938ecd45cbbb7a301c0bf95910",
+          "trecho": "I. edulis could be a promising candidate for revegetation projects in gardens and green areas in Ecuador",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Padrón & Crespo-Ramírez 2024 pela API do DOAJ: significado cultural, prevenção de erosão, habitat para polinizadores; sugestão para jardins e áreas verdes no Equador"
+      },
+      "id": "borboleta-argante-21",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110333639/large.jpg",
+          "alt": "Dezenas de borboletas pousadas juntas no chão de terra entre folhas secas, todas de asas fechadas. Algumas são amarelo-ouro ou alaranjadas e muitas são verde-claras, num grupo misto.\n\nFoto: Dan Riley (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68182760"
+        },
+        "bluesky": {
+          "principal": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Pesquisadores no Equador indicam o ingá Inga edulis, planta da lagarta, para replantio em jardins e áreas verdes.",
+          "resposta": "📚 Fonte: Revista Chilena de Entomología (Padrón & Crespo-Ramírez, 2024)\nhttps://doaj.org/article/e23697938ecd45cbbb7a301c0bf95910\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/148463\n📷 Dan Riley (CC BY)"
+        },
+        "x": "🦋 Borboleta-argante (Phoebis argante)\n\n💡 Pesquisadores no Equador indicam o ingá Inga edulis, planta da lagarta, para replantio em jardins e áreas verdes.",
+        "threads": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Segundo os autores, a árvore tem usos culturais, ajuda a evitar a erosão do solo e é importante como habitat para insetos polinizadores.",
+        "mastodon": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Segundo os autores, a árvore tem usos culturais, ajuda a evitar a erosão do solo e é importante como habitat para insetos polinizadores.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🦋 Borboleta-argante\n🔬 Phoebis argante\n🌳 Amazônia · Mata Atlântica\n\n💡 Segundo os autores, a árvore tem usos culturais, ajuda a evitar a erosão do solo e é importante como habitat para insetos polinizadores.\n\n📚 Fontes:\nRevista Chilena de Entomología (Padrón & Crespo-Ramírez, 2024): https://doaj.org/article/e23697938ecd45cbbb7a301c0bf95910\n📷 Dan Riley (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 148463,
+  "ids": {
+    "jbrj": "150963",
+    "inaturalist": 148463,
+    "wikidata": "Q2535625"
+  }
+}

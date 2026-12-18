@@ -1,0 +1,677 @@
+{
+  "id": "gralha-picaca",
+  "nome": "gralha-picaça",
+  "artigo": "a",
+  "cientifico": "Cyanocorax chrysops",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "gralha-de-crista-negra",
+    "gralha-do-mato",
+    "acaé",
+    "cancã",
+    "uraca"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Mata Atlântica",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, conferida na cópia local da lista do SiBBr drt1572557301581 (fontes/sibbr-cache, item 441314: 'Cyanocorax chrysops (Vieillot, 1818)', commonName 'gralha-picaça', status LC, statusSource 'Pouco Preocupante', year 2014). Não consta do Anexo I da Portaria MMA 1.704/2026 (busca por 'Cyanocorax' no texto extraído, lotes/fotos-tmp/_ag_onda02_erva4/p1704.txt, em 18/12/2026: só aparece Cyanocorax hafferi, VU). IUCN: Pouco Preocupante (WikiAves). Biomas com fonte lida: Mata Atlântica (dissertação da UEL, Brunetta 2009, no Paraná), Amazônia (subespécies diesingii e insperatus, do baixo Madeira/Tapajós e da Serra do Cachimbo, citadas na mesma dissertação) e Pantanal (lista de aves da borda oeste do Pantanal, Atualidades Ornitológicas 206, 2018, Embrapa). Não achei fonte textual para Cerrado, Caatinga e Pampa; ficaram de fora (conferir no Catálogo da Fauna). Não é endêmica: ocorre também na Argentina, no Uruguai, no Paraguai e na Bolívia (WikiAves)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506599709/large.jpg",
+      "autor": "Daniel Pineda Vera",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/281991129",
+      "largura": 1366,
+      "altura": 2048,
+      "descricao": "Gralha-picaça pousada num galho fino dentro da mata, de perfil: cabeça e peito negros com penacho curto, mancha azul acima do olho amarelo, dorso azul-escuro, barriga creme e a cauda longa azul com a ponta branca."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364544851/large.jpeg",
+      "autor": "Carlos Alexandre Mattos Raposo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/206128840",
+      "largura": 2048,
+      "altura": 1366,
+      "descricao": "Gralha-picaça de perto entre folhas verdes: crista negra arrepiada, olho amarelo brilhante, mancha azul acima do olho e outra na bochecha, costas azul-violeta e barriga amarelo-clara."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527248475/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/292982102",
+      "largura": 2048,
+      "altura": 1366,
+      "descricao": "Gralha-picaça em cima de uma tábua de madeira, inclinada para a frente, com olho amarelo, manchas azuis na cabeça negra e barriga creme; ao fundo, arbustos com flores vermelhas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "gralha-picaca-01",
+      "categoria": "comportamento",
+      "curto": "Ao detectar um predador, ela pode imitar a voz de uma ave de rapina, o falcão Micrastur semitorquatus.",
+      "longo": "Num estudo sobre a voz das gralhas americanas, gravações dela no contexto de alerta de predador incluíam imitações dessa ave de rapina. A WikiAves também registra que ela imita vozes de outras aves e de mamíferos.",
+      "fontes": [
+        {
+          "titulo": "UEL (Rosa, 2014)",
+          "url": "https://repositorio.uel.br/bitstreams/997bef4a-6c02-4154-b2f2-59eb6a790687/download",
+          "trecho": "Alerta de Predador. Todas as vocalizações da faixa A são imitações de aves de rapina ... Cyanocorax chrysops (imitação de Micrastur semitorquatus)",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/gralha-picaca",
+          "trecho": "imita vozes de outras aves e mamíferos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "dissertação de mestrado de Rosa (UEL, 2014), Figura 12 (sonogramas do comportamento Alerta de Predador; faixa A = imitações de aves de rapina) e texto: 'Alerta de Predador ... incluindo as vocalizações que são identificadas como imitações de predadores'. A base de sons do projeto também tem gravações rotuladas 'falcon imitation' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506599709/large.jpg",
+          "alt": "Gralha-picaça pousada num galho fino dentro da mata, de perfil: cabeça e peito negros com penacho curto, mancha azul acima do olho amarelo, dorso azul-escuro, barriga creme e a cauda longa azul com a ponta branca.\n\nFoto: Daniel Pineda Vera (CC BY), via iNaturalist: https://www.inaturalist.org/observations/281991129"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao detectar um predador, ela pode imitar a voz de uma ave de rapina, o falcão Micrastur semitorquatus.",
+          "resposta": "📚 Fonte: UEL (Rosa, 2014)\nhttps://repositorio.uel.br/bitstreams/997bef4a-6c02-4154-b2f2-59eb6a790687/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Daniel Pineda Vera (CC BY)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 Ao detectar um predador, ela pode imitar a voz de uma ave de rapina, o falcão Micrastur semitorquatus.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo sobre a voz das gralhas americanas, gravações dela no contexto de alerta de predador incluíam imitações dessa ave de rapina. A WikiAves também registra que ela imita vozes de outras aves e de mamíferos.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo sobre a voz das gralhas americanas, gravações dela no contexto de alerta de predador incluíam imitações dessa ave de rapina. A WikiAves também registra que ela imita vozes de outras aves e de mamíferos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo sobre a voz das gralhas americanas, gravações dela no contexto de alerta de predador incluíam imitações dessa ave de rapina. A WikiAves também registra que ela imita vozes de outras aves e de mamíferos.\n\n📚 Fontes:\nUEL (Rosa, 2014): https://repositorio.uel.br/bitstreams/997bef4a-6c02-4154-b2f2-59eb6a790687/download\nWikiAves: https://www.wikiaves.com.br/wiki/gralha-picaca\n📷 Daniel Pineda Vera (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-02",
+      "categoria": "aparencia",
+      "curto": "Tem cabeça e peito negros, um penacho na coroa, manchas azuis no rosto e íris amarela brilhante.",
+      "longo": "Mede em média 36 cm. A barriga é cor de creme e as asas e a cauda são azul-profundo. Nos jovens, as manchas azuis acima dos olhos e na bochecha são menos evidentes.",
+      "fontes": [
+        {
+          "titulo": "UEL (Brunetta, 2009)",
+          "url": "https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download",
+          "trecho": "cabeça, lados do pescoço e peito superior negros; 3) coroa com penacho que se estende até a nuca ... 7) íris amarela brilhante",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "dissertação de Brunetta (UEL, 2009), Introdução Geral (Goodwin 1976; Uejima 1998): 36 cm; mancha azul prateada acima dos olhos e azul-escuro na região malar, menos evidentes em imaturos; peito inferior e barriga cor-de-creme; asas e cauda azul profundo. A WikiAves dá 34 cm | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364544851/large.jpeg",
+          "alt": "Gralha-picaça de perto entre folhas verdes: crista negra arrepiada, olho amarelo brilhante, mancha azul acima do olho e outra na bochecha, costas azul-violeta e barriga amarelo-clara.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/206128840"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem cabeça e peito negros, um penacho na coroa, manchas azuis no rosto e íris amarela brilhante.",
+          "resposta": "📚 Fonte: UEL (Brunetta, 2009)\nhttps://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 Tem cabeça e peito negros, um penacho na coroa, manchas azuis no rosto e íris amarela brilhante.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede em média 36 cm. A barriga é cor de creme e as asas e a cauda são azul-profundo. Nos jovens, as manchas azuis acima dos olhos e na bochecha são menos evidentes.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede em média 36 cm. A barriga é cor de creme e as asas e a cauda são azul-profundo. Nos jovens, as manchas azuis acima dos olhos e na bochecha são menos evidentes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mede em média 36 cm. A barriga é cor de creme e as asas e a cauda são azul-profundo. Nos jovens, as manchas azuis acima dos olhos e na bochecha são menos evidentes.\n\n📚 Fontes:\nUEL (Brunetta, 2009): https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-03",
+      "categoria": "alimentacao",
+      "curto": "Sempre que pode, tira o pinhão ainda preso na pinha; se ele cai enquanto ela come, a gralha desce ao chão para buscá-lo.",
+      "longo": "Fora isso, dificilmente desce para apanhar pinhões, segundo o WikiAves. Num estudo no Paraná, ela comeu mais alimentos vegetais na floresta com araucária, num período de oferta de pinhão. O pinhão é um recurso de energia importante no inverno, quando há menos comida.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/gralha-picaca",
+          "trecho": "sempre que possível, retira os pinhões ainda da pinha",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "UEL (Brunetta, 2009)",
+          "url": "https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download",
+          "trecho": "O pinhão é um recurso energético particularmente importante no inverno, período em que há menor disponibilidade de alimento.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (desce ao solo para recuperar o pinhão que cai); Brunetta 2009, Resultados e Discussão (FOM com maior proporção de itens vegetais; amostragem em julho e agosto, 'período em que há disponibilidade de pinhão') | validador: parcial; a fonte diz que ela dificilmente desce, só quando já está comendo o pinhão e ele cai"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527248475/large.jpg",
+          "alt": "Gralha-picaça em cima de uma tábua de madeira, inclinada para a frente, com olho amarelo, manchas azuis na cabeça negra e barriga creme; ao fundo, arbustos com flores vermelhas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982102"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Sempre que pode, tira o pinhão ainda preso na pinha; se ele cai enquanto ela come, a gralha desce ao chão para buscá-lo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/gralha-picaca\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 Sempre que pode, tira o pinhão ainda preso na pinha; se ele cai enquanto ela come, a gralha desce ao chão para buscá-lo.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora isso, dificilmente desce para apanhar pinhões, segundo o WikiAves. Num estudo no Paraná, ela comeu mais alimentos vegetais na floresta com araucária, num período de oferta de pinhão. O pinhão é um recurso de energia importante no inverno, quando há menos comida.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora isso, dificilmente desce para apanhar pinhões, segundo o WikiAves. Num estudo no Paraná, ela comeu mais alimentos vegetais na floresta com araucária, num período de oferta de pinhão. O pinhão é um recurso de energia importante no inverno, quando há menos comida.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora isso, dificilmente desce para apanhar pinhões, segundo o WikiAves. Num estudo no Paraná, ela comeu mais alimentos vegetais na floresta com araucária, num período de oferta de pinhão. O pinhão é um recurso de energia importante no inverno, quando há menos comida.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/gralha-picaca\nUEL (Brunetta, 2009): https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-04",
+      "categoria": "recorde",
+      "curto": "Entre dez gralhas das Américas com voz bem descrita, foi a que mostrou o repertório vocal mais rico.",
+      "longo": "O estudo comparou 31 horas de áudio, em 1.383 gravações. Antes, uma pesquisa na bacia do rio Tibagi (PR) tinha identificado 23 vocalizações diferentes na gralha-picaça, a maioria ligada às relações sociais.",
+      "fontes": [
+        {
+          "titulo": "UEL (Rosa, 2014)",
+          "url": "https://repositorio.uel.br/bitstreams/997bef4a-6c02-4154-b2f2-59eb6a790687/download",
+          "trecho": "A espécie com repertório e comportamento mais rico foi C. chrysops.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "UEL (Brunetta, 2009)",
+          "url": "https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download",
+          "trecho": "Dos 23 diferentes gritos identificados em C. chrysops por UEJIMA (1998), a maioria está relacionada às relações sociais.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Rosa 2014: dez 'espécies modelo' com repertórios descritos; 31 horas de áudio (1383 gravações); C. chrysops com 'maior número de vocalizações distintas' (Discussão). Brunetta 2009 cita Uejima 1998 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506599709/large.jpg",
+          "alt": "Gralha-picaça pousada num galho fino dentro da mata, de perfil: cabeça e peito negros com penacho curto, mancha azul acima do olho amarelo, dorso azul-escuro, barriga creme e a cauda longa azul com a ponta branca.\n\nFoto: Daniel Pineda Vera (CC BY), via iNaturalist: https://www.inaturalist.org/observations/281991129"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre dez gralhas das Américas com voz bem descrita, foi a que mostrou o repertório vocal mais rico.",
+          "resposta": "📚 Fonte: UEL (Rosa, 2014)\nhttps://repositorio.uel.br/bitstreams/997bef4a-6c02-4154-b2f2-59eb6a790687/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Daniel Pineda Vera (CC BY)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 Entre dez gralhas das Américas com voz bem descrita, foi a que mostrou o repertório vocal mais rico.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou 31 horas de áudio, em 1.383 gravações. Antes, uma pesquisa na bacia do rio Tibagi (PR) tinha identificado 23 vocalizações diferentes na gralha-picaça, a maioria ligada às relações sociais.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou 31 horas de áudio, em 1.383 gravações. Antes, uma pesquisa na bacia do rio Tibagi (PR) tinha identificado 23 vocalizações diferentes na gralha-picaça, a maioria ligada às relações sociais.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou 31 horas de áudio, em 1.383 gravações. Antes, uma pesquisa na bacia do rio Tibagi (PR) tinha identificado 23 vocalizações diferentes na gralha-picaça, a maioria ligada às relações sociais.\n\n📚 Fontes:\nUEL (Rosa, 2014): https://repositorio.uel.br/bitstreams/997bef4a-6c02-4154-b2f2-59eb6a790687/download\nUEL (Brunetta, 2009): https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n📷 Daniel Pineda Vera (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-05",
+      "categoria": "habitat",
+      "curto": "Tem a distribuição mais ampla entre as gralhas sul-americanas: vai da Amazônia ao nordeste da Argentina.",
+      "longo": "São reconhecidas quatro subespécies. Duas são restritas a trechos da Amazônia: uma ao baixo rio Madeira e ao baixo Tapajós, e outra ao leste do baixo Tapajós, na Serra do Cachimbo.",
+      "fontes": [
+        {
+          "titulo": "UEL (Brunetta, 2009)",
+          "url": "https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download",
+          "trecho": "Sua distribuição é a mais ampla entre as gralhas sul-americanas e vai da Amazônia ao nordeste da Argentina",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Brunetta 2009, Introdução Geral (Madge & Burn 1994) e Introdução do artigo: C. c. diesingii (baixo rio Madeira e baixo Tapajós) e C. c. insperatus (oeste do Pará, leste do baixo Tapajós, Serra do Cachimbo); C. c. chrysops do MS e de SP ao RS; C. c. tucumanus no noroeste da Argentina | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364544851/large.jpeg",
+          "alt": "Gralha-picaça de perto entre folhas verdes: crista negra arrepiada, olho amarelo brilhante, mancha azul acima do olho e outra na bochecha, costas azul-violeta e barriga amarelo-clara.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/206128840"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem a distribuição mais ampla entre as gralhas sul-americanas: vai da Amazônia ao nordeste da Argentina.",
+          "resposta": "📚 Fonte: UEL (Brunetta, 2009)\nhttps://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 Tem a distribuição mais ampla entre as gralhas sul-americanas: vai da Amazônia ao nordeste da Argentina.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 São reconhecidas quatro subespécies. Duas são restritas a trechos da Amazônia: uma ao baixo rio Madeira e ao baixo Tapajós, e outra ao leste do baixo Tapajós, na Serra do Cachimbo.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 São reconhecidas quatro subespécies. Duas são restritas a trechos da Amazônia: uma ao baixo rio Madeira e ao baixo Tapajós, e outra ao leste do baixo Tapajós, na Serra do Cachimbo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 São reconhecidas quatro subespécies. Duas são restritas a trechos da Amazônia: uma ao baixo rio Madeira e ao baixo Tapajós, e outra ao leste do baixo Tapajós, na Serra do Cachimbo.\n\n📚 Fontes:\nUEL (Brunetta, 2009): https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-06",
+      "categoria": "reproducao",
+      "curto": "Põe de 6 a 7 ovos grandes, azul-celeste, com desenhos brancos.",
+      "longo": "O ninho é feito em árvores altas e espinhentas. Quando começa a época de reprodução, os casais se formam.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/gralha-picaca",
+          "trecho": "Põe de 6 a 7 ovos grandes, azul-celeste, ornados de desenhos brancos.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: ninho 'é feito em árvores altas e espinhentas'; casais se formam no início da reprodução. Não achei fonte primária lida com o tamanho da postura (o artigo de Uejima et al. 2012, Wilson J. Ornithol., deu 403) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527248475/large.jpg",
+          "alt": "Gralha-picaça em cima de uma tábua de madeira, inclinada para a frente, com olho amarelo, manchas azuis na cabeça negra e barriga creme; ao fundo, arbustos com flores vermelhas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982102"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe de 6 a 7 ovos grandes, azul-celeste, com desenhos brancos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/gralha-picaca\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 Põe de 6 a 7 ovos grandes, azul-celeste, com desenhos brancos.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é feito em árvores altas e espinhentas. Quando começa a época de reprodução, os casais se formam.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é feito em árvores altas e espinhentas. Quando começa a época de reprodução, os casais se formam.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é feito em árvores altas e espinhentas. Quando começa a época de reprodução, os casais se formam.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/gralha-picaca\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-07",
+      "categoria": "curiosidade",
+      "curto": "O nome científico, Cyanocorax chrysops, quer dizer algo como 'corvo azul de olho dourado'.",
+      "longo": "Ela é mesmo da família dos corvos, a Corvidae, que tem mais de 120 espécies no mundo. Os representantes da família que ocorrem no Brasil são todos do gênero Cyanocorax.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/gralha-picaca",
+          "trecho": "Corvo azul com olho dourado",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "UEL (Brunetta, 2009)",
+          "url": "https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download",
+          "trecho": "Das oito espécies que ocorrem em território brasileiro, todas pertencem ao gênero Cyanocorax (HARDY 1969).",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (etimologia); Brunetta 2009, Introdução Geral: 'A família Corvidae ... abrange mais de 120 espécies e está presente em todos os continentes habitados pelo homem' | validador: parcial; tirado o número 'oito espécies', que a dissertação tira de um trabalho de 1969 e está desatualizado (C. hafferi é posterior)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506599709/large.jpg",
+          "alt": "Gralha-picaça pousada num galho fino dentro da mata, de perfil: cabeça e peito negros com penacho curto, mancha azul acima do olho amarelo, dorso azul-escuro, barriga creme e a cauda longa azul com a ponta branca.\n\nFoto: Daniel Pineda Vera (CC BY), via iNaturalist: https://www.inaturalist.org/observations/281991129"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico, Cyanocorax chrysops, quer dizer algo como 'corvo azul de olho dourado'.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/gralha-picaca\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Daniel Pineda Vera (CC BY)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 O nome científico, Cyanocorax chrysops, quer dizer algo como 'corvo azul de olho dourado'.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é mesmo da família dos corvos, a Corvidae, que tem mais de 120 espécies no mundo. Os representantes da família que ocorrem no Brasil são todos do gênero Cyanocorax.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é mesmo da família dos corvos, a Corvidae, que tem mais de 120 espécies no mundo. Os representantes da família que ocorrem no Brasil são todos do gênero Cyanocorax.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é mesmo da família dos corvos, a Corvidae, que tem mais de 120 espécies no mundo. Os representantes da família que ocorrem no Brasil são todos do gênero Cyanocorax.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/gralha-picaca\nUEL (Brunetta, 2009): https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n📷 Daniel Pineda Vera (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-08",
+      "categoria": "comportamento",
+      "curto": "Vive em bandos que defendem territórios estáveis e criam os filhotes de forma cooperativa.",
+      "longo": "Segundo pesquisadores da UEL, os bandos têm de 3 a 10 indivíduos, e manter a estrutura social e coordenar a reprodução é crítico para a espécie. A WikiAves fala em bandos de 10 a 20 fora da época de reprodução.",
+      "fontes": [
+        {
+          "titulo": "UEL (Rosa, 2014)",
+          "url": "https://repositorio.uel.br/bitstreams/997bef4a-6c02-4154-b2f2-59eb6a790687/download",
+          "trecho": "as espécies C. caeruleus e C. chrysops se organizam em bandos de 3 a 10 indivíduos que defendem territórios estáveis e se reproduzem de forma cooperativa",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/gralha-picaca",
+          "trecho": "Vive em bandos de 10 a 20 indivíduos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rosa 2014, Discussão (cita Anjos 1991; Uejima 1998; Anjos et al. 2009): '... logo a manutenção da estrutura social e a coordenação dos esforços reprodutivos são críticas para a sobrevivência destas espécies'. As fontes divergem no tamanho dos bandos; as duas versões ficaram no texto | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364544851/large.jpeg",
+          "alt": "Gralha-picaça de perto entre folhas verdes: crista negra arrepiada, olho amarelo brilhante, mancha azul acima do olho e outra na bochecha, costas azul-violeta e barriga amarelo-clara.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/206128840"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em bandos que defendem territórios estáveis e criam os filhotes de forma cooperativa.",
+          "resposta": "📚 Fonte: UEL (Rosa, 2014)\nhttps://repositorio.uel.br/bitstreams/997bef4a-6c02-4154-b2f2-59eb6a790687/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 Vive em bandos que defendem territórios estáveis e criam os filhotes de forma cooperativa.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo pesquisadores da UEL, os bandos têm de 3 a 10 indivíduos, e manter a estrutura social e coordenar a reprodução é crítico para a espécie. A WikiAves fala em bandos de 10 a 20 fora da época de reprodução.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo pesquisadores da UEL, os bandos têm de 3 a 10 indivíduos, e manter a estrutura social e coordenar a reprodução é crítico para a espécie. A WikiAves fala em bandos de 10 a 20 fora da época de reprodução.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo pesquisadores da UEL, os bandos têm de 3 a 10 indivíduos, e manter a estrutura social e coordenar a reprodução é crítico para a espécie. A WikiAves fala em bandos de 10 a 20 fora da época de reprodução.\n\n📚 Fontes:\nUEL (Rosa, 2014): https://repositorio.uel.br/bitstreams/997bef4a-6c02-4154-b2f2-59eb6a790687/download\nWikiAves: https://www.wikiaves.com.br/wiki/gralha-picaca\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-09",
+      "categoria": "ciencia",
+      "curto": "O grito social, que faz o papel de canto, muda de um lugar para outro no Paraná, independentemente do tipo de floresta.",
+      "longo": "Pesquisadores gravaram 19 gralhas em floresta estacional e em floresta com araucária. As frequências do grito foram de cerca de 270 a 5.300 Hz, e as diferenças entre indivíduos podem pesar mais na evolução do grito do que o tipo de floresta.",
+      "fontes": [
+        {
+          "titulo": "UEL (Brunetta, 2009)",
+          "url": "https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download",
+          "trecho": "As variações no grito social foram particulares de cada local de estudo e não se relacionaram com o tipo de floresta.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Brunetta 2009 (publicado em Ornitologia Neotropical, 2010): 9 indivíduos gravados em FES e 10 em FOM; frequências do grito social entre 273,5 e 5319,1 Hz; 'Na gralha-picaça, a função de canto é exercida por uma vocalização ... grito social'; 'Variações individuais, potencialmente, poderiam representar um papel mais importante' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527248475/large.jpg",
+          "alt": "Gralha-picaça em cima de uma tábua de madeira, inclinada para a frente, com olho amarelo, manchas azuis na cabeça negra e barriga creme; ao fundo, arbustos com flores vermelhas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982102"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O grito social, que faz o papel de canto, muda de um lugar para outro no Paraná, independentemente do tipo de floresta.",
+          "resposta": "📚 Fonte: UEL (Brunetta, 2009)\nhttps://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 O grito social, que faz o papel de canto, muda de um lugar para outro no Paraná, independentemente do tipo de floresta.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores gravaram 19 gralhas em floresta estacional e em floresta com araucária. As frequências do grito foram de cerca de 270 a 5.300 Hz, e as diferenças entre indivíduos podem pesar mais na evolução do grito do que o tipo de floresta.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores gravaram 19 gralhas em floresta estacional e em floresta com araucária. As frequências do grito foram de cerca de 270 a 5.300 Hz, e as diferenças entre indivíduos podem pesar mais na evolução do grito do que o tipo de floresta.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores gravaram 19 gralhas em floresta estacional e em floresta com araucária. As frequências do grito foram de cerca de 270 a 5.300 Hz, e as diferenças entre indivíduos podem pesar mais na evolução do grito do que o tipo de floresta.\n\n📚 Fontes:\nUEL (Brunetta, 2009): https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-10",
+      "categoria": "alimentacao",
+      "curto": "Come de tudo: insetos, frutos e, às vezes, ovos de outras aves.",
+      "longo": "Num estudo no Paraná, os invertebrados foram o tipo de alimento mais registrado, tanto na floresta estacional quanto na floresta com araucária.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/gralha-picaca",
+          "trecho": "Alimenta-se de insetos, frutos e às vezes ovos de outras aves.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "UEL (Brunetta, 2009)",
+          "url": "https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download",
+          "trecho": "O consumo de invertebrados foi a classe alimentar com maior número de registros em ambos os tipos de floresta.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Alimentação; Brunetta 2009, Resultados (Alimentação) e Introdução ('Trata-se de uma espécie onívora, cuja dieta é constituída por itens de origem animal e vegetal') | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506599709/large.jpg",
+          "alt": "Gralha-picaça pousada num galho fino dentro da mata, de perfil: cabeça e peito negros com penacho curto, mancha azul acima do olho amarelo, dorso azul-escuro, barriga creme e a cauda longa azul com a ponta branca.\n\nFoto: Daniel Pineda Vera (CC BY), via iNaturalist: https://www.inaturalist.org/observations/281991129"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come de tudo: insetos, frutos e, às vezes, ovos de outras aves.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/gralha-picaca\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Daniel Pineda Vera (CC BY)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 Come de tudo: insetos, frutos e, às vezes, ovos de outras aves.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Paraná, os invertebrados foram o tipo de alimento mais registrado, tanto na floresta estacional quanto na floresta com araucária.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Paraná, os invertebrados foram o tipo de alimento mais registrado, tanto na floresta estacional quanto na floresta com araucária.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Paraná, os invertebrados foram o tipo de alimento mais registrado, tanto na floresta estacional quanto na floresta com araucária.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/gralha-picaca\nUEL (Brunetta, 2009): https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n📷 Daniel Pineda Vera (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-11",
+      "categoria": "habitat",
+      "curto": "Também vive no Pantanal: está na lista de aves da borda oeste do Pantanal, em Mato Grosso do Sul.",
+      "longo": "O levantamento registrou 412 espécies de aves na região, com influência do Cerrado, do Chaco e da Amazônia.",
+      "fontes": [
+        {
+          "titulo": "Atualidades Ornitológicas (Nunes et al., 2018)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1119573/1/AvesBordaPantanal2019.pdf",
+          "trecho": "Foi registrado um total de 412 espécies de aves, 24% das quais são migratórias regulares",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "lista de espécies do artigo (Atualidades Ornitológicas 206, Embrapa Pantanal): 'Corvidae ... Cyanocorax chrysops', registrada em 19 localidades, com material em museus (AMNH, FMNH, MZUSP, MNRJ, FMO, DZUFMG); resumo cita endêmicas do Cerrado, espécies do Chaco e táxons de distribuição amazônica | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364544851/large.jpeg",
+          "alt": "Gralha-picaça de perto entre folhas verdes: crista negra arrepiada, olho amarelo brilhante, mancha azul acima do olho e outra na bochecha, costas azul-violeta e barriga amarelo-clara.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/206128840"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também vive no Pantanal: está na lista de aves da borda oeste do Pantanal, em Mato Grosso do Sul.",
+          "resposta": "📚 Fonte: Atualidades Ornitológicas (Nunes et al., 2018)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1119573/1/AvesBordaPantanal2019.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 Também vive no Pantanal: está na lista de aves da borda oeste do Pantanal, em Mato Grosso do Sul.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O levantamento registrou 412 espécies de aves na região, com influência do Cerrado, do Chaco e da Amazônia.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O levantamento registrou 412 espécies de aves na região, com influência do Cerrado, do Chaco e da Amazônia.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O levantamento registrou 412 espécies de aves na região, com influência do Cerrado, do Chaco e da Amazônia.\n\n📚 Fontes:\nAtualidades Ornitológicas (Nunes et al., 2018): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1119573/1/AvesBordaPantanal2019.pdf\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-12",
+      "categoria": "curiosidade",
+      "curto": "No sul do Paraná, divide as matas de araucária com a gralha-azul; no norte e no oeste do estado, é a única gralha.",
+      "longo": "A gralha-azul tende a acompanhar as florestas com araucária. A gralha-picaça ocupa também a floresta estacional semidecidual, a principal formação no norte e no oeste do Paraná.",
+      "fontes": [
+        {
+          "titulo": "UEL (Brunetta, 2009)",
+          "url": "https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download",
+          "trecho": "Nestas regiões, a gralha-picaça é a única representante da família Corvidae.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Brunetta 2009, Introdução Geral: simpatria com Cyanocorax caeruleus no sul do Paraná; 'A distribuição de C. caeruleus tende a acompanhar os limites das formações florestais com araucária, enquanto C. chrysops ocorre também no norte e oeste do estado' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527248475/large.jpg",
+          "alt": "Gralha-picaça em cima de uma tábua de madeira, inclinada para a frente, com olho amarelo, manchas azuis na cabeça negra e barriga creme; ao fundo, arbustos com flores vermelhas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982102"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No sul do Paraná, divide as matas de araucária com a gralha-azul; no norte e no oeste do estado, é a única gralha.",
+          "resposta": "📚 Fonte: UEL (Brunetta, 2009)\nhttps://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 No sul do Paraná, divide as matas de araucária com a gralha-azul; no norte e no oeste do estado, é a única gralha.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A gralha-azul tende a acompanhar as florestas com araucária. A gralha-picaça ocupa também a floresta estacional semidecidual, a principal formação no norte e no oeste do Paraná.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A gralha-azul tende a acompanhar as florestas com araucária. A gralha-picaça ocupa também a floresta estacional semidecidual, a principal formação no norte e no oeste do Paraná.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A gralha-azul tende a acompanhar as florestas com araucária. A gralha-picaça ocupa também a floresta estacional semidecidual, a principal formação no norte e no oeste do Paraná.\n\n📚 Fontes:\nUEL (Brunetta, 2009): https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-13",
+      "categoria": "comportamento",
+      "curto": "Usa todos os andares da floresta, e membros do mesmo bando costumam estar em alturas diferentes ao mesmo tempo.",
+      "longo": "Num estudo no Paraná, as gralhas foram mais registradas nos andares baixo e médio da mata. Na floresta com araucária, apareceram mais no chão do que no alto das árvores; na floresta estacional, foi o contrário. Uma explicação proposta é que elas descem mais ao solo onde o sub-bosque é menos denso.",
+      "fontes": [
+        {
+          "titulo": "UEL (Brunetta, 2009)",
+          "url": "https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download",
+          "trecho": "Observou-se que C. chrysops freqüenta todos os estratos florestais disponíveis, sendo freqüente a utilização simultânea de diferentes estratos por indivíduos do mesmo grupo.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Brunetta 2009, Resultados ('Em FES o estrato superior obteve maior número de registros que o solo, enquanto em FOM esta situação foi invertida') e Discussão (Uejima 1998: 'relação inversa entre a densidade do sub-bosque e a tendência de C. chrysops descer ao solo') | validador: parcial; a comparação é só entre chão e estrato superior; os estratos baixo e médio tiveram mais registros nas duas florestas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506599709/large.jpg",
+          "alt": "Gralha-picaça pousada num galho fino dentro da mata, de perfil: cabeça e peito negros com penacho curto, mancha azul acima do olho amarelo, dorso azul-escuro, barriga creme e a cauda longa azul com a ponta branca.\n\nFoto: Daniel Pineda Vera (CC BY), via iNaturalist: https://www.inaturalist.org/observations/281991129"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Usa todos os andares da floresta, e membros do mesmo bando costumam estar em alturas diferentes ao mesmo tempo.",
+          "resposta": "📚 Fonte: UEL (Brunetta, 2009)\nhttps://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Daniel Pineda Vera (CC BY)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 Usa todos os andares da floresta, e membros do mesmo bando costumam estar em alturas diferentes ao mesmo tempo.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Paraná, as gralhas foram mais registradas nos andares baixo e médio da mata. Na floresta com araucária, apareceram mais no chão do que no alto das árvores; na floresta estacional, foi o contrário. Uma explicação proposta é que elas descem mais ao solo onde o sub-bosque é menos denso.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Paraná, as gralhas foram mais registradas nos andares baixo e médio da mata. Na floresta com araucária, apareceram mais no chão do que no alto das árvores; na floresta estacional, foi o contrário. Uma explicação proposta é que elas descem mais ao solo onde o sub-bosque é menos denso.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Paraná, as gralhas foram mais registradas nos andares baixo e médio da mata. Na floresta com araucária, apareceram mais no chão do que no alto das árvores; na floresta estacional, foi o contrário. Uma explicação proposta é que elas descem mais ao solo onde o sub-bosque é menos denso.\n\n📚 Fontes:\nUEL (Brunetta, 2009): https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n📷 Daniel Pineda Vera (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-14",
+      "categoria": "habitat",
+      "curto": "É uma ave de floresta, mas também aparece em bordas de mata e em fragmentos florestais urbanos.",
+      "longo": "Num estudo em oito áreas do Paraná, o número de gralhas no interior e na borda da floresta não teve diferença significativa, o que surpreendeu os pesquisadores.",
+      "fontes": [
+        {
+          "titulo": "UEL (Brunetta, 2009)",
+          "url": "https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download",
+          "trecho": "Sua ocorrência é considerada florestal, mas pode também ser encontrada em ambientes de borda e em fragmentos florestais urbanos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Brunetta 2009, Introdução (Ridgely & Tudor 1989; Uejima 1998) e Discussão ('A ausência de diferenças entre a ocupação da borda e do interior de floresta ... foi uma surpresa') | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364544851/large.jpeg",
+          "alt": "Gralha-picaça de perto entre folhas verdes: crista negra arrepiada, olho amarelo brilhante, mancha azul acima do olho e outra na bochecha, costas azul-violeta e barriga amarelo-clara.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/206128840"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma ave de floresta, mas também aparece em bordas de mata e em fragmentos florestais urbanos.",
+          "resposta": "📚 Fonte: UEL (Brunetta, 2009)\nhttps://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 É uma ave de floresta, mas também aparece em bordas de mata e em fragmentos florestais urbanos.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em oito áreas do Paraná, o número de gralhas no interior e na borda da floresta não teve diferença significativa, o que surpreendeu os pesquisadores.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em oito áreas do Paraná, o número de gralhas no interior e na borda da floresta não teve diferença significativa, o que surpreendeu os pesquisadores.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em oito áreas do Paraná, o número de gralhas no interior e na borda da floresta não teve diferença significativa, o que surpreendeu os pesquisadores.\n\n📚 Fontes:\nUEL (Brunetta, 2009): https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-15",
+      "categoria": "cultura",
+      "curto": "Também é chamada de acaé, cancã, gralha-de-crista-negra, gralha-do-mato e uraca.",
+      "longo": "Em inglês, o nome dela é Plush-crested Jay, algo como 'gaio de crista de pelúcia'.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/gralha-picaca",
+          "trecho": "acaé, cancã, gralha, gralha-de-crista-negra, gralha-do-mato e uraca",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, nomes populares e nome em inglês (Plush-crested Jay). A tradução do nome inglês é literal | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527248475/large.jpg",
+          "alt": "Gralha-picaça em cima de uma tábua de madeira, inclinada para a frente, com olho amarelo, manchas azuis na cabeça negra e barriga creme; ao fundo, arbustos com flores vermelhas.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/292982102"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamada de acaé, cancã, gralha-de-crista-negra, gralha-do-mato e uraca.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/gralha-picaca\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 Também é chamada de acaé, cancã, gralha-de-crista-negra, gralha-do-mato e uraca.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em inglês, o nome dela é Plush-crested Jay, algo como 'gaio de crista de pelúcia'.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em inglês, o nome dela é Plush-crested Jay, algo como 'gaio de crista de pelúcia'.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em inglês, o nome dela é Plush-crested Jay, algo como 'gaio de crista de pelúcia'.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/gralha-picaca\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "gralha-picaca-16",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçada no Brasil: foi avaliada como Pouco Preocupante pelo ICMBio.",
+      "longo": "Na lista nacional de fauna ameaçada de 2026, a única espécie do gênero Cyanocorax é a Cyanocorax hafferi, classificada como Vulnerável. Um estudo da gralha-picaça no Paraná foi feito em áreas de conservação cercadas por terras agrícolas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "\"name\":\"Cyanocorax chrysops (Vieillot, 1818)\",\"commonName\":\"gralha-picaça\" ... {\"key\":\"status\",\"value\":\"LC\"},{\"key\":\"statusSource\",\"value\":\"Pouco Preocupante\"}",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Portaria MMA 1.704/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf",
+          "trecho": "117 Aves Aves Passeriformes Corvidae Cyanocorax hafferi VU",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "UEL (Brunetta, 2009)",
+          "url": "https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download",
+          "trecho": "Todos são áreas de conservação inseridas em matriz rural, onde predomina a agricultura.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "cópia local do SiBBr (item 441314, avaliação de 2014); texto extraído da Portaria 1.704/2026 (lotes/fotos-tmp/_ag_onda02_erva4/p1704.txt, linha 251: único Cyanocorax do Anexo I); Brunetta 2009, Área de Estudo | validador: parcial; 'os estudos' trocado por 'um estudo', o único a que a fonte se refere"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506599709/large.jpg",
+          "alt": "Gralha-picaça pousada num galho fino dentro da mata, de perfil: cabeça e peito negros com penacho curto, mancha azul acima do olho amarelo, dorso azul-escuro, barriga creme e a cauda longa azul com a ponta branca.\n\nFoto: Daniel Pineda Vera (CC BY), via iNaturalist: https://www.inaturalist.org/observations/281991129"
+        },
+        "bluesky": {
+          "principal": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçada no Brasil: foi avaliada como Pouco Preocupante pelo ICMBio.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/8484\n📷 Daniel Pineda Vera (CC BY)"
+        },
+        "x": "🐦 Gralha-picaça (Cyanocorax chrysops)\n\n💡 Não está ameaçada no Brasil: foi avaliada como Pouco Preocupante pelo ICMBio.",
+        "threads": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na lista nacional de fauna ameaçada de 2026, a única espécie do gênero Cyanocorax é a Cyanocorax hafferi, classificada como Vulnerável. Um estudo da gralha-picaça no Paraná foi feito em áreas de conservação cercadas por terras agrícolas.",
+        "mastodon": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na lista nacional de fauna ameaçada de 2026, a única espécie do gênero Cyanocorax é a Cyanocorax hafferi, classificada como Vulnerável. Um estudo da gralha-picaça no Paraná foi feito em áreas de conservação cercadas por terras agrícolas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Gralha-picaça\n🔬 Cyanocorax chrysops\n🌳 Amazônia · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na lista nacional de fauna ameaçada de 2026, a única espécie do gênero Cyanocorax é a Cyanocorax hafferi, classificada como Vulnerável. Um estudo da gralha-picaça no Paraná foi feito em áreas de conservação cercadas por terras agrícolas.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nPortaria MMA 1.704/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf\nUEL (Brunetta, 2009): https://repositorio.uel.br/bitstreams/cc16f463-84df-4c68-a72a-990b10eb9fce/download\n📷 Daniel Pineda Vera (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 8484,
+  "ids": {
+    "jbrj": "226772",
+    "inaturalist": 8484,
+    "wikidata": "Q693625"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 166,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Cyanocorax chrysops)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Cyanocorax chrysops)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

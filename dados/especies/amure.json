@@ -1,0 +1,723 @@
+{
+  "id": "amure",
+  "nome": "amuré",
+  "artigo": "o",
+  "cientifico": "Bathygobius soporator",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "amboré",
+    "maria-da-toca",
+    "frillfin goby (inglês)"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – SALVE",
+      "url": "https://doi.org/10.37002/salve.ficha.28645.2"
+    },
+    "nota": "Menos Preocupante (LC) na ficha do SALVE/ICMBio (Macieira, Di Dario, Vianna et al., 2023; resumo lido pelo OpenAlex). A cópia local da lista do Livro Vermelho no SiBBr (fontes/sibbr-cache/drt1572557301581.json) também dá LC (ano 2014). Não consta da lista nacional de ameaçadas de peixes vigente (Portaria GM/MMA 1.667/2026). Não é endêmica: vai da Flórida ao Rio Grande do Sul e talvez ocorra também no oeste da África e no Pacífico leste tropical (SALVE). Nome: 'amuré' é o nome da base (Catálogo Taxonômico da Fauna do Brasil, via visao.jsonl); não abri fonte própria para ele. Amboré e maria-da-toca têm fonte (Portal de Zoologia de Pernambuco; Barrilli et al. 2021). Atenção: estudos genéticos (Tornabene et al. 2010; Rodríguez-Rey et al. 2017) mostram que o que se chamava B. soporator no Atlântico ocidental inclui mais de uma linhagem ou espécie; alguns estudos antigos (Bahamas, Panamá, Nigéria) podem se referir a populações que hoje seriam tratadas de outro modo."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288791372/large.jpeg",
+      "autor": "Valéria Barbosa",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/166749796",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um amuré pequeno e molhado na palma de uma mão, com o corpo alongado marrom-esverdeado, faixas escuras e manchas claras. A cabeça é arredondada, com olhos no alto, e ao fundo aparecem pedras e água rasa de uma poça."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458318489/large.jpeg",
+      "autor": "Gonzalo Romero",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/255714294",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um amuré parado no fundo de areia clara, sob água rasa e transparente, com reflexos de luz em ondas. O corpo é bege com manchas marrons em blocos ao longo do dorso."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "amure-01",
+      "categoria": "comportamento",
+      "curto": "Preso numa poça na maré baixa, ele salta para a poça vizinha sem poder vê-la, e quase sempre cai no lugar certo.",
+      "longo": "Um estudo de 1951 descartou que ele se guiasse pelo sol, pelas sombras ou por tentativa e erro. A hipótese do autor: na maré alta, o peixe nada por cima das poças e guarda na memória o relevo em volta da sua poça.",
+      "fontes": [
+        {
+          "titulo": "American Museum Novitates (Aronson, 1951)",
+          "url": "http://hdl.handle.net/2246/3993",
+          "trecho": "these fish are so well oriented before jumping that they always land safely in a neighboring pool or in the open water. The conditions are such that the fish could not possibly see the neighboring pools",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Behavior in Bathygobius soporator' (Aronson, 1951) lido pelo OpenAlex (W7157509418); o repositório da AMNH deu 403 ao WebFetch. O resumo diz 'except for certain unusual circumstances' (por isso 'quase sempre') e lista os fatores eliminados: sol, sombras, aprendizado por tentativa e erro | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288791372/large.jpeg",
+          "alt": "Um amuré pequeno e molhado na palma de uma mão, com o corpo alongado marrom-esverdeado, faixas escuras e manchas claras. A cabeça é arredondada, com olhos no alto, e ao fundo aparecem pedras e água rasa de uma poça.\n\nFoto: Valéria Barbosa (CC0), via iNaturalist: https://www.inaturalist.org/observations/166749796"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Preso numa poça na maré baixa, ele salta para a poça vizinha sem poder vê-la, e quase sempre cai no lugar certo.",
+          "resposta": "📚 Fonte: American Museum Novitates (Aronson, 1951)\nhttp://hdl.handle.net/2246/3993\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Valéria Barbosa (CC0)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Preso numa poça na maré baixa, ele salta para a poça vizinha sem poder vê-la, e quase sempre cai no lugar certo.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 1951 descartou que ele se guiasse pelo sol, pelas sombras ou por tentativa e erro. A hipótese do autor: na maré alta, o peixe nada por cima das poças e guarda na memória o relevo em volta da sua poça.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 1951 descartou que ele se guiasse pelo sol, pelas sombras ou por tentativa e erro. A hipótese do autor: na maré alta, o peixe nada por cima das poças e guarda na memória o relevo em volta da sua poça.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 1951 descartou que ele se guiasse pelo sol, pelas sombras ou por tentativa e erro. A hipótese do autor: na maré alta, o peixe nada por cima das poças e guarda na memória o relevo em volta da sua poça.\n\n📚 Fontes:\nAmerican Museum Novitates (Aronson, 1951): http://hdl.handle.net/2246/3993\n📷 Valéria Barbosa (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-02",
+      "categoria": "curiosidade",
+      "curto": "Foi o primeiro gobião com sinais sonoros descritos, e os machos fazem sons também quando brigam.",
+      "longo": "Num estudo de 2026 com peixes do Sudeste do Brasil, foram gravados 120 sons em disputas entre machos, a maioria pulsos únicos de cerca de 8,6 milésimos de segundo. Antes, só se conheciam os sons da corte.",
+      "fontes": [
+        {
+          "titulo": "Bioacoustics (Caldas & Rollo, 2026)",
+          "url": "https://doi.org/10.1080/09524622.2026.2705277",
+          "trecho": "It was the first gobiid species for which acoustic signalling was formally described, with the known repertoire limited to male courtship displays.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Agonistic sound production by the frillfin goby from southeastern Brazil' lido pelo OpenAlex: 120 sinais (109 pulsos únicos, 9 duplos, 3 trens), pulso único de 8,6 ms em média, gravações em laboratório"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458318489/large.jpeg",
+          "alt": "Um amuré parado no fundo de areia clara, sob água rasa e transparente, com reflexos de luz em ondas. O corpo é bege com manchas marrons em blocos ao longo do dorso.\n\nFoto: Gonzalo Romero (CC BY), via iNaturalist: https://www.inaturalist.org/observations/255714294"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o primeiro gobião com sinais sonoros descritos, e os machos fazem sons também quando brigam.",
+          "resposta": "📚 Fonte: Bioacoustics (Caldas & Rollo, 2026)\nhttps://doi.org/10.1080/09524622.2026.2705277\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Gonzalo Romero (CC BY)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Foi o primeiro gobião com sinais sonoros descritos, e os machos fazem sons também quando brigam.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de 2026 com peixes do Sudeste do Brasil, foram gravados 120 sons em disputas entre machos, a maioria pulsos únicos de cerca de 8,6 milésimos de segundo. Antes, só se conheciam os sons da corte.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de 2026 com peixes do Sudeste do Brasil, foram gravados 120 sons em disputas entre machos, a maioria pulsos únicos de cerca de 8,6 milésimos de segundo. Antes, só se conheciam os sons da corte.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de 2026 com peixes do Sudeste do Brasil, foram gravados 120 sons em disputas entre machos, a maioria pulsos únicos de cerca de 8,6 milésimos de segundo. Antes, só se conheciam os sons da corte.\n\n📚 Fontes:\nBioacoustics (Caldas & Rollo, 2026): https://doi.org/10.1080/09524622.2026.2705277\n📷 Gonzalo Romero (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-03",
+      "categoria": "aparencia",
+      "curto": "Os raios de cima das nadadeiras peitorais ficam soltos e formam uma franja que lembra brânquias.",
+      "longo": "A espécie também é conhecida por mudar de cor e de padrão de forma rápida e ampla. Por isso, foi vista como um bom animal para estudar como os peixes controlam os pigmentos.",
+      "fontes": [
+        {
+          "titulo": "Copeia (Tavolga, 1950)",
+          "url": "https://doi.org/10.2307/1438503",
+          "trecho": "the remarkable color changing ability of Bathygobius, and the characteristic gill-like free pectoral fin rays, forming a fringe on the dorsal margins of these fins",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "início do artigo 'Pattern Variability among Populations of the Gobiid Fish Bathygobius soporator' lido pelo OpenAlex: 'Because of rapid and extensive color and pattern changes, this species was considered a useful experimental animal in studies of mechanisms of pigmentary control in fishes' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288791372/large.jpeg",
+          "alt": "Um amuré pequeno e molhado na palma de uma mão, com o corpo alongado marrom-esverdeado, faixas escuras e manchas claras. A cabeça é arredondada, com olhos no alto, e ao fundo aparecem pedras e água rasa de uma poça.\n\nFoto: Valéria Barbosa (CC0), via iNaturalist: https://www.inaturalist.org/observations/166749796"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os raios de cima das nadadeiras peitorais ficam soltos e formam uma franja que lembra brânquias.",
+          "resposta": "📚 Fonte: Copeia (Tavolga, 1950)\nhttps://doi.org/10.2307/1438503\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Valéria Barbosa (CC0)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Os raios de cima das nadadeiras peitorais ficam soltos e formam uma franja que lembra brânquias.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie também é conhecida por mudar de cor e de padrão de forma rápida e ampla. Por isso, foi vista como um bom animal para estudar como os peixes controlam os pigmentos.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie também é conhecida por mudar de cor e de padrão de forma rápida e ampla. Por isso, foi vista como um bom animal para estudar como os peixes controlam os pigmentos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie também é conhecida por mudar de cor e de padrão de forma rápida e ampla. Por isso, foi vista como um bom animal para estudar como os peixes controlam os pigmentos.\n\n📚 Fontes:\nCopeia (Tavolga, 1950): https://doi.org/10.2307/1438503\n📷 Valéria Barbosa (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-04",
+      "categoria": "reproducao",
+      "curto": "Na corte, o macho fica claro, com o queixo preto, e vibra o corpo e a cauda diante da fêmea.",
+      "longo": "Antes, ele limpa um abrigo para servir de ninho. A fêmea gruda os ovos na parede interna, e o macho guarda e abana os ovos durante os 4 a 5 dias de incubação.",
+      "fontes": [
+        {
+          "titulo": "Behaviour (Tavolga, 1956)",
+          "url": "https://doi.org/10.1163/156853956x00255",
+          "trecho": "a light coloration with a blackened chin is exhibited by the male as he approaches a female and vibrates his body and tail",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Pre-Spawning Behavior in the Gobiid Fish, Bathygobius soporator' lido pelo OpenAlex: preparo do ninho por abanar e escavar; ovos adesivos na superfície interna; 'the male guards and fans the eggs for the 4 to 5 day incubation period'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458318489/large.jpeg",
+          "alt": "Um amuré parado no fundo de areia clara, sob água rasa e transparente, com reflexos de luz em ondas. O corpo é bege com manchas marrons em blocos ao longo do dorso.\n\nFoto: Gonzalo Romero (CC BY), via iNaturalist: https://www.inaturalist.org/observations/255714294"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na corte, o macho fica claro, com o queixo preto, e vibra o corpo e a cauda diante da fêmea.",
+          "resposta": "📚 Fonte: Behaviour (Tavolga, 1956)\nhttps://doi.org/10.1163/156853956x00255\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Gonzalo Romero (CC BY)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Na corte, o macho fica claro, com o queixo preto, e vibra o corpo e a cauda diante da fêmea.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes, ele limpa um abrigo para servir de ninho. A fêmea gruda os ovos na parede interna, e o macho guarda e abana os ovos durante os 4 a 5 dias de incubação.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes, ele limpa um abrigo para servir de ninho. A fêmea gruda os ovos na parede interna, e o macho guarda e abana os ovos durante os 4 a 5 dias de incubação.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes, ele limpa um abrigo para servir de ninho. A fêmea gruda os ovos na parede interna, e o macho guarda e abana os ovos durante os 4 a 5 dias de incubação.\n\n📚 Fontes:\nBehaviour (Tavolga, 1956): https://doi.org/10.1163/156853956x00255\n📷 Gonzalo Romero (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-05",
+      "categoria": "comportamento",
+      "curto": "Machos brigam escurecendo a cor, eriçando as nadadeiras, abrindo a boca, tremendo e dando cabeçadas e mordidas.",
+      "longo": "A espécie vive em águas rasas da zona de marés, procura abrigos e defende território. As fêmeas parecem defender território menos que os machos.",
+      "fontes": [
+        {
+          "titulo": "Behaviour (Tavolga, 1956)",
+          "url": "https://doi.org/10.1163/156853956x00255",
+          "trecho": "Males are particularly pugnacious toward each other, and exhibit a combat behavior which comprises a darkening of the coloration, fin erection, gaping, quivering, butting and biting.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: 'shallow water, tidal zone species with shelter-seeking, territorial habits'; 'Females appear to exhibit less territoriality than males'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288791372/large.jpeg",
+          "alt": "Um amuré pequeno e molhado na palma de uma mão, com o corpo alongado marrom-esverdeado, faixas escuras e manchas claras. A cabeça é arredondada, com olhos no alto, e ao fundo aparecem pedras e água rasa de uma poça.\n\nFoto: Valéria Barbosa (CC0), via iNaturalist: https://www.inaturalist.org/observations/166749796"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos brigam escurecendo a cor, eriçando as nadadeiras, abrindo a boca, tremendo e dando cabeçadas e mordidas.",
+          "resposta": "📚 Fonte: Behaviour (Tavolga, 1956)\nhttps://doi.org/10.1163/156853956x00255\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Valéria Barbosa (CC0)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Machos brigam escurecendo a cor, eriçando as nadadeiras, abrindo a boca, tremendo e dando cabeçadas e mordidas.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie vive em águas rasas da zona de marés, procura abrigos e defende território. As fêmeas parecem defender território menos que os machos.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie vive em águas rasas da zona de marés, procura abrigos e defende território. As fêmeas parecem defender território menos que os machos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie vive em águas rasas da zona de marés, procura abrigos e defende território. As fêmeas parecem defender território menos que os machos.\n\n📚 Fontes:\nBehaviour (Tavolga, 1956): https://doi.org/10.1163/156853956x00255\n📷 Valéria Barbosa (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-06",
+      "categoria": "ciencia",
+      "curto": "Em 1949, o pesquisador Roger Sperry relatou ter recolocado olhos neste peixe, com recuperação da visão.",
+      "longo": "Até então, várias tentativas de transplantar olhos em peixes e sapos não tinham conseguido devolver a visão. O gobião foi escolhido, entre outros motivos, por ser pequeno.",
+      "fontes": [
+        {
+          "titulo": "Experimental Biology and Medicine (Sperry, 1949)",
+          "url": "https://doi.org/10.3181/00379727-71-17087p",
+          "trecho": "Reimplantation of Eyes in Fishes (Bathygobius soporator) with Recovery of Vision.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "título e início do artigo lidos pelo OpenAlex: 'repeated failure of numerous attempts by various investigators to obtain visual recovery after eye transplantation' em peixes e anuros; 'The goby was selected because of its small size and comparative...' (texto cortado) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458318489/large.jpeg",
+          "alt": "Um amuré parado no fundo de areia clara, sob água rasa e transparente, com reflexos de luz em ondas. O corpo é bege com manchas marrons em blocos ao longo do dorso.\n\nFoto: Gonzalo Romero (CC BY), via iNaturalist: https://www.inaturalist.org/observations/255714294"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 1949, o pesquisador Roger Sperry relatou ter recolocado olhos neste peixe, com recuperação da visão.",
+          "resposta": "📚 Fonte: Experimental Biology and Medicine (Sperry, 1949)\nhttps://doi.org/10.3181/00379727-71-17087p\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Gonzalo Romero (CC BY)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Em 1949, o pesquisador Roger Sperry relatou ter recolocado olhos neste peixe, com recuperação da visão.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Até então, várias tentativas de transplantar olhos em peixes e sapos não tinham conseguido devolver a visão. O gobião foi escolhido, entre outros motivos, por ser pequeno.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Até então, várias tentativas de transplantar olhos em peixes e sapos não tinham conseguido devolver a visão. O gobião foi escolhido, entre outros motivos, por ser pequeno.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Até então, várias tentativas de transplantar olhos em peixes e sapos não tinham conseguido devolver a visão. O gobião foi escolhido, entre outros motivos, por ser pequeno.\n\n📚 Fontes:\nExperimental Biology and Medicine (Sperry, 1949): https://doi.org/10.3181/00379727-71-17087p\n📷 Gonzalo Romero (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-07",
+      "categoria": "alimentacao",
+      "curto": "Em Santa Catarina, as algas foram o principal alimento dele, e não algo engolido por acaso junto com a presa.",
+      "longo": "O estudo analisou 1.177 peixes coletados em 1997–1998 e 2005–2006 e descreve uma dieta ampla, onívora e oportunista.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Barrilli et al., 2021)",
+          "url": "https://doi.org/10.11606/1807-0205/2021.61.15",
+          "trecho": "The species presented a broad trophic spectrum, including algae as the main food resource, not just an accidental intake.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: 1.177 indivíduos de 1997-1998 e 2005-2006; 'omnivorous-opportunistic trophic ecology' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288791372/large.jpeg",
+          "alt": "Um amuré pequeno e molhado na palma de uma mão, com o corpo alongado marrom-esverdeado, faixas escuras e manchas claras. A cabeça é arredondada, com olhos no alto, e ao fundo aparecem pedras e água rasa de uma poça.\n\nFoto: Valéria Barbosa (CC0), via iNaturalist: https://www.inaturalist.org/observations/166749796"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Santa Catarina, as algas foram o principal alimento dele, e não algo engolido por acaso junto com a presa.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Barrilli et al., 2021)\nhttps://doi.org/10.11606/1807-0205/2021.61.15\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Valéria Barbosa (CC0)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Em Santa Catarina, as algas foram o principal alimento dele, e não algo engolido por acaso junto com a presa.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou 1.177 peixes coletados em 1997–1998 e 2005–2006 e descreve uma dieta ampla, onívora e oportunista.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou 1.177 peixes coletados em 1997–1998 e 2005–2006 e descreve uma dieta ampla, onívora e oportunista.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou 1.177 peixes coletados em 1997–1998 e 2005–2006 e descreve uma dieta ampla, onívora e oportunista.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Barrilli et al., 2021): https://doi.org/10.11606/1807-0205/2021.61.15\n📷 Valéria Barbosa (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-08",
+      "categoria": "conservacao",
+      "curto": "No Brasil, vive só na faixa entre as marés, muito afetada pelo ser humano, mas é abundante e não tem ameaças conhecidas.",
+      "longo": "Por isso o ICMBio o classifica como Menos Preocupante. A espécie vai da Flórida (EUA) ao Rio Grande do Sul e talvez ocorra também no oeste da África e no Pacífico leste tropical.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.28645.2",
+          "trecho": "apesar de ocorrer exclusivamente na zona entremarés, região sujeita a fortes impactos antrópicos, é uma espécie abundante e não são conhecidas ameaças à população",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da ficha SALVE (2023) lido pelo OpenAlex: distribuição da Flórida ao RS, 'possivelmente, no oeste da África e no Pacífico leste tropical'; categoria LC"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458318489/large.jpeg",
+          "alt": "Um amuré parado no fundo de areia clara, sob água rasa e transparente, com reflexos de luz em ondas. O corpo é bege com manchas marrons em blocos ao longo do dorso.\n\nFoto: Gonzalo Romero (CC BY), via iNaturalist: https://www.inaturalist.org/observations/255714294"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, vive só na faixa entre as marés, muito afetada pelo ser humano, mas é abundante e não tem ameaças conhecidas.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.28645.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Gonzalo Romero (CC BY)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 No Brasil, vive só na faixa entre as marés, muito afetada pelo ser humano, mas é abundante e não tem ameaças conhecidas.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso o ICMBio o classifica como Menos Preocupante. A espécie vai da Flórida (EUA) ao Rio Grande do Sul e talvez ocorra também no oeste da África e no Pacífico leste tropical.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso o ICMBio o classifica como Menos Preocupante. A espécie vai da Flórida (EUA) ao Rio Grande do Sul e talvez ocorra também no oeste da África e no Pacífico leste tropical.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por isso o ICMBio o classifica como Menos Preocupante. A espécie vai da Flórida (EUA) ao Rio Grande do Sul e talvez ocorra também no oeste da África e no Pacífico leste tropical.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.28645.2\n📷 Gonzalo Romero (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-09",
+      "categoria": "alimentacao",
+      "curto": "Na Ilha de Maiandeua (PA), machos e fêmeas comem diferente: eles comem menos crustáceos e incluem algas.",
+      "longo": "Lá a espécie mostrou hábito carnívoro, com crustáceos como principal alimento. É um dos peixes mais comuns nas poças de maré do estuário do Pará.",
+      "fontes": [
+        {
+          "titulo": "Iheringia Série Zoologia (Soares et al., 2016)",
+          "url": "https://doi.org/10.1590/1678-4766e2016008",
+          "trecho": "males consuming smaller amounts of crustaceans and including algae in their diet",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: 'one of the most common fishes in tide pools in the estuary of Pará state'; 'carnivorous feeding habit, eating mainly crustaceans'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288791372/large.jpeg",
+          "alt": "Um amuré pequeno e molhado na palma de uma mão, com o corpo alongado marrom-esverdeado, faixas escuras e manchas claras. A cabeça é arredondada, com olhos no alto, e ao fundo aparecem pedras e água rasa de uma poça.\n\nFoto: Valéria Barbosa (CC0), via iNaturalist: https://www.inaturalist.org/observations/166749796"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Ilha de Maiandeua (PA), machos e fêmeas comem diferente: eles comem menos crustáceos e incluem algas.",
+          "resposta": "📚 Fonte: Iheringia Série Zoologia (Soares et al., 2016)\nhttps://doi.org/10.1590/1678-4766e2016008\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Valéria Barbosa (CC0)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Na Ilha de Maiandeua (PA), machos e fêmeas comem diferente: eles comem menos crustáceos e incluem algas.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá a espécie mostrou hábito carnívoro, com crustáceos como principal alimento. É um dos peixes mais comuns nas poças de maré do estuário do Pará.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá a espécie mostrou hábito carnívoro, com crustáceos como principal alimento. É um dos peixes mais comuns nas poças de maré do estuário do Pará.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá a espécie mostrou hábito carnívoro, com crustáceos como principal alimento. É um dos peixes mais comuns nas poças de maré do estuário do Pará.\n\n📚 Fontes:\nIheringia Série Zoologia (Soares et al., 2016): https://doi.org/10.1590/1678-4766e2016008\n📷 Valéria Barbosa (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-10",
+      "categoria": "ciencia",
+      "curto": "Com 1 dia, a larva mede cerca de 2 mm; só entre 26 e 31 dias ela passa a viver no fundo, como os adultos.",
+      "longo": "Os dados são de peixes criados em laboratório. No começo da fase juvenil, os olhos migram para a posição adulta e os raios de cima da nadadeira peitoral se separam.",
+      "fontes": [
+        {
+          "titulo": "Northeast Gulf Science (Peters, 1983)",
+          "url": "https://doi.org/10.18785/negs.0602.07",
+          "trecho": "One-day-old preserved specimens averaged 2.0 mm SL ... The change to juvenile pigmentation and a benthic habit occurred at 4.7-5.4 mm SL (26-31 days).",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Larval and Early Juvenile Development of the Frillfin Goby' lido pelo OpenAlex: 'laboratory-reared'; 'migration of the eyes to the adult position ... separation of the upper pectoral fin rays'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458318489/large.jpeg",
+          "alt": "Um amuré parado no fundo de areia clara, sob água rasa e transparente, com reflexos de luz em ondas. O corpo é bege com manchas marrons em blocos ao longo do dorso.\n\nFoto: Gonzalo Romero (CC BY), via iNaturalist: https://www.inaturalist.org/observations/255714294"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Com 1 dia, a larva mede cerca de 2 mm; só entre 26 e 31 dias ela passa a viver no fundo, como os adultos.",
+          "resposta": "📚 Fonte: Northeast Gulf Science (Peters, 1983)\nhttps://doi.org/10.18785/negs.0602.07\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Gonzalo Romero (CC BY)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Com 1 dia, a larva mede cerca de 2 mm; só entre 26 e 31 dias ela passa a viver no fundo, como os adultos.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dados são de peixes criados em laboratório. No começo da fase juvenil, os olhos migram para a posição adulta e os raios de cima da nadadeira peitoral se separam.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dados são de peixes criados em laboratório. No começo da fase juvenil, os olhos migram para a posição adulta e os raios de cima da nadadeira peitoral se separam.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dados são de peixes criados em laboratório. No começo da fase juvenil, os olhos migram para a posição adulta e os raios de cima da nadadeira peitoral se separam.\n\n📚 Fontes:\nNortheast Gulf Science (Peters, 1983): https://doi.org/10.18785/negs.0602.07\n📷 Gonzalo Romero (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-11",
+      "categoria": "habitat",
+      "curto": "Nas poças de maré da praia do Cabo Branco (PB), foi uma das principais espécies residentes num levantamento de 1987–1988.",
+      "longo": "Os gobiões, a família dele, somaram 48% dos 3.143 peixes coletados nas poças. A presença de muitos jovens indicou que essas poças servem de berçário para várias espécies de peixes.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Rosa et al., 1997)",
+          "url": "https://doi.org/10.1590/s0101-81751997000100019",
+          "trecho": "The main resident species were Bathygobius soporator (Valenciennes, 1837) and Abudefduf saxalilis (Linnaeus, 1758).",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: fev/1987 a jan/1988; 3.143 exemplares; Gobiidae 48% dos indivíduos; 'importance of the studied sites as nursery areas for several fish species'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288791372/large.jpeg",
+          "alt": "Um amuré pequeno e molhado na palma de uma mão, com o corpo alongado marrom-esverdeado, faixas escuras e manchas claras. A cabeça é arredondada, com olhos no alto, e ao fundo aparecem pedras e água rasa de uma poça.\n\nFoto: Valéria Barbosa (CC0), via iNaturalist: https://www.inaturalist.org/observations/166749796"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas poças de maré da praia do Cabo Branco (PB), foi uma das principais espécies residentes num levantamento de 1987–1988.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Rosa et al., 1997)\nhttps://doi.org/10.1590/s0101-81751997000100019\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Valéria Barbosa (CC0)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Nas poças de maré da praia do Cabo Branco (PB), foi uma das principais espécies residentes num levantamento de 1987–1988.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os gobiões, a família dele, somaram 48% dos 3.143 peixes coletados nas poças. A presença de muitos jovens indicou que essas poças servem de berçário para várias espécies de peixes.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os gobiões, a família dele, somaram 48% dos 3.143 peixes coletados nas poças. A presença de muitos jovens indicou que essas poças servem de berçário para várias espécies de peixes.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os gobiões, a família dele, somaram 48% dos 3.143 peixes coletados nas poças. A presença de muitos jovens indicou que essas poças servem de berçário para várias espécies de peixes.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Rosa et al., 1997): https://doi.org/10.1590/s0101-81751997000100019\n📷 Valéria Barbosa (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-12",
+      "categoria": "comportamento",
+      "curto": "Em testes com peixes do litoral sul do Brasil, a agressividade foi maior de manhã e cresceu com a salinidade da água.",
+      "longo": "Nadar é raro para ele, e fica mais raro ao longo do dia e com a água mais quente. No calor e com menos sal na água, ele também se esconde mais.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Fanta, 1997)",
+          "url": "https://doi.org/10.1590/s0101-81751997000100021",
+          "trecho": "aggressiveness is the highest in the morning being not affected by temperature, but by salinity, being higher the higher it is",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: adultos de rios de mangue e costões de uma baía do litoral sul; 'Swimming is rare, decreasing along the day and with temperature increase'; 'fish hide more at high temperature and with the decrease of salinity'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458318489/large.jpeg",
+          "alt": "Um amuré parado no fundo de areia clara, sob água rasa e transparente, com reflexos de luz em ondas. O corpo é bege com manchas marrons em blocos ao longo do dorso.\n\nFoto: Gonzalo Romero (CC BY), via iNaturalist: https://www.inaturalist.org/observations/255714294"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em testes com peixes do litoral sul do Brasil, a agressividade foi maior de manhã e cresceu com a salinidade da água.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Fanta, 1997)\nhttps://doi.org/10.1590/s0101-81751997000100021\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Gonzalo Romero (CC BY)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Em testes com peixes do litoral sul do Brasil, a agressividade foi maior de manhã e cresceu com a salinidade da água.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nadar é raro para ele, e fica mais raro ao longo do dia e com a água mais quente. No calor e com menos sal na água, ele também se esconde mais.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nadar é raro para ele, e fica mais raro ao longo do dia e com a água mais quente. No calor e com menos sal na água, ele também se esconde mais.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nadar é raro para ele, e fica mais raro ao longo do dia e com a água mais quente. No calor e com menos sal na água, ele também se esconde mais.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Fanta, 1997): https://doi.org/10.1590/s0101-81751997000100021\n📷 Gonzalo Romero (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-13",
+      "categoria": "habitat",
+      "curto": "Consegue suportar grandes variações de salinidade e de temperatura da água.",
+      "longo": "No litoral de Pernambuco, é bastante comum em poças de maré de ambientes de recife. É territorial e pode comer indivíduos menores da própria espécie.",
+      "fontes": [
+        {
+          "titulo": "Portal de Zoologia de Pernambuco",
+          "url": "https://www.portal.zoo.bio.br/media235",
+          "trecho": "É uma espécie territorial capaz de canibalizar indivíduos menores. É capaz de suportar grandes variações de salinidade e temperatura.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página do Portal de Zoologia de Pernambuco aberta: 'Pequena espécie de peixe da família Gobiidae bastante comum em poças de maré em ambientes recifais do litoral de Pernambuco'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288791372/large.jpeg",
+          "alt": "Um amuré pequeno e molhado na palma de uma mão, com o corpo alongado marrom-esverdeado, faixas escuras e manchas claras. A cabeça é arredondada, com olhos no alto, e ao fundo aparecem pedras e água rasa de uma poça.\n\nFoto: Valéria Barbosa (CC0), via iNaturalist: https://www.inaturalist.org/observations/166749796"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Consegue suportar grandes variações de salinidade e de temperatura da água.",
+          "resposta": "📚 Fonte: Portal de Zoologia de Pernambuco\nhttps://www.portal.zoo.bio.br/media235\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Valéria Barbosa (CC0)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Consegue suportar grandes variações de salinidade e de temperatura da água.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No litoral de Pernambuco, é bastante comum em poças de maré de ambientes de recife. É territorial e pode comer indivíduos menores da própria espécie.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No litoral de Pernambuco, é bastante comum em poças de maré de ambientes de recife. É territorial e pode comer indivíduos menores da própria espécie.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No litoral de Pernambuco, é bastante comum em poças de maré de ambientes de recife. É territorial e pode comer indivíduos menores da própria espécie.\n\n📚 Fontes:\nPortal de Zoologia de Pernambuco: https://www.portal.zoo.bio.br/media235\n📷 Valéria Barbosa (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-14",
+      "categoria": "reproducao",
+      "curto": "Cresce rápido: no sul do Brasil, já está pronto para se reproduzir antes de completar um ano de vida.",
+      "longo": "No mesmo estudo, de Santa Catarina, os machos eram maiores que as fêmeas, e os picos de reprodução foram na primavera e no verão.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Barrilli et al., 2021)",
+          "url": "https://doi.org/10.11606/1807-0205/2021.61.15",
+          "trecho": "Bathygobius soporator is a species of fast development, reaching the age of first maturation before the first year of life.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: 'sexual dimorphism, being males larger than females. Reproductive peaks occur in the spring and summer months'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458318489/large.jpeg",
+          "alt": "Um amuré parado no fundo de areia clara, sob água rasa e transparente, com reflexos de luz em ondas. O corpo é bege com manchas marrons em blocos ao longo do dorso.\n\nFoto: Gonzalo Romero (CC BY), via iNaturalist: https://www.inaturalist.org/observations/255714294"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Cresce rápido: no sul do Brasil, já está pronto para se reproduzir antes de completar um ano de vida.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Barrilli et al., 2021)\nhttps://doi.org/10.11606/1807-0205/2021.61.15\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Gonzalo Romero (CC BY)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Cresce rápido: no sul do Brasil, já está pronto para se reproduzir antes de completar um ano de vida.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No mesmo estudo, de Santa Catarina, os machos eram maiores que as fêmeas, e os picos de reprodução foram na primavera e no verão.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No mesmo estudo, de Santa Catarina, os machos eram maiores que as fêmeas, e os picos de reprodução foram na primavera e no verão.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No mesmo estudo, de Santa Catarina, os machos eram maiores que as fêmeas, e os picos de reprodução foram na primavera e no verão.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Barrilli et al., 2021): https://doi.org/10.11606/1807-0205/2021.61.15\n📷 Gonzalo Romero (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-15",
+      "categoria": "curiosidade",
+      "curto": "Entre três gobiões do Panamá estudados, o mais próximo dele é uma espécie do lado do Pacífico.",
+      "longo": "A separação entre os dois foi estimada em cerca de 2,5 milhões de anos, o que bate com as evidências geológicas da formação da ponte de terra do Panamá.",
+      "fontes": [
+        {
+          "titulo": "Copeia (Gorman et al., 1976)",
+          "url": "https://doi.org/10.2307/1443960",
+          "trecho": "The most closely related pair is B. soporator and B. andrei. The predicted divergence time is about 2.5 million years",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: B. soporator (Atlântico) e B. ramosus e B. andrei (Pacífico); 'in accord with geological evidence on the rise of the Panama land bridge'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288791372/large.jpeg",
+          "alt": "Um amuré pequeno e molhado na palma de uma mão, com o corpo alongado marrom-esverdeado, faixas escuras e manchas claras. A cabeça é arredondada, com olhos no alto, e ao fundo aparecem pedras e água rasa de uma poça.\n\nFoto: Valéria Barbosa (CC0), via iNaturalist: https://www.inaturalist.org/observations/166749796"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre três gobiões do Panamá estudados, o mais próximo dele é uma espécie do lado do Pacífico.",
+          "resposta": "📚 Fonte: Copeia (Gorman et al., 1976)\nhttps://doi.org/10.2307/1443960\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Valéria Barbosa (CC0)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Entre três gobiões do Panamá estudados, o mais próximo dele é uma espécie do lado do Pacífico.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A separação entre os dois foi estimada em cerca de 2,5 milhões de anos, o que bate com as evidências geológicas da formação da ponte de terra do Panamá.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A separação entre os dois foi estimada em cerca de 2,5 milhões de anos, o que bate com as evidências geológicas da formação da ponte de terra do Panamá.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A separação entre os dois foi estimada em cerca de 2,5 milhões de anos, o que bate com as evidências geológicas da formação da ponte de terra do Panamá.\n\n📚 Fontes:\nCopeia (Gorman et al., 1976): https://doi.org/10.2307/1443960\n📷 Valéria Barbosa (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-16",
+      "categoria": "ciencia",
+      "curto": "Cientistas usam o sangue deste peixe para medir poluição: perto de esgoto urbano e industrial, ele tinha mais sinais de dano genético.",
+      "longo": "Os pesquisadores contaram micronúcleos nas células do sangue, um marcador de genotoxicidade. As frequências foram maiores em dois locais que recebem efluentes urbanos e industriais.",
+      "fontes": [
+        {
+          "titulo": "Genetics and Molecular Biology (Galindo & Moreira, 2009)",
+          "url": "https://doi.org/10.1590/s1415-47572009000200029",
+          "trecho": "There were significant higher frequencies of micronuclei in two sites subject to discharge of urban and industrial effluents.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: 'erythrocytes of the tropical marine fish Bathygobius soporator as genotoxicity biomarkers'; 'The micronucleus assay was efficient in demonstrating field pollution'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458318489/large.jpeg",
+          "alt": "Um amuré parado no fundo de areia clara, sob água rasa e transparente, com reflexos de luz em ondas. O corpo é bege com manchas marrons em blocos ao longo do dorso.\n\nFoto: Gonzalo Romero (CC BY), via iNaturalist: https://www.inaturalist.org/observations/255714294"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Cientistas usam o sangue deste peixe para medir poluição: perto de esgoto urbano e industrial, ele tinha mais sinais de dano genético.",
+          "resposta": "📚 Fonte: Genetics and Molecular Biology (Galindo & Moreira, 2009)\nhttps://doi.org/10.1590/s1415-47572009000200029\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Gonzalo Romero (CC BY)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Cientistas usam o sangue deste peixe para medir poluição: perto de esgoto urbano e industrial, ele tinha mais sinais de dano genético.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores contaram micronúcleos nas células do sangue, um marcador de genotoxicidade. As frequências foram maiores em dois locais que recebem efluentes urbanos e industriais.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores contaram micronúcleos nas células do sangue, um marcador de genotoxicidade. As frequências foram maiores em dois locais que recebem efluentes urbanos e industriais.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores contaram micronúcleos nas células do sangue, um marcador de genotoxicidade. As frequências foram maiores em dois locais que recebem efluentes urbanos e industriais.\n\n📚 Fontes:\nGenetics and Molecular Biology (Galindo & Moreira, 2009): https://doi.org/10.1590/s1415-47572009000200029\n📷 Gonzalo Romero (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-17",
+      "categoria": "cultura",
+      "curto": "Também é chamado de amboré e de maria-da-toca; em inglês, de frillfin goby.",
+      "longo": "Maria-da-toca aparece como nome popular num estudo de Santa Catarina, e amboré e maria-da-toca, no Portal de Zoologia de Pernambuco. Frillfin goby é o nome usado num trabalho de 2006 da New College of Florida.",
+      "fontes": [
+        {
+          "titulo": "Portal de Zoologia de Pernambuco",
+          "url": "https://www.portal.zoo.bio.br/media235",
+          "trecho": "Bathygobius soporator é conhecido popularmente como amboré ou maria-da-toca.",
+          "acessado_em": "2026-12-16"
+        },
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Barrilli et al., 2021)",
+          "url": "https://doi.org/10.11606/1807-0205/2021.61.15",
+          "trecho": "Bathygobius soporator (popularly known as \"Maria da toca\")",
+          "acessado_em": "2026-12-16"
+        },
+        {
+          "titulo": "New College of Florida (Smith, 2006)",
+          "url": "https://digitalcommons.ncf.edu/theses_etds/3718",
+          "trecho": "The frillfin goby, Bathygobius soporator, is a small fish belonging to the family Gobiidae.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Portal de Zoologia de Pernambuco (página aberta) e resumo de Barrilli et al. 2021 (OpenAlex); 'frillfin goby' no título de Peters 1983 e de Caldas & Rollo 2026 | validador: \"frillfin goby\" não estava nas fontes citadas; acrescentada a tese da New College of Florida (2006) que usa o nome"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288791372/large.jpeg",
+          "alt": "Um amuré pequeno e molhado na palma de uma mão, com o corpo alongado marrom-esverdeado, faixas escuras e manchas claras. A cabeça é arredondada, com olhos no alto, e ao fundo aparecem pedras e água rasa de uma poça.\n\nFoto: Valéria Barbosa (CC0), via iNaturalist: https://www.inaturalist.org/observations/166749796"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado de amboré e de maria-da-toca; em inglês, de frillfin goby.",
+          "resposta": "📚 Fonte: Portal de Zoologia de Pernambuco\nhttps://www.portal.zoo.bio.br/media235\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Valéria Barbosa (CC0)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Também é chamado de amboré e de maria-da-toca; em inglês, de frillfin goby.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Maria-da-toca aparece como nome popular num estudo de Santa Catarina, e amboré e maria-da-toca, no Portal de Zoologia de Pernambuco. Frillfin goby é o nome usado num trabalho de 2006 da New College of Florida.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Maria-da-toca aparece como nome popular num estudo de Santa Catarina, e amboré e maria-da-toca, no Portal de Zoologia de Pernambuco. Frillfin goby é o nome usado num trabalho de 2006 da New College of Florida.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Maria-da-toca aparece como nome popular num estudo de Santa Catarina, e amboré e maria-da-toca, no Portal de Zoologia de Pernambuco. Frillfin goby é o nome usado num trabalho de 2006 da New College of Florida.\n\n📚 Fontes:\nPortal de Zoologia de Pernambuco: https://www.portal.zoo.bio.br/media235\nPapéis Avulsos de Zoologia (Barrilli et al., 2021): https://doi.org/10.11606/1807-0205/2021.61.15\nNew College of Florida (Smith, 2006): https://digitalcommons.ncf.edu/theses_etds/3718\n📷 Valéria Barbosa (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-18",
+      "categoria": "ciencia",
+      "curto": "O DNA mostra que as populações dele no Atlântico têm linhagens antigas e trocam poucos genes entre si.",
+      "longo": "O mesmo estudo, de 2017, descreveu uma espécie nova do gênero, que vive em ilhas do Atlântico ocidental: Bathygobius brasiliensis.",
+      "fontes": [
+        {
+          "titulo": "Zoological Journal of the Linnean Society (Rodríguez-Rey et al., 2017)",
+          "url": "https://doi.org/10.1093/zoolinnean/zlx026",
+          "trecho": "There are several old mitochondrial lineages and limited gene flow among major biogeographic provinces of both B. soporator and B. geminatus",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: 'a new insular species, Bathygobius brasiliensis sp. nov., can be found in the Western Atlantic'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458318489/large.jpeg",
+          "alt": "Um amuré parado no fundo de areia clara, sob água rasa e transparente, com reflexos de luz em ondas. O corpo é bege com manchas marrons em blocos ao longo do dorso.\n\nFoto: Gonzalo Romero (CC BY), via iNaturalist: https://www.inaturalist.org/observations/255714294"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O DNA mostra que as populações dele no Atlântico têm linhagens antigas e trocam poucos genes entre si.",
+          "resposta": "📚 Fonte: Zoological Journal of the Linnean Society (Rodríguez-Rey et al., 2017)\nhttps://doi.org/10.1093/zoolinnean/zlx026\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Gonzalo Romero (CC BY)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 O DNA mostra que as populações dele no Atlântico têm linhagens antigas e trocam poucos genes entre si.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo estudo, de 2017, descreveu uma espécie nova do gênero, que vive em ilhas do Atlântico ocidental: Bathygobius brasiliensis.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo estudo, de 2017, descreveu uma espécie nova do gênero, que vive em ilhas do Atlântico ocidental: Bathygobius brasiliensis.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo estudo, de 2017, descreveu uma espécie nova do gênero, que vive em ilhas do Atlântico ocidental: Bathygobius brasiliensis.\n\n📚 Fontes:\nZoological Journal of the Linnean Society (Rodríguez-Rey et al., 2017): https://doi.org/10.1093/zoolinnean/zlx026\n📷 Gonzalo Romero (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "amure-19",
+      "categoria": "papel-ecologico",
+      "curto": "Na Flórida, ele faz a ponte de um parasita: come crustáceos que podem estar infectados e provavelmente vira comida de aves pernaltas.",
+      "longo": "Nesse estudo, crustáceos foram 87% do conteúdo identificável dos estômagos. O parasita completa o ciclo de vida em aves que comem peixes.",
+      "fontes": [
+        {
+          "titulo": "Comparative Parasitology (Moore et al., 2024)",
+          "url": "https://doi.org/10.1654/1525-2647-91.2.81",
+          "trecho": "frillfin gobies bridge the trophic gap between first-intermediate (crustaceans) and definitive hosts (piscivorous birds)",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex (Indian River Lagoon, Flórida): parasita Southwellina hispida; 'crustaceans accounted for 87% of all identifiable stomach contents'; 'gobies are likely preyed upon by multiple species of migratory piscivorous wading birds'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288791372/large.jpeg",
+          "alt": "Um amuré pequeno e molhado na palma de uma mão, com o corpo alongado marrom-esverdeado, faixas escuras e manchas claras. A cabeça é arredondada, com olhos no alto, e ao fundo aparecem pedras e água rasa de uma poça.\n\nFoto: Valéria Barbosa (CC0), via iNaturalist: https://www.inaturalist.org/observations/166749796"
+        },
+        "bluesky": {
+          "principal": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Flórida, ele faz a ponte de um parasita: come crustáceos que podem estar infectados e provavelmente vira comida de aves pernaltas.",
+          "resposta": "📚 Fonte: Comparative Parasitology (Moore et al., 2024)\nhttps://doi.org/10.1654/1525-2647-91.2.81\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179515\n📷 Valéria Barbosa (CC0)"
+        },
+        "x": "🐟 Amuré (Bathygobius soporator)\n\n💡 Na Flórida, ele faz a ponte de um parasita: come crustáceos que podem estar infectados e provavelmente vira comida de aves pernaltas.",
+        "threads": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nesse estudo, crustáceos foram 87% do conteúdo identificável dos estômagos. O parasita completa o ciclo de vida em aves que comem peixes.",
+        "mastodon": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nesse estudo, crustáceos foram 87% do conteúdo identificável dos estômagos. O parasita completa o ciclo de vida em aves que comem peixes.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Amuré\n🔬 Bathygobius soporator\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nesse estudo, crustáceos foram 87% do conteúdo identificável dos estômagos. O parasita completa o ciclo de vida em aves que comem peixes.\n\n📚 Fontes:\nComparative Parasitology (Moore et al., 2024): https://doi.org/10.1654/1525-2647-91.2.81\n📷 Valéria Barbosa (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-16",
+  "inaturalist_taxon_id": 179515,
+  "ids": {
+    "jbrj": "79645",
+    "inaturalist": 179515,
+    "wikidata": "Q609067"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "comprimento",
+        "valor": 15,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "demersal (junto ao fundo)",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

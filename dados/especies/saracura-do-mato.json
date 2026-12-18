@@ -96,7 +96,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "artigo no PMC, seção 'The distribution of Aramides cajaneus in southeastern Brazil': distribuição parapátrica de A. cajaneus, A. avicenniae e A. saracura; A. cajaneus ausente do interior do Sudeste, área que corresponde quase exatamente à de A. saracura; hipótese de barreira ecológica e especiação peripátrica de A. avicenniae"
+        "nota": "artigo no PMC, seção 'The distribution of Aramides cajaneus in southeastern Brazil': distribuição parapátrica de A. cajaneus, A. avicenniae e A. saracura; A. cajaneus ausente do interior do Sudeste, área que corresponde quase exatamente à de A. saracura; hipótese de barreira ecológica e especiação peripátrica de A. avicenniae | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -192,7 +192,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "WikiAves, seções Hábitos e Distribuição Geográfica"
+        "nota": "WikiAves, seções Hábitos e Distribuição Geográfica | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -288,7 +288,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "artigo no PMC, mesma seção do fato 01 (cita Taylor 1998): manguezal não ocupado por A. saracura; A. saracura 'usually considered more of a forest dweller'"
+        "nota": "artigo no PMC, mesma seção do fato 01 (cita Taylor 1998): manguezal não ocupado por A. saracura; A. saracura 'usually considered more of a forest dweller' | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -544,7 +544,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "WikiAves, seção Espécies semelhantes: cores invertidas em relação à saracura-do-mangue (exceto a cabeça); saracuruçu com barriga marrom-clara"
+        "nota": "WikiAves, seção Espécies semelhantes: cores invertidas em relação à saracura-do-mangue (exceto a cabeça); saracuruçu com barriga marrom-clara | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -576,7 +576,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "PDF: 24/11/1999, Dona Francisca (RS), pitfall trap; 'Adult birds were heard and observed nearby, while we handled their chicks. Although we did not collect these birds'"
+        "nota": "PDF: 24/11/1999, Dona Francisca (RS), pitfall trap; 'Adult birds were heard and observed nearby, while we handled their chicks. Although we did not collect these birds' | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -729,5 +729,60 @@
     }
   ],
   "atualizado_em": "2026-12-10",
-  "inaturalist_taxon_id": 458
+  "inaturalist_taxon_id": 458,
+  "ids": {
+    "jbrj": "226623",
+    "inaturalist": 458,
+    "wikidata": "Q1273156"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 540,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Aramides saracura)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "onívoro",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Aramides saracura)",
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Aramides saracura)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
 }

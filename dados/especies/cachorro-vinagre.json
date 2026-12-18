@@ -1,0 +1,845 @@
+{
+  "id": "cachorro-vinagre",
+  "nome": "cachorro-vinagre",
+  "artigo": "o",
+  "cientifico": "Speothos venaticus",
+  "grupo": "mamifero",
+  "emoji": "🐺",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "cachorro-do-mato-vinagre",
+    "bush dog (inglês)"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Pantanal",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "VU",
+    "fonte": {
+      "titulo": "Portaria MMA 1.704/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/10-portaria-mma-no-1-704-de-16-de-junho-de-2026.pdf"
+    },
+    "nota": "Vulnerável (VU) no Anexo I da Portaria MMA 1.704/2026, item 583, conferido no texto extraído local do PDF (lotes/fotos-tmp/_ag_onda02_erva4/p1704.txt). A ficha do SALVE/ICMBio (DOI 10.37002/salve.ficha.14021.2, resumo lido pelo OpenAlex) também dá VU pelo critério C1. Na IUCN (global) é Quase Ameaçada (NT), segundo o Instituto Pró-Carnívoros. Biomas: o SALVE diz 'ampla distribuição nos biomas Amazônia, Cerrado e Pantanal, com registros na Mata Atlântica'. A Caatinga ficou de fora: a base cita uma lista de mamíferos da Caatinga e o PAN Canídeos menciona o Ceará, mas nenhuma fonte lida diz Caatinga. Não é endêmica: vai do Panamá ao norte da Argentina."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484065/large.jpeg",
+      "autor": "Fábio Olmos",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/105740174",
+      "largura": 1575,
+      "altura": 1050,
+      "descricao": "Dois cachorros-vinagre no chão de uma mata, entre folhas verdes e capim. Têm pelagem marrom-avermelhada, orelhas pequenas e arredondadas e focinho curto e escuro; o de trás tem o corpo mais escuro e olha para a câmera."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484074/large.jpeg",
+      "autor": "Fábio Olmos",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/105740174",
+      "largura": 1575,
+      "altura": 1050,
+      "descricao": "Um cachorro-vinagre parado no meio do capim, virado para a esquerda. A cabeça e o pescoço são castanho-claros, o resto do corpo é escuro, as orelhas são pequenas e as pernas são curtas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "cachorro-vinagre-01",
+      "categoria": "recorde",
+      "curto": "Um bando monitorado em Mato Grosso usava 709 km², área maior que as estimativas de área de vida da onça-pintada.",
+      "longo": "O grupo, de 7 a 10 cachorros-vinagre, foi seguido por rádio perto de Água Boa (MT) durante 18 meses. Dos 245 pontos registrados, 95% ficavam em vegetação nativa, embora ela fosse só 34% da área usada pelo bando.",
+      "fontes": [
+        {
+          "titulo": "Oryx (Lima et al., 2014)",
+          "url": "https://doi.org/10.1017/s0030605314000076",
+          "trecho": "The pack's home range was 709 km 2 (fixed-kernel 95%), which exceeds estimates of home range for the largest Neotropical carnivore, the jaguar Panthera onca.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo lido pelo OpenAlex (API works?search=Speothos venaticus): bando de 7-10 indivíduos, 18 meses, 709 km², 245 localizações, 95% em vegetação nativa que era 34% da área"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484065/large.jpeg",
+          "alt": "Dois cachorros-vinagre no chão de uma mata, entre folhas verdes e capim. Têm pelagem marrom-avermelhada, orelhas pequenas e arredondadas e focinho curto e escuro; o de trás tem o corpo mais escuro e olha para a câmera.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Um bando monitorado em Mato Grosso usava 709 km², área maior que as estimativas de área de vida da onça-pintada.",
+          "resposta": "📚 Fonte: Oryx (Lima et al., 2014)\nhttps://doi.org/10.1017/s0030605314000076\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Um bando monitorado em Mato Grosso usava 709 km², área maior que as estimativas de área de vida da onça-pintada.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O grupo, de 7 a 10 cachorros-vinagre, foi seguido por rádio perto de Água Boa (MT) durante 18 meses. Dos 245 pontos registrados, 95% ficavam em vegetação nativa, embora ela fosse só 34% da área usada pelo bando.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O grupo, de 7 a 10 cachorros-vinagre, foi seguido por rádio perto de Água Boa (MT) durante 18 meses. Dos 245 pontos registrados, 95% ficavam em vegetação nativa, embora ela fosse só 34% da área usada pelo bando.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O grupo, de 7 a 10 cachorros-vinagre, foi seguido por rádio perto de Água Boa (MT) durante 18 meses. Dos 245 pontos registrados, 95% ficavam em vegetação nativa, embora ela fosse só 34% da área usada pelo bando.\n\n📚 Fontes:\nOryx (Lima et al., 2014): https://doi.org/10.1017/s0030605314000076\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-02",
+      "categoria": "comportamento",
+      "curto": "É o único canídeo brasileiro que vive e caça em grupo, de forma cooperativa.",
+      "longo": "Os bandos têm de 2 a 12 indivíduos e preferem a atividade de dia. Eles se abrigam em tocas de outros bichos, em ocos de árvores ou em tocas que eles mesmos cavam.",
+      "fontes": [
+        {
+          "titulo": "Instituto Pró-Carnívoros",
+          "url": "https://procarnivoros.org.br/animais/cachorro-vinagre/",
+          "trecho": "É o único canídeo brasileiro que vive e caça cooperativamente",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página do Pró-Carnívoros: grupos de 2-12 indivíduos, preferência por atividades diurnas, tocas de outras espécies, ocos de árvores ou tocas cavadas por eles | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484074/large.jpeg",
+          "alt": "Um cachorro-vinagre parado no meio do capim, virado para a esquerda. A cabeça e o pescoço são castanho-claros, o resto do corpo é escuro, as orelhas são pequenas e as pernas são curtas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 É o único canídeo brasileiro que vive e caça em grupo, de forma cooperativa.",
+          "resposta": "📚 Fonte: Instituto Pró-Carnívoros\nhttps://procarnivoros.org.br/animais/cachorro-vinagre/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 É o único canídeo brasileiro que vive e caça em grupo, de forma cooperativa.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os bandos têm de 2 a 12 indivíduos e preferem a atividade de dia. Eles se abrigam em tocas de outros bichos, em ocos de árvores ou em tocas que eles mesmos cavam.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os bandos têm de 2 a 12 indivíduos e preferem a atividade de dia. Eles se abrigam em tocas de outros bichos, em ocos de árvores ou em tocas que eles mesmos cavam.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Os bandos têm de 2 a 12 indivíduos e preferem a atividade de dia. Eles se abrigam em tocas de outros bichos, em ocos de árvores ou em tocas que eles mesmos cavam.\n\n📚 Fontes:\nInstituto Pró-Carnívoros: https://procarnivoros.org.br/animais/cachorro-vinagre/\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-03",
+      "categoria": "aparencia",
+      "curto": "Tem membranas entre os dedos e apoia mais a sola dos pés no chão do que os outros canídeos.",
+      "longo": "Por isso as pegadas dele podem mostrar a marca de um quinto dedo.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Canídeos",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-canideos/1-ciclo/produtos/2020-pan-canideos-produtores-rurais-canideos-silvestres.pdf",
+          "trecho": "Possuem membranas interdigitais, sendo mais plantígrados que os demais canídeos. Podem deixar marcas de um quinto dígito.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "folheto 'Produtores rurais e canídeos silvestres' (PAN Canídeos, ICMBio/CENAP, 2020), quadro do cachorro-vinagre, Descrição física; texto extraído com pdftotext"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484065/large.jpeg",
+          "alt": "Dois cachorros-vinagre no chão de uma mata, entre folhas verdes e capim. Têm pelagem marrom-avermelhada, orelhas pequenas e arredondadas e focinho curto e escuro; o de trás tem o corpo mais escuro e olha para a câmera.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Tem membranas entre os dedos e apoia mais a sola dos pés no chão do que os outros canídeos.",
+          "resposta": "📚 Fonte: ICMBio – PAN Canídeos\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-canideos/1-ciclo/produtos/2020-pan-canideos-produtores-rurais-canideos-silvestres.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Tem membranas entre os dedos e apoia mais a sola dos pés no chão do que os outros canídeos.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Por isso as pegadas dele podem mostrar a marca de um quinto dedo.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Por isso as pegadas dele podem mostrar a marca de um quinto dedo.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Por isso as pegadas dele podem mostrar a marca de um quinto dedo.\n\n📚 Fontes:\nICMBio – PAN Canídeos: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-canideos/1-ciclo/produtos/2020-pan-canideos-produtores-rurais-canideos-silvestres.pdf\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-04",
+      "categoria": "comportamento",
+      "curto": "Num bando em cativeiro, eles dormiam encostados, andavam em fila indiana e comiam juntos, quase sem briga.",
+      "longo": "O estudo acompanhou 3 machos e 3 fêmeas adultos por 4 anos num recinto grande. Havia hierarquias separadas de machos e de fêmeas, e cerimônias de saudação em que os animais se submetiam uns aos outros.",
+      "fontes": [
+        {
+          "titulo": "Journal of Zoology (Macdonald, 1996)",
+          "url": "https://doi.org/10.1111/j.1469-7998.1996.tb05941.x",
+          "trecho": "sleeping in close physical contact, travelling together in single file, and feeding communally with minimal aggression",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Social behaviour of captive bush dogs' lido pelo OpenAlex: 3 machos e 3 fêmeas, 4 anos, hierarquias separadas por sexo, 'greeting ceremonies in which individuals mutually submitted to one another' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484074/large.jpeg",
+          "alt": "Um cachorro-vinagre parado no meio do capim, virado para a esquerda. A cabeça e o pescoço são castanho-claros, o resto do corpo é escuro, as orelhas são pequenas e as pernas são curtas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Num bando em cativeiro, eles dormiam encostados, andavam em fila indiana e comiam juntos, quase sem briga.",
+          "resposta": "📚 Fonte: Journal of Zoology (Macdonald, 1996)\nhttps://doi.org/10.1111/j.1469-7998.1996.tb05941.x\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Num bando em cativeiro, eles dormiam encostados, andavam em fila indiana e comiam juntos, quase sem briga.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O estudo acompanhou 3 machos e 3 fêmeas adultos por 4 anos num recinto grande. Havia hierarquias separadas de machos e de fêmeas, e cerimônias de saudação em que os animais se submetiam uns aos outros.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O estudo acompanhou 3 machos e 3 fêmeas adultos por 4 anos num recinto grande. Havia hierarquias separadas de machos e de fêmeas, e cerimônias de saudação em que os animais se submetiam uns aos outros.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O estudo acompanhou 3 machos e 3 fêmeas adultos por 4 anos num recinto grande. Havia hierarquias separadas de machos e de fêmeas, e cerimônias de saudação em que os animais se submetiam uns aos outros.\n\n📚 Fontes:\nJournal of Zoology (Macdonald, 1996): https://doi.org/10.1111/j.1469-7998.1996.tb05941.x\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-05",
+      "categoria": "alimentacao",
+      "curto": "Numa reserva do Pantanal, o tatu-galinha foi o principal alimento: 94% dos itens achados nas fezes.",
+      "longo": "O estudo, de 2001 a 2003 numa reserva particular de Mato Grosso, não achou restos de frutos nas fezes, o que sugere uma dieta só de carne ali. Os grupos vistos tinham em média 2,75 indivíduos.",
+      "fontes": [
+        {
+          "titulo": "Mammalia (2009)",
+          "url": "https://doi.org/10.1515/mamm.2009.002",
+          "trecho": "The principal food item was Dasypus novemcinctus (94.1%; total sample size=17), indicating that nine-banded armadillos are the principal prey of bush dogs in the Pantanal.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Habitat use and diet of bush dogs in the Northern Pantanal' lido pelo OpenAlex: amostra de 17, sem frutos ('hypercarnivorous or exclusively carnivorous'), grupos de 2,75 indivíduos em média"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484065/large.jpeg",
+          "alt": "Dois cachorros-vinagre no chão de uma mata, entre folhas verdes e capim. Têm pelagem marrom-avermelhada, orelhas pequenas e arredondadas e focinho curto e escuro; o de trás tem o corpo mais escuro e olha para a câmera.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Numa reserva do Pantanal, o tatu-galinha foi o principal alimento: 94% dos itens achados nas fezes.",
+          "resposta": "📚 Fonte: Mammalia (2009)\nhttps://doi.org/10.1515/mamm.2009.002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Numa reserva do Pantanal, o tatu-galinha foi o principal alimento: 94% dos itens achados nas fezes.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O estudo, de 2001 a 2003 numa reserva particular de Mato Grosso, não achou restos de frutos nas fezes, o que sugere uma dieta só de carne ali. Os grupos vistos tinham em média 2,75 indivíduos.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O estudo, de 2001 a 2003 numa reserva particular de Mato Grosso, não achou restos de frutos nas fezes, o que sugere uma dieta só de carne ali. Os grupos vistos tinham em média 2,75 indivíduos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O estudo, de 2001 a 2003 numa reserva particular de Mato Grosso, não achou restos de frutos nas fezes, o que sugere uma dieta só de carne ali. Os grupos vistos tinham em média 2,75 indivíduos.\n\n📚 Fontes:\nMammalia (2009): https://doi.org/10.1515/mamm.2009.002\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-06",
+      "categoria": "conservacao",
+      "curto": "O ICMBio estima que havia cerca de 1.029 cachorros-vinagre adultos no Brasil em 2020.",
+      "longo": "A conta usa a densidade média estimada no país (0,0236 indivíduo por km²) e supõe que a espécie ocupe 3% dos remanescentes de vegetação nativa dos biomas onde vive. Com essa população pequena e em queda, ela é classificada como Vulnerável.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.14021.2",
+          "trecho": "estima-se que existam 1.029 indivíduos maduros de cachorro-vinagre em 2020",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da ficha SALVE lido pelo OpenAlex: densidade 0,0236 ind./km², 3% dos remanescentes (147.089 km²), 1.029 indivíduos maduros, declínio estimado, VU C1"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484074/large.jpeg",
+          "alt": "Um cachorro-vinagre parado no meio do capim, virado para a esquerda. A cabeça e o pescoço são castanho-claros, o resto do corpo é escuro, as orelhas são pequenas e as pernas são curtas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O ICMBio estima que havia cerca de 1.029 cachorros-vinagre adultos no Brasil em 2020.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.14021.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 O ICMBio estima que havia cerca de 1.029 cachorros-vinagre adultos no Brasil em 2020.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A conta usa a densidade média estimada no país (0,0236 indivíduo por km²) e supõe que a espécie ocupe 3% dos remanescentes de vegetação nativa dos biomas onde vive. Com essa população pequena e em queda, ela é classificada como Vulnerável.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A conta usa a densidade média estimada no país (0,0236 indivíduo por km²) e supõe que a espécie ocupe 3% dos remanescentes de vegetação nativa dos biomas onde vive. Com essa população pequena e em queda, ela é classificada como Vulnerável.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A conta usa a densidade média estimada no país (0,0236 indivíduo por km²) e supõe que a espécie ocupe 3% dos remanescentes de vegetação nativa dos biomas onde vive. Com essa população pequena e em queda, ela é classificada como Vulnerável.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.14021.2\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-07",
+      "categoria": "curiosidade",
+      "curto": "Machos e fêmeas marcam o ambiente com urina e fazem posturas para mirar o jato para cima e encharcar o pelo de cheiro.",
+      "longo": "No bando em cativeiro estudado por 4 anos, todos os indivíduos marcavam com urina com frequência.",
+      "fontes": [
+        {
+          "titulo": "Journal of Zoology (Macdonald, 1996)",
+          "url": "https://doi.org/10.1111/j.1469-7998.1996.tb05941.x",
+          "trecho": "All dogs urine marked frequently, both sexes adopting postures to direct urine upwards and to soak their fur in odour.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484065/large.jpeg",
+          "alt": "Dois cachorros-vinagre no chão de uma mata, entre folhas verdes e capim. Têm pelagem marrom-avermelhada, orelhas pequenas e arredondadas e focinho curto e escuro; o de trás tem o corpo mais escuro e olha para a câmera.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Machos e fêmeas marcam o ambiente com urina e fazem posturas para mirar o jato para cima e encharcar o pelo de cheiro.",
+          "resposta": "📚 Fonte: Journal of Zoology (Macdonald, 1996)\nhttps://doi.org/10.1111/j.1469-7998.1996.tb05941.x\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Machos e fêmeas marcam o ambiente com urina e fazem posturas para mirar o jato para cima e encharcar o pelo de cheiro.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 No bando em cativeiro estudado por 4 anos, todos os indivíduos marcavam com urina com frequência.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 No bando em cativeiro estudado por 4 anos, todos os indivíduos marcavam com urina com frequência.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 No bando em cativeiro estudado por 4 anos, todos os indivíduos marcavam com urina com frequência.\n\n📚 Fontes:\nJournal of Zoology (Macdonald, 1996): https://doi.org/10.1111/j.1469-7998.1996.tb05941.x\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-08",
+      "categoria": "reproducao",
+      "curto": "No bando estudado, só a fêmea dominante teve filhotes, e todos os outros carregavam e protegiam os pequenos.",
+      "longo": "O estudo, com um bando em cativeiro observado por 4 anos, descreve um casal dominante. Os demais adultos do grupo ajudavam a cuidar dos filhotes da fêmea dominante.",
+      "fontes": [
+        {
+          "titulo": "Journal of Zoology (Macdonald, 1996)",
+          "url": "https://doi.org/10.1111/j.1469-7998.1996.tb05941.x",
+          "trecho": "Only the alpha female bred successfully, and all other group members carried and guarded the young.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: 'An alpha pair was dominant' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484074/large.jpeg",
+          "alt": "Um cachorro-vinagre parado no meio do capim, virado para a esquerda. A cabeça e o pescoço são castanho-claros, o resto do corpo é escuro, as orelhas são pequenas e as pernas são curtas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 No bando estudado, só a fêmea dominante teve filhotes, e todos os outros carregavam e protegiam os pequenos.",
+          "resposta": "📚 Fonte: Journal of Zoology (Macdonald, 1996)\nhttps://doi.org/10.1111/j.1469-7998.1996.tb05941.x\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 No bando estudado, só a fêmea dominante teve filhotes, e todos os outros carregavam e protegiam os pequenos.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O estudo, com um bando em cativeiro observado por 4 anos, descreve um casal dominante. Os demais adultos do grupo ajudavam a cuidar dos filhotes da fêmea dominante.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O estudo, com um bando em cativeiro observado por 4 anos, descreve um casal dominante. Os demais adultos do grupo ajudavam a cuidar dos filhotes da fêmea dominante.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O estudo, com um bando em cativeiro observado por 4 anos, descreve um casal dominante. Os demais adultos do grupo ajudavam a cuidar dos filhotes da fêmea dominante.\n\n📚 Fontes:\nJournal of Zoology (Macdonald, 1996): https://doi.org/10.1111/j.1469-7998.1996.tb05941.x\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-09",
+      "categoria": "habitat",
+      "curto": "Na Amazônia Central, foi registrado pela primeira vez em floresta alagada na cheia por rio de água preta.",
+      "longo": "A distribuição da espécie cobre toda a bacia amazônica, mas a presença dela em grandes áreas da Amazônia ainda é só suposta. Esses registros diminuíram uma grande lacuna no mapa conhecido do cachorro-vinagre.",
+      "fontes": [
+        {
+          "titulo": "Journal of Mammalogy (2015)",
+          "url": "https://doi.org/10.1093/jmammal/gyv145",
+          "trecho": "include the 1st documentation of the species from forest seasonally flooded by black water",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Records of the bush dog in Central Amazonia, Brazil' lido pelo OpenAlex: 'the occurrence of bush dogs in vast areas of the Amazon remains hypothetical' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484065/large.jpeg",
+          "alt": "Dois cachorros-vinagre no chão de uma mata, entre folhas verdes e capim. Têm pelagem marrom-avermelhada, orelhas pequenas e arredondadas e focinho curto e escuro; o de trás tem o corpo mais escuro e olha para a câmera.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Na Amazônia Central, foi registrado pela primeira vez em floresta alagada na cheia por rio de água preta.",
+          "resposta": "📚 Fonte: Journal of Mammalogy (2015)\nhttps://doi.org/10.1093/jmammal/gyv145\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Na Amazônia Central, foi registrado pela primeira vez em floresta alagada na cheia por rio de água preta.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A distribuição da espécie cobre toda a bacia amazônica, mas a presença dela em grandes áreas da Amazônia ainda é só suposta. Esses registros diminuíram uma grande lacuna no mapa conhecido do cachorro-vinagre.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A distribuição da espécie cobre toda a bacia amazônica, mas a presença dela em grandes áreas da Amazônia ainda é só suposta. Esses registros diminuíram uma grande lacuna no mapa conhecido do cachorro-vinagre.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A distribuição da espécie cobre toda a bacia amazônica, mas a presença dela em grandes áreas da Amazônia ainda é só suposta. Esses registros diminuíram uma grande lacuna no mapa conhecido do cachorro-vinagre.\n\n📚 Fontes:\nJournal of Mammalogy (2015): https://doi.org/10.1093/jmammal/gyv145\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-10",
+      "categoria": "comportamento",
+      "curto": "Para o bando não se perder na mata, usa um chamado de contato parecido com um guincho.",
+      "longo": "Um estudo comparou o cachorro-vinagre com o lobo-guará. O lobo, solitário, usa sinais que alcançam longe, como o latido. O cachorro-vinagre, caçador em grupo, usa sinais de curta distância, como abanar a cauda e mostrar submissão.",
+      "fontes": [
+        {
+          "titulo": "Journal of Mammalogy (Kleiman, 1972)",
+          "url": "https://doi.org/10.2307/1379214",
+          "trecho": "allow the maintenance of constant contact in the forest (the squeak vocalization)",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Social Behavior of the Maned Wolf and Bush Dog: A Study in Contrast' lido pelo OpenAlex: lobo-guará com sinais de longa distância (bark), cachorro-vinagre com sinais de curta distância (tail-wagging, active submission, squeak) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484074/large.jpeg",
+          "alt": "Um cachorro-vinagre parado no meio do capim, virado para a esquerda. A cabeça e o pescoço são castanho-claros, o resto do corpo é escuro, as orelhas são pequenas e as pernas são curtas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Para o bando não se perder na mata, usa um chamado de contato parecido com um guincho.",
+          "resposta": "📚 Fonte: Journal of Mammalogy (Kleiman, 1972)\nhttps://doi.org/10.2307/1379214\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Para o bando não se perder na mata, usa um chamado de contato parecido com um guincho.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Um estudo comparou o cachorro-vinagre com o lobo-guará. O lobo, solitário, usa sinais que alcançam longe, como o latido. O cachorro-vinagre, caçador em grupo, usa sinais de curta distância, como abanar a cauda e mostrar submissão.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Um estudo comparou o cachorro-vinagre com o lobo-guará. O lobo, solitário, usa sinais que alcançam longe, como o latido. O cachorro-vinagre, caçador em grupo, usa sinais de curta distância, como abanar a cauda e mostrar submissão.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Um estudo comparou o cachorro-vinagre com o lobo-guará. O lobo, solitário, usa sinais que alcançam longe, como o latido. O cachorro-vinagre, caçador em grupo, usa sinais de curta distância, como abanar a cauda e mostrar submissão.\n\n📚 Fontes:\nJournal of Mammalogy (Kleiman, 1972): https://doi.org/10.2307/1379214\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-11",
+      "categoria": "ciencia",
+      "curto": "Na Argentina, cães farejadores acharam 34 fezes de cachorro-vinagre, e o DNA delas revelou 22 indivíduos.",
+      "longo": "A busca foi em Misiones, de maio a agosto de 2011. Metade das fezes estava fora de áreas protegidas. Os autores alertam que áreas alteradas podem ter menos presas e expor a espécie a doenças dos cães domésticos.",
+      "fontes": [
+        {
+          "titulo": "Wildlife Society Bulletin (DeMatteo et al., 2014)",
+          "url": "https://doi.org/10.1002/wsb.474",
+          "trecho": "a detection‐dog–handler team located 34 scats from bush dogs in the northern (n = 26) and central (n = 8) zones of Misiones, Argentina. We identified 22 unique genotypes",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: 'Only half of the scats were located inside 7 protected areas'; 'lower prey densities and risk of exposure to life threatening diseases by domestic dogs' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484065/large.jpeg",
+          "alt": "Dois cachorros-vinagre no chão de uma mata, entre folhas verdes e capim. Têm pelagem marrom-avermelhada, orelhas pequenas e arredondadas e focinho curto e escuro; o de trás tem o corpo mais escuro e olha para a câmera.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Na Argentina, cães farejadores acharam 34 fezes de cachorro-vinagre, e o DNA delas revelou 22 indivíduos.",
+          "resposta": "📚 Fonte: Wildlife Society Bulletin (DeMatteo et al., 2014)\nhttps://doi.org/10.1002/wsb.474\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Na Argentina, cães farejadores acharam 34 fezes de cachorro-vinagre, e o DNA delas revelou 22 indivíduos.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A busca foi em Misiones, de maio a agosto de 2011. Metade das fezes estava fora de áreas protegidas. Os autores alertam que áreas alteradas podem ter menos presas e expor a espécie a doenças dos cães domésticos.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A busca foi em Misiones, de maio a agosto de 2011. Metade das fezes estava fora de áreas protegidas. Os autores alertam que áreas alteradas podem ter menos presas e expor a espécie a doenças dos cães domésticos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A busca foi em Misiones, de maio a agosto de 2011. Metade das fezes estava fora de áreas protegidas. Os autores alertam que áreas alteradas podem ter menos presas e expor a espécie a doenças dos cães domésticos.\n\n📚 Fontes:\nWildlife Society Bulletin (DeMatteo et al., 2014): https://doi.org/10.1002/wsb.474\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-12",
+      "categoria": "alimentacao",
+      "curto": "Numa reserva do Paraguai, cutias e pacas somaram 90,5% da massa de comida ingerida pelos cachorros-vinagre.",
+      "longo": "Nas fezes, pequenos mamíferos (marsupiais e roedores) eram os itens mais numerosos, mas cutias e pacas davam quase toda a comida. Frutos de embaúba (Cecropia) também apareceram: foi o primeiro registro de consumo de frutos pela espécie.",
+      "fontes": [
+        {
+          "titulo": "Oryx (Zuercher et al., 2005)",
+          "url": "https://doi.org/10.1017/s0030605305000153",
+          "trecho": "agoutis Dasyprocta azarae and pacas Cuniculus paca represented 90.5% of biomass consumed. Cecropia fruit was also present in the diet. This is the first documentation of fruit consumption",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Diet and habitat associations of bush dogs in the Interior Atlantic Forest of eastern Paraguay' lido pelo OpenAlex (Reserva Natural del Bosque Mbaracayú)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484074/large.jpeg",
+          "alt": "Um cachorro-vinagre parado no meio do capim, virado para a esquerda. A cabeça e o pescoço são castanho-claros, o resto do corpo é escuro, as orelhas são pequenas e as pernas são curtas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Numa reserva do Paraguai, cutias e pacas somaram 90,5% da massa de comida ingerida pelos cachorros-vinagre.",
+          "resposta": "📚 Fonte: Oryx (Zuercher et al., 2005)\nhttps://doi.org/10.1017/s0030605305000153\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Numa reserva do Paraguai, cutias e pacas somaram 90,5% da massa de comida ingerida pelos cachorros-vinagre.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Nas fezes, pequenos mamíferos (marsupiais e roedores) eram os itens mais numerosos, mas cutias e pacas davam quase toda a comida. Frutos de embaúba (Cecropia) também apareceram: foi o primeiro registro de consumo de frutos pela espécie.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Nas fezes, pequenos mamíferos (marsupiais e roedores) eram os itens mais numerosos, mas cutias e pacas davam quase toda a comida. Frutos de embaúba (Cecropia) também apareceram: foi o primeiro registro de consumo de frutos pela espécie.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Nas fezes, pequenos mamíferos (marsupiais e roedores) eram os itens mais numerosos, mas cutias e pacas davam quase toda a comida. Frutos de embaúba (Cecropia) também apareceram: foi o primeiro registro de consumo de frutos pela espécie.\n\n📚 Fontes:\nOryx (Zuercher et al., 2005): https://doi.org/10.1017/s0030605305000153\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-13",
+      "categoria": "curiosidade",
+      "curto": "É a única espécie viva do gênero Speothos e o mais social dos canídeos da Colômbia.",
+      "longo": "Em dezembro de 2025, armadilhas fotográficas deram a primeira evidência direta da espécie no Chocó, na costa do Pacífico da Colômbia. No país, é o registro conhecido mais próximo do Tampão de Darién, a ligação com as populações da América Central.",
+      "fontes": [
+        {
+          "titulo": "Journal of Tropical Ecology (2026)",
+          "url": "https://doi.org/10.1017/s026646742610090x",
+          "trecho": "The bush dog Speothos venaticus, the only extant species in its genus, is the most social of Colombian canids.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'First direct record of the bush dog on the Pacific coast of Chocó, Colombia' lido pelo OpenAlex: 'nearest known occurrence of the species to the Darién Gap'; 'gene flow between Central and South American bush dog populations' | validador: longo: as fotos são de dezembro de 2025 (artigo de 2026) e são a primeira evidência direta, pois já havia DNA ambiental; \"mais próximo de Darién\" vale para a Colômbia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484065/large.jpeg",
+          "alt": "Dois cachorros-vinagre no chão de uma mata, entre folhas verdes e capim. Têm pelagem marrom-avermelhada, orelhas pequenas e arredondadas e focinho curto e escuro; o de trás tem o corpo mais escuro e olha para a câmera.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 É a única espécie viva do gênero Speothos e o mais social dos canídeos da Colômbia.",
+          "resposta": "📚 Fonte: Journal of Tropical Ecology (2026)\nhttps://doi.org/10.1017/s026646742610090x\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 É a única espécie viva do gênero Speothos e o mais social dos canídeos da Colômbia.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em dezembro de 2025, armadilhas fotográficas deram a primeira evidência direta da espécie no Chocó, na costa do Pacífico da Colômbia. No país, é o registro conhecido mais próximo do Tampão de Darién, a ligação com as populações da América Central.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em dezembro de 2025, armadilhas fotográficas deram a primeira evidência direta da espécie no Chocó, na costa do Pacífico da Colômbia. No país, é o registro conhecido mais próximo do Tampão de Darién, a ligação com as populações da América Central.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em dezembro de 2025, armadilhas fotográficas deram a primeira evidência direta da espécie no Chocó, na costa do Pacífico da Colômbia. No país, é o registro conhecido mais próximo do Tampão de Darién, a ligação com as populações da América Central.\n\n📚 Fontes:\nJournal of Tropical Ecology (2026): https://doi.org/10.1017/s026646742610090x\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-14",
+      "categoria": "comportamento",
+      "curto": "Filhotes de cachorro-vinagre não brigam nem defendem a comida, ao contrário dos de cachorro-do-mato.",
+      "longo": "Num estudo com ninhadas criadas pelos pais em cativeiro, os filhotes de cachorro-do-mato (Cerdocyon thous) começavam muito agressivos na hora de comer. Os de cachorro-vinagre nunca brigaram pela comida.",
+      "fontes": [
+        {
+          "titulo": "Journal of Zoology (Biben, 1982)",
+          "url": "https://doi.org/10.1111/j.1469-7998.1982.tb03501.x",
+          "trecho": "Speothos pups never fight over or defend food and show no important ontogenetic changes in response to feeding situations.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: 'Cerdocyon pups are initially very aggressive over food'; duas ninhadas de Cerdocyon e três de Speothos criadas pelos pais em cativeiro | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484074/large.jpeg",
+          "alt": "Um cachorro-vinagre parado no meio do capim, virado para a esquerda. A cabeça e o pescoço são castanho-claros, o resto do corpo é escuro, as orelhas são pequenas e as pernas são curtas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Filhotes de cachorro-vinagre não brigam nem defendem a comida, ao contrário dos de cachorro-do-mato.",
+          "resposta": "📚 Fonte: Journal of Zoology (Biben, 1982)\nhttps://doi.org/10.1111/j.1469-7998.1982.tb03501.x\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Filhotes de cachorro-vinagre não brigam nem defendem a comida, ao contrário dos de cachorro-do-mato.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Num estudo com ninhadas criadas pelos pais em cativeiro, os filhotes de cachorro-do-mato (Cerdocyon thous) começavam muito agressivos na hora de comer. Os de cachorro-vinagre nunca brigaram pela comida.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Num estudo com ninhadas criadas pelos pais em cativeiro, os filhotes de cachorro-do-mato (Cerdocyon thous) começavam muito agressivos na hora de comer. Os de cachorro-vinagre nunca brigaram pela comida.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Num estudo com ninhadas criadas pelos pais em cativeiro, os filhotes de cachorro-do-mato (Cerdocyon thous) começavam muito agressivos na hora de comer. Os de cachorro-vinagre nunca brigaram pela comida.\n\n📚 Fontes:\nJournal of Zoology (Biben, 1982): https://doi.org/10.1111/j.1469-7998.1982.tb03501.x\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-15",
+      "categoria": "conservacao",
+      "curto": "Só a sarna sarcóptica pode levar 11% dos cachorros-vinagre do Brasil em três gerações, estima o ICMBio.",
+      "longo": "Somada à perda prevista de 9% da área de ocorrência nos próximos 18 anos (três gerações), a queda estimada chega a 20%. Fragmentação do habitat, outras doenças e ataques de cães domésticos também pesam.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.14021.2",
+          "trecho": "apenas para sarna sarcóptica estima-se uma perda de 11% dos indivíduos da espécie, somando 20% de declínio estimado em três gerações",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da ficha SALVE lido pelo OpenAlex: perda de 9% da área em 18 anos; ameaças 'perda e fragmentação de habitat, a mortalidade por sarna sarcóptica e outras doenças, e abate por cães domésticos'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484065/large.jpeg",
+          "alt": "Dois cachorros-vinagre no chão de uma mata, entre folhas verdes e capim. Têm pelagem marrom-avermelhada, orelhas pequenas e arredondadas e focinho curto e escuro; o de trás tem o corpo mais escuro e olha para a câmera.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Só a sarna sarcóptica pode levar 11% dos cachorros-vinagre do Brasil em três gerações, estima o ICMBio.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.14021.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Só a sarna sarcóptica pode levar 11% dos cachorros-vinagre do Brasil em três gerações, estima o ICMBio.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Somada à perda prevista de 9% da área de ocorrência nos próximos 18 anos (três gerações), a queda estimada chega a 20%. Fragmentação do habitat, outras doenças e ataques de cães domésticos também pesam.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Somada à perda prevista de 9% da área de ocorrência nos próximos 18 anos (três gerações), a queda estimada chega a 20%. Fragmentação do habitat, outras doenças e ataques de cães domésticos também pesam.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Somada à perda prevista de 9% da área de ocorrência nos próximos 18 anos (três gerações), a queda estimada chega a 20%. Fragmentação do habitat, outras doenças e ataques de cães domésticos também pesam.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.14021.2\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-16",
+      "categoria": "aparencia",
+      "curto": "Pesa de 5 a 8 kg e tem orelhas pequenas e arredondadas, pernas curtas e cauda curta.",
+      "longo": "O corpo mede em média 63 cm, e a cauda, cerca de 14 cm. A cabeça e o pescoço são marrom-claros, e a cor escurece para marrom-escuro ou preto na parte de trás e na cauda.",
+      "fontes": [
+        {
+          "titulo": "Instituto Pró-Carnívoros",
+          "url": "https://procarnivoros.org.br/animais/cachorro-vinagre/",
+          "trecho": "Possui uma aparência distinta, possuindo pequenas orelhas arredondadas e pernas e cauda curtas.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página do Pró-Carnívoros: corpo 63 cm (58-75), cauda 14 cm (13-15), peso 5-8 kg; cabeça e pescoço marrom-claro que escurece para marrom-escuro ou preto (parte posterior e cauda)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484074/large.jpeg",
+          "alt": "Um cachorro-vinagre parado no meio do capim, virado para a esquerda. A cabeça e o pescoço são castanho-claros, o resto do corpo é escuro, as orelhas são pequenas e as pernas são curtas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Pesa de 5 a 8 kg e tem orelhas pequenas e arredondadas, pernas curtas e cauda curta.",
+          "resposta": "📚 Fonte: Instituto Pró-Carnívoros\nhttps://procarnivoros.org.br/animais/cachorro-vinagre/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Pesa de 5 a 8 kg e tem orelhas pequenas e arredondadas, pernas curtas e cauda curta.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O corpo mede em média 63 cm, e a cauda, cerca de 14 cm. A cabeça e o pescoço são marrom-claros, e a cor escurece para marrom-escuro ou preto na parte de trás e na cauda.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O corpo mede em média 63 cm, e a cauda, cerca de 14 cm. A cabeça e o pescoço são marrom-claros, e a cor escurece para marrom-escuro ou preto na parte de trás e na cauda.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 O corpo mede em média 63 cm, e a cauda, cerca de 14 cm. A cabeça e o pescoço são marrom-claros, e a cor escurece para marrom-escuro ou preto na parte de trás e na cauda.\n\n📚 Fontes:\nInstituto Pró-Carnívoros: https://procarnivoros.org.br/animais/cachorro-vinagre/\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-17",
+      "categoria": "habitat",
+      "curto": "Depois de 2.856 dias de câmeras em matas de Minas Gerais, veio o primeiro registro dele no sudeste do estado.",
+      "longo": "A foto, de maio de 2019, foi feita a cerca de 2 km da Reserva Biológica Serra de Santa Rita Mítzi Brandão e é o registro mais ao norte da espécie na Mata Atlântica. Em Minas Gerais, o cachorro-vinagre é considerado Criticamente em Perigo.",
+      "fontes": [
+        {
+          "titulo": "Oryx (2023)",
+          "url": "https://doi.org/10.1017/s0030605323000236",
+          "trecho": "In a total of 2,856 trap-days we obtained the first record of S. venaticus in south-eastern Minas Gerais, c. 2 km from Serra de Santa Rita Mítzi Brandão Biological Reserve.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: câmeras de jan/2019 a mar/2020 em 22 fragmentos; 'northernmost record of S. venaticus in the Atlantic Forest'; 'Critically Endangered in Minas Gerais' | validador: longo: a foto é de maio de 2019; \"2019–2020\" era o período da campanha de câmeras"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484065/large.jpeg",
+          "alt": "Dois cachorros-vinagre no chão de uma mata, entre folhas verdes e capim. Têm pelagem marrom-avermelhada, orelhas pequenas e arredondadas e focinho curto e escuro; o de trás tem o corpo mais escuro e olha para a câmera.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Depois de 2.856 dias de câmeras em matas de Minas Gerais, veio o primeiro registro dele no sudeste do estado.",
+          "resposta": "📚 Fonte: Oryx (2023)\nhttps://doi.org/10.1017/s0030605323000236\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Depois de 2.856 dias de câmeras em matas de Minas Gerais, veio o primeiro registro dele no sudeste do estado.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A foto, de maio de 2019, foi feita a cerca de 2 km da Reserva Biológica Serra de Santa Rita Mítzi Brandão e é o registro mais ao norte da espécie na Mata Atlântica. Em Minas Gerais, o cachorro-vinagre é considerado Criticamente em Perigo.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A foto, de maio de 2019, foi feita a cerca de 2 km da Reserva Biológica Serra de Santa Rita Mítzi Brandão e é o registro mais ao norte da espécie na Mata Atlântica. Em Minas Gerais, o cachorro-vinagre é considerado Criticamente em Perigo.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A foto, de maio de 2019, foi feita a cerca de 2 km da Reserva Biológica Serra de Santa Rita Mítzi Brandão e é o registro mais ao norte da espécie na Mata Atlântica. Em Minas Gerais, o cachorro-vinagre é considerado Criticamente em Perigo.\n\n📚 Fontes:\nOryx (2023): https://doi.org/10.1017/s0030605323000236\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-18",
+      "categoria": "reproducao",
+      "curto": "Diferente da maioria dos canídeos, a fêmea não fica presa a uma única época fixa de reprodução por ano.",
+      "longo": "Num estudo de 2 anos que mediu hormônios nas fezes, a presença de um macho encurtou o intervalo entre os cios e aumentou o número de ciclos das fêmeas. Dados preliminares sugerem que os machos produzem espermatozoides o ano todo.",
+      "fontes": [
+        {
+          "titulo": "Journal of Mammalogy (DeMatteo et al., 2006)",
+          "url": "https://doi.org/10.1644/05-mamm-a-342r1.1",
+          "trecho": "the female cycle is not fixed to a single rigid breeding season each year, as in most canids",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'The effect of the male bush dog on the female reproductive cycle' lido pelo OpenAlex: 'presence of a male was associated with shortened interestrous intervals and increased number of estrous cycles'; testosterona preliminar sugere produção de esperma o ano todo | validador: conferido na fonte (atômico) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484074/large.jpeg",
+          "alt": "Um cachorro-vinagre parado no meio do capim, virado para a esquerda. A cabeça e o pescoço são castanho-claros, o resto do corpo é escuro, as orelhas são pequenas e as pernas são curtas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Diferente da maioria dos canídeos, a fêmea não fica presa a uma única época fixa de reprodução por ano.",
+          "resposta": "📚 Fonte: Journal of Mammalogy (DeMatteo et al., 2006)\nhttps://doi.org/10.1644/05-mamm-a-342r1.1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Diferente da maioria dos canídeos, a fêmea não fica presa a uma única época fixa de reprodução por ano.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Num estudo de 2 anos que mediu hormônios nas fezes, a presença de um macho encurtou o intervalo entre os cios e aumentou o número de ciclos das fêmeas. Dados preliminares sugerem que os machos produzem espermatozoides o ano todo.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Num estudo de 2 anos que mediu hormônios nas fezes, a presença de um macho encurtou o intervalo entre os cios e aumentou o número de ciclos das fêmeas. Dados preliminares sugerem que os machos produzem espermatozoides o ano todo.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Num estudo de 2 anos que mediu hormônios nas fezes, a presença de um macho encurtou o intervalo entre os cios e aumentou o número de ciclos das fêmeas. Dados preliminares sugerem que os machos produzem espermatozoides o ano todo.\n\n📚 Fontes:\nJournal of Mammalogy (DeMatteo et al., 2006): https://doi.org/10.1644/05-mamm-a-342r1.1\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-19",
+      "categoria": "ciencia",
+      "curto": "Em 6.721 dias de armadilhas fotográficas no norte de Mato Grosso, o cachorro-vinagre apareceu em só duas fotos.",
+      "longo": "Em 144 entrevistas feitas em 2001 e 2002 na região de Alta Floresta, a espécie foi confirmada em só 8 locais de floresta. As fotos vieram de floresta contínua, numa fronteira agrícola com desmatamento alto.",
+      "fontes": [
+        {
+          "titulo": "Oryx (Michalski, 2010)",
+          "url": "https://doi.org/10.1017/s0030605309990871",
+          "trecho": "with a total of 6,721 camera-trap days, recorded two photographs of bush dogs and seven of short-eared dogs, in three continuous forest sites",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido pelo OpenAlex: 144 entrevistas em 2001-2002, cachorro-vinagre confirmado em 8 locais (5,6%); 'agricultural frontier with high deforestation rates'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484065/large.jpeg",
+          "alt": "Dois cachorros-vinagre no chão de uma mata, entre folhas verdes e capim. Têm pelagem marrom-avermelhada, orelhas pequenas e arredondadas e focinho curto e escuro; o de trás tem o corpo mais escuro e olha para a câmera.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em 6.721 dias de armadilhas fotográficas no norte de Mato Grosso, o cachorro-vinagre apareceu em só duas fotos.",
+          "resposta": "📚 Fonte: Oryx (Michalski, 2010)\nhttps://doi.org/10.1017/s0030605309990871\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Em 6.721 dias de armadilhas fotográficas no norte de Mato Grosso, o cachorro-vinagre apareceu em só duas fotos.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em 144 entrevistas feitas em 2001 e 2002 na região de Alta Floresta, a espécie foi confirmada em só 8 locais de floresta. As fotos vieram de floresta contínua, numa fronteira agrícola com desmatamento alto.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em 144 entrevistas feitas em 2001 e 2002 na região de Alta Floresta, a espécie foi confirmada em só 8 locais de floresta. As fotos vieram de floresta contínua, numa fronteira agrícola com desmatamento alto.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Em 144 entrevistas feitas em 2001 e 2002 na região de Alta Floresta, a espécie foi confirmada em só 8 locais de floresta. As fotos vieram de floresta contínua, numa fronteira agrícola com desmatamento alto.\n\n📚 Fontes:\nOryx (Michalski, 2010): https://doi.org/10.1017/s0030605309990871\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-20",
+      "categoria": "habitat",
+      "curto": "No norte do Brasil, foi achado até em áreas muito alteradas, o que contrariou o que se pensava sobre ele.",
+      "longo": "Além de florestas de terras baixas e de encosta e de savanas, a espécie usa ambientes perturbados. O rio Parnaíba e o Cerrado marcam o limite leste da distribuição na região, que parece ser em manchas.",
+      "fontes": [
+        {
+          "titulo": "Oryx (2009)",
+          "url": "https://doi.org/10.1017/s0030605307002347",
+          "trecho": "bush dogs were found in highly disturbed areas. The latter finding is unexpected and contrary to previous assumptions",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Distribution, habitat utilization and conservation of the Vulnerable bush dog in northern Brazil' lido pelo OpenAlex: 'lowland and pre-montane rainforests and savannahs'; Parnaíba e Cerrado como limite leste de 'an apparently patchy distribution'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484074/large.jpeg",
+          "alt": "Um cachorro-vinagre parado no meio do capim, virado para a esquerda. A cabeça e o pescoço são castanho-claros, o resto do corpo é escuro, as orelhas são pequenas e as pernas são curtas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 No norte do Brasil, foi achado até em áreas muito alteradas, o que contrariou o que se pensava sobre ele.",
+          "resposta": "📚 Fonte: Oryx (2009)\nhttps://doi.org/10.1017/s0030605307002347\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 No norte do Brasil, foi achado até em áreas muito alteradas, o que contrariou o que se pensava sobre ele.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Além de florestas de terras baixas e de encosta e de savanas, a espécie usa ambientes perturbados. O rio Parnaíba e o Cerrado marcam o limite leste da distribuição na região, que parece ser em manchas.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Além de florestas de terras baixas e de encosta e de savanas, a espécie usa ambientes perturbados. O rio Parnaíba e o Cerrado marcam o limite leste da distribuição na região, que parece ser em manchas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Além de florestas de terras baixas e de encosta e de savanas, a espécie usa ambientes perturbados. O rio Parnaíba e o Cerrado marcam o limite leste da distribuição na região, que parece ser em manchas.\n\n📚 Fontes:\nOryx (2009): https://doi.org/10.1017/s0030605307002347\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-21",
+      "categoria": "reproducao",
+      "curto": "A gestação dura de 65 a 80 dias, e nascem de 1 a 6 filhotes em tocas de outros bichos, em geral de tatu.",
+      "longo": "Enquanto a fêmea está com a ninhada, o macho leva comida para ela e para os filhotes.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Canídeos",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-canideos/1-ciclo/produtos/2020-pan-canideos-produtores-rurais-canideos-silvestres.pdf",
+          "trecho": "Número de filhotes: 1 a 6. Gestação: 65 a 80 dias.",
+          "acessado_em": "2026-12-16"
+        },
+        {
+          "titulo": "Instituto Pró-Carnívoros",
+          "url": "https://procarnivoros.org.br/animais/cachorro-vinagre/",
+          "trecho": "Fêmeas dão à luz aos filhotes em um ninho feito em tocas de outros animais (usualmente tatús)",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Canídeos (quadro do cachorro-vinagre): 1 a 6 filhotes, gestação 65-80 dias; Pró-Carnívoros: tocas usualmente de tatus, 'o macho fornece alimento a fêmea e aos filhotes' (o Pró-Carnívoros dá gestação de 67 dias, dentro do intervalo)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484065/large.jpeg",
+          "alt": "Dois cachorros-vinagre no chão de uma mata, entre folhas verdes e capim. Têm pelagem marrom-avermelhada, orelhas pequenas e arredondadas e focinho curto e escuro; o de trás tem o corpo mais escuro e olha para a câmera.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 A gestação dura de 65 a 80 dias, e nascem de 1 a 6 filhotes em tocas de outros bichos, em geral de tatu.",
+          "resposta": "📚 Fonte: ICMBio – PAN Canídeos\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-canideos/1-ciclo/produtos/2020-pan-canideos-produtores-rurais-canideos-silvestres.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 A gestação dura de 65 a 80 dias, e nascem de 1 a 6 filhotes em tocas de outros bichos, em geral de tatu.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Enquanto a fêmea está com a ninhada, o macho leva comida para ela e para os filhotes.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Enquanto a fêmea está com a ninhada, o macho leva comida para ela e para os filhotes.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Enquanto a fêmea está com a ninhada, o macho leva comida para ela e para os filhotes.\n\n📚 Fontes:\nICMBio – PAN Canídeos: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-canideos/1-ciclo/produtos/2020-pan-canideos-produtores-rurais-canideos-silvestres.pdf\nInstituto Pró-Carnívoros: https://procarnivoros.org.br/animais/cachorro-vinagre/\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cachorro-vinagre-22",
+      "categoria": "como-ajudar",
+      "curto": "Quem vive no campo ajuda mantendo os cães vacinados, vermifugados e sob controle, sem deixá-los perseguir bichos silvestres.",
+      "longo": "Cães domésticos podem matar canídeos silvestres e passar doenças como cinomose, raiva, parvovirose e sarna sarcóptica. O ICMBio também pede que ninguém abandone cães e outros animais domésticos em matas ou plantações.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Canídeos",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-canideos/1-ciclo/produtos/2020-pan-canideos-produtores-rurais-canideos-silvestres.pdf",
+          "trecho": "Mantenha os cães domésticos sob controle, vacinados e vermifugados. [...] Não instigue os cães para que persigam animais silvestres.",
+          "acessado_em": "2026-12-16"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "folheto do PAN Canídeos (ICMBio/CENAP, 2020): 'Cães domésticos podem perseguir e matar filhotes e adultos'; doenças 'parvovirorse, cinomose, raiva, sarna sarcóptica e adenovírus'; 'Não abandone cães e outros animais domésticos nas áreas de conservação e de cultivos'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177484074/large.jpeg",
+          "alt": "Um cachorro-vinagre parado no meio do capim, virado para a esquerda. A cabeça e o pescoço são castanho-claros, o resto do corpo é escuro, as orelhas são pequenas e as pernas são curtas.\n\nFoto: Fábio Olmos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/105740174"
+        },
+        "bluesky": {
+          "principal": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Quem vive no campo ajuda mantendo os cães vacinados, vermifugados e sob controle, sem deixá-los perseguir bichos silvestres.",
+          "resposta": "📚 Fonte: ICMBio – PAN Canídeos\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-canideos/1-ciclo/produtos/2020-pan-canideos-produtores-rurais-canideos-silvestres.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42089\n📷 Fábio Olmos (CC BY)"
+        },
+        "x": "🐺 Cachorro-vinagre (Speothos venaticus)\n\n💡 Quem vive no campo ajuda mantendo os cães vacinados, vermifugados e sob controle, sem deixá-los perseguir bichos silvestres.",
+        "threads": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Cães domésticos podem matar canídeos silvestres e passar doenças como cinomose, raiva, parvovirose e sarna sarcóptica. O ICMBio também pede que ninguém abandone cães e outros animais domésticos em matas ou plantações.",
+        "mastodon": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Cães domésticos podem matar canídeos silvestres e passar doenças como cinomose, raiva, parvovirose e sarna sarcóptica. O ICMBio também pede que ninguém abandone cães e outros animais domésticos em matas ou plantações.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐺 Cachorro-vinagre\n🔬 Speothos venaticus\n🌳 Amazônia · Cerrado · Pantanal · Mata Atlântica\n🛡️ Vulnerável no Brasil\n\n💡 Cães domésticos podem matar canídeos silvestres e passar doenças como cinomose, raiva, parvovirose e sarna sarcóptica. O ICMBio também pede que ninguém abandone cães e outros animais domésticos em matas ou plantações.\n\n📚 Fontes:\nICMBio – PAN Canídeos: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-canideos/1-ciclo/produtos/2020-pan-canideos-produtores-rurais-canideos-silvestres.pdf\n📷 Fábio Olmos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-16",
+  "inaturalist_taxon_id": 42089,
+  "ids": {
+    "jbrj": "63250",
+    "inaturalist": 42089,
+    "wikidata": "Q191737"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 6,
+        "unidade": "kg",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 14.1,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra média",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "gestacao",
+        "valor": 68,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 4,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "carnívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

@@ -1,0 +1,655 @@
+{
+  "id": "tauato-pintado",
+  "nome": "tauató-pintado",
+  "artigo": "o",
+  "cientifico": "Accipiter poliogaster",
+  "grupo": "ave",
+  "emoji": "🦅",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "gavião-pombo-grande",
+    "tauató",
+    "tauatotinga",
+    "tauató-pinima",
+    "tanatam-pintado",
+    "gavião-do-pinheiro",
+    "gavião-mateiro"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "DD",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Dados Insuficientes (DD) na avaliação nacional do ICMBio de 2014, registrada no Livro Vermelho, conferida na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json, item 'Accipiter poliogaster (Temminck, 1824)', status DD, 'Dados Insuficientes', ano 2014) em 18/12/2026. Não consta do Anexo I da Portaria MMA 1.704/2026 (busca por 'poliogaster' nas cópias extraídas do PDF, lotes/fotos-tmp/_p1704.txt e portaria1704-cpb.txt: 0 ocorrências). O PAN Aves de Rapina do ICMBio também a põe na categoria 'Deficiente em Dados'. A 'pista' EN de 2024 da base não é nacional: vem de listas estaduais (ES e MG CR, SC CR, RS EN, MA EN, PR VU na lista de 2025, RJ VU, SP VU, segundo as cópias do SiBBr). Biomas: WikiAves (Amazônia a leste dos rios Negro e Madeira e, localmente, Centro-Oeste, Sudeste e Sul), PAN (registros na Serra do Cipó e no Cerrado, citando Braz 2003, além de Mata Atlântica do PR, SC e RS). Não achei fonte que a ponha no Pantanal, na Caatinga ou no Pampa. Não endêmica: vai da Costa Rica ao nordeste da Argentina. Nome científico mantido em Accipiter (a revisão do gênero de 2024 levou outras espécies para Astur, mas a BirdLife ainda usa Accipiter poliogaster)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19994665/large.jpeg",
+      "autor": "Pedro Henrique Maloso Ramos",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/13592633",
+      "largura": 2048,
+      "altura": 1503,
+      "descricao": "Tauató-pintado jovem pousado num galho, entre folhas verdes e flores amarelas. O peito branco tem barras pretas largas, a cabeça é escura e há uma mancha ruiva na lateral do rosto."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252388539/large.jpeg",
+      "autor": "Ericson Cernawsky Igual",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/146758441",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Tauató-pintado adulto num ninho de gravetos no alto de uma árvore, meio escondido por folhas desfocadas em primeiro plano. Aparecem a cabeça cinza-escura, o olho amarelo-alaranjado e o peito branco."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585075975/large.jpg",
+      "autor": "Lindolfo Souto",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/323355674",
+      "largura": 2048,
+      "altura": 1422,
+      "descricao": "Tauató-pintado adulto pousado num galho coberto de líquen, entre folhagens. As costas e a cabeça são cinza-escuras, o peito é branco, o olho é amarelo-alaranjado e os pés são amarelos."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "tauato-pintado-01",
+      "categoria": "aparencia",
+      "curto": "O jovem é uma cópia colorida do gavião-de-penacho adulto, talvez para afastar macacos grandes que atacariam o ninho.",
+      "longo": "Ao contrário dos adultos, os jovens são muito coloridos, com um grande colar vermelho que vai das bochechas ao peito. Possivelmente esse mimetismo é uma defesa contra macacos grandes que poderiam predar o filhote no ninho.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tauato-pintado",
+          "trecho": "A plumagem juvenil imita o adulto do gavião-de-penacho [...] Possivelmente, este mimetismo é uma defesa contra macacos grandes que poderiam predar o jovem no ninho",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Características: juvenis muito coloridos, grande colar vermelho que abrange bochechas e peito; plumagem juvenil imita o adulto do gavião-de-penacho (Spizaetus ornatus); 'possivelmente' defesa contra macacos grandes. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19994665/large.jpeg",
+          "alt": "Tauató-pintado jovem pousado num galho, entre folhas verdes e flores amarelas. O peito branco tem barras pretas largas, a cabeça é escura e há uma mancha ruiva na lateral do rosto.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/13592633"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O jovem é uma cópia colorida do gavião-de-penacho adulto, talvez para afastar macacos grandes que atacariam o ninho.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tauato-pintado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 O jovem é uma cópia colorida do gavião-de-penacho adulto, talvez para afastar macacos grandes que atacariam o ninho.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Ao contrário dos adultos, os jovens são muito coloridos, com um grande colar vermelho que vai das bochechas ao peito. Possivelmente esse mimetismo é uma defesa contra macacos grandes que poderiam predar o filhote no ninho.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Ao contrário dos adultos, os jovens são muito coloridos, com um grande colar vermelho que vai das bochechas ao peito. Possivelmente esse mimetismo é uma defesa contra macacos grandes que poderiam predar o filhote no ninho.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Ao contrário dos adultos, os jovens são muito coloridos, com um grande colar vermelho que vai das bochechas ao peito. Possivelmente esse mimetismo é uma defesa contra macacos grandes que poderiam predar o filhote no ninho.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tauato-pintado\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-02",
+      "categoria": "curiosidade",
+      "curto": "É tão raro e difícil de ver que ganhou o apelido de 'rapinante-fantasma'.",
+      "longo": "O tauató-pintado é raro em toda a sua área de ocorrência, que vai da Costa Rica ao nordeste da Argentina e inclui grande parte do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Aves de Rapina Brasil (Willian Menq)",
+          "url": "https://www.avesderapinabrasil.com.br/accipiter_poliogaster.htm",
+          "trecho": "o que lhe valeu o título de “rapinante-fantasma” [...] Raro em toda a sua distribuição",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página da espécie no Aves de Rapina Brasil (Willian Menq, coautor da primeira descrição da reprodução): raro e difícil de ver, título de 'rapinante-fantasma'; 'Ocorre da Costa Rica ao nordeste da Argentina, incluindo grande parte do Brasil.' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252388539/large.jpeg",
+          "alt": "Tauató-pintado adulto num ninho de gravetos no alto de uma árvore, meio escondido por folhas desfocadas em primeiro plano. Aparecem a cabeça cinza-escura, o olho amarelo-alaranjado e o peito branco.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/146758441"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 É tão raro e difícil de ver que ganhou o apelido de 'rapinante-fantasma'.",
+          "resposta": "📚 Fonte: Aves de Rapina Brasil (Willian Menq)\nhttps://www.avesderapinabrasil.com.br/accipiter_poliogaster.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 É tão raro e difícil de ver que ganhou o apelido de 'rapinante-fantasma'.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O tauató-pintado é raro em toda a sua área de ocorrência, que vai da Costa Rica ao nordeste da Argentina e inclui grande parte do Brasil.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O tauató-pintado é raro em toda a sua área de ocorrência, que vai da Costa Rica ao nordeste da Argentina e inclui grande parte do Brasil.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O tauató-pintado é raro em toda a sua área de ocorrência, que vai da Costa Rica ao nordeste da Argentina e inclui grande parte do Brasil.\n\n📚 Fontes:\nAves de Rapina Brasil (Willian Menq): https://www.avesderapinabrasil.com.br/accipiter_poliogaster.htm\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-03",
+      "categoria": "alimentacao",
+      "curto": "É especializado em caçar aves, de rolinhas e juritis até o macuco, que pode passar de 1 kg.",
+      "longo": "A lista de presas vai de pombos, rolinhas, juritis e inhambus a aves de porte médio, como o macuco. Ele faz ataques de surpresa a partir de poleiros altos e escondidos.",
+      "fontes": [
+        {
+          "titulo": "Aves de Rapina Brasil (Willian Menq)",
+          "url": "https://www.avesderapinabrasil.com.br/accipiter_poliogaster.htm",
+          "trecho": "captura desde pombos, rolinhas, juritis e inhambus até aves de porte médio, com mais de 1 kg, como o macuco.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Aves de Rapina Brasil: 'É altamente especializado em aves'; presas de pombos a macuco (aves de porte médio com mais de 1 kg); 'Faz ataques de surpresa a partir de poleiros altos e escondidos.' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585075975/large.jpg",
+          "alt": "Tauató-pintado adulto pousado num galho coberto de líquen, entre folhagens. As costas e a cabeça são cinza-escuras, o peito é branco, o olho é amarelo-alaranjado e os pés são amarelos.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/323355674"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 É especializado em caçar aves, de rolinhas e juritis até o macuco, que pode passar de 1 kg.",
+          "resposta": "📚 Fonte: Aves de Rapina Brasil (Willian Menq)\nhttps://www.avesderapinabrasil.com.br/accipiter_poliogaster.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 É especializado em caçar aves, de rolinhas e juritis até o macuco, que pode passar de 1 kg.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A lista de presas vai de pombos, rolinhas, juritis e inhambus a aves de porte médio, como o macuco. Ele faz ataques de surpresa a partir de poleiros altos e escondidos.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A lista de presas vai de pombos, rolinhas, juritis e inhambus a aves de porte médio, como o macuco. Ele faz ataques de surpresa a partir de poleiros altos e escondidos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A lista de presas vai de pombos, rolinhas, juritis e inhambus a aves de porte médio, como o macuco. Ele faz ataques de surpresa a partir de poleiros altos e escondidos.\n\n📚 Fontes:\nAves de Rapina Brasil (Willian Menq): https://www.avesderapinabrasil.com.br/accipiter_poliogaster.htm\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-04",
+      "categoria": "aparencia",
+      "curto": "A fêmea é bem maior que o macho: a espécie mede de 38 a 50 cm e pesa de 320 a 680 g.",
+      "longo": "A fêmea adulta é negra por cima e branca por baixo. O macho se diferencia pelas bochechas e pelos lados do pescoço cinza-claros.",
+      "fontes": [
+        {
+          "titulo": "Aves de Rapina Brasil (Willian Menq)",
+          "url": "https://www.avesderapinabrasil.com.br/accipiter_poliogaster.htm",
+          "trecho": "Mede de 38 a 50 cm de comprimento e pesa de 320 a 680 g. [...] e é bem menor que a fêmea",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Aves de Rapina Brasil: medidas e peso; fêmea adulta 'negra por cima e branca por baixo'; macho com 'bochechas e pelos lados do pescoço cinza-claros' e 'bem menor que a fêmea'. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19994665/large.jpeg",
+          "alt": "Tauató-pintado jovem pousado num galho, entre folhas verdes e flores amarelas. O peito branco tem barras pretas largas, a cabeça é escura e há uma mancha ruiva na lateral do rosto.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/13592633"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A fêmea é bem maior que o macho: a espécie mede de 38 a 50 cm e pesa de 320 a 680 g.",
+          "resposta": "📚 Fonte: Aves de Rapina Brasil (Willian Menq)\nhttps://www.avesderapinabrasil.com.br/accipiter_poliogaster.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 A fêmea é bem maior que o macho: a espécie mede de 38 a 50 cm e pesa de 320 a 680 g.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A fêmea adulta é negra por cima e branca por baixo. O macho se diferencia pelas bochechas e pelos lados do pescoço cinza-claros.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A fêmea adulta é negra por cima e branca por baixo. O macho se diferencia pelas bochechas e pelos lados do pescoço cinza-claros.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A fêmea adulta é negra por cima e branca por baixo. O macho se diferencia pelas bochechas e pelos lados do pescoço cinza-claros.\n\n📚 Fontes:\nAves de Rapina Brasil (Willian Menq): https://www.avesderapinabrasil.com.br/accipiter_poliogaster.htm\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-05",
+      "categoria": "ciencia",
+      "curto": "A reprodução da espécie é pouco conhecida; em 2011, um ninho ativo foi acompanhado numa floresta mista do Sul do Brasil.",
+      "longo": "Foram postos dois ovos, mas só um filhote sobreviveu. Ele deixou o ninho com cerca de 49 dias depois de sair do ovo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tauato-pintado",
+          "trecho": "Observou-se um ninho ativo do tauató-pintado na floresta mista do sul do Brasil durante a temporada de criação de 2011.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Reprodução, citando Boesing, Menq & dos Anjos 2012 (Wilson Journal of Ornithology 124(4), 'First description of the reproductive biology of the Grey-bellied Hawk'): 'Sua biologia reprodutiva é pouco conhecida'; postura de dois ovos, um filhote saiu com cerca de 49 dias após a eclosão. O artigo original (BioOne) deu 403. | validador: a fonte não diz que era pouco conhecida \"até 2011\": diz que ainda é"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252388539/large.jpeg",
+          "alt": "Tauató-pintado adulto num ninho de gravetos no alto de uma árvore, meio escondido por folhas desfocadas em primeiro plano. Aparecem a cabeça cinza-escura, o olho amarelo-alaranjado e o peito branco.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/146758441"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A reprodução da espécie é pouco conhecida; em 2011, um ninho ativo foi acompanhado numa floresta mista do Sul do Brasil.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tauato-pintado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 A reprodução da espécie é pouco conhecida; em 2011, um ninho ativo foi acompanhado numa floresta mista do Sul do Brasil.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Foram postos dois ovos, mas só um filhote sobreviveu. Ele deixou o ninho com cerca de 49 dias depois de sair do ovo.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Foram postos dois ovos, mas só um filhote sobreviveu. Ele deixou o ninho com cerca de 49 dias depois de sair do ovo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Foram postos dois ovos, mas só um filhote sobreviveu. Ele deixou o ninho com cerca de 49 dias depois de sair do ovo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tauato-pintado\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-06",
+      "categoria": "reproducao",
+      "curto": "O ninho é construído pelo casal e pode ser reaproveitado por vários anos.",
+      "longo": "Os adultos são agressivos com quem se aproxima. Diante de intrusos ou predadores, soltam uma sequência acelerada de sete a oito notas.",
+      "fontes": [
+        {
+          "titulo": "Aves de Rapina Brasil (Willian Menq)",
+          "url": "https://www.avesderapinabrasil.com.br/accipiter_poliogaster.htm",
+          "trecho": "é construído pelo casal e pode ser reutilizado por vários anos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Aves de Rapina Brasil, seção Reprodução: ninho construído pelo casal e reutilizado por vários anos; 'os adultos são agressivos com quem se aproxima'; 'Diante de intrusos ou predadores, solta uma sequência acelerada de sete a oito notas'. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585075975/large.jpg",
+          "alt": "Tauató-pintado adulto pousado num galho coberto de líquen, entre folhagens. As costas e a cabeça são cinza-escuras, o peito é branco, o olho é amarelo-alaranjado e os pés são amarelos.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/323355674"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O ninho é construído pelo casal e pode ser reaproveitado por vários anos.",
+          "resposta": "📚 Fonte: Aves de Rapina Brasil (Willian Menq)\nhttps://www.avesderapinabrasil.com.br/accipiter_poliogaster.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 O ninho é construído pelo casal e pode ser reaproveitado por vários anos.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Os adultos são agressivos com quem se aproxima. Diante de intrusos ou predadores, soltam uma sequência acelerada de sete a oito notas.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Os adultos são agressivos com quem se aproxima. Diante de intrusos ou predadores, soltam uma sequência acelerada de sete a oito notas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Os adultos são agressivos com quem se aproxima. Diante de intrusos ou predadores, soltam uma sequência acelerada de sete a oito notas.\n\n📚 Fontes:\nAves de Rapina Brasil (Willian Menq): https://www.avesderapinabrasil.com.br/accipiter_poliogaster.htm\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-07",
+      "categoria": "ciencia",
+      "curto": "Em 2018, um ninho no sudeste do Peru foi o primeiro registro de reprodução na parte amazônica da área da espécie.",
+      "longo": "O ninho ficava numa árvore alta da Estação Biológica Los Amigos, onde dois jovens foram vistos. À primeira vista, um deles parecia um gavião-de-penacho, de plumagem muito semelhante.",
+      "fontes": [
+        {
+          "titulo": "Avian Report",
+          "url": "https://avianreport.com/first-breeding-record-of-gray-bellied-hawk-in-amazonia/",
+          "trecho": "This nest constitutes the first breeding record of the Gray-bellied Hawk within the range of the Amazonian population.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Amazon Conservation",
+          "url": "https://www.amazonconservation.org/unveiling-the-presence-of-the-rare-grey-bellied-hawk-at-los-amigos/",
+          "trecho": "These events prove that Accipiter poliogaster is breeding and nesting within the Los Amigos Biological Station",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Avian Report: primeiro avistamento em 15/04/2018, numa trilha da Estação Biológica Los Amigos, sudeste do Peru; 'At first, the bird looked like an Ornate Hawk-Eagle'; primeiro registro reprodutivo da população amazônica. Amazon Conservation (ONG que mantém a estação) confirma a reprodução ali. 'Tão parecida é a plumagem' resume 'plumage remarkably similar to that of an adult' Ornate Hawk-Eagle. | validador: tirado 'o ninho ficava numa trilha' (na trilha foi visto o jovem; o ninho estava numa árvore emergente, segundo a Amazon Conservation)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19994665/large.jpeg",
+          "alt": "Tauató-pintado jovem pousado num galho, entre folhas verdes e flores amarelas. O peito branco tem barras pretas largas, a cabeça é escura e há uma mancha ruiva na lateral do rosto.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/13592633"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Em 2018, um ninho no sudeste do Peru foi o primeiro registro de reprodução na parte amazônica da área da espécie.",
+          "resposta": "📚 Fonte: Avian Report\nhttps://avianreport.com/first-breeding-record-of-gray-bellied-hawk-in-amazonia/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 Em 2018, um ninho no sudeste do Peru foi o primeiro registro de reprodução na parte amazônica da área da espécie.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O ninho ficava numa árvore alta da Estação Biológica Los Amigos, onde dois jovens foram vistos. À primeira vista, um deles parecia um gavião-de-penacho, de plumagem muito semelhante.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O ninho ficava numa árvore alta da Estação Biológica Los Amigos, onde dois jovens foram vistos. À primeira vista, um deles parecia um gavião-de-penacho, de plumagem muito semelhante.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O ninho ficava numa árvore alta da Estação Biológica Los Amigos, onde dois jovens foram vistos. À primeira vista, um deles parecia um gavião-de-penacho, de plumagem muito semelhante.\n\n📚 Fontes:\nAvian Report: https://avianreport.com/first-breeding-record-of-gray-bellied-hawk-in-amazonia/\nAmazon Conservation: https://www.amazonconservation.org/unveiling-the-presence-of-the-rare-grey-bellied-hawk-at-los-amigos/\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-08",
+      "categoria": "comportamento",
+      "curto": "Caça voando de poleiro em poleiro, com pausas para observar, até mergulhar sobre a presa.",
+      "longo": "Ele procura as presas no sub-bosque e na copa da floresta.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tauato-pintado",
+          "trecho": "voando de poleiro em poleiro, com pausas para observar a presa, para então mergulhar sobre ela.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Alimentação: 'Alimenta-se principalmente de aves', caça de poleiro em poleiro no sub-bosque e no dossel, com pausas, e mergulha sobre a presa. | validador: a fonte diz \"voando\", não \"pulando\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252388539/large.jpeg",
+          "alt": "Tauató-pintado adulto num ninho de gravetos no alto de uma árvore, meio escondido por folhas desfocadas em primeiro plano. Aparecem a cabeça cinza-escura, o olho amarelo-alaranjado e o peito branco.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/146758441"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Caça voando de poleiro em poleiro, com pausas para observar, até mergulhar sobre a presa.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tauato-pintado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 Caça voando de poleiro em poleiro, com pausas para observar, até mergulhar sobre a presa.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele procura as presas no sub-bosque e na copa da floresta.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele procura as presas no sub-bosque e na copa da floresta.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele procura as presas no sub-bosque e na copa da floresta.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tauato-pintado\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-09",
+      "categoria": "conservacao",
+      "curto": "No Brasil, é classificado como Dados Insuficientes: falta informação para saber se está ameaçado.",
+      "longo": "O plano de ação do ICMBio para as aves de rapina recomendou estudar sua distribuição e abundância e reavaliar a espécie para possível inclusão na lista nacional de ameaçadas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Aves de Rapina",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf",
+          "trecho": "Recomenda-se a reavaliação das seguintes espécies para a possível inclusão na lista da fauna brasileira ameaçada de extinção: [...] Accipiter poliogaster",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Accipiter poliogaster (Temminck, 1824) ... status DD ... Dados Insuficientes ... 2014",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Aves de Rapina (ICMBio, 1º ciclo): espécie na seção 5.3 'Deficiente em Dados'; recomendações 'estudos de distribuição e abundância em áreas protegidas' e ação 2.3.11 (reavaliação). Status nacional DD (2014) na cópia local do SiBBr. PDF lido pela cópia extraída em lotes/fotos-tmp/_ag_o4_tauato/panrapina.txt. | validador: conferido na fonte (atômico); PAN baixado de novo, lista do SiBBr só na cópia local (o site não abriu)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585075975/large.jpg",
+          "alt": "Tauató-pintado adulto pousado num galho coberto de líquen, entre folhagens. As costas e a cabeça são cinza-escuras, o peito é branco, o olho é amarelo-alaranjado e os pés são amarelos.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/323355674"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 No Brasil, é classificado como Dados Insuficientes: falta informação para saber se está ameaçado.",
+          "resposta": "📚 Fonte: ICMBio – PAN Aves de Rapina\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 No Brasil, é classificado como Dados Insuficientes: falta informação para saber se está ameaçado.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O plano de ação do ICMBio para as aves de rapina recomendou estudar sua distribuição e abundância e reavaliar a espécie para possível inclusão na lista nacional de ameaçadas.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O plano de ação do ICMBio para as aves de rapina recomendou estudar sua distribuição e abundância e reavaliar a espécie para possível inclusão na lista nacional de ameaçadas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O plano de ação do ICMBio para as aves de rapina recomendou estudar sua distribuição e abundância e reavaliar a espécie para possível inclusão na lista nacional de ameaçadas.\n\n📚 Fontes:\nICMBio – PAN Aves de Rapina: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-10",
+      "categoria": "conservacao",
+      "curto": "O plano do ICMBio para aves de rapina listava o tauató-pintado como criticamente em perigo no RS e provavelmente extinto em SP e MG.",
+      "longo": "A principal ameaça apontada é a fragmentação do habitat. Em Viçosa (MG), a espécie foi considerada extinta, mas houve registros na Serra da Mantiqueira e na Serra do Cipó.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Aves de Rapina",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf",
+          "trecho": "Estaduais: RS: Criticamente em perigo; PR: Dados insuficientes; SP: Provavelmente extinta; RJ: Vulnerável; MG: Provavelmente extinta.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Aves de Rapina, ficha 5.3.2: status em listas estaduais da época; 'Principais ameaças: fragmentação do habitat'; extinto em Viçosa (Ribon et al. 2003), registrado na Serra da Mantiqueira e na Serra do Cipó (Carvalho et al. 2003). As listas estaduais mudaram depois (ex.: SP VU, MG CR nas cópias atuais do SiBBr); por isso o texto diz 'listava'. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19994665/large.jpeg",
+          "alt": "Tauató-pintado jovem pousado num galho, entre folhas verdes e flores amarelas. O peito branco tem barras pretas largas, a cabeça é escura e há uma mancha ruiva na lateral do rosto.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/13592633"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O plano do ICMBio para aves de rapina listava o tauató-pintado como criticamente em perigo no RS e provavelmente extinto em SP e MG.",
+          "resposta": "📚 Fonte: ICMBio – PAN Aves de Rapina\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 O plano do ICMBio para aves de rapina listava o tauató-pintado como criticamente em perigo no RS e provavelmente extinto em SP e MG.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A principal ameaça apontada é a fragmentação do habitat. Em Viçosa (MG), a espécie foi considerada extinta, mas houve registros na Serra da Mantiqueira e na Serra do Cipó.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A principal ameaça apontada é a fragmentação do habitat. Em Viçosa (MG), a espécie foi considerada extinta, mas houve registros na Serra da Mantiqueira e na Serra do Cipó.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A principal ameaça apontada é a fragmentação do habitat. Em Viçosa (MG), a espécie foi considerada extinta, mas houve registros na Serra da Mantiqueira e na Serra do Cipó.\n\n📚 Fontes:\nICMBio – PAN Aves de Rapina: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-11",
+      "categoria": "habitat",
+      "curto": "Vive em floresta preservada, abaixo de 900 m de altitude.",
+      "longo": "Também ocupa bordas de matas de galeria e manchas de floresta. Em São Paulo, foi registrado em floresta alta de restinga e em floresta de baixa encosta.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Aves de Rapina",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf",
+          "trecho": "Encontrado em floresta preservada, em elevações abaixo de 900m (Stotz et al., 1996).",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tauato-pintado",
+          "trecho": "Habita regiões extensamente florestadas, bordas de florestas de galeria ou mesmo manchas de florestas.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN (ficha 5.3.2, citando Stotz et al. 1996) e WikiAves (Hábitos; registros em SP 'em floresta alta de restinga e em floresta de baixa encosta', em Peruíbe). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252388539/large.jpeg",
+          "alt": "Tauató-pintado adulto num ninho de gravetos no alto de uma árvore, meio escondido por folhas desfocadas em primeiro plano. Aparecem a cabeça cinza-escura, o olho amarelo-alaranjado e o peito branco.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/146758441"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Vive em floresta preservada, abaixo de 900 m de altitude.",
+          "resposta": "📚 Fonte: ICMBio – PAN Aves de Rapina\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 Vive em floresta preservada, abaixo de 900 m de altitude.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Também ocupa bordas de matas de galeria e manchas de floresta. Em São Paulo, foi registrado em floresta alta de restinga e em floresta de baixa encosta.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Também ocupa bordas de matas de galeria e manchas de floresta. Em São Paulo, foi registrado em floresta alta de restinga e em floresta de baixa encosta.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Também ocupa bordas de matas de galeria e manchas de floresta. Em São Paulo, foi registrado em floresta alta de restinga e em floresta de baixa encosta.\n\n📚 Fontes:\nICMBio – PAN Aves de Rapina: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf\nWikiAves: https://www.wikiaves.com.br/wiki/tauato-pintado\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-12",
+      "categoria": "comportamento",
+      "curto": "Pode ser migratório: no extremo sul da sua área de ocorrência, as aves provavelmente migram.",
+      "longo": "Registros de março a junho na Colômbia são provavelmente de migrantes vindos do sul. Ainda se sabe pouco sobre quais populações são residentes e quais migram.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Aves de Rapina",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf",
+          "trecho": "Migração: provavelmente seja migratório no extremo sul de sua distribuição. Nos períodos de março a junho, a espécie é encontrada na Colômbia",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN, ficha 5.3.2, seção Migração (citando del Hoyo et al. 1994 via GROMS): registros colombianos de março a junho 'provavelmente oriundos de populações migratórias do sul'; pouco conhecido quanto a residentes e migrantes. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585075975/large.jpg",
+          "alt": "Tauató-pintado adulto pousado num galho coberto de líquen, entre folhagens. As costas e a cabeça são cinza-escuras, o peito é branco, o olho é amarelo-alaranjado e os pés são amarelos.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/323355674"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Pode ser migratório: no extremo sul da sua área de ocorrência, as aves provavelmente migram.",
+          "resposta": "📚 Fonte: ICMBio – PAN Aves de Rapina\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 Pode ser migratório: no extremo sul da sua área de ocorrência, as aves provavelmente migram.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Registros de março a junho na Colômbia são provavelmente de migrantes vindos do sul. Ainda se sabe pouco sobre quais populações são residentes e quais migram.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Registros de março a junho na Colômbia são provavelmente de migrantes vindos do sul. Ainda se sabe pouco sobre quais populações são residentes e quais migram.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Registros de março a junho na Colômbia são provavelmente de migrantes vindos do sul. Ainda se sabe pouco sobre quais populações são residentes e quais migram.\n\n📚 Fontes:\nICMBio – PAN Aves de Rapina: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-13",
+      "categoria": "conservacao",
+      "curto": "Num levantamento das aves do Cerrado, ele estava entre as 125 espécies sem registro em nenhuma das áreas protegidas analisadas.",
+      "longo": "O estudo, de 2003, compilou 837 espécies de aves do Cerrado e analisou unidades de conservação com mais de 10 mil hectares. Entre as aves de rapina diurnas, o tauató-pintado foi uma das que não apareceram em nenhuma delas.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Aves de Rapina",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf",
+          "trecho": "Do montante de espécies, 125 não encontravam-se registradas em nenhuma área protegida analisada. Entre os Falconiformes estavam Accipiter superciliosus, A. poliogaster e Buteo swainsoni",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN Aves de Rapina, texto sobre o Cerrado, citando Braz (2003): 837 espécies, quatro UCs selecionadas com mais de 10.000 ha; A. poliogaster entre as 125 sem registro. 'Aves de rapina diurnas' traduz Falconiformes. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19994665/large.jpeg",
+          "alt": "Tauató-pintado jovem pousado num galho, entre folhas verdes e flores amarelas. O peito branco tem barras pretas largas, a cabeça é escura e há uma mancha ruiva na lateral do rosto.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/13592633"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Num levantamento das aves do Cerrado, ele estava entre as 125 espécies sem registro em nenhuma das áreas protegidas analisadas.",
+          "resposta": "📚 Fonte: ICMBio – PAN Aves de Rapina\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 Num levantamento das aves do Cerrado, ele estava entre as 125 espécies sem registro em nenhuma das áreas protegidas analisadas.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo, de 2003, compilou 837 espécies de aves do Cerrado e analisou unidades de conservação com mais de 10 mil hectares. Entre as aves de rapina diurnas, o tauató-pintado foi uma das que não apareceram em nenhuma delas.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo, de 2003, compilou 837 espécies de aves do Cerrado e analisou unidades de conservação com mais de 10 mil hectares. Entre as aves de rapina diurnas, o tauató-pintado foi uma das que não apareceram em nenhuma delas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo, de 2003, compilou 837 espécies de aves do Cerrado e analisou unidades de conservação com mais de 10 mil hectares. Entre as aves de rapina diurnas, o tauató-pintado foi uma das que não apareceram em nenhuma delas.\n\n📚 Fontes:\nICMBio – PAN Aves de Rapina: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-14",
+      "categoria": "cultura",
+      "curto": "Também é chamado de tauató, tauatotinga, tauató-pinima, gavião-do-pinheiro e gavião-mateiro.",
+      "longo": "O nome científico vem do latim e do grego e quer dizer 'gavião de barriga cinza'.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tauato-pintado",
+          "trecho": "Conhecido também como tanatam-pintado, tauató, tauatotinga, tauató-pinima, gavião-do-pinheiro, gavião-mateiro.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: outros nomes e etimologia (Accipiter, latim para falcão/gavião; poliogaster, grego para barriga cinza: 'Gavião de barriga cinza'). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252388539/large.jpeg",
+          "alt": "Tauató-pintado adulto num ninho de gravetos no alto de uma árvore, meio escondido por folhas desfocadas em primeiro plano. Aparecem a cabeça cinza-escura, o olho amarelo-alaranjado e o peito branco.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/146758441"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Também é chamado de tauató, tauatotinga, tauató-pinima, gavião-do-pinheiro e gavião-mateiro.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tauato-pintado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 Também é chamado de tauató, tauatotinga, tauató-pinima, gavião-do-pinheiro e gavião-mateiro.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O nome científico vem do latim e do grego e quer dizer 'gavião de barriga cinza'.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O nome científico vem do latim e do grego e quer dizer 'gavião de barriga cinza'.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O nome científico vem do latim e do grego e quer dizer 'gavião de barriga cinza'.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tauato-pintado\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-15",
+      "categoria": "habitat",
+      "curto": "No Brasil, ocorre na Amazônia a leste dos rios Negro e Madeira e, de forma localizada, no Centro-Oeste, no Sudeste e no Sul.",
+      "longo": "No Paraná, há registros em vários lugares, como perto da estação ferroviária do Marumbi, em Telêmaco Borba e na Serra do Mar. No Rio Grande do Sul, foi avistado no Parque Estadual do Turvo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tauato-pintado",
+          "trecho": "Presente na Amazônia brasileira a leste dos rios Negro e Madeira e, localmente, nas regiões Centro-Oeste, Sudeste e Sul.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "ICMBio – PAN Aves de Rapina",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf",
+          "trecho": "No estado do Paraná foi registrado próximo à estação ferroviária do Marumbi (Straube, 2003), na Fazenda Monte Alegre, em Telêmaco Borba",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (Distribuição) e PAN, ficha 5.3.2 (registros no PR: Marumbi, Telêmaco Borba, Sengés, Rio Negro, Fazenda Rio Grande, RPPN Corredor do Iguaçu, Reserva de Guaricana na Serra do Mar; RS: Parque Estadual do Turvo, Mähler 1996). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585075975/large.jpg",
+          "alt": "Tauató-pintado adulto pousado num galho coberto de líquen, entre folhagens. As costas e a cabeça são cinza-escuras, o peito é branco, o olho é amarelo-alaranjado e os pés são amarelos.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/323355674"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 No Brasil, ocorre na Amazônia a leste dos rios Negro e Madeira e, de forma localizada, no Centro-Oeste, no Sudeste e no Sul.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tauato-pintado\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 No Brasil, ocorre na Amazônia a leste dos rios Negro e Madeira e, de forma localizada, no Centro-Oeste, no Sudeste e no Sul.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 No Paraná, há registros em vários lugares, como perto da estação ferroviária do Marumbi, em Telêmaco Borba e na Serra do Mar. No Rio Grande do Sul, foi avistado no Parque Estadual do Turvo.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 No Paraná, há registros em vários lugares, como perto da estação ferroviária do Marumbi, em Telêmaco Borba e na Serra do Mar. No Rio Grande do Sul, foi avistado no Parque Estadual do Turvo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 No Paraná, há registros em vários lugares, como perto da estação ferroviária do Marumbi, em Telêmaco Borba e na Serra do Mar. No Rio Grande do Sul, foi avistado no Parque Estadual do Turvo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tauato-pintado\nICMBio – PAN Aves de Rapina: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tauato-pintado-16",
+      "categoria": "conservacao",
+      "curto": "Está no Apêndice II da CITES, a convenção que controla o comércio internacional de espécies.",
+      "longo": "O plano de ação do ICMBio para as aves de rapina também pediu estudos sobre a biologia e a ecologia do tauató-pintado, uma das aves de rapina menos conhecidas do país.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Aves de Rapina",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf",
+          "trecho": "Status em outras listas: Cites: Apêndice II",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PAN, ficha 5.3.2 (Cites: Apêndice II) e ação 2.3.10: 'Realizar estudos biológicos e ecológicos das espécies menos conhecidas, em especial Leptodon forbesi, Accipiter poliogaster...' (prioridade fundamental). A explicação da CITES no curto é minha. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19994665/large.jpeg",
+          "alt": "Tauató-pintado jovem pousado num galho, entre folhas verdes e flores amarelas. O peito branco tem barras pretas largas, a cabeça é escura e há uma mancha ruiva na lateral do rosto.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/13592633"
+        },
+        "bluesky": {
+          "principal": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 Está no Apêndice II da CITES, a convenção que controla o comércio internacional de espécies.",
+          "resposta": "📚 Fonte: ICMBio – PAN Aves de Rapina\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/5146\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🦅 Tauató-pintado (Accipiter poliogaster)\n\n💡 Está no Apêndice II da CITES, a convenção que controla o comércio internacional de espécies.",
+        "threads": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O plano de ação do ICMBio para as aves de rapina também pediu estudos sobre a biologia e a ecologia do tauató-pintado, uma das aves de rapina menos conhecidas do país.",
+        "mastodon": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O plano de ação do ICMBio para as aves de rapina também pediu estudos sobre a biologia e a ecologia do tauató-pintado, uma das aves de rapina menos conhecidas do país.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦅 Tauató-pintado\n🔬 Accipiter poliogaster\n🌳 Amazônia · Cerrado · Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O plano de ação do ICMBio para as aves de rapina também pediu estudos sobre a biologia e a ecologia do tauató-pintado, uma das aves de rapina menos conhecidas do país.\n\n📚 Fontes:\nICMBio – PAN Aves de Rapina: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-aves-de-rapina/1-ciclo/pan-aves-de-rapina-livro.pdf\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 5146,
+  "ids": {
+    "jbrj": "225454",
+    "inaturalist": 5146,
+    "wikidata": "Q127902"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 315,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Accipiter poliogaster)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "vertebrados, peixes e carniça",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Accipiter poliogaster)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

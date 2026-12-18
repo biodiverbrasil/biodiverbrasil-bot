@@ -120,7 +120,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "resumo do artigo (PMC): espectrometria, microscopia eletrônica e modelagem; camada de queratina sobre uma única camada de melanina; as duas são essenciais para a cor iridescente estrutural"
+        "nota": "resumo do artigo (PMC): espectrometria, microscopia eletrônica e modelagem; camada de queratina sobre uma única camada de melanina; as duas são essenciais para a cor iridescente estrutural | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -510,7 +510,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "Carvalho et al. 2007: some de maio a agosto no Brasil central, reprodução de novembro a abril, coincide com a estação chuvosa; WikiAves, Hábitos: bandos de dezenas, mistura com outros granívoros, some no inverno em SP"
+        "nota": "Carvalho et al. 2007: some de maio a agosto no Brasil central, reprodução de novembro a abril, coincide com a estação chuvosa; WikiAves, Hábitos: bandos de dezenas, mistura com outros granívoros, some no inverno em SP | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -548,7 +548,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "WikiAves, seção Predadores; Carvalho et al. 2007, discussão sobre predação e agrupamento"
+        "nota": "WikiAves, seção Predadores; Carvalho et al. 2007, discussão sobre predação e agrupamento | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -580,7 +580,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "artigo completo: método de Mayfield, DMR 14,2% (ovos) e 12,9% (filhotes), sucesso final 4,7%; comparação com Alderton (1963, Panamá) e Neothraupis fasciata na mesma área"
+        "nota": "artigo completo: método de Mayfield, DMR 14,2% (ovos) e 12,9% (filhotes), sucesso final 4,7%; comparação com Alderton (1963, Panamá) e Neothraupis fasciata na mesma área | validador: conferido na fonte (atômico); atenção: o artigo diz que a mortalidade foi maior que a do Panamá, mas cita 26% e 23% lá (talvez taxas não diárias)"
       },
       "posts": {
         "foto": {
@@ -644,7 +644,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "WikiAves, parágrafo inicial"
+        "nota": "WikiAves, parágrafo inicial | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -744,5 +744,60 @@
       }
     }
   ],
-  "atualizado_em": "2026-12-10"
+  "atualizado_em": "2026-12-10",
+  "ids": {
+    "jbrj": "228826",
+    "inaturalist": 10288,
+    "wikidata": "Q1099397"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 9.94,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Volatinia jacarina)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "onívoro",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "nota": "valor típico da família (sem dado da espécie)",
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área modificada pelo homem",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Volatinia jacarina)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
 }

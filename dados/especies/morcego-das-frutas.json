@@ -1,0 +1,806 @@
+{
+  "id": "morcego-das-frutas",
+  "nome": "morcego-das-frutas",
+  "artigo": "o",
+  "cientifico": "Artibeus lituratus",
+  "grupo": "mamifero",
+  "emoji": "🦇",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "morcego-cara-branca"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2013, conferida na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json: 'Artibeus lituratus (Olfers, 1818)', LC, 2013) em 18/12/2026. A Lista de Mamíferos do Brasil da SBMz (v2025-1, cópia local em fontes/base/atributos.jsonl) dá 'status_mma_2023' LC e IUCN 2025 LC. Não consta do Anexo I da Portaria MMA 1.704/2026 (segundo a conferência registrada em morcego-vermelho.json, os únicos Chiroptera do anexo são Furipterus horrens, Natalus macrourus, Lonchophylla bokermanni e L. dekeyseri; não reaberto aqui). Nome 'morcego-das-frutas', biomas (Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa, Pantanal) e não endemismo da lista da SBMz (cópia local, não aberta on-line); ocorre do México ao norte da Argentina."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497423802/large.jpeg",
+      "autor": "Paulo Mascaretti",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/277016400",
+      "largura": 1638,
+      "altura": 2048,
+      "descricao": "Um morcego de pelagem cinza-amarronzada visto de frente, com orelhas pontudas e a folha nasal erguida sobre o focinho. Duas listras brancas descem da testa em direção ao nariz, e as asas dobradas aparecem dos lados, contra um fundo escuro."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444698371/large.jpeg",
+      "autor": "Carlos Henrique Russi",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/248835362",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Close de perfil de um morcego de pelo marrom, com a boca entreaberta mostrando os dentes. Uma listra branca passa acima do olho, a folha nasal é pontuda e o fundo é preto."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268292112/large.jpeg",
+      "autor": "Alessandher Piva",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/155227246",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um morcego de pelo castanho-claro, visto de lado, é segurado por uma mão de luva clara. Aparecem a folha nasal pontuda, a orelha grande e arredondada e uma faixa clara acima do olho, contra um fundo preto."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "morcego-das-frutas-01",
+      "categoria": "recorde",
+      "curto": "Uma fêmea marcada em Curitiba foi reencontrada a 113 km, no Alto Ribeira (SP): o maior deslocamento de morcego registrado no Brasil até 2016.",
+      "longo": "A distância foi medida em linha reta, com 738 m de diferença de altitude, de uma floresta com araucárias até a Mata Atlântica, num intervalo de até 14 meses. Para os autores, o registro é compatível com migrações nesses morcegos.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Arnone et al., 2016)",
+          "url": "https://www.biotaneotropica.org.br/BN/article/view/1352",
+          "trecho": "We report the longest bat movement recorded in Brazil, along 113 km in a straight line, difference in altitude of 738 m",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (PDF da Redalyc e página da Biota Neotropica): 113 km, 738 m, Curitiba (PR) → Alto Ribeira (SP), fêmea, 14 meses; 'consistent with the occurrence of migratory movements'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497423802/large.jpeg",
+          "alt": "Um morcego de pelagem cinza-amarronzada visto de frente, com orelhas pontudas e a folha nasal erguida sobre o focinho. Duas listras brancas descem da testa em direção ao nariz, e as asas dobradas aparecem dos lados, contra um fundo escuro.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/277016400"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea marcada em Curitiba foi reencontrada a 113 km, no Alto Ribeira (SP): o maior deslocamento de morcego registrado no Brasil até 2016.",
+          "resposta": "📚 Fonte: Biota Neotropica (Arnone et al., 2016)\nhttps://www.biotaneotropica.org.br/BN/article/view/1352\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Uma fêmea marcada em Curitiba foi reencontrada a 113 km, no Alto Ribeira (SP): o maior deslocamento de morcego registrado no Brasil até 2016.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A distância foi medida em linha reta, com 738 m de diferença de altitude, de uma floresta com araucárias até a Mata Atlântica, num intervalo de até 14 meses. Para os autores, o registro é compatível com migrações nesses morcegos.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A distância foi medida em linha reta, com 738 m de diferença de altitude, de uma floresta com araucárias até a Mata Atlântica, num intervalo de até 14 meses. Para os autores, o registro é compatível com migrações nesses morcegos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A distância foi medida em linha reta, com 738 m de diferença de altitude, de uma floresta com araucárias até a Mata Atlântica, num intervalo de até 14 meses. Para os autores, o registro é compatível com migrações nesses morcegos.\n\n📚 Fontes:\nBiota Neotropica (Arnone et al., 2016): https://www.biotaneotropica.org.br/BN/article/view/1352\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-02",
+      "categoria": "alimentacao",
+      "curto": "Além de frutas, come folhas: mastiga pedaços, engole sobretudo o suco e cospe a parte seca em bolinhas.",
+      "longo": "Num estudo em Santa Teresa (ES), ele comeu folhas de pelo menos seis espécies de plantas, de arbustos a árvores de 20 m. Levava as folhas para o poleiro de alimentação, e elas somaram 5,6% do peso seco das bolinhas cuspidas; as frutas, 94,4%.",
+      "fontes": [
+        {
+          "titulo": "Journal of Tropical Ecology (Zortéa & Mendes, 1993)",
+          "url": "https://zenodo.org/records/13406903",
+          "trecho": "pieces of leaves were bitten off and chewed (Figure 1), the bats largely ingesting the liquid part and voiding the dry matter as oral pellets",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo no Zenodo: folhas de pelo menos 6 espécies, arbustos e árvores de 20 m (Erythrina verna), folhas levadas ao poleiro, líquido ingerido e matéria seca em pelotas, 5,6% folhas e 94,4% frutos pelo peso seco das pelotas; Museu Mello Leitão, Santa Teresa (ES)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444698371/large.jpeg",
+          "alt": "Close de perfil de um morcego de pelo marrom, com a boca entreaberta mostrando os dentes. Uma listra branca passa acima do olho, a folha nasal é pontuda e o fundo é preto.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/248835362"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de frutas, come folhas: mastiga pedaços, engole sobretudo o suco e cospe a parte seca em bolinhas.",
+          "resposta": "📚 Fonte: Journal of Tropical Ecology (Zortéa & Mendes, 1993)\nhttps://zenodo.org/records/13406903\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Além de frutas, come folhas: mastiga pedaços, engole sobretudo o suco e cospe a parte seca em bolinhas.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Santa Teresa (ES), ele comeu folhas de pelo menos seis espécies de plantas, de arbustos a árvores de 20 m. Levava as folhas para o poleiro de alimentação, e elas somaram 5,6% do peso seco das bolinhas cuspidas; as frutas, 94,4%.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Santa Teresa (ES), ele comeu folhas de pelo menos seis espécies de plantas, de arbustos a árvores de 20 m. Levava as folhas para o poleiro de alimentação, e elas somaram 5,6% do peso seco das bolinhas cuspidas; as frutas, 94,4%.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Santa Teresa (ES), ele comeu folhas de pelo menos seis espécies de plantas, de arbustos a árvores de 20 m. Levava as folhas para o poleiro de alimentação, e elas somaram 5,6% do peso seco das bolinhas cuspidas; as frutas, 94,4%.\n\n📚 Fontes:\nJournal of Tropical Ecology (Zortéa & Mendes, 1993): https://zenodo.org/records/13406903\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-03",
+      "categoria": "comportamento",
+      "curto": "Come pendurado de cabeça para baixo, segurando a fruta com os polegares, e cospe um bagaço com fibras e casca.",
+      "longo": "Em Botucatu (SP), cada refeição levou em média 30 minutos. No fim, o morcego soltava a semente grande e se limpava por cerca de 5 minutos: lambia os polegares e as asas e penteava os pelos com um dos pés.",
+      "fontes": [
+        {
+          "titulo": "Unesp (Ulian & Uieda)",
+          "url": "https://repositorio.unesp.br/bitstreams/5bf95ce5-7d04-4e2a-8800-690d45a14876/download",
+          "trecho": "O morcego, pendurado de cabeça para baixo, segurava o fruto entre os polegares (Fig. 8), aplicava mordidas aparentemente pós-molares",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trabalho de Ulian & Uieda (Unesp Botucatu), Resultados, item 1: observação em área urbana de Botucatu; bagaço com fibras e casca, ~30 min por refeição, higiene ~5 min"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268292112/large.jpeg",
+          "alt": "Um morcego de pelo castanho-claro, visto de lado, é segurado por uma mão de luva clara. Aparecem a folha nasal pontuda, a orelha grande e arredondada e uma faixa clara acima do olho, contra um fundo preto.\n\nFoto: Alessandher Piva (CC BY), via iNaturalist: https://www.inaturalist.org/observations/155227246"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Come pendurado de cabeça para baixo, segurando a fruta com os polegares, e cospe um bagaço com fibras e casca.",
+          "resposta": "📚 Fonte: Unesp (Ulian & Uieda)\nhttps://repositorio.unesp.br/bitstreams/5bf95ce5-7d04-4e2a-8800-690d45a14876/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Alessandher Piva (CC BY)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Come pendurado de cabeça para baixo, segurando a fruta com os polegares, e cospe um bagaço com fibras e casca.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Botucatu (SP), cada refeição levou em média 30 minutos. No fim, o morcego soltava a semente grande e se limpava por cerca de 5 minutos: lambia os polegares e as asas e penteava os pelos com um dos pés.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Botucatu (SP), cada refeição levou em média 30 minutos. No fim, o morcego soltava a semente grande e se limpava por cerca de 5 minutos: lambia os polegares e as asas e penteava os pelos com um dos pés.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Botucatu (SP), cada refeição levou em média 30 minutos. No fim, o morcego soltava a semente grande e se limpava por cerca de 5 minutos: lambia os polegares e as asas e penteava os pelos com um dos pés.\n\n📚 Fontes:\nUnesp (Ulian & Uieda): https://repositorio.unesp.br/bitstreams/5bf95ce5-7d04-4e2a-8800-690d45a14876/download\n📷 Alessandher Piva (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-04",
+      "categoria": "habitat",
+      "curto": "Entre os morcegos que comem frutos nas cidades do Sul e do Sudeste, é a espécie mais comum.",
+      "longo": "Vive sozinho ou em pequenas colônias, em copas de árvores, porões, caixas de ar-condicionado, garagens e telhados. Das 178 espécies de morcegos do Brasil, 84 vivem em centros urbanos, segundo um levantamento citado pela reportagem.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/seres-da-noite-urbana/",
+          "trecho": "No Sul e Sudeste, a espécie mais comum é o Artibeus lituratus, um consumidor de frutos com listras brancas na cabeça",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem 'Seres da noite urbana' (ed. 255, maio/2017): parágrafo sobre morcegos frugívoros urbanos; abrigos listados; 84 de 178 espécies em centros urbanos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497423802/large.jpeg",
+          "alt": "Um morcego de pelagem cinza-amarronzada visto de frente, com orelhas pontudas e a folha nasal erguida sobre o focinho. Duas listras brancas descem da testa em direção ao nariz, e as asas dobradas aparecem dos lados, contra um fundo escuro.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/277016400"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os morcegos que comem frutos nas cidades do Sul e do Sudeste, é a espécie mais comum.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/seres-da-noite-urbana/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Entre os morcegos que comem frutos nas cidades do Sul e do Sudeste, é a espécie mais comum.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive sozinho ou em pequenas colônias, em copas de árvores, porões, caixas de ar-condicionado, garagens e telhados. Das 178 espécies de morcegos do Brasil, 84 vivem em centros urbanos, segundo um levantamento citado pela reportagem.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive sozinho ou em pequenas colônias, em copas de árvores, porões, caixas de ar-condicionado, garagens e telhados. Das 178 espécies de morcegos do Brasil, 84 vivem em centros urbanos, segundo um levantamento citado pela reportagem.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive sozinho ou em pequenas colônias, em copas de árvores, porões, caixas de ar-condicionado, garagens e telhados. Das 178 espécies de morcegos do Brasil, 84 vivem em centros urbanos, segundo um levantamento citado pela reportagem.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/seres-da-noite-urbana/\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-05",
+      "categoria": "comportamento",
+      "curto": "Em noites de lua clara, quase deixa de visitar as árvores com frutos, talvez para escapar de corujas.",
+      "longo": "No Panamá, morcegos com radiotransmissores suspenderam ou reduziram muito as passagens para comer nas árvores frutíferas sob luar forte, mas seguiram fazendo voos de busca e de deslocamento. Predadores que esperam a presa, como corujas, parecem ser atraídos por essas árvores.",
+      "fontes": [
+        {
+          "titulo": "Journal of Mammalogy (Morrison, 1980)",
+          "url": "https://zenodo.org/records/8204926",
+          "trecho": "The bats suspended or greatly reduced feeding passes to fruiting trees during periods of bright moonlight, but searching and commuting flights occurred",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo no Zenodo, resumo: estudo na ilha Barro Colorado (Panamá); corujas atraídas por árvores frutíferas; redução de passagens sob luar; hipótese de predação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444698371/large.jpeg",
+          "alt": "Close de perfil de um morcego de pelo marrom, com a boca entreaberta mostrando os dentes. Uma listra branca passa acima do olho, a folha nasal é pontuda e o fundo é preto.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/248835362"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em noites de lua clara, quase deixa de visitar as árvores com frutos, talvez para escapar de corujas.",
+          "resposta": "📚 Fonte: Journal of Mammalogy (Morrison, 1980)\nhttps://zenodo.org/records/8204926\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Em noites de lua clara, quase deixa de visitar as árvores com frutos, talvez para escapar de corujas.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Panamá, morcegos com radiotransmissores suspenderam ou reduziram muito as passagens para comer nas árvores frutíferas sob luar forte, mas seguiram fazendo voos de busca e de deslocamento. Predadores que esperam a presa, como corujas, parecem ser atraídos por essas árvores.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Panamá, morcegos com radiotransmissores suspenderam ou reduziram muito as passagens para comer nas árvores frutíferas sob luar forte, mas seguiram fazendo voos de busca e de deslocamento. Predadores que esperam a presa, como corujas, parecem ser atraídos por essas árvores.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Panamá, morcegos com radiotransmissores suspenderam ou reduziram muito as passagens para comer nas árvores frutíferas sob luar forte, mas seguiram fazendo voos de busca e de deslocamento. Predadores que esperam a presa, como corujas, parecem ser atraídos por essas árvores.\n\n📚 Fontes:\nJournal of Mammalogy (Morrison, 1980): https://zenodo.org/records/8204926\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-06",
+      "categoria": "papel-ecologico",
+      "curto": "Numa estação experimental em Itirapina (SP), os frutos da embaúba, uma planta pioneira, formaram 84% da dieta dele.",
+      "longo": "A conta foi feita pelas sementes nas fezes. O resto veio de plantas das famílias Piperaceae (10%), Solanaceae (4%) e Myrtaceae (2%). Ele foi mais comum na área na época em que a embaúba tinha frutos.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Sato et al., 2008)",
+          "url": "https://revistas.usp.br/paz/article/download/33741/36479/39551",
+          "trecho": "Cecropia pachystachya foi consumida intensamente por A. lituratus, contribuindo com 84% de sua dieta",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (USP): Figura 1 (famílias pelas sementes nas fezes), 84% Cecropia, Piperaceae 10%, Solanaceae 4%, Myrtaceae 2%; mais comum quando C. pachystachya frutificava; 'pioneer plants species' no resumo | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268292112/large.jpeg",
+          "alt": "Um morcego de pelo castanho-claro, visto de lado, é segurado por uma mão de luva clara. Aparecem a folha nasal pontuda, a orelha grande e arredondada e uma faixa clara acima do olho, contra um fundo preto.\n\nFoto: Alessandher Piva (CC BY), via iNaturalist: https://www.inaturalist.org/observations/155227246"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa estação experimental em Itirapina (SP), os frutos da embaúba, uma planta pioneira, formaram 84% da dieta dele.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Sato et al., 2008)\nhttps://revistas.usp.br/paz/article/download/33741/36479/39551\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Alessandher Piva (CC BY)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Numa estação experimental em Itirapina (SP), os frutos da embaúba, uma planta pioneira, formaram 84% da dieta dele.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A conta foi feita pelas sementes nas fezes. O resto veio de plantas das famílias Piperaceae (10%), Solanaceae (4%) e Myrtaceae (2%). Ele foi mais comum na área na época em que a embaúba tinha frutos.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A conta foi feita pelas sementes nas fezes. O resto veio de plantas das famílias Piperaceae (10%), Solanaceae (4%) e Myrtaceae (2%). Ele foi mais comum na área na época em que a embaúba tinha frutos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A conta foi feita pelas sementes nas fezes. O resto veio de plantas das famílias Piperaceae (10%), Solanaceae (4%) e Myrtaceae (2%). Ele foi mais comum na área na época em que a embaúba tinha frutos.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Sato et al., 2008): https://revistas.usp.br/paz/article/download/33741/36479/39551\n📷 Alessandher Piva (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-07",
+      "categoria": "comportamento",
+      "curto": "Um morcego marcado numa ilha do litoral do Rio foi recapturado no continente 96 dias depois, a pelo menos 35 km.",
+      "longo": "Ele recebeu um colar numerado na Ilha de Itacuruçá e foi reencontrado no Parque Natural Municipal da Serra do Mendanha. No trajeto em linha reta, cerca de 500 m ficam sobre o mar.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Menezes-Jr. et al., 2008)",
+          "url": "https://scielo.br/j/bn/a/dHZsvv8wJt4PckLDFNfHDfK/abstract/?lang=en",
+          "trecho": "suggests a minimum movement of 35 km, being 500 m oversea",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no SciELO: colar plástico numerado, Ilha de Itacuruçá → PNM Serra do Mendanha (RJ), 96 dias, mínimo de 35 km com 500 m sobre o mar | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497423802/large.jpeg",
+          "alt": "Um morcego de pelagem cinza-amarronzada visto de frente, com orelhas pontudas e a folha nasal erguida sobre o focinho. Duas listras brancas descem da testa em direção ao nariz, e as asas dobradas aparecem dos lados, contra um fundo escuro.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/277016400"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um morcego marcado numa ilha do litoral do Rio foi recapturado no continente 96 dias depois, a pelo menos 35 km.",
+          "resposta": "📚 Fonte: Biota Neotropica (Menezes-Jr. et al., 2008)\nhttps://scielo.br/j/bn/a/dHZsvv8wJt4PckLDFNfHDfK/abstract/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Um morcego marcado numa ilha do litoral do Rio foi recapturado no continente 96 dias depois, a pelo menos 35 km.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele recebeu um colar numerado na Ilha de Itacuruçá e foi reencontrado no Parque Natural Municipal da Serra do Mendanha. No trajeto em linha reta, cerca de 500 m ficam sobre o mar.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele recebeu um colar numerado na Ilha de Itacuruçá e foi reencontrado no Parque Natural Municipal da Serra do Mendanha. No trajeto em linha reta, cerca de 500 m ficam sobre o mar.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele recebeu um colar numerado na Ilha de Itacuruçá e foi reencontrado no Parque Natural Municipal da Serra do Mendanha. No trajeto em linha reta, cerca de 500 m ficam sobre o mar.\n\n📚 Fontes:\nBiota Neotropica (Menezes-Jr. et al., 2008): https://scielo.br/j/bn/a/dHZsvv8wJt4PckLDFNfHDfK/abstract/?lang=en\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-08",
+      "categoria": "curiosidade",
+      "curto": "Nas cidades, come mais frutas exóticas de sementes grandes do que nas matas, o que pode ajudá-lo a viver em áreas urbanas.",
+      "longo": "Uma revisão comparou estudos da dieta dele em ambientes urbanos e naturais do Brasil. O diâmetro das frutas não mudou entre os ambientes. Os autores recomendam somar outros métodos à análise das fezes, que tende a deixar de fora as sementes grandes, não engolidas.",
+      "fontes": [
+        {
+          "titulo": "Journal of Tropical Ecology (Laurindo & Vizentin-Bugoni, 2020)",
+          "url": "https://zenodo.org/records/13450102",
+          "trecho": "is able to consume a higher proportion of exotic fruits with large seeds in urban environments than in natural areas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no Zenodo e na Cambridge: frutos exóticos de sementes grandes em áreas urbanas, diâmetro sem diferença, recomendação de métodos complementares, persistência em cidades"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444698371/large.jpeg",
+          "alt": "Close de perfil de um morcego de pelo marrom, com a boca entreaberta mostrando os dentes. Uma listra branca passa acima do olho, a folha nasal é pontuda e o fundo é preto.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/248835362"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas cidades, come mais frutas exóticas de sementes grandes do que nas matas, o que pode ajudá-lo a viver em áreas urbanas.",
+          "resposta": "📚 Fonte: Journal of Tropical Ecology (Laurindo & Vizentin-Bugoni, 2020)\nhttps://zenodo.org/records/13450102\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Nas cidades, come mais frutas exóticas de sementes grandes do que nas matas, o que pode ajudá-lo a viver em áreas urbanas.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão comparou estudos da dieta dele em ambientes urbanos e naturais do Brasil. O diâmetro das frutas não mudou entre os ambientes. Os autores recomendam somar outros métodos à análise das fezes, que tende a deixar de fora as sementes grandes, não engolidas.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão comparou estudos da dieta dele em ambientes urbanos e naturais do Brasil. O diâmetro das frutas não mudou entre os ambientes. Os autores recomendam somar outros métodos à análise das fezes, que tende a deixar de fora as sementes grandes, não engolidas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma revisão comparou estudos da dieta dele em ambientes urbanos e naturais do Brasil. O diâmetro das frutas não mudou entre os ambientes. Os autores recomendam somar outros métodos à análise das fezes, que tende a deixar de fora as sementes grandes, não engolidas.\n\n📚 Fontes:\nJournal of Tropical Ecology (Laurindo & Vizentin-Bugoni, 2020): https://zenodo.org/records/13450102\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-09",
+      "categoria": "conservacao",
+      "curto": "Como pode viajar mais de 100 km, a área de vida dele pode abranger mais de um bioma e cruzar fronteiras políticas.",
+      "longo": "Os autores do registro de 113 km lembram que as áreas de vida desses morcegos podem ser bem maiores que as áreas onde eles buscam comida. Para eles, as implicações disso para a conservação são claras.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Arnone et al., 2016)",
+          "url": "https://www.biotaneotropica.org.br/BN/article/view/1352",
+          "trecho": "their home ranges may be much larger than their foraging areas, encompassing more than one biome and overcoming political borders",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (PDF da Redalyc): 'Implications for the conservation of these bats are clear'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268292112/large.jpeg",
+          "alt": "Um morcego de pelo castanho-claro, visto de lado, é segurado por uma mão de luva clara. Aparecem a folha nasal pontuda, a orelha grande e arredondada e uma faixa clara acima do olho, contra um fundo preto.\n\nFoto: Alessandher Piva (CC BY), via iNaturalist: https://www.inaturalist.org/observations/155227246"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Como pode viajar mais de 100 km, a área de vida dele pode abranger mais de um bioma e cruzar fronteiras políticas.",
+          "resposta": "📚 Fonte: Biota Neotropica (Arnone et al., 2016)\nhttps://www.biotaneotropica.org.br/BN/article/view/1352\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Alessandher Piva (CC BY)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Como pode viajar mais de 100 km, a área de vida dele pode abranger mais de um bioma e cruzar fronteiras políticas.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores do registro de 113 km lembram que as áreas de vida desses morcegos podem ser bem maiores que as áreas onde eles buscam comida. Para eles, as implicações disso para a conservação são claras.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores do registro de 113 km lembram que as áreas de vida desses morcegos podem ser bem maiores que as áreas onde eles buscam comida. Para eles, as implicações disso para a conservação são claras.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores do registro de 113 km lembram que as áreas de vida desses morcegos podem ser bem maiores que as áreas onde eles buscam comida. Para eles, as implicações disso para a conservação são claras.\n\n📚 Fontes:\nBiota Neotropica (Arnone et al., 2016): https://www.biotaneotropica.org.br/BN/article/view/1352\n📷 Alessandher Piva (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-10",
+      "categoria": "alimentacao",
+      "curto": "Em Vitória (ES), dois batedores rondaram uma árvore com frutos ao anoitecer; 20 minutos depois, chegou um grupo grande para comer.",
+      "longo": "Os morcegos arrancavam os frutos de Maclura tinctoria em voo, com uma mordida e um movimento de torção, e iam embora com eles, talvez para um poleiro de alimentação. As sementes grandes não eram engolidas. Foi o primeiro registro desse fruto na dieta da espécie.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Oprea et al., 2007)",
+          "url": "https://www.scielo.br/j/bn/a/t5BDtkx9dvJrJpnwGpHFkms/?lang=en",
+          "trecho": "the bats approached one fruit, gave a bite and made a twisting movement",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto completo no SciELO: Parque Municipal Pedra da Cebola (Vitória), dois batedores às 18:00, grupo grande às 18:20, sementes grandes não engolidas, primeiro registro de M. tinctoria | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497423802/large.jpeg",
+          "alt": "Um morcego de pelagem cinza-amarronzada visto de frente, com orelhas pontudas e a folha nasal erguida sobre o focinho. Duas listras brancas descem da testa em direção ao nariz, e as asas dobradas aparecem dos lados, contra um fundo escuro.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/277016400"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Vitória (ES), dois batedores rondaram uma árvore com frutos ao anoitecer; 20 minutos depois, chegou um grupo grande para comer.",
+          "resposta": "📚 Fonte: Biota Neotropica (Oprea et al., 2007)\nhttps://www.scielo.br/j/bn/a/t5BDtkx9dvJrJpnwGpHFkms/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Em Vitória (ES), dois batedores rondaram uma árvore com frutos ao anoitecer; 20 minutos depois, chegou um grupo grande para comer.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os morcegos arrancavam os frutos de Maclura tinctoria em voo, com uma mordida e um movimento de torção, e iam embora com eles, talvez para um poleiro de alimentação. As sementes grandes não eram engolidas. Foi o primeiro registro desse fruto na dieta da espécie.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os morcegos arrancavam os frutos de Maclura tinctoria em voo, com uma mordida e um movimento de torção, e iam embora com eles, talvez para um poleiro de alimentação. As sementes grandes não eram engolidas. Foi o primeiro registro desse fruto na dieta da espécie.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os morcegos arrancavam os frutos de Maclura tinctoria em voo, com uma mordida e um movimento de torção, e iam embora com eles, talvez para um poleiro de alimentação. As sementes grandes não eram engolidas. Foi o primeiro registro desse fruto na dieta da espécie.\n\n📚 Fontes:\nBiota Neotropica (Oprea et al., 2007): https://www.scielo.br/j/bn/a/t5BDtkx9dvJrJpnwGpHFkms/?lang=en\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-11",
+      "categoria": "aparencia",
+      "curto": "Tem listras brancas na cabeça e pesa, em média, cerca de 66 gramas.",
+      "longo": "No Rio Grande do Sul, onde vive junto com o parente Artibeus fimbriatus, ele é maior que esse parente em todas as medidas externas analisadas, menos no comprimento da tíbia. Por fora, machos e fêmeas não se diferenciam.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Artibeus_lituratus/",
+          "trecho": "Great fruit-eating bats have an average body mass of 65.9 g",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/seres-da-noite-urbana/",
+          "trecho": "um consumidor de frutos com listras brancas na cabeça",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Revista Brasileira de Zoologia (Rui et al., 1999)",
+          "url": "https://scielo.br/j/rbzool/a/wDS4rqLHn7FSt89f5t7m3vL/abstract/?lang=en",
+          "trecho": "A. lituratus is larger than A. fimbriatus as concerns all external dimensions analysed except for the tibia length",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW (Vega 2013): massa média 65,9 g; FAPESP: listras brancas na cabeça; resumo de Rui et al. 1999: maior que A. fimbriatus exceto tíbia, sem dimorfismo sexual externo | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444698371/large.jpeg",
+          "alt": "Close de perfil de um morcego de pelo marrom, com a boca entreaberta mostrando os dentes. Uma listra branca passa acima do olho, a folha nasal é pontuda e o fundo é preto.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/248835362"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Tem listras brancas na cabeça e pesa, em média, cerca de 66 gramas.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Artibeus_lituratus/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Tem listras brancas na cabeça e pesa, em média, cerca de 66 gramas.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Grande do Sul, onde vive junto com o parente Artibeus fimbriatus, ele é maior que esse parente em todas as medidas externas analisadas, menos no comprimento da tíbia. Por fora, machos e fêmeas não se diferenciam.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Grande do Sul, onde vive junto com o parente Artibeus fimbriatus, ele é maior que esse parente em todas as medidas externas analisadas, menos no comprimento da tíbia. Por fora, machos e fêmeas não se diferenciam.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Grande do Sul, onde vive junto com o parente Artibeus fimbriatus, ele é maior que esse parente em todas as medidas externas analisadas, menos no comprimento da tíbia. Por fora, machos e fêmeas não se diferenciam.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Artibeus_lituratus/\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/seres-da-noite-urbana/\nRevista Brasileira de Zoologia (Rui et al., 1999): https://scielo.br/j/rbzool/a/wDS4rqLHn7FSt89f5t7m3vL/abstract/?lang=en\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-12",
+      "categoria": "ciencia",
+      "curto": "Sementes de embaúba que passaram pelo intestino dele germinaram tanto quanto as colhidas da planta: 79,3% contra 76%.",
+      "longo": "No mesmo teste, as sementes deixadas por outro morcego, Platyrrhinus lineatus, germinaram menos (52%). A passagem pelo intestino não aumentou a germinação, mas, para os autores, o benefício da dispersão das sementes pelos morcegos não pode ser descartado.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Sato et al., 2008)",
+          "url": "https://revistas.usp.br/paz/article/download/33741/36479/39551",
+          "trecho": "There was a high germination percentage of the seeds found in A. lituratus (79,3%), and it did not differ statistically from the seeds control (76%).",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo e Tabela 1 do artigo: 79,3% (A. lituratus), 76% (controle), 52% (P. lineatus); conclusão sobre dispersão"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268292112/large.jpeg",
+          "alt": "Um morcego de pelo castanho-claro, visto de lado, é segurado por uma mão de luva clara. Aparecem a folha nasal pontuda, a orelha grande e arredondada e uma faixa clara acima do olho, contra um fundo preto.\n\nFoto: Alessandher Piva (CC BY), via iNaturalist: https://www.inaturalist.org/observations/155227246"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Sementes de embaúba que passaram pelo intestino dele germinaram tanto quanto as colhidas da planta: 79,3% contra 76%.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Sato et al., 2008)\nhttps://revistas.usp.br/paz/article/download/33741/36479/39551\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Alessandher Piva (CC BY)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Sementes de embaúba que passaram pelo intestino dele germinaram tanto quanto as colhidas da planta: 79,3% contra 76%.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No mesmo teste, as sementes deixadas por outro morcego, Platyrrhinus lineatus, germinaram menos (52%). A passagem pelo intestino não aumentou a germinação, mas, para os autores, o benefício da dispersão das sementes pelos morcegos não pode ser descartado.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No mesmo teste, as sementes deixadas por outro morcego, Platyrrhinus lineatus, germinaram menos (52%). A passagem pelo intestino não aumentou a germinação, mas, para os autores, o benefício da dispersão das sementes pelos morcegos não pode ser descartado.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No mesmo teste, as sementes deixadas por outro morcego, Platyrrhinus lineatus, germinaram menos (52%). A passagem pelo intestino não aumentou a germinação, mas, para os autores, o benefício da dispersão das sementes pelos morcegos não pode ser descartado.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Sato et al., 2008): https://revistas.usp.br/paz/article/download/33741/36479/39551\n📷 Alessandher Piva (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-13",
+      "categoria": "reproducao",
+      "curto": "Nas regiões mais ao sul de onde vive, se reproduz duas vezes por ano; nas do norte, uma vez só.",
+      "longo": "Cada parto tem de 1 a 2 filhotes. Pouco se sabe sobre os cuidados dos pais com os filhotes.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Artibeus_lituratus/",
+          "trecho": "Great fruit-eating bats reproduce twice annually in southern regions and once annually in northern regions.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "ADW (Vega 2013), Reproduction: duas vezes ao ano no sul, uma no norte; 'Range number of offspring 1 to 2'; pouco conhecido sobre cuidado parental"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497423802/large.jpeg",
+          "alt": "Um morcego de pelagem cinza-amarronzada visto de frente, com orelhas pontudas e a folha nasal erguida sobre o focinho. Duas listras brancas descem da testa em direção ao nariz, e as asas dobradas aparecem dos lados, contra um fundo escuro.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/277016400"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas regiões mais ao sul de onde vive, se reproduz duas vezes por ano; nas do norte, uma vez só.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Artibeus_lituratus/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Nas regiões mais ao sul de onde vive, se reproduz duas vezes por ano; nas do norte, uma vez só.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cada parto tem de 1 a 2 filhotes. Pouco se sabe sobre os cuidados dos pais com os filhotes.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cada parto tem de 1 a 2 filhotes. Pouco se sabe sobre os cuidados dos pais com os filhotes.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cada parto tem de 1 a 2 filhotes. Pouco se sabe sobre os cuidados dos pais com os filhotes.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Artibeus_lituratus/\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-14",
+      "categoria": "comportamento",
+      "curto": "Passa o dia na folhagem em grupos de um macho com duas ou três fêmeas e filhotes, e troca de abrigo quase todo dia.",
+      "longo": "No Panamá, onde morcegos foram seguidos com radiotransmissores, esses grupos usavam e reusavam vários pontos de folhagem numa área de 0,5 a 2,5 hectares. Para comer, voavam até 2,5 km.",
+      "fontes": [
+        {
+          "titulo": "Journal of Mammalogy (Morrison, 1980)",
+          "url": "https://zenodo.org/records/8204926",
+          "trecho": "groups of one male and two or three females with young used and reused several foliage sites in areas of 0.5 to 2.5 ha",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo no Zenodo, resumo: troca de abrigo quase diária, grupos de 1 macho e 2–3 fêmeas com filhotes, 0,5–2,5 ha, áreas de alimentação a até 2,5 km (Barro Colorado, Panamá)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444698371/large.jpeg",
+          "alt": "Close de perfil de um morcego de pelo marrom, com a boca entreaberta mostrando os dentes. Uma listra branca passa acima do olho, a folha nasal é pontuda e o fundo é preto.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/248835362"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Passa o dia na folhagem em grupos de um macho com duas ou três fêmeas e filhotes, e troca de abrigo quase todo dia.",
+          "resposta": "📚 Fonte: Journal of Mammalogy (Morrison, 1980)\nhttps://zenodo.org/records/8204926\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Passa o dia na folhagem em grupos de um macho com duas ou três fêmeas e filhotes, e troca de abrigo quase todo dia.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Panamá, onde morcegos foram seguidos com radiotransmissores, esses grupos usavam e reusavam vários pontos de folhagem numa área de 0,5 a 2,5 hectares. Para comer, voavam até 2,5 km.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Panamá, onde morcegos foram seguidos com radiotransmissores, esses grupos usavam e reusavam vários pontos de folhagem numa área de 0,5 a 2,5 hectares. Para comer, voavam até 2,5 km.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Panamá, onde morcegos foram seguidos com radiotransmissores, esses grupos usavam e reusavam vários pontos de folhagem numa área de 0,5 a 2,5 hectares. Para comer, voavam até 2,5 km.\n\n📚 Fontes:\nJournal of Mammalogy (Morrison, 1980): https://zenodo.org/records/8204926\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-15",
+      "categoria": "curiosidade",
+      "curto": "A comida passa pelo intestino dele em 20 a 40 minutos, segundo estudos citados por pesquisadores da UFPR.",
+      "longo": "Em laboratório, um estudo registrou passagem de só cinco minutos. Mas, quando esses morcegos descansavam, as fezes ficavam acumuladas no reto para sair mais tarde.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Sato et al., 2008)",
+          "url": "https://revistas.usp.br/paz/article/download/33741/36479/39551",
+          "trecho": "O trânsito intestinal em A. lituratus e C. perspicillata ocorre entre 20 a 40 minutos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Discussão do artigo (autores da UFPR), citando Morrison 1980, Fleming 1988, Charles-Dominique 1991; 5 min em laboratório (Charles-Dominique 1986) e acúmulo no reto em descanso"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268292112/large.jpeg",
+          "alt": "Um morcego de pelo castanho-claro, visto de lado, é segurado por uma mão de luva clara. Aparecem a folha nasal pontuda, a orelha grande e arredondada e uma faixa clara acima do olho, contra um fundo preto.\n\nFoto: Alessandher Piva (CC BY), via iNaturalist: https://www.inaturalist.org/observations/155227246"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A comida passa pelo intestino dele em 20 a 40 minutos, segundo estudos citados por pesquisadores da UFPR.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Sato et al., 2008)\nhttps://revistas.usp.br/paz/article/download/33741/36479/39551\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Alessandher Piva (CC BY)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 A comida passa pelo intestino dele em 20 a 40 minutos, segundo estudos citados por pesquisadores da UFPR.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, um estudo registrou passagem de só cinco minutos. Mas, quando esses morcegos descansavam, as fezes ficavam acumuladas no reto para sair mais tarde.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, um estudo registrou passagem de só cinco minutos. Mas, quando esses morcegos descansavam, as fezes ficavam acumuladas no reto para sair mais tarde.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, um estudo registrou passagem de só cinco minutos. Mas, quando esses morcegos descansavam, as fezes ficavam acumuladas no reto para sair mais tarde.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Sato et al., 2008): https://revistas.usp.br/paz/article/download/33741/36479/39551\n📷 Alessandher Piva (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-16",
+      "categoria": "papel-ecologico",
+      "curto": "Num fragmento de mata urbana em Londrina (PR), preferiu frutos de plantas pioneiras, o que pode indicar um papel na restauração de matas.",
+      "longo": "No campus da Universidade Estadual de Londrina, uma mata com muita interferência humana, a dieta foi formada principalmente por frutos das famílias Cecropiaceae e Moraceae. Para os autores, essa preferência pode indicar um papel importante na restauração de fragmentos, mesmo em cidades.",
+      "fontes": [
+        {
+          "titulo": "Biotemas (Pereira et al., 2019)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/view/2175-7925.2019v32n2p79",
+          "trecho": "A preferência por espécies pioneiras na dieta de A. lituratus pode ser um indicativo do seu importante papel na restauração de fragmentos florestais mesmo em ambientes urbanos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo na Biotemas: campus da UEL, 86 indivíduos, 42 amostras fecais (2012–2013), Cecropiaceae e Moraceae, preferência por pioneiras"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497423802/large.jpeg",
+          "alt": "Um morcego de pelagem cinza-amarronzada visto de frente, com orelhas pontudas e a folha nasal erguida sobre o focinho. Duas listras brancas descem da testa em direção ao nariz, e as asas dobradas aparecem dos lados, contra um fundo escuro.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/277016400"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num fragmento de mata urbana em Londrina (PR), preferiu frutos de plantas pioneiras, o que pode indicar um papel na restauração de matas.",
+          "resposta": "📚 Fonte: Biotemas (Pereira et al., 2019)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/view/2175-7925.2019v32n2p79\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Num fragmento de mata urbana em Londrina (PR), preferiu frutos de plantas pioneiras, o que pode indicar um papel na restauração de matas.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No campus da Universidade Estadual de Londrina, uma mata com muita interferência humana, a dieta foi formada principalmente por frutos das famílias Cecropiaceae e Moraceae. Para os autores, essa preferência pode indicar um papel importante na restauração de fragmentos, mesmo em cidades.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No campus da Universidade Estadual de Londrina, uma mata com muita interferência humana, a dieta foi formada principalmente por frutos das famílias Cecropiaceae e Moraceae. Para os autores, essa preferência pode indicar um papel importante na restauração de fragmentos, mesmo em cidades.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No campus da Universidade Estadual de Londrina, uma mata com muita interferência humana, a dieta foi formada principalmente por frutos das famílias Cecropiaceae e Moraceae. Para os autores, essa preferência pode indicar um papel importante na restauração de fragmentos, mesmo em cidades.\n\n📚 Fontes:\nBiotemas (Pereira et al., 2019): https://periodicos.ufsc.br/index.php/biotemas/article/view/2175-7925.2019v32n2p79\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-17",
+      "categoria": "habitat",
+      "curto": "Nas cidades, é fácil vê-lo voando em volta de chapéus-de-sol e figueiras, atrás dos frutos.",
+      "longo": "Ele se abriga na folhagem de árvores de copa densa e nas folhas de várias espécies de palmeiras. Raramente usa o mesmo abrigo diurno por mais de dois dias seguidos.",
+      "fontes": [
+        {
+          "titulo": "Unesp (Ulian & Uieda)",
+          "url": "https://repositorio.unesp.br/bitstreams/5bf95ce5-7d04-4e2a-8800-690d45a14876/download",
+          "trecho": "é facilmente visto sobrevoando árvores de chapéu-de-sol (Terminalia catappa L.) e figueira (Fícus guaranítica Schodat.) em busca dos frutos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução do trabalho de Ulian & Uieda (citando Sazima et al. 1994, Uieda et al. 2004): abrigos em árvores copadas e folhas de palmeiras; raramente o mesmo abrigo por mais de dois dias"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444698371/large.jpeg",
+          "alt": "Close de perfil de um morcego de pelo marrom, com a boca entreaberta mostrando os dentes. Uma listra branca passa acima do olho, a folha nasal é pontuda e o fundo é preto.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/248835362"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas cidades, é fácil vê-lo voando em volta de chapéus-de-sol e figueiras, atrás dos frutos.",
+          "resposta": "📚 Fonte: Unesp (Ulian & Uieda)\nhttps://repositorio.unesp.br/bitstreams/5bf95ce5-7d04-4e2a-8800-690d45a14876/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Nas cidades, é fácil vê-lo voando em volta de chapéus-de-sol e figueiras, atrás dos frutos.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele se abriga na folhagem de árvores de copa densa e nas folhas de várias espécies de palmeiras. Raramente usa o mesmo abrigo diurno por mais de dois dias seguidos.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele se abriga na folhagem de árvores de copa densa e nas folhas de várias espécies de palmeiras. Raramente usa o mesmo abrigo diurno por mais de dois dias seguidos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele se abriga na folhagem de árvores de copa densa e nas folhas de várias espécies de palmeiras. Raramente usa o mesmo abrigo diurno por mais de dois dias seguidos.\n\n📚 Fontes:\nUnesp (Ulian & Uieda): https://repositorio.unesp.br/bitstreams/5bf95ce5-7d04-4e2a-8800-690d45a14876/download\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-18",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçado, mas, como todos os morcegos, é protegido por lei no Brasil e não pode ser caçado nem morto.",
+      "longo": "Na Lista Vermelha da IUCN, a espécie aparece como Pouco Preocupante. No Brasil, os morcegos são protegidos pela Lei Federal 9.605, de 1998.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de Jundiaí",
+          "url": "https://jundiai.sp.gov.br/noticias/2019/04/10/zoonoses-orienta-sobre-cuidados-contra-a-raiva/",
+          "trecho": "Os morcegos são protegidos pela Lei Federal 9.605 de fevereiro de 1998",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Artibeus_lituratus/",
+          "trecho": "Great fruit-eating bats are listed as Least Concern on the IUCN Red List.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "notícia da UVZ de Jundiaí (10/04/2019): Lei 9.605, não devem ser caçados nem mortos; ADW: Least Concern na IUCN; LC também na avaliação nacional (ver status_brasil) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268292112/large.jpeg",
+          "alt": "Um morcego de pelo castanho-claro, visto de lado, é segurado por uma mão de luva clara. Aparecem a folha nasal pontuda, a orelha grande e arredondada e uma faixa clara acima do olho, contra um fundo preto.\n\nFoto: Alessandher Piva (CC BY), via iNaturalist: https://www.inaturalist.org/observations/155227246"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçado, mas, como todos os morcegos, é protegido por lei no Brasil e não pode ser caçado nem morto.",
+          "resposta": "📚 Fonte: Prefeitura de Jundiaí\nhttps://jundiai.sp.gov.br/noticias/2019/04/10/zoonoses-orienta-sobre-cuidados-contra-a-raiva/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Alessandher Piva (CC BY)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Não está ameaçado, mas, como todos os morcegos, é protegido por lei no Brasil e não pode ser caçado nem morto.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Lista Vermelha da IUCN, a espécie aparece como Pouco Preocupante. No Brasil, os morcegos são protegidos pela Lei Federal 9.605, de 1998.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Lista Vermelha da IUCN, a espécie aparece como Pouco Preocupante. No Brasil, os morcegos são protegidos pela Lei Federal 9.605, de 1998.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Lista Vermelha da IUCN, a espécie aparece como Pouco Preocupante. No Brasil, os morcegos são protegidos pela Lei Federal 9.605, de 1998.\n\n📚 Fontes:\nPrefeitura de Jundiaí: https://jundiai.sp.gov.br/noticias/2019/04/10/zoonoses-orienta-sobre-cuidados-contra-a-raiva/\nAnimal Diversity Web: https://animaldiversity.org/accounts/Artibeus_lituratus/\n📷 Alessandher Piva (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-19",
+      "categoria": "como-ajudar",
+      "curto": "Achou um morcego caído ou voando de dia? Não toque nele: cubra com uma caixa ou balde e chame o serviço de zoonoses.",
+      "longo": "A orientação vale mesmo que o morcego pareça morto. Mantenha crianças e animais de estimação longe dele até a equipe da prefeitura fazer a retirada. Vacinar cães e gatos contra a raiva todos os anos também é recomendado.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de Belo Horizonte",
+          "url": "https://prefeitura.pbh.gov.br/noticias/servico-orienta-populacao-sobre-os-cuidados-ao-encontrar-morcegos",
+          "trecho": "Ao encontrar um morcego caído – morto ou vivo – ou voando durante o dia, é importante não tocar nem manipular o animal.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Prefeitura de Jundiaí",
+          "url": "https://jundiai.sp.gov.br/noticias/2019/04/10/zoonoses-orienta-sobre-cuidados-contra-a-raiva/",
+          "trecho": "é necessário acionar imediatamente a UVZ",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PBH (09/03/2026): não tocar, cobrir com caixa ou balde, afastar crianças e animais, retirada por equipes da prefeitura; Jundiaí: acionar a UVZ, não manusear mesmo morto, vacinar cães e gatos todo ano"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497423802/large.jpeg",
+          "alt": "Um morcego de pelagem cinza-amarronzada visto de frente, com orelhas pontudas e a folha nasal erguida sobre o focinho. Duas listras brancas descem da testa em direção ao nariz, e as asas dobradas aparecem dos lados, contra um fundo escuro.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/277016400"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Achou um morcego caído ou voando de dia? Não toque nele: cubra com uma caixa ou balde e chame o serviço de zoonoses.",
+          "resposta": "📚 Fonte: Prefeitura de Belo Horizonte\nhttps://prefeitura.pbh.gov.br/noticias/servico-orienta-populacao-sobre-os-cuidados-ao-encontrar-morcegos\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Achou um morcego caído ou voando de dia? Não toque nele: cubra com uma caixa ou balde e chame o serviço de zoonoses.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A orientação vale mesmo que o morcego pareça morto. Mantenha crianças e animais de estimação longe dele até a equipe da prefeitura fazer a retirada. Vacinar cães e gatos contra a raiva todos os anos também é recomendado.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A orientação vale mesmo que o morcego pareça morto. Mantenha crianças e animais de estimação longe dele até a equipe da prefeitura fazer a retirada. Vacinar cães e gatos contra a raiva todos os anos também é recomendado.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A orientação vale mesmo que o morcego pareça morto. Mantenha crianças e animais de estimação longe dele até a equipe da prefeitura fazer a retirada. Vacinar cães e gatos contra a raiva todos os anos também é recomendado.\n\n📚 Fontes:\nPrefeitura de Belo Horizonte: https://prefeitura.pbh.gov.br/noticias/servico-orienta-populacao-sobre-os-cuidados-ao-encontrar-morcegos\nPrefeitura de Jundiaí: https://jundiai.sp.gov.br/noticias/2019/04/10/zoonoses-orienta-sobre-cuidados-contra-a-raiva/\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-das-frutas-20",
+      "categoria": "habitat",
+      "curto": "Ele e o parente Artibeus fimbriatus são os morcegos do seu gênero que chegam mais ao sul, por volta de 30° de latitude sul.",
+      "longo": "Num estudo no Rio Grande do Sul, as duas espécies foram encontradas juntas no estado, ao norte da Planície Costeira. O ponto mais ao sul conhecido para o gênero Artibeus fica em 30° S.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Rui et al., 1999)",
+          "url": "https://scielo.br/j/rbzool/a/wDS4rqLHn7FSt89f5t7m3vL/abstract/?lang=en",
+          "trecho": "The southernmost point for Artibeus Leach, 1821 distribution is 30º South",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no SciELO: simpatria no RS ao norte da Planície Costeira; 'A. lituratus and A. fimbriatus are the two species found more to the south'; limite de 30° S"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444698371/large.jpeg",
+          "alt": "Close de perfil de um morcego de pelo marrom, com a boca entreaberta mostrando os dentes. Uma listra branca passa acima do olho, a folha nasal é pontuda e o fundo é preto.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/248835362"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele e o parente Artibeus fimbriatus são os morcegos do seu gênero que chegam mais ao sul, por volta de 30° de latitude sul.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Rui et al., 1999)\nhttps://scielo.br/j/rbzool/a/wDS4rqLHn7FSt89f5t7m3vL/abstract/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41006\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-das-frutas (Artibeus lituratus)\n\n💡 Ele e o parente Artibeus fimbriatus são os morcegos do seu gênero que chegam mais ao sul, por volta de 30° de latitude sul.",
+        "threads": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Rio Grande do Sul, as duas espécies foram encontradas juntas no estado, ao norte da Planície Costeira. O ponto mais ao sul conhecido para o gênero Artibeus fica em 30° S.",
+        "mastodon": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Rio Grande do Sul, as duas espécies foram encontradas juntas no estado, ao norte da Planície Costeira. O ponto mais ao sul conhecido para o gênero Artibeus fica em 30° S.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-das-frutas\n🔬 Artibeus lituratus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Rio Grande do Sul, as duas espécies foram encontradas juntas no estado, ao norte da Planície Costeira. O ponto mais ao sul conhecido para o gênero Artibeus fica em 30° S.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Rui et al., 1999): https://scielo.br/j/rbzool/a/wDS4rqLHn7FSt89f5t7m3vL/abstract/?lang=en\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 41006,
+  "ids": {
+    "jbrj": "41450",
+    "inaturalist": 41006,
+    "wikidata": "Q306460"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 65,
+        "unidade": "g",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "gestacao",
+        "valor": 106,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 1,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "frugívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

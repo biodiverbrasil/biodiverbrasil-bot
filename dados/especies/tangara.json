@@ -1,0 +1,798 @@
+{
+  "id": "tangara",
+  "nome": "tangará",
+  "artigo": "o",
+  "cientifico": "Chiroxiphia caudata",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "tangará-dançarino"
+  ],
+  "biomas": [
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na cópia local da lista do Livro Vermelho no SiBBr (fontes/sibbr-cache/drt1572557301581.json, item 'Chiroxiphia caudata (Shaw & Nodder, 1793)', status LC, ano 2014), conferida em 18/12/2026. A ficha SALVE de 2022 (https://doi.org/10.37002/salve.ficha.24476; o PDF deu 403, li o resumo pelo OpenAlex) também a categoriza como 'Menos Preocupante (LC)'. Não aparece no texto do Anexo I da Portaria MMA 1.704/2026 (busca por 'chiroxiphia' na cópia local lotes/fotos-tmp/_p1704.txt: 0 ocorrências; controle 'Antilophia': 1)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722979466/large.jpg",
+      "autor": "Paulo Mascaretti",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/394368421",
+      "largura": 1200,
+      "altura": 1200,
+      "descricao": "Montagem com duas cenas no mesmo galho: à esquerda, uma ave toda verde-oliva; à direita, dois machos azuis de cabeça preta e coroa vermelho-alaranjada. Na cena de baixo, um dos machos está no ar, de asas abertas, logo acima do outro."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379492493/large.jpg",
+      "autor": "Lindolfo Souto",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/214686195",
+      "largura": 1080,
+      "altura": 724,
+      "descricao": "Um macho pousado de perfil num galho fino, com o corpo azul-celeste, as asas e a cabeça pretas e a coroa vermelho-alaranjada. As pernas são avermelhadas e o fundo é verde desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609320803/large.jpg",
+      "autor": "filipeprates",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/335421024",
+      "largura": 1639,
+      "altura": 2048,
+      "descricao": "Uma ave verde-oliva, de costas, pousada num galho grosso coberto de liquens e musgo, numa mata escura e sombreada. Ao redor há cipós e troncos finos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501150769/large.jpeg",
+      "autor": "Conrado Pável de Oliveira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/279093730",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um macho visto de costas, pousado num galho com musgo, com a cabeça virada de lado. As costas são azul-escuras, a nuca é preta e a coroa é vermelha; folhas escuras desfocadas aparecem na frente."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "comportamento",
+      "curto": "O macho dominante só conquista a fêmea com a ajuda de um \"corpo de baile\" de um a sete machos subordinados.",
+      "longo": "Num lek, como se chama a arena de cortejo, os machos fazem uma dança coordenada para a fêmea. Um voa, paira um instante mostrando as penas vermelhas da coroa e pousa no fim da fila, e o próximo vem logo atrás, em alta velocidade.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/danca-da-seducao/",
+          "trecho": "Mas sem um corpo de baile formado por mais um a sete machos subordinados, ele não tem chance",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pesquisa FAPESP, ed. 148 (2008), 'Dança da sedução': macho dominante mais 1 a 7 subordinados; um macho sucede o outro em alta velocidade, pairando e mostrando a coroa vermelha"
+      },
+      "id": "tangara-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722979466/large.jpg",
+          "alt": "Montagem com duas cenas no mesmo galho: à esquerda, uma ave toda verde-oliva; à direita, dois machos azuis de cabeça preta e coroa vermelho-alaranjada. Na cena de baixo, um dos machos está no ar, de asas abertas, logo acima do outro.\n\nFoto: Paulo Mascaretti (CC BY), via iNaturalist: https://www.inaturalist.org/observations/394368421"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho dominante só conquista a fêmea com a ajuda de um \"corpo de baile\" de um a sete machos subordinados.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/danca-da-seducao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Paulo Mascaretti (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 O macho dominante só conquista a fêmea com a ajuda de um \"corpo de baile\" de um a sete machos subordinados.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num lek, como se chama a arena de cortejo, os machos fazem uma dança coordenada para a fêmea. Um voa, paira um instante mostrando as penas vermelhas da coroa e pousa no fim da fila, e o próximo vem logo atrás, em alta velocidade.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num lek, como se chama a arena de cortejo, os machos fazem uma dança coordenada para a fêmea. Um voa, paira um instante mostrando as penas vermelhas da coroa e pousa no fim da fila, e o próximo vem logo atrás, em alta velocidade.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num lek, como se chama a arena de cortejo, os machos fazem uma dança coordenada para a fêmea. Um voa, paira um instante mostrando as penas vermelhas da coroa e pousa no fim da fila, e o próximo vem logo atrás, em alta velocidade.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/danca-da-seducao/\n📷 Paulo Mascaretti (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Antes de dançar, os machos cantam em dueto ou em coro, algo registrado pela primeira vez no gênero com o tangará.",
+      "longo": "Um estudo em três arenas da Mata Atlântica descreveu 11 chamados ligados a sete comportamentos e três sons mecânicos ainda não descritos para a espécie. Os coros antes da exibição foram relatados pela primeira vez no gênero Chiroxiphia.",
+      "fontes": [
+        {
+          "titulo": "Bioacoustics (2019)",
+          "url": "https://doi.org/10.1080/09524622.2018.1563870",
+          "trecho": "males coordinate sounds either in duets, as has been shown in congeners, or in choruses, which we report for the first time in Chiroxiphia",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (lido pelo OpenAlex e pela cópia no figshare 10.6084/m9.figshare.7558784): três cortes na Mata Atlântica, duetos e coros, 3 sons mecânicos, 11 chamados ligados a 7 comportamentos"
+      },
+      "id": "tangara-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379492493/large.jpg",
+          "alt": "Um macho pousado de perfil num galho fino, com o corpo azul-celeste, as asas e a cabeça pretas e a coroa vermelho-alaranjada. As pernas são avermelhadas e o fundo é verde desfocado.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/214686195"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes de dançar, os machos cantam em dueto ou em coro, algo registrado pela primeira vez no gênero com o tangará.",
+          "resposta": "📚 Fonte: Bioacoustics (2019)\nhttps://doi.org/10.1080/09524622.2018.1563870\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Antes de dançar, os machos cantam em dueto ou em coro, algo registrado pela primeira vez no gênero com o tangará.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo em três arenas da Mata Atlântica descreveu 11 chamados ligados a sete comportamentos e três sons mecânicos ainda não descritos para a espécie. Os coros antes da exibição foram relatados pela primeira vez no gênero Chiroxiphia.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo em três arenas da Mata Atlântica descreveu 11 chamados ligados a sete comportamentos e três sons mecânicos ainda não descritos para a espécie. Os coros antes da exibição foram relatados pela primeira vez no gênero Chiroxiphia.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo em três arenas da Mata Atlântica descreveu 11 chamados ligados a sete comportamentos e três sons mecânicos ainda não descritos para a espécie. Os coros antes da exibição foram relatados pela primeira vez no gênero Chiroxiphia.\n\n📚 Fontes:\nBioacoustics (2019): https://doi.org/10.1080/09524622.2018.1563870\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "O ninho lembra um tufo de musgo ou de detritos pendurado, e a fêmea escolhe lugares com muitos tufos parecidos ao redor.",
+      "longo": "Pesquisadores testaram se o ninho se disfarça de objeto sem valor para predadores. O número de tufos num raio de 3 m explicou a escolha do local, mas ninhos com mais tufos ao redor sobreviveram menos: a evidência do disfarce ficou mista.",
+      "fontes": [
+        {
+          "titulo": "Ibis (2022)",
+          "url": "https://doi.org/10.1111/ibi.13110",
+          "trecho": "whose nests resemble pendent tufts of moss or debris. The number of tufts in a 3‐m radius was the main parameter explaining nest‐site choice",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Mixed evidence for nest masquerading in the Blue Manakin' (Ibis, 2022), lido pelo OpenAlex: tufos num raio de 3 m, predadores visuais, sobrevivência menor com mais tufos | validador: conferido na fonte (atômico)"
+      },
+      "id": "tangara-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609320803/large.jpg",
+          "alt": "Uma ave verde-oliva, de costas, pousada num galho grosso coberto de liquens e musgo, numa mata escura e sombreada. Ao redor há cipós e troncos finos.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/335421024"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho lembra um tufo de musgo ou de detritos pendurado, e a fêmea escolhe lugares com muitos tufos parecidos ao redor.",
+          "resposta": "📚 Fonte: Ibis (2022)\nhttps://doi.org/10.1111/ibi.13110\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 filipeprates (CC0)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 O ninho lembra um tufo de musgo ou de detritos pendurado, e a fêmea escolhe lugares com muitos tufos parecidos ao redor.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores testaram se o ninho se disfarça de objeto sem valor para predadores. O número de tufos num raio de 3 m explicou a escolha do local, mas ninhos com mais tufos ao redor sobreviveram menos: a evidência do disfarce ficou mista.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores testaram se o ninho se disfarça de objeto sem valor para predadores. O número de tufos num raio de 3 m explicou a escolha do local, mas ninhos com mais tufos ao redor sobreviveram menos: a evidência do disfarce ficou mista.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores testaram se o ninho se disfarça de objeto sem valor para predadores. O número de tufos num raio de 3 m explicou a escolha do local, mas ninhos com mais tufos ao redor sobreviveram menos: a evidência do disfarce ficou mista.\n\n📚 Fontes:\nIbis (2022): https://doi.org/10.1111/ibi.13110\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Os machos jovens são verde-oliva e ganham primeiro a coroa vermelha; o azul de adulto só vem por volta dos dois anos.",
+      "longo": "O tangará tem forte diferença entre os sexos. O macho adulto é azul-celeste, com cauda preta e coroa vermelha, e os jovens passam por uma fase verde antes de chegar à plumagem adulta, com cerca de dois anos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tangara",
+          "trecho": "só atingem a plumagem adulta com dois anos de idade",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Características: jovens verde-oliva, coroa vermelha antes do resto, plumagem adulta aos dois anos"
+      },
+      "id": "tangara-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501150769/large.jpeg",
+          "alt": "Um macho visto de costas, pousado num galho com musgo, com a cabeça virada de lado. As costas são azul-escuras, a nuca é preta e a coroa é vermelha; folhas escuras desfocadas aparecem na frente.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/279093730"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos jovens são verde-oliva e ganham primeiro a coroa vermelha; o azul de adulto só vem por volta dos dois anos.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tangara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Os machos jovens são verde-oliva e ganham primeiro a coroa vermelha; o azul de adulto só vem por volta dos dois anos.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O tangará tem forte diferença entre os sexos. O macho adulto é azul-celeste, com cauda preta e coroa vermelha, e os jovens passam por uma fase verde antes de chegar à plumagem adulta, com cerca de dois anos.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O tangará tem forte diferença entre os sexos. O macho adulto é azul-celeste, com cauda preta e coroa vermelha, e os jovens passam por uma fase verde antes de chegar à plumagem adulta, com cerca de dois anos.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O tangará tem forte diferença entre os sexos. O macho adulto é azul-celeste, com cauda preta e coroa vermelha, e os jovens passam por uma fase verde antes de chegar à plumagem adulta, com cerca de dois anos.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tangara\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Já foram documentados híbridos do tangará com outras espécies da família, como o soldadinho e o tangarazinho.",
+      "longo": "A família dos tangarás (Pipridae) se destaca pelo número de casos de hibridização. Num híbrido do Brasil, o DNA mitocondrial mostrou que a mãe era um tangará e indicou o tangarazinho (Ilicura militaris) como pai.",
+      "fontes": [
+        {
+          "titulo": "Revista do Instituto Florestal (Godoy et al., 2026)",
+          "url": "https://doi.org/10.24278/rif.2026.38e1025",
+          "trecho": "hybridization has been documented between the Swallow-tailed Manakin Chiroxiphia caudata (Shaw and Nodder 1793) and the Pin-tailed Manakin Ilicura militaris",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "The Auk (Marini & Hackett, 2002)",
+          "url": "https://doi.org/10.1093/auk/119.4.1114",
+          "trecho": "Sequences of the maternally inherited mitochondrial ND2 gene demonstrate the female parent to be Chiroxiphia caudata",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da RIF 2026 (introdução: híbridos com Ilicura militaris e com Chiroxiphia galeata, o 'Helmeted Manakin'); resumo da Auk 2002 lido pelo OpenAlex (mãe C. caudata, pai Ilicura). Nomes populares soldadinho/tangarazinho são os nomes em português dessas espécies, não estão no texto das fontes | validador: conferido na fonte (atômico)"
+      },
+      "id": "tangara-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722979466/large.jpg",
+          "alt": "Montagem com duas cenas no mesmo galho: à esquerda, uma ave toda verde-oliva; à direita, dois machos azuis de cabeça preta e coroa vermelho-alaranjada. Na cena de baixo, um dos machos está no ar, de asas abertas, logo acima do outro.\n\nFoto: Paulo Mascaretti (CC BY), via iNaturalist: https://www.inaturalist.org/observations/394368421"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foram documentados híbridos do tangará com outras espécies da família, como o soldadinho e o tangarazinho.",
+          "resposta": "📚 Fonte: Revista do Instituto Florestal (Godoy et al., 2026)\nhttps://doi.org/10.24278/rif.2026.38e1025\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Paulo Mascaretti (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Já foram documentados híbridos do tangará com outras espécies da família, como o soldadinho e o tangarazinho.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A família dos tangarás (Pipridae) se destaca pelo número de casos de hibridização. Num híbrido do Brasil, o DNA mitocondrial mostrou que a mãe era um tangará e indicou o tangarazinho (Ilicura militaris) como pai.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A família dos tangarás (Pipridae) se destaca pelo número de casos de hibridização. Num híbrido do Brasil, o DNA mitocondrial mostrou que a mãe era um tangará e indicou o tangarazinho (Ilicura militaris) como pai.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A família dos tangarás (Pipridae) se destaca pelo número de casos de hibridização. Num híbrido do Brasil, o DNA mitocondrial mostrou que a mãe era um tangará e indicou o tangarazinho (Ilicura militaris) como pai.\n\n📚 Fontes:\nRevista do Instituto Florestal (Godoy et al., 2026): https://doi.org/10.24278/rif.2026.38e1025\nThe Auk (Marini & Hackett, 2002): https://doi.org/10.1093/auk/119.4.1114\n📷 Paulo Mascaretti (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Na época de reprodução, os machos dançam todos os dias, o dia todo; no inverno, só uma ou duas vezes por manhã.",
+      "longo": "A dança coordenada segue até que um dos machos solta um agudo ti-ti-ti-ti-ti. Quem anuncia o fim da exibição é o líder do grupo, o macho alfa.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/danca-da-seducao/",
+          "trecho": "durante o período de reprodução, eles dançam todos os dias o dia todo",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pesquisa FAPESP 2008: dançam todo dia o dia todo na reprodução; no inverno, uma ou duas vezes por manhã; ti-ti-ti-ti-ti do alfa encerra"
+      },
+      "id": "tangara-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379492493/large.jpg",
+          "alt": "Um macho pousado de perfil num galho fino, com o corpo azul-celeste, as asas e a cabeça pretas e a coroa vermelho-alaranjada. As pernas são avermelhadas e o fundo é verde desfocado.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/214686195"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de reprodução, os machos dançam todos os dias, o dia todo; no inverno, só uma ou duas vezes por manhã.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/danca-da-seducao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Na época de reprodução, os machos dançam todos os dias, o dia todo; no inverno, só uma ou duas vezes por manhã.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A dança coordenada segue até que um dos machos solta um agudo ti-ti-ti-ti-ti. Quem anuncia o fim da exibição é o líder do grupo, o macho alfa.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A dança coordenada segue até que um dos machos solta um agudo ti-ti-ti-ti-ti. Quem anuncia o fim da exibição é o líder do grupo, o macho alfa.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A dança coordenada segue até que um dos machos solta um agudo ti-ti-ti-ti-ti. Quem anuncia o fim da exibição é o líder do grupo, o macho alfa.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/danca-da-seducao/\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "O nome tangará viria do tupi: \"ata\", andar, e \"carã\", em volta.",
+      "longo": "A origem tupi do nome é dada como suposta. O nome científico mistura raízes gregas e latinas e se refere à cauda.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tangara",
+          "trecho": "O nome tangará supostamente deriva do tupi ata, andar; e carã, em volta",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção do nome: origem tupi dada como suposta; nome científico de raízes grega e latina referente à cauda"
+      },
+      "id": "tangara-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609320803/large.jpg",
+          "alt": "Uma ave verde-oliva, de costas, pousada num galho grosso coberto de liquens e musgo, numa mata escura e sombreada. Ao redor há cipós e troncos finos.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/335421024"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome tangará viria do tupi: \"ata\", andar, e \"carã\", em volta.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tangara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 filipeprates (CC0)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 O nome tangará viria do tupi: \"ata\", andar, e \"carã\", em volta.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A origem tupi do nome é dada como suposta. O nome científico mistura raízes gregas e latinas e se refere à cauda.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A origem tupi do nome é dada como suposta. O nome científico mistura raízes gregas e latinas e se refere à cauda.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A origem tupi do nome é dada como suposta. O nome científico mistura raízes gregas e latinas e se refere à cauda.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tangara\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Machos de uma mesma arena nem sempre são parentes: parentes próximos apareceram em só metade das arenas estudadas.",
+      "longo": "A análise de machos de 13 arenas em três populações achou uma mistura de parentes e não parentes. Para os autores, isso se explica porque os machos se dispersam pouco, e não por seleção a favor de dançar com parentes.",
+      "fontes": [
+        {
+          "titulo": "The Auk (Francisco et al., 2009)",
+          "url": "https://doi.org/10.1525/auk.2009.08030",
+          "trecho": "Kinship analyses of males sampled from 13 leks in three local populations showed that close male relatives (r = 0.5) were present, but only at half the leks sampled",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Patterns of Individual Relatedness at Blue Manakin Leks' (Auk 126:47), lido pelo OpenAlex: 13 leks, 3 populações, parentes em metade, explicado por dispersão limitada"
+      },
+      "id": "tangara-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501150769/large.jpeg",
+          "alt": "Um macho visto de costas, pousado num galho com musgo, com a cabeça virada de lado. As costas são azul-escuras, a nuca é preta e a coroa é vermelha; folhas escuras desfocadas aparecem na frente.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/279093730"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos de uma mesma arena nem sempre são parentes: parentes próximos apareceram em só metade das arenas estudadas.",
+          "resposta": "📚 Fonte: The Auk (Francisco et al., 2009)\nhttps://doi.org/10.1525/auk.2009.08030\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Machos de uma mesma arena nem sempre são parentes: parentes próximos apareceram em só metade das arenas estudadas.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A análise de machos de 13 arenas em três populações achou uma mistura de parentes e não parentes. Para os autores, isso se explica porque os machos se dispersam pouco, e não por seleção a favor de dançar com parentes.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A análise de machos de 13 arenas em três populações achou uma mistura de parentes e não parentes. Para os autores, isso se explica porque os machos se dispersam pouco, e não por seleção a favor de dançar com parentes.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A análise de machos de 13 arenas em três populações achou uma mistura de parentes e não parentes. Para os autores, isso se explica porque os machos se dispersam pouco, e não por seleção a favor de dançar com parentes.\n\n📚 Fontes:\nThe Auk (Francisco et al., 2009): https://doi.org/10.1525/auk.2009.08030\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Come sobretudo frutinhos e tem preferência pelos frutos escuros, como as bagas das pixiricas.",
+      "longo": "O tangará se alimenta de pequenas bagas e drupas no sub-bosque e engole os frutos inteiros. Também come pequenos artrópodes.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tangara",
+          "trecho": "Apresenta uma predileção alimentar por frutos escuros, como as bagas das pixiricas (Melastomataceae)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Alimentação: frugívoro, bagas e drupas, frutos escuros de Melastomataceae, engole inteiros, pequenos artrópodes"
+      },
+      "id": "tangara-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722979466/large.jpg",
+          "alt": "Montagem com duas cenas no mesmo galho: à esquerda, uma ave toda verde-oliva; à direita, dois machos azuis de cabeça preta e coroa vermelho-alaranjada. Na cena de baixo, um dos machos está no ar, de asas abertas, logo acima do outro.\n\nFoto: Paulo Mascaretti (CC BY), via iNaturalist: https://www.inaturalist.org/observations/394368421"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Come sobretudo frutinhos e tem preferência pelos frutos escuros, como as bagas das pixiricas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tangara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Paulo Mascaretti (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Come sobretudo frutinhos e tem preferência pelos frutos escuros, como as bagas das pixiricas.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O tangará se alimenta de pequenas bagas e drupas no sub-bosque e engole os frutos inteiros. Também come pequenos artrópodes.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O tangará se alimenta de pequenas bagas e drupas no sub-bosque e engole os frutos inteiros. Também come pequenos artrópodes.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O tangará se alimenta de pequenas bagas e drupas no sub-bosque e engole os frutos inteiros. Também come pequenos artrópodes.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tangara\n📷 Paulo Mascaretti (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Põe sempre dois ovos, chocados por 18 dias, e só a fêmea cuida da ninhada.",
+      "longo": "Num estudo com 36 ninhos no sudeste do Brasil, a reprodução foi de outubro a fevereiro. Os ninhos ficavam em geral sobre riachos ou perto deles, os filhotes saíram com 15 a 16 dias e cerca de 34% dos ninhos tiveram sucesso.",
+      "fontes": [
+        {
+          "titulo": "Wilson Journal of Ornithology (Zima et al., 2017)",
+          "url": "https://doi.org/10.1676/1559-4491-129.1.53",
+          "trecho": "clutches were invariably consisted of two eggs. The incubation period was 18 days; nestling periods varied from 15 to 16 days",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo lido pelo OpenAlex (a página da BioOne veio vazia): 36 ninhos, outubro–fevereiro, 2 ovos, 18 dias, 15–16 dias, sucesso 34%, ninhos sobre ou perto de riachos, cuidado só da fêmea em Pipridae | validador: conferido na fonte (atômico)"
+      },
+      "id": "tangara-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379492493/large.jpg",
+          "alt": "Um macho pousado de perfil num galho fino, com o corpo azul-celeste, as asas e a cabeça pretas e a coroa vermelho-alaranjada. As pernas são avermelhadas e o fundo é verde desfocado.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/214686195"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Põe sempre dois ovos, chocados por 18 dias, e só a fêmea cuida da ninhada.",
+          "resposta": "📚 Fonte: Wilson Journal of Ornithology (Zima et al., 2017)\nhttps://doi.org/10.1676/1559-4491-129.1.53\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Põe sempre dois ovos, chocados por 18 dias, e só a fêmea cuida da ninhada.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com 36 ninhos no sudeste do Brasil, a reprodução foi de outubro a fevereiro. Os ninhos ficavam em geral sobre riachos ou perto deles, os filhotes saíram com 15 a 16 dias e cerca de 34% dos ninhos tiveram sucesso.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com 36 ninhos no sudeste do Brasil, a reprodução foi de outubro a fevereiro. Os ninhos ficavam em geral sobre riachos ou perto deles, os filhotes saíram com 15 a 16 dias e cerca de 34% dos ninhos tiveram sucesso.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com 36 ninhos no sudeste do Brasil, a reprodução foi de outubro a fevereiro. Os ninhos ficavam em geral sobre riachos ou perto deles, os filhotes saíram com 15 a 16 dias e cerca de 34% dos ninhos tiveram sucesso.\n\n📚 Fontes:\nWilson Journal of Ornithology (Zima et al., 2017): https://doi.org/10.1676/1559-4491-129.1.53\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Quando o macho alfa saiu de uma arena no RS, quem assumiu não foi o segundo da fila, mas um macho de nível mais baixo.",
+      "longo": "Entre os machos adultos há uma hierarquia, e só o alfa copula. Em Santa Maria (RS), esperava-se que o beta tomasse o lugar do alfa, mas foi o gama, que já atuava como alfa em outra arena.",
+      "fontes": [
+        {
+          "titulo": "UFSM (dissertação, 2011)",
+          "url": "http://repositorio.ufsm.br/handle/1/5269",
+          "trecho": "When the dominant male (alpha) left the main lek, the beta was expected to take its place. Nevertheless, it was the gamma that actually did.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da dissertação 'Análise do desenvolvimento das interações sociais do Tangará' (UFSM, 2011), lido pelo OpenAlex: hierarquia linear, só o alfa copula, gama assumiu"
+      },
+      "id": "tangara-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609320803/large.jpg",
+          "alt": "Uma ave verde-oliva, de costas, pousada num galho grosso coberto de liquens e musgo, numa mata escura e sombreada. Ao redor há cipós e troncos finos.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/335421024"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando o macho alfa saiu de uma arena no RS, quem assumiu não foi o segundo da fila, mas um macho de nível mais baixo.",
+          "resposta": "📚 Fonte: UFSM (dissertação, 2011)\nhttp://repositorio.ufsm.br/handle/1/5269\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 filipeprates (CC0)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Quando o macho alfa saiu de uma arena no RS, quem assumiu não foi o segundo da fila, mas um macho de nível mais baixo.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os machos adultos há uma hierarquia, e só o alfa copula. Em Santa Maria (RS), esperava-se que o beta tomasse o lugar do alfa, mas foi o gama, que já atuava como alfa em outra arena.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os machos adultos há uma hierarquia, e só o alfa copula. Em Santa Maria (RS), esperava-se que o beta tomasse o lugar do alfa, mas foi o gama, que já atuava como alfa em outra arena.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os machos adultos há uma hierarquia, e só o alfa copula. Em Santa Maria (RS), esperava-se que o beta tomasse o lugar do alfa, mas foi o gama, que já atuava como alfa em outra arena.\n\n📚 Fontes:\nUFSM (dissertação, 2011): http://repositorio.ufsm.br/handle/1/5269\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Cada área de floresta estudada em SP tinha variantes genéticas únicas do tangará; perder mata é perder parte delas.",
+      "longo": "O estudo comparou cinco áreas protegidas do estado de São Paulo, separadas por até 415 km. Quanto mais distantes, mais diferentes eram as populações, e em todos os locais havia alelos, as formas de um gene, que só existiam ali.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/danca-da-seducao/",
+          "trecho": "Isso significa que toda floresta perdida leva consigo parte da diversidade genética do tangará-dançarino.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pesquisa FAPESP 2008 sobre Francisco et al. 2007 (Molecular Ecology): cinco áreas, 415 km, alelos únicos em todos os locais, isolamento por distância"
+      },
+      "id": "tangara-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501150769/large.jpeg",
+          "alt": "Um macho visto de costas, pousado num galho com musgo, com a cabeça virada de lado. As costas são azul-escuras, a nuca é preta e a coroa é vermelha; folhas escuras desfocadas aparecem na frente.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/279093730"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Cada área de floresta estudada em SP tinha variantes genéticas únicas do tangará; perder mata é perder parte delas.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/danca-da-seducao/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Cada área de floresta estudada em SP tinha variantes genéticas únicas do tangará; perder mata é perder parte delas.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou cinco áreas protegidas do estado de São Paulo, separadas por até 415 km. Quanto mais distantes, mais diferentes eram as populações, e em todos os locais havia alelos, as formas de um gene, que só existiam ali.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou cinco áreas protegidas do estado de São Paulo, separadas por até 415 km. Quanto mais distantes, mais diferentes eram as populações, e em todos os locais havia alelos, as formas de um gene, que só existiam ali.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou cinco áreas protegidas do estado de São Paulo, separadas por até 415 km. Quanto mais distantes, mais diferentes eram as populações, e em todos os locais havia alelos, as formas de um gene, que só existiam ali.\n\n📚 Fontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/danca-da-seducao/\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Em mata fragmentada, os tangarás usaram áreas de vida mais de duas vezes maiores do que em floresta contínua.",
+      "longo": "Aves acompanhadas por rádio no Planalto Atlântico de São Paulo, entre 2003 e 2005, mostraram essa diferença. Os autores sugerem que algumas espécies respondem à fragmentação ampliando a área que usam para incluir vários fragmentos.",
+      "fontes": [
+        {
+          "titulo": "Journal of Tropical Ecology (2008)",
+          "url": "https://doi.org/10.1017/s0266467408005002",
+          "trecho": "Chiroxiphia caudata, but not Pyriglena leucoptera or Sclerurus scansor, used home ranges more than twice as large in the fragmented versus contiguous forest",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Comparative range use by three Atlantic Forest understorey bird species' (J. Trop. Ecol. 2008), lido pelo OpenAlex: radiotelemetria 2003–2005, Planalto Atlântico de SP | validador: conferido na fonte (atômico)"
+      },
+      "id": "tangara-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722979466/large.jpg",
+          "alt": "Montagem com duas cenas no mesmo galho: à esquerda, uma ave toda verde-oliva; à direita, dois machos azuis de cabeça preta e coroa vermelho-alaranjada. Na cena de baixo, um dos machos está no ar, de asas abertas, logo acima do outro.\n\nFoto: Paulo Mascaretti (CC BY), via iNaturalist: https://www.inaturalist.org/observations/394368421"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em mata fragmentada, os tangarás usaram áreas de vida mais de duas vezes maiores do que em floresta contínua.",
+          "resposta": "📚 Fonte: Journal of Tropical Ecology (2008)\nhttps://doi.org/10.1017/s0266467408005002\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Paulo Mascaretti (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Em mata fragmentada, os tangarás usaram áreas de vida mais de duas vezes maiores do que em floresta contínua.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves acompanhadas por rádio no Planalto Atlântico de São Paulo, entre 2003 e 2005, mostraram essa diferença. Os autores sugerem que algumas espécies respondem à fragmentação ampliando a área que usam para incluir vários fragmentos.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves acompanhadas por rádio no Planalto Atlântico de São Paulo, entre 2003 e 2005, mostraram essa diferença. Os autores sugerem que algumas espécies respondem à fragmentação ampliando a área que usam para incluir vários fragmentos.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves acompanhadas por rádio no Planalto Atlântico de São Paulo, entre 2003 e 2005, mostraram essa diferença. Os autores sugerem que algumas espécies respondem à fragmentação ampliando a área que usam para incluir vários fragmentos.\n\n📚 Fontes:\nJournal of Tropical Ecology (2008): https://doi.org/10.1017/s0266467408005002\n📷 Paulo Mascaretti (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "recorde",
+      "curto": "É a espécie com mais registros num grande banco de medidas das aves da Mata Atlântica: 1.837.",
+      "longo": "O ATLANTIC BIRD TRAITS reúne medidas de 711 espécies, compiladas de 1820 a 2018. O tangará lidera em número de registros e também está entre as espécies medidas em mais localidades, com 210.",
+      "fontes": [
+        {
+          "titulo": "Ecology (Atlantic Bird Traits, 2019)",
+          "url": "https://doi.org/10.1002/ecy.2647",
+          "trecho": "The most frequently recorded species are Chiroxiphia caudata (n = 1,837), Turdus albicollis (n = 1,658)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do data paper ATLANTIC BIRD TRAITS (Ecology 2019), lido pelo OpenAlex: 711 espécies, 1820–2018, C. caudata n = 1.837 registros e 210 localidades"
+      },
+      "id": "tangara-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379492493/large.jpg",
+          "alt": "Um macho pousado de perfil num galho fino, com o corpo azul-celeste, as asas e a cabeça pretas e a coroa vermelho-alaranjada. As pernas são avermelhadas e o fundo é verde desfocado.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/214686195"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É a espécie com mais registros num grande banco de medidas das aves da Mata Atlântica: 1.837.",
+          "resposta": "📚 Fonte: Ecology (Atlantic Bird Traits, 2019)\nhttps://doi.org/10.1002/ecy.2647\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 É a espécie com mais registros num grande banco de medidas das aves da Mata Atlântica: 1.837.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O ATLANTIC BIRD TRAITS reúne medidas de 711 espécies, compiladas de 1820 a 2018. O tangará lidera em número de registros e também está entre as espécies medidas em mais localidades, com 210.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O ATLANTIC BIRD TRAITS reúne medidas de 711 espécies, compiladas de 1820 a 2018. O tangará lidera em número de registros e também está entre as espécies medidas em mais localidades, com 210.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O ATLANTIC BIRD TRAITS reúne medidas de 711 espécies, compiladas de 1820 a 2018. O tangará lidera em número de registros e também está entre as espécies medidas em mais localidades, com 210.\n\n📚 Fontes:\nEcology (Atlantic Bird Traits, 2019): https://doi.org/10.1002/ecy.2647\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Em 1936, a revista argentina El Hornero reuniu relatos de caçadores encantados com a \"delicadeza e graça\" da dança.",
+      "longo": "Num dos relatos, citado de Goeldi, os machos se revezam em voos curtos fazendo \"tra-tra\", por um quarto de hora a meia hora, até que um assobio agudo marca o fim. O autor concluiu que os tangarás não seguem um \"balé clássico\" único.",
+      "fontes": [
+        {
+          "titulo": "El Hornero (von Ihering, 1936)",
+          "url": "https://doi.org/10.56178/eh.v6i2.314",
+          "trecho": "Todos los cazadores que observaron estos pajaritos en el bosque, durante sus danzas, describen, encantados, la delicadeza y la gracia de tal espectáculo.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo (El Hornero 6(2):311–313) baixado e lido: relato de Goeldi (tra-tra, quarto a meia hora, silbido agudo no fim) e conclusão sobre 'bailado clásico'. Não usei o relato do Dr. Barros, que o próprio autor diz ser de outra espécie"
+      },
+      "id": "tangara-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609320803/large.jpg",
+          "alt": "Uma ave verde-oliva, de costas, pousada num galho grosso coberto de liquens e musgo, numa mata escura e sombreada. Ao redor há cipós e troncos finos.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/335421024"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 1936, a revista argentina El Hornero reuniu relatos de caçadores encantados com a \"delicadeza e graça\" da dança.",
+          "resposta": "📚 Fonte: El Hornero (von Ihering, 1936)\nhttps://doi.org/10.56178/eh.v6i2.314\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 filipeprates (CC0)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Em 1936, a revista argentina El Hornero reuniu relatos de caçadores encantados com a \"delicadeza e graça\" da dança.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num dos relatos, citado de Goeldi, os machos se revezam em voos curtos fazendo \"tra-tra\", por um quarto de hora a meia hora, até que um assobio agudo marca o fim. O autor concluiu que os tangarás não seguem um \"balé clássico\" único.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num dos relatos, citado de Goeldi, os machos se revezam em voos curtos fazendo \"tra-tra\", por um quarto de hora a meia hora, até que um assobio agudo marca o fim. O autor concluiu que os tangarás não seguem um \"balé clássico\" único.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num dos relatos, citado de Goeldi, os machos se revezam em voos curtos fazendo \"tra-tra\", por um quarto de hora a meia hora, até que um assobio agudo marca o fim. O autor concluiu que os tangarás não seguem um \"balé clássico\" único.\n\n📚 Fontes:\nEl Hornero (von Ihering, 1936): https://doi.org/10.56178/eh.v6i2.314\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Quando falta fruta na mata primária, o tangará busca frutos maiores no dossel e deixa o sub-bosque para o flautim.",
+      "longo": "Um estudo de três anos em quatro áreas da Mata Atlântica do Sudeste comparou a dieta das duas aves. Com fartura de frutos não houve seleção; na escassez, em mata secundária, as duas passaram a usar os mesmos frutinhos do sub-bosque.",
+      "fontes": [
+        {
+          "titulo": "Studies on Neotropical Fauna and Environment (2009)",
+          "url": "https://doi.org/10.1080/01650520903381729",
+          "trecho": "during periods of fruit scarcity in primary forests, there was evidence of niche partitioning, where C. caudata foraged for larger fruits in canopy",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de 'Spatial and seasonal variation in niche partitioning between blue manakin and greenish schiffornis' (2009), lido pelo OpenAlex"
+      },
+      "id": "tangara-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501150769/large.jpeg",
+          "alt": "Um macho visto de costas, pousado num galho com musgo, com a cabeça virada de lado. As costas são azul-escuras, a nuca é preta e a coroa é vermelha; folhas escuras desfocadas aparecem na frente.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/279093730"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando falta fruta na mata primária, o tangará busca frutos maiores no dossel e deixa o sub-bosque para o flautim.",
+          "resposta": "📚 Fonte: Studies on Neotropical Fauna and Environment (2009)\nhttps://doi.org/10.1080/01650520903381729\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Quando falta fruta na mata primária, o tangará busca frutos maiores no dossel e deixa o sub-bosque para o flautim.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de três anos em quatro áreas da Mata Atlântica do Sudeste comparou a dieta das duas aves. Com fartura de frutos não houve seleção; na escassez, em mata secundária, as duas passaram a usar os mesmos frutinhos do sub-bosque.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de três anos em quatro áreas da Mata Atlântica do Sudeste comparou a dieta das duas aves. Com fartura de frutos não houve seleção; na escassez, em mata secundária, as duas passaram a usar os mesmos frutinhos do sub-bosque.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de três anos em quatro áreas da Mata Atlântica do Sudeste comparou a dieta das duas aves. Com fartura de frutos não houve seleção; na escassez, em mata secundária, as duas passaram a usar os mesmos frutinhos do sub-bosque.\n\n📚 Fontes:\nStudies on Neotropical Fauna and Environment (2009): https://doi.org/10.1080/01650520903381729\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Não está ameaçado: é comum e tolera bem matas secundárias, bordas de floresta, capoeiras e fragmentos alterados.",
+      "longo": "Na avaliação nacional de 2022, o tangará foi considerado Menos Preocupante. Ele depende de floresta, mas tem baixa sensibilidade à perturbação e à fragmentação, e sua distribuição é ampla.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.24476",
+          "trecho": "apresenta baixa sensibilidade à perturbações ambientais e à fragmentação de habitat, ocorrendo em florestas secundárias, bordas de mata, capoeiras",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "justificativa da ficha SALVE 2022, lida no resumo do registro do DOI pelo OpenAlex (o PDF do SALVE deu 403)"
+      },
+      "id": "tangara-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722979466/large.jpg",
+          "alt": "Montagem com duas cenas no mesmo galho: à esquerda, uma ave toda verde-oliva; à direita, dois machos azuis de cabeça preta e coroa vermelho-alaranjada. Na cena de baixo, um dos machos está no ar, de asas abertas, logo acima do outro.\n\nFoto: Paulo Mascaretti (CC BY), via iNaturalist: https://www.inaturalist.org/observations/394368421"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçado: é comum e tolera bem matas secundárias, bordas de floresta, capoeiras e fragmentos alterados.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.24476\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Paulo Mascaretti (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Não está ameaçado: é comum e tolera bem matas secundárias, bordas de floresta, capoeiras e fragmentos alterados.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional de 2022, o tangará foi considerado Menos Preocupante. Ele depende de floresta, mas tem baixa sensibilidade à perturbação e à fragmentação, e sua distribuição é ampla.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional de 2022, o tangará foi considerado Menos Preocupante. Ele depende de floresta, mas tem baixa sensibilidade à perturbação e à fragmentação, e sua distribuição é ampla.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional de 2022, o tangará foi considerado Menos Preocupante. Ele depende de floresta, mas tem baixa sensibilidade à perturbação e à fragmentação, e sua distribuição é ampla.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.24476\n📷 Paulo Mascaretti (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "A fêmea é verde-escura e tem a cauda mais longa que a do macho, que é azul com coroa vermelha.",
+      "longo": "O tangará mede cerca de 13 cm. As fêmeas são um pouco maiores que os machos e mais silenciosas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tangara",
+          "trecho": "As fêmeas são verde-escuras, cauda mais longa que a dos machos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Características: 13 cm, fêmea verde-escura, cauda mais longa, um pouco maior e mais silenciosa; macho azul com coroa vermelha"
+      },
+      "id": "tangara-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379492493/large.jpg",
+          "alt": "Um macho pousado de perfil num galho fino, com o corpo azul-celeste, as asas e a cabeça pretas e a coroa vermelho-alaranjada. As pernas são avermelhadas e o fundo é verde desfocado.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/214686195"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea é verde-escura e tem a cauda mais longa que a do macho, que é azul com coroa vermelha.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tangara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 A fêmea é verde-escura e tem a cauda mais longa que a do macho, que é azul com coroa vermelha.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O tangará mede cerca de 13 cm. As fêmeas são um pouco maiores que os machos e mais silenciosas.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O tangará mede cerca de 13 cm. As fêmeas são um pouco maiores que os machos e mais silenciosas.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O tangará mede cerca de 13 cm. As fêmeas são um pouco maiores que os machos e mais silenciosas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tangara\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Em janeiro de 2026, um tangará de plumagem atípica, com penas das asas cor de ferrugem, foi fotografado em SP.",
+      "longo": "O registro foi na Estação Ecológica Barreiro Rico. Ferrugem nas penas de voo é típica do flautim, que vive no mesmo fragmento pequeno e isolado, e por isso os autores priorizam a hipótese de híbrido, ainda sem prova genética.",
+      "fontes": [
+        {
+          "titulo": "Revista do Instituto Florestal (Godoy et al., 2026)",
+          "url": "https://doi.org/10.24278/rif.2026.38e1025",
+          "trecho": "exibindo conspícua coloração ferrugem nas rêmiges, uma característica típica do flautim (Schiffornis virescens)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da RIF v. 38 e1025 (2026) baixado e lido: registro de 20/01/2026 na EE Barreiro Rico, rêmiges ferrugem, hipótese de hibridização sem evidência genética"
+      },
+      "id": "tangara-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609320803/large.jpg",
+          "alt": "Uma ave verde-oliva, de costas, pousada num galho grosso coberto de liquens e musgo, numa mata escura e sombreada. Ao redor há cipós e troncos finos.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/335421024"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em janeiro de 2026, um tangará de plumagem atípica, com penas das asas cor de ferrugem, foi fotografado em SP.",
+          "resposta": "📚 Fonte: Revista do Instituto Florestal (Godoy et al., 2026)\nhttps://doi.org/10.24278/rif.2026.38e1025\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 filipeprates (CC0)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Em janeiro de 2026, um tangará de plumagem atípica, com penas das asas cor de ferrugem, foi fotografado em SP.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro foi na Estação Ecológica Barreiro Rico. Ferrugem nas penas de voo é típica do flautim, que vive no mesmo fragmento pequeno e isolado, e por isso os autores priorizam a hipótese de híbrido, ainda sem prova genética.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro foi na Estação Ecológica Barreiro Rico. Ferrugem nas penas de voo é típica do flautim, que vive no mesmo fragmento pequeno e isolado, e por isso os autores priorizam a hipótese de híbrido, ainda sem prova genética.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro foi na Estação Ecológica Barreiro Rico. Ferrugem nas penas de voo é típica do flautim, que vive no mesmo fragmento pequeno e isolado, e por isso os autores priorizam a hipótese de híbrido, ainda sem prova genética.\n\n📚 Fontes:\nRevista do Instituto Florestal (Godoy et al., 2026): https://doi.org/10.24278/rif.2026.38e1025\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Durante a dança, os machos emitem um chamado, o \"wah\", que fica cada vez mais rápido até o fim dos saltos.",
+      "longo": "Os pesquisadores sugerem que essa aceleração talvez sirva para estimular a fêmea para a cópula. Os machos também produzem três sons mecânicos.",
+      "fontes": [
+        {
+          "titulo": "Bioacoustics (2019)",
+          "url": "https://doi.org/10.1080/09524622.2018.1563870",
+          "trecho": "Particularly prominent was the wah call produced while displaying, which becomes increasingly fast toward the jump display's end, possibly to stimulate females for copulation",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo (Bioacoustics 2019) lido pelo OpenAlex: chamado wah acelera no fim da exibição de saltos, possivelmente para estimular a cópula | validador: conferido na fonte (atômico)"
+      },
+      "id": "tangara-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501150769/large.jpeg",
+          "alt": "Um macho visto de costas, pousado num galho com musgo, com a cabeça virada de lado. As costas são azul-escuras, a nuca é preta e a coroa é vermelha; folhas escuras desfocadas aparecem na frente.\n\nFoto: Conrado Pável de Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/279093730"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Durante a dança, os machos emitem um chamado, o \"wah\", que fica cada vez mais rápido até o fim dos saltos.",
+          "resposta": "📚 Fonte: Bioacoustics (2019)\nhttps://doi.org/10.1080/09524622.2018.1563870\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Conrado Pável de Oliveira (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Durante a dança, os machos emitem um chamado, o \"wah\", que fica cada vez mais rápido até o fim dos saltos.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores sugerem que essa aceleração talvez sirva para estimular a fêmea para a cópula. Os machos também produzem três sons mecânicos.",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores sugerem que essa aceleração talvez sirva para estimular a fêmea para a cópula. Os machos também produzem três sons mecânicos.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores sugerem que essa aceleração talvez sirva para estimular a fêmea para a cópula. Os machos também produzem três sons mecânicos.\n\n📚 Fontes:\nBioacoustics (2019): https://doi.org/10.1080/09524622.2018.1563870\n📷 Conrado Pável de Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Vive na Mata Atlântica, do sul da Bahia ao Sul do Brasil, e chega a áreas de até 1.800 metros de altitude.",
+      "longo": "Ocupa o sub-bosque de florestas e capoeiras, mais frequentemente em áreas de morros. Fora do Brasil, ocorre no Paraguai e no nordeste da Argentina (Misiones).",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tangara",
+          "trecho": "Habita a Mata Atlântica brasileira, do sul da Bahia, sudeste e sul do Brasil",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos e Distribuição: sub-bosque e capoeiras, morros, até 1.800 m; Paraguai e Misiones | validador: conferido na fonte (atômico)"
+      },
+      "id": "tangara-21",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722979466/large.jpg",
+          "alt": "Montagem com duas cenas no mesmo galho: à esquerda, uma ave toda verde-oliva; à direita, dois machos azuis de cabeça preta e coroa vermelho-alaranjada. Na cena de baixo, um dos machos está no ar, de asas abertas, logo acima do outro.\n\nFoto: Paulo Mascaretti (CC BY), via iNaturalist: https://www.inaturalist.org/observations/394368421"
+        },
+        "bluesky": {
+          "principal": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive na Mata Atlântica, do sul da Bahia ao Sul do Brasil, e chega a áreas de até 1.800 metros de altitude.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tangara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14306\n📷 Paulo Mascaretti (CC BY)"
+        },
+        "x": "🐦 Tangará (Chiroxiphia caudata)\n\n💡 Vive na Mata Atlântica, do sul da Bahia ao Sul do Brasil, e chega a áreas de até 1.800 metros de altitude.",
+        "threads": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa o sub-bosque de florestas e capoeiras, mais frequentemente em áreas de morros. Fora do Brasil, ocorre no Paraguai e no nordeste da Argentina (Misiones).",
+        "mastodon": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa o sub-bosque de florestas e capoeiras, mais frequentemente em áreas de morros. Fora do Brasil, ocorre no Paraguai e no nordeste da Argentina (Misiones).\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Tangará\n🔬 Chiroxiphia caudata\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa o sub-bosque de florestas e capoeiras, mais frequentemente em áreas de morros. Fora do Brasil, ocorre no Paraguai e no nordeste da Argentina (Misiones).\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tangara\n📷 Paulo Mascaretti (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 14306,
+  "ids": {
+    "jbrj": "227671",
+    "inaturalist": 14306,
+    "wikidata": "Q882444"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 25.6,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Chiroxiphia caudata)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "onívoro",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Chiroxiphia caudata)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

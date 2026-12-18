@@ -1,0 +1,910 @@
+{
+  "id": "quiriquiri",
+  "nome": "quiriquiri",
+  "artigo": "o",
+  "cientifico": "Falco sparverius",
+  "grupo": "ave",
+  "emoji": "🦅",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "falcão-americano",
+    "falcão-quiriquiri",
+    "cricri",
+    "gavião-pirata",
+    "gavião-canário",
+    "falcão-tatu",
+    "gavião-sabiá (Paraíba)",
+    "gavião-mirim (Pernambuco)",
+    "gavião-quiriquiri (Pernambuco)",
+    "gavião-rapina (Nordeste)"
+  ],
+  "biomas": [
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio registrada no Livro Vermelho, conferida na cópia local da lista do SiBBr (fontes/sibbr-cache/drt1572557301581.json, item 'Falco sparverius Linnaeus, 1758', nome comum 'quiriquiri', status LC) em 18/12/2026. Não aparece no texto extraído do Anexo I da Portaria MMA 1.704/2026 (lotes/fotos-tmp/portaria1704-cpb.txt, busca por 'sparverius': 0 ocorrências). Biomas: não há ficha do Catálogo da Fauna aberta; o WikiAves diz que ocorre 'em todo o Brasil, exceto em florestas', e Sick (1997, citado por Viana & Zocche 2016) exclui a Amazônia; por isso pus os cinco biomas terrestres não amazônicos, com estudos lidos no Pampa (RS), na Mata Atlântica (Campos de Cima da Serra) e no Cerrado (Uberlândia, Itirapina). Caatinga e Pantanal entram só pela frase geral do WikiAves: conferir no Catálogo da Fauna. Não é endêmica: vai do Alasca à Terra do Fogo (WikiAves)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465377759/large.jpeg",
+      "autor": "Frank Thomas Sautter",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/259269689",
+      "largura": 1792,
+      "altura": 1195,
+      "descricao": "Close de um quiriquiri visto de baixo, com a cabeça inclinada e os olhos escuros voltados para a câmera. O peito é branco com pintas marrons, há listras negras verticais no rosto e o fundo é de céu azul limpo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530989404/large.jpg",
+      "autor": "Francisco V. Bezerra Neto",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/294981366",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um quiriquiri pousado num cabo elétrico trançado segura no bico um animal comprido e fino, de cauda longa. A cabeça é cinza-azulada, as asas são cinza e a cauda tem faixas escuras; ao fundo, a Lua aparece no céu azul."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557994903/large.jpg",
+      "autor": "Jonathan Lorencetti Ehlert",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/309233191",
+      "largura": 2048,
+      "altura": 1364,
+      "descricao": "Um quiriquiri pousado no alto de um telhado de telhas alaranjadas, olhando para a câmera. O peito é claro com pintas escuras, as costas são avermelhadas e o céu ao fundo está branco."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595030518/large.jpg",
+      "autor": "Romilson Silva Lopes Junior",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/328379244",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um quiriquiri macho pousado num mourão de concreto de uma cerca de arame farpado, de costas e olhando por cima do ombro. As costas são avermelhadas com pintas pretas, as asas cinza-azuladas e a ponta da cauda é preta; o fundo é de terra marrom desfocada."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "quiriquiri-01",
+      "categoria": "comportamento",
+      "curto": "Filhotes ameaçados no ninho viram de barriga para cima, com as asas abertas e as garras em posição de ataque.",
+      "longo": "Os filhotes são territoriais e usam essa postura para intimidar. Os pais também são bravos: ameaçam intrusos com voos rasantes, não importa o tamanho do invasor.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/26896-nao-se-engane-com-o-tamanhinho-do-quiriquiri-e-um-falcao.pdf",
+          "trecho": "sua técnica de defesa no ninho é virar de barriga para cima com as asas abertas e com as garras em posição de ataque para intimidação",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto do ((o))eco 'Não se engane com o tamaninho do Quiriquiri: é um falcão' (PDF da matéria): pais com voos rasantes contra intrusos de qualquer tamanho; filhotes territoriais de barriga para cima | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465377759/large.jpeg",
+          "alt": "Close de um quiriquiri visto de baixo, com a cabeça inclinada e os olhos escuros voltados para a câmera. O peito é branco com pintas marrons, há listras negras verticais no rosto e o fundo é de céu azul limpo.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/259269689"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Filhotes ameaçados no ninho viram de barriga para cima, com as asas abertas e as garras em posição de ataque.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/26896-nao-se-engane-com-o-tamanhinho-do-quiriquiri-e-um-falcao.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Filhotes ameaçados no ninho viram de barriga para cima, com as asas abertas e as garras em posição de ataque.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes são territoriais e usam essa postura para intimidar. Os pais também são bravos: ameaçam intrusos com voos rasantes, não importa o tamanho do invasor.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes são territoriais e usam essa postura para intimidar. Os pais também são bravos: ameaçam intrusos com voos rasantes, não importa o tamanho do invasor.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes são territoriais e usam essa postura para intimidar. Os pais também são bravos: ameaçam intrusos com voos rasantes, não importa o tamanho do invasor.\n\n📚 Fontes:\n((o))eco: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/26896-nao-se-engane-com-o-tamanhinho-do-quiriquiri-e-um-falcao.pdf\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-02",
+      "categoria": "alimentacao",
+      "curto": "Em Uberlândia (MG), quiriquiris foram vistos caçando morcegos que fugiam de um abrigo numa fábrica.",
+      "longo": "As placas de metal que abrigavam a colônia foram mexidas, e os morcegos saíram voando. Dois falcões fizeram 27 tentativas de caça e pegaram 4. Os autores lembram que se conhecem poucos predadores naturais de morcegos.",
+      "fontes": [
+        {
+          "titulo": "Zoologia (Aguiar, Motta & Esbérard, 2012)",
+          "url": "https://scielo.br/j/zool/a/DdbBxLz5B5cT8YVvSy9fNSK/?lang=en",
+          "trecho": "They fed on bats that flew from the roost as a result of the displacement of the metal plates.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "nota científica na Zoologia 29(2), 2012: fábrica em Uberlândia (Cerrado), dois falcões, 27 tentativas e 4 morcegos Nyctinomops laticaudatus capturados; 'the known natural predators of bats are few'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530989404/large.jpg",
+          "alt": "Um quiriquiri pousado num cabo elétrico trançado segura no bico um animal comprido e fino, de cauda longa. A cabeça é cinza-azulada, as asas são cinza e a cauda tem faixas escuras; ao fundo, a Lua aparece no céu azul.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/294981366"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Uberlândia (MG), quiriquiris foram vistos caçando morcegos que fugiam de um abrigo numa fábrica.",
+          "resposta": "📚 Fonte: Zoologia (Aguiar, Motta & Esbérard, 2012)\nhttps://scielo.br/j/zool/a/DdbBxLz5B5cT8YVvSy9fNSK/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Em Uberlândia (MG), quiriquiris foram vistos caçando morcegos que fugiam de um abrigo numa fábrica.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As placas de metal que abrigavam a colônia foram mexidas, e os morcegos saíram voando. Dois falcões fizeram 27 tentativas de caça e pegaram 4. Os autores lembram que se conhecem poucos predadores naturais de morcegos.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As placas de metal que abrigavam a colônia foram mexidas, e os morcegos saíram voando. Dois falcões fizeram 27 tentativas de caça e pegaram 4. Os autores lembram que se conhecem poucos predadores naturais de morcegos.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As placas de metal que abrigavam a colônia foram mexidas, e os morcegos saíram voando. Dois falcões fizeram 27 tentativas de caça e pegaram 4. Os autores lembram que se conhecem poucos predadores naturais de morcegos.\n\n📚 Fontes:\nZoologia (Aguiar, Motta & Esbérard, 2012): https://scielo.br/j/zool/a/DdbBxLz5B5cT8YVvSy9fNSK/?lang=en\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-03",
+      "categoria": "aparencia",
+      "curto": "Machos e fêmeas têm na nuca marcas chamadas ocelos, conhecidas como “falsos olhos”.",
+      "longo": "Segundo o órgão ambiental do estado de Nova York, nos EUA, essas marcas podem servir para confundir predadores.",
+      "fontes": [
+        {
+          "titulo": "NYSDEC (EUA)",
+          "url": "https://dec.ny.gov/nature/animals-fish-plants/american-kestrel",
+          "trecho": "Both sexes possess the dual vertical facial \"sideburns\" and ocelli markings (false eyes) on the back of the head and neck. Ocelli markings may be used to confuse predators.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página do New York State Department of Environmental Conservation sobre o American kestrel; função dita como possibilidade ('may')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557994903/large.jpg",
+          "alt": "Um quiriquiri pousado no alto de um telhado de telhas alaranjadas, olhando para a câmera. O peito é claro com pintas escuras, as costas são avermelhadas e o céu ao fundo está branco.\n\nFoto: Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/309233191"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos e fêmeas têm na nuca marcas chamadas ocelos, conhecidas como “falsos olhos”.",
+          "resposta": "📚 Fonte: NYSDEC (EUA)\nhttps://dec.ny.gov/nature/animals-fish-plants/american-kestrel\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Jonathan Lorencetti Ehlert (CC BY-SA)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Machos e fêmeas têm na nuca marcas chamadas ocelos, conhecidas como “falsos olhos”.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o órgão ambiental do estado de Nova York, nos EUA, essas marcas podem servir para confundir predadores.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o órgão ambiental do estado de Nova York, nos EUA, essas marcas podem servir para confundir predadores.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o órgão ambiental do estado de Nova York, nos EUA, essas marcas podem servir para confundir predadores.\n\n📚 Fontes:\nNYSDEC (EUA): https://dec.ny.gov/nature/animals-fish-plants/american-kestrel\n📷 Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-04",
+      "categoria": "recorde",
+      "curto": "É o menor dos falcões do Brasil: mede de 21 a 31 cm e pesa de 80 a 165 gramas.",
+      "longo": "Também é uma das menores aves de rapina do país. Segundo o ornitólogo Helmut Sick, citado num estudo gaúcho, está entre as menores aves de rapina do mundo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/quiriquiri",
+          "trecho": "o quiriquiri é o menor dos falcões e uma das menores aves de rapina do Brasil. Mede de 21 a 31 cm de comprimento e pesa de 80 a 165 gramas",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Biodiversidade Pampeana (Teixeira & Teixeira, 2008)",
+          "url": "https://revistaseletronicas.pucrs.br/biodiversidadepampeana/article/view/2814/2913",
+          "trecho": "sendo um dos seus menores representantes, bem como uma das menores aves de rapina do mundo (SICK, 1997)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves (medidas e 'menor dos falcões'); Teixeira & Teixeira 2008, introdução, citando Sick 1997 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595030518/large.jpg",
+          "alt": "Um quiriquiri macho pousado num mourão de concreto de uma cerca de arame farpado, de costas e olhando por cima do ombro. As costas são avermelhadas com pintas pretas, as asas cinza-azuladas e a ponta da cauda é preta; o fundo é de terra marrom desfocada.\n\nFoto: Romilson Silva Lopes Junior (CC BY), via iNaturalist: https://www.inaturalist.org/observations/328379244"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É o menor dos falcões do Brasil: mede de 21 a 31 cm e pesa de 80 a 165 gramas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/quiriquiri\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Romilson Silva Lopes Junior (CC BY)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 É o menor dos falcões do Brasil: mede de 21 a 31 cm e pesa de 80 a 165 gramas.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é uma das menores aves de rapina do país. Segundo o ornitólogo Helmut Sick, citado num estudo gaúcho, está entre as menores aves de rapina do mundo.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é uma das menores aves de rapina do país. Segundo o ornitólogo Helmut Sick, citado num estudo gaúcho, está entre as menores aves de rapina do mundo.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é uma das menores aves de rapina do país. Segundo o ornitólogo Helmut Sick, citado num estudo gaúcho, está entre as menores aves de rapina do mundo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/quiriquiri\nBiodiversidade Pampeana (Teixeira & Teixeira, 2008): https://revistaseletronicas.pucrs.br/biodiversidadepampeana/article/view/2814/2913\n📷 Romilson Silva Lopes Junior (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-05",
+      "categoria": "habitat",
+      "curto": "No Sul, quiriquiris fizeram ninho em buracos cavados pelo pica-pau-do-campo em barrancos de beira de estrada.",
+      "longo": "Num estudo nos Campos de Cima da Serra (RS) e no Planalto Serrano (SC), as entradas das cavidades ficavam de 2,7 a 6,5 m acima do chão. Os autores destacam que a espécie depende de cavidades feitas por outros animais.",
+      "fontes": [
+        {
+          "titulo": "Ornithologia/ICMBio (Viana & Zocche, 2016)",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf",
+          "trecho": "foi evidenciado que as cavidades ocupadas foram construídas por Colaptes campestris Vieillot, 1818 (pica-pau-do-campo) nos cortes das estradas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ornithologia 9(1):4-11, 2016: resultados (altura da entrada 2,73 a 6,54 m) e discussão/conclusões (cavidades do pica-pau-do-campo; dependência de cavidades naturais ou construídas por outras espécies)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465377759/large.jpeg",
+          "alt": "Close de um quiriquiri visto de baixo, com a cabeça inclinada e os olhos escuros voltados para a câmera. O peito é branco com pintas marrons, há listras negras verticais no rosto e o fundo é de céu azul limpo.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/259269689"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Sul, quiriquiris fizeram ninho em buracos cavados pelo pica-pau-do-campo em barrancos de beira de estrada.",
+          "resposta": "📚 Fonte: Ornithologia/ICMBio (Viana & Zocche, 2016)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 No Sul, quiriquiris fizeram ninho em buracos cavados pelo pica-pau-do-campo em barrancos de beira de estrada.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo nos Campos de Cima da Serra (RS) e no Planalto Serrano (SC), as entradas das cavidades ficavam de 2,7 a 6,5 m acima do chão. Os autores destacam que a espécie depende de cavidades feitas por outros animais.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo nos Campos de Cima da Serra (RS) e no Planalto Serrano (SC), as entradas das cavidades ficavam de 2,7 a 6,5 m acima do chão. Os autores destacam que a espécie depende de cavidades feitas por outros animais.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo nos Campos de Cima da Serra (RS) e no Planalto Serrano (SC), as entradas das cavidades ficavam de 2,7 a 6,5 m acima do chão. Os autores destacam que a espécie depende de cavidades feitas por outros animais.\n\n📚 Fontes:\nOrnithologia/ICMBio (Viana & Zocche, 2016): https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-06",
+      "categoria": "alimentacao",
+      "curto": "Apesar de ser ave de rapina, em vários estudos comeu sobretudo insetos, como gafanhotos, besouros e louva-a-deus.",
+      "longo": "Estudos no litoral gaúcho, em Itirapina (SP) e em La Pampa, na Argentina, apontaram uma dieta baseada em insetos. Neles, os vertebrados foram menos de 10% das presas em relação aos invertebrados.",
+      "fontes": [
+        {
+          "titulo": "Biodiversidade Pampeana (Teixeira & Teixeira, 2008)",
+          "url": "https://revistaseletronicas.pucrs.br/biodiversidadepampeana/article/view/2814/2913",
+          "trecho": "apontam essa ave como predominantemente insetívora, por ter como base alimentar muitas espécies de ortópteros, coleópteros, mantódeos e himenópteros",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução de Teixeira & Teixeira 2008, resumindo Sarasola et al. 2003, Cabral et al. 2006 e Zilio 2006; 'menor que 10%' de vertebrados; ortópteros = gafanhotos e afins, coleópteros = besouros, mantódeos = louva-a-deus"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530989404/large.jpg",
+          "alt": "Um quiriquiri pousado num cabo elétrico trançado segura no bico um animal comprido e fino, de cauda longa. A cabeça é cinza-azulada, as asas são cinza e a cauda tem faixas escuras; ao fundo, a Lua aparece no céu azul.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/294981366"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar de ser ave de rapina, em vários estudos comeu sobretudo insetos, como gafanhotos, besouros e louva-a-deus.",
+          "resposta": "📚 Fonte: Biodiversidade Pampeana (Teixeira & Teixeira, 2008)\nhttps://revistaseletronicas.pucrs.br/biodiversidadepampeana/article/view/2814/2913\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Apesar de ser ave de rapina, em vários estudos comeu sobretudo insetos, como gafanhotos, besouros e louva-a-deus.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Estudos no litoral gaúcho, em Itirapina (SP) e em La Pampa, na Argentina, apontaram uma dieta baseada em insetos. Neles, os vertebrados foram menos de 10% das presas em relação aos invertebrados.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Estudos no litoral gaúcho, em Itirapina (SP) e em La Pampa, na Argentina, apontaram uma dieta baseada em insetos. Neles, os vertebrados foram menos de 10% das presas em relação aos invertebrados.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Estudos no litoral gaúcho, em Itirapina (SP) e em La Pampa, na Argentina, apontaram uma dieta baseada em insetos. Neles, os vertebrados foram menos de 10% das presas em relação aos invertebrados.\n\n📚 Fontes:\nBiodiversidade Pampeana (Teixeira & Teixeira, 2008): https://revistaseletronicas.pucrs.br/biodiversidadepampeana/article/view/2814/2913\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-07",
+      "categoria": "curiosidade",
+      "curto": "O nome quiriquiri vem da vocalização da própria ave; já sparverius era o nome de pequenos falcões europeus.",
+      "longo": "No nome científico, Falco vem do latim e quer dizer falcão. Sparverius era, em latim medieval, o nome de pequenos falcões da Europa.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/quiriquiri",
+          "trecho": "O seu nome deriva da sua vocalização. ... do latim falco = falcão; e do latim sparverius = nome, em latim medieval, de pequenos falcões europeus",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seções de nome e etimologia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557994903/large.jpg",
+          "alt": "Um quiriquiri pousado no alto de um telhado de telhas alaranjadas, olhando para a câmera. O peito é claro com pintas escuras, as costas são avermelhadas e o céu ao fundo está branco.\n\nFoto: Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/309233191"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome quiriquiri vem da vocalização da própria ave; já sparverius era o nome de pequenos falcões europeus.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/quiriquiri\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Jonathan Lorencetti Ehlert (CC BY-SA)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 O nome quiriquiri vem da vocalização da própria ave; já sparverius era o nome de pequenos falcões europeus.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No nome científico, Falco vem do latim e quer dizer falcão. Sparverius era, em latim medieval, o nome de pequenos falcões da Europa.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No nome científico, Falco vem do latim e quer dizer falcão. Sparverius era, em latim medieval, o nome de pequenos falcões da Europa.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No nome científico, Falco vem do latim e quer dizer falcão. Sparverius era, em latim medieval, o nome de pequenos falcões da Europa.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/quiriquiri\n📷 Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-08",
+      "categoria": "aparencia",
+      "curto": "Os filhotes já saem do ninho com a plumagem do seu sexo, diferente para machos e fêmeas.",
+      "longo": "O macho tem o alto da cabeça e as asas cinza-azulados. A fêmea tem costas e asas marrom-avermelhadas, com estrias negras finas.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/quiriquiri",
+          "trecho": "Os filhotes já saem do ninho com a plumagem do sexo correspondente.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: 'O macho é cinza-azulado no alto da cabeça e asa'; 'A fêmea tem as costas e asas marrom-avermelhadas, com as estrias negras finas'; o ((o))eco diz o mesmo sobre os filhotes | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595030518/large.jpg",
+          "alt": "Um quiriquiri macho pousado num mourão de concreto de uma cerca de arame farpado, de costas e olhando por cima do ombro. As costas são avermelhadas com pintas pretas, as asas cinza-azuladas e a ponta da cauda é preta; o fundo é de terra marrom desfocada.\n\nFoto: Romilson Silva Lopes Junior (CC BY), via iNaturalist: https://www.inaturalist.org/observations/328379244"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes já saem do ninho com a plumagem do seu sexo, diferente para machos e fêmeas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/quiriquiri\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Romilson Silva Lopes Junior (CC BY)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Os filhotes já saem do ninho com a plumagem do seu sexo, diferente para machos e fêmeas.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho tem o alto da cabeça e as asas cinza-azulados. A fêmea tem costas e asas marrom-avermelhadas, com estrias negras finas.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho tem o alto da cabeça e as asas cinza-azulados. A fêmea tem costas e asas marrom-avermelhadas, com estrias negras finas.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho tem o alto da cabeça e as asas cinza-azulados. A fêmea tem costas e asas marrom-avermelhadas, com estrias negras finas.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/quiriquiri\n📷 Romilson Silva Lopes Junior (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-09",
+      "categoria": "comportamento",
+      "curto": "Num estudo no Rio Grande do Sul, a tática de caça mais usada foi peneirar: ficar parado no ar batendo as asas.",
+      "longo": "O peneiramento apareceu em 40% das caçadas e deu certo em 83% delas. Os falcões também caçaram de poleiros, em voo e remexendo o chão com o bico, tática usada menos vezes, mas que acertou em todas.",
+      "fontes": [
+        {
+          "titulo": "Biodiversidade Pampeana (Teixeira & Teixeira, 2008)",
+          "url": "https://revistaseletronicas.pucrs.br/biodiversidadepampeana/article/view/2814/2913",
+          "trecho": "A estratégia mais utilizada foi a de peneiramento (40% do total de observações), enquanto que a de forrageamento no solo foi a menos usada (13,3%",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Teixeira & Teixeira 2008: casal em Novo Hamburgo (abr–mai/2007) e observações nos PN Aparados da Serra e Lagoa do Peixe; Tabela II: peneiramento 40% / 83,3% de sucesso; solo 13,3% / 100%; definição de peneiramento na introdução (Sick 1997)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465377759/large.jpeg",
+          "alt": "Close de um quiriquiri visto de baixo, com a cabeça inclinada e os olhos escuros voltados para a câmera. O peito é branco com pintas marrons, há listras negras verticais no rosto e o fundo é de céu azul limpo.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/259269689"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Rio Grande do Sul, a tática de caça mais usada foi peneirar: ficar parado no ar batendo as asas.",
+          "resposta": "📚 Fonte: Biodiversidade Pampeana (Teixeira & Teixeira, 2008)\nhttps://revistaseletronicas.pucrs.br/biodiversidadepampeana/article/view/2814/2913\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Num estudo no Rio Grande do Sul, a tática de caça mais usada foi peneirar: ficar parado no ar batendo as asas.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O peneiramento apareceu em 40% das caçadas e deu certo em 83% delas. Os falcões também caçaram de poleiros, em voo e remexendo o chão com o bico, tática usada menos vezes, mas que acertou em todas.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O peneiramento apareceu em 40% das caçadas e deu certo em 83% delas. Os falcões também caçaram de poleiros, em voo e remexendo o chão com o bico, tática usada menos vezes, mas que acertou em todas.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O peneiramento apareceu em 40% das caçadas e deu certo em 83% delas. Os falcões também caçaram de poleiros, em voo e remexendo o chão com o bico, tática usada menos vezes, mas que acertou em todas.\n\n📚 Fontes:\nBiodiversidade Pampeana (Teixeira & Teixeira, 2008): https://revistaseletronicas.pucrs.br/biodiversidadepampeana/article/view/2814/2913\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-10",
+      "categoria": "ciencia",
+      "curto": "Nos EUA, estima-se que enxergue de 8 a 12 vezes melhor que uma pessoa e veja besouros a cerca de 49 m.",
+      "longo": "O dado é do Serviço Nacional de Parques dos EUA, que fala em insetos do tamanho de besouros a até 160 pés. O mesmo texto diz que a ave enxerga luz ultravioleta.",
+      "fontes": [
+        {
+          "titulo": "National Park Service (EUA)",
+          "url": "https://www.nps.gov/articles/species-spotlight-american-kestrel.htm",
+          "trecho": "with about 8-12 times the acuity of human vision ... can spot insects as small as beetles up to 160 feet away ... ability to see in the ultraviolet spectrum",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NPS 'Species Spotlight: American Kestrel'; 160 pés ≈ 48,8 m"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530989404/large.jpg",
+          "alt": "Um quiriquiri pousado num cabo elétrico trançado segura no bico um animal comprido e fino, de cauda longa. A cabeça é cinza-azulada, as asas são cinza e a cauda tem faixas escuras; ao fundo, a Lua aparece no céu azul.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/294981366"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos EUA, estima-se que enxergue de 8 a 12 vezes melhor que uma pessoa e veja besouros a cerca de 49 m.",
+          "resposta": "📚 Fonte: National Park Service (EUA)\nhttps://www.nps.gov/articles/species-spotlight-american-kestrel.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Nos EUA, estima-se que enxergue de 8 a 12 vezes melhor que uma pessoa e veja besouros a cerca de 49 m.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é do Serviço Nacional de Parques dos EUA, que fala em insetos do tamanho de besouros a até 160 pés. O mesmo texto diz que a ave enxerga luz ultravioleta.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é do Serviço Nacional de Parques dos EUA, que fala em insetos do tamanho de besouros a até 160 pés. O mesmo texto diz que a ave enxerga luz ultravioleta.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é do Serviço Nacional de Parques dos EUA, que fala em insetos do tamanho de besouros a até 160 pés. O mesmo texto diz que a ave enxerga luz ultravioleta.\n\n📚 Fontes:\nNational Park Service (EUA): https://www.nps.gov/articles/species-spotlight-american-kestrel.htm\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-11",
+      "categoria": "conservacao",
+      "curto": "Abundante na América do Sul, o quiriquiri está em queda na América do Norte há décadas.",
+      "longo": "Contagens anuais mostram queda média de 1,4% ao ano entre 1966 e 2019, mais forte no nordeste dos EUA. Segundo o Serviço Nacional de Parques dos EUA, os números lá caíram cerca de 50%.",
+      "fontes": [
+        {
+          "titulo": "Missouri Conservationist (EUA)",
+          "url": "https://mdc.mo.gov/magazines/missouri-conservationist/2026-11/kestrels-wire",
+          "trecho": "Annual Breeding Bird Surveys show that kestrels declined an average of 1.4 percent each year from 1966 to 2019",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "National Park Service (EUA)",
+          "url": "https://www.nps.gov/articles/species-spotlight-american-kestrel.htm",
+          "trecho": "its numbers have nose-dived by an estimated 50 percent since then",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Ornithologia/ICMBio (Viana & Zocche, 2016)",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf",
+          "trecho": "Mesmo sendo uma espécie abundante na América do Sul",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Missouri Conservationist nov/2026 ('steepest in the northeastern U.S.'); NPS: 'declined dramatically over the last half century', queda estimada de 50%; Ornithologia 2016: 'espécie abundante na América do Sul'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557994903/large.jpg",
+          "alt": "Um quiriquiri pousado no alto de um telhado de telhas alaranjadas, olhando para a câmera. O peito é claro com pintas escuras, as costas são avermelhadas e o céu ao fundo está branco.\n\nFoto: Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/309233191"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Abundante na América do Sul, o quiriquiri está em queda na América do Norte há décadas.",
+          "resposta": "📚 Fonte: Missouri Conservationist (EUA)\nhttps://mdc.mo.gov/magazines/missouri-conservationist/2026-11/kestrels-wire\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Jonathan Lorencetti Ehlert (CC BY-SA)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Abundante na América do Sul, o quiriquiri está em queda na América do Norte há décadas.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Contagens anuais mostram queda média de 1,4% ao ano entre 1966 e 2019, mais forte no nordeste dos EUA. Segundo o Serviço Nacional de Parques dos EUA, os números lá caíram cerca de 50%.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Contagens anuais mostram queda média de 1,4% ao ano entre 1966 e 2019, mais forte no nordeste dos EUA. Segundo o Serviço Nacional de Parques dos EUA, os números lá caíram cerca de 50%.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Contagens anuais mostram queda média de 1,4% ao ano entre 1966 e 2019, mais forte no nordeste dos EUA. Segundo o Serviço Nacional de Parques dos EUA, os números lá caíram cerca de 50%.\n\n📚 Fontes:\nMissouri Conservationist (EUA): https://mdc.mo.gov/magazines/missouri-conservationist/2026-11/kestrels-wire\nNational Park Service (EUA): https://www.nps.gov/articles/species-spotlight-american-kestrel.htm\nOrnithologia/ICMBio (Viana & Zocche, 2016): https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf\n📷 Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-12",
+      "categoria": "comportamento",
+      "curto": "Depois de formar par, o casal costuma ficar junto a vida toda e voltar ao mesmo local de ninho.",
+      "longo": "Segundo obras de referência citadas num estudo brasileiro, a volta ao mesmo local de ninho muitas vezes se repete por gerações.",
+      "fontes": [
+        {
+          "titulo": "Ornithologia/ICMBio (Viana & Zocche, 2016)",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf",
+          "trecho": "Uma vez acasalados permanecem fiéis aos seus companheiros por toda a vida, retornando ao seu local de nidificação muitas vezes por gerações",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução de Viana & Zocche 2016, citando Del Hoyo et al. 1994 e Jones & Sells 2005"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595030518/large.jpg",
+          "alt": "Um quiriquiri macho pousado num mourão de concreto de uma cerca de arame farpado, de costas e olhando por cima do ombro. As costas são avermelhadas com pintas pretas, as asas cinza-azuladas e a ponta da cauda é preta; o fundo é de terra marrom desfocada.\n\nFoto: Romilson Silva Lopes Junior (CC BY), via iNaturalist: https://www.inaturalist.org/observations/328379244"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois de formar par, o casal costuma ficar junto a vida toda e voltar ao mesmo local de ninho.",
+          "resposta": "📚 Fonte: Ornithologia/ICMBio (Viana & Zocche, 2016)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Romilson Silva Lopes Junior (CC BY)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Depois de formar par, o casal costuma ficar junto a vida toda e voltar ao mesmo local de ninho.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo obras de referência citadas num estudo brasileiro, a volta ao mesmo local de ninho muitas vezes se repete por gerações.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo obras de referência citadas num estudo brasileiro, a volta ao mesmo local de ninho muitas vezes se repete por gerações.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo obras de referência citadas num estudo brasileiro, a volta ao mesmo local de ninho muitas vezes se repete por gerações.\n\n📚 Fontes:\nOrnithologia/ICMBio (Viana & Zocche, 2016): https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf\n📷 Romilson Silva Lopes Junior (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-13",
+      "categoria": "reproducao",
+      "curto": "A fêmea põe até 4 ovos e choca por 27 a 32 dias; os filhotes voam com 29 a 31 dias de vida.",
+      "longo": "O ninho fica em ocos de árvores, em buracos feitos por pica-paus, em barrancos e até em cupinzeiros.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/quiriquiri",
+          "trecho": "A fêmea põe até 4 ovos, que choca de 27 a 32 dias. Os filhotes voam entre 29 e 31 dias de vida",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução: 'Nidifica em ocos de árvores, cavidades feitas por pica-paus, buracos em barrancos e até em cupinzeiros.'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465377759/large.jpeg",
+          "alt": "Close de um quiriquiri visto de baixo, com a cabeça inclinada e os olhos escuros voltados para a câmera. O peito é branco com pintas marrons, há listras negras verticais no rosto e o fundo é de céu azul limpo.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/259269689"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea põe até 4 ovos e choca por 27 a 32 dias; os filhotes voam com 29 a 31 dias de vida.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/quiriquiri\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 A fêmea põe até 4 ovos e choca por 27 a 32 dias; os filhotes voam com 29 a 31 dias de vida.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho fica em ocos de árvores, em buracos feitos por pica-paus, em barrancos e até em cupinzeiros.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho fica em ocos de árvores, em buracos feitos por pica-paus, em barrancos e até em cupinzeiros.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho fica em ocos de árvores, em buracos feitos por pica-paus, em barrancos e até em cupinzeiros.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/quiriquiri\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-14",
+      "categoria": "aparencia",
+      "curto": "É uma das poucas aves de rapina em que macho e fêmea têm cores diferentes.",
+      "longo": "Além da cor, os sexos diferem no tamanho: os machos são bem menores que as fêmeas.",
+      "fontes": [
+        {
+          "titulo": "Ornithologia/ICMBio (Viana & Zocche, 2016)",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf",
+          "trecho": "É uma das poucas espécies de aves de rapina que apresenta coloração diferencial entre os sexos, exibindo um acentuado dimorfismo sexual com os machos bem menores do que as fêmeas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução de Viana & Zocche 2016, citando White et al. 1994 e Sick 1997"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530989404/large.jpg",
+          "alt": "Um quiriquiri pousado num cabo elétrico trançado segura no bico um animal comprido e fino, de cauda longa. A cabeça é cinza-azulada, as asas são cinza e a cauda tem faixas escuras; ao fundo, a Lua aparece no céu azul.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/294981366"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma das poucas aves de rapina em que macho e fêmea têm cores diferentes.",
+          "resposta": "📚 Fonte: Ornithologia/ICMBio (Viana & Zocche, 2016)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 É uma das poucas aves de rapina em que macho e fêmea têm cores diferentes.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além da cor, os sexos diferem no tamanho: os machos são bem menores que as fêmeas.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além da cor, os sexos diferem no tamanho: os machos são bem menores que as fêmeas.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além da cor, os sexos diferem no tamanho: os machos são bem menores que as fêmeas.\n\n📚 Fontes:\nOrnithologia/ICMBio (Viana & Zocche, 2016): https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-15",
+      "categoria": "curiosidade",
+      "curto": "Vive do Alasca à Terra do Fogo e tem 17 subespécies; três delas ocorrem no Brasil.",
+      "longo": "A isabellinus vai da Venezuela ao norte do Brasil. A cearae ocorre das chapadas do Nordeste ao leste da Bolívia e no Sudeste e Sul, menos no extremo sul. Lá, no Rio Grande do Sul, vive a cinnamominus.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/quiriquiri",
+          "trecho": "Possui dezessete subespécies reconhecidas ... ocorre das chapadas do Nordeste do Brasil até o leste da Bolívia; sudeste e sul do Brasil, exceto no extremo sul.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Subespécies e Distribuição: isabellinus 'da Venezuela até o norte do Brasil'; cinnamominus 'extremo sul do Brasil (RS)'; distribuição do Alasca à Terra do Fogo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557994903/large.jpg",
+          "alt": "Um quiriquiri pousado no alto de um telhado de telhas alaranjadas, olhando para a câmera. O peito é claro com pintas escuras, as costas são avermelhadas e o céu ao fundo está branco.\n\nFoto: Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/309233191"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive do Alasca à Terra do Fogo e tem 17 subespécies; três delas ocorrem no Brasil.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/quiriquiri\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Jonathan Lorencetti Ehlert (CC BY-SA)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Vive do Alasca à Terra do Fogo e tem 17 subespécies; três delas ocorrem no Brasil.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A isabellinus vai da Venezuela ao norte do Brasil. A cearae ocorre das chapadas do Nordeste ao leste da Bolívia e no Sudeste e Sul, menos no extremo sul. Lá, no Rio Grande do Sul, vive a cinnamominus.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A isabellinus vai da Venezuela ao norte do Brasil. A cearae ocorre das chapadas do Nordeste ao leste da Bolívia e no Sudeste e Sul, menos no extremo sul. Lá, no Rio Grande do Sul, vive a cinnamominus.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A isabellinus vai da Venezuela ao norte do Brasil. A cearae ocorre das chapadas do Nordeste ao leste da Bolívia e no Sudeste e Sul, menos no extremo sul. Lá, no Rio Grande do Sul, vive a cinnamominus.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/quiriquiri\n📷 Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-16",
+      "categoria": "comportamento",
+      "curto": "Perto do ninho, chegou a investir contra pesquisadores, com voos rasantes a poucos metros e vocalização constante.",
+      "longo": "No estudo no Sul do Brasil, só a fêmea ficava dentro do ninho. O macho defendia o território contra intrusos e buscava comida para entregar a ela.",
+      "fontes": [
+        {
+          "titulo": "Ornithologia/ICMBio (Viana & Zocche, 2016)",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf",
+          "trecho": "investindo sobre os pesquisadores com sobrevôos rasantes a poucos metros de distância e constante vocalização",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "discussão de Viana & Zocche 2016: 'Constatamos que apenas a fêmea permanecia dentro do ninho, enquanto o macho dedicava-se a defender o território contra intrusos e a obtenção de alimento' | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595030518/large.jpg",
+          "alt": "Um quiriquiri macho pousado num mourão de concreto de uma cerca de arame farpado, de costas e olhando por cima do ombro. As costas são avermelhadas com pintas pretas, as asas cinza-azuladas e a ponta da cauda é preta; o fundo é de terra marrom desfocada.\n\nFoto: Romilson Silva Lopes Junior (CC BY), via iNaturalist: https://www.inaturalist.org/observations/328379244"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Perto do ninho, chegou a investir contra pesquisadores, com voos rasantes a poucos metros e vocalização constante.",
+          "resposta": "📚 Fonte: Ornithologia/ICMBio (Viana & Zocche, 2016)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Romilson Silva Lopes Junior (CC BY)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Perto do ninho, chegou a investir contra pesquisadores, com voos rasantes a poucos metros e vocalização constante.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo no Sul do Brasil, só a fêmea ficava dentro do ninho. O macho defendia o território contra intrusos e buscava comida para entregar a ela.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo no Sul do Brasil, só a fêmea ficava dentro do ninho. O macho defendia o território contra intrusos e buscava comida para entregar a ela.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No estudo no Sul do Brasil, só a fêmea ficava dentro do ninho. O macho defendia o território contra intrusos e buscava comida para entregar a ela.\n\n📚 Fontes:\nOrnithologia/ICMBio (Viana & Zocche, 2016): https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf\n📷 Romilson Silva Lopes Junior (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-17",
+      "categoria": "alimentacao",
+      "curto": "Caça de poleiros como troncos secos e fios elétricos; captura e mata a presa no chão e depois a leva ao poleiro.",
+      "longo": "Além de lagartos e insetos grandes, apanha às vezes roedores, pequenas cobras e pequenas aves. Segundo o ((o))eco, a facilidade de achar alimento ajuda a espécie a se adaptar bem a áreas urbanas.",
+      "fontes": [
+        {
+          "titulo": "((o))eco",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/26896-nao-se-engane-com-o-tamanhinho-do-quiriquiri-e-um-falcao.pdf",
+          "trecho": "A presa é capturada e morta no solo, sendo carregada depois para o poleiro. A espécie se adapta bem à áreas urbanas pela facilidade de alimento.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "((o))eco: poleiros 'naturais (troncos secos) ou artificiais (como os fios de rede elétrica ao longo da estrada)'; dieta 'lagartos e grandes insetos, ocasionais roedores, pequenas cobras e pequenas aves'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465377759/large.jpeg",
+          "alt": "Close de um quiriquiri visto de baixo, com a cabeça inclinada e os olhos escuros voltados para a câmera. O peito é branco com pintas marrons, há listras negras verticais no rosto e o fundo é de céu azul limpo.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/259269689"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Caça de poleiros como troncos secos e fios elétricos; captura e mata a presa no chão e depois a leva ao poleiro.",
+          "resposta": "📚 Fonte: ((o))eco\nhttps://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/26896-nao-se-engane-com-o-tamanhinho-do-quiriquiri-e-um-falcao.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Caça de poleiros como troncos secos e fios elétricos; captura e mata a presa no chão e depois a leva ao poleiro.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de lagartos e insetos grandes, apanha às vezes roedores, pequenas cobras e pequenas aves. Segundo o ((o))eco, a facilidade de achar alimento ajuda a espécie a se adaptar bem a áreas urbanas.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de lagartos e insetos grandes, apanha às vezes roedores, pequenas cobras e pequenas aves. Segundo o ((o))eco, a facilidade de achar alimento ajuda a espécie a se adaptar bem a áreas urbanas.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de lagartos e insetos grandes, apanha às vezes roedores, pequenas cobras e pequenas aves. Segundo o ((o))eco, a facilidade de achar alimento ajuda a espécie a se adaptar bem a áreas urbanas.\n\n📚 Fontes:\n((o))eco: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/26896-nao-se-engane-com-o-tamanhinho-do-quiriquiri-e-um-falcao.pdf\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-18",
+      "categoria": "ciencia",
+      "curto": "Num estudo no Sul, os filhotes passaram de cerca de 43 g nos primeiros dias para 135 g ao deixar o ninho.",
+      "longo": "Entre 2008 e 2011, nos Campos de Cima da Serra (RS) e no Planalto Serrano (SC), foram postos 26 ovos: 14 eclodiram e 11 filhotes deixaram o ninho. Eles ganharam em média 3 g por dia.",
+      "fontes": [
+        {
+          "titulo": "Ornithologia/ICMBio (Viana & Zocche, 2016)",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf",
+          "trecho": "O peso médio dos ninhegos com a idade de três dias foi de 43 ± 5,3 g e ao abandonarem os ninhos foi de 135,25 ± 3,71 g.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo e resultados de Viana & Zocche 2016: 26 ovos, 14 eclodiram, 11 ninhegos deixaram os ninhos; ganho de peso de 3 ± 0,4 g por dia | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530989404/large.jpg",
+          "alt": "Um quiriquiri pousado num cabo elétrico trançado segura no bico um animal comprido e fino, de cauda longa. A cabeça é cinza-azulada, as asas são cinza e a cauda tem faixas escuras; ao fundo, a Lua aparece no céu azul.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/294981366"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Sul, os filhotes passaram de cerca de 43 g nos primeiros dias para 135 g ao deixar o ninho.",
+          "resposta": "📚 Fonte: Ornithologia/ICMBio (Viana & Zocche, 2016)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Num estudo no Sul, os filhotes passaram de cerca de 43 g nos primeiros dias para 135 g ao deixar o ninho.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre 2008 e 2011, nos Campos de Cima da Serra (RS) e no Planalto Serrano (SC), foram postos 26 ovos: 14 eclodiram e 11 filhotes deixaram o ninho. Eles ganharam em média 3 g por dia.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre 2008 e 2011, nos Campos de Cima da Serra (RS) e no Planalto Serrano (SC), foram postos 26 ovos: 14 eclodiram e 11 filhotes deixaram o ninho. Eles ganharam em média 3 g por dia.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre 2008 e 2011, nos Campos de Cima da Serra (RS) e no Planalto Serrano (SC), foram postos 26 ovos: 14 eclodiram e 11 filhotes deixaram o ninho. Eles ganharam em média 3 g por dia.\n\n📚 Fontes:\nOrnithologia/ICMBio (Viana & Zocche, 2016): https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-19",
+      "categoria": "habitat",
+      "curto": "Prefere áreas abertas e aparece até em cidades, pousado em postes e fios, mas evita matas fechadas.",
+      "longo": "Ocupa áreas urbanas, margens de estradas e campos. Ainda assim, a Prefeitura de São Paulo nota que ele se adapta menos às cidades do que seu parente europeu, o Falco tinnunculus.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/quiriquiri",
+          "trecho": "Ocupa áreas urbanas e semiurbanizadas, margens de estradas e ambientes abertos ... evitando as matas, cerradões e formações de vegetação adensada",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Prefeitura de São Paulo – SVMA",
+          "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/13234",
+          "trecho": "Costuma empoleirar-se em postes e fios.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Hábitos; página 'Espécies da cidade' da SVMA (2009, com base em Sick 1997): poleiros em postes e fios; adapta-se menos às cidades que o Falco tinnunculus"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557994903/large.jpg",
+          "alt": "Um quiriquiri pousado no alto de um telhado de telhas alaranjadas, olhando para a câmera. O peito é claro com pintas escuras, as costas são avermelhadas e o céu ao fundo está branco.\n\nFoto: Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/309233191"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Prefere áreas abertas e aparece até em cidades, pousado em postes e fios, mas evita matas fechadas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/quiriquiri\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Jonathan Lorencetti Ehlert (CC BY-SA)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Prefere áreas abertas e aparece até em cidades, pousado em postes e fios, mas evita matas fechadas.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa áreas urbanas, margens de estradas e campos. Ainda assim, a Prefeitura de São Paulo nota que ele se adapta menos às cidades do que seu parente europeu, o Falco tinnunculus.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa áreas urbanas, margens de estradas e campos. Ainda assim, a Prefeitura de São Paulo nota que ele se adapta menos às cidades do que seu parente europeu, o Falco tinnunculus.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ocupa áreas urbanas, margens de estradas e campos. Ainda assim, a Prefeitura de São Paulo nota que ele se adapta menos às cidades do que seu parente europeu, o Falco tinnunculus.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/quiriquiri\nPrefeitura de São Paulo – SVMA: https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/13234\n📷 Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-20",
+      "categoria": "conservacao",
+      "curto": "No Sul do Brasil, os campos onde ele vive são ameaçados por pínus, monoculturas, queimadas e drenagem de áreas úmidas.",
+      "longo": "O estudo nos Campos de Cima da Serra cita também as usinas hidrelétricas. E lembra que, no leste dos EUA, a troca de áreas abertas por plantações de pínus foi apontada como causa de quedas de populações do quiriquiri.",
+      "fontes": [
+        {
+          "titulo": "Ornithologia/ICMBio (Viana & Zocche, 2016)",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf",
+          "trecho": "vem sendo ameaçado por ações antrópicas como plantações de Pinus spp., monoculturas, queimadas, drenagens de áreas úmidas e implantação de usinas hidrelétricas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "discussão de Viana & Zocche 2016; Hagan (1993) citado: substituição de hábitats abertos por Pinus e quedas no leste dos EUA | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595030518/large.jpg",
+          "alt": "Um quiriquiri macho pousado num mourão de concreto de uma cerca de arame farpado, de costas e olhando por cima do ombro. As costas são avermelhadas com pintas pretas, as asas cinza-azuladas e a ponta da cauda é preta; o fundo é de terra marrom desfocada.\n\nFoto: Romilson Silva Lopes Junior (CC BY), via iNaturalist: https://www.inaturalist.org/observations/328379244"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Sul do Brasil, os campos onde ele vive são ameaçados por pínus, monoculturas, queimadas e drenagem de áreas úmidas.",
+          "resposta": "📚 Fonte: Ornithologia/ICMBio (Viana & Zocche, 2016)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Romilson Silva Lopes Junior (CC BY)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 No Sul do Brasil, os campos onde ele vive são ameaçados por pínus, monoculturas, queimadas e drenagem de áreas úmidas.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo nos Campos de Cima da Serra cita também as usinas hidrelétricas. E lembra que, no leste dos EUA, a troca de áreas abertas por plantações de pínus foi apontada como causa de quedas de populações do quiriquiri.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo nos Campos de Cima da Serra cita também as usinas hidrelétricas. E lembra que, no leste dos EUA, a troca de áreas abertas por plantações de pínus foi apontada como causa de quedas de populações do quiriquiri.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo nos Campos de Cima da Serra cita também as usinas hidrelétricas. E lembra que, no leste dos EUA, a troca de áreas abertas por plantações de pínus foi apontada como causa de quedas de populações do quiriquiri.\n\n📚 Fontes:\nOrnithologia/ICMBio (Viana & Zocche, 2016): https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf\n📷 Romilson Silva Lopes Junior (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-21",
+      "categoria": "cultura",
+      "curto": "Cricri, gavião-pirata, gavião-canário e falcão-tatu são alguns dos outros nomes do quiriquiri.",
+      "longo": "Também é chamado de falcão-americano e falcão-quiriquiri. Há nomes regionais, como gavião-sabiá na Paraíba, gavião-mirim em Pernambuco e gavião-rapina no Nordeste.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/quiriquiri",
+          "trecho": "Também conhecido como falcão-americano, falcão-quiriquiri, cricri, gavião-pirata, gavião-canário, falcão-tatu, gavião-sabiá (Paraíba), gavião-mirim (Pernambuco)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, nomes populares; 'gavião-rapina (Nordeste brasileiro)'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465377759/large.jpeg",
+          "alt": "Close de um quiriquiri visto de baixo, com a cabeça inclinada e os olhos escuros voltados para a câmera. O peito é branco com pintas marrons, há listras negras verticais no rosto e o fundo é de céu azul limpo.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/259269689"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cricri, gavião-pirata, gavião-canário e falcão-tatu são alguns dos outros nomes do quiriquiri.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/quiriquiri\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 Cricri, gavião-pirata, gavião-canário e falcão-tatu são alguns dos outros nomes do quiriquiri.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado de falcão-americano e falcão-quiriquiri. Há nomes regionais, como gavião-sabiá na Paraíba, gavião-mirim em Pernambuco e gavião-rapina no Nordeste.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado de falcão-americano e falcão-quiriquiri. Há nomes regionais, como gavião-sabiá na Paraíba, gavião-mirim em Pernambuco e gavião-rapina no Nordeste.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Também é chamado de falcão-americano e falcão-quiriquiri. Há nomes regionais, como gavião-sabiá na Paraíba, gavião-mirim em Pernambuco e gavião-rapina no Nordeste.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/quiriquiri\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "quiriquiri-22",
+      "categoria": "como-ajudar",
+      "curto": "O quiriquiri depende de ocos para fazer ninho; onde eles faltam, a espécie passou a usar caixas-ninho.",
+      "longo": "Nos EUA, caixas-ninho próprias para a espécie estão ficando populares. Mas o Serviço Nacional de Parques de lá lembra que, mesmo com as caixas ajudando, são necessárias mais cavidades naturais.",
+      "fontes": [
+        {
+          "titulo": "Ornithologia/ICMBio (Viana & Zocche, 2016)",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf",
+          "trecho": "sugerindo que a disponibilidade dos locais de nidificação é um fator limitante, pois na ausência destes a espécie se adaptou a nidificar em caixas-ninho",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "National Park Service (EUA)",
+          "url": "https://www.nps.gov/articles/species-spotlight-american-kestrel.htm",
+          "trecho": "Though nesting boxes are helping, more natural cavities are needed.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Viana & Zocche 2016 (discussão, citando Hamerstrom et al. 1973 e Gary & Yamamoto 2009); NPS: 'Kestrel-specific nest boxes growing in popularity'"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530989404/large.jpg",
+          "alt": "Um quiriquiri pousado num cabo elétrico trançado segura no bico um animal comprido e fino, de cauda longa. A cabeça é cinza-azulada, as asas são cinza e a cauda tem faixas escuras; ao fundo, a Lua aparece no céu azul.\n\nFoto: Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/294981366"
+        },
+        "bluesky": {
+          "principal": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O quiriquiri depende de ocos para fazer ninho; onde eles faltam, a espécie passou a usar caixas-ninho.",
+          "resposta": "📚 Fonte: Ornithologia/ICMBio (Viana & Zocche, 2016)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/4665\n📷 Francisco V. Bezerra Neto (CC BY-SA)"
+        },
+        "x": "🦅 Quiriquiri (Falco sparverius)\n\n💡 O quiriquiri depende de ocos para fazer ninho; onde eles faltam, a espécie passou a usar caixas-ninho.",
+        "threads": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos EUA, caixas-ninho próprias para a espécie estão ficando populares. Mas o Serviço Nacional de Parques de lá lembra que, mesmo com as caixas ajudando, são necessárias mais cavidades naturais.",
+        "mastodon": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos EUA, caixas-ninho próprias para a espécie estão ficando populares. Mas o Serviço Nacional de Parques de lá lembra que, mesmo com as caixas ajudando, são necessárias mais cavidades naturais.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🦅 Quiriquiri\n🔬 Falco sparverius\n🌳 Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos EUA, caixas-ninho próprias para a espécie estão ficando populares. Mas o Serviço Nacional de Parques de lá lembra que, mesmo com as caixas ajudando, são necessárias mais cavidades naturais.\n\n📚 Fontes:\nOrnithologia/ICMBio (Viana & Zocche, 2016): https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/cemave/produtos-e-servicos/revista-ornithologia/arquivos_pdf_revistas/ornithologia_09_1_2016.pdf\nNational Park Service (EUA): https://www.nps.gov/articles/species-spotlight-american-kestrel.htm\n📷 Francisco V. Bezerra Neto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 4665,
+  "ids": {
+    "jbrj": "226386",
+    "inaturalist": 4665,
+    "wikidata": "Q651545"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 114.61,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Falco sparverius)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 17,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra média",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "incubacao",
+        "valor": 29,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 4.6,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "campo",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Falco sparverius)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

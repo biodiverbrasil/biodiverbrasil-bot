@@ -1,0 +1,758 @@
+{
+  "id": "cedro-canjerana",
+  "nome": "cedro-canjerana",
+  "artigo": "o",
+  "cientifico": "Cabralea canjerana",
+  "grupo": "arvore",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "canjerana",
+    "canjarana",
+    "cajarana",
+    "canharana",
+    "pau-santo",
+    "cedro-macho",
+    "cedro-bravo"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da Portaria GM/MMA 1.783/2026 (busca por 'Cabralea' no texto extraído, lotes/fotos-tmp/_ag_onda02_erva4/p1783.txt, em 18/12/2026, sem resultado). Também não aparece na cópia local da lista do CNCFlora no SiBBr (fontes/sibbr-cache/drt1565629935045.json); não achei avaliação nacional, por isso NE. Flora e Funga do Brasil (web service v2, FB9988, 18/12/2026): NOME_ACEITO Cabralea canjerana (Vell.) Mart., nativa, 'Não endemica', domínios Amazônia, Caatinga, Cerrado e Mata Atlântica, 13 UFs; a subespécie canjerana (FB19734) lista também o Pampa e vem marcada como 'Endemica', o que contradiz a ficha da espécie e a Embrapa (que cita Costa Rica, Argentina, Bolívia, Paraguai e Peru); usei os valores da espécie. Nome: 'cedro-canjerana' é registrado pela Embrapa (Carvalho 2003) na Bahia, no Espírito Santo e em Minas Gerais; 'cedro-bravo' vem do nome vulgar da subespécie canjerana no Acre (Flora e Funga)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743605362/large.jpg",
+      "autor": "Felipe Bryant",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/404884238",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um fruto aberto em cinco partes, de casca bege por dentro, sobre a palma de uma mão. No centro e entre as partes há sementes cobertas por uma camada laranja brilhante; algumas mostram uma ponta verde. Ao fundo, vegetação verde desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591437184/large.jpg",
+      "autor": "Thomaz Ricardo Favreto Sinani",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/317065793",
+      "largura": 683,
+      "altura": 683,
+      "descricao": "Galhos com folhas verde-escuras e lustrosas e cachos ramificados de botões e flores pequenas, branco-esverdeadas. O fundo é a copa de uma mata, desfocada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739689871/large.jpg",
+      "autor": "Dan Fitzgerald (Fitz)",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/402903329",
+      "largura": 2048,
+      "altura": 1999,
+      "descricao": "Um cacho pendente de frutos redondos vermelho-escuros, alguns com manchas mais claras e dois já secos e escuros, sob um galho grosso coberto de musgo. Em volta, folhas verdes compridas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105090686/large.jpeg",
+      "autor": "William G. Borges",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/65308045",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um fruto aberto em cinco partes de miolo branco, seguro entre os dedos. Seis sementes com uma cobertura laranja brilhante saem do centro em forma de estrela. Ao fundo, chão de mata com folhas secas e vegetação verde."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "cedro-canjerana-01",
+      "categoria": "recorde",
+      "curto": "É uma árvore longeva: segundo a Embrapa, pode passar dos 300 anos de idade.",
+      "longo": "A canjerana pode ultrapassar 300 anos. Ela aparece na vegetação secundária, sobretudo em capoeirões e na floresta secundária, tanto em clareiras com menos de 60 m² quanto nas com mais de 100 m².",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "É árvore longeva, podendo ultrapassar 300 anos de idade.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, Espécies Arbóreas Brasileiras v. 1, capítulo Canjarana (p. 330, Aspectos Ecológicos: características sociológicas)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743605362/large.jpg",
+          "alt": "Um fruto aberto em cinco partes, de casca bege por dentro, sobre a palma de uma mão. No centro e entre as partes há sementes cobertas por uma camada laranja brilhante; algumas mostram uma ponta verde. Ao fundo, vegetação verde desfocada.\n\nFoto: Felipe Bryant (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404884238"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 É uma árvore longeva: segundo a Embrapa, pode passar dos 300 anos de idade.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Felipe Bryant (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 É uma árvore longeva: segundo a Embrapa, pode passar dos 300 anos de idade.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A canjerana pode ultrapassar 300 anos. Ela aparece na vegetação secundária, sobretudo em capoeirões e na floresta secundária, tanto em clareiras com menos de 60 m² quanto nas com mais de 100 m².",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A canjerana pode ultrapassar 300 anos. Ela aparece na vegetação secundária, sobretudo em capoeirões e na floresta secundária, tanto em clareiras com menos de 60 m² quanto nas com mais de 100 m².\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A canjerana pode ultrapassar 300 anos. Ela aparece na vegetação secundária, sobretudo em capoeirões e na floresta secundária, tanto em clareiras com menos de 60 m² quanto nas com mais de 100 m².\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 Felipe Bryant (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-02",
+      "categoria": "cultura",
+      "curto": "O nome do gênero, Cabralea, homenageia Pedro Álvares Cabral; já canjerana vem do tupi-guarani e quer dizer algo como 'falso cajá'.",
+      "longo": "Segundo a Embrapa, canjerana junta acauá (cajá) e rana (falso), e era o nome que os indígenas davam à árvore. O gênero Cabralea homenageia o navegador que chegou ao Brasil em 1500.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "Cabralea é uma homenagem a Pedro Alvares Cabral, descobridor do Brasil, em 1500; o termo canjerana provém do tupi-guarani acauá (cajá) e rana (falso)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana, seção Etimologia (cita Klein 1984: 'é o nome da árvore dado pelos silvícolas') | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591437184/large.jpg",
+          "alt": "Galhos com folhas verde-escuras e lustrosas e cachos ramificados de botões e flores pequenas, branco-esverdeadas. O fundo é a copa de uma mata, desfocada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/317065793"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O nome do gênero, Cabralea, homenageia Pedro Álvares Cabral; já canjerana vem do tupi-guarani e quer dizer algo como 'falso cajá'.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 O nome do gênero, Cabralea, homenageia Pedro Álvares Cabral; já canjerana vem do tupi-guarani e quer dizer algo como 'falso cajá'.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo a Embrapa, canjerana junta acauá (cajá) e rana (falso), e era o nome que os indígenas davam à árvore. O gênero Cabralea homenageia o navegador que chegou ao Brasil em 1500.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo a Embrapa, canjerana junta acauá (cajá) e rana (falso), e era o nome que os indígenas davam à árvore. O gênero Cabralea homenageia o navegador que chegou ao Brasil em 1500.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo a Embrapa, canjerana junta acauá (cajá) e rana (falso), e era o nome que os indígenas davam à árvore. O gênero Cabralea homenageia o navegador que chegou ao Brasil em 1500.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-03",
+      "categoria": "papel-ecologico",
+      "curto": "Num fragmento grande de mata, 35 espécies de aves foram vistas espalhando as sementes dela; num fragmento menor, só 14.",
+      "longo": "As aves são atraídas pela cor alaranjada do arilo que envolve as sementes. Segundo o estudo citado pela Embrapa, o número de aves dispersoras acompanha o tamanho do fragmento: no maior, o principal dispersor foi Tityra cayana; no menor, Vireo olivaceus.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "num fragmento florestal maior, ele assinalou 35 espécies de aves, sendo Tityra cayana, Tirannidae o principal dispersor, e no fragmento menor, 14 espécies de aves",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana, Dispersão de frutos e sementes (Pizo 1997): zoocórica, principalmente por aves atraídas pela cor alaranjada do arilo; 35 vs 14 espécies de aves"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739689871/large.jpg",
+          "alt": "Um cacho pendente de frutos redondos vermelho-escuros, alguns com manchas mais claras e dois já secos e escuros, sob um galho grosso coberto de musgo. Em volta, folhas verdes compridas.\n\nFoto: Dan Fitzgerald (Fitz) (CC0), via iNaturalist: https://www.inaturalist.org/observations/402903329"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Num fragmento grande de mata, 35 espécies de aves foram vistas espalhando as sementes dela; num fragmento menor, só 14.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Dan Fitzgerald (Fitz) (CC0)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 Num fragmento grande de mata, 35 espécies de aves foram vistas espalhando as sementes dela; num fragmento menor, só 14.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As aves são atraídas pela cor alaranjada do arilo que envolve as sementes. Segundo o estudo citado pela Embrapa, o número de aves dispersoras acompanha o tamanho do fragmento: no maior, o principal dispersor foi Tityra cayana; no menor, Vireo olivaceus.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As aves são atraídas pela cor alaranjada do arilo que envolve as sementes. Segundo o estudo citado pela Embrapa, o número de aves dispersoras acompanha o tamanho do fragmento: no maior, o principal dispersor foi Tityra cayana; no menor, Vireo olivaceus.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As aves são atraídas pela cor alaranjada do arilo que envolve as sementes. Segundo o estudo citado pela Embrapa, o número de aves dispersoras acompanha o tamanho do fragmento: no maior, o principal dispersor foi Tityra cayana; no menor, Vireo olivaceus.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 Dan Fitzgerald (Fitz) (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-04",
+      "categoria": "aparencia",
+      "curto": "Maduras, as sementes ficam envoltas por uma camada carnosa vermelho-alaranjada que solta um líquido leitoso.",
+      "longo": "O fruto é uma cápsula que começa vermelho-claro salpicado de verde e fica vermelho-escuro ao amadurecer. Ele tem látex branco e pegajoso, abre em 4 ou 5 partes e guarda de 1 a 10 sementes.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "acham-se envoltas por um tegumento arilóide, vermelho-alaranjado, de origem funicular, macio, carnoso, que libera uma secreção leitosa.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana, Descrição: Fruto (4 a 5 valvas, epicarpo vermelho-claro salpicado de verde a vermelho-escuro, látex branco e pegajoso, 1 a 10 sementes) e Sementes (arilo)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105090686/large.jpeg",
+          "alt": "Um fruto aberto em cinco partes de miolo branco, seguro entre os dedos. Seis sementes com uma cobertura laranja brilhante saem do centro em forma de estrela. Ao fundo, chão de mata com folhas secas e vegetação verde.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/65308045"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Maduras, as sementes ficam envoltas por uma camada carnosa vermelho-alaranjada que solta um líquido leitoso.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 Maduras, as sementes ficam envoltas por uma camada carnosa vermelho-alaranjada que solta um líquido leitoso.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O fruto é uma cápsula que começa vermelho-claro salpicado de verde e fica vermelho-escuro ao amadurecer. Ele tem látex branco e pegajoso, abre em 4 ou 5 partes e guarda de 1 a 10 sementes.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O fruto é uma cápsula que começa vermelho-claro salpicado de verde e fica vermelho-escuro ao amadurecer. Ele tem látex branco e pegajoso, abre em 4 ou 5 partes e guarda de 1 a 10 sementes.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O fruto é uma cápsula que começa vermelho-claro salpicado de verde e fica vermelho-escuro ao amadurecer. Ele tem látex branco e pegajoso, abre em 4 ou 5 partes e guarda de 1 a 10 sementes.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-05",
+      "categoria": "reproducao",
+      "curto": "Uma marca desta árvore é ter flores e frutos maduros na mesma época do ano.",
+      "longo": "No Parque Nacional do Itatiaia (RJ), já foram vistos frutos amadurecidos 8 meses antes da época, e as sementes deles germinaram como as de frutos normais.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "Uma característica dessa subespécie é ter flores e frutos maduros na mesma época (Pennington, 1981).",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana, Biologia Reprodutiva e Fenologia (Pennington 1981; Rizzini 1977 para os frutos temporões no Parque do Itatiaia, 8 meses antes, mesmas características germinativas) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743605362/large.jpg",
+          "alt": "Um fruto aberto em cinco partes, de casca bege por dentro, sobre a palma de uma mão. No centro e entre as partes há sementes cobertas por uma camada laranja brilhante; algumas mostram uma ponta verde. Ao fundo, vegetação verde desfocada.\n\nFoto: Felipe Bryant (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404884238"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Uma marca desta árvore é ter flores e frutos maduros na mesma época do ano.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Felipe Bryant (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 Uma marca desta árvore é ter flores e frutos maduros na mesma época do ano.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Parque Nacional do Itatiaia (RJ), já foram vistos frutos amadurecidos 8 meses antes da época, e as sementes deles germinaram como as de frutos normais.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Parque Nacional do Itatiaia (RJ), já foram vistos frutos amadurecidos 8 meses antes da época, e as sementes deles germinaram como as de frutos normais.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Parque Nacional do Itatiaia (RJ), já foram vistos frutos amadurecidos 8 meses antes da época, e as sementes deles germinaram como as de frutos normais.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 Felipe Bryant (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-06",
+      "categoria": "conservacao",
+      "curto": "Em fragmentos de Mata Atlântica, ela produz menos frutos e menos sementes por fruto do que em mata contínua.",
+      "longo": "O estudo comparou três áreas fragmentadas e três contínuas de mata montana. Nas contínuas, os polinizadores visitaram mais as flores; nos fragmentos, houve mais aborto e predação de sementes. Os autores alertam que isso pode ameaçar as populações nos fragmentos.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Franceschinelli et al., 2015)",
+          "url": "https://archivo.revistas.ucr.ac.cr/index.php/rbt/article/view/14160",
+          "trecho": "the number of pollinator visits was higher in the continuous forest than in the fragments",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Franceschinelli et al. 2015 (Rev. Biol. Trop. 63(2): 515-524): 3 fragmentos x 3 áreas contínuas; mais frutos e sementes por fruto na mata contínua; aborto e predação maiores nos fragmentos; ameaça à estrutura e viabilidade populacional"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591437184/large.jpg",
+          "alt": "Galhos com folhas verde-escuras e lustrosas e cachos ramificados de botões e flores pequenas, branco-esverdeadas. O fundo é a copa de uma mata, desfocada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/317065793"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em fragmentos de Mata Atlântica, ela produz menos frutos e menos sementes por fruto do que em mata contínua.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Franceschinelli et al., 2015)\nhttps://archivo.revistas.ucr.ac.cr/index.php/rbt/article/view/14160\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 Em fragmentos de Mata Atlântica, ela produz menos frutos e menos sementes por fruto do que em mata contínua.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O estudo comparou três áreas fragmentadas e três contínuas de mata montana. Nas contínuas, os polinizadores visitaram mais as flores; nos fragmentos, houve mais aborto e predação de sementes. Os autores alertam que isso pode ameaçar as populações nos fragmentos.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O estudo comparou três áreas fragmentadas e três contínuas de mata montana. Nas contínuas, os polinizadores visitaram mais as flores; nos fragmentos, houve mais aborto e predação de sementes. Os autores alertam que isso pode ameaçar as populações nos fragmentos.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O estudo comparou três áreas fragmentadas e três contínuas de mata montana. Nas contínuas, os polinizadores visitaram mais as flores; nos fragmentos, houve mais aborto e predação de sementes. Os autores alertam que isso pode ameaçar as populações nos fragmentos.\n\n📚 Fontes:\nRevista de Biología Tropical (Franceschinelli et al., 2015): https://archivo.revistas.ucr.ac.cr/index.php/rbt/article/view/14160\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-07",
+      "categoria": "curiosidade",
+      "curto": "As flores têm aroma tão intenso que, segundo a Embrapa, são usadas na indústria de perfumaria.",
+      "longo": "As flores são pequenas, branco-esverdeadas e aromáticas, reunidas em inflorescências de 6 a 25 cm. Elas também são melíferas e oferecem pólen e néctar.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "Perfume: extraído das flores, é usado na indústria de perfumaria, devido ao seu intenso aroma.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana: Produtos e Utilizações (Perfume; Apícola: flores melíferas, pólen e néctar) e Descrição (Flores: branco-esverdeadas, aromáticas, tirsos de 6 a 25 cm)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739689871/large.jpg",
+          "alt": "Um cacho pendente de frutos redondos vermelho-escuros, alguns com manchas mais claras e dois já secos e escuros, sob um galho grosso coberto de musgo. Em volta, folhas verdes compridas.\n\nFoto: Dan Fitzgerald (Fitz) (CC0), via iNaturalist: https://www.inaturalist.org/observations/402903329"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As flores têm aroma tão intenso que, segundo a Embrapa, são usadas na indústria de perfumaria.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Dan Fitzgerald (Fitz) (CC0)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 As flores têm aroma tão intenso que, segundo a Embrapa, são usadas na indústria de perfumaria.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As flores são pequenas, branco-esverdeadas e aromáticas, reunidas em inflorescências de 6 a 25 cm. Elas também são melíferas e oferecem pólen e néctar.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As flores são pequenas, branco-esverdeadas e aromáticas, reunidas em inflorescências de 6 a 25 cm. Elas também são melíferas e oferecem pólen e néctar.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As flores são pequenas, branco-esverdeadas e aromáticas, reunidas em inflorescências de 6 a 25 cm. Elas também são melíferas e oferecem pólen e néctar.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 Dan Fitzgerald (Fitz) (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-08",
+      "categoria": "habitat",
+      "curto": "Cresce desde o litoral, a 10 m de altitude, até 2.000 m em Campos do Jordão (SP); na Bolívia, chega a 2.500 m.",
+      "longo": "A espécie ocorre da Costa Rica, a 10° de latitude norte, até o Rio Grande do Sul. No Brasil, o limite norte fica na Serra dos Surucucus, em Roraima.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "de 10 m, no litoral das Regiões Sul e Sudeste a 2.000 m de altitude, em Campos do Jordão, SP ... A espécie atinge até 2.500 m de altitude, na Bolívia",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana, Ocorrência Natural: latitude 10º N (Costa Rica) a 31º30' S (RS); limite norte no Brasil na Serra dos Surucucus (RR); variação altitudinal"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105090686/large.jpeg",
+          "alt": "Um fruto aberto em cinco partes de miolo branco, seguro entre os dedos. Seis sementes com uma cobertura laranja brilhante saem do centro em forma de estrela. Ao fundo, chão de mata com folhas secas e vegetação verde.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/65308045"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Cresce desde o litoral, a 10 m de altitude, até 2.000 m em Campos do Jordão (SP); na Bolívia, chega a 2.500 m.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 Cresce desde o litoral, a 10 m de altitude, até 2.000 m em Campos do Jordão (SP); na Bolívia, chega a 2.500 m.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A espécie ocorre da Costa Rica, a 10° de latitude norte, até o Rio Grande do Sul. No Brasil, o limite norte fica na Serra dos Surucucus, em Roraima.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A espécie ocorre da Costa Rica, a 10° de latitude norte, até o Rio Grande do Sul. No Brasil, o limite norte fica na Serra dos Surucucus, em Roraima.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A espécie ocorre da Costa Rica, a 10° de latitude norte, até o Rio Grande do Sul. No Brasil, o limite norte fica na Serra dos Surucucus, em Roraima.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-09",
+      "categoria": "cultura",
+      "curto": "Da casca se tira um corante vermelho, usado principalmente para tingir pelegos de lã.",
+      "longo": "A madeira, de cerne castanho a vermelho-escuro, é indicada para móveis, marcenaria e obras de entalhe, como estatuetas e imagens de santos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "extrai-se, da casca, um corante vermelho, utilizado na indústria de tinturaria, principalmente para tingir pelegos de lã.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana: Matéria tintorial; Madeira serrada e roliça (estruturas de móveis, marcenaria, entalhe como estatuetas e imagens de santos); Cor (cerne castanho a castanho-avermelhado ou vermelho-escuro)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743605362/large.jpg",
+          "alt": "Um fruto aberto em cinco partes, de casca bege por dentro, sobre a palma de uma mão. No centro e entre as partes há sementes cobertas por uma camada laranja brilhante; algumas mostram uma ponta verde. Ao fundo, vegetação verde desfocada.\n\nFoto: Felipe Bryant (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404884238"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Da casca se tira um corante vermelho, usado principalmente para tingir pelegos de lã.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Felipe Bryant (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 Da casca se tira um corante vermelho, usado principalmente para tingir pelegos de lã.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A madeira, de cerne castanho a vermelho-escuro, é indicada para móveis, marcenaria e obras de entalhe, como estatuetas e imagens de santos.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A madeira, de cerne castanho a vermelho-escuro, é indicada para móveis, marcenaria e obras de entalhe, como estatuetas e imagens de santos.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A madeira, de cerne castanho a vermelho-escuro, é indicada para móveis, marcenaria e obras de entalhe, como estatuetas e imagens de santos.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 Felipe Bryant (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-10",
+      "categoria": "ciencia",
+      "curto": "No sul de Minas, as populações acima de 1.800 m de altitude têm mais diversidade genética e mais árvores por hectare.",
+      "longo": "O estudo analisou 183 árvores de oito subpopulações na APA Fernão Dias. Os autores pedem mais fluxo de genes entre os fragmentos de baixa e de alta altitude, e lembram que o Código Florestal protege as áreas acima de 1.800 m.",
+      "fontes": [
+        {
+          "titulo": "Revista Árvore (Melo et al., 2015)",
+          "url": "https://doi.org/10.1590/0100-67622015000200016",
+          "trecho": "As estimativas dos níveis de diversidade genética nas populações localizadas acima de 1.800 m de altitude foram maiores",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Melo et al. 2015 (Revista Árvore 39(2): 365-374, PDF no Redalyc): 183 indivíduos, 8 subpopulações, APA Fernão Dias (sul de MG); maior diversidade e densidade acima de 1.800 m; fluxo gênico; APP pelo Código Florestal"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591437184/large.jpg",
+          "alt": "Galhos com folhas verde-escuras e lustrosas e cachos ramificados de botões e flores pequenas, branco-esverdeadas. O fundo é a copa de uma mata, desfocada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/317065793"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No sul de Minas, as populações acima de 1.800 m de altitude têm mais diversidade genética e mais árvores por hectare.",
+          "resposta": "📚 Fonte: Revista Árvore (Melo et al., 2015)\nhttps://doi.org/10.1590/0100-67622015000200016\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 No sul de Minas, as populações acima de 1.800 m de altitude têm mais diversidade genética e mais árvores por hectare.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O estudo analisou 183 árvores de oito subpopulações na APA Fernão Dias. Os autores pedem mais fluxo de genes entre os fragmentos de baixa e de alta altitude, e lembram que o Código Florestal protege as áreas acima de 1.800 m.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O estudo analisou 183 árvores de oito subpopulações na APA Fernão Dias. Os autores pedem mais fluxo de genes entre os fragmentos de baixa e de alta altitude, e lembram que o Código Florestal protege as áreas acima de 1.800 m.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O estudo analisou 183 árvores de oito subpopulações na APA Fernão Dias. Os autores pedem mais fluxo de genes entre os fragmentos de baixa e de alta altitude, e lembram que o Código Florestal protege as áreas acima de 1.800 m.\n\n📚 Fontes:\nRevista Árvore (Melo et al., 2015): https://doi.org/10.1590/0100-67622015000200016\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-11",
+      "categoria": "reproducao",
+      "curto": "Estudos a descrevem como dioica, com flores masculinas e femininas em árvores diferentes, e muito dependente de polinizadores.",
+      "longo": "A Embrapa aponta as mariposas como prováveis polinizadoras. Um estudo na Mata Atlântica descreve a reprodução da subespécie canjerana como altamente dependente dos polinizadores.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Franceschinelli et al., 2015)",
+          "url": "https://archivo.revistas.ucr.ac.cr/index.php/rbt/article/view/14160",
+          "trecho": "This subspecies is a dioecious tree whose reproduction is highly dependent on pollinators.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "Sistema sexual: planta hermafrodita ou dióica (Pennington, 1981). Vetor de polinização: provavelmente mariposas (Morellato, 1991).",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Franceschinelli et al. 2015 (trecho via busca e página do artigo); Embrapa, Biologia Reprodutiva (hermafrodita ou dioica; mariposas como prováveis polinizadoras). Revista Árvore 2015 também diz 'espécie arbórea dioica'. A explicação de 'dioica' é definição do termo | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739689871/large.jpg",
+          "alt": "Um cacho pendente de frutos redondos vermelho-escuros, alguns com manchas mais claras e dois já secos e escuros, sob um galho grosso coberto de musgo. Em volta, folhas verdes compridas.\n\nFoto: Dan Fitzgerald (Fitz) (CC0), via iNaturalist: https://www.inaturalist.org/observations/402903329"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Estudos a descrevem como dioica, com flores masculinas e femininas em árvores diferentes, e muito dependente de polinizadores.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Franceschinelli et al., 2015)\nhttps://archivo.revistas.ucr.ac.cr/index.php/rbt/article/view/14160\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Dan Fitzgerald (Fitz) (CC0)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 Estudos a descrevem como dioica, com flores masculinas e femininas em árvores diferentes, e muito dependente de polinizadores.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A Embrapa aponta as mariposas como prováveis polinizadoras. Um estudo na Mata Atlântica descreve a reprodução da subespécie canjerana como altamente dependente dos polinizadores.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A Embrapa aponta as mariposas como prováveis polinizadoras. Um estudo na Mata Atlântica descreve a reprodução da subespécie canjerana como altamente dependente dos polinizadores.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A Embrapa aponta as mariposas como prováveis polinizadoras. Um estudo na Mata Atlântica descreve a reprodução da subespécie canjerana como altamente dependente dos polinizadores.\n\n📚 Fontes:\nRevista de Biología Tropical (Franceschinelli et al., 2015): https://archivo.revistas.ucr.ac.cr/index.php/rbt/article/view/14160\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 Dan Fitzgerald (Fitz) (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-12",
+      "categoria": "papel-ecologico",
+      "curto": "A camada carnosa das sementes é comida e espalhada por aves e também pelo mono-carvoeiro, um muriqui.",
+      "longo": "Por isso, a Embrapa indica a espécie para reflorestamento e recuperação ambiental. Na restauração de mata ciliar, ela suporta inundação.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "o arilo que envolve as sementes da canjarana é consumido e disseminado pelas aves e por pequenos mamíferos, como o mono-carvoeiro ou Brachyteles arachnoides",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana, Reflorestamento para recuperação ambiental (Moraes 1992; Durigan & Nogueira 1990 para inundação). Brachyteles arachnoides é o muriqui-do-sul; a fonte o chama de mono-carvoeiro"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105090686/large.jpeg",
+          "alt": "Um fruto aberto em cinco partes de miolo branco, seguro entre os dedos. Seis sementes com uma cobertura laranja brilhante saem do centro em forma de estrela. Ao fundo, chão de mata com folhas secas e vegetação verde.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/65308045"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A camada carnosa das sementes é comida e espalhada por aves e também pelo mono-carvoeiro, um muriqui.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 A camada carnosa das sementes é comida e espalhada por aves e também pelo mono-carvoeiro, um muriqui.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Por isso, a Embrapa indica a espécie para reflorestamento e recuperação ambiental. Na restauração de mata ciliar, ela suporta inundação.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Por isso, a Embrapa indica a espécie para reflorestamento e recuperação ambiental. Na restauração de mata ciliar, ela suporta inundação.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Por isso, a Embrapa indica a espécie para reflorestamento e recuperação ambiental. Na restauração de mata ciliar, ela suporta inundação.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-13",
+      "categoria": "ciencia",
+      "curto": "As sementes não aguentam ser guardadas: em sala, perderam toda a capacidade de germinar entre 10 e 60 dias.",
+      "longo": "São sementes recalcitrantes, que perdem a viabilidade depressa. Num saco de filó com casca de arroz úmida, a 5 °C, mantiveram metade da germinação inicial por até 120 dias.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "Sementes armazenadas em sala perderam integralmente a faculdade germinativa inicial, entre 10 (Longhi et al., 1984) a 60 dias",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana, Longevidade e armazenamento (comportamento recalcitrante; saco de filó com casca de arroz umedecida a 5 ºC, 50% da germinação inicial até 120 dias)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743605362/large.jpg",
+          "alt": "Um fruto aberto em cinco partes, de casca bege por dentro, sobre a palma de uma mão. No centro e entre as partes há sementes cobertas por uma camada laranja brilhante; algumas mostram uma ponta verde. Ao fundo, vegetação verde desfocada.\n\nFoto: Felipe Bryant (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404884238"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As sementes não aguentam ser guardadas: em sala, perderam toda a capacidade de germinar entre 10 e 60 dias.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Felipe Bryant (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 As sementes não aguentam ser guardadas: em sala, perderam toda a capacidade de germinar entre 10 e 60 dias.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 São sementes recalcitrantes, que perdem a viabilidade depressa. Num saco de filó com casca de arroz úmida, a 5 °C, mantiveram metade da germinação inicial por até 120 dias.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 São sementes recalcitrantes, que perdem a viabilidade depressa. Num saco de filó com casca de arroz úmida, a 5 °C, mantiveram metade da germinação inicial por até 120 dias.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 São sementes recalcitrantes, que perdem a viabilidade depressa. Num saco de filó com casca de arroz úmida, a 5 °C, mantiveram metade da germinação inicial por até 120 dias.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 Felipe Bryant (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-14",
+      "categoria": "papel-ecologico",
+      "curto": "Formigas podem levar para longe as sementes que caem sob a copa, numa segunda etapa de dispersão.",
+      "longo": "No chão, as sementes são muito atacadas por roedores e insetos. Formigas da subfamília Ponerinae podem atuar como dispersoras secundárias das sementes com arilo.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "formigas Ponerinae podem atuar como dispersoras secundárias das sementes ariladas que caem sob as copas.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana, Dispersão (Pizo 1995: sementes no solo intensamente atacadas por roedores e insetos; formigas Ponerinae como dispersoras secundárias). 'Levar para longe' resume dispersão secundária; a fonte não dá distância | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591437184/large.jpg",
+          "alt": "Galhos com folhas verde-escuras e lustrosas e cachos ramificados de botões e flores pequenas, branco-esverdeadas. O fundo é a copa de uma mata, desfocada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/317065793"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Formigas podem levar para longe as sementes que caem sob a copa, numa segunda etapa de dispersão.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 Formigas podem levar para longe as sementes que caem sob a copa, numa segunda etapa de dispersão.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No chão, as sementes são muito atacadas por roedores e insetos. Formigas da subfamília Ponerinae podem atuar como dispersoras secundárias das sementes com arilo.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No chão, as sementes são muito atacadas por roedores e insetos. Formigas da subfamília Ponerinae podem atuar como dispersoras secundárias das sementes com arilo.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No chão, as sementes são muito atacadas por roedores e insetos. Formigas da subfamília Ponerinae podem atuar como dispersoras secundárias das sementes com arilo.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-15",
+      "categoria": "ciencia",
+      "curto": "É menos atacada pela broca-dos-ponteiros (Hypsipyla grandella) do que o cedro (Cedrela fissilis).",
+      "longo": "Por isso, a Embrapa considera o comportamento dela em plantios superior ao do cedro. A madeira tem qualidades próximas às do cedro e é mais durável.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "A canjarana tem comportamento silvicultural superior ao do cedro (Cedrela fissilis), principalmente por ser menos danificada pela broca-dos-ponteiros (Hypsipyla grandella)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana: Crescimento e Produção; Outras Características ('madeira com qualidades próximas às do cedro, sendo mais durável'); Principais Pragas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739689871/large.jpg",
+          "alt": "Um cacho pendente de frutos redondos vermelho-escuros, alguns com manchas mais claras e dois já secos e escuros, sob um galho grosso coberto de musgo. Em volta, folhas verdes compridas.\n\nFoto: Dan Fitzgerald (Fitz) (CC0), via iNaturalist: https://www.inaturalist.org/observations/402903329"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 É menos atacada pela broca-dos-ponteiros (Hypsipyla grandella) do que o cedro (Cedrela fissilis).",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Dan Fitzgerald (Fitz) (CC0)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 É menos atacada pela broca-dos-ponteiros (Hypsipyla grandella) do que o cedro (Cedrela fissilis).",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Por isso, a Embrapa considera o comportamento dela em plantios superior ao do cedro. A madeira tem qualidades próximas às do cedro e é mais durável.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Por isso, a Embrapa considera o comportamento dela em plantios superior ao do cedro. A madeira tem qualidades próximas às do cedro e é mais durável.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Por isso, a Embrapa considera o comportamento dela em plantios superior ao do cedro. A madeira tem qualidades próximas às do cedro e é mais durável.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 Dan Fitzgerald (Fitz) (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-16",
+      "categoria": "aparencia",
+      "curto": "Na idade adulta, pode chegar a 35 m de altura e a 2,3 m de diâmetro de tronco.",
+      "longo": "O mais comum são árvores de 5 a 20 m. Indivíduos maiores ou muito velhos formam raízes tabulares, e as folhas compostas medem de 30 a 90 cm.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "árvore caducifólia, com 5 a 20 m de altura e 20 a 50 cm de DAP, podendo alcançar até 35 m de altura e 230 cm de DAP, na idade adulta",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana, Descrição: Forma biológica (Castiglioni 1975), Tronco (raízes tabulares proeminentes em indivíduos maiores, adultos ou muito idosos) e Folhas (30 a 90 cm). DAP = diâmetro à altura do peito"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105090686/large.jpeg",
+          "alt": "Um fruto aberto em cinco partes de miolo branco, seguro entre os dedos. Seis sementes com uma cobertura laranja brilhante saem do centro em forma de estrela. Ao fundo, chão de mata com folhas secas e vegetação verde.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/65308045"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na idade adulta, pode chegar a 35 m de altura e a 2,3 m de diâmetro de tronco.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 Na idade adulta, pode chegar a 35 m de altura e a 2,3 m de diâmetro de tronco.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O mais comum são árvores de 5 a 20 m. Indivíduos maiores ou muito velhos formam raízes tabulares, e as folhas compostas medem de 30 a 90 cm.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O mais comum são árvores de 5 a 20 m. Indivíduos maiores ou muito velhos formam raízes tabulares, e as folhas compostas medem de 30 a 90 cm.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O mais comum são árvores de 5 a 20 m. Indivíduos maiores ou muito velhos formam raízes tabulares, e as folhas compostas medem de 30 a 90 cm.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-17",
+      "categoria": "como-ajudar",
+      "curto": "Quer plantar uma nativa? A Embrapa recomenda a canjerana para praças, parques e canteiros, mas não para calçadas.",
+      "longo": "A folhagem e os frutos são atraentes, mas o porte elevado e as raízes superficiais desaconselham o plantio em calçadas. As mudas ficam prontas para o plantio cerca de 6 meses após a semeadura.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "é recomendada para plantio em praças, parques, jardins, canteiros centrais de avenidas ... Contudo, não deve ser utilizada em calçadas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana: Paisagístico (praças, parques, jardins, canteiros centrais; não em calçadas pelo porte e pelo sistema radicial superficial) e Germinação (mudas aos 6 meses após a semeadura)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743605362/large.jpg",
+          "alt": "Um fruto aberto em cinco partes, de casca bege por dentro, sobre a palma de uma mão. No centro e entre as partes há sementes cobertas por uma camada laranja brilhante; algumas mostram uma ponta verde. Ao fundo, vegetação verde desfocada.\n\nFoto: Felipe Bryant (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404884238"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Quer plantar uma nativa? A Embrapa recomenda a canjerana para praças, parques e canteiros, mas não para calçadas.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Felipe Bryant (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 Quer plantar uma nativa? A Embrapa recomenda a canjerana para praças, parques e canteiros, mas não para calçadas.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A folhagem e os frutos são atraentes, mas o porte elevado e as raízes superficiais desaconselham o plantio em calçadas. As mudas ficam prontas para o plantio cerca de 6 meses após a semeadura.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A folhagem e os frutos são atraentes, mas o porte elevado e as raízes superficiais desaconselham o plantio em calçadas. As mudas ficam prontas para o plantio cerca de 6 meses após a semeadura.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A folhagem e os frutos são atraentes, mas o porte elevado e as raízes superficiais desaconselham o plantio em calçadas. As mudas ficam prontas para o plantio cerca de 6 meses após a semeadura.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 Felipe Bryant (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-18",
+      "categoria": "cultura",
+      "curto": "Povos indígenas do Paraná e de Santa Catarina usam as sementes e a casca dela na medicina tradicional.",
+      "longo": "Segundo levantamento citado pela Embrapa, as indicações tradicionais incluem manchas brancas na pele (micose), dor de cabeça e o primeiro banho do bebê.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "Para os índios de várias etnias do Paraná e de Santa Catarina, as sementes e a casca do caule da canjarana são indicadas no tratamento de manchas brancas da pele (micose)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana, Medicinal (Marquesini 1995). Uso tradicional relatado, não tratamento comprovado: o texto do fato não afirma eficácia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591437184/large.jpg",
+          "alt": "Galhos com folhas verde-escuras e lustrosas e cachos ramificados de botões e flores pequenas, branco-esverdeadas. O fundo é a copa de uma mata, desfocada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/317065793"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Povos indígenas do Paraná e de Santa Catarina usam as sementes e a casca dela na medicina tradicional.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 Povos indígenas do Paraná e de Santa Catarina usam as sementes e a casca dela na medicina tradicional.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo levantamento citado pela Embrapa, as indicações tradicionais incluem manchas brancas na pele (micose), dor de cabeça e o primeiro banho do bebê.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo levantamento citado pela Embrapa, as indicações tradicionais incluem manchas brancas na pele (micose), dor de cabeça e o primeiro banho do bebê.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo levantamento citado pela Embrapa, as indicações tradicionais incluem manchas brancas na pele (micose), dor de cabeça e o primeiro banho do bebê.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-19",
+      "categoria": "curiosidade",
+      "curto": "Madura, a fruta lembra uma ameixa-vermelha na forma, no tamanho e na cor, e se abre em cinco partes.",
+      "longo": "Cada fruto tem cerca de 10 sementes vermelhas, com um fino arilo alaranjado. A disseminação é feita principalmente por pássaros.",
+      "fontes": [
+        {
+          "titulo": "MMA – Plantas para o Futuro (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1573761007410",
+          "trecho": "O fruto é esférico, carnoso, com forma, tamanho e cor semelhantes a uma ameixa-vermelha quando maduro, abrindo-se em cinco partes",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "lista do SiBBr drt1573761007410 (cópia local fontes/sibbr-cache, item 491131), Descrição taxonômica, que cita Brack & Grings 2011, cap. 5 de 'Plantas para o Futuro – Região Sul' (MMA) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739689871/large.jpg",
+          "alt": "Um cacho pendente de frutos redondos vermelho-escuros, alguns com manchas mais claras e dois já secos e escuros, sob um galho grosso coberto de musgo. Em volta, folhas verdes compridas.\n\nFoto: Dan Fitzgerald (Fitz) (CC0), via iNaturalist: https://www.inaturalist.org/observations/402903329"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Madura, a fruta lembra uma ameixa-vermelha na forma, no tamanho e na cor, e se abre em cinco partes.",
+          "resposta": "📚 Fonte: MMA – Plantas para o Futuro (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1573761007410\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Dan Fitzgerald (Fitz) (CC0)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 Madura, a fruta lembra uma ameixa-vermelha na forma, no tamanho e na cor, e se abre em cinco partes.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Cada fruto tem cerca de 10 sementes vermelhas, com um fino arilo alaranjado. A disseminação é feita principalmente por pássaros.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Cada fruto tem cerca de 10 sementes vermelhas, com um fino arilo alaranjado. A disseminação é feita principalmente por pássaros.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Cada fruto tem cerca de 10 sementes vermelhas, com um fino arilo alaranjado. A disseminação é feita principalmente por pássaros.\n\n📚 Fontes:\nMMA – Plantas para o Futuro (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1573761007410\n📷 Dan Fitzgerald (Fitz) (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-20",
+      "categoria": "habitat",
+      "curto": "Vive em quatro biomas brasileiros: Amazônia, Caatinga, Cerrado e Mata Atlântica.",
+      "longo": "Segundo a Flora e Funga do Brasil, é nativa e não endêmica do país. Aparece em florestas pluviais, estacionais, ciliares e de galeria, no cerrado e na caatinga.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Flores",
+          "url": "https://floradobrasil.jbrj.gov.br/FB9988",
+          "trecho": "\"establishmentmeans\":\"Nativa\",\"occurrenceremarks\":{\"endemism\":\"Não endemica\",\"phytogeographicDomain\":[\"Amazônia\",\"Caatinga\",\"Cerrado\",\"Mata Atlântica\"]}",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "web service v2 do JBRJ (taxon 9988, NOME_ACEITO), distribuição e specie_profile.vegetationType (Caatinga stricto sensu, Cerrado lato sensu, Floresta Ciliar ou Galeria, Floresta Estacional Decidual e Semidecidual, Floresta Ombrófila) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105090686/large.jpeg",
+          "alt": "Um fruto aberto em cinco partes de miolo branco, seguro entre os dedos. Seis sementes com uma cobertura laranja brilhante saem do centro em forma de estrela. Ao fundo, chão de mata com folhas secas e vegetação verde.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/65308045"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Vive em quatro biomas brasileiros: Amazônia, Caatinga, Cerrado e Mata Atlântica.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Flores\nhttps://floradobrasil.jbrj.gov.br/FB9988\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 Vive em quatro biomas brasileiros: Amazônia, Caatinga, Cerrado e Mata Atlântica.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo a Flora e Funga do Brasil, é nativa e não endêmica do país. Aparece em florestas pluviais, estacionais, ciliares e de galeria, no cerrado e na caatinga.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo a Flora e Funga do Brasil, é nativa e não endêmica do país. Aparece em florestas pluviais, estacionais, ciliares e de galeria, no cerrado e na caatinga.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo a Flora e Funga do Brasil, é nativa e não endêmica do país. Aparece em florestas pluviais, estacionais, ciliares e de galeria, no cerrado e na caatinga.\n\n📚 Fontes:\nFlora e Funga do Brasil – Flores: https://floradobrasil.jbrj.gov.br/FB9988\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cedro-canjerana-21",
+      "categoria": "curiosidade",
+      "curto": "O gênero Cabralea tem uma única espécie, e uma subespécie dela, a canjerana-do-cerrado, tem só 1 a 2 m de altura.",
+      "longo": "A subespécie polytricha vive em áreas secas de cerrado e em campos rupestres ou de altitude de Minas Gerais e Goiás, entre 800 e 1.300 m de altitude.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2003)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf",
+          "trecho": "O gênero Cabralea Juss., é atualmente representado por uma única espécie, dividida em duas subespécies",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa, capítulo Canjarana, Espécies Afins (Pennington 1981; Rizzini 1977 para 1 a 2 m). A Flora e Funga também lista só duas subespécies aceitas (FB19734 e FB19735)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743605362/large.jpg",
+          "alt": "Um fruto aberto em cinco partes, de casca bege por dentro, sobre a palma de uma mão. No centro e entre as partes há sementes cobertas por uma camada laranja brilhante; algumas mostram uma ponta verde. Ao fundo, vegetação verde desfocada.\n\nFoto: Felipe Bryant (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404884238"
+        },
+        "bluesky": {
+          "principal": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O gênero Cabralea tem uma única espécie, e uma subespécie dela, a canjerana-do-cerrado, tem só 1 a 2 m de altura.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2003)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/184362\n📷 Felipe Bryant (CC BY)"
+        },
+        "x": "🌳 Cedro-canjerana (Cabralea canjerana)\n\n💡 O gênero Cabralea tem uma única espécie, e uma subespécie dela, a canjerana-do-cerrado, tem só 1 a 2 m de altura.",
+        "threads": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A subespécie polytricha vive em áreas secas de cerrado e em campos rupestres ou de altitude de Minas Gerais e Goiás, entre 800 e 1.300 m de altitude.",
+        "mastodon": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A subespécie polytricha vive em áreas secas de cerrado e em campos rupestres ou de altitude de Minas Gerais e Goiás, entre 800 e 1.300 m de altitude.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cedro-canjerana\n🔬 Cabralea canjerana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A subespécie polytricha vive em áreas secas de cerrado e em campos rupestres ou de altitude de Minas Gerais e Goiás, entre 800 e 1.300 m de altitude.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2003): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139724/1/Especies-Arboreas-Brasileiras-vol-1-Canjarana.pdf\n📷 Felipe Bryant (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 184362,
+  "ids": {
+    "jbrj": "9988",
+    "inaturalist": 184362,
+    "wikidata": "Q15542977"
+  }
+}

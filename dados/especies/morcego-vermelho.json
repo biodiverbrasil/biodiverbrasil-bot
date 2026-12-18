@@ -167,7 +167,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "HMW vol. 9 pelo Zenodo, seção Food and Feeding: 'Red Myotis forage in forested areas and over water'; besouros (Coleoptera) e moscas (Diptera) capturados em voo no sul do Brasil"
+        "nota": "HMW vol. 9 pelo Zenodo, seção Food and Feeding: 'Red Myotis forage in forested areas and over water'; besouros (Coleoptera) e moscas (Diptera) capturados em voo no sul do Brasil | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -205,7 +205,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "HMW vol. 9 pelo Zenodo, seção Descriptive notes; nome inglês no MDD"
+        "nota": "HMW vol. 9 pelo Zenodo, seção Descriptive notes; nome inglês no MDD | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -275,7 +275,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "PDF: 17 grávidas (out/2004: 4, out/2005: 6, nov/2005: 1, jun/2006: 1, set/2006: 2, out/2006: 3); registro anterior de fêmea lactante em novembro no Parque Estadual Mata dos Godoy (Reis et al. 2003); 'our data do not allow us to assign conclusive reproductive patterns'"
+        "nota": "PDF: 17 grávidas (out/2004: 4, out/2005: 6, nov/2005: 1, jun/2006: 1, set/2006: 2, out/2006: 3); registro anterior de fêmea lactante em novembro no Parque Estadual Mata dos Godoy (Reis et al. 2003); 'our data do not allow us to assign conclusive reproductive patterns' | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -339,7 +339,7 @@
       ],
       "verificacao": {
         "status": "agente",
-        "nota": "HMW vol. 9 pelo Zenodo, medidas; o comprimento de cabeça-corpo e o do antebraço vieram com erro de OCR e ficaram de fora"
+        "nota": "HMW vol. 9 pelo Zenodo, medidas; o comprimento de cabeça-corpo e o do antebraço vieram com erro de OCR e ficaram de fora | validador: conferido na fonte (atômico)"
       },
       "posts": {
         "foto": {
@@ -605,5 +605,57 @@
       }
     }
   ],
-  "atualizado_em": "2026-12-10"
+  "atualizado_em": "2026-12-10",
+  "ids": {
+    "jbrj": "50749",
+    "inaturalist": 40330,
+    "wikidata": "Q2895581"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 5,
+        "unidade": "g",
+        "fontes": [
+          {
+            "titulo": "EltonTraits 1.0",
+            "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+            "licenca": "CC0 1.0 (registro do figshare)",
+            "versao": "1.0 (2014; figshare 2016)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "insetívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
 }
