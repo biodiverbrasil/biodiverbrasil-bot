@@ -1,0 +1,828 @@
+{
+  "id": "rendeira",
+  "nome": "rendeira",
+  "artigo": "a",
+  "cientifico": "Manacus manacus",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "barbudinho",
+    "bilreira",
+    "maria-rendeira",
+    "tangaratinga",
+    "tangarazinho (SC)",
+    "barbudo-rajado"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – SALVE",
+      "url": "https://doi.org/10.37002/salve.ficha.28520.2"
+    },
+    "nota": "Menos Preocupante (LC) na ficha SALVE de 2025. A página da ficha tem bloqueio anti-robô; li o resumo oficial no registro do DOI (OpenAlex). Não aparece na Portaria MMA 1.704/2026 (busca na cópia local em texto). Biomas: WikiAves (maior parte da Amazônia brasileira e, a leste, do sul do RN ao norte de SC). Nomes: WikiAves, menos 'barbudo-rajado', que veio da base e não foi achado em fonte lida."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449924582/large.jpeg",
+      "autor": "Henrique Bitencourt",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/251451899",
+      "largura": 2048,
+      "altura": 1568,
+      "descricao": "Uma ave pequena pousada num galho com musgo, com um pedaço de fruto vermelho no bico. Tem o alto da cabeça e as asas pretos, a garganta e o peito brancos, a barriga cinza e os pés alaranjados, um deles com uma anilha."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245984505/large.jpg",
+      "autor": "Paulo Mascaretti",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/143434380",
+      "largura": 1639,
+      "altura": 2048,
+      "descricao": "Uma ave preta, branca e cinza pousada num galho fino, de perfil, com fundo verde desfocado. As penas brancas da garganta estão estufadas, como uma barba, e os pés são alaranjados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610444786/large.jpg",
+      "autor": "Rosario Douglas",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/335975253",
+      "largura": 1320,
+      "altura": 1920,
+      "descricao": "Uma ave verde-oliva pousada num galho, vista de lado, com folhas desfocadas na frente de parte do corpo. O bico é curto e os pés são alaranjados."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "rendeira-01",
+      "categoria": "ciencia",
+      "curto": "O macho estala as asas cerca de 50 a 60 vezes por segundo, e o coração pode chegar a 1.374 batimentos por minuto.",
+      "longo": "É a exibição em que ele vibra as asas acima das costas numa sequência de estalos. Para os autores, o ritmo do coração sugere um alto gasto de energia.",
+      "fontes": [
+        {
+          "titulo": "Cestari, Loiselle & Pizo, PLoS ONE (2016)",
+          "url": "https://doi.org/10.1371/journal.pone.0162943",
+          "trecho": "Manacus males may snap their wings at a rate of approximately 50–60 snaps/sec and heart rates of males may reach up to 1374 beats/min",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução do artigo; valores dados para machos do gênero Manacus"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449924582/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho com musgo, com um pedaço de fruto vermelho no bico. Tem o alto da cabeça e as asas pretos, a garganta e o peito brancos, a barriga cinza e os pés alaranjados, um deles com uma anilha.\n\nFoto: Henrique Bitencourt (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/251451899"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho estala as asas cerca de 50 a 60 vezes por segundo, e o coração pode chegar a 1.374 batimentos por minuto.",
+          "resposta": "📚 Fonte: Cestari, Loiselle & Pizo, PLoS ONE (2016)\nhttps://doi.org/10.1371/journal.pone.0162943\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Henrique Bitencourt (CC BY-SA)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 O macho estala as asas cerca de 50 a 60 vezes por segundo, e o coração pode chegar a 1.374 batimentos por minuto.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É a exibição em que ele vibra as asas acima das costas numa sequência de estalos. Para os autores, o ritmo do coração sugere um alto gasto de energia.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É a exibição em que ele vibra as asas acima das costas numa sequência de estalos. Para os autores, o ritmo do coração sugere um alto gasto de energia.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É a exibição em que ele vibra as asas acima das costas numa sequência de estalos. Para os autores, o ritmo do coração sugere um alto gasto de energia.\n\n📚 Fontes:\nCestari, Loiselle & Pizo, PLoS ONE (2016): https://doi.org/10.1371/journal.pone.0162943\n📷 Henrique Bitencourt (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-02",
+      "categoria": "cultura",
+      "curto": "O nome vem do som das asas, parecido com o estalo dos bilros das mulheres que tecem renda.",
+      "longo": "Os bilros são pequenas peças de madeira ou osso usadas há séculos por rendeiras de Portugal e do Brasil. Quando se chocam, fazem um estalo parecido com o do pássaro na corte.",
+      "fontes": [
+        {
+          "titulo": "Cestari, UNISANTA Bioscience (2016)",
+          "url": "https://periodicos.unisanta.br/BIO/article/download/273/272",
+          "trecho": "Ao se chocarem, os bilros emitem um som característico (“estalo”) parecido com a do pássaro em cortejamento.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245984505/large.jpg",
+          "alt": "Uma ave preta, branca e cinza pousada num galho fino, de perfil, com fundo verde desfocado. As penas brancas da garganta estão estufadas, como uma barba, e os pés são alaranjados.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/143434380"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome vem do som das asas, parecido com o estalo dos bilros das mulheres que tecem renda.",
+          "resposta": "📚 Fonte: Cestari, UNISANTA Bioscience (2016)\nhttps://periodicos.unisanta.br/BIO/article/download/273/272\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 O nome vem do som das asas, parecido com o estalo dos bilros das mulheres que tecem renda.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bilros são pequenas peças de madeira ou osso usadas há séculos por rendeiras de Portugal e do Brasil. Quando se chocam, fazem um estalo parecido com o do pássaro na corte.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bilros são pequenas peças de madeira ou osso usadas há séculos por rendeiras de Portugal e do Brasil. Quando se chocam, fazem um estalo parecido com o do pássaro na corte.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bilros são pequenas peças de madeira ou osso usadas há séculos por rendeiras de Portugal e do Brasil. Quando se chocam, fazem um estalo parecido com o do pássaro na corte.\n\n📚 Fontes:\nCestari, UNISANTA Bioscience (2016): https://periodicos.unisanta.br/BIO/article/download/273/272\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-03",
+      "categoria": "comportamento",
+      "curto": "Já foram vistos machos esfregando formigas nas penas de baixo da cauda, até 31 vezes cada uma, sem comê-las.",
+      "longo": "O comportamento se chama banho de formiga. Cada macho usou até sete formigas pequenas, do gênero Solenopsis, e as esfregou até elas se desfazerem.",
+      "fontes": [
+        {
+          "titulo": "Cestari, Biota Neotropica (2010)",
+          "url": "https://www.scielo.br/j/bn/a/bKbsJWbBxwgYhGfhCmSNLVf/?lang=en",
+          "trecho": "They rubbed each small ant from 4 to 31 times on undertail feathers until the ants were degraded; ants were not eaten",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610444786/large.jpg",
+          "alt": "Uma ave verde-oliva pousada num galho, vista de lado, com folhas desfocadas na frente de parte do corpo. O bico é curto e os pés são alaranjados.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335975253"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foram vistos machos esfregando formigas nas penas de baixo da cauda, até 31 vezes cada uma, sem comê-las.",
+          "resposta": "📚 Fonte: Cestari, Biota Neotropica (2010)\nhttps://www.scielo.br/j/bn/a/bKbsJWbBxwgYhGfhCmSNLVf/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Já foram vistos machos esfregando formigas nas penas de baixo da cauda, até 31 vezes cada uma, sem comê-las.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento se chama banho de formiga. Cada macho usou até sete formigas pequenas, do gênero Solenopsis, e as esfregou até elas se desfazerem.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento se chama banho de formiga. Cada macho usou até sete formigas pequenas, do gênero Solenopsis, e as esfregou até elas se desfazerem.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento se chama banho de formiga. Cada macho usou até sete formigas pequenas, do gênero Solenopsis, e as esfregou até elas se desfazerem.\n\n📚 Fontes:\nCestari, Biota Neotropica (2010): https://www.scielo.br/j/bn/a/bKbsJWbBxwgYhGfhCmSNLVf/?lang=en\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-04",
+      "categoria": "reproducao",
+      "curto": "Um macho pode se exibir na área de corte por até 14 anos e, no pico da reprodução, passar ali até 90% das horas de luz.",
+      "longo": "Essas áreas são chamadas de leks: vários machos se reúnem nelas e se exibem para as fêmeas.",
+      "fontes": [
+        {
+          "titulo": "Cestari, Loiselle & Pizo, PLoS ONE (2016)",
+          "url": "https://doi.org/10.1371/journal.pone.0162943",
+          "trecho": "males may display on leks for up to 14 years",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução: até 14 anos e até 90% do período de luz | validador: os 90% valem só para o pico da reprodução ('During the peak period of breeding'); condição acrescentada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449924582/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho com musgo, com um pedaço de fruto vermelho no bico. Tem o alto da cabeça e as asas pretos, a garganta e o peito brancos, a barriga cinza e os pés alaranjados, um deles com uma anilha.\n\nFoto: Henrique Bitencourt (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/251451899"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um macho pode se exibir na área de corte por até 14 anos e, no pico da reprodução, passar ali até 90% das horas de luz.",
+          "resposta": "📚 Fonte: Cestari, Loiselle & Pizo, PLoS ONE (2016)\nhttps://doi.org/10.1371/journal.pone.0162943\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Henrique Bitencourt (CC BY-SA)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Um macho pode se exibir na área de corte por até 14 anos e, no pico da reprodução, passar ali até 90% das horas de luz.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas áreas são chamadas de leks: vários machos se reúnem nelas e se exibem para as fêmeas.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas áreas são chamadas de leks: vários machos se reúnem nelas e se exibem para as fêmeas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Essas áreas são chamadas de leks: vários machos se reúnem nelas e se exibem para as fêmeas.\n\n📚 Fontes:\nCestari, Loiselle & Pizo, PLoS ONE (2016): https://doi.org/10.1371/journal.pone.0162943\n📷 Henrique Bitencourt (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-05",
+      "categoria": "papel-ecologico",
+      "curto": "O chão onde os machos se exibem junta sementes: em média 17,6, contra 1,9 em pontos fora das arenas.",
+      "longo": "O estudo contou sementes dentro dos leks, as áreas de exibição. Nas arenas havia 45 espécies de plantas; nos pontos sem arena, 22.",
+      "fontes": [
+        {
+          "titulo": "Cestari & Pizo, Journal of Tropical Ecology (2013)",
+          "url": "https://repositorio.unesp.br/handle/11449/76427",
+          "trecho": "Within leks both parameters increased in courts (45 spp., 17.6 ± 14 seeds) compared with non-court sites (22 spp., 1.9 ± 1.8 seeds)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo no Repositório da Unesp | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245984505/large.jpg",
+          "alt": "Uma ave preta, branca e cinza pousada num galho fino, de perfil, com fundo verde desfocado. As penas brancas da garganta estão estufadas, como uma barba, e os pés são alaranjados.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/143434380"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O chão onde os machos se exibem junta sementes: em média 17,6, contra 1,9 em pontos fora das arenas.",
+          "resposta": "📚 Fonte: Cestari & Pizo, Journal of Tropical Ecology (2013)\nhttps://repositorio.unesp.br/handle/11449/76427\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 O chão onde os machos se exibem junta sementes: em média 17,6, contra 1,9 em pontos fora das arenas.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo contou sementes dentro dos leks, as áreas de exibição. Nas arenas havia 45 espécies de plantas; nos pontos sem arena, 22.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo contou sementes dentro dos leks, as áreas de exibição. Nas arenas havia 45 espécies de plantas; nos pontos sem arena, 22.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo contou sementes dentro dos leks, as áreas de exibição. Nas arenas havia 45 espécies de plantas; nos pontos sem arena, 22.\n\n📚 Fontes:\nCestari & Pizo, Journal of Tropical Ecology (2013): https://repositorio.unesp.br/handle/11449/76427\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-06",
+      "categoria": "alimentacao",
+      "curto": "Na restinga do litoral sul de São Paulo, ela comeu frutos de 58 espécies de plantas, de 30 famílias.",
+      "longo": "Frutos maduros e verdes foram consumidos igualmente. A maioria era do tipo baga.",
+      "fontes": [
+        {
+          "titulo": "Cestari & Pizo, Biota Neotropica (2013)",
+          "url": "https://www.scielo.br/j/bn/a/9fmzSpTq6M5DdfVgQPgzxRr/?lang=en",
+          "trecho": "Manacus manacus consumed 58 species of fruits from 30 different plant families.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610444786/large.jpg",
+          "alt": "Uma ave verde-oliva pousada num galho, vista de lado, com folhas desfocadas na frente de parte do corpo. O bico é curto e os pés são alaranjados.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335975253"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na restinga do litoral sul de São Paulo, ela comeu frutos de 58 espécies de plantas, de 30 famílias.",
+          "resposta": "📚 Fonte: Cestari & Pizo, Biota Neotropica (2013)\nhttps://www.scielo.br/j/bn/a/9fmzSpTq6M5DdfVgQPgzxRr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Na restinga do litoral sul de São Paulo, ela comeu frutos de 58 espécies de plantas, de 30 famílias.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Frutos maduros e verdes foram consumidos igualmente. A maioria era do tipo baga.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Frutos maduros e verdes foram consumidos igualmente. A maioria era do tipo baga.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Frutos maduros e verdes foram consumidos igualmente. A maioria era do tipo baga.\n\n📚 Fontes:\nCestari & Pizo, Biota Neotropica (2013): https://www.scielo.br/j/bn/a/9fmzSpTq6M5DdfVgQPgzxRr/?lang=en\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-07",
+      "categoria": "comportamento",
+      "curto": "Para manter limpa a arena no chão da mata, o macho chega a tirar folhas e detritos 19 vezes por dia.",
+      "longo": "Os autores apontam três motivos: os detritos podem atrapalhar a exibição, o chão limpo pode destacar a plumagem e facilita perceber predadores terrestres.",
+      "fontes": [
+        {
+          "titulo": "Cestari, UNISANTA Bioscience (2016)",
+          "url": "https://periodicos.unisanta.br/BIO/article/download/273/272",
+          "trecho": "Na EEJI, a frequência diária deste comportamento pode atingir 19 vezes",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados; EEJI = Estação Ecológica de Juréia-Itatins (SP) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449924582/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho com musgo, com um pedaço de fruto vermelho no bico. Tem o alto da cabeça e as asas pretos, a garganta e o peito brancos, a barriga cinza e os pés alaranjados, um deles com uma anilha.\n\nFoto: Henrique Bitencourt (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/251451899"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Para manter limpa a arena no chão da mata, o macho chega a tirar folhas e detritos 19 vezes por dia.",
+          "resposta": "📚 Fonte: Cestari, UNISANTA Bioscience (2016)\nhttps://periodicos.unisanta.br/BIO/article/download/273/272\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Henrique Bitencourt (CC BY-SA)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Para manter limpa a arena no chão da mata, o macho chega a tirar folhas e detritos 19 vezes por dia.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores apontam três motivos: os detritos podem atrapalhar a exibição, o chão limpo pode destacar a plumagem e facilita perceber predadores terrestres.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores apontam três motivos: os detritos podem atrapalhar a exibição, o chão limpo pode destacar a plumagem e facilita perceber predadores terrestres.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores apontam três motivos: os detritos podem atrapalhar a exibição, o chão limpo pode destacar a plumagem e facilita perceber predadores terrestres.\n\n📚 Fontes:\nCestari, UNISANTA Bioscience (2016): https://periodicos.unisanta.br/BIO/article/download/273/272\n📷 Henrique Bitencourt (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-08",
+      "categoria": "reproducao",
+      "curto": "Na ilha de Trinidad, mais de 95% dos ninhos achados num estudo ficavam nas margens de riachos e valas ou perto delas.",
+      "longo": "Muitos pendiam sobre a água. A parte de fora do ninho era feita de raízes finas e de filamentos pretos de fungo.",
+      "fontes": [
+        {
+          "titulo": "Snow, Zoologica (1962)",
+          "url": "https://doi.org/10.5962/p.203324",
+          "trecho": "Over 95% of all the nests found were on or near the banks of streams or gullies, many of them overhanging the water.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Snow 1962, seção sobre o ninho"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245984505/large.jpg",
+          "alt": "Uma ave preta, branca e cinza pousada num galho fino, de perfil, com fundo verde desfocado. As penas brancas da garganta estão estufadas, como uma barba, e os pés são alaranjados.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/143434380"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na ilha de Trinidad, mais de 95% dos ninhos achados num estudo ficavam nas margens de riachos e valas ou perto delas.",
+          "resposta": "📚 Fonte: Snow, Zoologica (1962)\nhttps://doi.org/10.5962/p.203324\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Na ilha de Trinidad, mais de 95% dos ninhos achados num estudo ficavam nas margens de riachos e valas ou perto delas.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos pendiam sobre a água. A parte de fora do ninho era feita de raízes finas e de filamentos pretos de fungo.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos pendiam sobre a água. A parte de fora do ninho era feita de raízes finas e de filamentos pretos de fungo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Muitos pendiam sobre a água. A parte de fora do ninho era feita de raízes finas e de filamentos pretos de fungo.\n\n📚 Fontes:\nSnow, Zoologica (1962): https://doi.org/10.5962/p.203324\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-09",
+      "categoria": "comportamento",
+      "curto": "Os machos jovens treinam a exibição por pouco tempo nas arenas dos adultos, geralmente quando estes saem para comer.",
+      "longo": "O registro é do litoral sul de São Paulo. Segundo o estudo, os machos jovens ainda não atraem as fêmeas.",
+      "fontes": [
+        {
+          "titulo": "Cestari, UNISANTA Bioscience (2016)",
+          "url": "https://periodicos.unisanta.br/BIO/article/download/273/272",
+          "trecho": "são oportunistas e praticam suas manobras por breves períodos em arenas de machos adultos, geralmente quando saem da área de lek para se alimentar",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Exibição dos machos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610444786/large.jpg",
+          "alt": "Uma ave verde-oliva pousada num galho, vista de lado, com folhas desfocadas na frente de parte do corpo. O bico é curto e os pés são alaranjados.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335975253"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos jovens treinam a exibição por pouco tempo nas arenas dos adultos, geralmente quando estes saem para comer.",
+          "resposta": "📚 Fonte: Cestari, UNISANTA Bioscience (2016)\nhttps://periodicos.unisanta.br/BIO/article/download/273/272\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Os machos jovens treinam a exibição por pouco tempo nas arenas dos adultos, geralmente quando estes saem para comer.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro é do litoral sul de São Paulo. Segundo o estudo, os machos jovens ainda não atraem as fêmeas.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro é do litoral sul de São Paulo. Segundo o estudo, os machos jovens ainda não atraem as fêmeas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro é do litoral sul de São Paulo. Segundo o estudo, os machos jovens ainda não atraem as fêmeas.\n\n📚 Fontes:\nCestari, UNISANTA Bioscience (2016): https://periodicos.unisanta.br/BIO/article/download/273/272\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-10",
+      "categoria": "aparencia",
+      "curto": "Até os dois anos, o macho é esverdeado e praticamente não dá para distingui-lo da fêmea.",
+      "longo": "O macho adulto tem preto nas asas, na nuca e na cauda, branco no pescoço e na garganta e cinza no peito. Os pés são alaranjados nos dois sexos.",
+      "fontes": [
+        {
+          "titulo": "Cestari, UNISANTA Bioscience (2016)",
+          "url": "https://periodicos.unisanta.br/BIO/article/download/273/272",
+          "trecho": "Machos jovens, com até dois anos, e fêmeas são praticamente indistinguíveis: eles possuem coloração esverdeada uniforme por todo o corpo",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449924582/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho com musgo, com um pedaço de fruto vermelho no bico. Tem o alto da cabeça e as asas pretos, a garganta e o peito brancos, a barriga cinza e os pés alaranjados, um deles com uma anilha.\n\nFoto: Henrique Bitencourt (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/251451899"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Até os dois anos, o macho é esverdeado e praticamente não dá para distingui-lo da fêmea.",
+          "resposta": "📚 Fonte: Cestari, UNISANTA Bioscience (2016)\nhttps://periodicos.unisanta.br/BIO/article/download/273/272\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Henrique Bitencourt (CC BY-SA)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Até os dois anos, o macho é esverdeado e praticamente não dá para distingui-lo da fêmea.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho adulto tem preto nas asas, na nuca e na cauda, branco no pescoço e na garganta e cinza no peito. Os pés são alaranjados nos dois sexos.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho adulto tem preto nas asas, na nuca e na cauda, branco no pescoço e na garganta e cinza no peito. Os pés são alaranjados nos dois sexos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho adulto tem preto nas asas, na nuca e na cauda, branco no pescoço e na garganta e cinza no peito. Os pés são alaranjados nos dois sexos.\n\n📚 Fontes:\nCestari, UNISANTA Bioscience (2016): https://periodicos.unisanta.br/BIO/article/download/273/272\n📷 Henrique Bitencourt (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-11",
+      "categoria": "papel-ecologico",
+      "curto": "Fêmeas e machos jovens podem levar sementes a até 455 metros; os machos adultos, a 262 metros.",
+      "longo": "Elas e os jovens percorrem distâncias maiores: as fêmeas visitam machos em diferentes áreas de exibição, e os jovens vão treinar nas arenas.",
+      "fontes": [
+        {
+          "titulo": "Cestari, UNISANTA Bioscience (2016)",
+          "url": "https://periodicos.unisanta.br/BIO/article/download/273/272",
+          "trecho": "as fêmeas e machos jovens possuem um maior potencial para dispersar sementes para locais mais distantes (455 m) do que os machos adultos (262 m)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Citando Cestari & Pizo 2013b"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245984505/large.jpg",
+          "alt": "Uma ave preta, branca e cinza pousada num galho fino, de perfil, com fundo verde desfocado. As penas brancas da garganta estão estufadas, como uma barba, e os pés são alaranjados.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/143434380"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Fêmeas e machos jovens podem levar sementes a até 455 metros; os machos adultos, a 262 metros.",
+          "resposta": "📚 Fonte: Cestari, UNISANTA Bioscience (2016)\nhttps://periodicos.unisanta.br/BIO/article/download/273/272\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Fêmeas e machos jovens podem levar sementes a até 455 metros; os machos adultos, a 262 metros.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas e os jovens percorrem distâncias maiores: as fêmeas visitam machos em diferentes áreas de exibição, e os jovens vão treinar nas arenas.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas e os jovens percorrem distâncias maiores: as fêmeas visitam machos em diferentes áreas de exibição, e os jovens vão treinar nas arenas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas e os jovens percorrem distâncias maiores: as fêmeas visitam machos em diferentes áreas de exibição, e os jovens vão treinar nas arenas.\n\n📚 Fontes:\nCestari, UNISANTA Bioscience (2016): https://periodicos.unisanta.br/BIO/article/download/273/272\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-12",
+      "categoria": "curiosidade",
+      "curto": "As áreas onde os machos se reúnem para se exibir podem durar mais de 40 anos no mesmo lugar.",
+      "longo": "Isso vale desde que não haja perturbação intensa. No litoral sul de São Paulo, as 10 áreas estudadas tinham de 2 a 7 machos residentes.",
+      "fontes": [
+        {
+          "titulo": "Cestari, Loiselle & Pizo, PLoS ONE (2016)",
+          "url": "https://doi.org/10.1371/journal.pone.0162943",
+          "trecho": "lek areas may persist for more than 40 years",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Cestari, UNISANTA Bioscience (2016)",
+          "url": "https://periodicos.unisanta.br/BIO/article/download/273/272",
+          "trecho": "Foram amostrados 10 leks com áreas entre 10 a 3221 m2 e que possuíam entre 2 a 7 machos residentes",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PLoS ONE (40 anos); UNISANTA: ressalva da perturbação e número de machos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610444786/large.jpg",
+          "alt": "Uma ave verde-oliva pousada num galho, vista de lado, com folhas desfocadas na frente de parte do corpo. O bico é curto e os pés são alaranjados.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335975253"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As áreas onde os machos se reúnem para se exibir podem durar mais de 40 anos no mesmo lugar.",
+          "resposta": "📚 Fonte: Cestari, Loiselle & Pizo, PLoS ONE (2016)\nhttps://doi.org/10.1371/journal.pone.0162943\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 As áreas onde os machos se reúnem para se exibir podem durar mais de 40 anos no mesmo lugar.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso vale desde que não haja perturbação intensa. No litoral sul de São Paulo, as 10 áreas estudadas tinham de 2 a 7 machos residentes.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso vale desde que não haja perturbação intensa. No litoral sul de São Paulo, as 10 áreas estudadas tinham de 2 a 7 machos residentes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso vale desde que não haja perturbação intensa. No litoral sul de São Paulo, as 10 áreas estudadas tinham de 2 a 7 machos residentes.\n\n📚 Fontes:\nCestari, Loiselle & Pizo, PLoS ONE (2016): https://doi.org/10.1371/journal.pone.0162943\nCestari, UNISANTA Bioscience (2016): https://periodicos.unisanta.br/BIO/article/download/273/272\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-13",
+      "categoria": "ciencia",
+      "curto": "Num estudo em Trinidad, 89% dos machos adultos sobreviviam de um ano para o outro, mas só 19% dos ninhos davam certo.",
+      "longo": "A sobrevivência era bem maior que a de qualquer outro passarinho com taxa conhecida na época, 1962. Cada fêmea costumava começar de 2 a 4 ninhos por estação.",
+      "fontes": [
+        {
+          "titulo": "Snow, Zoologica (1962)",
+          "url": "https://doi.org/10.5962/p.203324",
+          "trecho": "Only 19% of nests started produced fledged young. Females usually start 2-4 nests per season.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Snow, Zoologica (1962)",
+          "url": "https://doi.org/10.5962/p.203324",
+          "trecho": "The annual survival of adult males was 89%",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Snow 1962, resumo e seção de sobrevivência"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449924582/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho com musgo, com um pedaço de fruto vermelho no bico. Tem o alto da cabeça e as asas pretos, a garganta e o peito brancos, a barriga cinza e os pés alaranjados, um deles com uma anilha.\n\nFoto: Henrique Bitencourt (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/251451899"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Trinidad, 89% dos machos adultos sobreviviam de um ano para o outro, mas só 19% dos ninhos davam certo.",
+          "resposta": "📚 Fonte: Snow, Zoologica (1962)\nhttps://doi.org/10.5962/p.203324\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Henrique Bitencourt (CC BY-SA)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Num estudo em Trinidad, 89% dos machos adultos sobreviviam de um ano para o outro, mas só 19% dos ninhos davam certo.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A sobrevivência era bem maior que a de qualquer outro passarinho com taxa conhecida na época, 1962. Cada fêmea costumava começar de 2 a 4 ninhos por estação.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A sobrevivência era bem maior que a de qualquer outro passarinho com taxa conhecida na época, 1962. Cada fêmea costumava começar de 2 a 4 ninhos por estação.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A sobrevivência era bem maior que a de qualquer outro passarinho com taxa conhecida na época, 1962. Cada fêmea costumava começar de 2 a 4 ninhos por estação.\n\n📚 Fontes:\nSnow, Zoologica (1962): https://doi.org/10.5962/p.203324\nSnow, Zoologica (1962): https://doi.org/10.5962/p.203324\n📷 Henrique Bitencourt (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-14",
+      "categoria": "comportamento",
+      "curto": "Para atrair a fêmea que visita o vizinho, o macho faz com as asas um som de grunhido, como o de um ventilador no máximo.",
+      "longo": "Ele fica pousado, com a cabeça baixa e o pescoço retraído, e bate as asas com força bem perto do corpo.",
+      "fontes": [
+        {
+          "titulo": "Cestari, UNISANTA Bioscience (2016)",
+          "url": "https://periodicos.unisanta.br/BIO/article/download/273/272",
+          "trecho": "O som emitido ao bater das asas é semelhante a um grunhido ou ventilador ligado em sua potência máxima.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Manobra \"fanning\", seção Exibição dos machos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245984505/large.jpg",
+          "alt": "Uma ave preta, branca e cinza pousada num galho fino, de perfil, com fundo verde desfocado. As penas brancas da garganta estão estufadas, como uma barba, e os pés são alaranjados.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/143434380"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Para atrair a fêmea que visita o vizinho, o macho faz com as asas um som de grunhido, como o de um ventilador no máximo.",
+          "resposta": "📚 Fonte: Cestari, UNISANTA Bioscience (2016)\nhttps://periodicos.unisanta.br/BIO/article/download/273/272\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Para atrair a fêmea que visita o vizinho, o macho faz com as asas um som de grunhido, como o de um ventilador no máximo.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele fica pousado, com a cabeça baixa e o pescoço retraído, e bate as asas com força bem perto do corpo.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele fica pousado, com a cabeça baixa e o pescoço retraído, e bate as asas com força bem perto do corpo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele fica pousado, com a cabeça baixa e o pescoço retraído, e bate as asas com força bem perto do corpo.\n\n📚 Fontes:\nCestari, UNISANTA Bioscience (2016): https://periodicos.unisanta.br/BIO/article/download/273/272\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-15",
+      "categoria": "alimentacao",
+      "curto": "Com 15 a 18 gramas, ela engole inteiros frutos de até 12 milímetros de diâmetro.",
+      "longo": "Os tangarás, grupo dela, têm a boca larga em relação ao corpo, o que permite engolir os frutos inteiros. Muitos são apanhados em voos curtos.",
+      "fontes": [
+        {
+          "titulo": "Cestari & Pizo, Biota Neotropica (2013)",
+          "url": "https://www.scielo.br/j/bn/a/9fmzSpTq6M5DdfVgQPgzxRr/?lang=en",
+          "trecho": "Fruits up to 12 mm in diameter were swallowed whole.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Cestari & Pizo, Biota Neotropica (2013)",
+          "url": "https://www.scielo.br/j/bn/a/9fmzSpTq6M5DdfVgQPgzxRr/?lang=en",
+          "trecho": "Manacus manacus and other manakins have a wide gape in relation to their body size",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo, métodos (15-18 g) e discussão"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610444786/large.jpg",
+          "alt": "Uma ave verde-oliva pousada num galho, vista de lado, com folhas desfocadas na frente de parte do corpo. O bico é curto e os pés são alaranjados.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335975253"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Com 15 a 18 gramas, ela engole inteiros frutos de até 12 milímetros de diâmetro.",
+          "resposta": "📚 Fonte: Cestari & Pizo, Biota Neotropica (2013)\nhttps://www.scielo.br/j/bn/a/9fmzSpTq6M5DdfVgQPgzxRr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Com 15 a 18 gramas, ela engole inteiros frutos de até 12 milímetros de diâmetro.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os tangarás, grupo dela, têm a boca larga em relação ao corpo, o que permite engolir os frutos inteiros. Muitos são apanhados em voos curtos.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os tangarás, grupo dela, têm a boca larga em relação ao corpo, o que permite engolir os frutos inteiros. Muitos são apanhados em voos curtos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os tangarás, grupo dela, têm a boca larga em relação ao corpo, o que permite engolir os frutos inteiros. Muitos são apanhados em voos curtos.\n\n📚 Fontes:\nCestari & Pizo, Biota Neotropica (2013): https://www.scielo.br/j/bn/a/9fmzSpTq6M5DdfVgQPgzxRr/?lang=en\nCestari & Pizo, Biota Neotropica (2013): https://www.scielo.br/j/bn/a/9fmzSpTq6M5DdfVgQPgzxRr/?lang=en\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-16",
+      "categoria": "reproducao",
+      "curto": "Só a fêmea cuida dos filhotes, geralmente dois.",
+      "longo": "Os machos podem acasalar com várias fêmeas na mesma estação. Os estudiosos ligam isso à fartura de frutos nas regiões tropicais, que permite à fêmea criar os filhotes sozinha.",
+      "fontes": [
+        {
+          "titulo": "Cestari, UNISANTA Bioscience (2016)",
+          "url": "https://periodicos.unisanta.br/BIO/article/download/273/272",
+          "trecho": "os machos podem acasalar com várias fêmeas em uma única estação reprodutiva e somente as fêmeas cuidam dos filhotes (geralmente dois)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução, citando Snow 1981"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449924582/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho com musgo, com um pedaço de fruto vermelho no bico. Tem o alto da cabeça e as asas pretos, a garganta e o peito brancos, a barriga cinza e os pés alaranjados, um deles com uma anilha.\n\nFoto: Henrique Bitencourt (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/251451899"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Só a fêmea cuida dos filhotes, geralmente dois.",
+          "resposta": "📚 Fonte: Cestari, UNISANTA Bioscience (2016)\nhttps://periodicos.unisanta.br/BIO/article/download/273/272\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Henrique Bitencourt (CC BY-SA)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Só a fêmea cuida dos filhotes, geralmente dois.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos podem acasalar com várias fêmeas na mesma estação. Os estudiosos ligam isso à fartura de frutos nas regiões tropicais, que permite à fêmea criar os filhotes sozinha.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos podem acasalar com várias fêmeas na mesma estação. Os estudiosos ligam isso à fartura de frutos nas regiões tropicais, que permite à fêmea criar os filhotes sozinha.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos podem acasalar com várias fêmeas na mesma estação. Os estudiosos ligam isso à fartura de frutos nas regiões tropicais, que permite à fêmea criar os filhotes sozinha.\n\n📚 Fontes:\nCestari, UNISANTA Bioscience (2016): https://periodicos.unisanta.br/BIO/article/download/273/272\n📷 Henrique Bitencourt (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-17",
+      "categoria": "conservacao",
+      "curto": "Ao espalhar sementes, ela pode ajudar a recuperar as restingas, ambiente muitas vezes degradado pelo avanço das cidades.",
+      "longo": "O estudo, feito no litoral sul de São Paulo, diz que a restauração desse ambiente é urgente e que a ave, abundante ali, é uma ajudante importante.",
+      "fontes": [
+        {
+          "titulo": "Cestari & Pizo, Biota Neotropica (2013)",
+          "url": "https://www.scielo.br/j/bn/a/9fmzSpTq6M5DdfVgQPgzxRr/?lang=en",
+          "trecho": "an ecosystem often degraded by urban expansion for which restoration efforts are urgently needed",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Cestari & Pizo, Biota Neotropica (2013)",
+          "url": "https://www.scielo.br/j/bn/a/9fmzSpTq6M5DdfVgQPgzxRr/?lang=en",
+          "trecho": "M. manacus is an important helper of restoration efforts",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Parágrafo final da discussão | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245984505/large.jpg",
+          "alt": "Uma ave preta, branca e cinza pousada num galho fino, de perfil, com fundo verde desfocado. As penas brancas da garganta estão estufadas, como uma barba, e os pés são alaranjados.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/143434380"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao espalhar sementes, ela pode ajudar a recuperar as restingas, ambiente muitas vezes degradado pelo avanço das cidades.",
+          "resposta": "📚 Fonte: Cestari & Pizo, Biota Neotropica (2013)\nhttps://www.scielo.br/j/bn/a/9fmzSpTq6M5DdfVgQPgzxRr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Ao espalhar sementes, ela pode ajudar a recuperar as restingas, ambiente muitas vezes degradado pelo avanço das cidades.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, feito no litoral sul de São Paulo, diz que a restauração desse ambiente é urgente e que a ave, abundante ali, é uma ajudante importante.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, feito no litoral sul de São Paulo, diz que a restauração desse ambiente é urgente e que a ave, abundante ali, é uma ajudante importante.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, feito no litoral sul de São Paulo, diz que a restauração desse ambiente é urgente e que a ave, abundante ali, é uma ajudante importante.\n\n📚 Fontes:\nCestari & Pizo, Biota Neotropica (2013): https://www.scielo.br/j/bn/a/9fmzSpTq6M5DdfVgQPgzxRr/?lang=en\nCestari & Pizo, Biota Neotropica (2013): https://www.scielo.br/j/bn/a/9fmzSpTq6M5DdfVgQPgzxRr/?lang=en\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-18",
+      "categoria": "aparencia",
+      "curto": "Na exibição, o macho estufa as penas da garganta, que ficam parecendo uma barba.",
+      "longo": "Ele mede de 10 a 11 centímetros. Em inglês, a espécie se chama White-bearded Manakin, algo como tangará-de-barba-branca.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rendeira",
+          "trecho": "estufando as penas da garganta, fazendo parecer uma barba",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, Reprodução e Características; tradução do nome inglês minha"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610444786/large.jpg",
+          "alt": "Uma ave verde-oliva pousada num galho, vista de lado, com folhas desfocadas na frente de parte do corpo. O bico é curto e os pés são alaranjados.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335975253"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na exibição, o macho estufa as penas da garganta, que ficam parecendo uma barba.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rendeira\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Na exibição, o macho estufa as penas da garganta, que ficam parecendo uma barba.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele mede de 10 a 11 centímetros. Em inglês, a espécie se chama White-bearded Manakin, algo como tangará-de-barba-branca.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele mede de 10 a 11 centímetros. Em inglês, a espécie se chama White-bearded Manakin, algo como tangará-de-barba-branca.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele mede de 10 a 11 centímetros. Em inglês, a espécie se chama White-bearded Manakin, algo como tangará-de-barba-branca.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rendeira\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-19",
+      "categoria": "reproducao",
+      "curto": "O acasalamento acontece sobre um único graveto da arena e dura de 3 a 5 segundos.",
+      "longo": "Antes, o macho pula do chão para o graveto, acima da fêmea, e escorrega para baixo em direção a ela.",
+      "fontes": [
+        {
+          "titulo": "Cestari, UNISANTA Bioscience (2016)",
+          "url": "https://periodicos.unisanta.br/BIO/article/download/273/272",
+          "trecho": "o macho escorrega para baixo em direção à fêmea (“slide down the pole”) e inicia a cópula que ocorre de 3 a 5 segundos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Citando Snow 1962"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449924582/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho com musgo, com um pedaço de fruto vermelho no bico. Tem o alto da cabeça e as asas pretos, a garganta e o peito brancos, a barriga cinza e os pés alaranjados, um deles com uma anilha.\n\nFoto: Henrique Bitencourt (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/251451899"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O acasalamento acontece sobre um único graveto da arena e dura de 3 a 5 segundos.",
+          "resposta": "📚 Fonte: Cestari, UNISANTA Bioscience (2016)\nhttps://periodicos.unisanta.br/BIO/article/download/273/272\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Henrique Bitencourt (CC BY-SA)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 O acasalamento acontece sobre um único graveto da arena e dura de 3 a 5 segundos.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes, o macho pula do chão para o graveto, acima da fêmea, e escorrega para baixo em direção a ela.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes, o macho pula do chão para o graveto, acima da fêmea, e escorrega para baixo em direção a ela.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes, o macho pula do chão para o graveto, acima da fêmea, e escorrega para baixo em direção a ela.\n\n📚 Fontes:\nCestari, UNISANTA Bioscience (2016): https://periodicos.unisanta.br/BIO/article/download/273/272\n📷 Henrique Bitencourt (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-20",
+      "categoria": "conservacao",
+      "curto": "Não está ameaçada no Brasil: é comum na maior parte de onde vive e pouco sensível a mudanças no ambiente.",
+      "longo": "Na avaliação nacional do ICMBio, é Menos Preocupante. Não se conhecem ameaças capazes de levá-la perto da extinção em um futuro próximo.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.28520.2",
+          "trecho": "É comum na maior parte de sua distribuição, sendo pouco sensível a alterações ambientais.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo oficial da ficha SALVE, lido no registro do DOI | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245984505/large.jpg",
+          "alt": "Uma ave preta, branca e cinza pousada num galho fino, de perfil, com fundo verde desfocado. As penas brancas da garganta estão estufadas, como uma barba, e os pés são alaranjados.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/143434380"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Não está ameaçada no Brasil: é comum na maior parte de onde vive e pouco sensível a mudanças no ambiente.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.28520.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Não está ameaçada no Brasil: é comum na maior parte de onde vive e pouco sensível a mudanças no ambiente.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, é Menos Preocupante. Não se conhecem ameaças capazes de levá-la perto da extinção em um futuro próximo.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, é Menos Preocupante. Não se conhecem ameaças capazes de levá-la perto da extinção em um futuro próximo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na avaliação nacional do ICMBio, é Menos Preocupante. Não se conhecem ameaças capazes de levá-la perto da extinção em um futuro próximo.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.28520.2\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendeira-21",
+      "categoria": "como-ajudar",
+      "curto": "Viu uma rendeira? Fotografe e registre no iNaturalist: já são mais de mil registros dela no Brasil.",
+      "longo": "Em dezembro de 2026, a plataforma tinha 1.095 observações verificáveis da espécie no país.",
+      "fontes": [
+        {
+          "titulo": "iNaturalist",
+          "url": "https://api.inaturalist.org/v1/observations?taxon_id=14235&place_id=6878&per_page=0&verifiable=true",
+          "trecho": "{\"total_results\":1095,\"page\":1,\"per_page\":0,\"results\":[]}",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "API do iNaturalist, taxon 14235, Brasil, em 18/12/2026"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610444786/large.jpg",
+          "alt": "Uma ave verde-oliva pousada num galho, vista de lado, com folhas desfocadas na frente de parte do corpo. O bico é curto e os pés são alaranjados.\n\nFoto: Rosario Douglas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335975253"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Viu uma rendeira? Fotografe e registre no iNaturalist: já são mais de mil registros dela no Brasil.",
+          "resposta": "📚 Fonte: iNaturalist\nhttps://api.inaturalist.org/v1/observations?taxon_id=14235&place_id=6878&per_page=0&verifiable=true\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/14235\n📷 Rosario Douglas (CC BY)"
+        },
+        "x": "🐦 Rendeira (Manacus manacus)\n\n💡 Viu uma rendeira? Fotografe e registre no iNaturalist: já são mais de mil registros dela no Brasil.",
+        "threads": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em dezembro de 2026, a plataforma tinha 1.095 observações verificáveis da espécie no país.",
+        "mastodon": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em dezembro de 2026, a plataforma tinha 1.095 observações verificáveis da espécie no país.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendeira\n🔬 Manacus manacus\n🌳 Amazônia · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em dezembro de 2026, a plataforma tinha 1.095 observações verificáveis da espécie no país.\n\n📚 Fontes:\niNaturalist: https://api.inaturalist.org/v1/observations?taxon_id=14235&place_id=6878&per_page=0&verifiable=true\n📷 Rosario Douglas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 14235,
+  "ids": {
+    "jbrj": "227727",
+    "inaturalist": 14235,
+    "wikidata": "Q74588"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 16.7,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Manacus manacus)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 14,
+        "unidade": "anos",
+        "nota": "origem do registro: natureza; qualidade dos dados aceitável; amostra pequena",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "frutos e néctar",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Manacus manacus)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

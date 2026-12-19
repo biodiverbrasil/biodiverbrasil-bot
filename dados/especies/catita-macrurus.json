@@ -1,0 +1,815 @@
+{
+  "id": "catita-macrurus",
+  "nome": "catita",
+  "artigo": "a",
+  "cientifico": "Thylamys macrurus",
+  "grupo": "mamifero",
+  "emoji": "🐾",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "cuíca"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – SALVE",
+      "url": "https://doi.org/10.37002/salve.ficha.23274"
+    },
+    "nota": "Menos Preocupante (LC) na ficha SALVE (avaliação de 2019, publicada em 2021). A pista do SiBBr (EN) é do Livro Vermelho de 2018 (avaliação de 2013) e foi superada. A página da ficha tem bloqueio anti-robô; li o resumo oficial no registro do DOI (OpenAlex). Não aparece na Portaria MMA 1.704/2026 (busca na cópia local em texto). No mundo, é Quase Ameaçada (IUCN). Biomas: ficha SALVE (Cerrado e áreas de cerrado do Pantanal de MS). Não endêmica: também vive no Paraguai. Nomes: Boletim do Museu Goeldi 2021."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338604/large.jpg",
+      "autor": "Thomaz Ricardo Favreto Sinani",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/198754420",
+      "largura": 2048,
+      "altura": 1153,
+      "descricao": "Um marsupial pequeno desce de cabeça para baixo por um arbusto, agarrado ao caule. Tem o dorso cinza-amarronzado, a barriga branca, os olhos grandes e pretos e uma cauda comprida e rosada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338613/large.jpg",
+      "autor": "Thomaz Ricardo Favreto Sinani",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/198754420",
+      "largura": 2048,
+      "altura": 1153,
+      "descricao": "Close de um marsupial pequeno de cabeça para baixo no caule de um arbusto. Aparecem o focinho rosado e pontudo, o olho preto com um contorno escuro, a orelha sem pelos e a mão rosada agarrada ao caule."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "catita-macrurus-01",
+      "categoria": "curiosidade",
+      "curto": "A cauda guarda gordura e fica mais grossa na estação seca.",
+      "longo": "O padrão foi visto em fragmentos de Cerrado no Centro-Oeste do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Melo et al., Mammalia (2019)",
+          "url": "https://doi.org/10.1515/mammalia-2017-0068",
+          "trecho": "The accumulation of fat in the tail also presents a seasonal pattern, with a larger tail diameter in the dry season",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo, lido no registro do DOI (Crossref)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338604/large.jpg",
+          "alt": "Um marsupial pequeno desce de cabeça para baixo por um arbusto, agarrado ao caule. Tem o dorso cinza-amarronzado, a barriga branca, os olhos grandes e pretos e uma cauda comprida e rosada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cauda guarda gordura e fica mais grossa na estação seca.",
+          "resposta": "📚 Fonte: Melo et al., Mammalia (2019)\nhttps://doi.org/10.1515/mammalia-2017-0068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 A cauda guarda gordura e fica mais grossa na estação seca.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O padrão foi visto em fragmentos de Cerrado no Centro-Oeste do Brasil.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O padrão foi visto em fragmentos de Cerrado no Centro-Oeste do Brasil.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O padrão foi visto em fragmentos de Cerrado no Centro-Oeste do Brasil.\n\n📚 Fontes:\nMelo et al., Mammalia (2019): https://doi.org/10.1515/mammalia-2017-0068\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-02",
+      "categoria": "comportamento",
+      "curto": "Solta pelos pesquisadores, ela quase sempre fugiu pelo chão: foram 32 fugas assim e só 7 subindo na árvore mais próxima.",
+      "longo": "O teste foi feito em Mato Grosso do Sul. Mesmo assim, os adultos apareceram mais nas armadilhas postas nas árvores que nas do chão.",
+      "fontes": [
+        {
+          "titulo": "Cáceres et al., Journal of Natural History (2007)",
+          "url": "https://doi.org/10.1080/00222930701520835",
+          "trecho": "with 32 escapes on the ground and seven by climbing into the nearest tree",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados (abundância relativa 0,82 nas arbóreas e 0,46 nas terrestres)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338613/large.jpg",
+          "alt": "Close de um marsupial pequeno de cabeça para baixo no caule de um arbusto. Aparecem o focinho rosado e pontudo, o olho preto com um contorno escuro, a orelha sem pelos e a mão rosada agarrada ao caule.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Solta pelos pesquisadores, ela quase sempre fugiu pelo chão: foram 32 fugas assim e só 7 subindo na árvore mais próxima.",
+          "resposta": "📚 Fonte: Cáceres et al., Journal of Natural History (2007)\nhttps://doi.org/10.1080/00222930701520835\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Solta pelos pesquisadores, ela quase sempre fugiu pelo chão: foram 32 fugas assim e só 7 subindo na árvore mais próxima.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O teste foi feito em Mato Grosso do Sul. Mesmo assim, os adultos apareceram mais nas armadilhas postas nas árvores que nas do chão.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O teste foi feito em Mato Grosso do Sul. Mesmo assim, os adultos apareceram mais nas armadilhas postas nas árvores que nas do chão.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O teste foi feito em Mato Grosso do Sul. Mesmo assim, os adultos apareceram mais nas armadilhas postas nas árvores que nas do chão.\n\n📚 Fontes:\nCáceres et al., Journal of Natural History (2007): https://doi.org/10.1080/00222930701520835\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-03",
+      "categoria": "habitat",
+      "curto": "No Brasil, só é conhecida em Mato Grosso do Sul; fora daqui, vive no leste do Paraguai.",
+      "longo": "Em Mato Grosso do Sul, ocorre no Cerrado e nas áreas de cerrado do Pantanal.",
+      "fontes": [
+        {
+          "titulo": "Astúa, Handbook of the Mammals of the World (2015)",
+          "url": "https://doi.org/10.5281/zenodo.6685333",
+          "trecho": "Distribution. S Brazil (Mato Grosso do Sul) and E Paraguay.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.23274",
+          "trecho": "é registrado no Cerrado e nas áreas de cerrado do Pantanal do Mato Grosso do Sul",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Handbook of the Mammals of the World e resumo da ficha SALVE"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338604/large.jpg",
+          "alt": "Um marsupial pequeno desce de cabeça para baixo por um arbusto, agarrado ao caule. Tem o dorso cinza-amarronzado, a barriga branca, os olhos grandes e pretos e uma cauda comprida e rosada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, só é conhecida em Mato Grosso do Sul; fora daqui, vive no leste do Paraguai.",
+          "resposta": "📚 Fonte: Astúa, Handbook of the Mammals of the World (2015)\nhttps://doi.org/10.5281/zenodo.6685333\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 No Brasil, só é conhecida em Mato Grosso do Sul; fora daqui, vive no leste do Paraguai.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Mato Grosso do Sul, ocorre no Cerrado e nas áreas de cerrado do Pantanal.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Mato Grosso do Sul, ocorre no Cerrado e nas áreas de cerrado do Pantanal.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Mato Grosso do Sul, ocorre no Cerrado e nas áreas de cerrado do Pantanal.\n\n📚 Fontes:\nAstúa, Handbook of the Mammals of the World (2015): https://doi.org/10.5281/zenodo.6685333\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.23274\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-04",
+      "categoria": "reproducao",
+      "curto": "É um marsupial, mas a fêmea não tem a bolsa onde outras espécies do grupo carregam os filhotes.",
+      "longo": "Essa bolsa se chama marsúpio. No Pantanal, uma fêmea foi capturada com as mamas desenvolvidas em fevereiro e março de 2012.",
+      "fontes": [
+        {
+          "titulo": "Boletim do Museu Paraense Emílio Goeldi (2021)",
+          "url": "https://boletimcn.museu-goeldi.br/bcnaturais/article/view/813",
+          "trecho": "As fêmeas não possuem marsúpio",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Bol. Mus. Goeldi 16(3), ficha da espécie | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338613/large.jpg",
+          "alt": "Close de um marsupial pequeno de cabeça para baixo no caule de um arbusto. Aparecem o focinho rosado e pontudo, o olho preto com um contorno escuro, a orelha sem pelos e a mão rosada agarrada ao caule.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É um marsupial, mas a fêmea não tem a bolsa onde outras espécies do grupo carregam os filhotes.",
+          "resposta": "📚 Fonte: Boletim do Museu Paraense Emílio Goeldi (2021)\nhttps://boletimcn.museu-goeldi.br/bcnaturais/article/view/813\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 É um marsupial, mas a fêmea não tem a bolsa onde outras espécies do grupo carregam os filhotes.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa bolsa se chama marsúpio. No Pantanal, uma fêmea foi capturada com as mamas desenvolvidas em fevereiro e março de 2012.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa bolsa se chama marsúpio. No Pantanal, uma fêmea foi capturada com as mamas desenvolvidas em fevereiro e março de 2012.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa bolsa se chama marsúpio. No Pantanal, uma fêmea foi capturada com as mamas desenvolvidas em fevereiro e março de 2012.\n\n📚 Fontes:\nBoletim do Museu Paraense Emílio Goeldi (2021): https://boletimcn.museu-goeldi.br/bcnaturais/article/view/813\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-05",
+      "categoria": "ciencia",
+      "curto": "Um estudo publicado em 2007 ampliou em cerca de 350 quilômetros a área onde ela era conhecida no Cerrado.",
+      "longo": "A ampliação foi para o norte e o leste, perto das divisas com Goiás e Minas Gerais.",
+      "fontes": [
+        {
+          "titulo": "Cáceres et al., Journal of Natural History (2007)",
+          "url": "https://doi.org/10.1080/00222930701520835",
+          "trecho": "The range expansion of T. macrurus reported here is of about 350 km north and eastward in the Brazilian Cerrado",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Discussão do artigo | validador: inacessível: só o resumo abriu; ele confirma a ampliação da área, mas não os 350 km nem as divisas com Goiás e Minas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338604/large.jpg",
+          "alt": "Um marsupial pequeno desce de cabeça para baixo por um arbusto, agarrado ao caule. Tem o dorso cinza-amarronzado, a barriga branca, os olhos grandes e pretos e uma cauda comprida e rosada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo publicado em 2007 ampliou em cerca de 350 quilômetros a área onde ela era conhecida no Cerrado.",
+          "resposta": "📚 Fonte: Cáceres et al., Journal of Natural History (2007)\nhttps://doi.org/10.1080/00222930701520835\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Um estudo publicado em 2007 ampliou em cerca de 350 quilômetros a área onde ela era conhecida no Cerrado.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ampliação foi para o norte e o leste, perto das divisas com Goiás e Minas Gerais.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ampliação foi para o norte e o leste, perto das divisas com Goiás e Minas Gerais.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ampliação foi para o norte e o leste, perto das divisas com Goiás e Minas Gerais.\n\n📚 Fontes:\nCáceres et al., Journal of Natural History (2007): https://doi.org/10.1080/00222930701520835\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-06",
+      "categoria": "alimentacao",
+      "curto": "Insetos e outros artrópodes apareceram em todas as amostras de fezes analisadas num estudo; sementes, só em 10,3%.",
+      "longo": "O cardápio incluía cupins, besouros, baratas, aracnídeos e himenópteros, o grupo das formigas, abelhas e vespas.",
+      "fontes": [
+        {
+          "titulo": "Melo et al., Mammalia (2019)",
+          "url": "https://doi.org/10.1515/mammalia-2017-0068",
+          "trecho": "Arthropods were recorded in all samples and seeds in 10.3%",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo no registro do DOI; itens também no Bol. Mus. Goeldi 2021 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338613/large.jpg",
+          "alt": "Close de um marsupial pequeno de cabeça para baixo no caule de um arbusto. Aparecem o focinho rosado e pontudo, o olho preto com um contorno escuro, a orelha sem pelos e a mão rosada agarrada ao caule.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Insetos e outros artrópodes apareceram em todas as amostras de fezes analisadas num estudo; sementes, só em 10,3%.",
+          "resposta": "📚 Fonte: Melo et al., Mammalia (2019)\nhttps://doi.org/10.1515/mammalia-2017-0068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Insetos e outros artrópodes apareceram em todas as amostras de fezes analisadas num estudo; sementes, só em 10,3%.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio incluía cupins, besouros, baratas, aracnídeos e himenópteros, o grupo das formigas, abelhas e vespas.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio incluía cupins, besouros, baratas, aracnídeos e himenópteros, o grupo das formigas, abelhas e vespas.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio incluía cupins, besouros, baratas, aracnídeos e himenópteros, o grupo das formigas, abelhas e vespas.\n\n📚 Fontes:\nMelo et al., Mammalia (2019): https://doi.org/10.1515/mammalia-2017-0068\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-07",
+      "categoria": "recorde",
+      "curto": "É apontada como a maior espécie do seu gênero, mesmo pesando só de 30 a 57 gramas.",
+      "longo": "O corpo, com a cabeça, mede de 10,1 a 13,5 centímetros, e a cauda, de 13,2 a 15,4.",
+      "fontes": [
+        {
+          "titulo": "Astúa, Handbook of the Mammals of the World (2015)",
+          "url": "https://doi.org/10.5281/zenodo.6685333",
+          "trecho": "weight 30-57 g. The Paraguayan Fat-tailed Opossum is the largest species in the genus.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Handbook of the Mammals of the World, vol. 5; outras fontes mostram sobreposição de tamanho, por isso \"apontada\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338604/large.jpg",
+          "alt": "Um marsupial pequeno desce de cabeça para baixo por um arbusto, agarrado ao caule. Tem o dorso cinza-amarronzado, a barriga branca, os olhos grandes e pretos e uma cauda comprida e rosada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É apontada como a maior espécie do seu gênero, mesmo pesando só de 30 a 57 gramas.",
+          "resposta": "📚 Fonte: Astúa, Handbook of the Mammals of the World (2015)\nhttps://doi.org/10.5281/zenodo.6685333\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 É apontada como a maior espécie do seu gênero, mesmo pesando só de 30 a 57 gramas.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo, com a cabeça, mede de 10,1 a 13,5 centímetros, e a cauda, de 13,2 a 15,4.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo, com a cabeça, mede de 10,1 a 13,5 centímetros, e a cauda, de 13,2 a 15,4.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo, com a cabeça, mede de 10,1 a 13,5 centímetros, e a cauda, de 13,2 a 15,4.\n\n📚 Fontes:\nAstúa, Handbook of the Mammals of the World (2015): https://doi.org/10.5281/zenodo.6685333\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-08",
+      "categoria": "reproducao",
+      "curto": "Num estudo em Mato Grosso do Sul, quase todos os jovens foram capturados na estação chuvosa: 32, contra 1 na seca.",
+      "longo": "Para especialistas, isso sugere que os filhotes nascem, desmamam e começam a se espalhar na época das chuvas.",
+      "fontes": [
+        {
+          "titulo": "Cáceres et al., Journal of Natural History (2007)",
+          "url": "https://doi.org/10.1080/00222930701520835",
+          "trecho": "Only one juvenile was captured in the dry season (July 2004) and most of them during the wet season",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Astúa, Handbook of the Mammals of the World (2015)",
+          "url": "https://doi.org/10.5281/zenodo.6685333",
+          "trecho": "strongly suggested a breeding season associated with the wet season",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cáceres 2007, Resultados (N=32); interpretação em Astúa 2015"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338613/large.jpg",
+          "alt": "Close de um marsupial pequeno de cabeça para baixo no caule de um arbusto. Aparecem o focinho rosado e pontudo, o olho preto com um contorno escuro, a orelha sem pelos e a mão rosada agarrada ao caule.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Mato Grosso do Sul, quase todos os jovens foram capturados na estação chuvosa: 32, contra 1 na seca.",
+          "resposta": "📚 Fonte: Cáceres et al., Journal of Natural History (2007)\nhttps://doi.org/10.1080/00222930701520835\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Num estudo em Mato Grosso do Sul, quase todos os jovens foram capturados na estação chuvosa: 32, contra 1 na seca.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para especialistas, isso sugere que os filhotes nascem, desmamam e começam a se espalhar na época das chuvas.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para especialistas, isso sugere que os filhotes nascem, desmamam e começam a se espalhar na época das chuvas.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para especialistas, isso sugere que os filhotes nascem, desmamam e começam a se espalhar na época das chuvas.\n\n📚 Fontes:\nCáceres et al., Journal of Natural History (2007): https://doi.org/10.1080/00222930701520835\nAstúa, Handbook of the Mammals of the World (2015): https://doi.org/10.5281/zenodo.6685333\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-09",
+      "categoria": "aparencia",
+      "curto": "Uma faixa estreita de pelos escuros contorna os olhos, e o dorso cinza tem três tons.",
+      "longo": "No meio das costas há uma faixa cinza-escura bem visível. A barriga é branco-amarelada.",
+      "fontes": [
+        {
+          "titulo": "Boletim do Museu Paraense Emílio Goeldi (2021)",
+          "url": "https://boletimcn.museu-goeldi.br/bcnaturais/article/view/813",
+          "trecho": "Essa catita apresenta uma estreita faixa de pelos escurecidos ao redor dos olhos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Bol. Mus. Goeldi 2021, ficha da espécie"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338604/large.jpg",
+          "alt": "Um marsupial pequeno desce de cabeça para baixo por um arbusto, agarrado ao caule. Tem o dorso cinza-amarronzado, a barriga branca, os olhos grandes e pretos e uma cauda comprida e rosada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma faixa estreita de pelos escuros contorna os olhos, e o dorso cinza tem três tons.",
+          "resposta": "📚 Fonte: Boletim do Museu Paraense Emílio Goeldi (2021)\nhttps://boletimcn.museu-goeldi.br/bcnaturais/article/view/813\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Uma faixa estreita de pelos escuros contorna os olhos, e o dorso cinza tem três tons.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No meio das costas há uma faixa cinza-escura bem visível. A barriga é branco-amarelada.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No meio das costas há uma faixa cinza-escura bem visível. A barriga é branco-amarelada.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No meio das costas há uma faixa cinza-escura bem visível. A barriga é branco-amarelada.\n\n📚 Fontes:\nBoletim do Museu Paraense Emílio Goeldi (2021): https://boletimcn.museu-goeldi.br/bcnaturais/article/view/813\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-10",
+      "categoria": "comportamento",
+      "curto": "Ela sobe em árvores de vez em quando, o que não se vê nas outras duas espécies do gênero no Brasil.",
+      "longo": "As parentes brasileiras, Thylamys velutinus e Thylamys karimii, têm a ponta da cauda e os dedos mais curtos, sem adaptações para escalar.",
+      "fontes": [
+        {
+          "titulo": "Cáceres et al., Journal of Natural History (2007)",
+          "url": "https://doi.org/10.1080/00222930701520835",
+          "trecho": "it is capable of climbing trees occasionally. This pattern is not found in other congeneric species in Brazil",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Discussão do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338613/large.jpg",
+          "alt": "Close de um marsupial pequeno de cabeça para baixo no caule de um arbusto. Aparecem o focinho rosado e pontudo, o olho preto com um contorno escuro, a orelha sem pelos e a mão rosada agarrada ao caule.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela sobe em árvores de vez em quando, o que não se vê nas outras duas espécies do gênero no Brasil.",
+          "resposta": "📚 Fonte: Cáceres et al., Journal of Natural History (2007)\nhttps://doi.org/10.1080/00222930701520835\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Ela sobe em árvores de vez em quando, o que não se vê nas outras duas espécies do gênero no Brasil.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As parentes brasileiras, Thylamys velutinus e Thylamys karimii, têm a ponta da cauda e os dedos mais curtos, sem adaptações para escalar.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As parentes brasileiras, Thylamys velutinus e Thylamys karimii, têm a ponta da cauda e os dedos mais curtos, sem adaptações para escalar.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As parentes brasileiras, Thylamys velutinus e Thylamys karimii, têm a ponta da cauda e os dedos mais curtos, sem adaptações para escalar.\n\n📚 Fontes:\nCáceres et al., Journal of Natural History (2007): https://doi.org/10.1080/00222930701520835\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-11",
+      "categoria": "ciencia",
+      "curto": "Um piolho que só era conhecido em roedores foi achado nela.",
+      "longo": "O piolho é o Gyropus lenti lenti. O mesmo estudo, em Mato Grosso do Sul, também fez o primeiro registro do carrapato Argas miniatus na espécie.",
+      "fontes": [
+        {
+          "titulo": "Cáceres et al., Journal of Natural History (2007)",
+          "url": "https://doi.org/10.1080/00222930701520835",
+          "trecho": "T. macrurus is a newly recorded host for G. lenti lenti, since these lice have only been reported in rodents",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados (6 animais analisados) e discussão"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338604/large.jpg",
+          "alt": "Um marsupial pequeno desce de cabeça para baixo por um arbusto, agarrado ao caule. Tem o dorso cinza-amarronzado, a barriga branca, os olhos grandes e pretos e uma cauda comprida e rosada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um piolho que só era conhecido em roedores foi achado nela.",
+          "resposta": "📚 Fonte: Cáceres et al., Journal of Natural History (2007)\nhttps://doi.org/10.1080/00222930701520835\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Um piolho que só era conhecido em roedores foi achado nela.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O piolho é o Gyropus lenti lenti. O mesmo estudo, em Mato Grosso do Sul, também fez o primeiro registro do carrapato Argas miniatus na espécie.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O piolho é o Gyropus lenti lenti. O mesmo estudo, em Mato Grosso do Sul, também fez o primeiro registro do carrapato Argas miniatus na espécie.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O piolho é o Gyropus lenti lenti. O mesmo estudo, em Mato Grosso do Sul, também fez o primeiro registro do carrapato Argas miniatus na espécie.\n\n📚 Fontes:\nCáceres et al., Journal of Natural History (2007): https://doi.org/10.1080/00222930701520835\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-12",
+      "categoria": "alimentacao",
+      "curto": "Na estação chuvosa, ela come mais frutos.",
+      "longo": "O estudo foi feito em fragmentos de Cerrado no Centro-Oeste. Os artrópodes parecem entrar na dieta o ano todo.",
+      "fontes": [
+        {
+          "titulo": "Melo et al., Mammalia (2019)",
+          "url": "https://doi.org/10.1515/mammalia-2017-0068",
+          "trecho": "incorporating a higher proportion of fruits during the wet season",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo no registro do DOI; ano todo: Bol. Mus. Goeldi 2021 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338613/large.jpg",
+          "alt": "Close de um marsupial pequeno de cabeça para baixo no caule de um arbusto. Aparecem o focinho rosado e pontudo, o olho preto com um contorno escuro, a orelha sem pelos e a mão rosada agarrada ao caule.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na estação chuvosa, ela come mais frutos.",
+          "resposta": "📚 Fonte: Melo et al., Mammalia (2019)\nhttps://doi.org/10.1515/mammalia-2017-0068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Na estação chuvosa, ela come mais frutos.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo foi feito em fragmentos de Cerrado no Centro-Oeste. Os artrópodes parecem entrar na dieta o ano todo.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo foi feito em fragmentos de Cerrado no Centro-Oeste. Os artrópodes parecem entrar na dieta o ano todo.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo foi feito em fragmentos de Cerrado no Centro-Oeste. Os artrópodes parecem entrar na dieta o ano todo.\n\n📚 Fontes:\nMelo et al., Mammalia (2019): https://doi.org/10.1515/mammalia-2017-0068\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-13",
+      "categoria": "aparencia",
+      "curto": "Os machos são maiores: pesaram em média 52 gramas num estudo, contra 41 das fêmeas.",
+      "longo": "Foram medidos 37 machos e 17 fêmeas em Mato Grosso do Sul.",
+      "fontes": [
+        {
+          "titulo": "Cáceres et al., Journal of Natural History (2007)",
+          "url": "https://doi.org/10.1080/00222930701520835",
+          "trecho": "Sexual dimorphism was recorded, with males being larger than females.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tabela de medidas: 52,4±12,2 g (37 machos) e 41,0±10,0 g (17 fêmeas)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338604/large.jpg",
+          "alt": "Um marsupial pequeno desce de cabeça para baixo por um arbusto, agarrado ao caule. Tem o dorso cinza-amarronzado, a barriga branca, os olhos grandes e pretos e uma cauda comprida e rosada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos são maiores: pesaram em média 52 gramas num estudo, contra 41 das fêmeas.",
+          "resposta": "📚 Fonte: Cáceres et al., Journal of Natural History (2007)\nhttps://doi.org/10.1080/00222930701520835\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Os machos são maiores: pesaram em média 52 gramas num estudo, contra 41 das fêmeas.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram medidos 37 machos e 17 fêmeas em Mato Grosso do Sul.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram medidos 37 machos e 17 fêmeas em Mato Grosso do Sul.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram medidos 37 machos e 17 fêmeas em Mato Grosso do Sul.\n\n📚 Fontes:\nCáceres et al., Journal of Natural History (2007): https://doi.org/10.1080/00222930701520835\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-14",
+      "categoria": "habitat",
+      "curto": "Numa área do Pantanal, era mais provável encontrá-la em mata com vegetação densa perto do chão.",
+      "longo": "Para o autor do estudo, os galhos das árvores finas, de 5 a 25 centímetros de diâmetro, podem facilitar os deslocamentos dela.",
+      "fontes": [
+        {
+          "titulo": "Boletim do Museu Paraense Emílio Goeldi (2021)",
+          "url": "https://boletimcn.museu-goeldi.br/bcnaturais/article/view/813",
+          "trecho": "a probabilidade de ocupação da espécie é maior em áreas florestais de sub-bosque denso do que em outros ambientes",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Mozerle, dissertação da UFMS (2011)",
+          "url": "https://posgraduacao.ufms.br/portal/trabalho-arquivos/download/228",
+          "trecho": "Árvores com estas medidas são menores, de porte mais arbustivo",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mozerle 2011 (dissertação), citada no Bol. Mus. Goeldi 2021"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338613/large.jpg",
+          "alt": "Close de um marsupial pequeno de cabeça para baixo no caule de um arbusto. Aparecem o focinho rosado e pontudo, o olho preto com um contorno escuro, a orelha sem pelos e a mão rosada agarrada ao caule.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa área do Pantanal, era mais provável encontrá-la em mata com vegetação densa perto do chão.",
+          "resposta": "📚 Fonte: Boletim do Museu Paraense Emílio Goeldi (2021)\nhttps://boletimcn.museu-goeldi.br/bcnaturais/article/view/813\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Numa área do Pantanal, era mais provável encontrá-la em mata com vegetação densa perto do chão.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para o autor do estudo, os galhos das árvores finas, de 5 a 25 centímetros de diâmetro, podem facilitar os deslocamentos dela.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para o autor do estudo, os galhos das árvores finas, de 5 a 25 centímetros de diâmetro, podem facilitar os deslocamentos dela.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para o autor do estudo, os galhos das árvores finas, de 5 a 25 centímetros de diâmetro, podem facilitar os deslocamentos dela.\n\n📚 Fontes:\nBoletim do Museu Paraense Emílio Goeldi (2021): https://boletimcn.museu-goeldi.br/bcnaturais/article/view/813\nMozerle, dissertação da UFMS (2011): https://posgraduacao.ufms.br/portal/trabalho-arquivos/download/228\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-15",
+      "categoria": "comportamento",
+      "curto": "Em Mato Grosso do Sul, os machos foram mais capturados na seca, e as fêmeas, na chuva.",
+      "longo": "Para os autores, as fêmeas devem se mover mais na chuva por causa da amamentação e do cuidado com os filhotes.",
+      "fontes": [
+        {
+          "titulo": "Cáceres et al., Journal of Natural History (2007)",
+          "url": "https://doi.org/10.1080/00222930701520835",
+          "trecho": "males are more abundant in the dry season and females in the wet season",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo e discussão; 57 machos e 40 fêmeas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338604/large.jpg",
+          "alt": "Um marsupial pequeno desce de cabeça para baixo por um arbusto, agarrado ao caule. Tem o dorso cinza-amarronzado, a barriga branca, os olhos grandes e pretos e uma cauda comprida e rosada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Mato Grosso do Sul, os machos foram mais capturados na seca, e as fêmeas, na chuva.",
+          "resposta": "📚 Fonte: Cáceres et al., Journal of Natural History (2007)\nhttps://doi.org/10.1080/00222930701520835\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Em Mato Grosso do Sul, os machos foram mais capturados na seca, e as fêmeas, na chuva.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os autores, as fêmeas devem se mover mais na chuva por causa da amamentação e do cuidado com os filhotes.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os autores, as fêmeas devem se mover mais na chuva por causa da amamentação e do cuidado com os filhotes.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os autores, as fêmeas devem se mover mais na chuva por causa da amamentação e do cuidado com os filhotes.\n\n📚 Fontes:\nCáceres et al., Journal of Natural History (2007): https://doi.org/10.1080/00222930701520835\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-16",
+      "categoria": "aparencia",
+      "curto": "A cauda é mais comprida que o corpo e termina em branco.",
+      "longo": "A parte toda branca ocupa do último terço ao último quinto. A cauda também é preênsil, ou seja, consegue se agarrar.",
+      "fontes": [
+        {
+          "titulo": "Astúa, Handbook of the Mammals of the World (2015)",
+          "url": "https://doi.org/10.5281/zenodo.6685333",
+          "trecho": "entirely white on distal one-third to one-fifth",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Boletim do Museu Paraense Emílio Goeldi (2021)",
+          "url": "https://boletimcn.museu-goeldi.br/bcnaturais/article/view/813",
+          "trecho": "A cauda é preênsil, intumescida devido ao acúmulo de gordura",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Astúa 2015 e Bol. Mus. Goeldi 2021"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338613/large.jpg",
+          "alt": "Close de um marsupial pequeno de cabeça para baixo no caule de um arbusto. Aparecem o focinho rosado e pontudo, o olho preto com um contorno escuro, a orelha sem pelos e a mão rosada agarrada ao caule.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cauda é mais comprida que o corpo e termina em branco.",
+          "resposta": "📚 Fonte: Astúa, Handbook of the Mammals of the World (2015)\nhttps://doi.org/10.5281/zenodo.6685333\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 A cauda é mais comprida que o corpo e termina em branco.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A parte toda branca ocupa do último terço ao último quinto. A cauda também é preênsil, ou seja, consegue se agarrar.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A parte toda branca ocupa do último terço ao último quinto. A cauda também é preênsil, ou seja, consegue se agarrar.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A parte toda branca ocupa do último terço ao último quinto. A cauda também é preênsil, ou seja, consegue se agarrar.\n\n📚 Fontes:\nAstúa, Handbook of the Mammals of the World (2015): https://doi.org/10.5281/zenodo.6685333\nBoletim do Museu Paraense Emílio Goeldi (2021): https://boletimcn.museu-goeldi.br/bcnaturais/article/view/813\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-17",
+      "categoria": "conservacao",
+      "curto": "Saiu da lista de ameaçadas do Brasil: antes Em Perigo, hoje é Menos Preocupante na avaliação do ICMBio.",
+      "longo": "Novos registros ampliaram a área conhecida, e ela é abundante em alguns lugares. A perda de habitat não indicou uma queda que a qualificasse como ameaçada.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.23274",
+          "trecho": "Nos últimos anos novos registros ampliaram sua distribuição.",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Boletim do Museu Paraense Emílio Goeldi (2021)",
+          "url": "https://boletimcn.museu-goeldi.br/bcnaturais/article/view/813",
+          "trecho": "EssacatitaéconsideradaemperigodeextinçãonoBrasil (ICMBio, 2018)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha SALVE (avaliação de 2019); categoria anterior no Livro Vermelho 2018, citado no Bol. Mus. Goeldi; o PDF tem as palavras coladas nesse trecho"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338604/large.jpg",
+          "alt": "Um marsupial pequeno desce de cabeça para baixo por um arbusto, agarrado ao caule. Tem o dorso cinza-amarronzado, a barriga branca, os olhos grandes e pretos e uma cauda comprida e rosada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Saiu da lista de ameaçadas do Brasil: antes Em Perigo, hoje é Menos Preocupante na avaliação do ICMBio.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.23274\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Saiu da lista de ameaçadas do Brasil: antes Em Perigo, hoje é Menos Preocupante na avaliação do ICMBio.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Novos registros ampliaram a área conhecida, e ela é abundante em alguns lugares. A perda de habitat não indicou uma queda que a qualificasse como ameaçada.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Novos registros ampliaram a área conhecida, e ela é abundante em alguns lugares. A perda de habitat não indicou uma queda que a qualificasse como ameaçada.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Novos registros ampliaram a área conhecida, e ela é abundante em alguns lugares. A perda de habitat não indicou uma queda que a qualificasse como ameaçada.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.23274\nBoletim do Museu Paraense Emílio Goeldi (2021): https://boletimcn.museu-goeldi.br/bcnaturais/article/view/813\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-18",
+      "categoria": "alimentacao",
+      "curto": "Na estação seca, só os machos comeram aracnídeos e frutos num estudo no Cerrado.",
+      "longo": "Nessa época, eles consumiram uma variedade maior de itens.",
+      "fontes": [
+        {
+          "titulo": "Boletim do Museu Paraense Emílio Goeldi (2021)",
+          "url": "https://boletimcn.museu-goeldi.br/bcnaturais/article/view/813",
+          "trecho": "os machos foram os únicos a consumirem aracnídeos e frutos durante a estação seca",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Melo et al., Mammalia (2019)",
+          "url": "https://doi.org/10.1515/mammalia-2017-0068",
+          "trecho": "males consumed a wider range of items in the dry season",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Melo et al. 2019, resumo e citação no Bol. Mus. Goeldi 2021"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338613/large.jpg",
+          "alt": "Close de um marsupial pequeno de cabeça para baixo no caule de um arbusto. Aparecem o focinho rosado e pontudo, o olho preto com um contorno escuro, a orelha sem pelos e a mão rosada agarrada ao caule.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na estação seca, só os machos comeram aracnídeos e frutos num estudo no Cerrado.",
+          "resposta": "📚 Fonte: Boletim do Museu Paraense Emílio Goeldi (2021)\nhttps://boletimcn.museu-goeldi.br/bcnaturais/article/view/813\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Na estação seca, só os machos comeram aracnídeos e frutos num estudo no Cerrado.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessa época, eles consumiram uma variedade maior de itens.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessa época, eles consumiram uma variedade maior de itens.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessa época, eles consumiram uma variedade maior de itens.\n\n📚 Fontes:\nBoletim do Museu Paraense Emílio Goeldi (2021): https://boletimcn.museu-goeldi.br/bcnaturais/article/view/813\nMelo et al., Mammalia (2019): https://doi.org/10.1515/mammalia-2017-0068\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-19",
+      "categoria": "conservacao",
+      "curto": "As maiores ameaças a ela são o corte de madeira e a troca do habitat por agricultura.",
+      "longo": "Segundo o ICMBio, a espécie não tolera que seu ambiente vire pasto ou lavoura. No mundo, é classificada como Quase Ameaçada.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.23274",
+          "trecho": "Apesar de não tolerar conversão do habitat em pastagens e agricultura",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Astúa, Handbook of the Mammals of the World (2015)",
+          "url": "https://doi.org/10.5281/zenodo.6685333",
+          "trecho": "inferred population decline due to habitat conversion to agriculture and from logging",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo da ficha SALVE, Astúa 2015 e Bol. Mus. Goeldi 2021 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338604/large.jpg",
+          "alt": "Um marsupial pequeno desce de cabeça para baixo por um arbusto, agarrado ao caule. Tem o dorso cinza-amarronzado, a barriga branca, os olhos grandes e pretos e uma cauda comprida e rosada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As maiores ameaças a ela são o corte de madeira e a troca do habitat por agricultura.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.23274\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 As maiores ameaças a ela são o corte de madeira e a troca do habitat por agricultura.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o ICMBio, a espécie não tolera que seu ambiente vire pasto ou lavoura. No mundo, é classificada como Quase Ameaçada.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o ICMBio, a espécie não tolera que seu ambiente vire pasto ou lavoura. No mundo, é classificada como Quase Ameaçada.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o ICMBio, a espécie não tolera que seu ambiente vire pasto ou lavoura. No mundo, é classificada como Quase Ameaçada.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.23274\nAstúa, Handbook of the Mammals of the World (2015): https://doi.org/10.5281/zenodo.6685333\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-20",
+      "categoria": "conservacao",
+      "curto": "No Pantanal, o gado e o fogo podem prejudicá-la ao ralear a vegetação baixa das matas.",
+      "longo": "O pisoteio e o pastejo pressionam o sub-bosque, e o fogo atrapalha a renovação das plantas. É a avaliação do autor de um estudo de 2011.",
+      "fontes": [
+        {
+          "titulo": "Mozerle, dissertação da UFMS (2011)",
+          "url": "https://posgraduacao.ufms.br/portal/trabalho-arquivos/download/228",
+          "trecho": "pode afetar negativamente a ocupação de T. macrurus nos ambientes florestais do Pantanal",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mozerle 2011, Discussão, p. 23; mantido o \"pode\" da fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338613/large.jpg",
+          "alt": "Close de um marsupial pequeno de cabeça para baixo no caule de um arbusto. Aparecem o focinho rosado e pontudo, o olho preto com um contorno escuro, a orelha sem pelos e a mão rosada agarrada ao caule.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, o gado e o fogo podem prejudicá-la ao ralear a vegetação baixa das matas.",
+          "resposta": "📚 Fonte: Mozerle, dissertação da UFMS (2011)\nhttps://posgraduacao.ufms.br/portal/trabalho-arquivos/download/228\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 No Pantanal, o gado e o fogo podem prejudicá-la ao ralear a vegetação baixa das matas.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O pisoteio e o pastejo pressionam o sub-bosque, e o fogo atrapalha a renovação das plantas. É a avaliação do autor de um estudo de 2011.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O pisoteio e o pastejo pressionam o sub-bosque, e o fogo atrapalha a renovação das plantas. É a avaliação do autor de um estudo de 2011.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O pisoteio e o pastejo pressionam o sub-bosque, e o fogo atrapalha a renovação das plantas. É a avaliação do autor de um estudo de 2011.\n\n📚 Fontes:\nMozerle, dissertação da UFMS (2011): https://posgraduacao.ufms.br/portal/trabalho-arquivos/download/228\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    },
+    {
+      "id": "catita-macrurus-21",
+      "categoria": "como-ajudar",
+      "curto": "Vive em Mato Grosso do Sul? Se fotografar uma catita, registre no iNaturalist: só há 1 registro dela no Brasil.",
+      "longo": "A contagem é de dezembro de 2026 e vale para as observações verificáveis na plataforma.",
+      "fontes": [
+        {
+          "titulo": "iNaturalist",
+          "url": "https://api.inaturalist.org/v1/observations?taxon_id=42691&place_id=6878&per_page=0&verifiable=true",
+          "trecho": "{\"total_results\":1,\"page\":1,\"per_page\":0,\"results\":[]}",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "API do iNaturalist, taxon 42691, Brasil, em 18/12/2026 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350338604/large.jpg",
+          "alt": "Um marsupial pequeno desce de cabeça para baixo por um arbusto, agarrado ao caule. Tem o dorso cinza-amarronzado, a barriga branca, os olhos grandes e pretos e uma cauda comprida e rosada.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198754420"
+        },
+        "bluesky": {
+          "principal": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em Mato Grosso do Sul? Se fotografar uma catita, registre no iNaturalist: só há 1 registro dela no Brasil.",
+          "resposta": "📚 Fonte: iNaturalist\nhttps://api.inaturalist.org/v1/observations?taxon_id=42691&place_id=6878&per_page=0&verifiable=true\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42691\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🐾 Catita (Thylamys macrurus)\n\n💡 Vive em Mato Grosso do Sul? Se fotografar uma catita, registre no iNaturalist: só há 1 registro dela no Brasil.",
+        "threads": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A contagem é de dezembro de 2026 e vale para as observações verificáveis na plataforma.",
+        "mastodon": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A contagem é de dezembro de 2026 e vale para as observações verificáveis na plataforma.\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado",
+        "instagram": "🐾 Catita\n🔬 Thylamys macrurus\n🌳 Cerrado · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A contagem é de dezembro de 2026 e vale para as observações verificáveis na plataforma.\n\n📚 Fontes:\niNaturalist: https://api.inaturalist.org/v1/observations?taxon_id=42691&place_id=6878&per_page=0&verifiable=true\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 42691,
+  "ids": {
+    "jbrj": "91297",
+    "inaturalist": 42691,
+    "wikidata": "Q195036"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 34.43,
+        "unidade": "g",
+        "fontes": [
+          {
+            "titulo": "EltonTraits 1.0",
+            "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+            "licenca": "CC0 1.0 (registro do figshare)",
+            "versao": "1.0 (2014; figshare 2016)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "insetívoro, onívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}
