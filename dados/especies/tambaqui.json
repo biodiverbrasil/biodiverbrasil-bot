@@ -1,0 +1,760 @@
+{
+  "id": "tambaqui",
+  "nome": "tambaqui",
+  "artigo": "o",
+  "cientifico": "Colossoma macropomum",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "ruelo",
+    "bocó"
+  ],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "VU",
+    "fonte": {
+      "titulo": "Portaria GM/MMA nº 1.667/2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/9-portaria-gm_mma-no-1-667-de-27-de-abril-de-2026.pdf"
+    },
+    "nota": "Item 44 da lista de peixes e invertebrados aquáticos ameaçados. O MMA publicou plano de recuperação em 2026. Vale para as populações nativas; a espécie também é muito criada em piscicultura."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+      "autor": "Whaldener Endo",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/121241577",
+      "largura": 2048,
+      "altura": 1310,
+      "descricao": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "tambaqui-01",
+      "categoria": "papel-ecologico",
+      "curto": "O tambaqui planta floresta: pode levar sementes na barriga por mais de 5 km antes de soltá-las.",
+      "longo": "A estimativa vem de um modelo feito com peixes rastreados na Amazônia peruana. A distância média ficou entre 337 e 552 metros, com máximo de 5.495 metros, uma das maiores já relatadas.",
+      "fontes": [
+        {
+          "titulo": "Anderson et al., Proc. R. Soc. B (2011)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3177626/",
+          "trecho": "Modelled mean dispersal distances of 337–552 m and maximum of 5495 m are among the longest ever reported.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Distâncias de modelo; dito no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 O tambaqui planta floresta: pode levar sementes na barriga por mais de 5 km antes de soltá-las.",
+          "resposta": "📚 Fonte: Anderson et al., Proc. R. Soc. B (2011)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3177626/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 O tambaqui planta floresta: pode levar sementes na barriga por mais de 5 km antes de soltá-las.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A estimativa vem de um modelo feito com peixes rastreados na Amazônia peruana. A distância média ficou entre 337 e 552 metros, com máximo de 5.495 metros, uma das maiores já relatadas.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A estimativa vem de um modelo feito com peixes rastreados na Amazônia peruana. A distância média ficou entre 337 e 552 metros, com máximo de 5.495 metros, uma das maiores já relatadas.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A estimativa vem de um modelo feito com peixes rastreados na Amazônia peruana. A distância média ficou entre 337 e 552 metros, com máximo de 5.495 metros, uma das maiores já relatadas.\n\n📚 Fontes:\nAnderson et al., Proc. R. Soc. B (2011): https://pmc.ncbi.nlm.nih.gov/articles/PMC3177626/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-02",
+      "categoria": "cultura",
+      "curto": "Pescadores do Médio Solimões enganam o tambaqui com a gaponga, que imita o som de semente caindo na água.",
+      "longo": "A gaponga é um caniço com uma pedra ou semente na ponta, sem anzol. O barulho atrai o peixe, que é capturado com outro caniço, usado junto.",
+      "fontes": [
+        {
+          "titulo": "MMA, plano de recuperação do tambaqui (2026)",
+          "url": "https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf",
+          "trecho": "A 'gaponga' é utilizada juntamente com o caniço para produzir um som na água simulando a queda de sementes.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Pescadores do Médio Solimões enganam o tambaqui com a gaponga, que imita o som de semente caindo na água.",
+          "resposta": "📚 Fonte: MMA, plano de recuperação do tambaqui (2026)\nhttps://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 Pescadores do Médio Solimões enganam o tambaqui com a gaponga, que imita o som de semente caindo na água.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A gaponga é um caniço com uma pedra ou semente na ponta, sem anzol. O barulho atrai o peixe, que é capturado com outro caniço, usado junto.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A gaponga é um caniço com uma pedra ou semente na ponta, sem anzol. O barulho atrai o peixe, que é capturado com outro caniço, usado junto.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A gaponga é um caniço com uma pedra ou semente na ponta, sem anzol. O barulho atrai o peixe, que é capturado com outro caniço, usado junto.\n\n📚 Fontes:\nMMA, plano de recuperação do tambaqui (2026): https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-03",
+      "categoria": "curiosidade",
+      "curto": "Quando falta oxigênio na água, o lábio de baixo do tambaqui incha.",
+      "longo": "Nessas horas, o peixe também sobe e respira a camada de água junto à superfície. Em laboratório, todos os tambaquis expostos a seis horas de pouco oxigênio ficaram com o lábio inchado.",
+      "fontes": [
+        {
+          "titulo": "Florindo et al., J. Exp. Biology (2006)",
+          "url": "https://repositorio.unesp.br/handle/11449/31726",
+          "trecho": "fish developed inferior lip swelling",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Só o resumo do artigo foi lido (via OpenAlex). Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Quando falta oxigênio na água, o lábio de baixo do tambaqui incha.",
+          "resposta": "📚 Fonte: Florindo et al., J. Exp. Biology (2006)\nhttps://repositorio.unesp.br/handle/11449/31726\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 Quando falta oxigênio na água, o lábio de baixo do tambaqui incha.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Nessas horas, o peixe também sobe e respira a camada de água junto à superfície. Em laboratório, todos os tambaquis expostos a seis horas de pouco oxigênio ficaram com o lábio inchado.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Nessas horas, o peixe também sobe e respira a camada de água junto à superfície. Em laboratório, todos os tambaquis expostos a seis horas de pouco oxigênio ficaram com o lábio inchado.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Nessas horas, o peixe também sobe e respira a camada de água junto à superfície. Em laboratório, todos os tambaquis expostos a seis horas de pouco oxigênio ficaram com o lábio inchado.\n\n📚 Fontes:\nFlorindo et al., J. Exp. Biology (2006): https://repositorio.unesp.br/handle/11449/31726\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-04",
+      "categoria": "comportamento",
+      "curto": "O tambaqui espera debaixo da seringueira e abocanha as sementes assim que elas caem na água.",
+      "longo": "Na cheia, ele entra na floresta alagada atrás de comida. No rio Machado, em Rondônia, sementes de seringueira foram 58% do material de frutos encontrado nos peixes estudados.",
+      "fontes": [
+        {
+          "titulo": "Goulding & Carvalho, Rev. Bras. Zoologia (1982)",
+          "url": "https://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en",
+          "trecho": "The fishes wait beneath rubber trees whose seeds are falling into the water, and quickly snap the diaspores off the surface where they float.",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 O tambaqui espera debaixo da seringueira e abocanha as sementes assim que elas caem na água.",
+          "resposta": "📚 Fonte: Goulding & Carvalho, Rev. Bras. Zoologia (1982)\nhttps://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 O tambaqui espera debaixo da seringueira e abocanha as sementes assim que elas caem na água.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Na cheia, ele entra na floresta alagada atrás de comida. No rio Machado, em Rondônia, sementes de seringueira foram 58% do material de frutos encontrado nos peixes estudados.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Na cheia, ele entra na floresta alagada atrás de comida. No rio Machado, em Rondônia, sementes de seringueira foram 58% do material de frutos encontrado nos peixes estudados.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Na cheia, ele entra na floresta alagada atrás de comida. No rio Machado, em Rondônia, sementes de seringueira foram 58% do material de frutos encontrado nos peixes estudados.\n\n📚 Fontes:\nGoulding & Carvalho, Rev. Bras. Zoologia (1982): https://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-05",
+      "categoria": "recorde",
+      "curto": "O tambaqui é o segundo maior peixe de escamas da Amazônia; só perde para o pirarucu.",
+      "longo": "Ele chega a pelo menos um metro de comprimento e 30 kg. É também o maior da sua família, a Serrasalmidae.",
+      "fontes": [
+        {
+          "titulo": "Goulding & Carvalho, Rev. Bras. Zoologia (1982)",
+          "url": "https://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en",
+          "trecho": "the second largest scaled fish (after Arapaima gigas, Osteoglossidae) in the Amazon Basin and reaches at least one meter in total length and 30 kg",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "MMA, plano de recuperação do tambaqui (2026)",
+          "url": "https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf",
+          "trecho": "é o maior representante da família Serrasalmidae",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 O tambaqui é o segundo maior peixe de escamas da Amazônia; só perde para o pirarucu.",
+          "resposta": "📚 Fonte: Goulding & Carvalho, Rev. Bras. Zoologia (1982)\nhttps://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 O tambaqui é o segundo maior peixe de escamas da Amazônia; só perde para o pirarucu.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Ele chega a pelo menos um metro de comprimento e 30 kg. É também o maior da sua família, a Serrasalmidae.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Ele chega a pelo menos um metro de comprimento e 30 kg. É também o maior da sua família, a Serrasalmidae.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Ele chega a pelo menos um metro de comprimento e 30 kg. É também o maior da sua família, a Serrasalmidae.\n\n📚 Fontes:\nGoulding & Carvalho, Rev. Bras. Zoologia (1982): https://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en\nMMA, plano de recuperação do tambaqui (2026): https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-06",
+      "categoria": "aparencia",
+      "curto": "O tambaqui tem dentes que lembram molares, feitos para quebrar sementes e nozes duras.",
+      "longo": "Na mesma boca, ele reúne duas ferramentas: os dentes trituradores e uma “peneira” de longos rastros branquiais, que retém o plâncton. Os pesquisadores chamam a combinação de única.",
+      "fontes": [
+        {
+          "titulo": "Goulding & Carvalho, Rev. Bras. Zoologia (1982)",
+          "url": "https://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en",
+          "trecho": "the unique combination of molariform-like teeth adapted for crushing hard nuts and numerous elongated gillrakers that are employed to capture zooplankton",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 O tambaqui tem dentes que lembram molares, feitos para quebrar sementes e nozes duras.",
+          "resposta": "📚 Fonte: Goulding & Carvalho, Rev. Bras. Zoologia (1982)\nhttps://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 O tambaqui tem dentes que lembram molares, feitos para quebrar sementes e nozes duras.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Na mesma boca, ele reúne duas ferramentas: os dentes trituradores e uma “peneira” de longos rastros branquiais, que retém o plâncton. Os pesquisadores chamam a combinação de única.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Na mesma boca, ele reúne duas ferramentas: os dentes trituradores e uma “peneira” de longos rastros branquiais, que retém o plâncton. Os pesquisadores chamam a combinação de única.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Na mesma boca, ele reúne duas ferramentas: os dentes trituradores e uma “peneira” de longos rastros branquiais, que retém o plâncton. Os pesquisadores chamam a combinação de única.\n\n📚 Fontes:\nGoulding & Carvalho, Rev. Bras. Zoologia (1982): https://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-07",
+      "categoria": "reproducao",
+      "curto": "Uma única fêmea de tambaqui produz, em média, 1 milhão de óvulos.",
+      "longo": "E, quanto maior a fêmea, mais óvulos ela produz. A comida disponível enquanto os ovários amadurecem também pode influenciar essa quantidade.",
+      "fontes": [
+        {
+          "titulo": "MMA, plano de recuperação do tambaqui (2026)",
+          "url": "https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf",
+          "trecho": "uma fecundidade absoluta média de 1 milhão de ovócitos por fêmea",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Uma única fêmea de tambaqui produz, em média, 1 milhão de óvulos.",
+          "resposta": "📚 Fonte: MMA, plano de recuperação do tambaqui (2026)\nhttps://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 Uma única fêmea de tambaqui produz, em média, 1 milhão de óvulos.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 E, quanto maior a fêmea, mais óvulos ela produz. A comida disponível enquanto os ovários amadurecem também pode influenciar essa quantidade.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 E, quanto maior a fêmea, mais óvulos ela produz. A comida disponível enquanto os ovários amadurecem também pode influenciar essa quantidade.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 E, quanto maior a fêmea, mais óvulos ela produz. A comida disponível enquanto os ovários amadurecem também pode influenciar essa quantidade.\n\n📚 Fontes:\nMMA, plano de recuperação do tambaqui (2026): https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-08",
+      "categoria": "curiosidade",
+      "curto": "Tambaqui pode passar dos 40 anos de idade, como mostraram peixes da Bolívia.",
+      "longo": "A idade foi lida nos otólitos, pedrinhas do ouvido que ganham marcas de crescimento. Os pesquisadores estimam que, na bacia do Mamoré, a espécie possa chegar a 65 anos.",
+      "fontes": [
+        {
+          "titulo": "MMA, plano de recuperação do tambaqui (2026)",
+          "url": "https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf",
+          "trecho": "registraram exemplares com mais de 40 anos de idade e estimaram uma longevidade potencial de até 65 anos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Tambaqui pode passar dos 40 anos de idade, como mostraram peixes da Bolívia.",
+          "resposta": "📚 Fonte: MMA, plano de recuperação do tambaqui (2026)\nhttps://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 Tambaqui pode passar dos 40 anos de idade, como mostraram peixes da Bolívia.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A idade foi lida nos otólitos, pedrinhas do ouvido que ganham marcas de crescimento. Os pesquisadores estimam que, na bacia do Mamoré, a espécie possa chegar a 65 anos.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A idade foi lida nos otólitos, pedrinhas do ouvido que ganham marcas de crescimento. Os pesquisadores estimam que, na bacia do Mamoré, a espécie possa chegar a 65 anos.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A idade foi lida nos otólitos, pedrinhas do ouvido que ganham marcas de crescimento. Os pesquisadores estimam que, na bacia do Mamoré, a espécie possa chegar a 65 anos.\n\n📚 Fontes:\nMMA, plano de recuperação do tambaqui (2026): https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-09",
+      "categoria": "ciencia",
+      "curto": "Pesquisadores acharam quase 700 mil sementes intactas na barriga de 230 tambaquis.",
+      "longo": "Eram de 22 espécies de árvores e cipós da floresta alagada da Amazônia peruana. Isso representa até 21% das plantas que frutificavam ali na cheia.",
+      "fontes": [
+        {
+          "titulo": "Anderson et al., Proc. R. Soc. B (2011)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3177626/",
+          "trecho": "nearly 700 000 intact seeds from 22 tree and liana species in the digestive contents of 230 Colossoma individuals",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Pesquisadores acharam quase 700 mil sementes intactas na barriga de 230 tambaquis.",
+          "resposta": "📚 Fonte: Anderson et al., Proc. R. Soc. B (2011)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3177626/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 Pesquisadores acharam quase 700 mil sementes intactas na barriga de 230 tambaquis.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Eram de 22 espécies de árvores e cipós da floresta alagada da Amazônia peruana. Isso representa até 21% das plantas que frutificavam ali na cheia.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Eram de 22 espécies de árvores e cipós da floresta alagada da Amazônia peruana. Isso representa até 21% das plantas que frutificavam ali na cheia.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Eram de 22 espécies de árvores e cipós da floresta alagada da Amazônia peruana. Isso representa até 21% das plantas que frutificavam ali na cheia.\n\n📚 Fontes:\nAnderson et al., Proc. R. Soc. B (2011): https://pmc.ncbi.nlm.nih.gov/articles/PMC3177626/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-10",
+      "categoria": "alimentacao",
+      "curto": "Mais de 130 tipos de frutos e sementes já foram encontrados no cardápio do tambaqui.",
+      "longo": "Entre os mais importantes estão munguba, seringueira, embaúba e jauari, plantas comuns nas várzeas. Quando os frutos rareiam, ele come mais zooplâncton.",
+      "fontes": [
+        {
+          "titulo": "MMA, plano de recuperação do tambaqui (2026)",
+          "url": "https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf",
+          "trecho": "Os autores registraram mais de 130 tipos de frutos e sementes compondo a sua dieta",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Mais de 130 tipos de frutos e sementes já foram encontrados no cardápio do tambaqui.",
+          "resposta": "📚 Fonte: MMA, plano de recuperação do tambaqui (2026)\nhttps://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 Mais de 130 tipos de frutos e sementes já foram encontrados no cardápio do tambaqui.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Entre os mais importantes estão munguba, seringueira, embaúba e jauari, plantas comuns nas várzeas. Quando os frutos rareiam, ele come mais zooplâncton.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Entre os mais importantes estão munguba, seringueira, embaúba e jauari, plantas comuns nas várzeas. Quando os frutos rareiam, ele come mais zooplâncton.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Entre os mais importantes estão munguba, seringueira, embaúba e jauari, plantas comuns nas várzeas. Quando os frutos rareiam, ele come mais zooplâncton.\n\n📚 Fontes:\nMMA, plano de recuperação do tambaqui (2026): https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-11",
+      "categoria": "aparencia",
+      "curto": "Tambaqui novinho é prateado e tem uma mancha escura e redonda no meio do corpo.",
+      "longo": "Isso vale para os peixes de até 10 cm. Com a idade, o corpo passa de oval a losango e depois se alonga, e a cor do adulto varia conforme a água em que vive.",
+      "fontes": [
+        {
+          "titulo": "MMA, plano de recuperação do tambaqui (2026)",
+          "url": "https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf",
+          "trecho": "Indivíduos com até 10 cm apresentam coloração prateada e uma mancha escura e arredondada na região mediana do corpo",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Tambaqui novinho é prateado e tem uma mancha escura e redonda no meio do corpo.",
+          "resposta": "📚 Fonte: MMA, plano de recuperação do tambaqui (2026)\nhttps://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 Tambaqui novinho é prateado e tem uma mancha escura e redonda no meio do corpo.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Isso vale para os peixes de até 10 cm. Com a idade, o corpo passa de oval a losango e depois se alonga, e a cor do adulto varia conforme a água em que vive.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Isso vale para os peixes de até 10 cm. Com a idade, o corpo passa de oval a losango e depois se alonga, e a cor do adulto varia conforme a água em que vive.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Isso vale para os peixes de até 10 cm. Com a idade, o corpo passa de oval a losango e depois se alonga, e a cor do adulto varia conforme a água em que vive.\n\n📚 Fontes:\nMMA, plano de recuperação do tambaqui (2026): https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-12",
+      "categoria": "alimentacao",
+      "curto": "Na cheia, o tambaqui engorda: só a gordura da barriga chega a uns 10% do peso do corpo.",
+      "longo": "A reserva vem dos frutos e sementes da floresta alagada. Ela serve principalmente para atravessar a época de águas baixas, quando essa comida some.",
+      "fontes": [
+        {
+          "titulo": "Goulding & Carvalho, Rev. Bras. Zoologia (1982)",
+          "url": "https://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en",
+          "trecho": "account alone for about 10 percent of total body weight subsequent to the floods",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Na cheia, o tambaqui engorda: só a gordura da barriga chega a uns 10% do peso do corpo.",
+          "resposta": "📚 Fonte: Goulding & Carvalho, Rev. Bras. Zoologia (1982)\nhttps://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 Na cheia, o tambaqui engorda: só a gordura da barriga chega a uns 10% do peso do corpo.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A reserva vem dos frutos e sementes da floresta alagada. Ela serve principalmente para atravessar a época de águas baixas, quando essa comida some.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A reserva vem dos frutos e sementes da floresta alagada. Ela serve principalmente para atravessar a época de águas baixas, quando essa comida some.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A reserva vem dos frutos e sementes da floresta alagada. Ela serve principalmente para atravessar a época de águas baixas, quando essa comida some.\n\n📚 Fontes:\nGoulding & Carvalho, Rev. Bras. Zoologia (1982): https://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-13",
+      "categoria": "ciencia",
+      "curto": "O tambaqui pode espalhar sementes há pelo menos 15 milhões de anos, segundo pistas de fósseis.",
+      "longo": "Fósseis da espécie foram achados em rochas do Mioceno. Para os pesquisadores, isso sugere uma parceria antiga entre o peixe e a floresta alagada.",
+      "fontes": [
+        {
+          "titulo": "Anderson et al., Proc. R. Soc. B (2011)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3177626/",
+          "trecho": "suggesting that this species has been dispersing seeds for at least 15 million years",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 O tambaqui pode espalhar sementes há pelo menos 15 milhões de anos, segundo pistas de fósseis.",
+          "resposta": "📚 Fonte: Anderson et al., Proc. R. Soc. B (2011)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3177626/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 O tambaqui pode espalhar sementes há pelo menos 15 milhões de anos, segundo pistas de fósseis.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Fósseis da espécie foram achados em rochas do Mioceno. Para os pesquisadores, isso sugere uma parceria antiga entre o peixe e a floresta alagada.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Fósseis da espécie foram achados em rochas do Mioceno. Para os pesquisadores, isso sugere uma parceria antiga entre o peixe e a floresta alagada.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Fósseis da espécie foram achados em rochas do Mioceno. Para os pesquisadores, isso sugere uma parceria antiga entre o peixe e a floresta alagada.\n\n📚 Fontes:\nAnderson et al., Proc. R. Soc. B (2011): https://pmc.ncbi.nlm.nih.gov/articles/PMC3177626/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-14",
+      "categoria": "habitat",
+      "curto": "Todo ano, na época das chuvas, o tambaqui troca os rios de água branca pelos de água preta para comer.",
+      "longo": "A água preta é bem mais ácida que a branca, e o peixe precisa lidar com essa mudança. Um estudo indica que as bactérias do intestino dele se recuperam bem do estresse ácido.",
+      "fontes": [
+        {
+          "titulo": "Sylvain et al., Scientific Reports (2016)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4989189/",
+          "trecho": "migrates annually from white water to black water streams to feed during the rainy season",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Todo ano, na época das chuvas, o tambaqui troca os rios de água branca pelos de água preta para comer.",
+          "resposta": "📚 Fonte: Sylvain et al., Scientific Reports (2016)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4989189/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 Todo ano, na época das chuvas, o tambaqui troca os rios de água branca pelos de água preta para comer.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A água preta é bem mais ácida que a branca, e o peixe precisa lidar com essa mudança. Um estudo indica que as bactérias do intestino dele se recuperam bem do estresse ácido.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A água preta é bem mais ácida que a branca, e o peixe precisa lidar com essa mudança. Um estudo indica que as bactérias do intestino dele se recuperam bem do estresse ácido.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A água preta é bem mais ácida que a branca, e o peixe precisa lidar com essa mudança. Um estudo indica que as bactérias do intestino dele se recuperam bem do estresse ácido.\n\n📚 Fontes:\nSylvain et al., Scientific Reports (2016): https://pmc.ncbi.nlm.nih.gov/articles/PMC4989189/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-15",
+      "categoria": "reproducao",
+      "curto": "O tambaqui não cuida dos filhotes: solta os ovos na beira do rio e deixa a correnteza agir.",
+      "longo": "A desova acontece nas margens, junto à vegetação que a enchente começa a cobrir, entre setembro e fevereiro. A fecundação é externa, na água.",
+      "fontes": [
+        {
+          "titulo": "MMA, plano de recuperação do tambaqui (2026)",
+          "url": "https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf",
+          "trecho": "A espécie apresenta desova total, com fecundação externa e ausência de cuidado parental",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 O tambaqui não cuida dos filhotes: solta os ovos na beira do rio e deixa a correnteza agir.",
+          "resposta": "📚 Fonte: MMA, plano de recuperação do tambaqui (2026)\nhttps://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 O tambaqui não cuida dos filhotes: solta os ovos na beira do rio e deixa a correnteza agir.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A desova acontece nas margens, junto à vegetação que a enchente começa a cobrir, entre setembro e fevereiro. A fecundação é externa, na água.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A desova acontece nas margens, junto à vegetação que a enchente começa a cobrir, entre setembro e fevereiro. A fecundação é externa, na água.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 A desova acontece nas margens, junto à vegetação que a enchente começa a cobrir, entre setembro e fevereiro. A fecundação é externa, na água.\n\n📚 Fontes:\nMMA, plano de recuperação do tambaqui (2026): https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-16",
+      "categoria": "cultura",
+      "curto": "Em 1976, o tambaqui era quase metade do peixe desembarcado no principal mercado de Manaus.",
+      "longo": "Foram cerca de 44% de um total de 30.800 toneladas. Por volta de 1970, ele tinha assumido o posto de peixe comercial mais importante do interior da Amazônia.",
+      "fontes": [
+        {
+          "titulo": "Goulding & Carvalho, Rev. Bras. Zoologia (1982)",
+          "url": "https://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en",
+          "trecho": "C. macropomum accounted for about 44 percent of the total catch of 30,800 tons landed at the principal market of Manaus",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Em 1976, o tambaqui era quase metade do peixe desembarcado no principal mercado de Manaus.",
+          "resposta": "📚 Fonte: Goulding & Carvalho, Rev. Bras. Zoologia (1982)\nhttps://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 Em 1976, o tambaqui era quase metade do peixe desembarcado no principal mercado de Manaus.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Foram cerca de 44% de um total de 30.800 toneladas. Por volta de 1970, ele tinha assumido o posto de peixe comercial mais importante do interior da Amazônia.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Foram cerca de 44% de um total de 30.800 toneladas. Por volta de 1970, ele tinha assumido o posto de peixe comercial mais importante do interior da Amazônia.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Foram cerca de 44% de um total de 30.800 toneladas. Por volta de 1970, ele tinha assumido o posto de peixe comercial mais importante do interior da Amazônia.\n\n📚 Fontes:\nGoulding & Carvalho, Rev. Bras. Zoologia (1982): https://www.scielo.br/j/rbzool/a/gQRV47qdG65ttvNgnDzb6cd/?lang=en\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-17",
+      "categoria": "conservacao",
+      "curto": "O tambaqui entrou na lista de espécies ameaçadas do Brasil em 2026, por causa da queda das populações.",
+      "longo": "Com dados da pesca entre 1980 e 2010, um modelo projetou redução de 43,4% ao longo de três gerações. O plano de recuperação avisa que esses dados têm limitações.",
+      "fontes": [
+        {
+          "titulo": "MMA, plano de recuperação do tambaqui (2026)",
+          "url": "https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf",
+          "trecho": "o modelo projetou uma redução populacional global de 43,4% ao longo de três gerações",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 O tambaqui entrou na lista de espécies ameaçadas do Brasil em 2026, por causa da queda das populações.",
+          "resposta": "📚 Fonte: MMA, plano de recuperação do tambaqui (2026)\nhttps://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 O tambaqui entrou na lista de espécies ameaçadas do Brasil em 2026, por causa da queda das populações.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Com dados da pesca entre 1980 e 2010, um modelo projetou redução de 43,4% ao longo de três gerações. O plano de recuperação avisa que esses dados têm limitações.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Com dados da pesca entre 1980 e 2010, um modelo projetou redução de 43,4% ao longo de três gerações. O plano de recuperação avisa que esses dados têm limitações.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Com dados da pesca entre 1980 e 2010, um modelo projetou redução de 43,4% ao longo de três gerações. O plano de recuperação avisa que esses dados têm limitações.\n\n📚 Fontes:\nMMA, plano de recuperação do tambaqui (2026): https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-18",
+      "categoria": "conservacao",
+      "curto": "Perto de Manaus, o tambaqui pescado é menor: uns 2,5 kg, contra até 4,5 kg a mil km da cidade.",
+      "longo": "Os números vêm de entrevistas com 392 pescadores de comunidades rurais. Para os pesquisadores, são sinal de pesca em excesso.",
+      "fontes": [
+        {
+          "titulo": "Pesquisa FAPESP",
+          "url": "https://revistapesquisa.fapesp.br/en/tambaqui-stocks-in-decline/",
+          "trecho": "Interviews with 392 fishermen from rural communities near the city of Manaus suggest that overfishing of tambaqui",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Perto de Manaus, o tambaqui pescado é menor: uns 2,5 kg, contra até 4,5 kg a mil km da cidade.",
+          "resposta": "📚 Fonte: Pesquisa FAPESP\nhttps://revistapesquisa.fapesp.br/en/tambaqui-stocks-in-decline/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 Perto de Manaus, o tambaqui pescado é menor: uns 2,5 kg, contra até 4,5 kg a mil km da cidade.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Os números vêm de entrevistas com 392 pescadores de comunidades rurais. Para os pesquisadores, são sinal de pesca em excesso.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Os números vêm de entrevistas com 392 pescadores de comunidades rurais. Para os pesquisadores, são sinal de pesca em excesso.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Os números vêm de entrevistas com 392 pescadores de comunidades rurais. Para os pesquisadores, são sinal de pesca em excesso.\n\n📚 Fontes:\nPesquisa FAPESP: https://revistapesquisa.fapesp.br/en/tambaqui-stocks-in-decline/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-19",
+      "categoria": "conservacao",
+      "curto": "Lago protegido tem mais tambaqui: numa reserva do Amazonas, ficou com 63% dos peixes da amostra.",
+      "longo": "O estudo comparou lagos de conservação com lagos abertos à pesca na RDS Piagaçu-Purus. Os protegidos também somaram cerca de 70% da biomassa, com peixes maiores e mais adultos.",
+      "fontes": [
+        {
+          "titulo": "MMA, plano de recuperação do tambaqui (2026)",
+          "url": "https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf",
+          "trecho": "os lagos de conservação concentraram cerca de 63% dos indivíduos amostrados e aproximadamente 70% da biomassa capturada experimentalmente",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Lago protegido tem mais tambaqui: numa reserva do Amazonas, ficou com 63% dos peixes da amostra.",
+          "resposta": "📚 Fonte: MMA, plano de recuperação do tambaqui (2026)\nhttps://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 Lago protegido tem mais tambaqui: numa reserva do Amazonas, ficou com 63% dos peixes da amostra.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 O estudo comparou lagos de conservação com lagos abertos à pesca na RDS Piagaçu-Purus. Os protegidos também somaram cerca de 70% da biomassa, com peixes maiores e mais adultos.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 O estudo comparou lagos de conservação com lagos abertos à pesca na RDS Piagaçu-Purus. Os protegidos também somaram cerca de 70% da biomassa, com peixes maiores e mais adultos.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 O estudo comparou lagos de conservação com lagos abertos à pesca na RDS Piagaçu-Purus. Os protegidos também somaram cerca de 70% da biomassa, com peixes maiores e mais adultos.\n\n📚 Fontes:\nMMA, plano de recuperação do tambaqui (2026): https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tambaqui-20",
+      "categoria": "como-ajudar",
+      "curto": "Vai comprar tambaqui pescado no rio? Respeite o defeso, de outubro a março, e recuse peixe com menos de 55 cm.",
+      "longo": "O defeso federal vai de 1º de outubro a 31 de março, época em que a espécie migra para se reproduzir. O tamanho mínimo legal para a pesca é de 55 cm.",
+      "fontes": [
+        {
+          "titulo": "MMA, plano de recuperação do tambaqui (2026)",
+          "url": "https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf",
+          "trecho": "período anual de defeso entre 1º de outubro e 31 de março",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "MMA, plano de recuperação do tambaqui (2026)",
+          "url": "https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf",
+          "trecho": "tamanho mínimo legal de 55 cm",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Regras: Portaria Ibama 8/1996 e IN MMA 35/2005, citadas no plano de 2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205143907/large.jpg",
+          "alt": "Tambaqui grande segurado pela mão de uma pessoa à beira de um rio, com a floresta ao fundo. O corpo é alto e dourado, com as costas esverdeadas e as nadadeiras escuras, e a boca entreaberta mostra os dentes.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121241577"
+        },
+        "bluesky": {
+          "principal": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 Vai comprar tambaqui pescado no rio? Respeite o defeso, de outubro a março, e recuse peixe com menos de 55 cm.",
+          "resposta": "📚 Fonte: MMA, plano de recuperação do tambaqui (2026)\nhttps://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/208523\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Tambaqui (Colossoma macropomum)\n\n💡 Vai comprar tambaqui pescado no rio? Respeite o defeso, de outubro a março, e recuse peixe com menos de 55 cm.",
+        "threads": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 O defeso federal vai de 1º de outubro a 31 de março, época em que a espécie migra para se reproduzir. O tamanho mínimo legal para a pesca é de 55 cm.",
+        "mastodon": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 O defeso federal vai de 1º de outubro a 31 de março, época em que a espécie migra para se reproduzir. O tamanho mínimo legal para a pesca é de 55 cm.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tambaqui\n🔬 Colossoma macropomum\n🌳 Amazônia\n🛡️ Vulnerável no Brasil\n\n💡 O defeso federal vai de 1º de outubro a 31 de março, época em que a espécie migra para se reproduzir. O tamanho mínimo legal para a pesca é de 55 cm.\n\n📚 Fontes:\nMMA, plano de recuperação do tambaqui (2026): https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\nMMA, plano de recuperação do tambaqui (2026): https://www.gov.br/mma/pt-br/composicao/sbc/dpes/planos-de-recuperacao-para-especies-aquaticas-ameacadas-de-extincao/plano-_tambaqui.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 208523,
+  "ids": {
+    "jbrj": "45678",
+    "inaturalist": 208523,
+    "wikidata": "Q261202"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 40,
+        "unidade": "kg",
+        "nota": "maior peso publicado",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 108,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente plantas ou detritos",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "bentopelágico (fundo e meia-água)",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

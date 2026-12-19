@@ -1,0 +1,789 @@
+{
+  "id": "cabure",
+  "nome": "caburé",
+  "artigo": "o",
+  "cientifico": "Glaucidium brasilianum",
+  "grupo": "ave",
+  "emoji": "🦉",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "corujinha-caburé"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Menos preocupante (LC) na avaliação nacional de 2014, lida na cópia do SiBBr. Não consta da lista nacional da fauna ameaçada (Portaria MMA 1.704/2026). Biomas: o WikiAves registra a espécie em todo o Brasil; Caatinga, Cerrado e Pantanal têm estudos citados nos fatos."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328527136/large.jpg",
+      "autor": "Ricardo Mitidieri",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/187807515",
+      "largura": 2048,
+      "altura": 1152,
+      "descricao": "Uma corujinha marrom e branca pousada num galho inclinado, com a cabeça virada para o lado e o olho amarelo bem aberto. O fundo é escuro, com folhas verdes."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568745122/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/314871602",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um caburé pousado num galho à noite, com a cabeça inclinada para baixo. O peito é branco com riscas marrons, e o olho visível é amarelo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346026902/large.jpeg",
+      "autor": "Gustavo Sandres",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/196548128",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um caburé pousado num galho, com o corpo de lado e a cara voltada para a câmera. As costas são marrom-avermelhadas com pintas brancas, e os olhos são amarelos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769020482/large.jpg",
+      "autor": "Joao Quental",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/417476907",
+      "largura": 2048,
+      "altura": 1364,
+      "descricao": "Um caburé de plumagem marrom-avermelhada pousado num galho com liquens, de frente para a câmera. O peito é branco com riscas marrons, e os olhos são amarelos."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "cabure-01",
+      "categoria": "aparencia",
+      "curto": "O caburé tem uma \"cara falsa\" na nuca: duas manchas pretas que lembram olhos.",
+      "longo": "As manchas são contornadas de branco. Supõe-se que elas confundam ou assustem presas e predadores, ou os desviem para a cara verdadeira da coruja.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Motta-Junior, 2007)",
+          "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1676-06032007000200038&lng=en&tlng=en",
+          "trecho": "The eyespots on the nape of the Ferruginous Pygmy-owl are assumed to confuse, scare, and sometimes redirect prey or predator",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Univ. do Texas A&M-Kingsville (Proudfoot et al., 1999)",
+          "url": "https://www.ckwri.tamuk.edu/sites/default/files/publication/pdfs/2022/bulletin5.pdf",
+          "trecho": "decorated with a black spot that is bordered in white, which resembles an eye",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A função é suposição na fonte (\"are assumed to\"), citando Sick; por isso o texto diz \"supõe-se\". | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328527136/large.jpg",
+          "alt": "Uma corujinha marrom e branca pousada num galho inclinado, com a cabeça virada para o lado e o olho amarelo bem aberto. O fundo é escuro, com folhas verdes.\n\nFoto: Ricardo Mitidieri (CC0), via iNaturalist: https://www.inaturalist.org/observations/187807515"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O caburé tem uma \"cara falsa\" na nuca: duas manchas pretas que lembram olhos.",
+          "resposta": "📚 Fonte: Biota Neotropica (Motta-Junior, 2007)\nhttps://www.scielo.br/scielo.php?script=sci_arttext&pid=S1676-06032007000200038&lng=en&tlng=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Ricardo Mitidieri (CC0)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 O caburé tem uma \"cara falsa\" na nuca: duas manchas pretas que lembram olhos.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As manchas são contornadas de branco. Supõe-se que elas confundam ou assustem presas e predadores, ou os desviem para a cara verdadeira da coruja.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As manchas são contornadas de branco. Supõe-se que elas confundam ou assustem presas e predadores, ou os desviem para a cara verdadeira da coruja.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As manchas são contornadas de branco. Supõe-se que elas confundam ou assustem presas e predadores, ou os desviem para a cara verdadeira da coruja.\n\n📚 Fontes:\nBiota Neotropica (Motta-Junior, 2007): https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1676-06032007000200038&lng=en&tlng=en\nUniv. do Texas A&M-Kingsville (Proudfoot et al., 1999): https://www.ckwri.tamuk.edu/sites/default/files/publication/pdfs/2022/bulletin5.pdf\n📷 Ricardo Mitidieri (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-02",
+      "categoria": "alimentacao",
+      "curto": "Em São Carlos (SP), um caburé capturou uma tesoura que participava de um ataque em grupo contra ele.",
+      "longo": "Aves pequenas costumam cercar corujas com gritos e investidas. O caso de 1995 mostrou que o tumulto pode ser fatal: a tesoura pesa de 35% a 76,8% do peso de um caburé.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Motta-Junior, 2007)",
+          "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1676-06032007000200038&lng=en&tlng=en",
+          "trecho": "The Fork-tailed Flycatcher may represent 35-76.8% of the pygmy-owl body mass (41-80 g)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo e texto do artigo: predação de Tyrannus savana em comportamento de tumulto, 15/10/1995. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568745122/large.jpg",
+          "alt": "Um caburé pousado num galho à noite, com a cabeça inclinada para baixo. O peito é branco com riscas marrons, e o olho visível é amarelo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314871602"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em São Carlos (SP), um caburé capturou uma tesoura que participava de um ataque em grupo contra ele.",
+          "resposta": "📚 Fonte: Biota Neotropica (Motta-Junior, 2007)\nhttps://www.scielo.br/scielo.php?script=sci_arttext&pid=S1676-06032007000200038&lng=en&tlng=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 Em São Carlos (SP), um caburé capturou uma tesoura que participava de um ataque em grupo contra ele.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves pequenas costumam cercar corujas com gritos e investidas. O caso de 1995 mostrou que o tumulto pode ser fatal: a tesoura pesa de 35% a 76,8% do peso de um caburé.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves pequenas costumam cercar corujas com gritos e investidas. O caso de 1995 mostrou que o tumulto pode ser fatal: a tesoura pesa de 35% a 76,8% do peso de um caburé.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves pequenas costumam cercar corujas com gritos e investidas. O caso de 1995 mostrou que o tumulto pode ser fatal: a tesoura pesa de 35% a 76,8% do peso de um caburé.\n\n📚 Fontes:\nBiota Neotropica (Motta-Junior, 2007): https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1676-06032007000200038&lng=en&tlng=en\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-03",
+      "categoria": "alimentacao",
+      "curto": "Na Argentina, um caburé foi visto comendo sementes de canjerana, uma por uma, segurando o fruto com a pata.",
+      "longo": "A cena foi registrada em Misiones, em setembro de 2015. Segundo os autores, foi o primeiro relato de uma coruja comendo diretamente um alimento vegetal.",
+      "fontes": [
+        {
+          "titulo": "Nuestras Aves (Di Sallo et al., 2016)",
+          "url": "https://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/237/242",
+          "trecho": "sacaba e ingería enteras una por una las semillas ariladas, mientras sostenía el fruto con una de sus patas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A fonte diz \"primer reporte de consumo directo de productos vegetales por el Cabure-í en particular, y por lechuzas en general\". | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346026902/large.jpeg",
+          "alt": "Um caburé pousado num galho, com o corpo de lado e a cara voltada para a câmera. As costas são marrom-avermelhadas com pintas brancas, e os olhos são amarelos.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196548128"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Argentina, um caburé foi visto comendo sementes de canjerana, uma por uma, segurando o fruto com a pata.",
+          "resposta": "📚 Fonte: Nuestras Aves (Di Sallo et al., 2016)\nhttps://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/237/242\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 Na Argentina, um caburé foi visto comendo sementes de canjerana, uma por uma, segurando o fruto com a pata.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cena foi registrada em Misiones, em setembro de 2015. Segundo os autores, foi o primeiro relato de uma coruja comendo diretamente um alimento vegetal.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cena foi registrada em Misiones, em setembro de 2015. Segundo os autores, foi o primeiro relato de uma coruja comendo diretamente um alimento vegetal.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A cena foi registrada em Misiones, em setembro de 2015. Segundo os autores, foi o primeiro relato de uma coruja comendo diretamente um alimento vegetal.\n\n📚 Fontes:\nNuestras Aves (Di Sallo et al., 2016): https://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/237/242\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-04",
+      "categoria": "comportamento",
+      "curto": "No Pantanal, o caburé canta mais em noites de lua bem iluminada.",
+      "longo": "Gravadores mostraram que, em 75% das noites em que a espécie cantou, mais de 77% da lua estava iluminada. Ela também vocalizou mais nas noites mais frias.",
+      "fontes": [
+        {
+          "titulo": "Ethology Ecology & Evolution (2020)",
+          "url": "https://doi.org/10.1080/03949370.2020.1820582",
+          "trecho": "75% of the nights on which the species was vocally active having a moon illumination percentage higher than 77%",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo de Pérez-Granados & Schuchmann lido via OpenAlex; estudo no Pantanal."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769020482/large.jpg",
+          "alt": "Um caburé de plumagem marrom-avermelhada pousado num galho com liquens, de frente para a câmera. O peito é branco com riscas marrons, e os olhos são amarelos.\n\nFoto: Joao Quental (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417476907"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, o caburé canta mais em noites de lua bem iluminada.",
+          "resposta": "📚 Fonte: Ethology Ecology & Evolution (2020)\nhttps://doi.org/10.1080/03949370.2020.1820582\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Joao Quental (CC BY)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 No Pantanal, o caburé canta mais em noites de lua bem iluminada.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Gravadores mostraram que, em 75% das noites em que a espécie cantou, mais de 77% da lua estava iluminada. Ela também vocalizou mais nas noites mais frias.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Gravadores mostraram que, em 75% das noites em que a espécie cantou, mais de 77% da lua estava iluminada. Ela também vocalizou mais nas noites mais frias.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Gravadores mostraram que, em 75% das noites em que a espécie cantou, mais de 77% da lua estava iluminada. Ela também vocalizou mais nas noites mais frias.\n\n📚 Fontes:\nEthology Ecology & Evolution (2020): https://doi.org/10.1080/03949370.2020.1820582\n📷 Joao Quental (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-05",
+      "categoria": "papel-ecologico",
+      "curto": "Na Caatinga, o canto gravado de um caburé fez aves de 51 espécies reagirem em bando.",
+      "longo": "O teste foi feito em 117 pontos do Cariri Paraibano. As aves davam alerta, perseguiam, gritavam alto, erguiam a crista ou atacavam.",
+      "fontes": [
+        {
+          "titulo": "UFPB (Sousa, 2017)",
+          "url": "https://repositorio.ufpb.br/jspui/bitstream/123456789/2257/1/NCSS22022017.pdf",
+          "trecho": "Ao todo 51 espécies desempenharam esse tipo de comportamento",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trabalho de conclusão de curso da UFPB; playback em 117 pontos em duas áreas do Cariri. O \"tumulto\" é a reação conjunta das aves."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328527136/large.jpg",
+          "alt": "Uma corujinha marrom e branca pousada num galho inclinado, com a cabeça virada para o lado e o olho amarelo bem aberto. O fundo é escuro, com folhas verdes.\n\nFoto: Ricardo Mitidieri (CC0), via iNaturalist: https://www.inaturalist.org/observations/187807515"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Caatinga, o canto gravado de um caburé fez aves de 51 espécies reagirem em bando.",
+          "resposta": "📚 Fonte: UFPB (Sousa, 2017)\nhttps://repositorio.ufpb.br/jspui/bitstream/123456789/2257/1/NCSS22022017.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Ricardo Mitidieri (CC0)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 Na Caatinga, o canto gravado de um caburé fez aves de 51 espécies reagirem em bando.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O teste foi feito em 117 pontos do Cariri Paraibano. As aves davam alerta, perseguiam, gritavam alto, erguiam a crista ou atacavam.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O teste foi feito em 117 pontos do Cariri Paraibano. As aves davam alerta, perseguiam, gritavam alto, erguiam a crista ou atacavam.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O teste foi feito em 117 pontos do Cariri Paraibano. As aves davam alerta, perseguiam, gritavam alto, erguiam a crista ou atacavam.\n\n📚 Fontes:\nUFPB (Sousa, 2017): https://repositorio.ufpb.br/jspui/bitstream/123456789/2257/1/NCSS22022017.pdf\n📷 Ricardo Mitidieri (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-06",
+      "categoria": "reproducao",
+      "curto": "O caburé não precisa construir ninho: usa ocos de árvore e até casas abandonadas de joão-de-barro.",
+      "longo": "Ele também aceita caixas-ninho. Em dois parques de Buenos Aires, na Argentina, os casais observados usaram ocos feitos por pica-paus.",
+      "fontes": [
+        {
+          "titulo": "Nuestras Aves (Borsellino & García Arena, 2021)",
+          "url": "https://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/51/49",
+          "trecho": "utiliza cavidades naturales, nidos abandonados de Hornero (Furnarius rufus) o cajas nido para nidificar",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução e discussão do artigo; \"hornero\" (Furnarius rufus) é o joão-de-barro."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568745122/large.jpg",
+          "alt": "Um caburé pousado num galho à noite, com a cabeça inclinada para baixo. O peito é branco com riscas marrons, e o olho visível é amarelo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314871602"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O caburé não precisa construir ninho: usa ocos de árvore e até casas abandonadas de joão-de-barro.",
+          "resposta": "📚 Fonte: Nuestras Aves (Borsellino & García Arena, 2021)\nhttps://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/51/49\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 O caburé não precisa construir ninho: usa ocos de árvore e até casas abandonadas de joão-de-barro.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele também aceita caixas-ninho. Em dois parques de Buenos Aires, na Argentina, os casais observados usaram ocos feitos por pica-paus.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele também aceita caixas-ninho. Em dois parques de Buenos Aires, na Argentina, os casais observados usaram ocos feitos por pica-paus.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele também aceita caixas-ninho. Em dois parques de Buenos Aires, na Argentina, os casais observados usaram ocos feitos por pica-paus.\n\n📚 Fontes:\nNuestras Aves (Borsellino & García Arena, 2021): https://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/51/49\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-07",
+      "categoria": "comportamento",
+      "curto": "Coruja de dia e de noite: o caburé caça e canta até nas horas mais quentes.",
+      "longo": "Segundo um trabalho da UFPB, ele pode ser visto caçando e vocalizando nas bordas de matas, cerrados e arvoredos em pleno calor do dia.",
+      "fontes": [
+        {
+          "titulo": "UFPB (Sousa, 2017)",
+          "url": "https://repositorio.ufpb.br/jspui/bitstream/123456789/2257/1/NCSS22022017.pdf",
+          "trecho": "registrada caçando e vocalizando mesmo durante as horas mais quentes do dia, nas orlas de matas, cerrados e arvoredos",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O trabalho cita Motta-Júnior (2007)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346026902/large.jpeg",
+          "alt": "Um caburé pousado num galho, com o corpo de lado e a cara voltada para a câmera. As costas são marrom-avermelhadas com pintas brancas, e os olhos são amarelos.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196548128"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Coruja de dia e de noite: o caburé caça e canta até nas horas mais quentes.",
+          "resposta": "📚 Fonte: UFPB (Sousa, 2017)\nhttps://repositorio.ufpb.br/jspui/bitstream/123456789/2257/1/NCSS22022017.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 Coruja de dia e de noite: o caburé caça e canta até nas horas mais quentes.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo um trabalho da UFPB, ele pode ser visto caçando e vocalizando nas bordas de matas, cerrados e arvoredos em pleno calor do dia.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo um trabalho da UFPB, ele pode ser visto caçando e vocalizando nas bordas de matas, cerrados e arvoredos em pleno calor do dia.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo um trabalho da UFPB, ele pode ser visto caçando e vocalizando nas bordas de matas, cerrados e arvoredos em pleno calor do dia.\n\n📚 Fontes:\nUFPB (Sousa, 2017): https://repositorio.ufpb.br/jspui/bitstream/123456789/2257/1/NCSS22022017.pdf\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-08",
+      "categoria": "conservacao",
+      "curto": "Na cidade, árvores velhas e com ocos podem ser importantes para o caburé se reproduzir.",
+      "longo": "A conclusão é de um acompanhamento de cinco anos em dois parques de Buenos Aires, na Argentina. Um dos troncos usados como ninho caiu no inverno seguinte.",
+      "fontes": [
+        {
+          "titulo": "Nuestras Aves (Borsellino & García Arena, 2021)",
+          "url": "https://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/51/49",
+          "trecho": "árboles viejos y disponibilidad de huecos pueden jugar un rol importante para el Caburé Chico",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conclusão do artigo, sobre áreas verdes de Buenos Aires."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769020482/large.jpg",
+          "alt": "Um caburé de plumagem marrom-avermelhada pousado num galho com liquens, de frente para a câmera. O peito é branco com riscas marrons, e os olhos são amarelos.\n\nFoto: Joao Quental (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417476907"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na cidade, árvores velhas e com ocos podem ser importantes para o caburé se reproduzir.",
+          "resposta": "📚 Fonte: Nuestras Aves (Borsellino & García Arena, 2021)\nhttps://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/51/49\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Joao Quental (CC BY)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 Na cidade, árvores velhas e com ocos podem ser importantes para o caburé se reproduzir.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um acompanhamento de cinco anos em dois parques de Buenos Aires, na Argentina. Um dos troncos usados como ninho caiu no inverno seguinte.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um acompanhamento de cinco anos em dois parques de Buenos Aires, na Argentina. Um dos troncos usados como ninho caiu no inverno seguinte.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um acompanhamento de cinco anos em dois parques de Buenos Aires, na Argentina. Um dos troncos usados como ninho caiu no inverno seguinte.\n\n📚 Fontes:\nNuestras Aves (Borsellino & García Arena, 2021): https://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/51/49\n📷 Joao Quental (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-09",
+      "categoria": "alimentacao",
+      "curto": "Em Poconé (MT), um caburé foi registrado atacando um morcego.",
+      "longo": "Foi em abril de 2020, no Cerrado, e o alvo era um morcego da espécie Carollia perspicillata. Na revisão feita pelos autores, a dieta do caburé tinha répteis, mamíferos e outras aves.",
+      "fontes": [
+        {
+          "titulo": "Oecologia Australis (Silva et al., 2022)",
+          "url": "https://revistas.ufrj.br/index.php/oa/article/download/49451/30488",
+          "trecho": "we found 10 vertebrate species in the diet records of the ferruginous pygmy owl",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A revisão do artigo lista 2 répteis, 4 mamíferos e 4 aves."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328527136/large.jpg",
+          "alt": "Uma corujinha marrom e branca pousada num galho inclinado, com a cabeça virada para o lado e o olho amarelo bem aberto. O fundo é escuro, com folhas verdes.\n\nFoto: Ricardo Mitidieri (CC0), via iNaturalist: https://www.inaturalist.org/observations/187807515"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Poconé (MT), um caburé foi registrado atacando um morcego.",
+          "resposta": "📚 Fonte: Oecologia Australis (Silva et al., 2022)\nhttps://revistas.ufrj.br/index.php/oa/article/download/49451/30488\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Ricardo Mitidieri (CC0)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 Em Poconé (MT), um caburé foi registrado atacando um morcego.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em abril de 2020, no Cerrado, e o alvo era um morcego da espécie Carollia perspicillata. Na revisão feita pelos autores, a dieta do caburé tinha répteis, mamíferos e outras aves.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em abril de 2020, no Cerrado, e o alvo era um morcego da espécie Carollia perspicillata. Na revisão feita pelos autores, a dieta do caburé tinha répteis, mamíferos e outras aves.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em abril de 2020, no Cerrado, e o alvo era um morcego da espécie Carollia perspicillata. Na revisão feita pelos autores, a dieta do caburé tinha répteis, mamíferos e outras aves.\n\n📚 Fontes:\nOecologia Australis (Silva et al., 2022): https://revistas.ufrj.br/index.php/oa/article/download/49451/30488\n📷 Ricardo Mitidieri (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-10",
+      "categoria": "comportamento",
+      "curto": "No Pantanal, o caburé canta o ano inteiro, e as horas antes do nascer do sol são as mais movimentadas.",
+      "longo": "O pico do ano vai de junho a agosto. O canto se concentra no começo e no fim do dia.",
+      "fontes": [
+        {
+          "titulo": "Studies on Neotropical Fauna and Env. (2021)",
+          "url": "https://doi.org/10.1080/01650521.2021.1933699",
+          "trecho": "concentrated during the crepuscular periods, with highest vocal activity in the hours prior to sunrise",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo de Pérez-Granados et al.; o pico citado é \"from June to August\"."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568745122/large.jpg",
+          "alt": "Um caburé pousado num galho à noite, com a cabeça inclinada para baixo. O peito é branco com riscas marrons, e o olho visível é amarelo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314871602"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, o caburé canta o ano inteiro, e as horas antes do nascer do sol são as mais movimentadas.",
+          "resposta": "📚 Fonte: Studies on Neotropical Fauna and Env. (2021)\nhttps://doi.org/10.1080/01650521.2021.1933699\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 No Pantanal, o caburé canta o ano inteiro, e as horas antes do nascer do sol são as mais movimentadas.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O pico do ano vai de junho a agosto. O canto se concentra no começo e no fim do dia.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O pico do ano vai de junho a agosto. O canto se concentra no começo e no fim do dia.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O pico do ano vai de junho a agosto. O canto se concentra no começo e no fim do dia.\n\n📚 Fontes:\nStudies on Neotropical Fauna and Env. (2021): https://doi.org/10.1080/01650521.2021.1933699\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-11",
+      "categoria": "aparencia",
+      "curto": "Com 41 a 80 gramas, o caburé captura até presas grandes em relação ao próprio corpo.",
+      "longo": "A faixa de peso está num artigo de 2007, que descreve o ataque de um caburé a uma tesoura em São Carlos (SP).",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Motta-Junior, 2007)",
+          "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1676-06032007000200038&lng=en&tlng=en",
+          "trecho": "body mass (41-80 g), which supports early reports about the predation on relatively large prey by this owl species",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Faixa de peso usada no artigo; outras fontes dão fêmeas até cerca de 90 g na Argentina. | validador: retirado \"peso-leve entre as corujas\", comparação que não está na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346026902/large.jpeg",
+          "alt": "Um caburé pousado num galho, com o corpo de lado e a cara voltada para a câmera. As costas são marrom-avermelhadas com pintas brancas, e os olhos são amarelos.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196548128"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Com 41 a 80 gramas, o caburé captura até presas grandes em relação ao próprio corpo.",
+          "resposta": "📚 Fonte: Biota Neotropica (Motta-Junior, 2007)\nhttps://www.scielo.br/scielo.php?script=sci_arttext&pid=S1676-06032007000200038&lng=en&tlng=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 Com 41 a 80 gramas, o caburé captura até presas grandes em relação ao próprio corpo.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A faixa de peso está num artigo de 2007, que descreve o ataque de um caburé a uma tesoura em São Carlos (SP).",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A faixa de peso está num artigo de 2007, que descreve o ataque de um caburé a uma tesoura em São Carlos (SP).\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A faixa de peso está num artigo de 2007, que descreve o ataque de um caburé a uma tesoura em São Carlos (SP).\n\n📚 Fontes:\nBiota Neotropica (Motta-Junior, 2007): https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1676-06032007000200038&lng=en&tlng=en\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-12",
+      "categoria": "reproducao",
+      "curto": "No ninho do caburé, só a fêmea choca os ovos, por cerca de 20 dias.",
+      "longo": "Os filhotes deixam o ninho entre 25 e 30 dias de vida.",
+      "fontes": [
+        {
+          "titulo": "Nuestras Aves (Borsellino & García Arena, 2021)",
+          "url": "https://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/51/49",
+          "trecho": "la incubación dura aproximadamente 20 días, siendo la hembra la única que incuba",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução do artigo, que reúne dados de outros estudos."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769020482/large.jpg",
+          "alt": "Um caburé de plumagem marrom-avermelhada pousado num galho com liquens, de frente para a câmera. O peito é branco com riscas marrons, e os olhos são amarelos.\n\nFoto: Joao Quental (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417476907"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No ninho do caburé, só a fêmea choca os ovos, por cerca de 20 dias.",
+          "resposta": "📚 Fonte: Nuestras Aves (Borsellino & García Arena, 2021)\nhttps://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/51/49\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Joao Quental (CC BY)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 No ninho do caburé, só a fêmea choca os ovos, por cerca de 20 dias.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes deixam o ninho entre 25 e 30 dias de vida.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes deixam o ninho entre 25 e 30 dias de vida.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes deixam o ninho entre 25 e 30 dias de vida.\n\n📚 Fontes:\nNuestras Aves (Borsellino & García Arena, 2021): https://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/51/49\n📷 Joao Quental (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-13",
+      "categoria": "curiosidade",
+      "curto": "Até beija-flor enfrenta o caburé: um deles estava entre as 12 espécies que fizeram tumulto contra a coruja.",
+      "longo": "A lista foi feita no interior de São Paulo e inclui o beija-flor-tesoura e três espécies de sabiá. Essas aves se alarmaram com a presença do caburé na área.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Motta-Junior, 2007)",
+          "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1676-06032007000200038&lng=en&tlng=en",
+          "trecho": "I list 12 mobbing bird species that were alarmed by the presence of this raptor in the study area, including Trochilidae (Eupetomena macroura)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Eupetomena macroura = beija-flor-tesoura; sabiás: Turdus leucomelas, T. amaurochalinus e T. rufiventris."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328527136/large.jpg",
+          "alt": "Uma corujinha marrom e branca pousada num galho inclinado, com a cabeça virada para o lado e o olho amarelo bem aberto. O fundo é escuro, com folhas verdes.\n\nFoto: Ricardo Mitidieri (CC0), via iNaturalist: https://www.inaturalist.org/observations/187807515"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Até beija-flor enfrenta o caburé: um deles estava entre as 12 espécies que fizeram tumulto contra a coruja.",
+          "resposta": "📚 Fonte: Biota Neotropica (Motta-Junior, 2007)\nhttps://www.scielo.br/scielo.php?script=sci_arttext&pid=S1676-06032007000200038&lng=en&tlng=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Ricardo Mitidieri (CC0)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 Até beija-flor enfrenta o caburé: um deles estava entre as 12 espécies que fizeram tumulto contra a coruja.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista foi feita no interior de São Paulo e inclui o beija-flor-tesoura e três espécies de sabiá. Essas aves se alarmaram com a presença do caburé na área.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista foi feita no interior de São Paulo e inclui o beija-flor-tesoura e três espécies de sabiá. Essas aves se alarmaram com a presença do caburé na área.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista foi feita no interior de São Paulo e inclui o beija-flor-tesoura e três espécies de sabiá. Essas aves se alarmaram com a presença do caburé na área.\n\n📚 Fontes:\nBiota Neotropica (Motta-Junior, 2007): https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1676-06032007000200038&lng=en&tlng=en\n📷 Ricardo Mitidieri (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-14",
+      "categoria": "habitat",
+      "curto": "O caburé vive do sul dos Estados Unidos ao sul do Brasil e à Argentina.",
+      "longo": "Na Argentina, ocupa savanas, bosques, arvoredos e também áreas urbanas.",
+      "fontes": [
+        {
+          "titulo": "Oecologia Australis (Silva et al., 2022)",
+          "url": "https://revistas.ufrj.br/index.php/oa/article/download/49451/30488",
+          "trecho": "from the southern United States of America to southern Brazil and Argentina",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Nuestras Aves (Borsellino & García Arena, 2021)",
+          "url": "https://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/51/49",
+          "trecho": "habita sabanas, montes, bosques, arboledas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Parte dos autores separa as populações do norte em outra espécie (G. ridgwayi); a distribuição é a dada pelo artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568745122/large.jpg",
+          "alt": "Um caburé pousado num galho à noite, com a cabeça inclinada para baixo. O peito é branco com riscas marrons, e o olho visível é amarelo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314871602"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O caburé vive do sul dos Estados Unidos ao sul do Brasil e à Argentina.",
+          "resposta": "📚 Fonte: Oecologia Australis (Silva et al., 2022)\nhttps://revistas.ufrj.br/index.php/oa/article/download/49451/30488\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 O caburé vive do sul dos Estados Unidos ao sul do Brasil e à Argentina.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Argentina, ocupa savanas, bosques, arvoredos e também áreas urbanas.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Argentina, ocupa savanas, bosques, arvoredos e também áreas urbanas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Argentina, ocupa savanas, bosques, arvoredos e também áreas urbanas.\n\n📚 Fontes:\nOecologia Australis (Silva et al., 2022): https://revistas.ufrj.br/index.php/oa/article/download/49451/30488\nNuestras Aves (Borsellino & García Arena, 2021): https://nuestrasaves.avesargentinas.org.ar/index.php/home/article/download/51/49\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-15",
+      "categoria": "ciencia",
+      "curto": "Olhos acima de ouvidos: para caçar, o caburé parece depender muito da visão.",
+      "longo": "Pesquisadores do Texas, nos Estados Unidos, notaram que os ouvidos dele são simétricos. Por isso, dizem, a visão parece ter papel central em achar e pegar o alimento.",
+      "fontes": [
+        {
+          "titulo": "Univ. do Texas A&M-Kingsville (Proudfoot et al., 1999)",
+          "url": "https://www.ckwri.tamuk.edu/sites/default/files/publication/pdfs/2022/bulletin5.pdf",
+          "trecho": "Because their ears are symmetrical, vision appears to play a pivotal role in locating and acquiring food",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Boletim sobre a população do Texas, tratada na fonte como G. brasilianum."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346026902/large.jpeg",
+          "alt": "Um caburé pousado num galho, com o corpo de lado e a cara voltada para a câmera. As costas são marrom-avermelhadas com pintas brancas, e os olhos são amarelos.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196548128"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Olhos acima de ouvidos: para caçar, o caburé parece depender muito da visão.",
+          "resposta": "📚 Fonte: Univ. do Texas A&M-Kingsville (Proudfoot et al., 1999)\nhttps://www.ckwri.tamuk.edu/sites/default/files/publication/pdfs/2022/bulletin5.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 Olhos acima de ouvidos: para caçar, o caburé parece depender muito da visão.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores do Texas, nos Estados Unidos, notaram que os ouvidos dele são simétricos. Por isso, dizem, a visão parece ter papel central em achar e pegar o alimento.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores do Texas, nos Estados Unidos, notaram que os ouvidos dele são simétricos. Por isso, dizem, a visão parece ter papel central em achar e pegar o alimento.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores do Texas, nos Estados Unidos, notaram que os ouvidos dele são simétricos. Por isso, dizem, a visão parece ter papel central em achar e pegar o alimento.\n\n📚 Fontes:\nUniv. do Texas A&M-Kingsville (Proudfoot et al., 1999): https://www.ckwri.tamuk.edu/sites/default/files/publication/pdfs/2022/bulletin5.pdf\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-16",
+      "categoria": "conservacao",
+      "curto": "O caburé está fora de perigo: no Brasil, é classificado como espécie menos preocupante.",
+      "longo": "A avaliação nacional é de 2014, coordenada pelo ICMBio.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Pouco Preocupante",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na cópia local da lista do SiBBr, registro de Glaucidium brasilianum."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769020482/large.jpg",
+          "alt": "Um caburé de plumagem marrom-avermelhada pousado num galho com liquens, de frente para a câmera. O peito é branco com riscas marrons, e os olhos são amarelos.\n\nFoto: Joao Quental (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417476907"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O caburé está fora de perigo: no Brasil, é classificado como espécie menos preocupante.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Joao Quental (CC BY)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 O caburé está fora de perigo: no Brasil, é classificado como espécie menos preocupante.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional é de 2014, coordenada pelo ICMBio.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional é de 2014, coordenada pelo ICMBio.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional é de 2014, coordenada pelo ICMBio.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Joao Quental (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-17",
+      "categoria": "comportamento",
+      "curto": "Incomodado, o caburé balança a cauda para cima, para baixo e de um lado para o outro.",
+      "longo": "O movimento, feito aos trancos, foi descrito por pesquisadores que estudaram a espécie no Texas, nos Estados Unidos.",
+      "fontes": [
+        {
+          "titulo": "Univ. do Texas A&M-Kingsville (Proudfoot et al., 1999)",
+          "url": "https://www.ckwri.tamuk.edu/sites/default/files/publication/pdfs/2022/bulletin5.pdf",
+          "trecho": "When disturbed, it jerks its tail up and down and from side to side",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Boletim sobre a população do Texas. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328527136/large.jpg",
+          "alt": "Uma corujinha marrom e branca pousada num galho inclinado, com a cabeça virada para o lado e o olho amarelo bem aberto. O fundo é escuro, com folhas verdes.\n\nFoto: Ricardo Mitidieri (CC0), via iNaturalist: https://www.inaturalist.org/observations/187807515"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Incomodado, o caburé balança a cauda para cima, para baixo e de um lado para o outro.",
+          "resposta": "📚 Fonte: Univ. do Texas A&M-Kingsville (Proudfoot et al., 1999)\nhttps://www.ckwri.tamuk.edu/sites/default/files/publication/pdfs/2022/bulletin5.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Ricardo Mitidieri (CC0)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 Incomodado, o caburé balança a cauda para cima, para baixo e de um lado para o outro.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O movimento, feito aos trancos, foi descrito por pesquisadores que estudaram a espécie no Texas, nos Estados Unidos.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O movimento, feito aos trancos, foi descrito por pesquisadores que estudaram a espécie no Texas, nos Estados Unidos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O movimento, feito aos trancos, foi descrito por pesquisadores que estudaram a espécie no Texas, nos Estados Unidos.\n\n📚 Fontes:\nUniv. do Texas A&M-Kingsville (Proudfoot et al., 1999): https://www.ckwri.tamuk.edu/sites/default/files/publication/pdfs/2022/bulletin5.pdf\n📷 Ricardo Mitidieri (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-18",
+      "categoria": "aparencia",
+      "curto": "Cabeça redonda, sem \"orelhinhas\" de penas, e olhos amarelados: assim é o caburé visto de frente.",
+      "longo": "As fêmeas são maiores que os machos.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Glaucidium_brasilianum/",
+          "trecho": "They have round heads with black eyespots on the back, no ear tufts, and yellowish eyes",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Descrição física na ficha da Universidade de Michigan."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568745122/large.jpg",
+          "alt": "Um caburé pousado num galho à noite, com a cabeça inclinada para baixo. O peito é branco com riscas marrons, e o olho visível é amarelo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314871602"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cabeça redonda, sem \"orelhinhas\" de penas, e olhos amarelados: assim é o caburé visto de frente.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Glaucidium_brasilianum/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 Cabeça redonda, sem \"orelhinhas\" de penas, e olhos amarelados: assim é o caburé visto de frente.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas são maiores que os machos.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas são maiores que os machos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas são maiores que os machos.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Glaucidium_brasilianum/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-19",
+      "categoria": "alimentacao",
+      "curto": "Antes de comer um inseto, o caburé costuma arrancar a cabeça dele.",
+      "longo": "Do inseto, ele aproveita só as partes moles do corpo.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Glaucidium_brasilianum/",
+          "trecho": "Insects are usually decapitated and only the soft body parts of them are eaten",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção de alimentação da ficha."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346026902/large.jpeg",
+          "alt": "Um caburé pousado num galho, com o corpo de lado e a cara voltada para a câmera. As costas são marrom-avermelhadas com pintas brancas, e os olhos são amarelos.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/196548128"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes de comer um inseto, o caburé costuma arrancar a cabeça dele.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Glaucidium_brasilianum/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 Antes de comer um inseto, o caburé costuma arrancar a cabeça dele.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Do inseto, ele aproveita só as partes moles do corpo.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Do inseto, ele aproveita só as partes moles do corpo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Do inseto, ele aproveita só as partes moles do corpo.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Glaucidium_brasilianum/\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cabure-20",
+      "categoria": "comportamento",
+      "curto": "Casais de caburé ajeitam as penas um do outro, e os filhotes também entram na arrumação.",
+      "longo": "O hábito acontece entre adultos pareados, entre filhotes no ninho e entre os que já saíram dele.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Glaucidium_brasilianum/",
+          "trecho": "Allopreening is done between paired adults, fledglings, and nestlings",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Allopreening = uma ave limpar e arrumar as penas de outra."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769020482/large.jpg",
+          "alt": "Um caburé de plumagem marrom-avermelhada pousado num galho com liquens, de frente para a câmera. O peito é branco com riscas marrons, e os olhos são amarelos.\n\nFoto: Joao Quental (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417476907"
+        },
+        "bluesky": {
+          "principal": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Casais de caburé ajeitam as penas um do outro, e os filhotes também entram na arrumação.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Glaucidium_brasilianum/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19822\n📷 Joao Quental (CC BY)"
+        },
+        "x": "🦉 Caburé (Glaucidium brasilianum)\n\n💡 Casais de caburé ajeitam as penas um do outro, e os filhotes também entram na arrumação.",
+        "threads": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O hábito acontece entre adultos pareados, entre filhotes no ninho e entre os que já saíram dele.",
+        "mastodon": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O hábito acontece entre adultos pareados, entre filhotes no ninho e entre os que já saíram dele.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦉 Caburé\n🔬 Glaucidium brasilianum\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O hábito acontece entre adultos pareados, entre filhotes no ninho e entre os que já saíram dele.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Glaucidium_brasilianum/\n📷 Joao Quental (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 19822,
+  "ids": {
+    "jbrj": "230180",
+    "inaturalist": 19822,
+    "wikidata": "Q518608"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 63.3,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Glaucidium brasilianum)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "arbustal",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Glaucidium brasilianum)",
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

@@ -1,0 +1,740 @@
+{
+  "id": "sapucaia",
+  "nome": "sapucaia",
+  "artigo": "a",
+  "cientifico": "Lecythis pisonis",
+  "grupo": "arvore",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "castanheira-de-sapucaia",
+    "castanha-de-sapucaia",
+    "cumbuca-de-macaco",
+    "marmita-de-macaco",
+    "caçamba-do-mato",
+    "cabeça-de-macaco",
+    "sapucaia-vermelha",
+    "jacapucaia"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada (Portaria MMA 1.783/2026; busca por 'Lecythis' no texto extraído: só barnebyi, brancoensis, schomburgkii, schwackei e serrata) nem da cópia local da lista do CNCFlora no SiBBr (drt1565629935045.json). Sem avaliação nacional encontrada, ficou NE. Há uma avaliação global na IUCN (doi 10.2305/iucn.uk.2026-1.rlts.t237194441a237194463.pt), que não foi lida. Biomas e endemismo: web service do JBRJ (FB8561, NOME_ACEITO): Endêmica; Amazônia e Mata Atlântica."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322730888/large.jpg",
+      "autor": "André Ambrozio",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/184853839",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Árvore vista de baixo, com muitos galhos abertos e a copa coberta de folhas rosadas contra o céu."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126537342/large.jpeg",
+      "autor": "Victor Farjalla Pontes",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/77379964",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Grupo de frutos marrons e lenhosos, em forma de pote, pendurados num galho. Estão abertos na ponta e vazios."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680341022/large.jpg",
+      "autor": "Celso Henrique Varela Rios",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/372321960",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Árvore grande de copa verde e arredondada, com vários frutos marrons pendurados. À frente há uma grade branca."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "sapucaia-01",
+      "categoria": "papel-ecologico",
+      "curto": "Morcegos espalham as sementes da sapucaia: comem a parte carnosa e deixam cair a castanha.",
+      "longo": "O morcego Phyllostomus hastatus é atraído pelo arilo, a parte carnosa presa à semente. As castanhas caem sob o abrigo noturno ou durante o voo. A observação foi feita em Trinidad, mas moradores da Amazônia relatam o mesmo.",
+      "fontes": [
+        {
+          "titulo": "Jardim Botânico de Nova York",
+          "url": "https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675",
+          "trecho": "The bats drop the seeds under their night roosts after eating the aril or accidentally while in flight from the trees to their roosts",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "perfil da espécie (Scott Mori) lido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322730888/large.jpg",
+          "alt": "Árvore vista de baixo, com muitos galhos abertos e a copa coberta de folhas rosadas contra o céu.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/184853839"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Morcegos espalham as sementes da sapucaia: comem a parte carnosa e deixam cair a castanha.",
+          "resposta": "📚 Fonte: Jardim Botânico de Nova York\nhttps://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 Morcegos espalham as sementes da sapucaia: comem a parte carnosa e deixam cair a castanha.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O morcego Phyllostomus hastatus é atraído pelo arilo, a parte carnosa presa à semente. As castanhas caem sob o abrigo noturno ou durante o voo. A observação foi feita em Trinidad, mas moradores da Amazônia relatam o mesmo.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O morcego Phyllostomus hastatus é atraído pelo arilo, a parte carnosa presa à semente. As castanhas caem sob o abrigo noturno ou durante o voo. A observação foi feita em Trinidad, mas moradores da Amazônia relatam o mesmo.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O morcego Phyllostomus hastatus é atraído pelo arilo, a parte carnosa presa à semente. As castanhas caem sob o abrigo noturno ou durante o voo. A observação foi feita em Trinidad, mas moradores da Amazônia relatam o mesmo.\n\n📚 Fontes:\nJardim Botânico de Nova York: https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-02",
+      "categoria": "cultura",
+      "curto": "O ditado “macaco velho não põe a mão em cumbuca” vem do fruto dessa árvore.",
+      "longo": "Segundo o museu da UFMG, macacos jovens enfiam a mão no fruto, enchem de amêndoas e não conseguem tirá-la. O macaco velho usa as pontas dos dedos e come as amêndoas uma a uma.",
+      "fontes": [
+        {
+          "titulo": "Museu de História Natural da UFMG",
+          "url": "https://www.ufmg.br/mhnjb/sapucaia/",
+          "trecho": "Os macacos jovens, inexperientes, enfiam a mão na cumbuca enchendo-a de amêndoas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página lida | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126537342/large.jpeg",
+          "alt": "Grupo de frutos marrons e lenhosos, em forma de pote, pendurados num galho. Estão abertos na ponta e vazios.\n\nFoto: Victor Farjalla Pontes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/77379964"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O ditado “macaco velho não põe a mão em cumbuca” vem do fruto dessa árvore.",
+          "resposta": "📚 Fonte: Museu de História Natural da UFMG\nhttps://www.ufmg.br/mhnjb/sapucaia/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 Victor Farjalla Pontes (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 O ditado “macaco velho não põe a mão em cumbuca” vem do fruto dessa árvore.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Segundo o museu da UFMG, macacos jovens enfiam a mão no fruto, enchem de amêndoas e não conseguem tirá-la. O macaco velho usa as pontas dos dedos e come as amêndoas uma a uma.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Segundo o museu da UFMG, macacos jovens enfiam a mão no fruto, enchem de amêndoas e não conseguem tirá-la. O macaco velho usa as pontas dos dedos e come as amêndoas uma a uma.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Segundo o museu da UFMG, macacos jovens enfiam a mão no fruto, enchem de amêndoas e não conseguem tirá-la. O macaco velho usa as pontas dos dedos e come as amêndoas uma a uma.\n\n📚 Fontes:\nMuseu de História Natural da UFMG: https://www.ufmg.br/mhnjb/sapucaia/\n📷 Victor Farjalla Pontes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-03",
+      "categoria": "aparencia",
+      "curto": "O fruto é uma urna de madeira com tampa, e pode chegar ao tamanho de uma cabeça humana.",
+      "longo": "Quando amadurece, a tampa se abre e libera as sementes. As paredes do fruto são grossas e lenhosas.",
+      "fontes": [
+        {
+          "titulo": "Jardim Botânico de Nova York",
+          "url": "https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675",
+          "trecho": "large fruits reaching the size of a human head",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Embrapa (Plantas para o Futuro)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf",
+          "trecho": "possuindo paredes grossas e lenhosas e uma tampa ou opérculo que se abre quando maduro, liberando as sementes",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "perfil da espécie (Scott Mori) lido; PDF do capítulo lido | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680341022/large.jpg",
+          "alt": "Árvore grande de copa verde e arredondada, com vários frutos marrons pendurados. À frente há uma grade branca.\n\nFoto: Celso Henrique Varela Rios (CC BY), via iNaturalist: https://www.inaturalist.org/observations/372321960"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O fruto é uma urna de madeira com tampa, e pode chegar ao tamanho de uma cabeça humana.",
+          "resposta": "📚 Fonte: Jardim Botânico de Nova York\nhttps://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 Celso Henrique Varela Rios (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 O fruto é uma urna de madeira com tampa, e pode chegar ao tamanho de uma cabeça humana.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Quando amadurece, a tampa se abre e libera as sementes. As paredes do fruto são grossas e lenhosas.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Quando amadurece, a tampa se abre e libera as sementes. As paredes do fruto são grossas e lenhosas.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Quando amadurece, a tampa se abre e libera as sementes. As paredes do fruto são grossas e lenhosas.\n\n📚 Fontes:\nJardim Botânico de Nova York: https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\nEmbrapa (Plantas para o Futuro): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf\n📷 Celso Henrique Varela Rios (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-04",
+      "categoria": "reproducao",
+      "curto": "A flor tem dois tipos de pólen: um serve de alimento para a abelha, e o outro viaja nas costas dela.",
+      "longo": "A abelha Xylocopa frontalis, uma abelha-carpinteira, recolhe o pólen que não germina. Enquanto isso, o pólen fértil gruda na sua cabeça e nas costas e, provavelmente, passa para as próximas flores visitadas.",
+      "fontes": [
+        {
+          "titulo": "Jardim Botânico de Nova York",
+          "url": "https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675",
+          "trecho": "As they collect fodder pollen, fertile pollen is placed on their heads and backs",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "perfil da espécie (Scott Mori) lido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322730888/large.jpg",
+          "alt": "Árvore vista de baixo, com muitos galhos abertos e a copa coberta de folhas rosadas contra o céu.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/184853839"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A flor tem dois tipos de pólen: um serve de alimento para a abelha, e o outro viaja nas costas dela.",
+          "resposta": "📚 Fonte: Jardim Botânico de Nova York\nhttps://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 A flor tem dois tipos de pólen: um serve de alimento para a abelha, e o outro viaja nas costas dela.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A abelha Xylocopa frontalis, uma abelha-carpinteira, recolhe o pólen que não germina. Enquanto isso, o pólen fértil gruda na sua cabeça e nas costas e, provavelmente, passa para as próximas flores visitadas.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A abelha Xylocopa frontalis, uma abelha-carpinteira, recolhe o pólen que não germina. Enquanto isso, o pólen fértil gruda na sua cabeça e nas costas e, provavelmente, passa para as próximas flores visitadas.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A abelha Xylocopa frontalis, uma abelha-carpinteira, recolhe o pólen que não germina. Enquanto isso, o pólen fértil gruda na sua cabeça e nas costas e, provavelmente, passa para as próximas flores visitadas.\n\n📚 Fontes:\nJardim Botânico de Nova York: https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-05",
+      "categoria": "comportamento",
+      "curto": "Todo ano ela perde todas as folhas, passa de 10 a 15 dias pelada e então floresce.",
+      "longo": "As folhas novas e as flores surgem ao mesmo tempo. O ciclo foi acompanhado no sul da Bahia, entre o fim do inverno e o fim da primavera.",
+      "fontes": [
+        {
+          "titulo": "Jardim Botânico de Nova York",
+          "url": "https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675",
+          "trecho": "the sapucaia loses all of its leaves, remains leafless for 10 to15 days, and then produces leaves and flowers at the same time",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "perfil da espécie (Scott Mori) lido | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126537342/large.jpeg",
+          "alt": "Grupo de frutos marrons e lenhosos, em forma de pote, pendurados num galho. Estão abertos na ponta e vazios.\n\nFoto: Victor Farjalla Pontes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/77379964"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Todo ano ela perde todas as folhas, passa de 10 a 15 dias pelada e então floresce.",
+          "resposta": "📚 Fonte: Jardim Botânico de Nova York\nhttps://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 Victor Farjalla Pontes (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 Todo ano ela perde todas as folhas, passa de 10 a 15 dias pelada e então floresce.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 As folhas novas e as flores surgem ao mesmo tempo. O ciclo foi acompanhado no sul da Bahia, entre o fim do inverno e o fim da primavera.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 As folhas novas e as flores surgem ao mesmo tempo. O ciclo foi acompanhado no sul da Bahia, entre o fim do inverno e o fim da primavera.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 As folhas novas e as flores surgem ao mesmo tempo. O ciclo foi acompanhado no sul da Bahia, entre o fim do inverno e o fim da primavera.\n\n📚 Fontes:\nJardim Botânico de Nova York: https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n📷 Victor Farjalla Pontes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-06",
+      "categoria": "recorde",
+      "curto": "De cada 10 mil flores, no máximo 2 viraram fruto nas árvores estudadas na Bahia.",
+      "longo": "A proporção de frutos não passou de 0,02% do número de flores em nenhuma das árvores acompanhadas. Depois da fecundação, os frutos levam sete meses para amadurecer.",
+      "fontes": [
+        {
+          "titulo": "Jardim Botânico de Nova York",
+          "url": "https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675",
+          "trecho": "The number of fruits produced did not pass 0.02% of the number of flowers for any of the trees",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "perfil da espécie (Scott Mori) lido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680341022/large.jpg",
+          "alt": "Árvore grande de copa verde e arredondada, com vários frutos marrons pendurados. À frente há uma grade branca.\n\nFoto: Celso Henrique Varela Rios (CC BY), via iNaturalist: https://www.inaturalist.org/observations/372321960"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 De cada 10 mil flores, no máximo 2 viraram fruto nas árvores estudadas na Bahia.",
+          "resposta": "📚 Fonte: Jardim Botânico de Nova York\nhttps://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 Celso Henrique Varela Rios (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 De cada 10 mil flores, no máximo 2 viraram fruto nas árvores estudadas na Bahia.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A proporção de frutos não passou de 0,02% do número de flores em nenhuma das árvores acompanhadas. Depois da fecundação, os frutos levam sete meses para amadurecer.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A proporção de frutos não passou de 0,02% do número de flores em nenhuma das árvores acompanhadas. Depois da fecundação, os frutos levam sete meses para amadurecer.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A proporção de frutos não passou de 0,02% do número de flores em nenhuma das árvores acompanhadas. Depois da fecundação, os frutos levam sete meses para amadurecer.\n\n📚 Fontes:\nJardim Botânico de Nova York: https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n📷 Celso Henrique Varela Rios (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-07",
+      "categoria": "ciencia",
+      "curto": "O pólen dela viaja longe: em média, 6 km, segundo um estudo genético no sul da Bahia.",
+      "longo": "A distância combina com o alcance de voo da abelha Xylocopa frontalis, que poliniza a árvore. O estudo foi feito em sistemas agroflorestais de cacau, onde a sapucaia é abundante.",
+      "fontes": [
+        {
+          "titulo": "Forests (Waqar et al., 2025)",
+          "url": "https://www.mdpi.com/1999-4907/16/5/718",
+          "trecho": "The average distance of pollen flow was 6 km, which is why the pollinator, the bee Xylocopa frontalis",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido na página do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322730888/large.jpg",
+          "alt": "Árvore vista de baixo, com muitos galhos abertos e a copa coberta de folhas rosadas contra o céu.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/184853839"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O pólen dela viaja longe: em média, 6 km, segundo um estudo genético no sul da Bahia.",
+          "resposta": "📚 Fonte: Forests (Waqar et al., 2025)\nhttps://www.mdpi.com/1999-4907/16/5/718\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 O pólen dela viaja longe: em média, 6 km, segundo um estudo genético no sul da Bahia.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A distância combina com o alcance de voo da abelha Xylocopa frontalis, que poliniza a árvore. O estudo foi feito em sistemas agroflorestais de cacau, onde a sapucaia é abundante.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A distância combina com o alcance de voo da abelha Xylocopa frontalis, que poliniza a árvore. O estudo foi feito em sistemas agroflorestais de cacau, onde a sapucaia é abundante.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A distância combina com o alcance de voo da abelha Xylocopa frontalis, que poliniza a árvore. O estudo foi feito em sistemas agroflorestais de cacau, onde a sapucaia é abundante.\n\n📚 Fontes:\nForests (Waqar et al., 2025): https://www.mdpi.com/1999-4907/16/5/718\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-08",
+      "categoria": "curiosidade",
+      "curto": "O nome vem do tupi-guarani e quer dizer “fruto que faz saltar o olho”.",
+      "longo": "A expressão se refere ao fruto maduro, que abre uma tampa e deixa as sementes à mostra.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Plantas para o Futuro)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf",
+          "trecho": "que significa “fruto que faz saltar o olho”, fazendo referência ao fruto que quando maduro abre uma tampa e expõe suas sementes",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do capítulo lido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126537342/large.jpeg",
+          "alt": "Grupo de frutos marrons e lenhosos, em forma de pote, pendurados num galho. Estão abertos na ponta e vazios.\n\nFoto: Victor Farjalla Pontes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/77379964"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O nome vem do tupi-guarani e quer dizer “fruto que faz saltar o olho”.",
+          "resposta": "📚 Fonte: Embrapa (Plantas para o Futuro)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 Victor Farjalla Pontes (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 O nome vem do tupi-guarani e quer dizer “fruto que faz saltar o olho”.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A expressão se refere ao fruto maduro, que abre uma tampa e deixa as sementes à mostra.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A expressão se refere ao fruto maduro, que abre uma tampa e deixa as sementes à mostra.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A expressão se refere ao fruto maduro, que abre uma tampa e deixa as sementes à mostra.\n\n📚 Fontes:\nEmbrapa (Plantas para o Futuro): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf\n📷 Victor Farjalla Pontes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-09",
+      "categoria": "aparencia",
+      "curto": "No fim do inverno e começo da primavera, as folhas novas nascem cor-de-rosa ou lilás.",
+      "longo": "As flores arroxeadas e perfumadas se camuflam no meio da folhagem colorida e são visitadas por abelhas.",
+      "fontes": [
+        {
+          "titulo": "Museu de História Natural da UFMG",
+          "url": "https://www.ufmg.br/mhnjb/sapucaia/",
+          "trecho": "No final do inverno e início da primavera, as folhas novas nascem coloridas de rosa ou lilás",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página lida"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680341022/large.jpg",
+          "alt": "Árvore grande de copa verde e arredondada, com vários frutos marrons pendurados. À frente há uma grade branca.\n\nFoto: Celso Henrique Varela Rios (CC BY), via iNaturalist: https://www.inaturalist.org/observations/372321960"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 No fim do inverno e começo da primavera, as folhas novas nascem cor-de-rosa ou lilás.",
+          "resposta": "📚 Fonte: Museu de História Natural da UFMG\nhttps://www.ufmg.br/mhnjb/sapucaia/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 Celso Henrique Varela Rios (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 No fim do inverno e começo da primavera, as folhas novas nascem cor-de-rosa ou lilás.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 As flores arroxeadas e perfumadas se camuflam no meio da folhagem colorida e são visitadas por abelhas.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 As flores arroxeadas e perfumadas se camuflam no meio da folhagem colorida e são visitadas por abelhas.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 As flores arroxeadas e perfumadas se camuflam no meio da folhagem colorida e são visitadas por abelhas.\n\n📚 Fontes:\nMuseu de História Natural da UFMG: https://www.ufmg.br/mhnjb/sapucaia/\n📷 Celso Henrique Varela Rios (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-10",
+      "categoria": "alimentacao",
+      "curto": "A castanha é comestível, e quase dois terços do peso da amêndoa são gordura.",
+      "longo": "Uma análise de amêndoas colhidas em São Paulo achou 63,5 g de lipídios e 19,9 g de proteínas em cada 100 g. Os teores são parecidos com os da castanha-do-pará, que é da mesma família.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (1998)",
+          "url": "https://doi.org/10.1590/1809-43921998282140",
+          "trecho": "altos teores lipídicos (63,5 g/100g), protéicos (19,9 g/l00g), vitamina C (17,1 mg/100g)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Acta Amazonica (resumo do artigo, lido pelo OpenAlex; o texto completo não foi aberto)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322730888/large.jpg",
+          "alt": "Árvore vista de baixo, com muitos galhos abertos e a copa coberta de folhas rosadas contra o céu.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/184853839"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A castanha é comestível, e quase dois terços do peso da amêndoa são gordura.",
+          "resposta": "📚 Fonte: Acta Amazonica (1998)\nhttps://doi.org/10.1590/1809-43921998282140\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 A castanha é comestível, e quase dois terços do peso da amêndoa são gordura.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Uma análise de amêndoas colhidas em São Paulo achou 63,5 g de lipídios e 19,9 g de proteínas em cada 100 g. Os teores são parecidos com os da castanha-do-pará, que é da mesma família.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Uma análise de amêndoas colhidas em São Paulo achou 63,5 g de lipídios e 19,9 g de proteínas em cada 100 g. Os teores são parecidos com os da castanha-do-pará, que é da mesma família.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Uma análise de amêndoas colhidas em São Paulo achou 63,5 g de lipídios e 19,9 g de proteínas em cada 100 g. Os teores são parecidos com os da castanha-do-pará, que é da mesma família.\n\n📚 Fontes:\nActa Amazonica (1998): https://doi.org/10.1590/1809-43921998282140\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-11",
+      "categoria": "habitat",
+      "curto": "Só existe naturalmente no Brasil, em dois biomas: a Amazônia e a Mata Atlântica.",
+      "longo": "A Flora e Funga do Brasil registra a espécie como nativa e endêmica do país, com ocorrência em 14 estados, do Acre ao Rio de Janeiro.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Smith",
+          "url": "https://floradobrasil.jbrj.gov.br/FB8561",
+          "trecho": "\"endemism\":\"Endemica\",\"phytogeographicDomain\":[\"Amazônia\",\"Mata Atlântica\"]",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resposta do web service v2 do JBRJ para FB8561"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126537342/large.jpeg",
+          "alt": "Grupo de frutos marrons e lenhosos, em forma de pote, pendurados num galho. Estão abertos na ponta e vazios.\n\nFoto: Victor Farjalla Pontes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/77379964"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Só existe naturalmente no Brasil, em dois biomas: a Amazônia e a Mata Atlântica.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Smith\nhttps://floradobrasil.jbrj.gov.br/FB8561\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 Victor Farjalla Pontes (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 Só existe naturalmente no Brasil, em dois biomas: a Amazônia e a Mata Atlântica.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra a espécie como nativa e endêmica do país, com ocorrência em 14 estados, do Acre ao Rio de Janeiro.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra a espécie como nativa e endêmica do país, com ocorrência em 14 estados, do Acre ao Rio de Janeiro.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra a espécie como nativa e endêmica do país, com ocorrência em 14 estados, do Acre ao Rio de Janeiro.\n\n📚 Fontes:\nFlora e Funga do Brasil – Smith: https://floradobrasil.jbrj.gov.br/FB8561\n📷 Victor Farjalla Pontes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-12",
+      "categoria": "ciencia",
+      "curto": "A flor muda de cor com a idade, e isso indica para a abelha que ela já está velha.",
+      "longo": "As pétalas passam do roxo para um tom mais claro. As abelhas só visitam as flores novas, no dia em que elas se abrem.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Amazônia Oriental",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/999043/1/COM250.pdf",
+          "trecho": "Abelhas só visitam flores novas no dia da antese. As mudanças de cores das pétalas e do androceu de roxo para uma coloração mais clara",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do Comunicado Técnico 250 lido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680341022/large.jpg",
+          "alt": "Árvore grande de copa verde e arredondada, com vários frutos marrons pendurados. À frente há uma grade branca.\n\nFoto: Celso Henrique Varela Rios (CC BY), via iNaturalist: https://www.inaturalist.org/observations/372321960"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A flor muda de cor com a idade, e isso indica para a abelha que ela já está velha.",
+          "resposta": "📚 Fonte: Embrapa Amazônia Oriental\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/999043/1/COM250.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 Celso Henrique Varela Rios (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 A flor muda de cor com a idade, e isso indica para a abelha que ela já está velha.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 As pétalas passam do roxo para um tom mais claro. As abelhas só visitam as flores novas, no dia em que elas se abrem.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 As pétalas passam do roxo para um tom mais claro. As abelhas só visitam as flores novas, no dia em que elas se abrem.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 As pétalas passam do roxo para um tom mais claro. As abelhas só visitam as flores novas, no dia em que elas se abrem.\n\n📚 Fontes:\nEmbrapa Amazônia Oriental: https://www.infoteca.cnptia.embrapa.br/bitstream/doc/999043/1/COM250.pdf\n📷 Celso Henrique Varela Rios (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-13",
+      "categoria": "curiosidade",
+      "curto": "Machucou, azulou: casca, flores e frutos ficam verde-azulados quando são feridos.",
+      "longo": "Essa mancha é uma das pistas que os botânicos usam para reconhecer a espécie no campo, junto com o porte alto e a casca com fendas.",
+      "fontes": [
+        {
+          "titulo": "Jardim Botânico de Nova York",
+          "url": "https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675",
+          "trecho": "easily recognized by its tendency to bruise bluish-green (bark, flowers, fruits) when damaged",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "perfil da espécie (Scott Mori) lido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322730888/large.jpg",
+          "alt": "Árvore vista de baixo, com muitos galhos abertos e a copa coberta de folhas rosadas contra o céu.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/184853839"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Machucou, azulou: casca, flores e frutos ficam verde-azulados quando são feridos.",
+          "resposta": "📚 Fonte: Jardim Botânico de Nova York\nhttps://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 Machucou, azulou: casca, flores e frutos ficam verde-azulados quando são feridos.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Essa mancha é uma das pistas que os botânicos usam para reconhecer a espécie no campo, junto com o porte alto e a casca com fendas.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Essa mancha é uma das pistas que os botânicos usam para reconhecer a espécie no campo, junto com o porte alto e a casca com fendas.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Essa mancha é uma das pistas que os botânicos usam para reconhecer a espécie no campo, junto com o porte alto e a casca com fendas.\n\n📚 Fontes:\nJardim Botânico de Nova York: https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-14",
+      "categoria": "conservacao",
+      "curto": "No Rio de Janeiro, a sapucaia é cultivada em viveiros e usada em projetos de reflorestamento.",
+      "longo": "O registro é do Jardim Botânico de Nova York, com base em informação de 2013. A Embrapa também cita estudos com sementes para recuperar áreas de preservação permanente e reservas legais.",
+      "fontes": [
+        {
+          "titulo": "Jardim Botânico de Nova York",
+          "url": "https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675",
+          "trecho": "Lecythis pisonis is raised in nurseries and used for reforestation in the state of Rio de Janeiro, Brazil",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Embrapa (Plantas para o Futuro)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf",
+          "trecho": "produção de mudas destinadas à recuperação e/ou recomposição de Áreas de Preservação Permanentes",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "perfil da espécie (Scott Mori) lido; PDF do capítulo lido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126537342/large.jpeg",
+          "alt": "Grupo de frutos marrons e lenhosos, em forma de pote, pendurados num galho. Estão abertos na ponta e vazios.\n\nFoto: Victor Farjalla Pontes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/77379964"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 No Rio de Janeiro, a sapucaia é cultivada em viveiros e usada em projetos de reflorestamento.",
+          "resposta": "📚 Fonte: Jardim Botânico de Nova York\nhttps://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 Victor Farjalla Pontes (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 No Rio de Janeiro, a sapucaia é cultivada em viveiros e usada em projetos de reflorestamento.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O registro é do Jardim Botânico de Nova York, com base em informação de 2013. A Embrapa também cita estudos com sementes para recuperar áreas de preservação permanente e reservas legais.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O registro é do Jardim Botânico de Nova York, com base em informação de 2013. A Embrapa também cita estudos com sementes para recuperar áreas de preservação permanente e reservas legais.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O registro é do Jardim Botânico de Nova York, com base em informação de 2013. A Embrapa também cita estudos com sementes para recuperar áreas de preservação permanente e reservas legais.\n\n📚 Fontes:\nJardim Botânico de Nova York: https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\nEmbrapa (Plantas para o Futuro): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf\n📷 Victor Farjalla Pontes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-15",
+      "categoria": "aparencia",
+      "curto": "Pode chegar a 50 metros de altura e ultrapassar as copas das árvores vizinhas.",
+      "longo": "O mais comum, porém, é ter de 20 a 30 metros, ou de 10 a 20 quando cresce isolada.",
+      "fontes": [
+        {
+          "titulo": "Jardim Botânico de Nova York",
+          "url": "https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675",
+          "trecho": "Large trees, to 50 m tall",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Embrapa Amazônia Oriental",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/999043/1/COM250.pdf",
+          "trecho": "Árvore de 20-30 m de altura (10-20 m, quando cresce isolada)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "perfil da espécie (Scott Mori) lido; PDF do Comunicado Técnico 250 lido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680341022/large.jpg",
+          "alt": "Árvore grande de copa verde e arredondada, com vários frutos marrons pendurados. À frente há uma grade branca.\n\nFoto: Celso Henrique Varela Rios (CC BY), via iNaturalist: https://www.inaturalist.org/observations/372321960"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Pode chegar a 50 metros de altura e ultrapassar as copas das árvores vizinhas.",
+          "resposta": "📚 Fonte: Jardim Botânico de Nova York\nhttps://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 Celso Henrique Varela Rios (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 Pode chegar a 50 metros de altura e ultrapassar as copas das árvores vizinhas.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O mais comum, porém, é ter de 20 a 30 metros, ou de 10 a 20 quando cresce isolada.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O mais comum, porém, é ter de 20 a 30 metros, ou de 10 a 20 quando cresce isolada.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O mais comum, porém, é ter de 20 a 30 metros, ou de 10 a 20 quando cresce isolada.\n\n📚 Fontes:\nJardim Botânico de Nova York: https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\nEmbrapa Amazônia Oriental: https://www.infoteca.cnptia.embrapa.br/bitstream/doc/999043/1/COM250.pdf\n📷 Celso Henrique Varela Rios (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-16",
+      "categoria": "cultura",
+      "curto": "As castanhas de sapucaia já foram exportadas para os Estados Unidos com o nome de “nozes do paraíso”.",
+      "longo": "A colheita é difícil, porque os morcegos levam as sementes logo depois que o fruto se abre.",
+      "fontes": [
+        {
+          "titulo": "Jardim Botânico de Nova York",
+          "url": "https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675",
+          "trecho": "in the past were imported into the United States under the name of Paradise nuts",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "perfil da espécie (Scott Mori) lido | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322730888/large.jpg",
+          "alt": "Árvore vista de baixo, com muitos galhos abertos e a copa coberta de folhas rosadas contra o céu.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/184853839"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 As castanhas de sapucaia já foram exportadas para os Estados Unidos com o nome de “nozes do paraíso”.",
+          "resposta": "📚 Fonte: Jardim Botânico de Nova York\nhttps://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 As castanhas de sapucaia já foram exportadas para os Estados Unidos com o nome de “nozes do paraíso”.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A colheita é difícil, porque os morcegos levam as sementes logo depois que o fruto se abre.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A colheita é difícil, porque os morcegos levam as sementes logo depois que o fruto se abre.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A colheita é difícil, porque os morcegos levam as sementes logo depois que o fruto se abre.\n\n📚 Fontes:\nJardim Botânico de Nova York: https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-17",
+      "categoria": "curiosidade",
+      "curto": "O nome científico homenageia Willem Piso, médico que viveu em Pernambuco no período holandês.",
+      "longo": "Piso se interessava por plantas medicinais. Já Lecythis quer dizer vaso cilíndrico ou redondo, uma menção ao formato do fruto.",
+      "fontes": [
+        {
+          "titulo": "Museu de História Natural da UFMG",
+          "url": "https://www.ufmg.br/mhnjb/sapucaia/",
+          "trecho": "pisonis é uma homenagem a William Piso (1611-1678), um médico holandês interessado em plantas medicinais que viveu em Pernambuco",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página lida"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126537342/large.jpeg",
+          "alt": "Grupo de frutos marrons e lenhosos, em forma de pote, pendurados num galho. Estão abertos na ponta e vazios.\n\nFoto: Victor Farjalla Pontes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/77379964"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O nome científico homenageia Willem Piso, médico que viveu em Pernambuco no período holandês.",
+          "resposta": "📚 Fonte: Museu de História Natural da UFMG\nhttps://www.ufmg.br/mhnjb/sapucaia/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 Victor Farjalla Pontes (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 O nome científico homenageia Willem Piso, médico que viveu em Pernambuco no período holandês.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Piso se interessava por plantas medicinais. Já Lecythis quer dizer vaso cilíndrico ou redondo, uma menção ao formato do fruto.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Piso se interessava por plantas medicinais. Já Lecythis quer dizer vaso cilíndrico ou redondo, uma menção ao formato do fruto.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Piso se interessava por plantas medicinais. Já Lecythis quer dizer vaso cilíndrico ou redondo, uma menção ao formato do fruto.\n\n📚 Fontes:\nMuseu de História Natural da UFMG: https://www.ufmg.br/mhnjb/sapucaia/\n📷 Victor Farjalla Pontes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-18",
+      "categoria": "papel-ecologico",
+      "curto": "Nos cacauais mais antigos do sul da Bahia, é ela que ajuda a fazer sombra para o cacau.",
+      "longo": "A sapucaia é usada como árvore de sombreamento nessas plantações. É na região do sul da Bahia e do norte do Espírito Santo que a espécie é particularmente frequente.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Plantas para o Futuro)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf",
+          "trecho": "A sapucaia é utilizada como árvore de sombreamento nos cacauais mais antigos no sul da Bahia",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do capítulo lido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680341022/large.jpg",
+          "alt": "Árvore grande de copa verde e arredondada, com vários frutos marrons pendurados. À frente há uma grade branca.\n\nFoto: Celso Henrique Varela Rios (CC BY), via iNaturalist: https://www.inaturalist.org/observations/372321960"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Nos cacauais mais antigos do sul da Bahia, é ela que ajuda a fazer sombra para o cacau.",
+          "resposta": "📚 Fonte: Embrapa (Plantas para o Futuro)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 Celso Henrique Varela Rios (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 Nos cacauais mais antigos do sul da Bahia, é ela que ajuda a fazer sombra para o cacau.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A sapucaia é usada como árvore de sombreamento nessas plantações. É na região do sul da Bahia e do norte do Espírito Santo que a espécie é particularmente frequente.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A sapucaia é usada como árvore de sombreamento nessas plantações. É na região do sul da Bahia e do norte do Espírito Santo que a espécie é particularmente frequente.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 A sapucaia é usada como árvore de sombreamento nessas plantações. É na região do sul da Bahia e do norte do Espírito Santo que a espécie é particularmente frequente.\n\n📚 Fontes:\nEmbrapa (Plantas para o Futuro): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf\n📷 Celso Henrique Varela Rios (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-19",
+      "categoria": "reproducao",
+      "curto": "Cada fruto guarda de 10 a 30 sementes, e a árvore só começa a frutificar com 8 a 10 anos.",
+      "longo": "Depois de semeadas em viveiro, as sementes começam a germinar em cerca de 20 dias, em média.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Amazônia Oriental",
+          "url": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/999043/1/COM250.pdf",
+          "trecho": "com 10-30 sementes",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Embrapa (Plantas para o Futuro)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf",
+          "trecho": "As árvores jovens iniciam a produção de frutos aos 8 a 10 anos de idade",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do Comunicado Técnico 250 lido; PDF do capítulo lido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322730888/large.jpg",
+          "alt": "Árvore vista de baixo, com muitos galhos abertos e a copa coberta de folhas rosadas contra o céu.\n\nFoto: André Ambrozio (CC BY), via iNaturalist: https://www.inaturalist.org/observations/184853839"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Cada fruto guarda de 10 a 30 sementes, e a árvore só começa a frutificar com 8 a 10 anos.",
+          "resposta": "📚 Fonte: Embrapa Amazônia Oriental\nhttps://www.infoteca.cnptia.embrapa.br/bitstream/doc/999043/1/COM250.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 André Ambrozio (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 Cada fruto guarda de 10 a 30 sementes, e a árvore só começa a frutificar com 8 a 10 anos.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Depois de semeadas em viveiro, as sementes começam a germinar em cerca de 20 dias, em média.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Depois de semeadas em viveiro, as sementes começam a germinar em cerca de 20 dias, em média.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Depois de semeadas em viveiro, as sementes começam a germinar em cerca de 20 dias, em média.\n\n📚 Fontes:\nEmbrapa Amazônia Oriental: https://www.infoteca.cnptia.embrapa.br/bitstream/doc/999043/1/COM250.pdf\nEmbrapa (Plantas para o Futuro): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf\n📷 André Ambrozio (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "sapucaia-20",
+      "categoria": "cultura",
+      "curto": "O fruto lenhoso da sapucaia é usado como enfeite e como recipiente na zona rural.",
+      "longo": "Em inglês, a árvore e o fruto são chamados de monkey pot, algo como pote de macaco. No Brasil, também há nomes assim, como cumbuca-de-macaco e marmita-de-macaco.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Plantas para o Futuro)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf",
+          "trecho": "O fruto lenhoso é utilizado como adorno e como recipiente na zona rural",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Jardim Botânico de Nova York",
+          "url": "https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675",
+          "trecho": "Monkey pot (tree or fruit), paradise nut (seed)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do capítulo lido; perfil da espécie (Scott Mori) lido | validador: retirado \"depois de vazio\", que não está na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126537342/large.jpeg",
+          "alt": "Grupo de frutos marrons e lenhosos, em forma de pote, pendurados num galho. Estão abertos na ponta e vazios.\n\nFoto: Victor Farjalla Pontes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/77379964"
+        },
+        "bluesky": {
+          "principal": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 O fruto lenhoso da sapucaia é usado como enfeite e como recipiente na zona rural.",
+          "resposta": "📚 Fonte: Embrapa (Plantas para o Futuro)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/85097\n📷 Victor Farjalla Pontes (CC BY)"
+        },
+        "x": "🌳 Sapucaia (Lecythis pisonis)\n\n💡 O fruto lenhoso da sapucaia é usado como enfeite e como recipiente na zona rural.",
+        "threads": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Em inglês, a árvore e o fruto são chamados de monkey pot, algo como pote de macaco. No Brasil, também há nomes assim, como cumbuca-de-macaco e marmita-de-macaco.",
+        "mastodon": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Em inglês, a árvore e o fruto são chamados de monkey pot, algo como pote de macaco. No Brasil, também há nomes assim, como cumbuca-de-macaco e marmita-de-macaco.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Sapucaia\n🔬 Lecythis pisonis\n🌳 Amazônia · Mata Atlântica\n\n💡 Em inglês, a árvore e o fruto são chamados de monkey pot, algo como pote de macaco. No Brasil, também há nomes assim, como cumbuca-de-macaco e marmita-de-macaco.\n\n📚 Fontes:\nEmbrapa (Plantas para o Futuro): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144563/1/Plantas-para-o-Futuro-Norte-1355-1363.pdf\nJardim Botânico de Nova York: https://sweetgum.nybg.org/science/projects/lp/taxon-details/?irn=133675\n📷 Victor Farjalla Pontes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 85097,
+  "ids": {
+    "jbrj": "8561",
+    "inaturalist": 85097,
+    "wikidata": "Q1387987"
+  }
+}

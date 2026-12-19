@@ -1,0 +1,766 @@
+{
+  "id": "cacau",
+  "nome": "cacau",
+  "artigo": "o",
+  "cientifico": "Theobroma cacao",
+  "grupo": "arvore",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "cacaueiro",
+    "cacau-da-mata"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada (Portaria GM/MMA 1.783/2026), conferida na cópia local extraída. Não achei avaliação nacional LC aberta, por isso NE. Biomas e endemismo pelo web service v2 do JBRJ (https://floradobrasil.jbrj.gov.br/FB23618, acessado em 2026-12-18): NOME_ACEITO, Nativa, \"Não endemica\", domínios \"Amazônia\", \"Mata Atlântica\". ATENÇÃO: no sul da Bahia o cacaueiro começou a ser cultivado no século XVIII (Ceplac), e Thomas et al. 2012 acham muito improvável que existisse na costa leste brasileira na última glaciação; a presença na Mata Atlântica pode ser só de plantios e plantas escapadas. Mantive o bioma porque o JBRJ o registra como nativo."
+  },
+  "fatos": [
+    {
+      "categoria": "ciencia",
+      "curto": "O uso mais antigo já comprovado tem cerca de 5.300 anos e foi no alto Amazonas, no atual Equador.",
+      "longo": "Pesquisadores acharam amido, teobromina e DNA antigo de cacau no sítio Santa Ana-La Florida, no sudeste do Equador. O achado aponta o alto Amazonas como o centro de domesticação mais antigo conhecido.",
+      "fontes": [
+        {
+          "titulo": "Nature Ecology & Evolution (Zarrillo et al., 2018)",
+          "url": "https://digitalcommons.kennesaw.edu/facpubs/4424",
+          "trecho": "dating from approximately 5,300 years ago recovered from the Santa Ana-La Florida (SALF) site in southeast Ecuador",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo: três linhas de evidência, ~5.300 anos, sudeste do Equador"
+      },
+      "id": "cacau-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333485581/large.jpg",
+          "alt": "Dois frutos de cacau amarelos, com manchas marrons, pendurados lado a lado em um galho com musgo. Atrás deles há um fruto verde-escuro.\n\nFoto: tlaloc27 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190263438"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 O uso mais antigo já comprovado tem cerca de 5.300 anos e foi no alto Amazonas, no atual Equador.",
+          "resposta": "📚 Fonte: Nature Ecology & Evolution (Zarrillo et al., 2018)\nhttps://digitalcommons.kennesaw.edu/facpubs/4424\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 tlaloc27 (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 O uso mais antigo já comprovado tem cerca de 5.300 anos e foi no alto Amazonas, no atual Equador.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Pesquisadores acharam amido, teobromina e DNA antigo de cacau no sítio Santa Ana-La Florida, no sudeste do Equador. O achado aponta o alto Amazonas como o centro de domesticação mais antigo conhecido.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Pesquisadores acharam amido, teobromina e DNA antigo de cacau no sítio Santa Ana-La Florida, no sudeste do Equador. O achado aponta o alto Amazonas como o centro de domesticação mais antigo conhecido.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Pesquisadores acharam amido, teobromina e DNA antigo de cacau no sítio Santa Ana-La Florida, no sudeste do Equador. O achado aponta o alto Amazonas como o centro de domesticação mais antigo conhecido.\n\n📚 Fontes:\nNature Ecology & Evolution (Zarrillo et al., 2018): https://digitalcommons.kennesaw.edu/facpubs/4424\n📷 tlaloc27 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Sem moscas minúsculas, do tamanho de uma cabeça de alfinete, quase não haveria chocolate.",
+      "longo": "A flor é pequena, complicada e virada para baixo. As anteras ficam cobertas pelas pétalas, e o pólen pegajoso não chega sozinho ao estigma: precisa de insetos, sobretudo mosquinhas do gênero Forcipomyia.",
+      "fontes": [
+        {
+          "titulo": "National Park Service (EUA)",
+          "url": "https://www.nps.gov/articles/chocolate-midge.htm",
+          "trecho": "No bigger than the size of pinheads, midges seem to be the only creatures that can work their way into the intricate flowers",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "Brazilian Journal of Plant Physiology",
+          "url": "https://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en",
+          "trecho": "pollination would be impaired since the viscous pollen does not come into contact with the stigma spontaneously",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "NPS: \"No bigger than the size of pinheads\"; BJPP: anteras cobertas por pétalas, pólen viscoso, Forcipomyia. \"Quase\" porque há outros visitantes (ver fato sobre a Bolívia) | validador: conferido na fonte (atômico)"
+      },
+      "id": "cacau-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52683946/large.jpeg",
+          "alt": "Fruto de cacau verde, com sulcos ao longo da casca, preso por um cabo curto direto no tronco manchado de líquens. O fundo é escuro, com folhas.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/33539755"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Sem moscas minúsculas, do tamanho de uma cabeça de alfinete, quase não haveria chocolate.",
+          "resposta": "📚 Fonte: National Park Service (EUA)\nhttps://www.nps.gov/articles/chocolate-midge.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 Sem moscas minúsculas, do tamanho de uma cabeça de alfinete, quase não haveria chocolate.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A flor é pequena, complicada e virada para baixo. As anteras ficam cobertas pelas pétalas, e o pólen pegajoso não chega sozinho ao estigma: precisa de insetos, sobretudo mosquinhas do gênero Forcipomyia.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A flor é pequena, complicada e virada para baixo. As anteras ficam cobertas pelas pétalas, e o pólen pegajoso não chega sozinho ao estigma: precisa de insetos, sobretudo mosquinhas do gênero Forcipomyia.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A flor é pequena, complicada e virada para baixo. As anteras ficam cobertas pelas pétalas, e o pólen pegajoso não chega sozinho ao estigma: precisa de insetos, sobretudo mosquinhas do gênero Forcipomyia.\n\n📚 Fontes:\nNational Park Service (EUA): https://www.nps.gov/articles/chocolate-midge.htm\nBrazilian Journal of Plant Physiology: https://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Já foram registrados micos-leões-da-cara-dourada vivendo só em cacauais sombreados, com jaqueiras e bromélias.",
+      "longo": "Nessas cabrucas do sul da Bahia foram registradas as maiores densidades e o maior sucesso reprodutivo da espécie, mesmo com mais risco de predação do que nas florestas.",
+      "fontes": [
+        {
+          "titulo": "Ceplac – Boletim Técnico 205",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-205.pdf/@@download/file",
+          "trecho": "grupos de micos-leões foram registrados vivendo exclusivamente em áreas de cabruca com grande densidade de jaqueiras e bromélias",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ceplac BT 205, citando Oliveira et al. 2011 e Oliveira e Dietz 2011"
+      },
+      "id": "cacau-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135605725/large.jpg",
+          "alt": "Cacaueiros de troncos finos e manchados de branco, com um fruto verde-claro e outro amarelado pendurados. O chão está coberto de folhas secas e plantas baixas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/82613263"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Já foram registrados micos-leões-da-cara-dourada vivendo só em cacauais sombreados, com jaqueiras e bromélias.",
+          "resposta": "📚 Fonte: Ceplac – Boletim Técnico 205\nhttps://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-205.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 Já foram registrados micos-leões-da-cara-dourada vivendo só em cacauais sombreados, com jaqueiras e bromélias.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Nessas cabrucas do sul da Bahia foram registradas as maiores densidades e o maior sucesso reprodutivo da espécie, mesmo com mais risco de predação do que nas florestas.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Nessas cabrucas do sul da Bahia foram registradas as maiores densidades e o maior sucesso reprodutivo da espécie, mesmo com mais risco de predação do que nas florestas.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Nessas cabrucas do sul da Bahia foram registradas as maiores densidades e o maior sucesso reprodutivo da espécie, mesmo com mais risco de predação do que nas florestas.\n\n📚 Fontes:\nCeplac – Boletim Técnico 205: https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-205.pdf/@@download/file\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "As flores nascem direto do tronco e dos galhos grossos, e é ali que se formam os frutos.",
+      "longo": "As flores têm só 1 a 2 centímetros e costumam brotar em grupos. Os botânicos chamam esse jeito de florescer de caulifloria.",
+      "fontes": [
+        {
+          "titulo": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/tiny-cacao-flowers-and-fickle-midges-are-part-of-a-pollination-puzzle-that-limits-chocolate-production/",
+          "trecho": "The flowers typically grow in clusters directly from the trunk of the tree or off large branches",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "World Agroforestry (Orwa et al., 2009)",
+          "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF",
+          "trecho": "Theobroma cacao is cauliflorous and semi-deciduous",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Scientific American: 1-2 cm, tronco ou galhos grandes; World Agroforestry: \"cauliflorous\""
+      },
+      "id": "cacau-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333485581/large.jpg",
+          "alt": "Dois frutos de cacau amarelos, com manchas marrons, pendurados lado a lado em um galho com musgo. Atrás deles há um fruto verde-escuro.\n\nFoto: tlaloc27 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190263438"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 As flores nascem direto do tronco e dos galhos grossos, e é ali que se formam os frutos.",
+          "resposta": "📚 Fonte: Scientific American\nhttps://www.scientificamerican.com/article/tiny-cacao-flowers-and-fickle-midges-are-part-of-a-pollination-puzzle-that-limits-chocolate-production/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 tlaloc27 (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 As flores nascem direto do tronco e dos galhos grossos, e é ali que se formam os frutos.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 As flores têm só 1 a 2 centímetros e costumam brotar em grupos. Os botânicos chamam esse jeito de florescer de caulifloria.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 As flores têm só 1 a 2 centímetros e costumam brotar em grupos. Os botânicos chamam esse jeito de florescer de caulifloria.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 As flores têm só 1 a 2 centímetros e costumam brotar em grupos. Os botânicos chamam esse jeito de florescer de caulifloria.\n\n📚 Fontes:\nScientific American: https://www.scientificamerican.com/article/tiny-cacao-flowers-and-fickle-midges-are-part-of-a-pollination-puzzle-that-limits-chocolate-production/\nWorld Agroforestry (Orwa et al., 2009): https://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF\n📷 tlaloc27 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Um dos grupos genéticos do cacau pode ter surgido no Acre, numa área de altíssima diversidade da espécie.",
+      "longo": "É o grupo chamado Purus. A maior diversidade genética do cacau está no alto Amazonas, nas áreas de fronteira entre Peru, Brasil, Colômbia e Equador.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (Thomas et al., 2012)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3480400",
+          "trecho": "cluster 1 (Purus) whose potential origin is located in the Brazilian state of Acre",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Thomas et al. 2012, discussão: cluster 1 (Purus), origem potencial no Acre"
+      },
+      "id": "cacau-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52683946/large.jpeg",
+          "alt": "Fruto de cacau verde, com sulcos ao longo da casca, preso por um cabo curto direto no tronco manchado de líquens. O fundo é escuro, com folhas.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/33539755"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Um dos grupos genéticos do cacau pode ter surgido no Acre, numa área de altíssima diversidade da espécie.",
+          "resposta": "📚 Fonte: PLOS ONE (Thomas et al., 2012)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3480400\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 Um dos grupos genéticos do cacau pode ter surgido no Acre, numa área de altíssima diversidade da espécie.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 É o grupo chamado Purus. A maior diversidade genética do cacau está no alto Amazonas, nas áreas de fronteira entre Peru, Brasil, Colômbia e Equador.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 É o grupo chamado Purus. A maior diversidade genética do cacau está no alto Amazonas, nas áreas de fronteira entre Peru, Brasil, Colômbia e Equador.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 É o grupo chamado Purus. A maior diversidade genética do cacau está no alto Amazonas, nas áreas de fronteira entre Peru, Brasil, Colômbia e Equador.\n\n📚 Fontes:\nPLOS ONE (Thomas et al., 2012): https://pmc.ncbi.nlm.nih.gov/articles/PMC3480400\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "O nome científico Theobroma quer dizer \"alimento dos deuses\".",
+      "longo": "Vem do grego: \"theos\" é deus, e \"broma\" é alimento.",
+      "fontes": [
+        {
+          "titulo": "World Agroforestry (Orwa et al., 2009)",
+          "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF",
+          "trecho": "The generic name comes from the Greek ‘theos’ (god), and ‘broma’ (food)",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "World Agroforestry, Botanic description"
+      },
+      "id": "cacau-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135605725/large.jpg",
+          "alt": "Cacaueiros de troncos finos e manchados de branco, com um fruto verde-claro e outro amarelado pendurados. O chão está coberto de folhas secas e plantas baixas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/82613263"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 O nome científico Theobroma quer dizer \"alimento dos deuses\".",
+          "resposta": "📚 Fonte: World Agroforestry (Orwa et al., 2009)\nhttps://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 O nome científico Theobroma quer dizer \"alimento dos deuses\".",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Vem do grego: \"theos\" é deus, e \"broma\" é alimento.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Vem do grego: \"theos\" é deus, e \"broma\" é alimento.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Vem do grego: \"theos\" é deus, e \"broma\" é alimento.\n\n📚 Fontes:\nWorld Agroforestry (Orwa et al., 2009): https://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "A flor começa a abrir no fim da tarde e, se não for polinizada, cai em 24 a 36 horas.",
+      "longo": "Na manhã seguinte ela já está toda aberta, soltando pólen e pronta para recebê-lo. Sem polinização, desprende-se sem sinais visíveis de envelhecimento.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Plant Physiology",
+          "url": "https://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en",
+          "trecho": "Non pollinated flowers abscise 24-36 h after anthesis",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "BJPP (Almeida e Valle), resumo e seção de floração | validador: conferido na fonte (atômico)"
+      },
+      "id": "cacau-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333485581/large.jpg",
+          "alt": "Dois frutos de cacau amarelos, com manchas marrons, pendurados lado a lado em um galho com musgo. Atrás deles há um fruto verde-escuro.\n\nFoto: tlaloc27 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190263438"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A flor começa a abrir no fim da tarde e, se não for polinizada, cai em 24 a 36 horas.",
+          "resposta": "📚 Fonte: Brazilian Journal of Plant Physiology\nhttps://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 tlaloc27 (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 A flor começa a abrir no fim da tarde e, se não for polinizada, cai em 24 a 36 horas.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Na manhã seguinte ela já está toda aberta, soltando pólen e pronta para recebê-lo. Sem polinização, desprende-se sem sinais visíveis de envelhecimento.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Na manhã seguinte ela já está toda aberta, soltando pólen e pronta para recebê-lo. Sem polinização, desprende-se sem sinais visíveis de envelhecimento.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Na manhã seguinte ela já está toda aberta, soltando pólen e pronta para recebê-lo. Sem polinização, desprende-se sem sinais visíveis de envelhecimento.\n\n📚 Fontes:\nBrazilian Journal of Plant Physiology: https://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en\n📷 tlaloc27 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Cacauais à sombra da mata abrigam cerca de 70% das 431 espécies registradas numa paisagem do sul da Bahia.",
+      "longo": "O levantamento, na região de Una, incluiu morcegos, aves, sapos, lagartos, borboletas, samambaias e bromélias. Mas predominam as espécies generalistas, e os cacauais sozinhos não mantêm toda a diversidade da região.",
+      "fontes": [
+        {
+          "titulo": "Ceplac – Boletim Técnico 205",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-205.pdf/@@download/file",
+          "trecho": "com cerca de 70% das 431 espécies registradas na paisagem",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ceplac BT 205: projeto RestaUna (Pardini et al. 2009)"
+      },
+      "id": "cacau-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52683946/large.jpeg",
+          "alt": "Fruto de cacau verde, com sulcos ao longo da casca, preso por um cabo curto direto no tronco manchado de líquens. O fundo é escuro, com folhas.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/33539755"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Cacauais à sombra da mata abrigam cerca de 70% das 431 espécies registradas numa paisagem do sul da Bahia.",
+          "resposta": "📚 Fonte: Ceplac – Boletim Técnico 205\nhttps://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-205.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 Cacauais à sombra da mata abrigam cerca de 70% das 431 espécies registradas numa paisagem do sul da Bahia.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 O levantamento, na região de Una, incluiu morcegos, aves, sapos, lagartos, borboletas, samambaias e bromélias. Mas predominam as espécies generalistas, e os cacauais sozinhos não mantêm toda a diversidade da região.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 O levantamento, na região de Una, incluiu morcegos, aves, sapos, lagartos, borboletas, samambaias e bromélias. Mas predominam as espécies generalistas, e os cacauais sozinhos não mantêm toda a diversidade da região.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 O levantamento, na região de Una, incluiu morcegos, aves, sapos, lagartos, borboletas, samambaias e bromélias. Mas predominam as espécies generalistas, e os cacauais sozinhos não mantêm toda a diversidade da região.\n\n📚 Fontes:\nCeplac – Boletim Técnico 205: https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-205.pdf/@@download/file\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Na Bolívia, as mosquinhas famosas por polinizar o cacau eram só 2% dos insetos nas árvores selvagens.",
+      "longo": "Outras moscas e vespas minúsculas eram mais comuns ali. Isso levanta a possibilidade de que os principais polinizadores do cacau selvagem ainda sejam desconhecidos.",
+      "fontes": [
+        {
+          "titulo": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/tiny-cacao-flowers-and-fickle-midges-are-part-of-a-pollination-puzzle-that-limits-chocolate-production/",
+          "trecho": "midges represented only 2% of all insect visitors to wild trees",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Scientific American (D. Shoemaker) sobre estudo na Bolívia | validador: conferido na fonte (atômico)"
+      },
+      "id": "cacau-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135605725/large.jpg",
+          "alt": "Cacaueiros de troncos finos e manchados de branco, com um fruto verde-claro e outro amarelado pendurados. O chão está coberto de folhas secas e plantas baixas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/82613263"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Na Bolívia, as mosquinhas famosas por polinizar o cacau eram só 2% dos insetos nas árvores selvagens.",
+          "resposta": "📚 Fonte: Scientific American\nhttps://www.scientificamerican.com/article/tiny-cacao-flowers-and-fickle-midges-are-part-of-a-pollination-puzzle-that-limits-chocolate-production/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 Na Bolívia, as mosquinhas famosas por polinizar o cacau eram só 2% dos insetos nas árvores selvagens.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Outras moscas e vespas minúsculas eram mais comuns ali. Isso levanta a possibilidade de que os principais polinizadores do cacau selvagem ainda sejam desconhecidos.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Outras moscas e vespas minúsculas eram mais comuns ali. Isso levanta a possibilidade de que os principais polinizadores do cacau selvagem ainda sejam desconhecidos.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Outras moscas e vespas minúsculas eram mais comuns ali. Isso levanta a possibilidade de que os principais polinizadores do cacau selvagem ainda sejam desconhecidos.\n\n📚 Fontes:\nScientific American: https://www.scientificamerican.com/article/tiny-cacao-flowers-and-fickle-midges-are-part-of-a-pollination-puzzle-that-limits-chocolate-production/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Na natureza pode chegar a 20 ou 25 metros de altura; nas plantações, fica entre 3 e 5 metros.",
+      "longo": "Em seu ambiente natural, vive na parte de baixo da floresta tropical úmida, à sombra de árvores maiores.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Plant Physiology",
+          "url": "https://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en",
+          "trecho": "Under natural conditions the tree can reach 20 to 25 m in height",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "World Agroforestry (Orwa et al., 2009)",
+          "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF",
+          "trecho": "T. cacao is an understorey plant of forest in the wet humid tropics",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "BJPP, Introdução (Lachenaud et al. 1997); World Agroforestry, Ecology: planta de sub-bosque; NPS: cresce à sombra de árvores maiores"
+      },
+      "id": "cacau-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333485581/large.jpg",
+          "alt": "Dois frutos de cacau amarelos, com manchas marrons, pendurados lado a lado em um galho com musgo. Atrás deles há um fruto verde-escuro.\n\nFoto: tlaloc27 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190263438"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Na natureza pode chegar a 20 ou 25 metros de altura; nas plantações, fica entre 3 e 5 metros.",
+          "resposta": "📚 Fonte: Brazilian Journal of Plant Physiology\nhttps://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 tlaloc27 (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 Na natureza pode chegar a 20 ou 25 metros de altura; nas plantações, fica entre 3 e 5 metros.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Em seu ambiente natural, vive na parte de baixo da floresta tropical úmida, à sombra de árvores maiores.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Em seu ambiente natural, vive na parte de baixo da floresta tropical úmida, à sombra de árvores maiores.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Em seu ambiente natural, vive na parte de baixo da floresta tropical úmida, à sombra de árvores maiores.\n\n📚 Fontes:\nBrazilian Journal of Plant Physiology: https://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en\nWorld Agroforestry (Orwa et al., 2009): https://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF\n📷 tlaloc27 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Macacos, aves, esquilos e até veados espalham suas sementes, mas o dispersor original pode estar extinto.",
+      "longo": "O fruto não se abre sozinho, e a dispersão natural parece pouco eficiente. Uma hipótese é que animais da megafauna, já extintos, fizessem esse trabalho.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (Thomas et al., 2012)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3480400",
+          "trecho": "possibly because its original megafauna dispersal agent(s) went extinct",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Thomas et al. 2012, Introdução: hipótese, marcada como tal"
+      },
+      "id": "cacau-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52683946/large.jpeg",
+          "alt": "Fruto de cacau verde, com sulcos ao longo da casca, preso por um cabo curto direto no tronco manchado de líquens. O fundo é escuro, com folhas.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/33539755"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Macacos, aves, esquilos e até veados espalham suas sementes, mas o dispersor original pode estar extinto.",
+          "resposta": "📚 Fonte: PLOS ONE (Thomas et al., 2012)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3480400\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 Macacos, aves, esquilos e até veados espalham suas sementes, mas o dispersor original pode estar extinto.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 O fruto não se abre sozinho, e a dispersão natural parece pouco eficiente. Uma hipótese é que animais da megafauna, já extintos, fizessem esse trabalho.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 O fruto não se abre sozinho, e a dispersão natural parece pouco eficiente. Uma hipótese é que animais da megafauna, já extintos, fizessem esse trabalho.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 O fruto não se abre sozinho, e a dispersão natural parece pouco eficiente. Uma hipótese é que animais da megafauna, já extintos, fizessem esse trabalho.\n\n📚 Fontes:\nPLOS ONE (Thomas et al., 2012): https://pmc.ncbi.nlm.nih.gov/articles/PMC3480400\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "No sul da Bahia, a sombra que protege o cacau também protege bichos, mas vem sendo reduzida.",
+      "longo": "As cabrucas da região têm em média 197 árvores por hectare. Uma norma estadual de 2014 permitiu manter só 40, e muitos produtores cortam a sombra para aumentar a produção, segundo um pesquisador ouvido pela Mongabay.",
+      "fontes": [
+        {
+          "titulo": "Mongabay",
+          "url": "https://news.mongabay.com/2024/06/how-agroecological-cacao-can-save-an-endangered-lion-tamarin-in-southern-bahia/",
+          "trecho": "Cabrucas in southern Bahia have an average of 197 trees per hectare",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mongabay 2024, declarações de Teixeira | validador: conferido na fonte (atômico)"
+      },
+      "id": "cacau-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135605725/large.jpg",
+          "alt": "Cacaueiros de troncos finos e manchados de branco, com um fruto verde-claro e outro amarelado pendurados. O chão está coberto de folhas secas e plantas baixas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/82613263"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 No sul da Bahia, a sombra que protege o cacau também protege bichos, mas vem sendo reduzida.",
+          "resposta": "📚 Fonte: Mongabay\nhttps://news.mongabay.com/2024/06/how-agroecological-cacao-can-save-an-endangered-lion-tamarin-in-southern-bahia/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 No sul da Bahia, a sombra que protege o cacau também protege bichos, mas vem sendo reduzida.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 As cabrucas da região têm em média 197 árvores por hectare. Uma norma estadual de 2014 permitiu manter só 40, e muitos produtores cortam a sombra para aumentar a produção, segundo um pesquisador ouvido pela Mongabay.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 As cabrucas da região têm em média 197 árvores por hectare. Uma norma estadual de 2014 permitiu manter só 40, e muitos produtores cortam a sombra para aumentar a produção, segundo um pesquisador ouvido pela Mongabay.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 As cabrucas da região têm em média 197 árvores por hectare. Uma norma estadual de 2014 permitiu manter só 40, e muitos produtores cortam a sombra para aumentar a produção, segundo um pesquisador ouvido pela Mongabay.\n\n📚 Fontes:\nMongabay: https://news.mongabay.com/2024/06/how-agroecological-cacao-can-save-an-endangered-lion-tamarin-in-southern-bahia/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Cada fruto guarda de 30 a 60 sementes, e é delas que se faz o chocolate.",
+      "longo": "O fruto varia de oval a quase redondo e tem dez sulcos, cinco deles mais marcados. As sementes ficam envolvidas em mucilagem.",
+      "fontes": [
+        {
+          "titulo": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/tiny-cacao-flowers-and-fickle-midges-are-part-of-a-pollination-puzzle-that-limits-chocolate-production/",
+          "trecho": "a pod containing 30-60 seeds, which can be processed to make chocolate",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "World Agroforestry (Orwa et al., 2009)",
+          "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF",
+          "trecho": "with 10 furrows of which 5 are prominent",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Scientific American: 30-60 sementes; World Agroforestry: 10 sulcos, mucilagem | validador: conferido na fonte (atômico)"
+      },
+      "id": "cacau-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333485581/large.jpg",
+          "alt": "Dois frutos de cacau amarelos, com manchas marrons, pendurados lado a lado em um galho com musgo. Atrás deles há um fruto verde-escuro.\n\nFoto: tlaloc27 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190263438"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Cada fruto guarda de 30 a 60 sementes, e é delas que se faz o chocolate.",
+          "resposta": "📚 Fonte: Scientific American\nhttps://www.scientificamerican.com/article/tiny-cacao-flowers-and-fickle-midges-are-part-of-a-pollination-puzzle-that-limits-chocolate-production/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 tlaloc27 (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 Cada fruto guarda de 30 a 60 sementes, e é delas que se faz o chocolate.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 O fruto varia de oval a quase redondo e tem dez sulcos, cinco deles mais marcados. As sementes ficam envolvidas em mucilagem.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 O fruto varia de oval a quase redondo e tem dez sulcos, cinco deles mais marcados. As sementes ficam envolvidas em mucilagem.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 O fruto varia de oval a quase redondo e tem dez sulcos, cinco deles mais marcados. As sementes ficam envolvidas em mucilagem.\n\n📚 Fontes:\nScientific American: https://www.scientificamerican.com/article/tiny-cacao-flowers-and-fickle-midges-are-part-of-a-pollination-puzzle-that-limits-chocolate-production/\nWorld Agroforestry (Orwa et al., 2009): https://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF\n📷 tlaloc27 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "De cada cem flores, em geral só de uma a cinco, ou menos, viram fruto.",
+      "longo": "A proporção costuma ficar entre 0,5% e 5%. Um dos motivos é que muitas árvores são autoincompatíveis: o próprio pólen raramente serve.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Plant Physiology",
+          "url": "https://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en",
+          "trecho": "The percentage of flowers that set pods in cacao is usually very low, i.e. 0.5 - 5%",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "BJPP (Aneja et al. 1999; Yamada e Guries 1998)"
+      },
+      "id": "cacau-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52683946/large.jpeg",
+          "alt": "Fruto de cacau verde, com sulcos ao longo da casca, preso por um cabo curto direto no tronco manchado de líquens. O fundo é escuro, com folhas.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/33539755"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 De cada cem flores, em geral só de uma a cinco, ou menos, viram fruto.",
+          "resposta": "📚 Fonte: Brazilian Journal of Plant Physiology\nhttps://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 De cada cem flores, em geral só de uma a cinco, ou menos, viram fruto.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A proporção costuma ficar entre 0,5% e 5%. Um dos motivos é que muitas árvores são autoincompatíveis: o próprio pólen raramente serve.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A proporção costuma ficar entre 0,5% e 5%. Um dos motivos é que muitas árvores são autoincompatíveis: o próprio pólen raramente serve.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A proporção costuma ficar entre 0,5% e 5%. Um dos motivos é que muitas árvores são autoincompatíveis: o próprio pólen raramente serve.\n\n📚 Fontes:\nBrazilian Journal of Plant Physiology: https://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "A genética mudou o mapa do cacau: em vez de 2 grupos tradicionais, o estudo encontrou 10.",
+      "longo": "Os pesquisadores analisaram 1.241 amostras de uma grande área geográfica. A partir do resultado, propuseram uma nova classificação para as plantas da espécie.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (Motamayor et al., 2008)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2551746",
+          "trecho": "10 genetic clusters, as opposed to the two genetic groups traditionally recognized within T. cacao",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Motamayor et al. 2008, resumo"
+      },
+      "id": "cacau-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135605725/large.jpg",
+          "alt": "Cacaueiros de troncos finos e manchados de branco, com um fruto verde-claro e outro amarelado pendurados. O chão está coberto de folhas secas e plantas baixas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/82613263"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A genética mudou o mapa do cacau: em vez de 2 grupos tradicionais, o estudo encontrou 10.",
+          "resposta": "📚 Fonte: PLOS ONE (Motamayor et al., 2008)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2551746\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 A genética mudou o mapa do cacau: em vez de 2 grupos tradicionais, o estudo encontrou 10.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Os pesquisadores analisaram 1.241 amostras de uma grande área geográfica. A partir do resultado, propuseram uma nova classificação para as plantas da espécie.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Os pesquisadores analisaram 1.241 amostras de uma grande área geográfica. A partir do resultado, propuseram uma nova classificação para as plantas da espécie.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Os pesquisadores analisaram 1.241 amostras de uma grande área geográfica. A partir do resultado, propuseram uma nova classificação para as plantas da espécie.\n\n📚 Fontes:\nPLOS ONE (Motamayor et al., 2008): https://pmc.ncbi.nlm.nih.gov/articles/PMC2551746\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Um fungo, a vassoura-de-bruxa, ajudou a pôr em crise o cacau do sul da Bahia nos anos 1990.",
+      "longo": "A crise começou no início dos anos 1990, com a doença e a queda do preço do cacau. Muitos produtores cortaram árvores que sombreavam as cabrucas para vender a madeira.",
+      "fontes": [
+        {
+          "titulo": "Ceplac – Boletim Técnico 205",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-205.pdf/@@download/file",
+          "trecho": "A decadência das lavouras levou muitos produtores a extrair árvores de sombreamento das cabrucas para venda de madeira",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ceplac BT 205, Introdução (Alger e Caldas, 1994)"
+      },
+      "id": "cacau-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333485581/large.jpg",
+          "alt": "Dois frutos de cacau amarelos, com manchas marrons, pendurados lado a lado em um galho com musgo. Atrás deles há um fruto verde-escuro.\n\nFoto: tlaloc27 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190263438"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Um fungo, a vassoura-de-bruxa, ajudou a pôr em crise o cacau do sul da Bahia nos anos 1990.",
+          "resposta": "📚 Fonte: Ceplac – Boletim Técnico 205\nhttps://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-205.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 tlaloc27 (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 Um fungo, a vassoura-de-bruxa, ajudou a pôr em crise o cacau do sul da Bahia nos anos 1990.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A crise começou no início dos anos 1990, com a doença e a queda do preço do cacau. Muitos produtores cortaram árvores que sombreavam as cabrucas para vender a madeira.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A crise começou no início dos anos 1990, com a doença e a queda do preço do cacau. Muitos produtores cortaram árvores que sombreavam as cabrucas para vender a madeira.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A crise começou no início dos anos 1990, com a doença e a queda do preço do cacau. Muitos produtores cortaram árvores que sombreavam as cabrucas para vender a madeira.\n\n📚 Fontes:\nCeplac – Boletim Técnico 205: https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-205.pdf/@@download/file\n📷 tlaloc27 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Cabruca é o nome baiano do cacaual plantado sob a mata raleada, à sombra de árvores nativas.",
+      "longo": "No sul da Bahia, o cacaueiro começou a ser cultivado a partir do século XVIII. Plantar sob a floresta parcialmente raleada custava menos do que derrubar tudo, e assim se formaram grandes agroflorestas.",
+      "fontes": [
+        {
+          "titulo": "Ceplac – Boletim Técnico 205",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-205.pdf/@@download/file",
+          "trecho": "teve como resultado a formação de extensas agroflorestas, conhecidas regionalmente como cabrucas",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ceplac BT 205, Introdução (Johns, 1999; Rocha, 2008)"
+      },
+      "id": "cacau-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52683946/large.jpeg",
+          "alt": "Fruto de cacau verde, com sulcos ao longo da casca, preso por um cabo curto direto no tronco manchado de líquens. O fundo é escuro, com folhas.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/33539755"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Cabruca é o nome baiano do cacaual plantado sob a mata raleada, à sombra de árvores nativas.",
+          "resposta": "📚 Fonte: Ceplac – Boletim Técnico 205\nhttps://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-205.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 Cabruca é o nome baiano do cacaual plantado sob a mata raleada, à sombra de árvores nativas.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 No sul da Bahia, o cacaueiro começou a ser cultivado a partir do século XVIII. Plantar sob a floresta parcialmente raleada custava menos do que derrubar tudo, e assim se formaram grandes agroflorestas.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 No sul da Bahia, o cacaueiro começou a ser cultivado a partir do século XVIII. Plantar sob a floresta parcialmente raleada custava menos do que derrubar tudo, e assim se formaram grandes agroflorestas.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 No sul da Bahia, o cacaueiro começou a ser cultivado a partir do século XVIII. Plantar sob a floresta parcialmente raleada custava menos do que derrubar tudo, e assim se formaram grandes agroflorestas.\n\n📚 Fontes:\nCeplac – Boletim Técnico 205: https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-205.pdf/@@download/file\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "As sementes não aguentam geladeira: dentro do fruto, a 5 ou 10 °C, morrem em dois dias.",
+      "longo": "Elas também não toleram secar muito. Guardadas no fruto, entre 15 e 30 °C, todas sobreviveram por três semanas.",
+      "fontes": [
+        {
+          "titulo": "World Agroforestry (Orwa et al., 2009)",
+          "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF",
+          "trecho": "seeds stored in pods at 5 or 10 deg. C are killed within 2 days",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "World Agroforestry, Germplasm management | validador: conferido na fonte (atômico)"
+      },
+      "id": "cacau-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135605725/large.jpg",
+          "alt": "Cacaueiros de troncos finos e manchados de branco, com um fruto verde-claro e outro amarelado pendurados. O chão está coberto de folhas secas e plantas baixas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/82613263"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 As sementes não aguentam geladeira: dentro do fruto, a 5 ou 10 °C, morrem em dois dias.",
+          "resposta": "📚 Fonte: World Agroforestry (Orwa et al., 2009)\nhttps://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 As sementes não aguentam geladeira: dentro do fruto, a 5 ou 10 °C, morrem em dois dias.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Elas também não toleram secar muito. Guardadas no fruto, entre 15 e 30 °C, todas sobreviveram por três semanas.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Elas também não toleram secar muito. Guardadas no fruto, entre 15 e 30 °C, todas sobreviveram por três semanas.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Elas também não toleram secar muito. Guardadas no fruto, entre 15 e 30 °C, todas sobreviveram por três semanas.\n\n📚 Fontes:\nWorld Agroforestry (Orwa et al., 2009): https://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "A mudança do clima pode atingir justo a área da Amazônia onde o cacau tem mais diversidade genética.",
+      "longo": "Um modelo prevê perda de ambiente adequado na região de fronteira do Brasil com o Peru e a Colômbia. Os autores identificaram ali a maior diversidade genética da espécie.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (Thomas et al., 2012)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3480400",
+          "trecho": "a considerable negative impact is expected with a net decrease in habitat suitability",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Thomas et al. 2012, modelagem de nicho (figura 9)"
+      },
+      "id": "cacau-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333485581/large.jpg",
+          "alt": "Dois frutos de cacau amarelos, com manchas marrons, pendurados lado a lado em um galho com musgo. Atrás deles há um fruto verde-escuro.\n\nFoto: tlaloc27 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190263438"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A mudança do clima pode atingir justo a área da Amazônia onde o cacau tem mais diversidade genética.",
+          "resposta": "📚 Fonte: PLOS ONE (Thomas et al., 2012)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3480400\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 tlaloc27 (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 A mudança do clima pode atingir justo a área da Amazônia onde o cacau tem mais diversidade genética.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Um modelo prevê perda de ambiente adequado na região de fronteira do Brasil com o Peru e a Colômbia. Os autores identificaram ali a maior diversidade genética da espécie.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Um modelo prevê perda de ambiente adequado na região de fronteira do Brasil com o Peru e a Colômbia. Os autores identificaram ali a maior diversidade genética da espécie.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Um modelo prevê perda de ambiente adequado na região de fronteira do Brasil com o Peru e a Colômbia. Os autores identificaram ali a maior diversidade genética da espécie.\n\n📚 Fontes:\nPLOS ONE (Thomas et al., 2012): https://pmc.ncbi.nlm.nih.gov/articles/PMC3480400\n📷 tlaloc27 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "As folhas novas são finas, com forte presença do pigmento antocianina, e só depois ficam verdes.",
+      "longo": "Adulta, a folha pode medir de 10 a 45 centímetros. A árvore não solta folhas o tempo todo: alterna períodos de crescimento e de repouso.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Plant Physiology",
+          "url": "https://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en",
+          "trecho": "thin leaves, with strong anthocyanin pigmentation and apical bud dormant",
+          "acessado_em": "2026-12-18"
+        },
+        {
+          "titulo": "World Agroforestry (Orwa et al., 2009)",
+          "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF",
+          "trecho": "simple, 10-45 cm long",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "BJPP, estágios F-2 e I-1 e ciclo de lançamento; World Agroforestry: 10-45 cm"
+      },
+      "id": "cacau-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52683946/large.jpeg",
+          "alt": "Fruto de cacau verde, com sulcos ao longo da casca, preso por um cabo curto direto no tronco manchado de líquens. O fundo é escuro, com folhas.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/33539755"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 As folhas novas são finas, com forte presença do pigmento antocianina, e só depois ficam verdes.",
+          "resposta": "📚 Fonte: Brazilian Journal of Plant Physiology\nhttps://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 As folhas novas são finas, com forte presença do pigmento antocianina, e só depois ficam verdes.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Adulta, a folha pode medir de 10 a 45 centímetros. A árvore não solta folhas o tempo todo: alterna períodos de crescimento e de repouso.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Adulta, a folha pode medir de 10 a 45 centímetros. A árvore não solta folhas o tempo todo: alterna períodos de crescimento e de repouso.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Adulta, a folha pode medir de 10 a 45 centímetros. A árvore não solta folhas o tempo todo: alterna períodos de crescimento e de repouso.\n\n📚 Fontes:\nBrazilian Journal of Plant Physiology: https://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en\nWorld Agroforestry (Orwa et al., 2009): https://apps.worldagroforestry.org/treedb/AFTPDFS/Theobroma_cacao.PDF\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Ao comprar chocolate, procure o de cacau cabruca ou orgânico do sul da Bahia.",
+      "longo": "Para um pesquisador que estuda o mico-leão-da-cara-dourada, a cabruca precisa dar renda aos pequenos produtores para continuar de pé. A produção orgânica é uma forma de valorizar o produto deles.",
+      "fontes": [
+        {
+          "titulo": "Mongabay",
+          "url": "https://news.mongabay.com/2024/06/how-agroecological-cacao-can-save-an-endangered-lion-tamarin-in-southern-bahia/",
+          "trecho": "cabruca crops need to be economically viable for small farmers",
+          "acessado_em": "2026-12-18"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mongabay 2024 (Teixeira); a sugestão de compra é o passo prático que decorre da fonte, não uma frase dela: conferir na revisão"
+      },
+      "id": "cacau-21",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135605725/large.jpg",
+          "alt": "Cacaueiros de troncos finos e manchados de branco, com um fruto verde-claro e outro amarelado pendurados. O chão está coberto de folhas secas e plantas baixas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/82613263"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Ao comprar chocolate, procure o de cacau cabruca ou orgânico do sul da Bahia.",
+          "resposta": "📚 Fonte: Mongabay\nhttps://news.mongabay.com/2024/06/how-agroecological-cacao-can-save-an-endangered-lion-tamarin-in-southern-bahia/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 Ao comprar chocolate, procure o de cacau cabruca ou orgânico do sul da Bahia.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Para um pesquisador que estuda o mico-leão-da-cara-dourada, a cabruca precisa dar renda aos pequenos produtores para continuar de pé. A produção orgânica é uma forma de valorizar o produto deles.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Para um pesquisador que estuda o mico-leão-da-cara-dourada, a cabruca precisa dar renda aos pequenos produtores para continuar de pé. A produção orgânica é uma forma de valorizar o produto deles.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Para um pesquisador que estuda o mico-leão-da-cara-dourada, a cabruca precisa dar renda aos pequenos produtores para continuar de pé. A produção orgânica é uma forma de valorizar o produto deles.\n\n📚 Fontes:\nMongabay: https://news.mongabay.com/2024/06/how-agroecological-cacao-can-save-an-endangered-lion-tamarin-in-southern-bahia/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    }
+  ],
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333485581/large.jpg",
+      "autor": "tlaloc27",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/190263438",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Dois frutos de cacau amarelos, com manchas marrons, pendurados lado a lado em um galho com musgo. Atrás deles há um fruto verde-escuro."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52683946/large.jpeg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/33539755",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Fruto de cacau verde, com sulcos ao longo da casca, preso por um cabo curto direto no tronco manchado de líquens. O fundo é escuro, com folhas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135605725/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/82613263",
+      "largura": 1024,
+      "altura": 576,
+      "descricao": "Cacaueiros de troncos finos e manchados de branco, com um fruto verde-claro e outro amarelado pendurados. O chão está coberto de folhas secas e plantas baixas."
+    }
+  ],
+  "atualizado_em": "2026-12-18",
+  "inaturalist_taxon_id": 64340,
+  "ids": {
+    "jbrj": "23618",
+    "inaturalist": 64340,
+    "wikidata": "Q42385"
+  }
+}
