@@ -3,7 +3,8 @@ import { readFile, readdir, writeFile } from 'node:fs/promises';
 
 export const PASTA_ESPECIES = new URL('../dados/especies/', import.meta.url);
 export const UA = 'biodiverbrasil-bot/0.2 (+https://bsky.app/profile/biodiverbrasil.bsky.social)';
-export const LICENCAS = { 'cc-by': 'CC BY', 'cc-by-sa': 'CC BY-SA', cc0: 'CC0' };
+// pd = domínio público (decisão do usuário, 18/12/2026); a foto continua tendo de ser feita no Brasil
+export const LICENCAS = { 'cc-by': 'CC BY', 'cc-by-sa': 'CC BY-SA', cc0: 'CC0', pd: 'domínio público' };
 export const BRASIL_INAT = 6878; // place_id do Brasil no iNaturalist
 
 export const BIOMAS = ['Amazônia', 'Caatinga', 'Cerrado', 'Mata Atlântica', 'Pampa', 'Pantanal', 'Marinho-costeiro'];
@@ -228,7 +229,7 @@ export async function buscarFotosInat(cientifico, quantas = 4, taxonConhecido = 
     place_id: String(BRASIL_INAT),
     quality_grade: 'research',
     photos: 'true',
-    photo_license: Object.keys(LICENCAS).join(','),
+    photo_license: 'cc-by,cc-by-sa,cc0', // as fotos em domínio público vêm do Wikimedia Commons, à mão
     order_by: 'votes',
     per_page: '40',
   });

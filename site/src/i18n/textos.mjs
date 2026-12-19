@@ -64,7 +64,7 @@ export const T = {
     nenhumaNoFiltro: 'Nenhuma espécie com esse filtro.',
     porQuePoucas: 'Cada espécie aparece aqui depois de sair nas redes.', sigaPrimeiro: 'Siga para ver primeiro',
     nenhumaAinda: 'Nenhuma espécie saiu nas redes ainda.',
-    fotoDe: 'Foto', via: 'via iNaturalist',
+    fotoDe: 'Foto', via: 'via iNaturalist', dominioPublico: 'domínio público',
     grupo: 'Grupo', ondeVive: 'Onde vive', soNoBrasil: 'Só no Brasil?', sim: 'Sim (endêmica: só existe aqui)', nao: 'Não',
     biomasN: (n) => (n === 1 ? '1 bioma' : `${n} biomas`),
     mandeNoZap: 'Mande no zap', telegram: 'Telegram', copiar: 'Copiar link', copiado: 'Link copiado!', compartilhar: 'Compartilhar',
@@ -102,7 +102,7 @@ export const T = {
     nenhumaNoFiltro: 'No species match this filter.',
     porQuePoucas: 'Each species shows up here after it is posted on our social networks.', sigaPrimeiro: 'Follow us to see it first',
     nenhumaAinda: 'No species has been posted yet.',
-    fotoDe: 'Photo', via: 'via iNaturalist',
+    fotoDe: 'Photo', via: 'via iNaturalist', dominioPublico: 'public domain',
     grupo: 'Group', ondeVive: 'Where it lives', soNoBrasil: 'Only in Brazil?', sim: 'Yes (endemic: found only here)', nao: 'No',
     biomasN: (n) => (n === 1 ? '1 biome' : `${n} biomes`),
     mandeNoZap: 'Share on WhatsApp', telegram: 'Telegram', copiar: 'Copy link', copiado: 'Link copied!', compartilhar: 'Share',
@@ -141,7 +141,7 @@ export const T = {
     nenhumaNoFiltro: 'Ninguna especie con este filtro.',
     porQuePoucas: 'Cada especie aparece aquí después de publicarse en nuestras redes.', sigaPrimeiro: 'Síguenos para verla primero',
     nenhumaAinda: 'Todavía no se ha publicado ninguna especie.',
-    fotoDe: 'Foto', via: 'vía iNaturalist',
+    fotoDe: 'Foto', via: 'vía iNaturalist', dominioPublico: 'dominio público',
     grupo: 'Grupo', ondeVive: 'Dónde vive', soNoBrasil: '¿Solo en Brasil?', sim: 'Sí (endémica: solo existe aquí)', nao: 'No',
     biomasN: (n) => (n === 1 ? '1 bioma' : `${n} biomas`),
     mandeNoZap: 'Enviar por WhatsApp', telegram: 'Telegram', copiar: 'Copiar enlace', copiado: '¡Enlace copiado!', compartilhar: 'Compartir',
@@ -180,7 +180,7 @@ export const T = {
     nenhumaNoFiltro: '没有符合此筛选条件的物种。',
     porQuePoucas: '每个物种在社交网络上发布之后才会出现在这里。', sigaPrimeiro: '关注我们，抢先看到',
     nenhumaAinda: '还没有发布任何物种。',
-    fotoDe: '照片', via: '来自 iNaturalist',
+    fotoDe: '照片', via: '来自 iNaturalist', dominioPublico: '公有领域',
     grupo: '类群', ondeVive: '分布', soNoBrasil: '巴西特有？', sim: '是（特有种：只在这里生存）', nao: '否',
     biomasN: (n) => `${n} 个生物群系`,
     mandeNoZap: '通过 WhatsApp 分享', telegram: 'Telegram', copiar: '复制链接', copiado: '链接已复制！', compartilhar: '分享',
@@ -262,6 +262,8 @@ export const REDES_BIO = ['bluesky', 'telegram', 'mastodon', 'pinterest', 'youtu
 // "via iNaturalist" ou "via Wikimedia Commons", pelo link da foto (18/12/2026)
 export const viaFoto = (t, foto) => (/\/\/commons\.wikimedia\.org\//.test(foto?.link || '') ? t.via.replace('iNaturalist', 'Wikimedia Commons') : t.via);
 export const LICENCAS = { 'cc-by': 'CC BY', 'cc-by-sa': 'CC BY-SA', cc0: 'CC0', 'cc-by-nc': 'CC BY-NC' };
+// nome da licença no idioma da página (pd = domínio público, 18/12/2026)
+export const licencaFoto = (t, foto) => (foto.licenca === 'pd' ? t.dominioPublico : LICENCAS[foto.licenca] || foto.licenca);
 
 export function dataCurta(lang, iso) {
   return new Date(iso).toLocaleDateString(T[lang].locale, { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'America/Sao_Paulo' });

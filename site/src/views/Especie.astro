@@ -5,7 +5,7 @@
 import { getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Foto from '../components/Foto.astro';
-import { T, rota, rotaProfessoresEspecie, grupo, bioma, status, REDES, LICENCAS, viaFoto, dataCurta, cap } from '../i18n/textos.mjs';
+import { T, rota, rotaProfessoresEspecie, grupo, bioma, status, REDES, licencaFoto, viaFoto, dataCurta, cap } from '../i18n/textos.mjs';
 import { localizar, materialProfessores } from '../lib/dados.mjs';
 
 const { lang = 'pt', especie } = Astro.props;
@@ -64,7 +64,7 @@ const jsonld = {
             <button class="botao" type="button" data-copiar data-ok={t.copiado} hidden>🔗 {t.copiar}</button>
             <button class="botao" type="button" data-nativo hidden>↗ {t.compartilhar}</button>
           </div>
-          {foto && <p class="credito">{t.fotoDe}: <a href={foto.link} target="_blank" rel="noopener">{foto.autor}</a>, {LICENCAS[foto.licenca] || foto.licenca}, {viaFoto(t, foto)}</p>}
+          {foto && <p class="credito">{t.fotoDe}: <a href={foto.link} target="_blank" rel="noopener">{foto.autor}</a>, {licencaFoto(t, foto)}, {viaFoto(t, foto)}</p>}
         </div>
       </div>
 
