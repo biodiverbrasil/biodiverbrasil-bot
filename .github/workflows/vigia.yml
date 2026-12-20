@@ -39,6 +39,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
+      LINK: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       # robô de avisos, no grupo privado (avisar_telegram); sem eles, só a issue
       TG_AVISO_TOKEN: ${{ secrets.AVISOS_TOKEN }}
       TG_AVISO_CHAT: ${{ secrets.AVISOS_CHAT }}
@@ -65,13 +66,19 @@ jobs:
             curl -sf -o /dev/null --max-time 15 --data-urlencode "chat_id=$TG_AVISO_CHAT" --data-urlencode "text=$texto" \
               --data "disable_web_page_preview=true" "$@" "https://api.telegram.org/bot$TG_AVISO_TOKEN/sendMessage"
           }
-          # uso: abrir_issue "título" "corpo"  (não repete se já houver uma aberta com o mesmo título)
+          # uso: abrir_issue "título" "corpo" ["resumo para o Telegram"]  (não repete se já houver uma aberta com o mesmo título)
           abrir_issue() {
             if [ "$(gh issue list --state open --search "in:title \"$1\"" --json title --jq "map(select(.title == \"$1\")) | length")" != "0" ]; then
               echo "Issue já aberta: $1"; return 0
             fi
-            url=$(gh issue create --title "$1" --body "$2") && echo "Issue aberta: $1 ($url)"
-            avisar_telegram "⚠️ Vigia do @biodiverbrasil: $1
+            local corpo="$2"
+            case "$corpo" in *"$LINK"*) ;; *) corpo="$corpo
+
+          [Ver a execução que abriu este aviso]($LINK)" ;; esac
+            url=$(gh issue create --title "$1" --body "$corpo") && echo "Issue aberta: $1 ($url)"
+            avisar_telegram "⚠️ Vigia do @biodiverbrasil: $1${3:+
+
+          $3}
           $url"
           }
           # uso: fechar_issue número "comentário" "aviso curto"  (fecha e avisa no Telegram)
@@ -153,7 +160,7 @@ jobs:
           PINTEREST_ACCESS_TOKEN: ${{ secrets.PINTEREST_ACCESS_TOKEN }}
         run: |
           . "$RUNNER_TEMP/issue.sh"
-          saida=$(node src/bot.mjs --testar-login 2>&1 || true)
+          saida=$(SAIDA_LOGIN="$RUNNER_TEMP" node src/bot.mjs --testar-login 2>&1 || true)
           echo "$saida"
           # Só redes com credencial entram no teste (✅ ou ❌); as "➖" (sem credencial ou desligadas) são ignoradas.
           while IFS= read -r linha; do
@@ -162,19 +169,13 @@ jobs:
             aberta=$(gh issue list --state open --search "in:title \"$titulo\"" --json number,title --jq "map(select(.title == \"$titulo\")) | .[0].number // empty")
             case "$linha" in
               ❌*)
-                abrir_issue "$titulo" "O teste diário de login do **$rede** falhou:
-
-          \`\`\`
-          $linha
-          \`\`\`
-
-          O que fazer:
-          - **Checkpoint / conta bloqueada** (Threads e Instagram): entre na conta pelo app ou pelo site e conclua a verificação; depois gere um token novo no app da Meta (\`organizacao-e-planejamento/contas/CONTAS.md\`).
-          - **401 / token inválido**: gere outra senha de app ou token e grave no GitHub (\`organizacao-e-planejamento/scripts/gh-fela.ps1 secret set ...\`) e no \`.env\`.
-          - **Pinterest**: veja o log do workflow **Renovar tokens**; se precisar, refaça o login com \`organizacao-e-planejamento/scripts/pinterest-login.mjs\`.
-          - Conferir localmente: \`node --env-file=.env src/bot.mjs --testar-login\`.
-
-          Esta issue **fecha sozinha** (com um comentário) no dia em que o login voltar a funcionar."
+                # explicação por causa (src/relato-login.mjs); se ela não saiu, vai ao menos o erro
+                corpo=$(cat "$RUNNER_TEMP/login-$rede.md" 2>/dev/null || printf 'O teste de login do **%s** falhou:\n\n```\n%s\n```\n\nEsta issue **fecha sozinha** quando o login voltar.' "$rede" "$linha")
+                if [ -n "$aberta" ]; then
+                  gh issue edit "$aberta" --body "$corpo" > /dev/null && echo "Issue atualizada: #$aberta"
+                else
+                  abrir_issue "$titulo" "$corpo" "$(cat "$RUNNER_TEMP/login-$rede.txt" 2>/dev/null || echo "$linha")"
+                fi
                 ;;
               ✅*)
                 if [ -n "$aberta" ]; then

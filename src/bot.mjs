@@ -30,6 +30,7 @@ import { pendentes, recuperaveis } from './pendencias.mjs';
 import { local } from './tempo.mjs';
 import { carregarRitmo, faseAtual, podePublicar, postsEmDias, postsPorDia, proximosHorarios } from './ritmo.mjs';
 import { carregarLiberacao, fichaConferida, lerFreio, podeSair } from './liberacao.mjs';
+import { relatar, tentar } from './relato-login.mjs';
 
 const args = process.argv.slice(2);
 const opcao = (nome) => args.find((a) => a.startsWith(`--${nome}=`))?.split('=').slice(1).join('=');
@@ -281,16 +282,28 @@ const minutosPara = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); retu
 
 async function principal() {
   if (args.includes('--testar-login')) {
-    let falhou = 0;
+    // Falha de rede é repetida antes de virar aviso; com SAIDA_LOGIN=pasta, grava a explicação de cada falha (Vigia).
+    const buscar = globalThis.fetch;
+    globalThis.fetch = (url, o) => buscar(url, { ...o, signal: AbortSignal.timeout(20_000) }); // sem isto, uma rede muda prende o teste
     const testes = [['bluesky', blueskyConfigurado, async () => { const s = await entrar(); return `@${s.handle} (${s.did})`; }, 'BSKY_HANDLE e BSKY_APP_PASSWORD']];
     for (const r of [...Object.values(REDES_EXTRAS), pinterest]) testes.push([r.nome, r.configurado, () => r.testar(), r.faltam]);
-    for (const [nome, configurado, testar, faltam] of testes) {
-      if (nome !== pinterest.nome && !ligada(nome)) { console.log(`➖ ${nome}: desligada em redes.json`); continue; }
-      if (!configurado()) { console.log(`➖ ${nome}: sem credenciais (${faltam})`); continue; }
-      try { console.log(`✅ ${nome}: ${await testar()}`); } catch (err) { falhou = 1; console.log(`❌ ${nome}: ${err.message}`); }
+    const feitos = await Promise.all(testes.map(async ([nome, configurado, testar, faltam]) => {
+      if (nome !== pinterest.nome && !ligada(nome)) return { nome, pulada: 'desligada em redes.json' };
+      if (!configurado()) return { nome, pulada: `sem credenciais (${faltam})` };
+      const r = await tentar(testar);
+      return { nome, ok: 'valor' in r, ...r };
+    }));
+    for (const f of feitos) {
+      if (f.pulada) { console.log(`➖ ${f.nome}: ${f.pulada}`); continue; }
+      if (f.ok) { console.log(`✅ ${f.nome}: ${f.valor}${f.erros.length ? ` (só na ${f.erros.length + 1}ª tentativa; antes: ${f.erros.at(-1).texto})` : ''}`); continue; }
+      console.log(`❌ ${f.nome}: ${f.erros.at(-1).texto}`);
+      if (!process.env.SAIDA_LOGIN) continue;
+      const { issue, resumo } = relatar({ rede: f.nome, erros: f.erros, outras: feitos.filter((o) => o !== f && !o.pulada), link: process.env.LINK });
+      await writeFile(`${process.env.SAIDA_LOGIN}/login-${f.nome}.md`, issue);
+      await writeFile(`${process.env.SAIDA_LOGIN}/login-${f.nome}.txt`, resumo);
     }
     console.log('Nada foi publicado.');
-    return falhou;
+    return feitos.some((f) => f.ok === false) ? 1 : 0;
   }
 
   if (args.includes('--renovar-tokens')) {
