@@ -1,0 +1,781 @@
+{
+  "id": "curica",
+  "nome": "curica",
+  "artigo": "a",
+  "cientifico": "Amazona amazonica",
+  "grupo": "ave",
+  "emoji": "🦜",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "papagaio-do-mangue",
+    "papagaio-grego",
+    "curau",
+    "papagaio-poaieiro"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014 (Livro Vermelho 2018, via SiBBr). Não consta da Portaria MMA 1.704/2026. Em listas estaduais aparece como ameaçada, por exemplo Em Perigo no Paraná (2025) e no Rio Grande do Norte (2026)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314539720/large.jpeg",
+      "autor": "Renato Moraes",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/180558325",
+      "largura": 1169,
+      "altura": 1170,
+      "descricao": "Uma curica pousada num tronco quebrado, de frente para a câmera, com uma asa meio aberta. O corpo é verde, a testa é azulada, as bochechas são amarelas e há uma pena laranja na cauda."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742251981/large.jpg",
+      "autor": "William Stephens",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/404205522",
+      "largura": 2048,
+      "altura": 1366,
+      "descricao": "Uma curica vista de costas sobre um galho grosso, com a cabeça virada e as penas da nuca eriçadas. O corpo é verde, a bochecha é amarela, o olho é alaranjado e há uma mancha laranja na asa."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318442209/large.jpeg",
+      "autor": "Rúbem Silva",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/182618802",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma curica de perfil no chão de terra avermelhada, com os pés sobre a raiz de uma árvore. A plumagem é verde-clara, com azul acima do bico e amarelo na bochecha."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714070686/large.jpg",
+      "autor": "filipeprates",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/389814793",
+      "largura": 1639,
+      "altura": 2048,
+      "descricao": "Uma curica agarrada a um galho fino, entre folhas, com o céu claro ao fundo. O corpo é verde, as bochechas são amarelo-alaranjadas e há azul e amarelo no alto da cabeça."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "curica-01",
+      "categoria": "comportamento",
+      "curto": "As curicas deixam o dormitório ainda no escuro: o pico da revoada é 23 minutos antes de o sol nascer.",
+      "longo": "O horário foi medido na Ilha dos Papagaios, em Belém, onde elas dormem em bando. Nessa hora a luz é de cerca de 1 lux, bem fraca.",
+      "fontes": [
+        {
+          "titulo": "Anais da Acad. Bras. de Ciências (Moura et al., 2012)",
+          "url": "https://www.scielo.br/j/aabc/a/vChdG6Cm7dGPdSt6xgRFVNt/?lang=en",
+          "trecho": "The peak exodus of parrots occurred at 23 ± 5.24 minutes before sunrise",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo de 2012: horário de saída do dormitório e luz média de 1 lux"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314539720/large.jpeg",
+          "alt": "Uma curica pousada num tronco quebrado, de frente para a câmera, com uma asa meio aberta. O corpo é verde, a testa é azulada, as bochechas são amarelas e há uma pena laranja na cauda.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180558325"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As curicas deixam o dormitório ainda no escuro: o pico da revoada é 23 minutos antes de o sol nascer.",
+          "resposta": "📚 Fonte: Anais da Acad. Bras. de Ciências (Moura et al., 2012)\nhttps://www.scielo.br/j/aabc/a/vChdG6Cm7dGPdSt6xgRFVNt/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 As curicas deixam o dormitório ainda no escuro: o pico da revoada é 23 minutos antes de o sol nascer.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O horário foi medido na Ilha dos Papagaios, em Belém, onde elas dormem em bando. Nessa hora a luz é de cerca de 1 lux, bem fraca.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O horário foi medido na Ilha dos Papagaios, em Belém, onde elas dormem em bando. Nessa hora a luz é de cerca de 1 lux, bem fraca.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O horário foi medido na Ilha dos Papagaios, em Belém, onde elas dormem em bando. Nessa hora a luz é de cerca de 1 lux, bem fraca.\n\n📚 Fontes:\nAnais da Acad. Bras. de Ciências (Moura et al., 2012): https://www.scielo.br/j/aabc/a/vChdG6Cm7dGPdSt6xgRFVNt/?lang=en\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-02",
+      "categoria": "curiosidade",
+      "curto": "Uma ilha pequena de Belém já teve 9.603 curicas contadas numa só visita.",
+      "longo": "É a Ilha dos Papagaios, na baía do Guajará, onde as aves passam a noite. A contagem foi feita de barco, em julho de 2005, o mês com mais papagaios naquele estudo.",
+      "fontes": [
+        {
+          "titulo": "UFPA – Moura, Vielliard e Silva",
+          "url": "https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf",
+          "trecho": "no mês de julho contabilizamos até 9603 indivíduos durante uma visita",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "estudo da UFPA com 96 observações no dormitório, 2004–2005"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742251981/large.jpg",
+          "alt": "Uma curica vista de costas sobre um galho grosso, com a cabeça virada e as penas da nuca eriçadas. O corpo é verde, a bochecha é amarela, o olho é alaranjado e há uma mancha laranja na asa.\n\nFoto: William Stephens (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404205522"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma ilha pequena de Belém já teve 9.603 curicas contadas numa só visita.",
+          "resposta": "📚 Fonte: UFPA – Moura, Vielliard e Silva\nhttps://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 William Stephens (CC BY)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 Uma ilha pequena de Belém já teve 9.603 curicas contadas numa só visita.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É a Ilha dos Papagaios, na baía do Guajará, onde as aves passam a noite. A contagem foi feita de barco, em julho de 2005, o mês com mais papagaios naquele estudo.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É a Ilha dos Papagaios, na baía do Guajará, onde as aves passam a noite. A contagem foi feita de barco, em julho de 2005, o mês com mais papagaios naquele estudo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 É a Ilha dos Papagaios, na baía do Guajará, onde as aves passam a noite. A contagem foi feita de barco, em julho de 2005, o mês com mais papagaios naquele estudo.\n\n📚 Fontes:\nUFPA – Moura, Vielliard e Silva: https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n📷 William Stephens (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-03",
+      "categoria": "reproducao",
+      "curto": "Enquanto a curica choca, o parceiro leva comida até ela duas vezes por dia, de manhã e à tarde.",
+      "longo": "Nos ninhos acompanhados no Pará, só um dos dois chocava os 2 a 4 ovos, provavelmente a fêmea. Ela passava o dia no oco e saía só para ser alimentada.",
+      "fontes": [
+        {
+          "titulo": "UFPA – Moura, Vielliard e Silva",
+          "url": "https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf",
+          "trecho": "saindo apenas quando o “macho” aparecia nos locais do ninho para alimentá-la",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "estudo da UFPA em Santa Bárbara (PA); os autores inferem o sexo por outras espécies"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318442209/large.jpeg",
+          "alt": "Uma curica de perfil no chão de terra avermelhada, com os pés sobre a raiz de uma árvore. A plumagem é verde-clara, com azul acima do bico e amarelo na bochecha.\n\nFoto: Rúbem Silva (CC0), via iNaturalist: https://www.inaturalist.org/observations/182618802"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Enquanto a curica choca, o parceiro leva comida até ela duas vezes por dia, de manhã e à tarde.",
+          "resposta": "📚 Fonte: UFPA – Moura, Vielliard e Silva\nhttps://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 Rúbem Silva (CC0)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 Enquanto a curica choca, o parceiro leva comida até ela duas vezes por dia, de manhã e à tarde.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos ninhos acompanhados no Pará, só um dos dois chocava os 2 a 4 ovos, provavelmente a fêmea. Ela passava o dia no oco e saía só para ser alimentada.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos ninhos acompanhados no Pará, só um dos dois chocava os 2 a 4 ovos, provavelmente a fêmea. Ela passava o dia no oco e saía só para ser alimentada.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos ninhos acompanhados no Pará, só um dos dois chocava os 2 a 4 ovos, provavelmente a fêmea. Ela passava o dia no oco e saía só para ser alimentada.\n\n📚 Fontes:\nUFPA – Moura, Vielliard e Silva: https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n📷 Rúbem Silva (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-04",
+      "categoria": "aparencia",
+      "curto": "Para separar a curica do papagaio-verdadeiro, olhe a asa: a mancha dela é laranja, e a dele, vermelha.",
+      "longo": "Essa mancha se chama espelho. A curica mede de 31 a 34 centímetros, e macho e fêmea são iguais.",
+      "fontes": [
+        {
+          "titulo": "UFPA – Moura, Vielliard e Silva",
+          "url": "https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf",
+          "trecho": "o espelho da asa de cor laranja, o que o diferencia do Papagaio verdadeiro",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "estudo da UFPA, descrição da espécie"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714070686/large.jpg",
+          "alt": "Uma curica agarrada a um galho fino, entre folhas, com o céu claro ao fundo. O corpo é verde, as bochechas são amarelo-alaranjadas e há azul e amarelo no alto da cabeça.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/389814793"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para separar a curica do papagaio-verdadeiro, olhe a asa: a mancha dela é laranja, e a dele, vermelha.",
+          "resposta": "📚 Fonte: UFPA – Moura, Vielliard e Silva\nhttps://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 filipeprates (CC0)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 Para separar a curica do papagaio-verdadeiro, olhe a asa: a mancha dela é laranja, e a dele, vermelha.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa mancha se chama espelho. A curica mede de 31 a 34 centímetros, e macho e fêmea são iguais.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa mancha se chama espelho. A curica mede de 31 a 34 centímetros, e macho e fêmea são iguais.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa mancha se chama espelho. A curica mede de 31 a 34 centímetros, e macho e fêmea são iguais.\n\n📚 Fontes:\nUFPA – Moura, Vielliard e Silva: https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-05",
+      "categoria": "comportamento",
+      "curto": "Dois casais de curica disputaram um ninho no Pará: cada briga durou até um minuto, e a gritaria, três horas.",
+      "longo": "Os possíveis machos se agrediram duas vezes, sempre por pouco tempo. Depois os casais trocaram gritos por pelo menos três horas. Ocos bons para o ninho podem ser raros.",
+      "fontes": [
+        {
+          "titulo": "UFPA – dissertação de L. N. Moura (2007)",
+          "url": "https://www.lobio.ufpa.br/Moura2007.pdf",
+          "trecho": "essas agressões não duraram mais que um minuto",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "dissertação da UFPA, cap. 2, vocalização agonística na disputa do ninho 8 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314539720/large.jpeg",
+          "alt": "Uma curica pousada num tronco quebrado, de frente para a câmera, com uma asa meio aberta. O corpo é verde, a testa é azulada, as bochechas são amarelas e há uma pena laranja na cauda.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180558325"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dois casais de curica disputaram um ninho no Pará: cada briga durou até um minuto, e a gritaria, três horas.",
+          "resposta": "📚 Fonte: UFPA – dissertação de L. N. Moura (2007)\nhttps://www.lobio.ufpa.br/Moura2007.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 Dois casais de curica disputaram um ninho no Pará: cada briga durou até um minuto, e a gritaria, três horas.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os possíveis machos se agrediram duas vezes, sempre por pouco tempo. Depois os casais trocaram gritos por pelo menos três horas. Ocos bons para o ninho podem ser raros.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os possíveis machos se agrediram duas vezes, sempre por pouco tempo. Depois os casais trocaram gritos por pelo menos três horas. Ocos bons para o ninho podem ser raros.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os possíveis machos se agrediram duas vezes, sempre por pouco tempo. Depois os casais trocaram gritos por pelo menos três horas. Ocos bons para o ninho podem ser raros.\n\n📚 Fontes:\nUFPA – dissertação de L. N. Moura (2007): https://www.lobio.ufpa.br/Moura2007.pdf\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-06",
+      "categoria": "curiosidade",
+      "curto": "Na natureza, a curica não imita gente: papagaio só repete a voz humana em cativeiro.",
+      "longo": "Para os autores de um estudo feito no Pará, a imitação é sinal de que falta à ave a companhia de outros papagaios.",
+      "fontes": [
+        {
+          "titulo": "UFPA – Moura, Vielliard e Silva",
+          "url": "https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf",
+          "trecho": "a habilidade de imitação da voz humana ocorre somente em cativeiro em condições artificiais",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "estudo da UFPA, seção Conservação | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742251981/large.jpg",
+          "alt": "Uma curica vista de costas sobre um galho grosso, com a cabeça virada e as penas da nuca eriçadas. O corpo é verde, a bochecha é amarela, o olho é alaranjado e há uma mancha laranja na asa.\n\nFoto: William Stephens (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404205522"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na natureza, a curica não imita gente: papagaio só repete a voz humana em cativeiro.",
+          "resposta": "📚 Fonte: UFPA – Moura, Vielliard e Silva\nhttps://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 William Stephens (CC BY)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 Na natureza, a curica não imita gente: papagaio só repete a voz humana em cativeiro.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os autores de um estudo feito no Pará, a imitação é sinal de que falta à ave a companhia de outros papagaios.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os autores de um estudo feito no Pará, a imitação é sinal de que falta à ave a companhia de outros papagaios.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os autores de um estudo feito no Pará, a imitação é sinal de que falta à ave a companhia de outros papagaios.\n\n📚 Fontes:\nUFPA – Moura, Vielliard e Silva: https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n📷 William Stephens (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-07",
+      "categoria": "habitat",
+      "curto": "No litoral a curica é conhecida como papagaio-do-mangue, porque vive nos manguezais.",
+      "longo": "Ela também é comum em matas de beira de rio, várzeas e alagados com árvores. Costuma dormir e se reproduzir em ilhas cobertas de mata.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/curica",
+          "trecho": "É conhecido como papagaio-do-mangue na costa, por habitar essa formação.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves: nomes populares e hábitos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318442209/large.jpeg",
+          "alt": "Uma curica de perfil no chão de terra avermelhada, com os pés sobre a raiz de uma árvore. A plumagem é verde-clara, com azul acima do bico e amarelo na bochecha.\n\nFoto: Rúbem Silva (CC0), via iNaturalist: https://www.inaturalist.org/observations/182618802"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No litoral a curica é conhecida como papagaio-do-mangue, porque vive nos manguezais.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/curica\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 Rúbem Silva (CC0)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 No litoral a curica é conhecida como papagaio-do-mangue, porque vive nos manguezais.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também é comum em matas de beira de rio, várzeas e alagados com árvores. Costuma dormir e se reproduzir em ilhas cobertas de mata.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também é comum em matas de beira de rio, várzeas e alagados com árvores. Costuma dormir e se reproduzir em ilhas cobertas de mata.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também é comum em matas de beira de rio, várzeas e alagados com árvores. Costuma dormir e se reproduzir em ilhas cobertas de mata.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/curica\n📷 Rúbem Silva (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-08",
+      "categoria": "ciencia",
+      "curto": "Curicas de lugares diferentes do Pará podem ter sotaque: o chamado de voo varia entre as populações.",
+      "longo": "A pesquisa comparou aves de Santa Bárbara com as de um manguezal do rio Marapanim. O estudo avisa que é preciso gravar mais indivíduos para confirmar os dialetos.",
+      "fontes": [
+        {
+          "titulo": "UFPA – dissertação de L. N. Moura (2007)",
+          "url": "https://www.lobio.ufpa.br/Moura2007.pdf",
+          "trecho": "variaram entre as duas localidades estudadas, o que pode indicar a existência de dialetos",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "dissertação da UFPA, cap. 2, dialetos populacionais, com a ressalva da autora"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714070686/large.jpg",
+          "alt": "Uma curica agarrada a um galho fino, entre folhas, com o céu claro ao fundo. O corpo é verde, as bochechas são amarelo-alaranjadas e há azul e amarelo no alto da cabeça.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/389814793"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Curicas de lugares diferentes do Pará podem ter sotaque: o chamado de voo varia entre as populações.",
+          "resposta": "📚 Fonte: UFPA – dissertação de L. N. Moura (2007)\nhttps://www.lobio.ufpa.br/Moura2007.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 filipeprates (CC0)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 Curicas de lugares diferentes do Pará podem ter sotaque: o chamado de voo varia entre as populações.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesquisa comparou aves de Santa Bárbara com as de um manguezal do rio Marapanim. O estudo avisa que é preciso gravar mais indivíduos para confirmar os dialetos.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesquisa comparou aves de Santa Bárbara com as de um manguezal do rio Marapanim. O estudo avisa que é preciso gravar mais indivíduos para confirmar os dialetos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesquisa comparou aves de Santa Bárbara com as de um manguezal do rio Marapanim. O estudo avisa que é preciso gravar mais indivíduos para confirmar os dialetos.\n\n📚 Fontes:\nUFPA – dissertação de L. N. Moura (2007): https://www.lobio.ufpa.br/Moura2007.pdf\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-09",
+      "categoria": "alimentacao",
+      "curto": "Açaí e bacaba atraem bandos de curica, que também come sementes, flores e folhas.",
+      "longo": "Ela também é bastante atraída pelos frutos do pombeiro e do cinamomo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/curica",
+          "trecho": "também aparece em bandos nas árvores de bacaba",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Alimentação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314539720/large.jpeg",
+          "alt": "Uma curica pousada num tronco quebrado, de frente para a câmera, com uma asa meio aberta. O corpo é verde, a testa é azulada, as bochechas são amarelas e há uma pena laranja na cauda.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180558325"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Açaí e bacaba atraem bandos de curica, que também come sementes, flores e folhas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/curica\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 Açaí e bacaba atraem bandos de curica, que também come sementes, flores e folhas.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também é bastante atraída pelos frutos do pombeiro e do cinamomo.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também é bastante atraída pelos frutos do pombeiro e do cinamomo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também é bastante atraída pelos frutos do pombeiro e do cinamomo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/curica\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-10",
+      "categoria": "reproducao",
+      "curto": "No Pará, palmeiras de pupunha mortas viraram berço de curica: 8 de 11 ninhos estavam nelas.",
+      "longo": "Os outros três ficavam em árvores que não puderam ser identificadas. Quase todos os ninhos eram ocos de árvores mortas, em áreas mais abertas.",
+      "fontes": [
+        {
+          "titulo": "UFPA – Moura, Vielliard e Silva",
+          "url": "https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf",
+          "trecho": "8 se encontravam em uma espécie de palmeira localmente conhecida como pupunheira (Bactris gasipaes)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "estudo da UFPA: 11 ninhos, 10 em árvores mortas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742251981/large.jpg",
+          "alt": "Uma curica vista de costas sobre um galho grosso, com a cabeça virada e as penas da nuca eriçadas. O corpo é verde, a bochecha é amarela, o olho é alaranjado e há uma mancha laranja na asa.\n\nFoto: William Stephens (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404205522"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pará, palmeiras de pupunha mortas viraram berço de curica: 8 de 11 ninhos estavam nelas.",
+          "resposta": "📚 Fonte: UFPA – Moura, Vielliard e Silva\nhttps://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 William Stephens (CC BY)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 No Pará, palmeiras de pupunha mortas viraram berço de curica: 8 de 11 ninhos estavam nelas.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os outros três ficavam em árvores que não puderam ser identificadas. Quase todos os ninhos eram ocos de árvores mortas, em áreas mais abertas.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os outros três ficavam em árvores que não puderam ser identificadas. Quase todos os ninhos eram ocos de árvores mortas, em áreas mais abertas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os outros três ficavam em árvores que não puderam ser identificadas. Quase todos os ninhos eram ocos de árvores mortas, em áreas mais abertas.\n\n📚 Fontes:\nUFPA – Moura, Vielliard e Silva: https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n📷 William Stephens (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-11",
+      "categoria": "comportamento",
+      "curto": "Mesmo no meio do bando, a curica voa em dupla: três em cada quatro grupos contados em Belém eram casais.",
+      "longo": "Trios, formados pelos pais e um filhote, foram perto de 9%. Grupos com mais filhotes foram raros, sinal de que poucos sobrevivem.",
+      "fontes": [
+        {
+          "titulo": "UFPA – Moura, Vielliard e Silva",
+          "url": "https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf",
+          "trecho": "Os casais constituem 74,8%",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "estudo da UFPA: composição dos grupos no dormitório"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318442209/large.jpeg",
+          "alt": "Uma curica de perfil no chão de terra avermelhada, com os pés sobre a raiz de uma árvore. A plumagem é verde-clara, com azul acima do bico e amarelo na bochecha.\n\nFoto: Rúbem Silva (CC0), via iNaturalist: https://www.inaturalist.org/observations/182618802"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo no meio do bando, a curica voa em dupla: três em cada quatro grupos contados em Belém eram casais.",
+          "resposta": "📚 Fonte: UFPA – Moura, Vielliard e Silva\nhttps://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 Rúbem Silva (CC0)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 Mesmo no meio do bando, a curica voa em dupla: três em cada quatro grupos contados em Belém eram casais.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Trios, formados pelos pais e um filhote, foram perto de 9%. Grupos com mais filhotes foram raros, sinal de que poucos sobrevivem.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Trios, formados pelos pais e um filhote, foram perto de 9%. Grupos com mais filhotes foram raros, sinal de que poucos sobrevivem.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Trios, formados pelos pais e um filhote, foram perto de 9%. Grupos com mais filhotes foram raros, sinal de que poucos sobrevivem.\n\n📚 Fontes:\nUFPA – Moura, Vielliard e Silva: https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n📷 Rúbem Silva (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-12",
+      "categoria": "conservacao",
+      "curto": "De 11 ninhos de curica acompanhados no Pará, 7 foram destruídos por traficantes para tirar os filhotes.",
+      "longo": "Só dois ninhos deram certo, com um filhote cada. Quebrar a árvore também acaba com ocos que poderiam ser usados de novo.",
+      "fontes": [
+        {
+          "titulo": "UFPA – Moura, Vielliard e Silva",
+          "url": "https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf",
+          "trecho": "7 foram destruídos por traficantes para a retirada de filhotes",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "estudo da UFPA, biologia reprodutiva, épocas de 2005 e 2006 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714070686/large.jpg",
+          "alt": "Uma curica agarrada a um galho fino, entre folhas, com o céu claro ao fundo. O corpo é verde, as bochechas são amarelo-alaranjadas e há azul e amarelo no alto da cabeça.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/389814793"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 De 11 ninhos de curica acompanhados no Pará, 7 foram destruídos por traficantes para tirar os filhotes.",
+          "resposta": "📚 Fonte: UFPA – Moura, Vielliard e Silva\nhttps://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 filipeprates (CC0)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 De 11 ninhos de curica acompanhados no Pará, 7 foram destruídos por traficantes para tirar os filhotes.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Só dois ninhos deram certo, com um filhote cada. Quebrar a árvore também acaba com ocos que poderiam ser usados de novo.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Só dois ninhos deram certo, com um filhote cada. Quebrar a árvore também acaba com ocos que poderiam ser usados de novo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Só dois ninhos deram certo, com um filhote cada. Quebrar a árvore também acaba com ocos que poderiam ser usados de novo.\n\n📚 Fontes:\nUFPA – Moura, Vielliard e Silva: https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-13",
+      "categoria": "comportamento",
+      "curto": "Na época de ninho, a curica usa nove vocalizações, e cinco delas são para situações de perigo.",
+      "longo": "Os sons foram gravados na natureza, em Santa Bárbara, no Pará. Há chamado de voo, chamados de contato entre o casal, três tipos de alarme e até um som de disputa.",
+      "fontes": [
+        {
+          "titulo": "Bioacoustics (Moura et al., 2011)",
+          "url": "https://bioacoustics.info/article/vocal-repertoire-wild-breeding-orange-winged-parrot-amazona-amazonica-amazonia",
+          "trecho": "We identified nine vocalizations that we classified in three behavioural categories",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo de 2011; a dissertação conta 5 vocalizações de perigo (3 de alarme e 2 de afugentamento)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314539720/large.jpeg",
+          "alt": "Uma curica pousada num tronco quebrado, de frente para a câmera, com uma asa meio aberta. O corpo é verde, a testa é azulada, as bochechas são amarelas e há uma pena laranja na cauda.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180558325"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de ninho, a curica usa nove vocalizações, e cinco delas são para situações de perigo.",
+          "resposta": "📚 Fonte: Bioacoustics (Moura et al., 2011)\nhttps://bioacoustics.info/article/vocal-repertoire-wild-breeding-orange-winged-parrot-amazona-amazonica-amazonia\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 Na época de ninho, a curica usa nove vocalizações, e cinco delas são para situações de perigo.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os sons foram gravados na natureza, em Santa Bárbara, no Pará. Há chamado de voo, chamados de contato entre o casal, três tipos de alarme e até um som de disputa.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os sons foram gravados na natureza, em Santa Bárbara, no Pará. Há chamado de voo, chamados de contato entre o casal, três tipos de alarme e até um som de disputa.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os sons foram gravados na natureza, em Santa Bárbara, no Pará. Há chamado de voo, chamados de contato entre o casal, três tipos de alarme e até um som de disputa.\n\n📚 Fontes:\nBioacoustics (Moura et al., 2011): https://bioacoustics.info/article/vocal-repertoire-wild-breeding-orange-winged-parrot-amazona-amazonica-amazonia\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-14",
+      "categoria": "alimentacao",
+      "curto": "No litoral da Paraíba, moradores contam que a curica come caju, castanha, dendê e milho.",
+      "longo": "Os pesquisadores visitaram 56 localidades e combinaram observação com binóculo e entrevistas.",
+      "fontes": [
+        {
+          "titulo": "Acta Scientiarum (Melo et al., 2014)",
+          "url": "https://www.periodicos.uem.br/ojs/index.php/ActaSciBiolSci/article/view/21768",
+          "trecho": "The food items mentioned were fruits, such as cashew, cashew nuts, palm oil",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo de 2014: itens citados em questionários | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742251981/large.jpg",
+          "alt": "Uma curica vista de costas sobre um galho grosso, com a cabeça virada e as penas da nuca eriçadas. O corpo é verde, a bochecha é amarela, o olho é alaranjado e há uma mancha laranja na asa.\n\nFoto: William Stephens (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404205522"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No litoral da Paraíba, moradores contam que a curica come caju, castanha, dendê e milho.",
+          "resposta": "📚 Fonte: Acta Scientiarum (Melo et al., 2014)\nhttps://www.periodicos.uem.br/ojs/index.php/ActaSciBiolSci/article/view/21768\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 William Stephens (CC BY)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 No litoral da Paraíba, moradores contam que a curica come caju, castanha, dendê e milho.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores visitaram 56 localidades e combinaram observação com binóculo e entrevistas.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores visitaram 56 localidades e combinaram observação com binóculo e entrevistas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores visitaram 56 localidades e combinaram observação com binóculo e entrevistas.\n\n📚 Fontes:\nActa Scientiarum (Melo et al., 2014): https://www.periodicos.uem.br/ojs/index.php/ActaSciBiolSci/article/view/21768\n📷 William Stephens (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-15",
+      "categoria": "reproducao",
+      "curto": "Para chamar a fêmea para fora do ninho, a curica macho chega calado, espera e só então solta a voz.",
+      "longo": "O chamado avisa que ela pode sair. Segundo a pesquisa feita no Pará, ele só vem depois de um tempo de vigia, quando não há predador por perto.",
+      "fontes": [
+        {
+          "titulo": "UFPA – dissertação de L. N. Moura (2007)",
+          "url": "https://www.lobio.ufpa.br/Moura2007.pdf",
+          "trecho": "essa vocalização é o sinal de que ela pode sair do ninho",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "dissertação da UFPA, conclusões do cap. 2"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318442209/large.jpeg",
+          "alt": "Uma curica de perfil no chão de terra avermelhada, com os pés sobre a raiz de uma árvore. A plumagem é verde-clara, com azul acima do bico e amarelo na bochecha.\n\nFoto: Rúbem Silva (CC0), via iNaturalist: https://www.inaturalist.org/observations/182618802"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para chamar a fêmea para fora do ninho, a curica macho chega calado, espera e só então solta a voz.",
+          "resposta": "📚 Fonte: UFPA – dissertação de L. N. Moura (2007)\nhttps://www.lobio.ufpa.br/Moura2007.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 Rúbem Silva (CC0)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 Para chamar a fêmea para fora do ninho, a curica macho chega calado, espera e só então solta a voz.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O chamado avisa que ela pode sair. Segundo a pesquisa feita no Pará, ele só vem depois de um tempo de vigia, quando não há predador por perto.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O chamado avisa que ela pode sair. Segundo a pesquisa feita no Pará, ele só vem depois de um tempo de vigia, quando não há predador por perto.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O chamado avisa que ela pode sair. Segundo a pesquisa feita no Pará, ele só vem depois de um tempo de vigia, quando não há predador por perto.\n\n📚 Fontes:\nUFPA – dissertação de L. N. Moura (2007): https://www.lobio.ufpa.br/Moura2007.pdf\n📷 Rúbem Silva (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-16",
+      "categoria": "reproducao",
+      "curto": "Um filhote de curica acompanhado no Pará passou a dormir sozinho no ninho com cerca de dez semanas.",
+      "longo": "Até ali a mãe passava a noite com ele. Os pais continuaram levando comida de manhã e à tarde, e a independência veio por volta dos três meses.",
+      "fontes": [
+        {
+          "titulo": "UFPA – Moura, Vielliard e Silva",
+          "url": "https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf",
+          "trecho": "aproximadamente 10 semanas de vida, passou a pernoitar sozinho dentro do ninho",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "estudo da UFPA, ninho 1; emancipação com cerca de 3 meses"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714070686/large.jpg",
+          "alt": "Uma curica agarrada a um galho fino, entre folhas, com o céu claro ao fundo. O corpo é verde, as bochechas são amarelo-alaranjadas e há azul e amarelo no alto da cabeça.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/389814793"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um filhote de curica acompanhado no Pará passou a dormir sozinho no ninho com cerca de dez semanas.",
+          "resposta": "📚 Fonte: UFPA – Moura, Vielliard e Silva\nhttps://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 filipeprates (CC0)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 Um filhote de curica acompanhado no Pará passou a dormir sozinho no ninho com cerca de dez semanas.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Até ali a mãe passava a noite com ele. Os pais continuaram levando comida de manhã e à tarde, e a independência veio por volta dos três meses.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Até ali a mãe passava a noite com ele. Os pais continuaram levando comida de manhã e à tarde, e a independência veio por volta dos três meses.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Até ali a mãe passava a noite com ele. Os pais continuaram levando comida de manhã e à tarde, e a independência veio por volta dos três meses.\n\n📚 Fontes:\nUFPA – Moura, Vielliard e Silva: https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-17",
+      "categoria": "cultura",
+      "curto": "A curica é descrita como muito frequente em aldeias indígenas, onde suas penas são usadas na arte plumária.",
+      "longo": "Segundo o WikiAves, ela provavelmente foi a primeira espécie de papagaio vista pelos portugueses na costa brasileira.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/curica",
+          "trecho": "sendo muito frequente nas aldeias indígenas para uso de suas penas na arte plumária",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, introdução (com o \"provavelmente\" da fonte)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314539720/large.jpeg",
+          "alt": "Uma curica pousada num tronco quebrado, de frente para a câmera, com uma asa meio aberta. O corpo é verde, a testa é azulada, as bochechas são amarelas e há uma pena laranja na cauda.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/180558325"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A curica é descrita como muito frequente em aldeias indígenas, onde suas penas são usadas na arte plumária.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/curica\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 A curica é descrita como muito frequente em aldeias indígenas, onde suas penas são usadas na arte plumária.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o WikiAves, ela provavelmente foi a primeira espécie de papagaio vista pelos portugueses na costa brasileira.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o WikiAves, ela provavelmente foi a primeira espécie de papagaio vista pelos portugueses na costa brasileira.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o WikiAves, ela provavelmente foi a primeira espécie de papagaio vista pelos portugueses na costa brasileira.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/curica\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-18",
+      "categoria": "habitat",
+      "curto": "Mangue, savana, palmeiral alagado, plantação e até parque de cidade: a curica vive em muitos ambientes.",
+      "longo": "Ela costuma ficar abaixo dos 500 metros de altitude. Em algumas áreas se desloca conforme a oferta de comida.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World",
+          "url": "https://birdsoftheworld.org/bow/species/orwpar/cur/introduction",
+          "trecho": "savannas, palm swamp forests, mangroves, forested sand ridges, forest edges, second growth, gardens, plantations, parks",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Birds of the World, introdução; vale para toda a distribuição, não só o Brasil"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742251981/large.jpg",
+          "alt": "Uma curica vista de costas sobre um galho grosso, com a cabeça virada e as penas da nuca eriçadas. O corpo é verde, a bochecha é amarela, o olho é alaranjado e há uma mancha laranja na asa.\n\nFoto: William Stephens (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404205522"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Mangue, savana, palmeiral alagado, plantação e até parque de cidade: a curica vive em muitos ambientes.",
+          "resposta": "📚 Fonte: Birds of the World\nhttps://birdsoftheworld.org/bow/species/orwpar/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 William Stephens (CC BY)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 Mangue, savana, palmeiral alagado, plantação e até parque de cidade: a curica vive em muitos ambientes.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela costuma ficar abaixo dos 500 metros de altitude. Em algumas áreas se desloca conforme a oferta de comida.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela costuma ficar abaixo dos 500 metros de altitude. Em algumas áreas se desloca conforme a oferta de comida.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela costuma ficar abaixo dos 500 metros de altitude. Em algumas áreas se desloca conforme a oferta de comida.\n\n📚 Fontes:\nBirds of the World: https://birdsoftheworld.org/bow/species/orwpar/cur/introduction\n📷 William Stephens (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-19",
+      "categoria": "conservacao",
+      "curto": "A curica já apareceu em quarto lugar entre os papagaios, araras e periquitos mais apreendidos pelo Ibama no país.",
+      "longo": "O dado é de um levantamento de 2007, citado por pesquisadores da UFPA. A espécie não está na lista nacional de ameaçadas, mas é muito capturada para o comércio ilegal.",
+      "fontes": [
+        {
+          "titulo": "UFPA – Moura, Vielliard e Silva",
+          "url": "https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf",
+          "trecho": "encontrando-se em quarto lugar no ranking de espécies de psitacídeos mais apreendidos pelo IBAMA no país",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "estudo da UFPA citando Oliveira e Caparroz 2007"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318442209/large.jpeg",
+          "alt": "Uma curica de perfil no chão de terra avermelhada, com os pés sobre a raiz de uma árvore. A plumagem é verde-clara, com azul acima do bico e amarelo na bochecha.\n\nFoto: Rúbem Silva (CC0), via iNaturalist: https://www.inaturalist.org/observations/182618802"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A curica já apareceu em quarto lugar entre os papagaios, araras e periquitos mais apreendidos pelo Ibama no país.",
+          "resposta": "📚 Fonte: UFPA – Moura, Vielliard e Silva\nhttps://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 Rúbem Silva (CC0)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 A curica já apareceu em quarto lugar entre os papagaios, araras e periquitos mais apreendidos pelo Ibama no país.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de um levantamento de 2007, citado por pesquisadores da UFPA. A espécie não está na lista nacional de ameaçadas, mas é muito capturada para o comércio ilegal.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de um levantamento de 2007, citado por pesquisadores da UFPA. A espécie não está na lista nacional de ameaçadas, mas é muito capturada para o comércio ilegal.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de um levantamento de 2007, citado por pesquisadores da UFPA. A espécie não está na lista nacional de ameaçadas, mas é muito capturada para o comércio ilegal.\n\n📚 Fontes:\nUFPA – Moura, Vielliard e Silva: https://www.lobio.ufpa.br/Resumoscongressos/CapituloAamazonica.pdf\n📷 Rúbem Silva (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "curica-20",
+      "categoria": "como-ajudar",
+      "curto": "Quer ajudar a curica? Não compre papagaio sem origem legal. Quem já tem um pode entregá-lo ao Ibama sem punição.",
+      "longo": "Os Centros de Triagem de Animais Silvestres recebem, tratam e, quando dá, soltam os bichos. Vender ou ter em casa animal silvestre sem autorização é crime ambiental.",
+      "fontes": [
+        {
+          "titulo": "Ibama – folheto dos Cetas",
+          "url": "https://www.gov.br/ibama/pt-br/centrais-de-conteudo/publicacoes/arquivos/cetas2020/2020-14-Folder_CETAS.pdf",
+          "trecho": "procure o Ibama ou o órgão ambiental mais próximo e realize a entrega voluntária. A entrega é isenta de penalidades.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "folheto do Ibama sobre os Cetas (2020) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714070686/large.jpg",
+          "alt": "Uma curica agarrada a um galho fino, entre folhas, com o céu claro ao fundo. O corpo é verde, as bochechas são amarelo-alaranjadas e há azul e amarelo no alto da cabeça.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/389814793"
+        },
+        "bluesky": {
+          "principal": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quer ajudar a curica? Não compre papagaio sem origem legal. Quem já tem um pode entregá-lo ao Ibama sem punição.",
+          "resposta": "📚 Fonte: Ibama – folheto dos Cetas\nhttps://www.gov.br/ibama/pt-br/centrais-de-conteudo/publicacoes/arquivos/cetas2020/2020-14-Folder_CETAS.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/18982\n📷 filipeprates (CC0)"
+        },
+        "x": "🦜 Curica (Amazona amazonica)\n\n💡 Quer ajudar a curica? Não compre papagaio sem origem legal. Quem já tem um pode entregá-lo ao Ibama sem punição.",
+        "threads": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os Centros de Triagem de Animais Silvestres recebem, tratam e, quando dá, soltam os bichos. Vender ou ter em casa animal silvestre sem autorização é crime ambiental.",
+        "mastodon": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os Centros de Triagem de Animais Silvestres recebem, tratam e, quando dá, soltam os bichos. Vender ou ter em casa animal silvestre sem autorização é crime ambiental.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🦜 Curica\n🔬 Amazona amazonica\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os Centros de Triagem de Animais Silvestres recebem, tratam e, quando dá, soltam os bichos. Vender ou ter em casa animal silvestre sem autorização é crime ambiental.\n\n📚 Fontes:\nIbama – folheto dos Cetas: https://www.gov.br/ibama/pt-br/centrais-de-conteudo/publicacoes/arquivos/cetas2020/2020-14-Folder_CETAS.pdf\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 18982,
+  "ids": {
+    "jbrj": "229963",
+    "inaturalist": 18982,
+    "wikidata": "Q586803"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 370,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Amazona amazonica)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 30,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra média",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "frutos e néctar",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Amazona amazonica)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

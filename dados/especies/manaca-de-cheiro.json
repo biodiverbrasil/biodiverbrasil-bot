@@ -1,0 +1,731 @@
+{
+  "id": "manaca-de-cheiro",
+  "nome": "manacá-de-cheiro",
+  "artigo": "o",
+  "cientifico": "Brunfelsia uniflora",
+  "grupo": "planta",
+  "emoji": "🌸",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "manacá",
+    "flor-da-quaresma",
+    "mercúrio-vegetal",
+    "jeratacaca"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada (Portaria GM/MMA 1.783/2026): busca por \"Brunfelsia\" no texto extraído do DOU acha só Brunfelsia rupestris (VU, item 3461). Avaliação do CNCFlora não encontrada, por isso NE. Nome aceito, biomas e \"Não endêmica\" conferidos na Flora e Funga do Brasil (JBRJ, taxon 14605)."
+  },
+  "nomes_indigenas": [
+    {
+      "nome": "manacá",
+      "lingua": "tupi",
+      "significado": "nome dado à moça mais bonita da tribo e passado à flor mais bonita da mata, segundo Plowman (1977)",
+      "fontes": [
+        {
+          "titulo": "Plowman 1977, Botanical Museum Leaflets",
+          "url": "https://archive.org/download/biostor-160946/biostor-160946.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Plowman 1977 (texto do artigo): \"a word attributed to the most beautiful girl of the tribe and transferred to the most beautiful flower\". É a explicação que o autor registra, não uma análise linguística."
+      }
+    }
+  ],
+  "inaturalist_taxon_id": 491268,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576929170/large.jpg",
+      "autor": "Arthur Bruck",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/319175162",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Galhos finos de manacá-de-cheiro com flores de cinco pétalas em cores diferentes: uma lilás-clara, quase branca, no centro, e outras roxas menores ao redor. As folhas são verdes e ovais."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562439125/large.jpg",
+      "autor": "Arthur Bruck",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/311561514",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Flor de manacá-de-cheiro vista de perto, de cor roxa intensa, com cinco pétalas e o centro claro. Ela está sobre folhas verdes, lisas e alongadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275142420/large.jpeg",
+      "autor": "André Nogueira Thomas",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/159255042",
+      "largura": 1024,
+      "altura": 678,
+      "descricao": "Lagarta preta com faixas amarelas, curvada sobre uma folha verde de manacá-de-cheiro com a borda comida. Dedos de uma pessoa seguram a folha."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "manaca-de-cheiro-01",
+      "categoria": "aparencia",
+      "curto": "A flor do manacá-de-cheiro abre roxa e vai clareando até o branco, e o mesmo pé mostra as várias cores ao mesmo tempo.",
+      "longo": "Um estudo da UNESP acompanhou a mudança: a cor vai do roxo ao branco ao longo da vida da flor. Como as flores não abrem todas juntas, a planta exibe tons diferentes no mesmo momento.",
+      "fontes": [
+        {
+          "titulo": "Taguchi 2021, UNESP (TCC)",
+          "url": "https://repositorio.unesp.br/items/40e4d039-7cd0-49ea-929b-26a67ee048bb",
+          "trecho": "indo do roxo ao branco ao longo de sua antese",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Int. J. Plant Biology 2025",
+          "url": "https://www.mdpi.com/2037-0164/16/2/69",
+          "trecho": "has white, lilac, and blue flowers on the same plant",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do TCC lido no repositório da UNESP. O artigo de 2025 confirma flores de cores diferentes na mesma planta; ele fala em \"white to lilac\", mas o sentido roxo→branco é o do estudo que acompanhou as flores."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576929170/large.jpg",
+          "alt": "Galhos finos de manacá-de-cheiro com flores de cinco pétalas em cores diferentes: uma lilás-clara, quase branca, no centro, e outras roxas menores ao redor. As folhas são verdes e ovais.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/319175162"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A flor do manacá-de-cheiro abre roxa e vai clareando até o branco, e o mesmo pé mostra as várias cores ao mesmo tempo.",
+          "resposta": "📚 Fonte: Taguchi 2021, UNESP (TCC)\nhttps://repositorio.unesp.br/items/40e4d039-7cd0-49ea-929b-26a67ee048bb\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 A flor do manacá-de-cheiro abre roxa e vai clareando até o branco, e o mesmo pé mostra as várias cores ao mesmo tempo.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo da UNESP acompanhou a mudança: a cor vai do roxo ao branco ao longo da vida da flor. Como as flores não abrem todas juntas, a planta exibe tons diferentes no mesmo momento.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo da UNESP acompanhou a mudança: a cor vai do roxo ao branco ao longo da vida da flor. Como as flores não abrem todas juntas, a planta exibe tons diferentes no mesmo momento.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo da UNESP acompanhou a mudança: a cor vai do roxo ao branco ao longo da vida da flor. Como as flores não abrem todas juntas, a planta exibe tons diferentes no mesmo momento.\n\n📚 Fontes:\nTaguchi 2021, UNESP (TCC): https://repositorio.unesp.br/items/40e4d039-7cd0-49ea-929b-26a67ee048bb\nInt. J. Plant Biology 2025: https://www.mdpi.com/2037-0164/16/2/69\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-02",
+      "categoria": "cultura",
+      "curto": "Manacá seria o nome tupi da moça mais bonita da tribo, passado depois à flor mais bonita da mata.",
+      "longo": "A explicação foi registrada pelo botânico Timothy Plowman em 1977, num artigo sobre os usos tradicionais do gênero. A planta tem ainda outros nomes tupis e vários nomes portugueses.",
+      "fontes": [
+        {
+          "titulo": "Plowman 1977, Botanical Museum Leaflets",
+          "url": "https://archive.org/download/biostor-160946/biostor-160946.pdf",
+          "trecho": "a word attributed to the most beautiful girl of the tribe and transferred to the most beautiful flower",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no texto extraído do PDF. Dito como explicação registrada pelo autor. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562439125/large.jpg",
+          "alt": "Flor de manacá-de-cheiro vista de perto, de cor roxa intensa, com cinco pétalas e o centro claro. Ela está sobre folhas verdes, lisas e alongadas.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311561514"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Manacá seria o nome tupi da moça mais bonita da tribo, passado depois à flor mais bonita da mata.",
+          "resposta": "📚 Fonte: Plowman 1977, Botanical Museum Leaflets\nhttps://archive.org/download/biostor-160946/biostor-160946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 Manacá seria o nome tupi da moça mais bonita da tribo, passado depois à flor mais bonita da mata.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A explicação foi registrada pelo botânico Timothy Plowman em 1977, num artigo sobre os usos tradicionais do gênero. A planta tem ainda outros nomes tupis e vários nomes portugueses.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A explicação foi registrada pelo botânico Timothy Plowman em 1977, num artigo sobre os usos tradicionais do gênero. A planta tem ainda outros nomes tupis e vários nomes portugueses.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A explicação foi registrada pelo botânico Timothy Plowman em 1977, num artigo sobre os usos tradicionais do gênero. A planta tem ainda outros nomes tupis e vários nomes portugueses.\n\n📚 Fontes:\nPlowman 1977, Botanical Museum Leaflets: https://archive.org/download/biostor-160946/biostor-160946.pdf\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-03",
+      "categoria": "papel-ecologico",
+      "curto": "No manacá-de-cheiro, as borboletas visitam mais as flores roxas, e as mariposas visitam as brancas.",
+      "longo": "Foi o que um estudo da UNESP viu em 80 horas de observação no campo, com três tipos de borboleta e um de mariposa. As flores roxas são as mais novas, e as brancas, as mais velhas.",
+      "fontes": [
+        {
+          "titulo": "Taguchi 2021, UNESP (TCC)",
+          "url": "https://repositorio.unesp.br/items/40e4d039-7cd0-49ea-929b-26a67ee048bb",
+          "trecho": "As borboletas visitaram as flores roxas com mais frequência enquanto as mariposas visitaram as brancas.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do TCC lido no repositório da UNESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275142420/large.jpeg",
+          "alt": "Lagarta preta com faixas amarelas, curvada sobre uma folha verde de manacá-de-cheiro com a borda comida. Dedos de uma pessoa seguram a folha.\n\nFoto: André Nogueira Thomas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/159255042"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No manacá-de-cheiro, as borboletas visitam mais as flores roxas, e as mariposas visitam as brancas.",
+          "resposta": "📚 Fonte: Taguchi 2021, UNESP (TCC)\nhttps://repositorio.unesp.br/items/40e4d039-7cd0-49ea-929b-26a67ee048bb\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 André Nogueira Thomas (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 No manacá-de-cheiro, as borboletas visitam mais as flores roxas, e as mariposas visitam as brancas.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Foi o que um estudo da UNESP viu em 80 horas de observação no campo, com três tipos de borboleta e um de mariposa. As flores roxas são as mais novas, e as brancas, as mais velhas.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Foi o que um estudo da UNESP viu em 80 horas de observação no campo, com três tipos de borboleta e um de mariposa. As flores roxas são as mais novas, e as brancas, as mais velhas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Foi o que um estudo da UNESP viu em 80 horas de observação no campo, com três tipos de borboleta e um de mariposa. As flores roxas são as mais novas, e as brancas, as mais velhas.\n\n📚 Fontes:\nTaguchi 2021, UNESP (TCC): https://repositorio.unesp.br/items/40e4d039-7cd0-49ea-929b-26a67ee048bb\n📷 André Nogueira Thomas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-04",
+      "categoria": "ciencia",
+      "curto": "Pintinhos que provaram uma vez a lagarta do manacá-de-cheiro aprenderam a não mexer mais com ela.",
+      "longo": "O teste foi feito com a borboleta Methona themisto, de lagarta listrada e gosto ruim. Depois de um só encontro, os pintinhos passaram a evitá-la e recusaram até larvas de outro inseto pintadas com as mesmas cores.",
+      "fontes": [
+        {
+          "titulo": "Massuda & Trigo 2009, Eur. J. Entomology",
+          "url": "https://www.eje.cz/artkey/eje-200902-0016_Chemical_defence_of_the_warningly_coloured_caterpillars_of_Methona_themisto_Lepidoptera_Nymphalidae_Ithomiin.php",
+          "trecho": "Chicks learned to avoid the aposematic 3rd or 5th instar caterpillars after one encounter.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo lido na página da revista e no DOAJ."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576929170/large.jpg",
+          "alt": "Galhos finos de manacá-de-cheiro com flores de cinco pétalas em cores diferentes: uma lilás-clara, quase branca, no centro, e outras roxas menores ao redor. As folhas são verdes e ovais.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/319175162"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Pintinhos que provaram uma vez a lagarta do manacá-de-cheiro aprenderam a não mexer mais com ela.",
+          "resposta": "📚 Fonte: Massuda & Trigo 2009, Eur. J. Entomology\nhttps://www.eje.cz/artkey/eje-200902-0016_Chemical_defence_of_the_warningly_coloured_caterpillars_of_Methona_themisto_Lepidoptera_Nymphalidae_Ithomiin.php\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 Pintinhos que provaram uma vez a lagarta do manacá-de-cheiro aprenderam a não mexer mais com ela.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O teste foi feito com a borboleta Methona themisto, de lagarta listrada e gosto ruim. Depois de um só encontro, os pintinhos passaram a evitá-la e recusaram até larvas de outro inseto pintadas com as mesmas cores.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O teste foi feito com a borboleta Methona themisto, de lagarta listrada e gosto ruim. Depois de um só encontro, os pintinhos passaram a evitá-la e recusaram até larvas de outro inseto pintadas com as mesmas cores.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O teste foi feito com a borboleta Methona themisto, de lagarta listrada e gosto ruim. Depois de um só encontro, os pintinhos passaram a evitá-la e recusaram até larvas de outro inseto pintadas com as mesmas cores.\n\n📚 Fontes:\nMassuda & Trigo 2009, Eur. J. Entomology: https://www.eje.cz/artkey/eje-200902-0016_Chemical_defence_of_the_warningly_coloured_caterpillars_of_Methona_themisto_Lepidoptera_Nymphalidae_Ithomiin.php\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-05",
+      "categoria": "cultura",
+      "curto": "O extrato da raiz do manacá-de-cheiro já entrou na receita de venenos de flecha.",
+      "longo": "O registro está num artigo de 1977 sobre os usos do gênero, que cita um autor de 1909. Segundo o texto, os pajés tupis usavam a planta para curar e por suas propriedades mágicas.",
+      "fontes": [
+        {
+          "titulo": "Plowman 1977, Botanical Museum Leaflets",
+          "url": "https://archive.org/download/biostor-160946/biostor-160946.pdf",
+          "trecho": "An extract of the root was a constituent in arrow poisons",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no texto extraído do PDF; o artigo cita Peckolt (1909)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562439125/large.jpg",
+          "alt": "Flor de manacá-de-cheiro vista de perto, de cor roxa intensa, com cinco pétalas e o centro claro. Ela está sobre folhas verdes, lisas e alongadas.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311561514"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O extrato da raiz do manacá-de-cheiro já entrou na receita de venenos de flecha.",
+          "resposta": "📚 Fonte: Plowman 1977, Botanical Museum Leaflets\nhttps://archive.org/download/biostor-160946/biostor-160946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 O extrato da raiz do manacá-de-cheiro já entrou na receita de venenos de flecha.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O registro está num artigo de 1977 sobre os usos do gênero, que cita um autor de 1909. Segundo o texto, os pajés tupis usavam a planta para curar e por suas propriedades mágicas.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O registro está num artigo de 1977 sobre os usos do gênero, que cita um autor de 1909. Segundo o texto, os pajés tupis usavam a planta para curar e por suas propriedades mágicas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O registro está num artigo de 1977 sobre os usos do gênero, que cita um autor de 1909. Segundo o texto, os pajés tupis usavam a planta para curar e por suas propriedades mágicas.\n\n📚 Fontes:\nPlowman 1977, Botanical Museum Leaflets: https://archive.org/download/biostor-160946/biostor-160946.pdf\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-06",
+      "categoria": "papel-ecologico",
+      "curto": "As lagartas da borboleta Methona themisto comem uma planta só: o manacá-de-cheiro.",
+      "longo": "A planta é rica em substâncias químicas de defesa, e os pesquisadores investigaram se elas protegem também a lagarta. Nos testes, formigas e aranhas comeram a lagarta, mas pintinhos não.",
+      "fontes": [
+        {
+          "titulo": "Massuda & Trigo 2009, Eur. J. Entomology",
+          "url": "https://www.eje.cz/artkey/eje-200902-0016_Chemical_defence_of_the_warningly_coloured_caterpillars_of_Methona_themisto_Lepidoptera_Nymphalidae_Ithomiin.php",
+          "trecho": "feed exclusively on Brunfelsia uniflora (Solanaceae), a plant that is rich in secondary plant substances",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo lido na página da revista e no DOAJ."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275142420/large.jpeg",
+          "alt": "Lagarta preta com faixas amarelas, curvada sobre uma folha verde de manacá-de-cheiro com a borda comida. Dedos de uma pessoa seguram a folha.\n\nFoto: André Nogueira Thomas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/159255042"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As lagartas da borboleta Methona themisto comem uma planta só: o manacá-de-cheiro.",
+          "resposta": "📚 Fonte: Massuda & Trigo 2009, Eur. J. Entomology\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 André Nogueira Thomas (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 As lagartas da borboleta Methona themisto comem uma planta só: o manacá-de-cheiro.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A planta é rica em substâncias químicas de defesa, e os pesquisadores investigaram se elas protegem também a lagarta. Nos testes, formigas e aranhas comeram a lagarta, mas pintinhos não.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A planta é rica em substâncias químicas de defesa, e os pesquisadores investigaram se elas protegem também a lagarta. Nos testes, formigas e aranhas comeram a lagarta, mas pintinhos não.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A planta é rica em substâncias químicas de defesa, e os pesquisadores investigaram se elas protegem também a lagarta. Nos testes, formigas e aranhas comeram a lagarta, mas pintinhos não.\n\n📚 Fontes:\nMassuda & Trigo 2009, Eur. J. Entomology: https://www.eje.cz/artkey/eje-200902-0016_Chemical_defence_of_the_warningly_coloured_caterpillars_of_Methona_themisto_Lepidoptera_Nymphalidae_Ithomiin.php\n📷 André Nogueira Thomas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-07",
+      "categoria": "ciencia",
+      "curto": "A folha do manacá-de-cheiro causou convulsões em ovelhas e jumento no início das chuvas, mas não no fim.",
+      "longo": "O teste, de 2018, partiu de relatos de criadores do Piauí. As folhas colhidas em novembro, com a planta em flor, deram convulsão e diarreia; as de abril, em dose igual ou maior, não causaram sinais.",
+      "fontes": [
+        {
+          "titulo": "J. Vet. Diagnostic Investigation 2018",
+          "url": "https://doi.org/10.1177/1040638718757581",
+          "trecho": "suggest that the plant is toxic at these doses only during the start of the rainy season",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo lido no OpenAlex. Dose com convulsão: 10 g/kg; em abril, 10 ou 20 g/kg sem sinais."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576929170/large.jpg",
+          "alt": "Galhos finos de manacá-de-cheiro com flores de cinco pétalas em cores diferentes: uma lilás-clara, quase branca, no centro, e outras roxas menores ao redor. As folhas são verdes e ovais.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/319175162"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A folha do manacá-de-cheiro causou convulsões em ovelhas e jumento no início das chuvas, mas não no fim.",
+          "resposta": "📚 Fonte: J. Vet. Diagnostic Investigation 2018\nhttps://doi.org/10.1177/1040638718757581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 A folha do manacá-de-cheiro causou convulsões em ovelhas e jumento no início das chuvas, mas não no fim.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O teste, de 2018, partiu de relatos de criadores do Piauí. As folhas colhidas em novembro, com a planta em flor, deram convulsão e diarreia; as de abril, em dose igual ou maior, não causaram sinais.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O teste, de 2018, partiu de relatos de criadores do Piauí. As folhas colhidas em novembro, com a planta em flor, deram convulsão e diarreia; as de abril, em dose igual ou maior, não causaram sinais.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O teste, de 2018, partiu de relatos de criadores do Piauí. As folhas colhidas em novembro, com a planta em flor, deram convulsão e diarreia; as de abril, em dose igual ou maior, não causaram sinais.\n\n📚 Fontes:\nJ. Vet. Diagnostic Investigation 2018: https://doi.org/10.1177/1040638718757581\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-08",
+      "categoria": "cultura",
+      "curto": "A raiz do manacá-de-cheiro já aparecia num livro de medicina de 1648, escrito por um médico holandês.",
+      "longo": "O livro é De Medicina Brasiliensi, de Willem Piso, que viajou pelo Nordeste entre 1637 e 1644. Segundo um artigo de 1977, essa é a primeira referência à raiz na literatura.",
+      "fontes": [
+        {
+          "titulo": "Plowman 1977, Botanical Museum Leaflets",
+          "url": "https://archive.org/download/biostor-160946/biostor-160946.pdf",
+          "trecho": "Piso was a Dutch physician who traveled in northeastern Brazil from 1637 to 1644",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no texto extraído do PDF (palavra \"traveled\" quebrada por hífen no original)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562439125/large.jpg",
+          "alt": "Flor de manacá-de-cheiro vista de perto, de cor roxa intensa, com cinco pétalas e o centro claro. Ela está sobre folhas verdes, lisas e alongadas.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311561514"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A raiz do manacá-de-cheiro já aparecia num livro de medicina de 1648, escrito por um médico holandês.",
+          "resposta": "📚 Fonte: Plowman 1977, Botanical Museum Leaflets\nhttps://archive.org/download/biostor-160946/biostor-160946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 A raiz do manacá-de-cheiro já aparecia num livro de medicina de 1648, escrito por um médico holandês.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O livro é De Medicina Brasiliensi, de Willem Piso, que viajou pelo Nordeste entre 1637 e 1644. Segundo um artigo de 1977, essa é a primeira referência à raiz na literatura.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O livro é De Medicina Brasiliensi, de Willem Piso, que viajou pelo Nordeste entre 1637 e 1644. Segundo um artigo de 1977, essa é a primeira referência à raiz na literatura.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O livro é De Medicina Brasiliensi, de Willem Piso, que viajou pelo Nordeste entre 1637 e 1644. Segundo um artigo de 1977, essa é a primeira referência à raiz na literatura.\n\n📚 Fontes:\nPlowman 1977, Botanical Museum Leaflets: https://archive.org/download/biostor-160946/biostor-160946.pdf\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-09",
+      "categoria": "ciencia",
+      "curto": "Pesquisadores testaram se a lua influencia o enraizamento do manacá-de-cheiro e não acharam efeito.",
+      "longo": "Eles colheram estacas em Curitiba, em janeiro de 2008, em cada uma das quatro fases da lua. Depois de 90 dias na estufa, não foi possível concluir que a fase tivesse alguma influência nas raízes.",
+      "fontes": [
+        {
+          "titulo": "Revista Agro@mbiente 2012",
+          "url": "https://doi.org/10.18227/1982-8470ragro.v5i3.536",
+          "trecho": "it was not possible conclude that the moon phases had any influence on the rooting",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo lido no OpenAlex."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275142420/large.jpeg",
+          "alt": "Lagarta preta com faixas amarelas, curvada sobre uma folha verde de manacá-de-cheiro com a borda comida. Dedos de uma pessoa seguram a folha.\n\nFoto: André Nogueira Thomas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/159255042"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Pesquisadores testaram se a lua influencia o enraizamento do manacá-de-cheiro e não acharam efeito.",
+          "resposta": "📚 Fonte: Revista Agro@mbiente 2012\nhttps://doi.org/10.18227/1982-8470ragro.v5i3.536\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 André Nogueira Thomas (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 Pesquisadores testaram se a lua influencia o enraizamento do manacá-de-cheiro e não acharam efeito.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Eles colheram estacas em Curitiba, em janeiro de 2008, em cada uma das quatro fases da lua. Depois de 90 dias na estufa, não foi possível concluir que a fase tivesse alguma influência nas raízes.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Eles colheram estacas em Curitiba, em janeiro de 2008, em cada uma das quatro fases da lua. Depois de 90 dias na estufa, não foi possível concluir que a fase tivesse alguma influência nas raízes.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Eles colheram estacas em Curitiba, em janeiro de 2008, em cada uma das quatro fases da lua. Depois de 90 dias na estufa, não foi possível concluir que a fase tivesse alguma influência nas raízes.\n\n📚 Fontes:\nRevista Agro@mbiente 2012: https://doi.org/10.18227/1982-8470ragro.v5i3.536\n📷 André Nogueira Thomas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-10",
+      "categoria": "reproducao",
+      "curto": "No manacá-de-cheiro, o néctar é mais concentrado nas flores brancas, e o pólen é mais viável nas roxas.",
+      "longo": "O estudo da UNESP mediu os dois ao longo da vida da flor. Enquanto a cor passa do roxo ao branco, a concentração do néctar aumenta e a viabilidade do pólen diminui.",
+      "fontes": [
+        {
+          "titulo": "Taguchi 2021, UNESP (TCC)",
+          "url": "https://repositorio.unesp.br/items/40e4d039-7cd0-49ea-929b-26a67ee048bb",
+          "trecho": "A concentração é menor nas flores roxas e aumenta nas brancas, enquanto a viabilidade diminui com o passar do tempo.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do TCC lido no repositório da UNESP."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576929170/large.jpg",
+          "alt": "Galhos finos de manacá-de-cheiro com flores de cinco pétalas em cores diferentes: uma lilás-clara, quase branca, no centro, e outras roxas menores ao redor. As folhas são verdes e ovais.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/319175162"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No manacá-de-cheiro, o néctar é mais concentrado nas flores brancas, e o pólen é mais viável nas roxas.",
+          "resposta": "📚 Fonte: Taguchi 2021, UNESP (TCC)\nhttps://repositorio.unesp.br/items/40e4d039-7cd0-49ea-929b-26a67ee048bb\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 No manacá-de-cheiro, o néctar é mais concentrado nas flores brancas, e o pólen é mais viável nas roxas.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O estudo da UNESP mediu os dois ao longo da vida da flor. Enquanto a cor passa do roxo ao branco, a concentração do néctar aumenta e a viabilidade do pólen diminui.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O estudo da UNESP mediu os dois ao longo da vida da flor. Enquanto a cor passa do roxo ao branco, a concentração do néctar aumenta e a viabilidade do pólen diminui.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O estudo da UNESP mediu os dois ao longo da vida da flor. Enquanto a cor passa do roxo ao branco, a concentração do néctar aumenta e a viabilidade do pólen diminui.\n\n📚 Fontes:\nTaguchi 2021, UNESP (TCC): https://repositorio.unesp.br/items/40e4d039-7cd0-49ea-929b-26a67ee048bb\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-11",
+      "categoria": "habitat",
+      "curto": "Além do Brasil, o manacá-de-cheiro tem populações isoladas na Bolívia, na Argentina e na Venezuela.",
+      "longo": "Um artigo de 1977 descreve a espécie como uma das mais espalhadas do gênero. No Brasil, ela vai do Sudeste, pela costa, até perto de Belém; as outras populações ficam nos Andes e no norte da Venezuela.",
+      "fontes": [
+        {
+          "titulo": "Plowman 1977, Botanical Museum Leaflets",
+          "url": "https://archive.org/download/biostor-160946/biostor-160946.pdf",
+          "trecho": "Brunfelsia uniflora is one of the most widely distributed species of the genus.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no texto extraído do PDF: \"Disjunct populations\" nos Andes do sul da Bolívia e noroeste da Argentina e no norte da Venezuela. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562439125/large.jpg",
+          "alt": "Flor de manacá-de-cheiro vista de perto, de cor roxa intensa, com cinco pétalas e o centro claro. Ela está sobre folhas verdes, lisas e alongadas.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311561514"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Além do Brasil, o manacá-de-cheiro tem populações isoladas na Bolívia, na Argentina e na Venezuela.",
+          "resposta": "📚 Fonte: Plowman 1977, Botanical Museum Leaflets\nhttps://archive.org/download/biostor-160946/biostor-160946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 Além do Brasil, o manacá-de-cheiro tem populações isoladas na Bolívia, na Argentina e na Venezuela.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um artigo de 1977 descreve a espécie como uma das mais espalhadas do gênero. No Brasil, ela vai do Sudeste, pela costa, até perto de Belém; as outras populações ficam nos Andes e no norte da Venezuela.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um artigo de 1977 descreve a espécie como uma das mais espalhadas do gênero. No Brasil, ela vai do Sudeste, pela costa, até perto de Belém; as outras populações ficam nos Andes e no norte da Venezuela.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um artigo de 1977 descreve a espécie como uma das mais espalhadas do gênero. No Brasil, ela vai do Sudeste, pela costa, até perto de Belém; as outras populações ficam nos Andes e no norte da Venezuela.\n\n📚 Fontes:\nPlowman 1977, Botanical Museum Leaflets: https://archive.org/download/biostor-160946/biostor-160946.pdf\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-12",
+      "categoria": "cultura",
+      "curto": "O manacá-de-cheiro já foi chamado de mercúrio-vegetal e mercúrio-dos-pobres, por causa do uso contra a sífilis.",
+      "longo": "São nomes portugueses registrados em 1909 e ligados à fama da planta na medicina popular. Ela também aparece como flor-da-quaresma. É um dado histórico: a planta é tóxica e não deve ser usada como remédio.",
+      "fontes": [
+        {
+          "titulo": "Plowman 1977, Botanical Museum Leaflets",
+          "url": "https://archive.org/download/biostor-160946/biostor-160946.pdf",
+          "trecho": "mercurio vegetal (vegetable mercury, referring to its antisyphilitic properties)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no texto extraído do PDF, que cita Peckolt (1909). A toxicidade vem do estudo de 2018 e da ASPCA."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275142420/large.jpeg",
+          "alt": "Lagarta preta com faixas amarelas, curvada sobre uma folha verde de manacá-de-cheiro com a borda comida. Dedos de uma pessoa seguram a folha.\n\nFoto: André Nogueira Thomas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/159255042"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O manacá-de-cheiro já foi chamado de mercúrio-vegetal e mercúrio-dos-pobres, por causa do uso contra a sífilis.",
+          "resposta": "📚 Fonte: Plowman 1977, Botanical Museum Leaflets\nhttps://archive.org/download/biostor-160946/biostor-160946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 André Nogueira Thomas (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 O manacá-de-cheiro já foi chamado de mercúrio-vegetal e mercúrio-dos-pobres, por causa do uso contra a sífilis.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 São nomes portugueses registrados em 1909 e ligados à fama da planta na medicina popular. Ela também aparece como flor-da-quaresma. É um dado histórico: a planta é tóxica e não deve ser usada como remédio.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 São nomes portugueses registrados em 1909 e ligados à fama da planta na medicina popular. Ela também aparece como flor-da-quaresma. É um dado histórico: a planta é tóxica e não deve ser usada como remédio.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 São nomes portugueses registrados em 1909 e ligados à fama da planta na medicina popular. Ela também aparece como flor-da-quaresma. É um dado histórico: a planta é tóxica e não deve ser usada como remédio.\n\n📚 Fontes:\nPlowman 1977, Botanical Museum Leaflets: https://archive.org/download/biostor-160946/biostor-160946.pdf\n📷 André Nogueira Thomas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-13",
+      "categoria": "papel-ecologico",
+      "curto": "Na borboleta do manacá-de-cheiro, a fêmea põe quase sempre um só ovo em cada folha.",
+      "longo": "A postura da Methona themisto foi filmada num estudo de 2013: pousar, pôr o ovo e partir para outra folha levou no máximo seis segundos. Aconteceu entre 11h e 13h, em dias de sol.",
+      "fontes": [
+        {
+          "titulo": "Barbosa & Costa 2013, J. Res. Lepidoptera",
+          "url": "https://archive.org/download/biostor-272222/biostor-272222.pdf",
+          "trecho": "The female laid a single egg on each leaf.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no texto extraído do PDF. Todos os ovos e lagartas estavam em uma única planta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576929170/large.jpg",
+          "alt": "Galhos finos de manacá-de-cheiro com flores de cinco pétalas em cores diferentes: uma lilás-clara, quase branca, no centro, e outras roxas menores ao redor. As folhas são verdes e ovais.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/319175162"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na borboleta do manacá-de-cheiro, a fêmea põe quase sempre um só ovo em cada folha.",
+          "resposta": "📚 Fonte: Barbosa & Costa 2013, J. Res. Lepidoptera\nhttps://archive.org/download/biostor-272222/biostor-272222.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 Na borboleta do manacá-de-cheiro, a fêmea põe quase sempre um só ovo em cada folha.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A postura da Methona themisto foi filmada num estudo de 2013: pousar, pôr o ovo e partir para outra folha levou no máximo seis segundos. Aconteceu entre 11h e 13h, em dias de sol.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A postura da Methona themisto foi filmada num estudo de 2013: pousar, pôr o ovo e partir para outra folha levou no máximo seis segundos. Aconteceu entre 11h e 13h, em dias de sol.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A postura da Methona themisto foi filmada num estudo de 2013: pousar, pôr o ovo e partir para outra folha levou no máximo seis segundos. Aconteceu entre 11h e 13h, em dias de sol.\n\n📚 Fontes:\nBarbosa & Costa 2013, J. Res. Lepidoptera: https://archive.org/download/biostor-272222/biostor-272222.pdf\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-14",
+      "categoria": "conservacao",
+      "curto": "O manacá-de-cheiro não está na lista nacional de plantas ameaçadas, mas um parente dele está: a Brunfelsia rupestris.",
+      "longo": "Na lista de 2026, a Brunfelsia rupestris aparece como Vulnerável. É a única do gênero na portaria.",
+      "fontes": [
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf",
+          "trecho": "Solanaceae Brunfelsia rupestris VU",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Busca por \"Brunfelsia\" no texto extraído do DOU: um único resultado (item 3461)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562439125/large.jpg",
+          "alt": "Flor de manacá-de-cheiro vista de perto, de cor roxa intensa, com cinco pétalas e o centro claro. Ela está sobre folhas verdes, lisas e alongadas.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311561514"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O manacá-de-cheiro não está na lista nacional de plantas ameaçadas, mas um parente dele está: a Brunfelsia rupestris.",
+          "resposta": "📚 Fonte: Portaria GM/MMA 1.783/2026\nhttps://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 O manacá-de-cheiro não está na lista nacional de plantas ameaçadas, mas um parente dele está: a Brunfelsia rupestris.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na lista de 2026, a Brunfelsia rupestris aparece como Vulnerável. É a única do gênero na portaria.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na lista de 2026, a Brunfelsia rupestris aparece como Vulnerável. É a única do gênero na portaria.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na lista de 2026, a Brunfelsia rupestris aparece como Vulnerável. É a única do gênero na portaria.\n\n📚 Fontes:\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-15",
+      "categoria": "ciencia",
+      "curto": "Em 1882, um pesquisador tomou extrato de manacá-de-cheiro para descrever os efeitos no próprio corpo.",
+      "longo": "E. P. Brewer também testou o extrato em gatos e rãs. Em si mesmo, relatou inquietação seguida de prostração, muito suor e aumento da saliva e da urina.",
+      "fontes": [
+        {
+          "titulo": "Plowman 1977, Botanical Museum Leaflets",
+          "url": "https://archive.org/download/biostor-160946/biostor-160946.pdf",
+          "trecho": "by observing the effects of the fluid extract on cats and frogs and on himself",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no texto extraído do PDF. Iniciais \"E. P.\" da lista de referências do artigo. | validador: a fonte não diz que o teste em animais veio antes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275142420/large.jpeg",
+          "alt": "Lagarta preta com faixas amarelas, curvada sobre uma folha verde de manacá-de-cheiro com a borda comida. Dedos de uma pessoa seguram a folha.\n\nFoto: André Nogueira Thomas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/159255042"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em 1882, um pesquisador tomou extrato de manacá-de-cheiro para descrever os efeitos no próprio corpo.",
+          "resposta": "📚 Fonte: Plowman 1977, Botanical Museum Leaflets\nhttps://archive.org/download/biostor-160946/biostor-160946.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 André Nogueira Thomas (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 Em 1882, um pesquisador tomou extrato de manacá-de-cheiro para descrever os efeitos no próprio corpo.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 E. P. Brewer também testou o extrato em gatos e rãs. Em si mesmo, relatou inquietação seguida de prostração, muito suor e aumento da saliva e da urina.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 E. P. Brewer também testou o extrato em gatos e rãs. Em si mesmo, relatou inquietação seguida de prostração, muito suor e aumento da saliva e da urina.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 E. P. Brewer também testou o extrato em gatos e rãs. Em si mesmo, relatou inquietação seguida de prostração, muito suor e aumento da saliva e da urina.\n\n📚 Fontes:\nPlowman 1977, Botanical Museum Leaflets: https://archive.org/download/biostor-160946/biostor-160946.pdf\n📷 André Nogueira Thomas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-16",
+      "categoria": "curiosidade",
+      "curto": "O perfume do manacá-de-cheiro muda junto com a cor: a flor roxa e a branca têm misturas diferentes de compostos.",
+      "longo": "Um estudo de 2024 analisou o que evapora das flores nas duas fases. O composto principal é o mesmo, o trans-nerolidol, mas ele passa de 16,2% na flor roxa para 26,1% na branca.",
+      "fontes": [
+        {
+          "titulo": "Ciência e Natura 2024",
+          "url": "https://doi.org/10.5902/2179460x83735",
+          "trecho": "for purple flower were trans-nerolidol (16.2%)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo lido no OpenAlex."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576929170/large.jpg",
+          "alt": "Galhos finos de manacá-de-cheiro com flores de cinco pétalas em cores diferentes: uma lilás-clara, quase branca, no centro, e outras roxas menores ao redor. As folhas são verdes e ovais.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/319175162"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O perfume do manacá-de-cheiro muda junto com a cor: a flor roxa e a branca têm misturas diferentes de compostos.",
+          "resposta": "📚 Fonte: Ciência e Natura 2024\nhttps://doi.org/10.5902/2179460x83735\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 O perfume do manacá-de-cheiro muda junto com a cor: a flor roxa e a branca têm misturas diferentes de compostos.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo de 2024 analisou o que evapora das flores nas duas fases. O composto principal é o mesmo, o trans-nerolidol, mas ele passa de 16,2% na flor roxa para 26,1% na branca.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo de 2024 analisou o que evapora das flores nas duas fases. O composto principal é o mesmo, o trans-nerolidol, mas ele passa de 16,2% na flor roxa para 26,1% na branca.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um estudo de 2024 analisou o que evapora das flores nas duas fases. O composto principal é o mesmo, o trans-nerolidol, mas ele passa de 16,2% na flor roxa para 26,1% na branca.\n\n📚 Fontes:\nCiência e Natura 2024: https://doi.org/10.5902/2179460x83735\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-17",
+      "categoria": "reproducao",
+      "curto": "Cada pé de manacá-de-cheiro dá poucas sementes, o que dificulta a produção de mudas em viveiro.",
+      "longo": "A observação é de pesquisadores que acompanharam o cultivo comercial em vasos. Para contornar o problema, eles testaram a clonagem em laboratório, em que 91,7% dos brotos criaram raízes no melhor tratamento.",
+      "fontes": [
+        {
+          "titulo": "Int. J. Plant Biology 2025",
+          "url": "https://www.mdpi.com/2037-0164/16/2/69",
+          "trecho": "sexual propagation is limited by the small number of seeds obtained per plant",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto do artigo lido."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562439125/large.jpg",
+          "alt": "Flor de manacá-de-cheiro vista de perto, de cor roxa intensa, com cinco pétalas e o centro claro. Ela está sobre folhas verdes, lisas e alongadas.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311561514"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Cada pé de manacá-de-cheiro dá poucas sementes, o que dificulta a produção de mudas em viveiro.",
+          "resposta": "📚 Fonte: Int. J. Plant Biology 2025\nhttps://www.mdpi.com/2037-0164/16/2/69\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 Cada pé de manacá-de-cheiro dá poucas sementes, o que dificulta a produção de mudas em viveiro.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A observação é de pesquisadores que acompanharam o cultivo comercial em vasos. Para contornar o problema, eles testaram a clonagem em laboratório, em que 91,7% dos brotos criaram raízes no melhor tratamento.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A observação é de pesquisadores que acompanharam o cultivo comercial em vasos. Para contornar o problema, eles testaram a clonagem em laboratório, em que 91,7% dos brotos criaram raízes no melhor tratamento.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A observação é de pesquisadores que acompanharam o cultivo comercial em vasos. Para contornar o problema, eles testaram a clonagem em laboratório, em que 91,7% dos brotos criaram raízes no melhor tratamento.\n\n📚 Fontes:\nInt. J. Plant Biology 2025: https://www.mdpi.com/2037-0164/16/2/69\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-18",
+      "categoria": "habitat",
+      "curto": "O manacá-de-cheiro é nativo de quatro biomas: Amazônia, Caatinga, Cerrado e Mata Atlântica.",
+      "longo": "A lista é da Flora e Funga do Brasil, do Jardim Botânico do Rio de Janeiro. Ela o descreve como um arbusto que cresce no solo, em florestas e na restinga.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil (JBRJ)",
+          "url": "https://floradobrasil.jbrj.gov.br/FB14605",
+          "trecho": "Floresta Estacional Semidecidual",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no serviço de dados do JBRJ (taxon 14605): Nativa; Amazônia, Caatinga, Cerrado, Mata Atlântica; arbusto terrícola; florestas e restinga. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275142420/large.jpeg",
+          "alt": "Lagarta preta com faixas amarelas, curvada sobre uma folha verde de manacá-de-cheiro com a borda comida. Dedos de uma pessoa seguram a folha.\n\nFoto: André Nogueira Thomas (CC BY), via iNaturalist: https://www.inaturalist.org/observations/159255042"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O manacá-de-cheiro é nativo de quatro biomas: Amazônia, Caatinga, Cerrado e Mata Atlântica.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil (JBRJ)\nhttps://floradobrasil.jbrj.gov.br/FB14605\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 André Nogueira Thomas (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 O manacá-de-cheiro é nativo de quatro biomas: Amazônia, Caatinga, Cerrado e Mata Atlântica.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A lista é da Flora e Funga do Brasil, do Jardim Botânico do Rio de Janeiro. Ela o descreve como um arbusto que cresce no solo, em florestas e na restinga.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A lista é da Flora e Funga do Brasil, do Jardim Botânico do Rio de Janeiro. Ela o descreve como um arbusto que cresce no solo, em florestas e na restinga.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A lista é da Flora e Funga do Brasil, do Jardim Botânico do Rio de Janeiro. Ela o descreve como um arbusto que cresce no solo, em florestas e na restinga.\n\n📚 Fontes:\nFlora e Funga do Brasil (JBRJ): https://floradobrasil.jbrj.gov.br/FB14605\n📷 André Nogueira Thomas (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-19",
+      "categoria": "papel-ecologico",
+      "curto": "Do caule do manacá-de-cheiro, pesquisadores isolaram 46 amostras de fungos que vivem dentro da planta.",
+      "longo": "São fungos chamados endofíticos, que moram nos tecidos da planta. O estudo, de 2022, separou as amostras em 24 grupos pela aparência.",
+      "fontes": [
+        {
+          "titulo": "World J. Microbiol. Biotechnol. 2022",
+          "url": "https://doi.org/10.1007/s11274-022-03278-5",
+          "trecho": "A total of 46 endophytic fungal isolates were obtained from B. uniflora stems",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo lido no OpenAlex."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576929170/large.jpg",
+          "alt": "Galhos finos de manacá-de-cheiro com flores de cinco pétalas em cores diferentes: uma lilás-clara, quase branca, no centro, e outras roxas menores ao redor. As folhas são verdes e ovais.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/319175162"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Do caule do manacá-de-cheiro, pesquisadores isolaram 46 amostras de fungos que vivem dentro da planta.",
+          "resposta": "📚 Fonte: World J. Microbiol. Biotechnol. 2022\nhttps://doi.org/10.1007/s11274-022-03278-5\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 Do caule do manacá-de-cheiro, pesquisadores isolaram 46 amostras de fungos que vivem dentro da planta.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 São fungos chamados endofíticos, que moram nos tecidos da planta. O estudo, de 2022, separou as amostras em 24 grupos pela aparência.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 São fungos chamados endofíticos, que moram nos tecidos da planta. O estudo, de 2022, separou as amostras em 24 grupos pela aparência.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 São fungos chamados endofíticos, que moram nos tecidos da planta. O estudo, de 2022, separou as amostras em 24 grupos pela aparência.\n\n📚 Fontes:\nWorld J. Microbiol. Biotechnol. 2022: https://doi.org/10.1007/s11274-022-03278-5\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "manaca-de-cheiro-20",
+      "categoria": "como-ajudar",
+      "curto": "Tem manacá no jardim? Deixe a planta fora do alcance de cães, gatos e cavalos: ela é tóxica para eles.",
+      "longo": "O alerta da ASPCA, entidade americana de proteção animal, vale para todo o gênero Brunfelsia. Os sinais incluem tremores, convulsões, vômito e diarreia. Se o animal comer a planta, procure logo um veterinário.",
+      "fontes": [
+        {
+          "titulo": "ASPCA – Brunfelsia",
+          "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/brunfelsia",
+          "trecho": "Toxic to Dogs, Toxic to Cats, Toxic to Horses",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página da ASPCA lida; vale para \"Brunfelsia species\", não só para a B. uniflora. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562439125/large.jpg",
+          "alt": "Flor de manacá-de-cheiro vista de perto, de cor roxa intensa, com cinco pétalas e o centro claro. Ela está sobre folhas verdes, lisas e alongadas.\n\nFoto: Arthur Bruck (CC BY), via iNaturalist: https://www.inaturalist.org/observations/311561514"
+        },
+        "bluesky": {
+          "principal": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Tem manacá no jardim? Deixe a planta fora do alcance de cães, gatos e cavalos: ela é tóxica para eles.",
+          "resposta": "📚 Fonte: ASPCA – Brunfelsia\nhttps://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/brunfelsia\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/491268\n📷 Arthur Bruck (CC BY)"
+        },
+        "x": "🌸 Manacá-de-cheiro (Brunfelsia uniflora)\n\n💡 Tem manacá no jardim? Deixe a planta fora do alcance de cães, gatos e cavalos: ela é tóxica para eles.",
+        "threads": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O alerta da ASPCA, entidade americana de proteção animal, vale para todo o gênero Brunfelsia. Os sinais incluem tremores, convulsões, vômito e diarreia. Se o animal comer a planta, procure logo um veterinário.",
+        "mastodon": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O alerta da ASPCA, entidade americana de proteção animal, vale para todo o gênero Brunfelsia. Os sinais incluem tremores, convulsões, vômito e diarreia. Se o animal comer a planta, procure logo um veterinário.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Manacá-de-cheiro\n🔬 Brunfelsia uniflora\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O alerta da ASPCA, entidade americana de proteção animal, vale para todo o gênero Brunfelsia. Os sinais incluem tremores, convulsões, vômito e diarreia. Se o animal comer a planta, procure logo um veterinário.\n\n📚 Fontes:\nASPCA – Brunfelsia: https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/brunfelsia\n📷 Arthur Bruck (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "ids": {
+    "jbrj": "14605",
+    "inaturalist": 491268,
+    "wikidata": "Q148761"
+  }
+}
