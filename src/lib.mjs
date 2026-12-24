@@ -172,6 +172,8 @@ export function validarEspecie(e) {
     if (typeof e.ids !== 'object' || Array.isArray(e.ids)) erros.push('ids deve ser um objeto { jbrj, gbif, inaturalist, wikidata }');
     else for (const k of Object.keys(e.ids)) if (!['jbrj', 'gbif', 'inaturalist', 'wikidata'].includes(k)) erros.push(`ids.${k}: chave desconhecida`);
   }
+  // nome popular trocado e ainda não confirmado (24/12/2026)
+  if (e.nome_revisao?.situacao === 'a confirmar') avisos.push(`nome a confirmar (antes: ${e.nome_revisao.anterior}); fatos que citam o nome antigo: ${e.nome_revisao.reler_fatos?.length || 0}`);
   if (!e.fotos?.length) avisos.push('sem fotos');
   for (const [i, f] of (e.fotos || []).entries()) {
     if (!LICENCAS[f.licenca]) erros.push(`foto ${i + 1}: licença não permitida (${f.licenca})`);
