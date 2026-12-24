@@ -1,0 +1,784 @@
+{
+  "id": "paru-soldado",
+  "nome": "paru-soldado",
+  "artigo": "o",
+  "cientifico": "Holacanthus tricolor",
+  "grupo": "peixe",
+  "emoji": "🐠",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "tricolor",
+    "peixe-soldado",
+    "periquito",
+    "soldado",
+    "paru-da-pedra"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "DD",
+    "fonte": {
+      "titulo": "ICMBio – listas NT e DD 2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/fauna-brasileira/lista-de-especies-quase-ameacadas-e-dados-insuficientes"
+    },
+    "nota": "Dados Insuficientes (DD): o nome consta da planilha DD 2026 do ICMBio (cópia local) e da avaliação de 2013 na cópia local do Livro Vermelho no SiBBr (item 445604). Não aparece no texto da Portaria GM/MMA 1.667/2026. Em São Paulo é Vulnerável (Decreto 63.853/2018). IUCN: LC (2009, via FishBase). Não é endêmica: vai dos EUA e Bermudas a Santa Catarina. Nome: a base trazia \"periquito\", que confunde com a ave; \"paru-soldado\" está na ficha da UFSC e na IN Ibama 202/2008."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+      "autor": "Rodrigo Canalli",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/20277745",
+      "largura": 817,
+      "altura": 713,
+      "descricao": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "paru-soldado-01",
+      "categoria": "aparencia",
+      "curto": "O paru-soldado nasce para o recife todo amarelo, com uma pintinha preta que se espalha feito tinta no papel.",
+      "longo": "No jovem, a mancha é pequena e contornada de azul. Conforme o peixe cresce, o preto toma quase todo o corpo, a cabeça e a cauda continuam amarelas e o anel azul some.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/",
+          "trecho": "the black spot increases in size and spreads throughout the body, much like the way ink spreads across paper",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O paru-soldado nasce para o recife todo amarelo, com uma pintinha preta que se espalha feito tinta no papel.",
+          "resposta": "📚 Fonte: Florida Museum\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 O paru-soldado nasce para o recife todo amarelo, com uma pintinha preta que se espalha feito tinta no papel.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No jovem, a mancha é pequena e contornada de azul. Conforme o peixe cresce, o preto toma quase todo o corpo, a cabeça e a cauda continuam amarelas e o anel azul some.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No jovem, a mancha é pequena e contornada de azul. Conforme o peixe cresce, o preto toma quase todo o corpo, a cabeça e a cauda continuam amarelas e o anel azul some.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No jovem, a mancha é pequena e contornada de azul. Conforme o peixe cresce, o preto toma quase todo o corpo, a cabeça e a cauda continuam amarelas e o anel azul some.\n\n📚 Fontes:\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-02",
+      "categoria": "reproducao",
+      "curto": "Uma fêmea de paru-soldado pode soltar de 25 mil a 75 mil ovos numa única noite.",
+      "longo": "O casal sobe devagar na água, aproxima os ventres e libera ovos e espermatozoides. Num ciclo inteiro de desova podem ser até 10 milhões de ovos, segundo o Florida Museum.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/",
+          "trecho": "The female can release anywhere from 25 to 75 thousand eggs each evening",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Uma fêmea de paru-soldado pode soltar de 25 mil a 75 mil ovos numa única noite.",
+          "resposta": "📚 Fonte: Florida Museum\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 Uma fêmea de paru-soldado pode soltar de 25 mil a 75 mil ovos numa única noite.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O casal sobe devagar na água, aproxima os ventres e libera ovos e espermatozoides. Num ciclo inteiro de desova podem ser até 10 milhões de ovos, segundo o Florida Museum.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O casal sobe devagar na água, aproxima os ventres e libera ovos e espermatozoides. Num ciclo inteiro de desova podem ser até 10 milhões de ovos, segundo o Florida Museum.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O casal sobe devagar na água, aproxima os ventres e libera ovos e espermatozoides. Num ciclo inteiro de desova podem ser até 10 milhões de ovos, segundo o Florida Museum.\n\n📚 Fontes:\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-03",
+      "categoria": "comportamento",
+      "curto": "Na Ilha da Trindade, dois jovens paru-soldado foram vistos fazendo limpeza em outro peixe, o jaguareçá.",
+      "longo": "O registro foi feito uma única vez no estudo da ilha, e a ficha da UFSC também descreve os jovens como limpadores.",
+      "fontes": [
+        {
+          "titulo": "Journal of Natural History (Gasparini & Floeter, 2001)",
+          "url": "https://lbmm.ufsc.br/pdfs/Gasparini%20&%20Floeter%202001_JNH.pdf",
+          "trecho": "Holacanthus tricolor were observed cleaning on one longjaw squirrel",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "UFSC – Peixes recifais (LBMM)",
+          "url": "https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf",
+          "trecho": "Jovens agem",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O cliente era Holocentrus adscensionis. O Florida Museum diz que os jovens não montam estações de limpeza; o fato fala só da limpeza observada. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Na Ilha da Trindade, dois jovens paru-soldado foram vistos fazendo limpeza em outro peixe, o jaguareçá.",
+          "resposta": "📚 Fonte: Journal of Natural History (Gasparini & Floeter, 2001)\nhttps://lbmm.ufsc.br/pdfs/Gasparini%20&%20Floeter%202001_JNH.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 Na Ilha da Trindade, dois jovens paru-soldado foram vistos fazendo limpeza em outro peixe, o jaguareçá.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O registro foi feito uma única vez no estudo da ilha, e a ficha da UFSC também descreve os jovens como limpadores.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O registro foi feito uma única vez no estudo da ilha, e a ficha da UFSC também descreve os jovens como limpadores.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O registro foi feito uma única vez no estudo da ilha, e a ficha da UFSC também descreve os jovens como limpadores.\n\n📚 Fontes:\nJournal of Natural History (Gasparini & Floeter, 2001): https://lbmm.ufsc.br/pdfs/Gasparini%20&%20Floeter%202001_JNH.pdf\nUFSC – Peixes recifais (LBMM): https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-04",
+      "categoria": "reproducao",
+      "curto": "O paru-soldado sai do ovo em menos de um dia, ainda sem olhos, nadadeiras e intestino funcionando.",
+      "longo": "Os ovos eclodem de 15 a 20 horas depois da fecundação. O filhote vive da reserva do vitelo por dois dias, enquanto termina de se formar e vira uma larva que nada sozinha.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/",
+          "trecho": "where they lack functional eyes, fins, and a gut",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O paru-soldado sai do ovo em menos de um dia, ainda sem olhos, nadadeiras e intestino funcionando.",
+          "resposta": "📚 Fonte: Florida Museum\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 O paru-soldado sai do ovo em menos de um dia, ainda sem olhos, nadadeiras e intestino funcionando.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Os ovos eclodem de 15 a 20 horas depois da fecundação. O filhote vive da reserva do vitelo por dois dias, enquanto termina de se formar e vira uma larva que nada sozinha.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Os ovos eclodem de 15 a 20 horas depois da fecundação. O filhote vive da reserva do vitelo por dois dias, enquanto termina de se formar e vira uma larva que nada sozinha.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Os ovos eclodem de 15 a 20 horas depois da fecundação. O filhote vive da reserva do vitelo por dois dias, enquanto termina de se formar e vira uma larva que nada sozinha.\n\n📚 Fontes:\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-05",
+      "categoria": "alimentacao",
+      "curto": "Esponja é o prato principal do paru-soldado, um peixe-anjo dos recifes.",
+      "longo": "De vez em quando ele também belisca corais, tunicados e algas. A ficha da UFSC e o Florida Museum concordam que as esponjas são a maior parte da dieta.",
+      "fontes": [
+        {
+          "titulo": "UFSC – Peixes recifais (LBMM)",
+          "url": "https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf",
+          "trecho": "Alimenta-se principalmente de esponjas",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/",
+          "trecho": "they have been known to occasionally snack on corals, tunicates, and algae",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Esponja é o prato principal do paru-soldado, um peixe-anjo dos recifes.",
+          "resposta": "📚 Fonte: UFSC – Peixes recifais (LBMM)\nhttps://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 Esponja é o prato principal do paru-soldado, um peixe-anjo dos recifes.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 De vez em quando ele também belisca corais, tunicados e algas. A ficha da UFSC e o Florida Museum concordam que as esponjas são a maior parte da dieta.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 De vez em quando ele também belisca corais, tunicados e algas. A ficha da UFSC e o Florida Museum concordam que as esponjas são a maior parte da dieta.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 De vez em quando ele também belisca corais, tunicados e algas. A ficha da UFSC e o Florida Museum concordam que as esponjas são a maior parte da dieta.\n\n📚 Fontes:\nUFSC – Peixes recifais (LBMM): https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-06",
+      "categoria": "ciencia",
+      "curto": "O paru-soldado foi descrito pela ciência em 1795, a partir de um exemplar do Brasil.",
+      "longo": "O autor foi Bloch, que o chamou de Chaetodon tricolor. Hoje a espécie está no gênero Holacanthus, mas o \"tricolor\" ficou no nome científico e também virou nome popular.",
+      "fontes": [
+        {
+          "titulo": "UFSC – Peixes recifais (LBMM)",
+          "url": "https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf",
+          "trecho": "Chaetodon tricolor Bloch, 1795, tipo do Brasil",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O paru-soldado foi descrito pela ciência em 1795, a partir de um exemplar do Brasil.",
+          "resposta": "📚 Fonte: UFSC – Peixes recifais (LBMM)\nhttps://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 O paru-soldado foi descrito pela ciência em 1795, a partir de um exemplar do Brasil.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O autor foi Bloch, que o chamou de Chaetodon tricolor. Hoje a espécie está no gênero Holacanthus, mas o \"tricolor\" ficou no nome científico e também virou nome popular.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O autor foi Bloch, que o chamou de Chaetodon tricolor. Hoje a espécie está no gênero Holacanthus, mas o \"tricolor\" ficou no nome científico e também virou nome popular.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O autor foi Bloch, que o chamou de Chaetodon tricolor. Hoje a espécie está no gênero Holacanthus, mas o \"tricolor\" ficou no nome científico e também virou nome popular.\n\n📚 Fontes:\nUFSC – Peixes recifais (LBMM): https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-07",
+      "categoria": "comportamento",
+      "curto": "Jovens de paru-soldado costumam ficar perto de corais-de-fogo, que queimam quem encosta.",
+      "longo": "A associação é citada pelo FishBase. Uma ficha da Universidade das Índias Ocidentais, de Trinidad e Tobago, diz que a espécie usa esses corais que ardem como defesa.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/3610",
+          "trecho": "Juveniles often associated with fire corals",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "University of the West Indies",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Holacanthus_tricolor%20-%20Rock%20Beauty%20Angelfish.pdf",
+          "trecho": "They utilize their habitat of fire coral reef and other stinging coral as a defence mechanism",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Jovens de paru-soldado costumam ficar perto de corais-de-fogo, que queimam quem encosta.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/3610\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 Jovens de paru-soldado costumam ficar perto de corais-de-fogo, que queimam quem encosta.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A associação é citada pelo FishBase. Uma ficha da Universidade das Índias Ocidentais, de Trinidad e Tobago, diz que a espécie usa esses corais que ardem como defesa.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A associação é citada pelo FishBase. Uma ficha da Universidade das Índias Ocidentais, de Trinidad e Tobago, diz que a espécie usa esses corais que ardem como defesa.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A associação é citada pelo FishBase. Uma ficha da Universidade das Índias Ocidentais, de Trinidad e Tobago, diz que a espécie usa esses corais que ardem como defesa.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/3610\nUniversity of the West Indies: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Holacanthus_tricolor%20-%20Rock%20Beauty%20Angelfish.pdf\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-08",
+      "categoria": "habitat",
+      "curto": "Na Ilha Escalvada, no Espírito Santo, o paru-soldado foi o peixe-anjo mais abundante de um estudo.",
+      "longo": "Os pesquisadores contaram peixes em 52 percursos de mergulho. Os jovens apareceram mais aos 10 metros de profundidade, e os adultos entre 10 e 15 metros.",
+      "fontes": [
+        {
+          "titulo": "Natureza On Line (Correa e Krohling)",
+          "url": "https://naturezaonline.com.br/revista/article/download/362/341/658",
+          "trecho": "Holacanthus tricolor foi a espécie mais abundante",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O estudo compara só os peixes-anjo (família Pomacanthidae)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Na Ilha Escalvada, no Espírito Santo, o paru-soldado foi o peixe-anjo mais abundante de um estudo.",
+          "resposta": "📚 Fonte: Natureza On Line (Correa e Krohling)\nhttps://naturezaonline.com.br/revista/article/download/362/341/658\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 Na Ilha Escalvada, no Espírito Santo, o paru-soldado foi o peixe-anjo mais abundante de um estudo.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Os pesquisadores contaram peixes em 52 percursos de mergulho. Os jovens apareceram mais aos 10 metros de profundidade, e os adultos entre 10 e 15 metros.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Os pesquisadores contaram peixes em 52 percursos de mergulho. Os jovens apareceram mais aos 10 metros de profundidade, e os adultos entre 10 e 15 metros.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Os pesquisadores contaram peixes em 52 percursos de mergulho. Os jovens apareceram mais aos 10 metros de profundidade, e os adultos entre 10 e 15 metros.\n\n📚 Fontes:\nNatureza On Line (Correa e Krohling): https://naturezaonline.com.br/revista/article/download/362/341/658\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-09",
+      "categoria": "curiosidade",
+      "curto": "Holacanthus quer dizer \"todo espinho\" em grego: é o gênero do paru-soldado.",
+      "longo": "O nome junta holos, inteiro, e akantha, espinho. Já \"tricolor\" foi o nome dado na descrição de 1795.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/3610",
+          "trecho": "akantha = thorn",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Holacanthus quer dizer \"todo espinho\" em grego: é o gênero do paru-soldado.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/3610\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 Holacanthus quer dizer \"todo espinho\" em grego: é o gênero do paru-soldado.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O nome junta holos, inteiro, e akantha, espinho. Já \"tricolor\" foi o nome dado na descrição de 1795.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O nome junta holos, inteiro, e akantha, espinho. Já \"tricolor\" foi o nome dado na descrição de 1795.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O nome junta holos, inteiro, e akantha, espinho. Já \"tricolor\" foi o nome dado na descrição de 1795.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/3610\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-10",
+      "categoria": "conservacao",
+      "curto": "De 2006 a 2015, o Brasil exportou 27.881 exemplares de paru-soldado para aquários.",
+      "longo": "O número está numa tese da Universidade Federal do Ceará sobre o comércio de peixes ornamentais. O estudo lista a espécie entre as que vinham exclusivamente da captura na natureza.",
+      "fontes": [
+        {
+          "titulo": "UFC – tese de L. M. Gurjão (2016)",
+          "url": "https://repositorio.ufc.br/ri/bitstream/riufc/17920/1/2016_tese_lmdegurjao.pdf",
+          "trecho": "27,881 H. tricolor",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "UFC – tese de L. M. Gurjão (2016)",
+          "url": "https://repositorio.ufc.br/ri/bitstream/riufc/17920/1/2016_tese_lmdegurjao.pdf",
+          "trecho": "exclusively wild-caught (Halichoeres dimidiatus and Holacanthus tricolor)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 De 2006 a 2015, o Brasil exportou 27.881 exemplares de paru-soldado para aquários.",
+          "resposta": "📚 Fonte: UFC – tese de L. M. Gurjão (2016)\nhttps://repositorio.ufc.br/ri/bitstream/riufc/17920/1/2016_tese_lmdegurjao.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 De 2006 a 2015, o Brasil exportou 27.881 exemplares de paru-soldado para aquários.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O número está numa tese da Universidade Federal do Ceará sobre o comércio de peixes ornamentais. O estudo lista a espécie entre as que vinham exclusivamente da captura na natureza.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O número está numa tese da Universidade Federal do Ceará sobre o comércio de peixes ornamentais. O estudo lista a espécie entre as que vinham exclusivamente da captura na natureza.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O número está numa tese da Universidade Federal do Ceará sobre o comércio de peixes ornamentais. O estudo lista a espécie entre as que vinham exclusivamente da captura na natureza.\n\n📚 Fontes:\nUFC – tese de L. M. Gurjão (2016): https://repositorio.ufc.br/ri/bitstream/riufc/17920/1/2016_tese_lmdegurjao.pdf\nUFC – tese de L. M. Gurjão (2016): https://repositorio.ufc.br/ri/bitstream/riufc/17920/1/2016_tese_lmdegurjao.pdf\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-11",
+      "categoria": "habitat",
+      "curto": "Na Ilha da Trindade, o paru-soldado parece ocupar o lugar de outro peixe-anjo, o anjo-rainha.",
+      "longo": "O anjo-rainha vive na costa, em Fernando de Noronha e no Atol das Rocas, mas em Trindade ele parece ter sido substituído. Lá, quem tem população estabelecida é o paru-soldado.",
+      "fontes": [
+        {
+          "titulo": "Journal of Natural History (Gasparini & Floeter, 2001)",
+          "url": "https://lbmm.ufsc.br/pdfs/Gasparini%20&%20Floeter%202001_JNH.pdf",
+          "trecho": "Surprisingly, on Trindade Island both species are apparently replaced",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Na Ilha da Trindade, o paru-soldado parece ocupar o lugar de outro peixe-anjo, o anjo-rainha.",
+          "resposta": "📚 Fonte: Journal of Natural History (Gasparini & Floeter, 2001)\nhttps://lbmm.ufsc.br/pdfs/Gasparini%20&%20Floeter%202001_JNH.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 Na Ilha da Trindade, o paru-soldado parece ocupar o lugar de outro peixe-anjo, o anjo-rainha.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O anjo-rainha vive na costa, em Fernando de Noronha e no Atol das Rocas, mas em Trindade ele parece ter sido substituído. Lá, quem tem população estabelecida é o paru-soldado.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O anjo-rainha vive na costa, em Fernando de Noronha e no Atol das Rocas, mas em Trindade ele parece ter sido substituído. Lá, quem tem população estabelecida é o paru-soldado.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O anjo-rainha vive na costa, em Fernando de Noronha e no Atol das Rocas, mas em Trindade ele parece ter sido substituído. Lá, quem tem população estabelecida é o paru-soldado.\n\n📚 Fontes:\nJournal of Natural History (Gasparini & Floeter, 2001): https://lbmm.ufsc.br/pdfs/Gasparini%20&%20Floeter%202001_JNH.pdf\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-12",
+      "categoria": "alimentacao",
+      "curto": "Jovens de paru-soldado podem comer até o muco que cobre o corpo de outros peixes.",
+      "longo": "O Florida Museum lista ainda animais do plâncton e pequenos invertebrados no cardápio dessa fase. Quando adulto, o peixe passa a comer principalmente esponjas.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/",
+          "trecho": "even mucus secreted from other fish",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Jovens de paru-soldado podem comer até o muco que cobre o corpo de outros peixes.",
+          "resposta": "📚 Fonte: Florida Museum\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 Jovens de paru-soldado podem comer até o muco que cobre o corpo de outros peixes.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O Florida Museum lista ainda animais do plâncton e pequenos invertebrados no cardápio dessa fase. Quando adulto, o peixe passa a comer principalmente esponjas.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O Florida Museum lista ainda animais do plâncton e pequenos invertebrados no cardápio dessa fase. Quando adulto, o peixe passa a comer principalmente esponjas.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O Florida Museum lista ainda animais do plâncton e pequenos invertebrados no cardápio dessa fase. Quando adulto, o peixe passa a comer principalmente esponjas.\n\n📚 Fontes:\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-13",
+      "categoria": "comportamento",
+      "curto": "O macho de paru-soldado costuma defender um território onde vivem de duas a quatro fêmeas.",
+      "longo": "O dado é de uma ficha da Universidade das Índias Ocidentais, de Trinidad e Tobago. No Brasil, a ficha da UFSC descreve adultos sozinhos, em pares ou em pequenos grupos.",
+      "fontes": [
+        {
+          "titulo": "University of the West Indies",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Holacanthus_tricolor%20-%20Rock%20Beauty%20Angelfish.pdf",
+          "trecho": "Males usually defend a territory that contains a group (harem) of 2",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A mesma ficha cita também 4 a 5 fêmeas em outro trecho."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O macho de paru-soldado costuma defender um território onde vivem de duas a quatro fêmeas.",
+          "resposta": "📚 Fonte: University of the West Indies\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Holacanthus_tricolor%20-%20Rock%20Beauty%20Angelfish.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 O macho de paru-soldado costuma defender um território onde vivem de duas a quatro fêmeas.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O dado é de uma ficha da Universidade das Índias Ocidentais, de Trinidad e Tobago. No Brasil, a ficha da UFSC descreve adultos sozinhos, em pares ou em pequenos grupos.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O dado é de uma ficha da Universidade das Índias Ocidentais, de Trinidad e Tobago. No Brasil, a ficha da UFSC descreve adultos sozinhos, em pares ou em pequenos grupos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O dado é de uma ficha da Universidade das Índias Ocidentais, de Trinidad e Tobago. No Brasil, a ficha da UFSC descreve adultos sozinhos, em pares ou em pequenos grupos.\n\n📚 Fontes:\nUniversity of the West Indies: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Holacanthus_tricolor%20-%20Rock%20Beauty%20Angelfish.pdf\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-14",
+      "categoria": "conservacao",
+      "curto": "No estado de São Paulo, o paru-soldado está na lista de animais ameaçados, como Vulnerável.",
+      "longo": "A categoria é da lista estadual de 2018. Na avaliação nacional, a espécie aparece como Dados Insuficientes: falta informação para dizer qual é o risco no país todo.",
+      "fontes": [
+        {
+          "titulo": "Decreto estadual 63.853/2018 (SP)",
+          "url": "https://isigam.ambiente.sp.gov.br/sigam3/repositorio/573/documentos/Decreto_Estadual_63853_2018.pdf",
+          "trecho": "Holacanthus tricolor",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No estado de São Paulo, o paru-soldado está na lista de animais ameaçados, como Vulnerável.",
+          "resposta": "📚 Fonte: Decreto estadual 63.853/2018 (SP)\nhttps://isigam.ambiente.sp.gov.br/sigam3/repositorio/573/documentos/Decreto_Estadual_63853_2018.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 No estado de São Paulo, o paru-soldado está na lista de animais ameaçados, como Vulnerável.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A categoria é da lista estadual de 2018. Na avaliação nacional, a espécie aparece como Dados Insuficientes: falta informação para dizer qual é o risco no país todo.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A categoria é da lista estadual de 2018. Na avaliação nacional, a espécie aparece como Dados Insuficientes: falta informação para dizer qual é o risco no país todo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A categoria é da lista estadual de 2018. Na avaliação nacional, a espécie aparece como Dados Insuficientes: falta informação para dizer qual é o risco no país todo.\n\n📚 Fontes:\nDecreto estadual 63.853/2018 (SP): https://isigam.ambiente.sp.gov.br/sigam3/repositorio/573/documentos/Decreto_Estadual_63853_2018.pdf\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-15",
+      "categoria": "reproducao",
+      "curto": "Três a quatro semanas depois de sair do ovo, o paru-soldado troca a água aberta pelo recife.",
+      "longo": "Antes disso ele passa pela fase de larva, nadando livre. O crescimento é rápido, e o jovem que chega ao recife é muito territorial.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/",
+          "trecho": "three to four weeks after hatching, the juvenile rock beauty settles on the reef",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Três a quatro semanas depois de sair do ovo, o paru-soldado troca a água aberta pelo recife.",
+          "resposta": "📚 Fonte: Florida Museum\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 Três a quatro semanas depois de sair do ovo, o paru-soldado troca a água aberta pelo recife.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Antes disso ele passa pela fase de larva, nadando livre. O crescimento é rápido, e o jovem que chega ao recife é muito territorial.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Antes disso ele passa pela fase de larva, nadando livre. O crescimento é rápido, e o jovem que chega ao recife é muito territorial.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Antes disso ele passa pela fase de larva, nadando livre. O crescimento é rápido, e o jovem que chega ao recife é muito territorial.\n\n📚 Fontes:\nFlorida Museum: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/rock-beauty/\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-16",
+      "categoria": "ciencia",
+      "curto": "Ainda falta confirmar se fêmeas de paru-soldado podem virar machos, como já foi proposto.",
+      "longo": "A mudança de fêmea para macho se chama protoginia. Uma ficha de Trinidad e Tobago a descreve na espécie, mas o FishBase diz que a proposta aguarda confirmação.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/3610",
+          "trecho": "Protogyny has been proposed for this species",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "University of the West Indies",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Holacanthus_tricolor%20-%20Rock%20Beauty%20Angelfish.pdf",
+          "trecho": "changes to male",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Ainda falta confirmar se fêmeas de paru-soldado podem virar machos, como já foi proposto.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/3610\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 Ainda falta confirmar se fêmeas de paru-soldado podem virar machos, como já foi proposto.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A mudança de fêmea para macho se chama protoginia. Uma ficha de Trinidad e Tobago a descreve na espécie, mas o FishBase diz que a proposta aguarda confirmação.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A mudança de fêmea para macho se chama protoginia. Uma ficha de Trinidad e Tobago a descreve na espécie, mas o FishBase diz que a proposta aguarda confirmação.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A mudança de fêmea para macho se chama protoginia. Uma ficha de Trinidad e Tobago a descreve na espécie, mas o FishBase diz que a proposta aguarda confirmação.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/3610\nUniversity of the West Indies: https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Holacanthus_tricolor%20-%20Rock%20Beauty%20Angelfish.pdf\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-17",
+      "categoria": "ciencia",
+      "curto": "Os paru-soldado do Brasil podem ser diferentes dos do Caribe, na cor e nos genes.",
+      "longo": "A ficha da UFSC aponta um padrão de cores um pouco distinto e estudos genéticos com diferenças sugestivas. Por enquanto, todos continuam na mesma espécie.",
+      "fontes": [
+        {
+          "titulo": "UFSC – Peixes recifais (LBMM)",
+          "url": "https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf",
+          "trecho": "A população do Atlântico Sul pode ser distinta da",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Os paru-soldado do Brasil podem ser diferentes dos do Caribe, na cor e nos genes.",
+          "resposta": "📚 Fonte: UFSC – Peixes recifais (LBMM)\nhttps://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 Os paru-soldado do Brasil podem ser diferentes dos do Caribe, na cor e nos genes.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A ficha da UFSC aponta um padrão de cores um pouco distinto e estudos genéticos com diferenças sugestivas. Por enquanto, todos continuam na mesma espécie.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A ficha da UFSC aponta um padrão de cores um pouco distinto e estudos genéticos com diferenças sugestivas. Por enquanto, todos continuam na mesma espécie.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A ficha da UFSC aponta um padrão de cores um pouco distinto e estudos genéticos com diferenças sugestivas. Por enquanto, todos continuam na mesma espécie.\n\n📚 Fontes:\nUFSC – Peixes recifais (LBMM): https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-18",
+      "categoria": "habitat",
+      "curto": "O paru-soldado vive em recifes de 3 a 92 metros de profundidade, dos Estados Unidos a Santa Catarina.",
+      "longo": "Ele usa recifes de rocha, de coral e de algas calcárias. No Brasil, é raro em Fernando de Noronha e comum na Ilha da Trindade e na Cadeia Vitória-Trindade.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/3610",
+          "trecho": "3 - 92 m",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "UFSC – Peixes recifais (LBMM)",
+          "url": "https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf",
+          "trecho": "Recifes rochosos, de coral ou de algas calcárias",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O paru-soldado vive em recifes de 3 a 92 metros de profundidade, dos Estados Unidos a Santa Catarina.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/3610\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 O paru-soldado vive em recifes de 3 a 92 metros de profundidade, dos Estados Unidos a Santa Catarina.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele usa recifes de rocha, de coral e de algas calcárias. No Brasil, é raro em Fernando de Noronha e comum na Ilha da Trindade e na Cadeia Vitória-Trindade.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele usa recifes de rocha, de coral e de algas calcárias. No Brasil, é raro em Fernando de Noronha e comum na Ilha da Trindade e na Cadeia Vitória-Trindade.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele usa recifes de rocha, de coral e de algas calcárias. No Brasil, é raro em Fernando de Noronha e comum na Ilha da Trindade e na Cadeia Vitória-Trindade.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/3610\nUFSC – Peixes recifais (LBMM): https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-19",
+      "categoria": "conservacao",
+      "curto": "A captura de jovens de paru-soldado para aquários já causou queda de populações, segundo a UFSC.",
+      "longo": "A ficha dos pesquisadores fala também em ameaça de extinção local. Outro estudo mostra que o Brasil chegou a fornecer de um terço a quase metade de várias espécies recifais vendidas à América do Norte e à Europa, incluindo esta.",
+      "fontes": [
+        {
+          "titulo": "UFSC – Peixes recifais (LBMM)",
+          "url": "https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf",
+          "trecho": "Jovens muito procurados para fins ornamentais, causando declínio",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Biodiversity and Conservation (Gasparini et al., 2005)",
+          "url": "https://lbmm.ufsc.br/pdfs/Gasparini%20et%20al%202005_BiodivC.pdf",
+          "trecho": "Brazil alone supplies one-third to almost half of the combined North American and European trade of many reef fish species",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A captura de jovens de paru-soldado para aquários já causou queda de populações, segundo a UFSC.",
+          "resposta": "📚 Fonte: UFSC – Peixes recifais (LBMM)\nhttps://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 A captura de jovens de paru-soldado para aquários já causou queda de populações, segundo a UFSC.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A ficha dos pesquisadores fala também em ameaça de extinção local. Outro estudo mostra que o Brasil chegou a fornecer de um terço a quase metade de várias espécies recifais vendidas à América do Norte e à Europa, incluindo esta.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A ficha dos pesquisadores fala também em ameaça de extinção local. Outro estudo mostra que o Brasil chegou a fornecer de um terço a quase metade de várias espécies recifais vendidas à América do Norte e à Europa, incluindo esta.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A ficha dos pesquisadores fala também em ameaça de extinção local. Outro estudo mostra que o Brasil chegou a fornecer de um terço a quase metade de várias espécies recifais vendidas à América do Norte e à Europa, incluindo esta.\n\n📚 Fontes:\nUFSC – Peixes recifais (LBMM): https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf\nBiodiversity and Conservation (Gasparini et al., 2005): https://lbmm.ufsc.br/pdfs/Gasparini%20et%20al%202005_BiodivC.pdf\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "paru-soldado-20",
+      "categoria": "como-ajudar",
+      "curto": "Quer ajudar o paru-soldado? Não compre peixes marinhos de aquário capturados na natureza.",
+      "longo": "A captura para aquários é apontada pela UFSC como causa de declínio da espécie. A reprodução em cativeiro existe, mas é recente: uma empresa de Bali anunciou os primeiros exemplares à venda em 2020.",
+      "fontes": [
+        {
+          "titulo": "UFSC – Peixes recifais (LBMM)",
+          "url": "https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf",
+          "trecho": "Ornamental trade a",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Reef Builders (2020)",
+          "url": "https://reefbuilders.com/2020/01/03/captive-bred-rock-beauty-bali-aquarich-strikes-again/",
+          "trecho": "captive",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A recomendação é nossa, apoiada nas fontes."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31302807/large.jpeg",
+          "alt": "Peixe de corpo alto e achatado, com a cabeça e a cauda amarelas, o meio do corpo preto e os lábios escuros. Ele nada virado para a câmera, diante de rochas cobertas de algas, com peixes prateados em volta.\n\nFoto: Rodrigo Canalli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/20277745"
+        },
+        "bluesky": {
+          "principal": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Quer ajudar o paru-soldado? Não compre peixes marinhos de aquário capturados na natureza.",
+          "resposta": "📚 Fonte: UFSC – Peixes recifais (LBMM)\nhttps://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49495\n📷 Rodrigo Canalli (CC BY)"
+        },
+        "x": "🐠 Paru-soldado (Holacanthus tricolor)\n\n💡 Quer ajudar o paru-soldado? Não compre peixes marinhos de aquário capturados na natureza.",
+        "threads": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A captura para aquários é apontada pela UFSC como causa de declínio da espécie. A reprodução em cativeiro existe, mas é recente: uma empresa de Bali anunciou os primeiros exemplares à venda em 2020.",
+        "mastodon": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A captura para aquários é apontada pela UFSC como causa de declínio da espécie. A reprodução em cativeiro existe, mas é recente: uma empresa de Bali anunciou os primeiros exemplares à venda em 2020.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Paru-soldado\n🔬 Holacanthus tricolor\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A captura para aquários é apontada pela UFSC como causa de declínio da espécie. A reprodução em cativeiro existe, mas é recente: uma empresa de Bali anunciou os primeiros exemplares à venda em 2020.\n\n📚 Fontes:\nUFSC – Peixes recifais (LBMM): https://lbmm.ufsc.br/pdfs/Hol_tricolor_Rudie.pdf\nReef Builders (2020): https://reefbuilders.com/2020/01/03/captive-bred-rock-beauty-bali-aquarich-strikes-again/\n📷 Rodrigo Canalli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 49495,
+  "ids": {
+    "jbrj": "25980",
+    "inaturalist": 49495,
+    "wikidata": "Q729897"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "comprimento",
+        "valor": 35,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "plantas/detritos e animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "associado a recifes",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

@@ -1,0 +1,800 @@
+{
+  "id": "rendadinho",
+  "nome": "rendadinho",
+  "artigo": "o",
+  "cientifico": "Willisornis poecilinotus",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "surpresa",
+  "outros_nomes": [],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Menos Preocupante (LC), 2013, item 450906 da lista (cópia local em fontes/sibbr-cache). Não aparece na Portaria MMA 1.704/2026 (busca no texto local, também pelos nomes antigos). Distribuição no WikiAves: quase toda a Amazônia, menos o leste, onde vive W. vidua."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598601937/large.jpg",
+      "autor": "Miguel",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/330146616",
+      "largura": 2048,
+      "altura": 1730,
+      "descricao": "Rendadinho cinza-escuro, com desenhos brancos nas asas e nas costas, pousado num tronco inclinado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351154930/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/199151664",
+      "largura": 1024,
+      "altura": 1024,
+      "descricao": "Rendadinho de dorso marrom, rosto alaranjado e peito cinza, agarrado de lado a um tronco fino na mata."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "rendadinho-01",
+      "categoria": "conservacao",
+      "curto": "No ano mais quente de um estudo em Manaus, a sobrevivência estimada do rendadinho caiu de 66% para 16%.",
+      "longo": "A comparação é com o ano mais ameno. Foram 27 anos de capturas de aves do sub-bosque, na Amazônia.",
+      "fontes": [
+        {
+          "titulo": "Science Advances (2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11777245/",
+          "trecho": "we estimated survival to be 62% and 66% during the coolest year, and 21% and 16% during the hottest year",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Os valores estão na ordem Pithys albifrons e Willisornis poecilinotus; o rendadinho é o segundo (66% e 16%). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598601937/large.jpg",
+          "alt": "Rendadinho cinza-escuro, com desenhos brancos nas asas e nas costas, pousado num tronco inclinado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330146616"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No ano mais quente de um estudo em Manaus, a sobrevivência estimada do rendadinho caiu de 66% para 16%.",
+          "resposta": "📚 Fonte: Science Advances (2025)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11777245/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 No ano mais quente de um estudo em Manaus, a sobrevivência estimada do rendadinho caiu de 66% para 16%.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação é com o ano mais ameno. Foram 27 anos de capturas de aves do sub-bosque, na Amazônia.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação é com o ano mais ameno. Foram 27 anos de capturas de aves do sub-bosque, na Amazônia.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação é com o ano mais ameno. Foram 27 anos de capturas de aves do sub-bosque, na Amazônia.\n\n📚 Fontes:\nScience Advances (2025): https://pmc.ncbi.nlm.nih.gov/articles/PMC11777245/\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-02",
+      "categoria": "comportamento",
+      "curto": "O rendadinho acompanha formigas-de-correição para pegar os bichinhos que fogem delas.",
+      "longo": "Ele costuma capturar os artrópodes espantados pelos enxames. Mas não depende só disso: o pesquisador que o estudou duvida que metade da comida venha dali.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "regularly capture arthropods flushed by swarms of army ants",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "I doubt that the species gets even half its food over ants",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo e texto de Willis (1982), que usa o nome antigo Hylophylax poecilinota. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351154930/large.jpg",
+          "alt": "Rendadinho de dorso marrom, rosto alaranjado e peito cinza, agarrado de lado a um tronco fino na mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/199151664"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O rendadinho acompanha formigas-de-correição para pegar os bichinhos que fogem delas.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Willis (1982)\nhttps://archive.org/download/biostor-200388/biostor-200388.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 O rendadinho acompanha formigas-de-correição para pegar os bichinhos que fogem delas.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele costuma capturar os artrópodes espantados pelos enxames. Mas não depende só disso: o pesquisador que o estudou duvida que metade da comida venha dali.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele costuma capturar os artrópodes espantados pelos enxames. Mas não depende só disso: o pesquisador que o estudou duvida que metade da comida venha dali.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele costuma capturar os artrópodes espantados pelos enxames. Mas não depende só disso: o pesquisador que o estudou duvida que metade da comida venha dali.\n\n📚 Fontes:\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-03",
+      "categoria": "reproducao",
+      "curto": "Quando há dois filhotes, o casal de rendadinhos divide o trabalho: o pai cuida de um e a mãe, do outro.",
+      "longo": "Esse cuidado com os filhotes que já saíram do ninho dura pelo menos seis semanas.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "The male cares for one young and the female for the other whenever there are two young",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "care of fledglings lasts at least 6 weeks",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Willis (1982). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598601937/large.jpg",
+          "alt": "Rendadinho cinza-escuro, com desenhos brancos nas asas e nas costas, pousado num tronco inclinado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330146616"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando há dois filhotes, o casal de rendadinhos divide o trabalho: o pai cuida de um e a mãe, do outro.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Willis (1982)\nhttps://archive.org/download/biostor-200388/biostor-200388.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 Quando há dois filhotes, o casal de rendadinhos divide o trabalho: o pai cuida de um e a mãe, do outro.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse cuidado com os filhotes que já saíram do ninho dura pelo menos seis semanas.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse cuidado com os filhotes que já saíram do ninho dura pelo menos seis semanas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse cuidado com os filhotes que já saíram do ninho dura pelo menos seis semanas.\n\n📚 Fontes:\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-04",
+      "categoria": "aparencia",
+      "curto": "Dedos e unhas bem longos permitem ao rendadinho pousar de lado em troncos verticais.",
+      "longo": "O corpo leve também ajuda. Ele consegue isso em troncos com mais de 4 centímetros de diâmetro.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "Its unusually long claws and toes, plus light body weight, allow it to perch crosswise on upright trunks over 4 cm diameter",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Willis (1982). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351154930/large.jpg",
+          "alt": "Rendadinho de dorso marrom, rosto alaranjado e peito cinza, agarrado de lado a um tronco fino na mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/199151664"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Dedos e unhas bem longos permitem ao rendadinho pousar de lado em troncos verticais.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Willis (1982)\nhttps://archive.org/download/biostor-200388/biostor-200388.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 Dedos e unhas bem longos permitem ao rendadinho pousar de lado em troncos verticais.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo leve também ajuda. Ele consegue isso em troncos com mais de 4 centímetros de diâmetro.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo leve também ajuda. Ele consegue isso em troncos com mais de 4 centímetros de diâmetro.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo leve também ajuda. Ele consegue isso em troncos com mais de 4 centímetros de diâmetro.\n\n📚 Fontes:\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-05",
+      "categoria": "alimentacao",
+      "curto": "O rendadinho come larvas de formiga, mas joga fora as operárias.",
+      "longo": "Em Manaus, um pesquisador viu a ave pegar ainda baratas, uma aranha, uma centopeia, um gafanhoto e até uma lagartixa.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "larvae are eaten but worker ants tossed away",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "ant larvae, roaches, a spider, a centipede, a grasshopper, and a gecko",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Presas em Manaus listadas por Willis (1982). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598601937/large.jpg",
+          "alt": "Rendadinho cinza-escuro, com desenhos brancos nas asas e nas costas, pousado num tronco inclinado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330146616"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O rendadinho come larvas de formiga, mas joga fora as operárias.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Willis (1982)\nhttps://archive.org/download/biostor-200388/biostor-200388.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 O rendadinho come larvas de formiga, mas joga fora as operárias.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Manaus, um pesquisador viu a ave pegar ainda baratas, uma aranha, uma centopeia, um gafanhoto e até uma lagartixa.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Manaus, um pesquisador viu a ave pegar ainda baratas, uma aranha, uma centopeia, um gafanhoto e até uma lagartixa.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Manaus, um pesquisador viu a ave pegar ainda baratas, uma aranha, uma centopeia, um gafanhoto e até uma lagartixa.\n\n📚 Fontes:\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-06",
+      "categoria": "comportamento",
+      "curto": "À espera de comida, o rendadinho pode ficar até 7 minutos parado, quase sem virar a cabeça.",
+      "longo": "Ele faz isso perto das formigas-de-correição. O padrão escamado das costas pode lembrar folhas caídas e ajudar a esconder a ave.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "Birds waiting over ants or near them sit patiently up to 7 min, turning the head rarely",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "may resemble leaf litter and conceal such waiting birds",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Willis (1982); a camuflagem é hipótese do autor. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351154930/large.jpg",
+          "alt": "Rendadinho de dorso marrom, rosto alaranjado e peito cinza, agarrado de lado a um tronco fino na mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/199151664"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 À espera de comida, o rendadinho pode ficar até 7 minutos parado, quase sem virar a cabeça.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Willis (1982)\nhttps://archive.org/download/biostor-200388/biostor-200388.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 À espera de comida, o rendadinho pode ficar até 7 minutos parado, quase sem virar a cabeça.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele faz isso perto das formigas-de-correição. O padrão escamado das costas pode lembrar folhas caídas e ajudar a esconder a ave.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele faz isso perto das formigas-de-correição. O padrão escamado das costas pode lembrar folhas caídas e ajudar a esconder a ave.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele faz isso perto das formigas-de-correição. O padrão escamado das costas pode lembrar folhas caídas e ajudar a esconder a ave.\n\n📚 Fontes:\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-07",
+      "categoria": "curiosidade",
+      "curto": "O nome científico do rendadinho homenageia um ornitólogo que o estudou: Edwin O. Willis.",
+      "longo": "Willisornis poecilinotus quer dizer \"pássaro rendado de Willis\". O pesquisador publicou em 1982 um estudo sobre o comportamento da espécie e morou no Brasil.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rendadinho",
+          "trecho": "Willis = homenagem ao Dr. Edwin O'Neill Willis",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "THE BEHAVIOR OF SCALE-BACKED ANTBIRDS Edwin O. Willis",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Etimologia no WikiAves; o artigo de 1982 é do próprio Willis. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598601937/large.jpg",
+          "alt": "Rendadinho cinza-escuro, com desenhos brancos nas asas e nas costas, pousado num tronco inclinado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330146616"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico do rendadinho homenageia um ornitólogo que o estudou: Edwin O. Willis.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rendadinho\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 O nome científico do rendadinho homenageia um ornitólogo que o estudou: Edwin O. Willis.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Willisornis poecilinotus quer dizer \"pássaro rendado de Willis\". O pesquisador publicou em 1982 um estudo sobre o comportamento da espécie e morou no Brasil.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Willisornis poecilinotus quer dizer \"pássaro rendado de Willis\". O pesquisador publicou em 1982 um estudo sobre o comportamento da espécie e morou no Brasil.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Willisornis poecilinotus quer dizer \"pássaro rendado de Willis\". O pesquisador publicou em 1982 um estudo sobre o comportamento da espécie e morou no Brasil.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rendadinho\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-08",
+      "categoria": "comportamento",
+      "curto": "Os filhotes de rendadinho piam tão alto que um pesquisador achou que fosse um gavião.",
+      "longo": "O relato é de Edwin Willis, que estudou a ave em florestas da América do Sul. Só depois ele percebeu quem era o dono dos piados.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "calls that are often very loud, so much so that I thought them calls of some hawk at first",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Willis (1982); \"at first\" indica que o engano foi inicial. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351154930/large.jpg",
+          "alt": "Rendadinho de dorso marrom, rosto alaranjado e peito cinza, agarrado de lado a um tronco fino na mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/199151664"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes de rendadinho piam tão alto que um pesquisador achou que fosse um gavião.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Willis (1982)\nhttps://archive.org/download/biostor-200388/biostor-200388.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 Os filhotes de rendadinho piam tão alto que um pesquisador achou que fosse um gavião.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O relato é de Edwin Willis, que estudou a ave em florestas da América do Sul. Só depois ele percebeu quem era o dono dos piados.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O relato é de Edwin Willis, que estudou a ave em florestas da América do Sul. Só depois ele percebeu quem era o dono dos piados.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O relato é de Edwin Willis, que estudou a ave em florestas da América do Sul. Só depois ele percebeu quem era o dono dos piados.\n\n📚 Fontes:\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-09",
+      "categoria": "ciencia",
+      "curto": "O DNA e a forma do corpo apontam seis grandes linhagens, em boa parte isoladas, no gênero do rendadinho.",
+      "longo": "Elas vêm se separando ao longo dos últimos 2,76 a 4,48 milhões de anos, segundo um estudo de 2022. Depois, outra pesquisa leu o genoma completo de nove aves que representam essas linhagens.",
+      "fontes": [
+        {
+          "titulo": "Ecology and Evolution (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040105/",
+          "trecho": "six major largely isolated genetic lineages in Willisornis, which have been diversifying from each other over the past 2.76–4.48 million years",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O resultado é do gênero, não só da espécie; o texto diz isso. | validador: as seis linhagens são de um estudo de 2022, não dos nove genomas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598601937/large.jpg",
+          "alt": "Rendadinho cinza-escuro, com desenhos brancos nas asas e nas costas, pousado num tronco inclinado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330146616"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O DNA e a forma do corpo apontam seis grandes linhagens, em boa parte isoladas, no gênero do rendadinho.",
+          "resposta": "📚 Fonte: Ecology and Evolution (2024)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11040105/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 O DNA e a forma do corpo apontam seis grandes linhagens, em boa parte isoladas, no gênero do rendadinho.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas vêm se separando ao longo dos últimos 2,76 a 4,48 milhões de anos, segundo um estudo de 2022. Depois, outra pesquisa leu o genoma completo de nove aves que representam essas linhagens.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas vêm se separando ao longo dos últimos 2,76 a 4,48 milhões de anos, segundo um estudo de 2022. Depois, outra pesquisa leu o genoma completo de nove aves que representam essas linhagens.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas vêm se separando ao longo dos últimos 2,76 a 4,48 milhões de anos, segundo um estudo de 2022. Depois, outra pesquisa leu o genoma completo de nove aves que representam essas linhagens.\n\n📚 Fontes:\nEcology and Evolution (2024): https://pmc.ncbi.nlm.nih.gov/articles/PMC11040105/\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-10",
+      "categoria": "reproducao",
+      "curto": "O macho do rendadinho canta baixinho para chamar a fêmea e então lhe dá comida.",
+      "longo": "Alimentar a fêmea é comum entre as aves da mesma família, segundo o pesquisador Edwin Willis.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "The male, prey in bill, faintsings or serpentine-sings until the female flies up or responds, then flies to her and gives her the food",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Willis (1982): canto baixo do macho e alimentação da fêmea. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351154930/large.jpg",
+          "alt": "Rendadinho de dorso marrom, rosto alaranjado e peito cinza, agarrado de lado a um tronco fino na mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/199151664"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho do rendadinho canta baixinho para chamar a fêmea e então lhe dá comida.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Willis (1982)\nhttps://archive.org/download/biostor-200388/biostor-200388.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 O macho do rendadinho canta baixinho para chamar a fêmea e então lhe dá comida.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Alimentar a fêmea é comum entre as aves da mesma família, segundo o pesquisador Edwin Willis.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Alimentar a fêmea é comum entre as aves da mesma família, segundo o pesquisador Edwin Willis.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Alimentar a fêmea é comum entre as aves da mesma família, segundo o pesquisador Edwin Willis.\n\n📚 Fontes:\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-11",
+      "categoria": "reproducao",
+      "curto": "Um ninho de rendadinho ficava numa palmeirinha, a meio metro do chão; outro, no oco de uma árvore viva.",
+      "longo": "Os dois foram achados num parque da Colômbia. O do oco estava ainda mais baixo, a 22 centímetros do chão.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Cadena et al. (2000)",
+          "url": "https://archive.org/download/biostor-233854/biostor-233854.pdf",
+          "trecho": "located among the bases of the leaves of a live understory palm about 50 cm above the ground",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Wilson Bulletin – Cadena et al. (2000)",
+          "url": "https://archive.org/download/biostor-233854/biostor-233854.pdf",
+          "trecho": "natural cavity in a live tree 22 cm above the ground",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cadena et al. (2000), Parque Tinigua, Colômbia. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598601937/large.jpg",
+          "alt": "Rendadinho cinza-escuro, com desenhos brancos nas asas e nas costas, pousado num tronco inclinado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330146616"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um ninho de rendadinho ficava numa palmeirinha, a meio metro do chão; outro, no oco de uma árvore viva.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Cadena et al. (2000)\nhttps://archive.org/download/biostor-233854/biostor-233854.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 Um ninho de rendadinho ficava numa palmeirinha, a meio metro do chão; outro, no oco de uma árvore viva.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois foram achados num parque da Colômbia. O do oco estava ainda mais baixo, a 22 centímetros do chão.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois foram achados num parque da Colômbia. O do oco estava ainda mais baixo, a 22 centímetros do chão.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois foram achados num parque da Colômbia. O do oco estava ainda mais baixo, a 22 centímetros do chão.\n\n📚 Fontes:\nWilson Bulletin – Cadena et al. (2000): https://archive.org/download/biostor-233854/biostor-233854.pdf\nWilson Bulletin – Cadena et al. (2000): https://archive.org/download/biostor-233854/biostor-233854.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-12",
+      "categoria": "reproducao",
+      "curto": "Pai e mãe rendadinhos se revezam: os dois chocam os ovos e alimentam os filhotes.",
+      "longo": "Em um ninho acompanhado na Colômbia, só o macho foi visto aquecendo os filhotes. Em outro, os ovos eram branco-rosados, com riscos e manchas roxas.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Cadena et al. (2000)",
+          "url": "https://archive.org/download/biostor-233854/biostor-233854.pdf",
+          "trecho": "Both male and female incubated the eggs and fed the chicks, but only the male was observed brooding them",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cadena et al. (2000), Colômbia. | validador: a observação do macho é de um ninho só, e os ovos são branco-rosados com riscos e manchas roxas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351154930/large.jpg",
+          "alt": "Rendadinho de dorso marrom, rosto alaranjado e peito cinza, agarrado de lado a um tronco fino na mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/199151664"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Pai e mãe rendadinhos se revezam: os dois chocam os ovos e alimentam os filhotes.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Cadena et al. (2000)\nhttps://archive.org/download/biostor-233854/biostor-233854.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 Pai e mãe rendadinhos se revezam: os dois chocam os ovos e alimentam os filhotes.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em um ninho acompanhado na Colômbia, só o macho foi visto aquecendo os filhotes. Em outro, os ovos eram branco-rosados, com riscos e manchas roxas.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em um ninho acompanhado na Colômbia, só o macho foi visto aquecendo os filhotes. Em outro, os ovos eram branco-rosados, com riscos e manchas roxas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em um ninho acompanhado na Colômbia, só o macho foi visto aquecendo os filhotes. Em outro, os ovos eram branco-rosados, com riscos e manchas roxas.\n\n📚 Fontes:\nWilson Bulletin – Cadena et al. (2000): https://archive.org/download/biostor-233854/biostor-233854.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-13",
+      "categoria": "alimentacao",
+      "curto": "Para achar comida, o rendadinho desce ao chão e vira folhas secas com o bico.",
+      "longo": "Ele fica de cauda erguida enquanto joga as folhas e bica a presa que aparecer.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "standing on the ground with tail up to toss leaves and peck any prey uncovered",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Willis (1982). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598601937/large.jpg",
+          "alt": "Rendadinho cinza-escuro, com desenhos brancos nas asas e nas costas, pousado num tronco inclinado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330146616"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Para achar comida, o rendadinho desce ao chão e vira folhas secas com o bico.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Willis (1982)\nhttps://archive.org/download/biostor-200388/biostor-200388.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 Para achar comida, o rendadinho desce ao chão e vira folhas secas com o bico.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele fica de cauda erguida enquanto joga as folhas e bica a presa que aparecer.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele fica de cauda erguida enquanto joga as folhas e bica a presa que aparecer.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele fica de cauda erguida enquanto joga as folhas e bica a presa que aparecer.\n\n📚 Fontes:\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-14",
+      "categoria": "papel-ecologico",
+      "curto": "Entre as aves que seguem formigas-de-correição, o rendadinho ocupa o último lugar da fila.",
+      "longo": "Isso vale para a maioria dos locais estudados na Amazônia. Ele acaba visitando colônias de formigas com poucas aves grandes por perto.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "is the lowest bird in ant-following hierarchies in most Amazonian localities",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "poorly attended by large antbirds",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Willis (1982). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351154930/large.jpg",
+          "alt": "Rendadinho de dorso marrom, rosto alaranjado e peito cinza, agarrado de lado a um tronco fino na mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/199151664"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre as aves que seguem formigas-de-correição, o rendadinho ocupa o último lugar da fila.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Willis (1982)\nhttps://archive.org/download/biostor-200388/biostor-200388.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 Entre as aves que seguem formigas-de-correição, o rendadinho ocupa o último lugar da fila.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso vale para a maioria dos locais estudados na Amazônia. Ele acaba visitando colônias de formigas com poucas aves grandes por perto.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso vale para a maioria dos locais estudados na Amazônia. Ele acaba visitando colônias de formigas com poucas aves grandes por perto.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso vale para a maioria dos locais estudados na Amazônia. Ele acaba visitando colônias de formigas com poucas aves grandes por perto.\n\n📚 Fontes:\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-15",
+      "categoria": "aparencia",
+      "curto": "O macho do rendadinho é cinza, com asas e cauda pretas e um rendado branco nas costas.",
+      "longo": "As asas têm barras brancas e a cauda, pintas. Já a fêmea muda bastante de uma subespécie para outra: a cabeça pode ser ocrácea e o peito, ocráceo ou cinza.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rendadinho",
+          "trecho": "O macho apresenta coloração geral cinza, com cauda e asas negras. Costas riscadas de branco",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rendadinho",
+          "trecho": "As fêmeas mostram maiores diferenças entre as ssp. do que os machos",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598601937/large.jpg",
+          "alt": "Rendadinho cinza-escuro, com desenhos brancos nas asas e nas costas, pousado num tronco inclinado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330146616"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho do rendadinho é cinza, com asas e cauda pretas e um rendado branco nas costas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rendadinho\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 O macho do rendadinho é cinza, com asas e cauda pretas e um rendado branco nas costas.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As asas têm barras brancas e a cauda, pintas. Já a fêmea muda bastante de uma subespécie para outra: a cabeça pode ser ocrácea e o peito, ocráceo ou cinza.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As asas têm barras brancas e a cauda, pintas. Já a fêmea muda bastante de uma subespécie para outra: a cabeça pode ser ocrácea e o peito, ocráceo ou cinza.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As asas têm barras brancas e a cauda, pintas. Já a fêmea muda bastante de uma subespécie para outra: a cabeça pode ser ocrácea e o peito, ocráceo ou cinza.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rendadinho\nWikiAves: https://www.wikiaves.com.br/wiki/rendadinho\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-16",
+      "categoria": "habitat",
+      "curto": "Em Manaus, cada casal de rendadinhos ocupa um território de cerca de 8 hectares na floresta.",
+      "longo": "O casal expulsa jovens intrusos e vizinhos. A espécie vive no sub-bosque de florestas úmidas de terra firme e é menos frequente na várzea.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "pairs occupy territories of about 8.2 ha and chase trespassing immatures or neighbors",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rendadinho",
+          "trecho": "Habita o sub-bosque de florestas úmidas de terra firme, sendo menos freqüente na várzea",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Território em Willis (1982); habitat no WikiAves. | validador: território medido em Manaus, agora dito no texto"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351154930/large.jpg",
+          "alt": "Rendadinho de dorso marrom, rosto alaranjado e peito cinza, agarrado de lado a um tronco fino na mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/199151664"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Manaus, cada casal de rendadinhos ocupa um território de cerca de 8 hectares na floresta.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Willis (1982)\nhttps://archive.org/download/biostor-200388/biostor-200388.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 Em Manaus, cada casal de rendadinhos ocupa um território de cerca de 8 hectares na floresta.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal expulsa jovens intrusos e vizinhos. A espécie vive no sub-bosque de florestas úmidas de terra firme e é menos frequente na várzea.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal expulsa jovens intrusos e vizinhos. A espécie vive no sub-bosque de florestas úmidas de terra firme e é menos frequente na várzea.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal expulsa jovens intrusos e vizinhos. A espécie vive no sub-bosque de florestas úmidas de terra firme e é menos frequente na várzea.\n\n📚 Fontes:\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\nWikiAves: https://www.wikiaves.com.br/wiki/rendadinho\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-17",
+      "categoria": "curiosidade",
+      "curto": "Um pesquisador contou 11 tipos de som na voz do rendadinho.",
+      "longo": "O canto é discreto: uma série lenta de poucos assobios fracos e trêmulos.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "Eleven types of sounds were detected",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "The song is a slow and inconspicuous series of a few faint, quavering whistles",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Willis (1982). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598601937/large.jpg",
+          "alt": "Rendadinho cinza-escuro, com desenhos brancos nas asas e nas costas, pousado num tronco inclinado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330146616"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um pesquisador contou 11 tipos de som na voz do rendadinho.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Willis (1982)\nhttps://archive.org/download/biostor-200388/biostor-200388.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 Um pesquisador contou 11 tipos de som na voz do rendadinho.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto é discreto: uma série lenta de poucos assobios fracos e trêmulos.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto é discreto: uma série lenta de poucos assobios fracos e trêmulos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto é discreto: uma série lenta de poucos assobios fracos e trêmulos.\n\n📚 Fontes:\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-18",
+      "categoria": "conservacao",
+      "curto": "Um aumento de 1 °C na estação seca reduziria em 63% a sobrevivência média das aves do sub-bosque amazônico.",
+      "longo": "A estimativa é para o conjunto de 29 espécies estudadas perto de Manaus, entre elas o rendadinho.",
+      "fontes": [
+        {
+          "titulo": "Science Advances (2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11777245/",
+          "trecho": "a 1°C increase in average dry season temperature would reduce the mean apparent survival of the understory bird community by 63%",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Projeção para a comunidade de aves, dito no texto. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351154930/large.jpg",
+          "alt": "Rendadinho de dorso marrom, rosto alaranjado e peito cinza, agarrado de lado a um tronco fino na mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/199151664"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um aumento de 1 °C na estação seca reduziria em 63% a sobrevivência média das aves do sub-bosque amazônico.",
+          "resposta": "📚 Fonte: Science Advances (2025)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11777245/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 Um aumento de 1 °C na estação seca reduziria em 63% a sobrevivência média das aves do sub-bosque amazônico.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A estimativa é para o conjunto de 29 espécies estudadas perto de Manaus, entre elas o rendadinho.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A estimativa é para o conjunto de 29 espécies estudadas perto de Manaus, entre elas o rendadinho.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A estimativa é para o conjunto de 29 espécies estudadas perto de Manaus, entre elas o rendadinho.\n\n📚 Fontes:\nScience Advances (2025): https://pmc.ncbi.nlm.nih.gov/articles/PMC11777245/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-19",
+      "categoria": "aparencia",
+      "curto": "O macho jovem de rendadinho se parece com a fêmea antes de ganhar a plumagem de adulto.",
+      "longo": "Durante a troca de penas, o jovem passa um tempo todo malhado. Um macho anilhado que tinha plumagem de fêmea em setembro já estava com a de adulto em julho.",
+      "fontes": [
+        {
+          "titulo": "Wilson Bulletin – Willis (1982)",
+          "url": "https://archive.org/download/biostor-200388/biostor-200388.pdf",
+          "trecho": "young males change to the plumage of the adult male by an obvious molt",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Willis (1982), pássaros anilhados perto de Manaus. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598601937/large.jpg",
+          "alt": "Rendadinho cinza-escuro, com desenhos brancos nas asas e nas costas, pousado num tronco inclinado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330146616"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho jovem de rendadinho se parece com a fêmea antes de ganhar a plumagem de adulto.",
+          "resposta": "📚 Fonte: Wilson Bulletin – Willis (1982)\nhttps://archive.org/download/biostor-200388/biostor-200388.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 O macho jovem de rendadinho se parece com a fêmea antes de ganhar a plumagem de adulto.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Durante a troca de penas, o jovem passa um tempo todo malhado. Um macho anilhado que tinha plumagem de fêmea em setembro já estava com a de adulto em julho.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Durante a troca de penas, o jovem passa um tempo todo malhado. Um macho anilhado que tinha plumagem de fêmea em setembro já estava com a de adulto em julho.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Durante a troca de penas, o jovem passa um tempo todo malhado. Um macho anilhado que tinha plumagem de fêmea em setembro já estava com a de adulto em julho.\n\n📚 Fontes:\nWilson Bulletin – Willis (1982): https://archive.org/download/biostor-200388/biostor-200388.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "rendadinho-20",
+      "categoria": "habitat",
+      "curto": "O rendadinho vive em quase toda a Amazônia, menos no leste, onde uma espécie irmã ocupa o lugar.",
+      "longo": "Essa outra ave é a Willisornis vidua. O rendadinho também vive nas Guianas, na Venezuela, na Colômbia, no Equador, no Peru e na Bolívia.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/rendadinho",
+          "trecho": "Presente em quase toda a Amazônia, exceto na parte oriental, onde é substituído por W. vidua",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Distribuição no WikiAves. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351154930/large.jpg",
+          "alt": "Rendadinho de dorso marrom, rosto alaranjado e peito cinza, agarrado de lado a um tronco fino na mata.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/199151664"
+        },
+        "bluesky": {
+          "principal": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O rendadinho vive em quase toda a Amazônia, menos no leste, onde uma espécie irmã ocupa o lugar.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/rendadinho\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/144252\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Rendadinho (Willisornis poecilinotus)\n\n💡 O rendadinho vive em quase toda a Amazônia, menos no leste, onde uma espécie irmã ocupa o lugar.",
+        "threads": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa outra ave é a Willisornis vidua. O rendadinho também vive nas Guianas, na Venezuela, na Colômbia, no Equador, no Peru e na Bolívia.",
+        "mastodon": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa outra ave é a Willisornis vidua. O rendadinho também vive nas Guianas, na Venezuela, na Colômbia, no Equador, no Peru e na Bolívia.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Rendadinho\n🔬 Willisornis poecilinotus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa outra ave é a Willisornis vidua. O rendadinho também vive nas Guianas, na Venezuela, na Colômbia, no Equador, no Peru e na Bolívia.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/rendadinho\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 144252,
+  "ids": {
+    "jbrj": "228525",
+    "inaturalist": 144252,
+    "wikidata": "Q1063238"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 18.4,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Willisornis poecilinotus)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Willisornis poecilinotus)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

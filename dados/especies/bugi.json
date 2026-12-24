@@ -1,0 +1,765 @@
+{
+  "id": "bugi",
+  "nome": "bugi",
+  "artigo": "o",
+  "cientifico": "Dalbergia ecastaphyllum",
+  "grupo": "planta",
+  "emoji": "🌿",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "rabo-de-bugio",
+    "marmelo",
+    "marmeleiro-da-praia",
+    "marmelo-do-mangue",
+    "verônica-branca"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Mata Atlântica",
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada (Portaria GM/MMA 1.783/2026, conferida no texto do PDF). Sem avaliação LC aberta para confirmar (o CNCFlora exige JavaScript), por isso NE."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112713944/large.jpeg",
+      "autor": "Patrícia Hanate",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/69463622",
+      "largura": 2048,
+      "altura": 1024,
+      "descricao": "Um ramo de bugi com folhas verdes, largas e inteiras. Junto ao caule há pequenos grupos de flores brancas e botões amarelados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409910886/large.jpeg",
+      "autor": "Fabrício Mil Homens Riella",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/230839560",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Ramos de bugi com folhas arredondadas verde-claras, algumas com furos, no meio de outras plantas. No chão há folhas secas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568579710/large.jpg",
+      "autor": "Eli",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/314782541",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Flores brancas e pequenas de bugi, vistas de perto, agrupadas junto ao caule. Em volta há folhas verdes grandes, com as nervuras bem visíveis."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464519398/large.jpg",
+      "autor": "Paulo Mascaretti",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/258848578",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um ramo de bugi sobre areia clara, com vários cachos curtos de botões amarelo-claros ao longo do caule. As folhas são verdes e têm grãos de areia."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "bugi-01",
+      "categoria": "curiosidade",
+      "curto": "O bugi solta uma seiva vermelho-sangue pelos furos que um besouro abre ao sair do caule.",
+      "longo": "As fêmeas do besouro Agrilus propolis põem os ovos na casca, e as larvas crescem dentro do caule. A planta produz a seiva em resposta à agressão do inseto.",
+      "fontes": [
+        {
+          "titulo": "Pesquisa FAPESP (2022)",
+          "url": "https://revistapesquisa.fapesp.br/besouro-auxilia-na-producao-de-propolis/",
+          "trecho": "a planta passa a produzir uma seiva de cor vermelho-sangue, liberada por orifícios que o besouro adulto abre para deixar a planta",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem da Pesquisa FAPESP, texto completo | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112713944/large.jpeg",
+          "alt": "Um ramo de bugi com folhas verdes, largas e inteiras. Junto ao caule há pequenos grupos de flores brancas e botões amarelados.\n\nFoto: Patrícia Hanate (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/69463622"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O bugi solta uma seiva vermelho-sangue pelos furos que um besouro abre ao sair do caule.",
+          "resposta": "📚 Fonte: Pesquisa FAPESP (2022)\nhttps://revistapesquisa.fapesp.br/besouro-auxilia-na-producao-de-propolis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Patrícia Hanate (CC BY-SA)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 O bugi solta uma seiva vermelho-sangue pelos furos que um besouro abre ao sair do caule.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 As fêmeas do besouro Agrilus propolis põem os ovos na casca, e as larvas crescem dentro do caule. A planta produz a seiva em resposta à agressão do inseto.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 As fêmeas do besouro Agrilus propolis põem os ovos na casca, e as larvas crescem dentro do caule. A planta produz a seiva em resposta à agressão do inseto.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 As fêmeas do besouro Agrilus propolis põem os ovos na casca, e as larvas crescem dentro do caule. A planta produz a seiva em resposta à agressão do inseto.\n\n📚 Fontes:\nPesquisa FAPESP (2022): https://revistapesquisa.fapesp.br/besouro-auxilia-na-producao-de-propolis/\n📷 Patrícia Hanate (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-02",
+      "categoria": "papel-ecologico",
+      "curto": "É da resina vermelha do bugi que abelhas do Nordeste fazem a própolis vermelha.",
+      "longo": "Pesquisadores viram as abelhas recolhendo a resina nos galhos e compararam a química dos dois materiais. Onde a planta era escassa, elas buscavam resina em outras espécies.",
+      "fontes": [
+        {
+          "titulo": "Daugsch et al. (2008)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2586321/",
+          "trecho": "The bees were observed to collect red resinous exudates on Dalbergia ecastophyllum",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo: amostras de BA, SE, AL, PE e PB; áreas com pouca D. ecastaphyllum | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409910886/large.jpeg",
+          "alt": "Ramos de bugi com folhas arredondadas verde-claras, algumas com furos, no meio de outras plantas. No chão há folhas secas.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230839560"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 É da resina vermelha do bugi que abelhas do Nordeste fazem a própolis vermelha.",
+          "resposta": "📚 Fonte: Daugsch et al. (2008)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2586321/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 É da resina vermelha do bugi que abelhas do Nordeste fazem a própolis vermelha.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Pesquisadores viram as abelhas recolhendo a resina nos galhos e compararam a química dos dois materiais. Onde a planta era escassa, elas buscavam resina em outras espécies.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Pesquisadores viram as abelhas recolhendo a resina nos galhos e compararam a química dos dois materiais. Onde a planta era escassa, elas buscavam resina em outras espécies.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Pesquisadores viram as abelhas recolhendo a resina nos galhos e compararam a química dos dois materiais. Onde a planta era escassa, elas buscavam resina em outras espécies.\n\n📚 Fontes:\nDaugsch et al. (2008): https://pmc.ncbi.nlm.nih.gov/articles/PMC2586321/\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-03",
+      "categoria": "ciencia",
+      "curto": "Uma dica de apicultores de Canavieiras (BA) sobre um \"bichinho\" que fura o bugi levou à descoberta de um besouro.",
+      "longo": "O inseto era desconhecido da ciência e ganhou o nome de Agrilus propolis. Pelos furos que ele deixa sai a resina usada na própolis vermelha. A descrição foi publicada em 2022.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP (2022)",
+          "url": "https://agencia.fapesp.br/cientistas-identificam-na-bahia-especie-de-besouro-que-participa-da-producao-da-propolis-vermelha/38411",
+          "trecho": "Os apicultores da região me contaram sobre um bichinho que faz furos em uma planta chamada Dalbergia ecastaphyllum",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem da Agência FAPESP e nota da Pesquisa FAPESP (publicação em The Science of Nature, 28 de fevereiro de 2022) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568579710/large.jpg",
+          "alt": "Flores brancas e pequenas de bugi, vistas de perto, agrupadas junto ao caule. Em volta há folhas verdes grandes, com as nervuras bem visíveis.\n\nFoto: Eli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314782541"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Uma dica de apicultores de Canavieiras (BA) sobre um \"bichinho\" que fura o bugi levou à descoberta de um besouro.",
+          "resposta": "📚 Fonte: Agência FAPESP (2022)\nhttps://agencia.fapesp.br/cientistas-identificam-na-bahia-especie-de-besouro-que-participa-da-producao-da-propolis-vermelha/38411\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Eli (CC BY)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 Uma dica de apicultores de Canavieiras (BA) sobre um \"bichinho\" que fura o bugi levou à descoberta de um besouro.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O inseto era desconhecido da ciência e ganhou o nome de Agrilus propolis. Pelos furos que ele deixa sai a resina usada na própolis vermelha. A descrição foi publicada em 2022.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O inseto era desconhecido da ciência e ganhou o nome de Agrilus propolis. Pelos furos que ele deixa sai a resina usada na própolis vermelha. A descrição foi publicada em 2022.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O inseto era desconhecido da ciência e ganhou o nome de Agrilus propolis. Pelos furos que ele deixa sai a resina usada na própolis vermelha. A descrição foi publicada em 2022.\n\n📚 Fontes:\nAgência FAPESP (2022): https://agencia.fapesp.br/cientistas-identificam-na-bahia-especie-de-besouro-que-participa-da-producao-da-propolis-vermelha/38411\n📷 Eli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-04",
+      "categoria": "cultura",
+      "curto": "A própolis vermelha feita com a resina do bugi rendeu uma denominação de origem aos manguezais de Alagoas.",
+      "longo": "O registro saiu em 2012, com o nome Manguezais de Alagoas. O pedido partiu de uma cooperativa que reunia mais de 140 produtores do litoral do estado.",
+      "fontes": [
+        {
+          "titulo": "Gatto et al., governança e indicação geográfica (Redalyc)",
+          "url": "https://www.redalyc.org/journal/5708/570864650011/570864650011.pdf",
+          "trecho": "própolis vermelha nos manguezais de Alagoas, que recebeu uma DO em 2012",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Ccana-Ccapatinta et al. (2020)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7249054/",
+          "trecho": "the northeast Brazilian localities where red propolis is produced",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo na Redalyc (registro no INPI em 2012; Uniprópolis com mais de 140 produtores); origem na planta em Ccana-Ccapatinta et al. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464519398/large.jpg",
+          "alt": "Um ramo de bugi sobre areia clara, com vários cachos curtos de botões amarelo-claros ao longo do caule. As folhas são verdes e têm grãos de areia.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/258848578"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 A própolis vermelha feita com a resina do bugi rendeu uma denominação de origem aos manguezais de Alagoas.",
+          "resposta": "📚 Fonte: Gatto et al., governança e indicação geográfica (Redalyc)\nhttps://www.redalyc.org/journal/5708/570864650011/570864650011.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 A própolis vermelha feita com a resina do bugi rendeu uma denominação de origem aos manguezais de Alagoas.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O registro saiu em 2012, com o nome Manguezais de Alagoas. O pedido partiu de uma cooperativa que reunia mais de 140 produtores do litoral do estado.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O registro saiu em 2012, com o nome Manguezais de Alagoas. O pedido partiu de uma cooperativa que reunia mais de 140 produtores do litoral do estado.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O registro saiu em 2012, com o nome Manguezais de Alagoas. O pedido partiu de uma cooperativa que reunia mais de 140 produtores do litoral do estado.\n\n📚 Fontes:\nGatto et al., governança e indicação geográfica (Redalyc): https://www.redalyc.org/journal/5708/570864650011/570864650011.pdf\nCcana-Ccapatinta et al. (2020): https://pmc.ncbi.nlm.nih.gov/articles/PMC7249054/\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-05",
+      "categoria": "habitat",
+      "curto": "O bugi cresce no litoral das Américas, do sul da Flórida ao sul do Brasil, e também na costa da África.",
+      "longo": "No Brasil, a Flora e Funga registra a planta em 16 estados, do Amapá ao Rio Grande do Sul, em manguezal e restinga.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (2020)",
+          "url": "https://www.scielo.br/j/rod/a/BqFHHCdv4gkGSwFnBMXyFRP/",
+          "trecho": "widely distributed along the coast of the Americas (from southern Florida to southern Brazil)",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil (Filardi, Jordão, Cardoso e Lima)",
+          "url": "https://floradobrasil.jbrj.gov.br/FB83014",
+          "trecho": "\"vegetationType\":[\"Manguezal\",\"Restinga\"]",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução do artigo da Rodriguésia; web service do JBRJ (AL, AP, BA, CE, ES, MA, PA, PB, PE, PR, RJ, RN, RS, SC, SE, SP) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112713944/large.jpeg",
+          "alt": "Um ramo de bugi com folhas verdes, largas e inteiras. Junto ao caule há pequenos grupos de flores brancas e botões amarelados.\n\nFoto: Patrícia Hanate (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/69463622"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O bugi cresce no litoral das Américas, do sul da Flórida ao sul do Brasil, e também na costa da África.",
+          "resposta": "📚 Fonte: Rodriguésia (2020)\nhttps://www.scielo.br/j/rod/a/BqFHHCdv4gkGSwFnBMXyFRP/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Patrícia Hanate (CC BY-SA)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 O bugi cresce no litoral das Américas, do sul da Flórida ao sul do Brasil, e também na costa da África.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 No Brasil, a Flora e Funga registra a planta em 16 estados, do Amapá ao Rio Grande do Sul, em manguezal e restinga.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 No Brasil, a Flora e Funga registra a planta em 16 estados, do Amapá ao Rio Grande do Sul, em manguezal e restinga.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 No Brasil, a Flora e Funga registra a planta em 16 estados, do Amapá ao Rio Grande do Sul, em manguezal e restinga.\n\n📚 Fontes:\nRodriguésia (2020): https://www.scielo.br/j/rod/a/BqFHHCdv4gkGSwFnBMXyFRP/\nFlora e Funga do Brasil (Filardi, Jordão, Cardoso e Lima): https://floradobrasil.jbrj.gov.br/FB83014\n📷 Patrícia Hanate (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-06",
+      "categoria": "aparencia",
+      "curto": "Redondo e achatado, o fruto do bugi lembra uma moeda, e em inglês a planta é chamada de trepadeira-moeda.",
+      "longo": "O nome em inglês é coin vine. A vagem mede cerca de 2 centímetros, é verde-amarronzada, não se abre sozinha e guarda uma única semente.",
+      "fontes": [
+        {
+          "titulo": "Embrapa, Plantas para o Futuro – Região Norte",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf",
+          "trecho": "Fruto vagem suborbicular de 2-2,3x1,5-2cm, achatada, cor verde-amarronzada, indeiscente",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Florida DEP, guia dos manguezais",
+          "url": "https://floridadep.gov/sites/default/files/fg_man.pdf",
+          "trecho": "Coin Vine Dalbergia ecastophyllum",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da Embrapa, características botânicas; guia do governo da Flórida (nome em inglês) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409910886/large.jpeg",
+          "alt": "Ramos de bugi com folhas arredondadas verde-claras, algumas com furos, no meio de outras plantas. No chão há folhas secas.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230839560"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Redondo e achatado, o fruto do bugi lembra uma moeda, e em inglês a planta é chamada de trepadeira-moeda.",
+          "resposta": "📚 Fonte: Embrapa, Plantas para o Futuro – Região Norte\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 Redondo e achatado, o fruto do bugi lembra uma moeda, e em inglês a planta é chamada de trepadeira-moeda.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O nome em inglês é coin vine. A vagem mede cerca de 2 centímetros, é verde-amarronzada, não se abre sozinha e guarda uma única semente.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O nome em inglês é coin vine. A vagem mede cerca de 2 centímetros, é verde-amarronzada, não se abre sozinha e guarda uma única semente.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O nome em inglês é coin vine. A vagem mede cerca de 2 centímetros, é verde-amarronzada, não se abre sozinha e guarda uma única semente.\n\n📚 Fontes:\nEmbrapa, Plantas para o Futuro – Região Norte: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf\nFlorida DEP, guia dos manguezais: https://floridadep.gov/sites/default/files/fg_man.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-07",
+      "categoria": "papel-ecologico",
+      "curto": "Numa duna do Sul do Brasil, a área tomada pelo bugi mais que dobrou em 13 anos.",
+      "longo": "Ela passou de 10.313 m² em 1994 para 22.476 m² em 2007, segundo fotos aéreas. O avanço tendeu a ocorrer em períodos de temperatura mais alta.",
+      "fontes": [
+        {
+          "titulo": "Zocche de Souza (dissertação, UFSC, 2010)",
+          "url": "https://repositorio.ufsc.br/handle/123456789/103308",
+          "trecho": "expandiu-se progressivamente até 2007, atingindo 22.476m², representando um incremento de 117%",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da dissertação no repositório da UFSC | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568579710/large.jpg",
+          "alt": "Flores brancas e pequenas de bugi, vistas de perto, agrupadas junto ao caule. Em volta há folhas verdes grandes, com as nervuras bem visíveis.\n\nFoto: Eli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314782541"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Numa duna do Sul do Brasil, a área tomada pelo bugi mais que dobrou em 13 anos.",
+          "resposta": "📚 Fonte: Zocche de Souza (dissertação, UFSC, 2010)\nhttps://repositorio.ufsc.br/handle/123456789/103308\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Eli (CC BY)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 Numa duna do Sul do Brasil, a área tomada pelo bugi mais que dobrou em 13 anos.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Ela passou de 10.313 m² em 1994 para 22.476 m² em 2007, segundo fotos aéreas. O avanço tendeu a ocorrer em períodos de temperatura mais alta.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Ela passou de 10.313 m² em 1994 para 22.476 m² em 2007, segundo fotos aéreas. O avanço tendeu a ocorrer em períodos de temperatura mais alta.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Ela passou de 10.313 m² em 1994 para 22.476 m² em 2007, segundo fotos aéreas. O avanço tendeu a ocorrer em períodos de temperatura mais alta.\n\n📚 Fontes:\nZocche de Souza (dissertação, UFSC, 2010): https://repositorio.ufsc.br/handle/123456789/103308\n📷 Eli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-08",
+      "categoria": "conservacao",
+      "curto": "O comércio internacional do bugi é controlado pela CITES, que lista o gênero inteiro da planta.",
+      "longo": "As espécies de Dalbergia, grupo dos jacarandás, estão no Apêndice II da convenção, fora as que já ficam no Apêndice I, como o jacarandá-da-bahia. O bugi entra na regra por ser do gênero.",
+      "fontes": [
+        {
+          "titulo": "Ibama, anexos da CITES em português",
+          "url": "https://www.gov.br/ibama/pt-br/assuntos/biodiversidade/cites-e-comercio-exterior/arquivos/legislacao/20240130_Anexo_18169051_Atualizacao_dos_anexos_Cites_portugues.pdf",
+          "trecho": "Dalbergia spp. #15 (exceto as espécies incluídas no apêndice I)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do Ibama com os anexos da CITES em português; Dalbergia nigra no Apêndice I | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464519398/large.jpg",
+          "alt": "Um ramo de bugi sobre areia clara, com vários cachos curtos de botões amarelo-claros ao longo do caule. As folhas são verdes e têm grãos de areia.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/258848578"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O comércio internacional do bugi é controlado pela CITES, que lista o gênero inteiro da planta.",
+          "resposta": "📚 Fonte: Ibama, anexos da CITES em português\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 O comércio internacional do bugi é controlado pela CITES, que lista o gênero inteiro da planta.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 As espécies de Dalbergia, grupo dos jacarandás, estão no Apêndice II da convenção, fora as que já ficam no Apêndice I, como o jacarandá-da-bahia. O bugi entra na regra por ser do gênero.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 As espécies de Dalbergia, grupo dos jacarandás, estão no Apêndice II da convenção, fora as que já ficam no Apêndice I, como o jacarandá-da-bahia. O bugi entra na regra por ser do gênero.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 As espécies de Dalbergia, grupo dos jacarandás, estão no Apêndice II da convenção, fora as que já ficam no Apêndice I, como o jacarandá-da-bahia. O bugi entra na regra por ser do gênero.\n\n📚 Fontes:\nIbama, anexos da CITES em português: https://www.gov.br/ibama/pt-br/assuntos/biodiversidade/cites-e-comercio-exterior/arquivos/legislacao/20240130_Anexo_18169051_Atualizacao_dos_anexos_Cites_portugues.pdf\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-09",
+      "categoria": "aparencia",
+      "curto": "Rasteiro, trepadeira, arbusto ou até árvore: o bugi pode crescer de formas bem diferentes.",
+      "longo": "Segundo a Embrapa, a planta ocorre em ambientes diversos, sinal de que tolera condições bem variadas. Nas restingas, a capacidade de mudar de forma favorece a vida sob o estresse da beira do mar.",
+      "fontes": [
+        {
+          "titulo": "Embrapa, Plantas para o Futuro – Região Norte",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf",
+          "trecho": "A espécie apresenta grande plasticidade fenotípica quanto ao hábito, variando desde subarbusto rastejante até árvores",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da Embrapa, aspectos ecológicos | validador: tolerância vem da variedade de ambientes, não da plasticidade; saiu \"de um lugar para outro\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112713944/large.jpeg",
+          "alt": "Um ramo de bugi com folhas verdes, largas e inteiras. Junto ao caule há pequenos grupos de flores brancas e botões amarelados.\n\nFoto: Patrícia Hanate (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/69463622"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Rasteiro, trepadeira, arbusto ou até árvore: o bugi pode crescer de formas bem diferentes.",
+          "resposta": "📚 Fonte: Embrapa, Plantas para o Futuro – Região Norte\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Patrícia Hanate (CC BY-SA)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 Rasteiro, trepadeira, arbusto ou até árvore: o bugi pode crescer de formas bem diferentes.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Segundo a Embrapa, a planta ocorre em ambientes diversos, sinal de que tolera condições bem variadas. Nas restingas, a capacidade de mudar de forma favorece a vida sob o estresse da beira do mar.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Segundo a Embrapa, a planta ocorre em ambientes diversos, sinal de que tolera condições bem variadas. Nas restingas, a capacidade de mudar de forma favorece a vida sob o estresse da beira do mar.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Segundo a Embrapa, a planta ocorre em ambientes diversos, sinal de que tolera condições bem variadas. Nas restingas, a capacidade de mudar de forma favorece a vida sob o estresse da beira do mar.\n\n📚 Fontes:\nEmbrapa, Plantas para o Futuro – Região Norte: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf\n📷 Patrícia Hanate (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-10",
+      "categoria": "ciencia",
+      "curto": "O bugi não é a única origem da própolis vermelha: a resina de outra planta também entra na mistura.",
+      "longo": "Em Canavieiras (BA), pesquisadores encontraram na própolis substâncias da resina de Symphonia globulifera. O bugi continua sendo a fonte principal, e dele vêm os compostos chamados isoflavonoides.",
+      "fontes": [
+        {
+          "titulo": "Ccana-Ccapatinta et al. (2020)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7249054/",
+          "trecho": "Symphonia globulifera L.f. (Clusiaceae) is herein reported for the first time as the botanical source of polyprenylated benzophenones",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo de 2020: resumo, resultados e discussão | validador: conferido no artigo; \"outra planta\" no lugar de \"uma árvore\", porque o artigo não descreve o porte da Symphonia globulifera"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409910886/large.jpeg",
+          "alt": "Ramos de bugi com folhas arredondadas verde-claras, algumas com furos, no meio de outras plantas. No chão há folhas secas.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230839560"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O bugi não é a única origem da própolis vermelha: a resina de outra planta também entra na mistura.",
+          "resposta": "📚 Fonte: Ccana-Ccapatinta et al. (2020)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC7249054/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 O bugi não é a única origem da própolis vermelha: a resina de outra planta também entra na mistura.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Em Canavieiras (BA), pesquisadores encontraram na própolis substâncias da resina de Symphonia globulifera. O bugi continua sendo a fonte principal, e dele vêm os compostos chamados isoflavonoides.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Em Canavieiras (BA), pesquisadores encontraram na própolis substâncias da resina de Symphonia globulifera. O bugi continua sendo a fonte principal, e dele vêm os compostos chamados isoflavonoides.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Em Canavieiras (BA), pesquisadores encontraram na própolis substâncias da resina de Symphonia globulifera. O bugi continua sendo a fonte principal, e dele vêm os compostos chamados isoflavonoides.\n\n📚 Fontes:\nCcana-Ccapatinta et al. (2020): https://pmc.ncbi.nlm.nih.gov/articles/PMC7249054/\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-11",
+      "categoria": "como-ajudar",
+      "curto": "Plantar mudas nativas de restinga, como o bugi, ajuda a recuperar trechos degradados do litoral.",
+      "longo": "Num plantio em Pontal do Paraná (PR), o bugi e a Sophora tomentosa foram as espécies que melhor se adaptaram. Vale procurar projetos de restauração da sua região, que sabem o que plantar em cada lugar.",
+      "fontes": [
+        {
+          "titulo": "Divers@ (UFPR, 2024)",
+          "url": "https://revistas.ufpr.br/diver/article/download/95252/52427",
+          "trecho": "As espécies Dalbergia ecastaphyllum e a Sophora tomentosa se mostram mais promissoras de utilização, com menor taxa de mortalidade",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF do artigo da revista Divers@, resultados e considerações finais | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568579710/large.jpg",
+          "alt": "Flores brancas e pequenas de bugi, vistas de perto, agrupadas junto ao caule. Em volta há folhas verdes grandes, com as nervuras bem visíveis.\n\nFoto: Eli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314782541"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Plantar mudas nativas de restinga, como o bugi, ajuda a recuperar trechos degradados do litoral.",
+          "resposta": "📚 Fonte: Divers@ (UFPR, 2024)\nhttps://revistas.ufpr.br/diver/article/download/95252/52427\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Eli (CC BY)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 Plantar mudas nativas de restinga, como o bugi, ajuda a recuperar trechos degradados do litoral.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Num plantio em Pontal do Paraná (PR), o bugi e a Sophora tomentosa foram as espécies que melhor se adaptaram. Vale procurar projetos de restauração da sua região, que sabem o que plantar em cada lugar.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Num plantio em Pontal do Paraná (PR), o bugi e a Sophora tomentosa foram as espécies que melhor se adaptaram. Vale procurar projetos de restauração da sua região, que sabem o que plantar em cada lugar.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Num plantio em Pontal do Paraná (PR), o bugi e a Sophora tomentosa foram as espécies que melhor se adaptaram. Vale procurar projetos de restauração da sua região, que sabem o que plantar em cada lugar.\n\n📚 Fontes:\nDivers@ (UFPR, 2024): https://revistas.ufpr.br/diver/article/download/95252/52427\n📷 Eli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-12",
+      "categoria": "papel-ecologico",
+      "curto": "Embaixo do bugi, as ervas da duna rareiam: onde ele avançou, um estudo achou menos espécies de plantas baixas.",
+      "longo": "A pesquisa comparou faixas de uma duna no Sul do Brasil em 1988 e 2004. No trecho sem a planta, o número de espécies aumentou no mesmo período.",
+      "fontes": [
+        {
+          "titulo": "Zocche de Souza (dissertação, UFSC, 2010)",
+          "url": "https://repositorio.ufsc.br/handle/123456789/103308",
+          "trecho": "influenciou negativamente as espécies herbáceas e subarbustivas da comunidade, que mostrou menor riqueza em 2004",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo da dissertação no repositório da UFSC (transecções T1, T2 e T3) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464519398/large.jpg",
+          "alt": "Um ramo de bugi sobre areia clara, com vários cachos curtos de botões amarelo-claros ao longo do caule. As folhas são verdes e têm grãos de areia.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/258848578"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Embaixo do bugi, as ervas da duna rareiam: onde ele avançou, um estudo achou menos espécies de plantas baixas.",
+          "resposta": "📚 Fonte: Zocche de Souza (dissertação, UFSC, 2010)\nhttps://repositorio.ufsc.br/handle/123456789/103308\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 Embaixo do bugi, as ervas da duna rareiam: onde ele avançou, um estudo achou menos espécies de plantas baixas.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 A pesquisa comparou faixas de uma duna no Sul do Brasil em 1988 e 2004. No trecho sem a planta, o número de espécies aumentou no mesmo período.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 A pesquisa comparou faixas de uma duna no Sul do Brasil em 1988 e 2004. No trecho sem a planta, o número de espécies aumentou no mesmo período.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 A pesquisa comparou faixas de uma duna no Sul do Brasil em 1988 e 2004. No trecho sem a planta, o número de espécies aumentou no mesmo período.\n\n📚 Fontes:\nZocche de Souza (dissertação, UFSC, 2010): https://repositorio.ufsc.br/handle/123456789/103308\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-13",
+      "categoria": "aparencia",
+      "curto": "O bugi tem folhas simples, enquanto outras duas verônicas da Amazônia têm folhas divididas em folíolos.",
+      "longo": "As três são do gênero Dalbergia e recebem o nome de verônica na região. A folha do bugi mede de 6 a 12 centímetros de comprimento e é firme como couro.",
+      "fontes": [
+        {
+          "titulo": "Embrapa, Plantas para o Futuro – Região Norte",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf",
+          "trecho": "Folhas simples; lâmina foliar de 6-12x4,5-8cm, ovadas ou oblongas, coriáceas, glabras",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da Embrapa: D. ecastaphyllum com folhas simples; D. monetaria com folhas compostas; D. subcymosa com folíolos | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112713944/large.jpeg",
+          "alt": "Um ramo de bugi com folhas verdes, largas e inteiras. Junto ao caule há pequenos grupos de flores brancas e botões amarelados.\n\nFoto: Patrícia Hanate (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/69463622"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 O bugi tem folhas simples, enquanto outras duas verônicas da Amazônia têm folhas divididas em folíolos.",
+          "resposta": "📚 Fonte: Embrapa, Plantas para o Futuro – Região Norte\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Patrícia Hanate (CC BY-SA)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 O bugi tem folhas simples, enquanto outras duas verônicas da Amazônia têm folhas divididas em folíolos.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 As três são do gênero Dalbergia e recebem o nome de verônica na região. A folha do bugi mede de 6 a 12 centímetros de comprimento e é firme como couro.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 As três são do gênero Dalbergia e recebem o nome de verônica na região. A folha do bugi mede de 6 a 12 centímetros de comprimento e é firme como couro.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 As três são do gênero Dalbergia e recebem o nome de verônica na região. A folha do bugi mede de 6 a 12 centímetros de comprimento e é firme como couro.\n\n📚 Fontes:\nEmbrapa, Plantas para o Futuro – Região Norte: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf\n📷 Patrícia Hanate (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-14",
+      "categoria": "curiosidade",
+      "curto": "Em 2019, um quilo da própolis vermelha feita com resina do bugi era vendido por 150 dólares.",
+      "longo": "Ela é o segundo tipo de própolis mais produzido e comercializado no Brasil. A matéria-prima vale o dobro da própolis verde, a mais produzida no país.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP (2022)",
+          "url": "https://agencia.fapesp.br/cientistas-identificam-na-bahia-especie-de-besouro-que-participa-da-producao-da-propolis-vermelha/38411",
+          "trecho": "Em 2019, ano em que o trabalho de campo foi feito, um quilo era vendido por US$ 150",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Ccana-Ccapatinta et al. (2020)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7249054/",
+          "trecho": "the market value of red propolis raw material is double the price of green propolis",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem da Agência FAPESP e artigo de Ccana-Ccapatinta et al. (2020) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409910886/large.jpeg",
+          "alt": "Ramos de bugi com folhas arredondadas verde-claras, algumas com furos, no meio de outras plantas. No chão há folhas secas.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230839560"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Em 2019, um quilo da própolis vermelha feita com resina do bugi era vendido por 150 dólares.",
+          "resposta": "📚 Fonte: Agência FAPESP (2022)\nhttps://agencia.fapesp.br/cientistas-identificam-na-bahia-especie-de-besouro-que-participa-da-producao-da-propolis-vermelha/38411\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 Em 2019, um quilo da própolis vermelha feita com resina do bugi era vendido por 150 dólares.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Ela é o segundo tipo de própolis mais produzido e comercializado no Brasil. A matéria-prima vale o dobro da própolis verde, a mais produzida no país.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Ela é o segundo tipo de própolis mais produzido e comercializado no Brasil. A matéria-prima vale o dobro da própolis verde, a mais produzida no país.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Ela é o segundo tipo de própolis mais produzido e comercializado no Brasil. A matéria-prima vale o dobro da própolis verde, a mais produzida no país.\n\n📚 Fontes:\nAgência FAPESP (2022): https://agencia.fapesp.br/cientistas-identificam-na-bahia-especie-de-besouro-que-participa-da-producao-da-propolis-vermelha/38411\nCcana-Ccapatinta et al. (2020): https://pmc.ncbi.nlm.nih.gov/articles/PMC7249054/\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-15",
+      "categoria": "conservacao",
+      "curto": "Queimadas e desmatamento reduziram muito as populações do bugi, segundo um estudo de 2018.",
+      "longo": "Já um capítulo da Embrapa diz que não foram detectadas ameaças graves à espécie e recomenda acompanhar as populações naturais. Ela não está na lista nacional da flora ameaçada de 2026.",
+      "fontes": [
+        {
+          "titulo": "PLoS ONE (2018)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6269094/",
+          "trecho": "populations of D. ecastaphyllum have greatly reduced due to anthropic actions through burning and deforestation",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa, Plantas para o Futuro – Região Norte",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf",
+          "trecho": "considera-se de fundamental importância o monitoramento das populações naturais",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf",
+          "trecho": "LISTA NACIONAL OFICIAL DAS ESPÉCIES DA FLORA AMEAÇADAS DE EXTINÇÃO",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução do artigo da PLoS ONE; PDF da Embrapa, situação de conservação; busca na Portaria 1.783/2026 sem a espécie | validador: conferido na fonte (atômico); acrescentada a Portaria 1.783/2026, que sustenta a última frase (lista percorrida: só D. ernest-ulei, D. glaziovii e D. nigra)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568579710/large.jpg",
+          "alt": "Flores brancas e pequenas de bugi, vistas de perto, agrupadas junto ao caule. Em volta há folhas verdes grandes, com as nervuras bem visíveis.\n\nFoto: Eli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314782541"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Queimadas e desmatamento reduziram muito as populações do bugi, segundo um estudo de 2018.",
+          "resposta": "📚 Fonte: PLoS ONE (2018)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6269094/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Eli (CC BY)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 Queimadas e desmatamento reduziram muito as populações do bugi, segundo um estudo de 2018.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Já um capítulo da Embrapa diz que não foram detectadas ameaças graves à espécie e recomenda acompanhar as populações naturais. Ela não está na lista nacional da flora ameaçada de 2026.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Já um capítulo da Embrapa diz que não foram detectadas ameaças graves à espécie e recomenda acompanhar as populações naturais. Ela não está na lista nacional da flora ameaçada de 2026.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Já um capítulo da Embrapa diz que não foram detectadas ameaças graves à espécie e recomenda acompanhar as populações naturais. Ela não está na lista nacional da flora ameaçada de 2026.\n\n📚 Fontes:\nPLoS ONE (2018): https://pmc.ncbi.nlm.nih.gov/articles/PMC6269094/\nEmbrapa, Plantas para o Futuro – Região Norte: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n📷 Eli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-16",
+      "categoria": "ciencia",
+      "curto": "Mais de 40% da gordura analisada nas folhas do bugi era ácido linolênico, um tipo de ômega-3.",
+      "longo": "Nas folhas, o ácido linolênico, um ômega-3, somou mais de 40% da gordura analisada. No caule, o ácido linoleico, um ômega-6, apareceu em proporção maior do que nas folhas. A análise foi feita em laboratório.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (2020)",
+          "url": "https://www.scielo.br/j/rod/a/BqFHHCdv4gkGSwFnBMXyFRP/",
+          "trecho": "in the leaves the most abundant was C18: 3n3 (linolenic acid (41.54 ± 4.06%)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo da Rodriguésia, resultados e Tabela 1 | validador: saiu \"não indica uso como alimento\": o artigo diz o contrário (folhas melhores para alimentos funcionais); caule descrito como na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464519398/large.jpg",
+          "alt": "Um ramo de bugi sobre areia clara, com vários cachos curtos de botões amarelo-claros ao longo do caule. As folhas são verdes e têm grãos de areia.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/258848578"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Mais de 40% da gordura analisada nas folhas do bugi era ácido linolênico, um tipo de ômega-3.",
+          "resposta": "📚 Fonte: Rodriguésia (2020)\nhttps://www.scielo.br/j/rod/a/BqFHHCdv4gkGSwFnBMXyFRP/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 Mais de 40% da gordura analisada nas folhas do bugi era ácido linolênico, um tipo de ômega-3.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Nas folhas, o ácido linolênico, um ômega-3, somou mais de 40% da gordura analisada. No caule, o ácido linoleico, um ômega-6, apareceu em proporção maior do que nas folhas. A análise foi feita em laboratório.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Nas folhas, o ácido linolênico, um ômega-3, somou mais de 40% da gordura analisada. No caule, o ácido linoleico, um ômega-6, apareceu em proporção maior do que nas folhas. A análise foi feita em laboratório.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Nas folhas, o ácido linolênico, um ômega-3, somou mais de 40% da gordura analisada. No caule, o ácido linoleico, um ômega-6, apareceu em proporção maior do que nas folhas. A análise foi feita em laboratório.\n\n📚 Fontes:\nRodriguésia (2020): https://www.scielo.br/j/rod/a/BqFHHCdv4gkGSwFnBMXyFRP/\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-17",
+      "categoria": "habitat",
+      "curto": "Dunas, beiras de mangue e estuários estão entre os lugares onde o bugi cresce.",
+      "longo": "Ele também vive em mata aberta e campos arbustivos da região costeira. No Brasil, a planta ocorre nos domínios da Amazônia e da Mata Atlântica.",
+      "fontes": [
+        {
+          "titulo": "Embrapa, Plantas para o Futuro – Região Norte",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf",
+          "trecho": "habita dunas arenosas, áreas de mata aberta e campos arbustivos da região costeira, beiras de mangue e estuários",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da Embrapa, seção Hábitat | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112713944/large.jpeg",
+          "alt": "Um ramo de bugi com folhas verdes, largas e inteiras. Junto ao caule há pequenos grupos de flores brancas e botões amarelados.\n\nFoto: Patrícia Hanate (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/69463622"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Dunas, beiras de mangue e estuários estão entre os lugares onde o bugi cresce.",
+          "resposta": "📚 Fonte: Embrapa, Plantas para o Futuro – Região Norte\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Patrícia Hanate (CC BY-SA)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 Dunas, beiras de mangue e estuários estão entre os lugares onde o bugi cresce.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Ele também vive em mata aberta e campos arbustivos da região costeira. No Brasil, a planta ocorre nos domínios da Amazônia e da Mata Atlântica.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Ele também vive em mata aberta e campos arbustivos da região costeira. No Brasil, a planta ocorre nos domínios da Amazônia e da Mata Atlântica.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Ele também vive em mata aberta e campos arbustivos da região costeira. No Brasil, a planta ocorre nos domínios da Amazônia e da Mata Atlântica.\n\n📚 Fontes:\nEmbrapa, Plantas para o Futuro – Região Norte: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf\n📷 Patrícia Hanate (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-18",
+      "categoria": "reproducao",
+      "curto": "As flores do bugi vão do rosa ao branco e nascem em cachos curtos, cobertos de pelos cor de ferrugem.",
+      "longo": "Os cachos têm de 1 a 3 centímetros e saem da junção entre a folha e o ramo.",
+      "fontes": [
+        {
+          "titulo": "Embrapa, Plantas para o Futuro – Região Norte",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf",
+          "trecho": "panículas de 1 a 3cm de comprimento, densamente ferrugíneo-tomentosas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "PDF da Embrapa, características botânicas (inflorescência axilar; corola rosa a branca) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409910886/large.jpeg",
+          "alt": "Ramos de bugi com folhas arredondadas verde-claras, algumas com furos, no meio de outras plantas. No chão há folhas secas.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230839560"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 As flores do bugi vão do rosa ao branco e nascem em cachos curtos, cobertos de pelos cor de ferrugem.",
+          "resposta": "📚 Fonte: Embrapa, Plantas para o Futuro – Região Norte\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 As flores do bugi vão do rosa ao branco e nascem em cachos curtos, cobertos de pelos cor de ferrugem.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Os cachos têm de 1 a 3 centímetros e saem da junção entre a folha e o ramo.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Os cachos têm de 1 a 3 centímetros e saem da junção entre a folha e o ramo.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Os cachos têm de 1 a 3 centímetros e saem da junção entre a folha e o ramo.\n\n📚 Fontes:\nEmbrapa, Plantas para o Futuro – Região Norte: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-19",
+      "categoria": "papel-ecologico",
+      "curto": "Nas dunas de um parque catarinense, folhas do bugi abrigam galhas minúsculas em forma de lente.",
+      "longo": "Galhas são estruturas da planta que protegem e alimentam as larvas do inseto que as provoca. As do bugi, minúsculas e em forma de lente, foram achadas nas folhas, em dunas do Parque Estadual do Acaraí (SC). O causador não foi identificado.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (2015)",
+          "url": "https://revistas.ucr.ac.cr/index.php/rbt/article/download/17866/21703?inline=1",
+          "trecho": "Dalbergia ecastaphyllum L. (Taub.) (Fabaceae) had a minute lenticular gall",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo da Revista de Biología Tropical, resultados e Tabela 1 | validador: definição de galha trocada pela do artigo; a tabela 1 dá o causador como desconhecido"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568579710/large.jpg",
+          "alt": "Flores brancas e pequenas de bugi, vistas de perto, agrupadas junto ao caule. Em volta há folhas verdes grandes, com as nervuras bem visíveis.\n\nFoto: Eli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314782541"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Nas dunas de um parque catarinense, folhas do bugi abrigam galhas minúsculas em forma de lente.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (2015)\nhttps://revistas.ucr.ac.cr/index.php/rbt/article/download/17866/21703?inline=1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Eli (CC BY)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 Nas dunas de um parque catarinense, folhas do bugi abrigam galhas minúsculas em forma de lente.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Galhas são estruturas da planta que protegem e alimentam as larvas do inseto que as provoca. As do bugi, minúsculas e em forma de lente, foram achadas nas folhas, em dunas do Parque Estadual do Acaraí (SC). O causador não foi identificado.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Galhas são estruturas da planta que protegem e alimentam as larvas do inseto que as provoca. As do bugi, minúsculas e em forma de lente, foram achadas nas folhas, em dunas do Parque Estadual do Acaraí (SC). O causador não foi identificado.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Galhas são estruturas da planta que protegem e alimentam as larvas do inseto que as provoca. As do bugi, minúsculas e em forma de lente, foram achadas nas folhas, em dunas do Parque Estadual do Acaraí (SC). O causador não foi identificado.\n\n📚 Fontes:\nRevista de Biología Tropical (2015): https://revistas.ucr.ac.cr/index.php/rbt/article/download/17866/21703?inline=1\n📷 Eli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "bugi-20",
+      "categoria": "cultura",
+      "curto": "Rabo-de-bugio, marmelo-do-mangue e verônica-branca são alguns dos nomes populares do bugi.",
+      "longo": "Os dois primeiros aparecem ligados à própolis vermelha do Nordeste, e verônica-branca é usado na Amazônia. A Flora e Funga do Brasil registra ainda marmelo e marmeleiro-da-praia.",
+      "fontes": [
+        {
+          "titulo": "Pesquisa FAPESP (2022)",
+          "url": "https://revistapesquisa.fapesp.br/besouro-auxilia-na-producao-de-propolis/",
+          "trecho": "conhecido como rabo-de-bugio ou marmelo-do-mangue, comum no Nordeste",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Embrapa, Plantas para o Futuro – Região Norte",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf",
+          "trecho": "popularmente denominada de marmeleiro-da-mata, rabo-de-bugio e verônica-branca",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil – Filardi, Jordão, Cardoso & Lima",
+          "url": "https://floradobrasil.jbrj.gov.br/FB83014",
+          "trecho": "bugi, marmelo, marmeleiro-da-praia",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pesquisa FAPESP, PDF da Embrapa e web service do JBRJ (nomes vernaculares) | validador: acrescentada a Flora e Funga, que sustenta a última frase"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464519398/large.jpg",
+          "alt": "Um ramo de bugi sobre areia clara, com vários cachos curtos de botões amarelo-claros ao longo do caule. As folhas são verdes e têm grãos de areia.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/258848578"
+        },
+        "bluesky": {
+          "principal": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Rabo-de-bugio, marmelo-do-mangue e verônica-branca são alguns dos nomes populares do bugi.",
+          "resposta": "📚 Fonte: Pesquisa FAPESP (2022)\nhttps://revistapesquisa.fapesp.br/besouro-auxilia-na-producao-de-propolis/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/131244\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🌿 Bugi (Dalbergia ecastaphyllum)\n\n💡 Rabo-de-bugio, marmelo-do-mangue e verônica-branca são alguns dos nomes populares do bugi.",
+        "threads": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Os dois primeiros aparecem ligados à própolis vermelha do Nordeste, e verônica-branca é usado na Amazônia. A Flora e Funga do Brasil registra ainda marmelo e marmeleiro-da-praia.",
+        "mastodon": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Os dois primeiros aparecem ligados à própolis vermelha do Nordeste, e verônica-branca é usado na Amazônia. A Flora e Funga do Brasil registra ainda marmelo e marmeleiro-da-praia.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Bugi\n🔬 Dalbergia ecastaphyllum\n🌳 Amazônia · Mata Atlântica · Marinho-costeiro\n\n💡 Os dois primeiros aparecem ligados à própolis vermelha do Nordeste, e verônica-branca é usado na Amazônia. A Flora e Funga do Brasil registra ainda marmelo e marmeleiro-da-praia.\n\n📚 Fontes:\nPesquisa FAPESP (2022): https://revistapesquisa.fapesp.br/besouro-auxilia-na-producao-de-propolis/\nEmbrapa, Plantas para o Futuro – Região Norte: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1144683/1/Plantas-para-o-Futuro-Norte-1048-1056.pdf\nFlora e Funga do Brasil – Filardi, Jordão, Cardoso & Lima: https://floradobrasil.jbrj.gov.br/FB83014\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 131244,
+  "ids": {
+    "jbrj": "83014",
+    "inaturalist": 131244,
+    "wikidata": "Q3012269"
+  }
+}

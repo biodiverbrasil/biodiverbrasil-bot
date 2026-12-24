@@ -1,0 +1,781 @@
+{
+  "id": "bate-bico",
+  "nome": "bate-bico",
+  "artigo": "o",
+  "cientifico": "Phleocryptes melanops",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "cachimbó",
+    "tico-tico-do-piri",
+    "estaladeira"
+  ],
+  "biomas": [
+    "Mata Atlântica",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Menos Preocupante (LC) na avaliação do ICMBio (cópia do SiBBr, item 450503, 2014). No Paraná, consta como Em Perigo (EN) no Decreto estadual 11.797/2018."
+  },
+  "inaturalist_taxon_id": 11812,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626533908/large.jpg",
+      "autor": "Lindolfo Souto",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/343900314",
+      "largura": 2048,
+      "altura": 1360,
+      "descricao": "Bate-bico de costas, agarrado a uma haste verde inclinada, com a cabeça virada para a direita. Tem sobrancelha clara e larga, bico fino, costas riscadas de preto e cinza e asas com manchas alaranjadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367406096/large.jpg",
+      "autor": "Guilherme Cameis Freda",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/207700422",
+      "largura": 720,
+      "altura": 777,
+      "descricao": "Bate-bico pousado entre hastes secas do brejo, com folhas verdes desfocadas à esquerda. Aparecem o alto da cabeça escuro, as costas riscadas e as manchas alaranjadas na asa."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244788995/large.jpeg",
+      "autor": "vinicius_s_domingues",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/142751925",
+      "largura": 1082,
+      "altura": 1080,
+      "descricao": "Bate-bico de perfil, pousado em meio a capins finos e secos. A sobrancelha clara contrasta com o alto escuro da cabeça, e a asa tem manchas alaranjadas e pretas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427962919/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/240229424",
+      "largura": 1024,
+      "altura": 683,
+      "descricao": "Bate-bico agarrado a uma haste seca no meio de juncos verdes e secos. A barriga é esbranquiçada e as costas são marrons e riscadas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "bate-bico-01",
+      "categoria": "curiosidade",
+      "curto": "O canto do bate-bico lembra duas pedrinhas batendo rápido uma na outra.",
+      "longo": "O som é mecânico e monótono, intercalado com trinados nasais e ásperos. O Birds of the World o descreve como um dos aspectos mais estranhos da espécie.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World – Wren-like Rushbird",
+          "url": "https://birdsoftheworld.org/bow/species/wrlrus1/cur/introduction",
+          "trecho": "it sounds like two pebbles or stones being tapped quickly together",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Birds of the World – Wren-like Rushbird. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626533908/large.jpg",
+          "alt": "Bate-bico de costas, agarrado a uma haste verde inclinada, com a cabeça virada para a direita. Tem sobrancelha clara e larga, bico fino, costas riscadas de preto e cinza e asas com manchas alaranjadas.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343900314"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto do bate-bico lembra duas pedrinhas batendo rápido uma na outra.",
+          "resposta": "📚 Fonte: Birds of the World – Wren-like Rushbird\nhttps://birdsoftheworld.org/bow/species/wrlrus1/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 O canto do bate-bico lembra duas pedrinhas batendo rápido uma na outra.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O som é mecânico e monótono, intercalado com trinados nasais e ásperos. O Birds of the World o descreve como um dos aspectos mais estranhos da espécie.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O som é mecânico e monótono, intercalado com trinados nasais e ásperos. O Birds of the World o descreve como um dos aspectos mais estranhos da espécie.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O som é mecânico e monótono, intercalado com trinados nasais e ásperos. O Birds of the World o descreve como um dos aspectos mais estranhos da espécie.\n\n📚 Fontes:\nBirds of the World – Wren-like Rushbird: https://birdsoftheworld.org/bow/species/wrlrus1/cur/introduction\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-02",
+      "categoria": "papel-ecologico",
+      "curto": "No inverno, ninhos de bate-bico viram abrigo de pererecas: até três ou quatro foram achadas em um só.",
+      "longo": "O relato é do naturalista W. H. Hudson, que observou a espécie nos pampas argentinos no século 19. O ninho segue preso aos juncos até as plantas morrerem.",
+      "fontes": [
+        {
+          "titulo": "Sclater & Hudson, Argentine Ornithology (Gutenberg)",
+          "url": "https://www.gutenberg.org/ebooks/38956",
+          "trecho": "affords a safe and comfortable retreat to the small reed-frogs, of which sometimes as many as three or four are found living in one nest",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Sclater & Hudson, Argentine Ornithology (Gutenberg). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367406096/large.jpg",
+          "alt": "Bate-bico pousado entre hastes secas do brejo, com folhas verdes desfocadas à esquerda. Aparecem o alto da cabeça escuro, as costas riscadas e as manchas alaranjadas na asa.\n\nFoto: Guilherme Cameis Freda (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/207700422"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No inverno, ninhos de bate-bico viram abrigo de pererecas: até três ou quatro foram achadas em um só.",
+          "resposta": "📚 Fonte: Sclater & Hudson, Argentine Ornithology (Gutenberg)\nhttps://www.gutenberg.org/ebooks/38956\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 Guilherme Cameis Freda (CC BY-SA)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 No inverno, ninhos de bate-bico viram abrigo de pererecas: até três ou quatro foram achadas em um só.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O relato é do naturalista W. H. Hudson, que observou a espécie nos pampas argentinos no século 19. O ninho segue preso aos juncos até as plantas morrerem.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O relato é do naturalista W. H. Hudson, que observou a espécie nos pampas argentinos no século 19. O ninho segue preso aos juncos até as plantas morrerem.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O relato é do naturalista W. H. Hudson, que observou a espécie nos pampas argentinos no século 19. O ninho segue preso aos juncos até as plantas morrerem.\n\n📚 Fontes:\nSclater & Hudson, Argentine Ornithology (Gutenberg): https://www.gutenberg.org/ebooks/38956\n📷 Guilherme Cameis Freda (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-03",
+      "categoria": "reproducao",
+      "curto": "O ninho do bate-bico é fechado e oval, com um beiral sobre a entrada que lembra uma telha.",
+      "longo": "A abertura é pequena e circular e fica perto do topo. Hudson descreveu a construção, na Argentina, como leve, muito forte e à prova de água.",
+      "fontes": [
+        {
+          "titulo": "Sclater & Hudson, Argentine Ornithology (Gutenberg)",
+          "url": "https://www.gutenberg.org/ebooks/38956",
+          "trecho": "the small circular aperture which is close to the top is protected by a sloping tile-like projection",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Sclater & Hudson, Argentine Ornithology (Gutenberg). | validador: \"bola\" virou \"fechado e oval\", como na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244788995/large.jpeg",
+          "alt": "Bate-bico de perfil, pousado em meio a capins finos e secos. A sobrancelha clara contrasta com o alto escuro da cabeça, e a asa tem manchas alaranjadas e pretas.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/142751925"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho do bate-bico é fechado e oval, com um beiral sobre a entrada que lembra uma telha.",
+          "resposta": "📚 Fonte: Sclater & Hudson, Argentine Ornithology (Gutenberg)\nhttps://www.gutenberg.org/ebooks/38956\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 O ninho do bate-bico é fechado e oval, com um beiral sobre a entrada que lembra uma telha.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A abertura é pequena e circular e fica perto do topo. Hudson descreveu a construção, na Argentina, como leve, muito forte e à prova de água.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A abertura é pequena e circular e fica perto do topo. Hudson descreveu a construção, na Argentina, como leve, muito forte e à prova de água.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A abertura é pequena e circular e fica perto do topo. Hudson descreveu a construção, na Argentina, como leve, muito forte e à prova de água.\n\n📚 Fontes:\nSclater & Hudson, Argentine Ornithology (Gutenberg): https://www.gutenberg.org/ebooks/38956\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-04",
+      "categoria": "comportamento",
+      "curto": "O bate-bico costuma se empoleirar com cada pé em uma haste diferente da vegetação do brejo.",
+      "longo": "As hastes ficam separadas e paralelas, e a ave se apoia nas duas ao mesmo tempo.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World – Wren-like Rushbird",
+          "url": "https://birdsoftheworld.org/bow/species/wrlrus1/cur/introduction",
+          "trecho": "perching in emergent vegetation often with the two feet gripping on separate, parallel stalks",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Birds of the World – Wren-like Rushbird. | validador: saiu a comparação repetida do fato 08 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427962919/large.jpg",
+          "alt": "Bate-bico agarrado a uma haste seca no meio de juncos verdes e secos. A barriga é esbranquiçada e as costas são marrons e riscadas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/240229424"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O bate-bico costuma se empoleirar com cada pé em uma haste diferente da vegetação do brejo.",
+          "resposta": "📚 Fonte: Birds of the World – Wren-like Rushbird\nhttps://birdsoftheworld.org/bow/species/wrlrus1/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 O bate-bico costuma se empoleirar com cada pé em uma haste diferente da vegetação do brejo.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As hastes ficam separadas e paralelas, e a ave se apoia nas duas ao mesmo tempo.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As hastes ficam separadas e paralelas, e a ave se apoia nas duas ao mesmo tempo.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As hastes ficam separadas e paralelas, e a ave se apoia nas duas ao mesmo tempo.\n\n📚 Fontes:\nBirds of the World – Wren-like Rushbird: https://birdsoftheworld.org/bow/species/wrlrus1/cur/introduction\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-05",
+      "categoria": "conservacao",
+      "curto": "No Paraná, o bate-bico está na lista estadual de aves ameaçadas, como Em Perigo.",
+      "longo": "A classificação está no Decreto 11.797, de 2018. Na avaliação nacional do ICMBio, a espécie aparece como Menos Preocupante.",
+      "fontes": [
+        {
+          "titulo": "Decreto 11.797/2018 do Paraná",
+          "url": "https://www.normasbrasil.com.br/norma/decreto-11797-2018-pr_369613.html",
+          "trecho": "Phleocryptes melanops (Vieillot, 1817) bate-bico EN",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "\"scientificName\":\"Phleocryptes melanops (Vieillot, 1817)\"… \"status\",\"value\":\"LC\"… \"statusSource\",\"value\":\"Pouco Preocupante\"",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Decreto 11.797/2018 do Paraná. | validador: acrescentada a fonte da avaliação nacional, que faltava (cópia local da lista do SiBBr, item 450503)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626533908/large.jpg",
+          "alt": "Bate-bico de costas, agarrado a uma haste verde inclinada, com a cabeça virada para a direita. Tem sobrancelha clara e larga, bico fino, costas riscadas de preto e cinza e asas com manchas alaranjadas.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343900314"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Paraná, o bate-bico está na lista estadual de aves ameaçadas, como Em Perigo.",
+          "resposta": "📚 Fonte: Decreto 11.797/2018 do Paraná\nhttps://www.normasbrasil.com.br/norma/decreto-11797-2018-pr_369613.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 No Paraná, o bate-bico está na lista estadual de aves ameaçadas, como Em Perigo.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A classificação está no Decreto 11.797, de 2018. Na avaliação nacional do ICMBio, a espécie aparece como Menos Preocupante.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A classificação está no Decreto 11.797, de 2018. Na avaliação nacional do ICMBio, a espécie aparece como Menos Preocupante.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A classificação está no Decreto 11.797, de 2018. Na avaliação nacional do ICMBio, a espécie aparece como Menos Preocupante.\n\n📚 Fontes:\nDecreto 11.797/2018 do Paraná: https://www.normasbrasil.com.br/norma/decreto-11797-2018-pr_369613.html\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-06",
+      "categoria": "aparencia",
+      "curto": "Os ovos do bate-bico são azul-turquesa e pesam, em média, só 2,8 gramas.",
+      "longo": "Eles medem em média 19,6 por 15,5 milímetros, segundo estudo citado no atlas de aves do Chile. A fêmea põe em geral 2 ou 3 ovos, em dias alternados.",
+      "fontes": [
+        {
+          "titulo": "Atlas de las Aves Nidificantes de Chile",
+          "url": "https://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf",
+          "trecho": "de tonalidad turquesa",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Atlas de las Aves Nidificantes de Chile",
+          "url": "https://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf",
+          "trecho": "miden en promedio 19,6 mm de largo y 15,5 mm de ancho, su peso medio alcanza los 2,8 gramos",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Atlas de las Aves Nidificantes de Chile. | validador: peso é a média (2,8 g), não o limite de todos os ovos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367406096/large.jpg",
+          "alt": "Bate-bico pousado entre hastes secas do brejo, com folhas verdes desfocadas à esquerda. Aparecem o alto da cabeça escuro, as costas riscadas e as manchas alaranjadas na asa.\n\nFoto: Guilherme Cameis Freda (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/207700422"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos do bate-bico são azul-turquesa e pesam, em média, só 2,8 gramas.",
+          "resposta": "📚 Fonte: Atlas de las Aves Nidificantes de Chile\nhttps://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 Guilherme Cameis Freda (CC BY-SA)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 Os ovos do bate-bico são azul-turquesa e pesam, em média, só 2,8 gramas.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles medem em média 19,6 por 15,5 milímetros, segundo estudo citado no atlas de aves do Chile. A fêmea põe em geral 2 ou 3 ovos, em dias alternados.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles medem em média 19,6 por 15,5 milímetros, segundo estudo citado no atlas de aves do Chile. A fêmea põe em geral 2 ou 3 ovos, em dias alternados.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles medem em média 19,6 por 15,5 milímetros, segundo estudo citado no atlas de aves do Chile. A fêmea põe em geral 2 ou 3 ovos, em dias alternados.\n\n📚 Fontes:\nAtlas de las Aves Nidificantes de Chile: https://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf\nAtlas de las Aves Nidificantes de Chile: https://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf\n📷 Guilherme Cameis Freda (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-07",
+      "categoria": "reproducao",
+      "curto": "Dois ninhos de bate-bico empilhados, com o de outra ave por cima: a cena foi registrada em um brejo do Peru.",
+      "longo": "Em julho de 2016, pesquisadores viram o ninho em taça do papa-piri (Tachuris rubrigastra) construído sobre o ninho fechado do bate-bico. Empilhar ninhos é raramente relatado em aves.",
+      "fontes": [
+        {
+          "titulo": "Gadek et al., Biotropica (2022)",
+          "url": "https://par.nsf.gov/servlets/purl/10428258",
+          "trecho": "constructed directly on top of a Wren-like Rushbird closed dome nest, which was constructed above a second Wren-like Rushbird nest",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Gadek et al., Biotropica (2022). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244788995/large.jpeg",
+          "alt": "Bate-bico de perfil, pousado em meio a capins finos e secos. A sobrancelha clara contrasta com o alto escuro da cabeça, e a asa tem manchas alaranjadas e pretas.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/142751925"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Dois ninhos de bate-bico empilhados, com o de outra ave por cima: a cena foi registrada em um brejo do Peru.",
+          "resposta": "📚 Fonte: Gadek et al., Biotropica (2022)\nhttps://par.nsf.gov/servlets/purl/10428258\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 Dois ninhos de bate-bico empilhados, com o de outra ave por cima: a cena foi registrada em um brejo do Peru.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Em julho de 2016, pesquisadores viram o ninho em taça do papa-piri (Tachuris rubrigastra) construído sobre o ninho fechado do bate-bico. Empilhar ninhos é raramente relatado em aves.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Em julho de 2016, pesquisadores viram o ninho em taça do papa-piri (Tachuris rubrigastra) construído sobre o ninho fechado do bate-bico. Empilhar ninhos é raramente relatado em aves.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Em julho de 2016, pesquisadores viram o ninho em taça do papa-piri (Tachuris rubrigastra) construído sobre o ninho fechado do bate-bico. Empilhar ninhos é raramente relatado em aves.\n\n📚 Fontes:\nGadek et al., Biotropica (2022): https://par.nsf.gov/servlets/purl/10428258\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-08",
+      "categoria": "ciencia",
+      "curto": "O bate-bico e as corruíras do gênero Cistothorus são um exemplo claro de evolução convergente.",
+      "longo": "Isso quer dizer que a semelhança surgiu em linhagens separadas. O bate-bico é da família Furnariidae e não ergue a cauda, mas lembra essas corruíras no tamanho, na cor e no bico.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World – Wren-like Rushbird",
+          "url": "https://birdsoftheworld.org/bow/species/wrlrus1/cur/introduction",
+          "trecho": "This furnariid is an interesting one, a clear example of convergent evolution with Cistothorus wrens",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Birds of the World – Wren-like Rushbird. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427962919/large.jpg",
+          "alt": "Bate-bico agarrado a uma haste seca no meio de juncos verdes e secos. A barriga é esbranquiçada e as costas são marrons e riscadas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/240229424"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O bate-bico e as corruíras do gênero Cistothorus são um exemplo claro de evolução convergente.",
+          "resposta": "📚 Fonte: Birds of the World – Wren-like Rushbird\nhttps://birdsoftheworld.org/bow/species/wrlrus1/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 O bate-bico e as corruíras do gênero Cistothorus são um exemplo claro de evolução convergente.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso quer dizer que a semelhança surgiu em linhagens separadas. O bate-bico é da família Furnariidae e não ergue a cauda, mas lembra essas corruíras no tamanho, na cor e no bico.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso quer dizer que a semelhança surgiu em linhagens separadas. O bate-bico é da família Furnariidae e não ergue a cauda, mas lembra essas corruíras no tamanho, na cor e no bico.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso quer dizer que a semelhança surgiu em linhagens separadas. O bate-bico é da família Furnariidae e não ergue a cauda, mas lembra essas corruíras no tamanho, na cor e no bico.\n\n📚 Fontes:\nBirds of the World – Wren-like Rushbird: https://birdsoftheworld.org/bow/species/wrlrus1/cur/introduction\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-09",
+      "categoria": "alimentacao",
+      "curto": "O bate-bico caça na beira da água: procura artrópodes, como insetos, na lama e na base úmida das plantas.",
+      "longo": "Boa parte da busca por alimento acontece na margem do brejo. Ele também cata presas empoleirado na vegetação que sai da água.",
+      "fontes": [
+        {
+          "titulo": "Birds of the World – Wren-like Rushbird",
+          "url": "https://birdsoftheworld.org/bow/species/wrlrus1/cur/introduction",
+          "trecho": "forage for arthropods either on the mud adjacent to the marsh, or while perching on emergent vegetation and gleaning food from the moist bases",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Birds of the World – Wren-like Rushbird. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626533908/large.jpg",
+          "alt": "Bate-bico de costas, agarrado a uma haste verde inclinada, com a cabeça virada para a direita. Tem sobrancelha clara e larga, bico fino, costas riscadas de preto e cinza e asas com manchas alaranjadas.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343900314"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O bate-bico caça na beira da água: procura artrópodes, como insetos, na lama e na base úmida das plantas.",
+          "resposta": "📚 Fonte: Birds of the World – Wren-like Rushbird\nhttps://birdsoftheworld.org/bow/species/wrlrus1/cur/introduction\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 O bate-bico caça na beira da água: procura artrópodes, como insetos, na lama e na base úmida das plantas.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Boa parte da busca por alimento acontece na margem do brejo. Ele também cata presas empoleirado na vegetação que sai da água.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Boa parte da busca por alimento acontece na margem do brejo. Ele também cata presas empoleirado na vegetação que sai da água.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Boa parte da busca por alimento acontece na margem do brejo. Ele também cata presas empoleirado na vegetação que sai da água.\n\n📚 Fontes:\nBirds of the World – Wren-like Rushbird: https://birdsoftheworld.org/bow/species/wrlrus1/cur/introduction\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-10",
+      "categoria": "comportamento",
+      "curto": "O voo do bate-bico parece tão fraco que sua longa migração foi chamada de “grande mistério” no século 19.",
+      "longo": "Hudson via a ave esvoaçar poucos metros e cair de novo entre os juncos, nos pampas argentinos. Mesmo assim, ela chegava ali em setembro, vinda de longe.",
+      "fontes": [
+        {
+          "titulo": "Sclater & Hudson, Argentine Ornithology (Gutenberg)",
+          "url": "https://www.gutenberg.org/ebooks/38956",
+          "trecho": "How a bird so feeble on the wing, and retiring in its habits, is able to perform a long, annual migration",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Sclater & Hudson, Argentine Ornithology (Gutenberg). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367406096/large.jpg",
+          "alt": "Bate-bico pousado entre hastes secas do brejo, com folhas verdes desfocadas à esquerda. Aparecem o alto da cabeça escuro, as costas riscadas e as manchas alaranjadas na asa.\n\nFoto: Guilherme Cameis Freda (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/207700422"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O voo do bate-bico parece tão fraco que sua longa migração foi chamada de “grande mistério” no século 19.",
+          "resposta": "📚 Fonte: Sclater & Hudson, Argentine Ornithology (Gutenberg)\nhttps://www.gutenberg.org/ebooks/38956\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 Guilherme Cameis Freda (CC BY-SA)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 O voo do bate-bico parece tão fraco que sua longa migração foi chamada de “grande mistério” no século 19.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Hudson via a ave esvoaçar poucos metros e cair de novo entre os juncos, nos pampas argentinos. Mesmo assim, ela chegava ali em setembro, vinda de longe.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Hudson via a ave esvoaçar poucos metros e cair de novo entre os juncos, nos pampas argentinos. Mesmo assim, ela chegava ali em setembro, vinda de longe.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Hudson via a ave esvoaçar poucos metros e cair de novo entre os juncos, nos pampas argentinos. Mesmo assim, ela chegava ali em setembro, vinda de longe.\n\n📚 Fontes:\nSclater & Hudson, Argentine Ornithology (Gutenberg): https://www.gutenberg.org/ebooks/38956\n📷 Guilherme Cameis Freda (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-11",
+      "categoria": "habitat",
+      "curto": "No litoral do Paraná, populações residentes de bate-bico ocupam só 58 hectares de brejo salino.",
+      "longo": "São duas populações, em brejos no interior de baías. A área equivale a 2,81% dos brejos existentes na região estudada, segundo pesquisa feita entre 1994 e 2015.",
+      "fontes": [
+        {
+          "titulo": "Favretto, dissertação UFPR (2016)",
+          "url": "https://acervodigital.ufpr.br/xmlui/bitstream/handle/1884/43145/R%20-%20D%20-%20MARIO%20ARTHUR%20FAVRETTO.pdf?sequence=3&isAllowed=y",
+          "trecho": "duas de P. melanops (totalizando 58,42 ha) em brejos",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Favretto, dissertação UFPR (2016). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244788995/large.jpeg",
+          "alt": "Bate-bico de perfil, pousado em meio a capins finos e secos. A sobrancelha clara contrasta com o alto escuro da cabeça, e a asa tem manchas alaranjadas e pretas.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/142751925"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No litoral do Paraná, populações residentes de bate-bico ocupam só 58 hectares de brejo salino.",
+          "resposta": "📚 Fonte: Favretto, dissertação UFPR (2016)\nhttps://acervodigital.ufpr.br/xmlui/bitstream/handle/1884/43145/R%20-%20D%20-%20MARIO%20ARTHUR%20FAVRETTO.pdf?sequence=3&isAllowed=y\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 No litoral do Paraná, populações residentes de bate-bico ocupam só 58 hectares de brejo salino.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 São duas populações, em brejos no interior de baías. A área equivale a 2,81% dos brejos existentes na região estudada, segundo pesquisa feita entre 1994 e 2015.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 São duas populações, em brejos no interior de baías. A área equivale a 2,81% dos brejos existentes na região estudada, segundo pesquisa feita entre 1994 e 2015.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 São duas populações, em brejos no interior de baías. A área equivale a 2,81% dos brejos existentes na região estudada, segundo pesquisa feita entre 1994 e 2015.\n\n📚 Fontes:\nFavretto, dissertação UFPR (2016): https://acervodigital.ufpr.br/xmlui/bitstream/handle/1884/43145/R%20-%20D%20-%20MARIO%20ARTHUR%20FAVRETTO.pdf?sequence=3&isAllowed=y\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-12",
+      "categoria": "reproducao",
+      "curto": "A lama ajuda a colar o ninho do bate-bico nos juncos escorregadios.",
+      "longo": "O barro é misturado com material de planta macerado. Segundo o atlas de aves do Chile, a técnica só é conhecida no gênero Phleocryptes, o do bate-bico.",
+      "fontes": [
+        {
+          "titulo": "Atlas de las Aves Nidificantes de Chile",
+          "url": "https://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf",
+          "trecho": "técnica conocida solo para aves del género Phleocryptes",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Atlas de las Aves Nidificantes de Chile. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427962919/large.jpg",
+          "alt": "Bate-bico agarrado a uma haste seca no meio de juncos verdes e secos. A barriga é esbranquiçada e as costas são marrons e riscadas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/240229424"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A lama ajuda a colar o ninho do bate-bico nos juncos escorregadios.",
+          "resposta": "📚 Fonte: Atlas de las Aves Nidificantes de Chile\nhttps://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 A lama ajuda a colar o ninho do bate-bico nos juncos escorregadios.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O barro é misturado com material de planta macerado. Segundo o atlas de aves do Chile, a técnica só é conhecida no gênero Phleocryptes, o do bate-bico.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O barro é misturado com material de planta macerado. Segundo o atlas de aves do Chile, a técnica só é conhecida no gênero Phleocryptes, o do bate-bico.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O barro é misturado com material de planta macerado. Segundo o atlas de aves do Chile, a técnica só é conhecida no gênero Phleocryptes, o do bate-bico.\n\n📚 Fontes:\nAtlas de las Aves Nidificantes de Chile: https://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-13",
+      "categoria": "ciencia",
+      "curto": "De 245 ninhos de bate-bico acompanhados na Argentina, só 14% tiveram sucesso.",
+      "longo": "Outros 43% foram abandonados ainda na construção e 38% foram atacados por predadores. O estudo foi feito em áreas úmidas dos pampas, entre 2013 e 2015.",
+      "fontes": [
+        {
+          "titulo": "Chiaradia et al., Wilson J. Ornithology (2017)",
+          "url": "https://ri.conicet.gov.ar/handle/11336/64115",
+          "trecho": "43% of them were abandoned during building, 38% of nests were depredated, 14% of nests (n = 33) were successful",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Chiaradia et al., Wilson J. Ornithology (2017). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626533908/large.jpg",
+          "alt": "Bate-bico de costas, agarrado a uma haste verde inclinada, com a cabeça virada para a direita. Tem sobrancelha clara e larga, bico fino, costas riscadas de preto e cinza e asas com manchas alaranjadas.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343900314"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 De 245 ninhos de bate-bico acompanhados na Argentina, só 14% tiveram sucesso.",
+          "resposta": "📚 Fonte: Chiaradia et al., Wilson J. Ornithology (2017)\nhttps://ri.conicet.gov.ar/handle/11336/64115\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 De 245 ninhos de bate-bico acompanhados na Argentina, só 14% tiveram sucesso.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros 43% foram abandonados ainda na construção e 38% foram atacados por predadores. O estudo foi feito em áreas úmidas dos pampas, entre 2013 e 2015.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros 43% foram abandonados ainda na construção e 38% foram atacados por predadores. O estudo foi feito em áreas úmidas dos pampas, entre 2013 e 2015.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Outros 43% foram abandonados ainda na construção e 38% foram atacados por predadores. O estudo foi feito em áreas úmidas dos pampas, entre 2013 e 2015.\n\n📚 Fontes:\nChiaradia et al., Wilson J. Ornithology (2017): https://ri.conicet.gov.ar/handle/11336/64115\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-14",
+      "categoria": "conservacao",
+      "curto": "Quando o brejo secou, 90% dos ninhos ativos de bate-bico fracassaram, em um estudo feito na Argentina.",
+      "longo": "Dos ninhos perdidos, 75% foram predados e 25%, abandonados. A seca encerrou de forma abrupta a temporada de reprodução.",
+      "fontes": [
+        {
+          "titulo": "Chiaradia et al., Wilson J. Ornithology (2017)",
+          "url": "https://ri.conicet.gov.ar/handle/11336/64115",
+          "trecho": "90% of active nests failed (75% depredated and 25% abandoned) when the wetland was dried",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Chiaradia et al., Wilson J. Ornithology (2017). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367406096/large.jpg",
+          "alt": "Bate-bico pousado entre hastes secas do brejo, com folhas verdes desfocadas à esquerda. Aparecem o alto da cabeça escuro, as costas riscadas e as manchas alaranjadas na asa.\n\nFoto: Guilherme Cameis Freda (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/207700422"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando o brejo secou, 90% dos ninhos ativos de bate-bico fracassaram, em um estudo feito na Argentina.",
+          "resposta": "📚 Fonte: Chiaradia et al., Wilson J. Ornithology (2017)\nhttps://ri.conicet.gov.ar/handle/11336/64115\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 Guilherme Cameis Freda (CC BY-SA)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 Quando o brejo secou, 90% dos ninhos ativos de bate-bico fracassaram, em um estudo feito na Argentina.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Dos ninhos perdidos, 75% foram predados e 25%, abandonados. A seca encerrou de forma abrupta a temporada de reprodução.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Dos ninhos perdidos, 75% foram predados e 25%, abandonados. A seca encerrou de forma abrupta a temporada de reprodução.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Dos ninhos perdidos, 75% foram predados e 25%, abandonados. A seca encerrou de forma abrupta a temporada de reprodução.\n\n📚 Fontes:\nChiaradia et al., Wilson J. Ornithology (2017): https://ri.conicet.gov.ar/handle/11336/64115\n📷 Guilherme Cameis Freda (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-15",
+      "categoria": "cultura",
+      "curto": "O nome científico do bate-bico, Phleocryptes, quer dizer “que se esconde no junco”.",
+      "longo": "Vem do grego: phaleös, junco, e kruptës, que se esconde.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – bate-bico",
+          "url": "https://www.wikiaves.com.br/wiki/bate-bico",
+          "trecho": "(Pássaro) que se esconde no junco",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: WikiAves – bate-bico. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244788995/large.jpeg",
+          "alt": "Bate-bico de perfil, pousado em meio a capins finos e secos. A sobrancelha clara contrasta com o alto escuro da cabeça, e a asa tem manchas alaranjadas e pretas.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/142751925"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico do bate-bico, Phleocryptes, quer dizer “que se esconde no junco”.",
+          "resposta": "📚 Fonte: WikiAves – bate-bico\nhttps://www.wikiaves.com.br/wiki/bate-bico\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 O nome científico do bate-bico, Phleocryptes, quer dizer “que se esconde no junco”.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Vem do grego: phaleös, junco, e kruptës, que se esconde.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Vem do grego: phaleös, junco, e kruptës, que se esconde.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Vem do grego: phaleös, junco, e kruptës, que se esconde.\n\n📚 Fontes:\nWikiAves – bate-bico: https://www.wikiaves.com.br/wiki/bate-bico\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-16",
+      "categoria": "reproducao",
+      "curto": "No bate-bico, macho e fêmea dividem as tarefas: constroem o ninho, chocam os ovos e cuidam dos filhotes.",
+      "longo": "A informação está no atlas de aves que se reproduzem no Chile. Na Argentina, um estudo mediu cerca de 18 dias de incubação e 16 dias de filhotes no ninho.",
+      "fontes": [
+        {
+          "titulo": "Atlas de las Aves Nidificantes de Chile",
+          "url": "https://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf",
+          "trecho": "Ambos sexos se encargan de construir el nido, y también de la incubación y atención de los pichones",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Chiaradia et al., Wilson J. Ornithology (2017)",
+          "url": "https://ri.conicet.gov.ar/handle/11336/64115",
+          "trecho": "incubation and chick-rearing periods of 18 ± 1.63 days and 16 ± 0.50 days",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Atlas de las Aves Nidificantes de Chile; Chiaradia et al., Wilson J. Ornithology (2017). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427962919/large.jpg",
+          "alt": "Bate-bico agarrado a uma haste seca no meio de juncos verdes e secos. A barriga é esbranquiçada e as costas são marrons e riscadas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/240229424"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No bate-bico, macho e fêmea dividem as tarefas: constroem o ninho, chocam os ovos e cuidam dos filhotes.",
+          "resposta": "📚 Fonte: Atlas de las Aves Nidificantes de Chile\nhttps://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 No bate-bico, macho e fêmea dividem as tarefas: constroem o ninho, chocam os ovos e cuidam dos filhotes.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação está no atlas de aves que se reproduzem no Chile. Na Argentina, um estudo mediu cerca de 18 dias de incubação e 16 dias de filhotes no ninho.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação está no atlas de aves que se reproduzem no Chile. Na Argentina, um estudo mediu cerca de 18 dias de incubação e 16 dias de filhotes no ninho.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação está no atlas de aves que se reproduzem no Chile. Na Argentina, um estudo mediu cerca de 18 dias de incubação e 16 dias de filhotes no ninho.\n\n📚 Fontes:\nAtlas de las Aves Nidificantes de Chile: https://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf\nChiaradia et al., Wilson J. Ornithology (2017): https://ri.conicet.gov.ar/handle/11336/64115\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-17",
+      "categoria": "habitat",
+      "curto": "O piri cobre só de 10 a 20% de um brejo em Guaratuba (PR), mas sustenta cerca de 60% dos ninhos de bate-bico.",
+      "longo": "Foram analisados 160 ninhos da espécie. A planta também foi a mais usada como material de construção, o que indica que a ave a seleciona.",
+      "fontes": [
+        {
+          "titulo": "Nidificação em brejos salinos, Unesp (resumo)",
+          "url": "https://educapes.capes.gov.br/handle/11449/239318?mode=full",
+          "trecho": "cerca de 60% dos ninhos de bate-bico (n = 160) e 80% dos ninhos do papa-piri (n = 102) estavam fixos em piri",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Nidificação em brejos salinos, Unesp (resumo). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626533908/large.jpg",
+          "alt": "Bate-bico de costas, agarrado a uma haste verde inclinada, com a cabeça virada para a direita. Tem sobrancelha clara e larga, bico fino, costas riscadas de preto e cinza e asas com manchas alaranjadas.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/343900314"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O piri cobre só de 10 a 20% de um brejo em Guaratuba (PR), mas sustenta cerca de 60% dos ninhos de bate-bico.",
+          "resposta": "📚 Fonte: Nidificação em brejos salinos, Unesp (resumo)\nhttps://educapes.capes.gov.br/handle/11449/239318?mode=full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 O piri cobre só de 10 a 20% de um brejo em Guaratuba (PR), mas sustenta cerca de 60% dos ninhos de bate-bico.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram analisados 160 ninhos da espécie. A planta também foi a mais usada como material de construção, o que indica que a ave a seleciona.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram analisados 160 ninhos da espécie. A planta também foi a mais usada como material de construção, o que indica que a ave a seleciona.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram analisados 160 ninhos da espécie. A planta também foi a mais usada como material de construção, o que indica que a ave a seleciona.\n\n📚 Fontes:\nNidificação em brejos salinos, Unesp (resumo): https://educapes.capes.gov.br/handle/11449/239318?mode=full\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-18",
+      "categoria": "aparencia",
+      "curto": "Uma sobrancelha branca e larga se destaca na cabeça marrom do bate-bico, ave de 12 a 13 centímetros.",
+      "longo": "Ele pesa entre 11 e 16 gramas. As costas são escuras e riscadas, e a cauda é curta e rígida.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – bate-bico",
+          "url": "https://www.wikiaves.com.br/wiki/bate-bico",
+          "trecho": "A cabeça é marrom escura com uma ampla sobrancelha branca",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: WikiAves – bate-bico. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367406096/large.jpg",
+          "alt": "Bate-bico pousado entre hastes secas do brejo, com folhas verdes desfocadas à esquerda. Aparecem o alto da cabeça escuro, as costas riscadas e as manchas alaranjadas na asa.\n\nFoto: Guilherme Cameis Freda (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/207700422"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma sobrancelha branca e larga se destaca na cabeça marrom do bate-bico, ave de 12 a 13 centímetros.",
+          "resposta": "📚 Fonte: WikiAves – bate-bico\nhttps://www.wikiaves.com.br/wiki/bate-bico\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 Guilherme Cameis Freda (CC BY-SA)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 Uma sobrancelha branca e larga se destaca na cabeça marrom do bate-bico, ave de 12 a 13 centímetros.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele pesa entre 11 e 16 gramas. As costas são escuras e riscadas, e a cauda é curta e rígida.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele pesa entre 11 e 16 gramas. As costas são escuras e riscadas, e a cauda é curta e rígida.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele pesa entre 11 e 16 gramas. As costas são escuras e riscadas, e a cauda é curta e rígida.\n\n📚 Fontes:\nWikiAves – bate-bico: https://www.wikiaves.com.br/wiki/bate-bico\n📷 Guilherme Cameis Freda (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-19",
+      "categoria": "comportamento",
+      "curto": "Na baía de Guaratuba (PR), nem todo bate-bico migra, e os que migram se dividem em dois grupos.",
+      "longo": "Um grupo aparece pelo menos entre julho e setembro; o outro, entre outubro e abril. A conclusão veio de censos e do acompanhamento de aves anilhadas.",
+      "fontes": [
+        {
+          "titulo": "Favretto, dissertação UFPR (2016)",
+          "url": "https://acervodigital.ufpr.br/xmlui/bitstream/handle/1884/43145/R%20-%20D%20-%20MARIO%20ARTHUR%20FAVRETTO.pdf?sequence=3&isAllowed=y",
+          "trecho": "nem todos os indivíduos da população migram, mas todos os que migram deixam a região após se reproduzirem",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Favretto, dissertação UFPR (2016). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244788995/large.jpeg",
+          "alt": "Bate-bico de perfil, pousado em meio a capins finos e secos. A sobrancelha clara contrasta com o alto escuro da cabeça, e a asa tem manchas alaranjadas e pretas.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/142751925"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na baía de Guaratuba (PR), nem todo bate-bico migra, e os que migram se dividem em dois grupos.",
+          "resposta": "📚 Fonte: Favretto, dissertação UFPR (2016)\nhttps://acervodigital.ufpr.br/xmlui/bitstream/handle/1884/43145/R%20-%20D%20-%20MARIO%20ARTHUR%20FAVRETTO.pdf?sequence=3&isAllowed=y\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 Na baía de Guaratuba (PR), nem todo bate-bico migra, e os que migram se dividem em dois grupos.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Um grupo aparece pelo menos entre julho e setembro; o outro, entre outubro e abril. A conclusão veio de censos e do acompanhamento de aves anilhadas.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Um grupo aparece pelo menos entre julho e setembro; o outro, entre outubro e abril. A conclusão veio de censos e do acompanhamento de aves anilhadas.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Um grupo aparece pelo menos entre julho e setembro; o outro, entre outubro e abril. A conclusão veio de censos e do acompanhamento de aves anilhadas.\n\n📚 Fontes:\nFavretto, dissertação UFPR (2016): https://acervodigital.ufpr.br/xmlui/bitstream/handle/1884/43145/R%20-%20D%20-%20MARIO%20ARTHUR%20FAVRETTO.pdf?sequence=3&isAllowed=y\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "bate-bico-20",
+      "categoria": "conservacao",
+      "curto": "A drenagem e a poluição das áreas úmidas são a principal causa do declínio do bate-bico, segundo o atlas de aves do Chile.",
+      "longo": "O texto lembra que as áreas úmidas são um ambiente indispensável para a espécie.",
+      "fontes": [
+        {
+          "titulo": "Atlas de las Aves Nidificantes de Chile",
+          "url": "https://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf",
+          "trecho": "La principal causa de la declinación de los trabajadores es el drenado y contaminación de humedales",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Afirmações conferidas no texto da fonte aberta: Atlas de las Aves Nidificantes de Chile. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427962919/large.jpg",
+          "alt": "Bate-bico agarrado a uma haste seca no meio de juncos verdes e secos. A barriga é esbranquiçada e as costas são marrons e riscadas.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/240229424"
+        },
+        "bluesky": {
+          "principal": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A drenagem e a poluição das áreas úmidas são a principal causa do declínio do bate-bico, segundo o atlas de aves do Chile.",
+          "resposta": "📚 Fonte: Atlas de las Aves Nidificantes de Chile\nhttps://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/11812\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Bate-bico (Phleocryptes melanops)\n\n💡 A drenagem e a poluição das áreas úmidas são a principal causa do declínio do bate-bico, segundo o atlas de aves do Chile.",
+        "threads": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O texto lembra que as áreas úmidas são um ambiente indispensável para a espécie.",
+        "mastodon": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O texto lembra que as áreas úmidas são um ambiente indispensável para a espécie.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Bate-bico\n🔬 Phleocryptes melanops\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O texto lembra que as áreas úmidas são um ambiente indispensável para a espécie.\n\n📚 Fontes:\nAtlas de las Aves Nidificantes de Chile: https://www.redobservadores.cl/wp-content/uploads/2024/07/Trabajador.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "ids": {
+    "jbrj": "227128",
+    "inaturalist": 11812,
+    "wikidata": "Q959141"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 14.6,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Phleocryptes melanops)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área úmida",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Phleocryptes melanops)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

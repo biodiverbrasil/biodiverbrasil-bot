@@ -1,0 +1,777 @@
+{
+  "id": "bonito-cachorro-rochei",
+  "nome": "bonito-cachorro",
+  "artigo": "o",
+  "cientifico": "Auxis rochei",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "judeu",
+    "cavala"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "DD",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Dados Insuficientes (DD) na avaliação nacional do ICMBio de 2012, conferida na cópia local da lista do SiBBr (id 446315). DÚVIDA: a espécie não aparece na planilha especies-dd-2026.xlsx nem na de quase ameaçadas, então pode ter sido reavaliada; não achei a categoria nova. Não consta da Portaria MMA 1.667/2026. A IUCN dá LC (2022, via FishBase). Ocorrência: o manual da ICCAT cita estudo genético segundo o qual A. rochei só viveria no Mediterrâneo e no Atlântico Norte; o mesmo manual lista nomes brasileiros, e a espécie está na lista de fauna de SP (Decreto 63.853/2018). Nome: o lote trazia \"Judeu\", que a ICCAT dá para Portugal e Madeira; para o Brasil ela dá \"Bonito-cachorro, Cavala\". Como bonito-cachorro.json já é Auxis thazard, o id leva o epíteto."
+  },
+  "fotos": [],
+  "fatos": [
+    {
+      "id": "bonito-cachorro-rochei-01",
+      "categoria": "comportamento",
+      "curto": "O pequeno atum Auxis rochei nunca parou de nadar nas observações de um estudo feito no Havaí.",
+      "longo": "A velocidade típica foi de 2,19 vezes o comprimento do corpo por segundo, a maior entre as espécies comparadas no estudo, de 1973.",
+      "fontes": [
+        {
+          "titulo": "Fishery Bulletin 1973 (Magnuson)",
+          "url": "https://swfsc-publications.fisheries.noaa.gov/publications/CR/1973/7323.PDF",
+          "trecho": "species ever stopped swimming",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Fishery Bulletin 1973 (Magnuson)",
+          "url": "https://swfsc-publications.fisheries.noaa.gov/publications/CR/1973/7323.PDF",
+          "trecho": "2.19 llsec for the bullet mackerel",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto do PDF com erros de OCR (\"llsec\" = l/sec)."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O pequeno atum Auxis rochei nunca parou de nadar nas observações de um estudo feito no Havaí.",
+          "resposta": "📚 Fonte: Fishery Bulletin 1973 (Magnuson)\nhttps://swfsc-publications.fisheries.noaa.gov/publications/CR/1973/7323.PDF\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 O pequeno atum Auxis rochei nunca parou de nadar nas observações de um estudo feito no Havaí.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A velocidade típica foi de 2,19 vezes o comprimento do corpo por segundo, a maior entre as espécies comparadas no estudo, de 1973.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A velocidade típica foi de 2,19 vezes o comprimento do corpo por segundo, a maior entre as espécies comparadas no estudo, de 1973.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A velocidade típica foi de 2,19 vezes o comprimento do corpo por segundo, a maior entre as espécies comparadas no estudo, de 1973.\n\n📚 Fontes:\nFishery Bulletin 1973 (Magnuson): https://swfsc-publications.fisheries.noaa.gov/publications/CR/1973/7323.PDF\nFishery Bulletin 1973 (Magnuson): https://swfsc-publications.fisheries.noaa.gov/publications/CR/1973/7323.PDF\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-02",
+      "categoria": "alimentacao",
+      "curto": "Com 5 milímetros, a larva do bonito-cachorro Auxis rochei já come larvas de outros peixes.",
+      "longo": "Um estudo no Mediterrâneo descreve as larvas de 2 a 7 milímetros como predadoras muito ativas, que comem de dia. Boca e dentes se formam cedo.",
+      "fontes": [
+        {
+          "titulo": "Marine Ecology Progress Series 2008 (resumo)",
+          "url": "https://int-res.com/abstracts/meps/v353/p243-254",
+          "trecho": "larvae with lengths ≥5 mm preferred appendicularians and fish larvae",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Marine Ecology Progress Series 2008 (resumo)",
+          "url": "https://int-res.com/abstracts/meps/v353/p243-254",
+          "trecho": "larvae from 2 to 7 mm long are diurnal feeders and highly active predators",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido só o resumo."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Com 5 milímetros, a larva do bonito-cachorro Auxis rochei já come larvas de outros peixes.",
+          "resposta": "📚 Fonte: Marine Ecology Progress Series 2008 (resumo)\nhttps://int-res.com/abstracts/meps/v353/p243-254\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 Com 5 milímetros, a larva do bonito-cachorro Auxis rochei já come larvas de outros peixes.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Um estudo no Mediterrâneo descreve as larvas de 2 a 7 milímetros como predadoras muito ativas, que comem de dia. Boca e dentes se formam cedo.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Um estudo no Mediterrâneo descreve as larvas de 2 a 7 milímetros como predadoras muito ativas, que comem de dia. Boca e dentes se formam cedo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Um estudo no Mediterrâneo descreve as larvas de 2 a 7 milímetros como predadoras muito ativas, que comem de dia. Boca e dentes se formam cedo.\n\n📚 Fontes:\nMarine Ecology Progress Series 2008 (resumo): https://int-res.com/abstracts/meps/v353/p243-254\nMarine Ecology Progress Series 2008 (resumo): https://int-res.com/abstracts/meps/v353/p243-254\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-03",
+      "categoria": "conservacao",
+      "curto": "No Mediterrâneo central, sobraram só 8% da quantidade original do atum Auxis rochei, estima um estudo.",
+      "longo": "A avaliação, de 2026, usou 508 peixes e dados de desembarque de 1996 a 2022. Ela achou 42% de jovens na captura e recomenda reduzir a pesca.",
+      "fontes": [
+        {
+          "titulo": "Acta Ichthyologica et Piscatoria 2026 (resumo)",
+          "url": "https://doaj.org/article/8668094d135044edaa261732d019157e",
+          "trecho": "is critically overfished, with current biomass at only 8% of unexploited levels",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Acta Ichthyologica et Piscatoria 2026 (resumo)",
+          "url": "https://doaj.org/article/8668094d135044edaa261732d019157e",
+          "trecho": "42% of the catch were immature juveniles",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido só o resumo. \"Quantidade original\" = biomassa sem pesca (B/B0)."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No Mediterrâneo central, sobraram só 8% da quantidade original do atum Auxis rochei, estima um estudo.",
+          "resposta": "📚 Fonte: Acta Ichthyologica et Piscatoria 2026 (resumo)\nhttps://doaj.org/article/8668094d135044edaa261732d019157e\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 No Mediterrâneo central, sobraram só 8% da quantidade original do atum Auxis rochei, estima um estudo.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A avaliação, de 2026, usou 508 peixes e dados de desembarque de 1996 a 2022. Ela achou 42% de jovens na captura e recomenda reduzir a pesca.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A avaliação, de 2026, usou 508 peixes e dados de desembarque de 1996 a 2022. Ela achou 42% de jovens na captura e recomenda reduzir a pesca.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A avaliação, de 2026, usou 508 peixes e dados de desembarque de 1996 a 2022. Ela achou 42% de jovens na captura e recomenda reduzir a pesca.\n\n📚 Fontes:\nActa Ichthyologica et Piscatoria 2026 (resumo): https://doaj.org/article/8668094d135044edaa261732d019157e\nActa Ichthyologica et Piscatoria 2026 (resumo): https://doaj.org/article/8668094d135044edaa261732d019157e\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-04",
+      "categoria": "aparencia",
+      "curto": "O corpo do Auxis rochei é quase todo sem escamas: elas ficam numa faixa chamada corselete.",
+      "longo": "No Auxis rochei essa faixa é larga na parte de trás, em geral com 10 a 15 escamas sob a segunda nadadeira dorsal.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "Body naked, except for the corselet which is well developed",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "more than 6 scales wide under second dorsal fin origin, usually 10 to 15",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O corpo do Auxis rochei é quase todo sem escamas: elas ficam numa faixa chamada corselete.",
+          "resposta": "📚 Fonte: ICCAT Manual – Bullet tuna\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 O corpo do Auxis rochei é quase todo sem escamas: elas ficam numa faixa chamada corselete.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No Auxis rochei essa faixa é larga na parte de trás, em geral com 10 a 15 escamas sob a segunda nadadeira dorsal.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No Auxis rochei essa faixa é larga na parte de trás, em geral com 10 a 15 escamas sob a segunda nadadeira dorsal.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No Auxis rochei essa faixa é larga na parte de trás, em geral com 10 a 15 escamas sob a segunda nadadeira dorsal.\n\n📚 Fontes:\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-05",
+      "categoria": "cultura",
+      "curto": "Um teste de DNA achou o bonito-cachorro Auxis rochei usado como substituto em produtos de atum em Taiwan.",
+      "longo": "O estudo, de 2021, sequenciou enlatados vendidos como atum, inclusive ração para gatos. Cerca de 63% das amostras tinham atuns do gênero Thunnus ou bonito-listrado.",
+      "fontes": [
+        {
+          "titulo": "Foods 2021",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8623642/",
+          "trecho": "are all used as substitutes for legitimate tuna products",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Foods 2021",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8623642/",
+          "trecho": "63.33% of investigated samples are true canned tuna",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Várias sequências empatam entre A. thazard e A. rochei na tabela; o resumo cita as duas espécies como substitutas."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Um teste de DNA achou o bonito-cachorro Auxis rochei usado como substituto em produtos de atum em Taiwan.",
+          "resposta": "📚 Fonte: Foods 2021\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8623642/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 Um teste de DNA achou o bonito-cachorro Auxis rochei usado como substituto em produtos de atum em Taiwan.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo, de 2021, sequenciou enlatados vendidos como atum, inclusive ração para gatos. Cerca de 63% das amostras tinham atuns do gênero Thunnus ou bonito-listrado.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo, de 2021, sequenciou enlatados vendidos como atum, inclusive ração para gatos. Cerca de 63% das amostras tinham atuns do gênero Thunnus ou bonito-listrado.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo, de 2021, sequenciou enlatados vendidos como atum, inclusive ração para gatos. Cerca de 63% das amostras tinham atuns do gênero Thunnus ou bonito-listrado.\n\n📚 Fontes:\nFoods 2021: https://pmc.ncbi.nlm.nih.gov/articles/PMC8623642/\nFoods 2021: https://pmc.ncbi.nlm.nih.gov/articles/PMC8623642/\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-06",
+      "categoria": "recorde",
+      "curto": "Auxis rochei é um dos menores peixes da família dos atuns e cavalas: em geral tem 35 centímetros.",
+      "longo": "No Atlântico leste, o maior registro citado pela comissão internacional do atum (ICCAT) é de 51 centímetros, medidos até a forquilha da cauda.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "considered one of the smallest members of the Scombridae family",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "maximum size is 51 cm fork length",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Auxis rochei é um dos menores peixes da família dos atuns e cavalas: em geral tem 35 centímetros.",
+          "resposta": "📚 Fonte: ICCAT Manual – Bullet tuna\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 Auxis rochei é um dos menores peixes da família dos atuns e cavalas: em geral tem 35 centímetros.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No Atlântico leste, o maior registro citado pela comissão internacional do atum (ICCAT) é de 51 centímetros, medidos até a forquilha da cauda.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No Atlântico leste, o maior registro citado pela comissão internacional do atum (ICCAT) é de 51 centímetros, medidos até a forquilha da cauda.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No Atlântico leste, o maior registro citado pela comissão internacional do atum (ICCAT) é de 51 centímetros, medidos até a forquilha da cauda.\n\n📚 Fontes:\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-07",
+      "categoria": "reproducao",
+      "curto": "Cada desova do bonito-cachorro Auxis rochei solta em média 234 mil ovos no Mediterrâneo.",
+      "longo": "A mesma fêmea desova mais de uma vez, porque os ovos amadurecem em etapas. Eles flutuam e medem menos de 1 milímetro.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "average fecundity reported for the species is 233,941 oocytes by spawning batch",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "Eggs are pelagic, 0.82 mm-0.88 mm in diameter",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Cada desova do bonito-cachorro Auxis rochei solta em média 234 mil ovos no Mediterrâneo.",
+          "resposta": "📚 Fonte: ICCAT Manual – Bullet tuna\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 Cada desova do bonito-cachorro Auxis rochei solta em média 234 mil ovos no Mediterrâneo.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A mesma fêmea desova mais de uma vez, porque os ovos amadurecem em etapas. Eles flutuam e medem menos de 1 milímetro.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A mesma fêmea desova mais de uma vez, porque os ovos amadurecem em etapas. Eles flutuam e medem menos de 1 milímetro.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A mesma fêmea desova mais de uma vez, porque os ovos amadurecem em etapas. Eles flutuam e medem menos de 1 milímetro.\n\n📚 Fontes:\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-08",
+      "categoria": "ciencia",
+      "curto": "Dados sobre o bonito-cachorro Auxis rochei costumam vir misturados com os de um peixe irmão, Auxis thazard.",
+      "longo": "No Atlântico, a pesca em geral não separa as duas espécies nos registros. Alguns autores chegaram a tratá-las como uma só.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "catches of Auxis are usually not identified at species level",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "in the belief that there was only a single worldwide species",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Dados sobre o bonito-cachorro Auxis rochei costumam vir misturados com os de um peixe irmão, Auxis thazard.",
+          "resposta": "📚 Fonte: ICCAT Manual – Bullet tuna\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 Dados sobre o bonito-cachorro Auxis rochei costumam vir misturados com os de um peixe irmão, Auxis thazard.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No Atlântico, a pesca em geral não separa as duas espécies nos registros. Alguns autores chegaram a tratá-las como uma só.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No Atlântico, a pesca em geral não separa as duas espécies nos registros. Alguns autores chegaram a tratá-las como uma só.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No Atlântico, a pesca em geral não separa as duas espécies nos registros. Alguns autores chegaram a tratá-las como uma só.\n\n📚 Fontes:\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-09",
+      "categoria": "aparencia",
+      "curto": "A cabeça do Auxis rochei é roxa ou quase preta, e o dorso tem 15 ou mais listras escuras onduladas.",
+      "longo": "O dorso tem brilho azulado e a barriga é branca, sem manchas. As nadadeiras do peito e da barriga são roxas, com o lado de dentro preto.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "turning to deep purple or almost black on the head",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "Pattern of 15 or more dark bars or wavy lines",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A cabeça do Auxis rochei é roxa ou quase preta, e o dorso tem 15 ou mais listras escuras onduladas.",
+          "resposta": "📚 Fonte: ICCAT Manual – Bullet tuna\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 A cabeça do Auxis rochei é roxa ou quase preta, e o dorso tem 15 ou mais listras escuras onduladas.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O dorso tem brilho azulado e a barriga é branca, sem manchas. As nadadeiras do peito e da barriga são roxas, com o lado de dentro preto.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O dorso tem brilho azulado e a barriga é branca, sem manchas. As nadadeiras do peito e da barriga são roxas, com o lado de dentro preto.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O dorso tem brilho azulado e a barriga é branca, sem manchas. As nadadeiras do peito e da barriga são roxas, com o lado de dentro preto.\n\n📚 Fontes:\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-10",
+      "categoria": "comportamento",
+      "curto": "O bonito-cachorro Auxis rochei forma grandes cardumes com peixes do mesmo tamanho.",
+      "longo": "Ele muitas vezes se mistura no mesmo cardume com outra espécie, Auxis thazard, também chamada de bonito-cachorro no Brasil.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "This species forms large schools of similarly sized individuals. It often mixes with Auxis thazard in the same school",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O bonito-cachorro Auxis rochei forma grandes cardumes com peixes do mesmo tamanho.",
+          "resposta": "📚 Fonte: ICCAT Manual – Bullet tuna\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 O bonito-cachorro Auxis rochei forma grandes cardumes com peixes do mesmo tamanho.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele muitas vezes se mistura no mesmo cardume com outra espécie, Auxis thazard, também chamada de bonito-cachorro no Brasil.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele muitas vezes se mistura no mesmo cardume com outra espécie, Auxis thazard, também chamada de bonito-cachorro no Brasil.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele muitas vezes se mistura no mesmo cardume com outra espécie, Auxis thazard, também chamada de bonito-cachorro no Brasil.\n\n📚 Fontes:\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-11",
+      "categoria": "habitat",
+      "curto": "Entre as larvas de atuns estudadas, a do Auxis rochei tolera a maior faixa de temperatura: de 21,6 a 30,5 °C.",
+      "longo": "O melhor para elas fica entre 27 e 27,9 °C. A espécie vive em águas quentes e tem presença sazonal perto da costa.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "(the widest among studied tuna species)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Entre as larvas de atuns estudadas, a do Auxis rochei tolera a maior faixa de temperatura: de 21,6 a 30,5 °C.",
+          "resposta": "📚 Fonte: ICCAT Manual – Bullet tuna\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 Entre as larvas de atuns estudadas, a do Auxis rochei tolera a maior faixa de temperatura: de 21,6 a 30,5 °C.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O melhor para elas fica entre 27 e 27,9 °C. A espécie vive em águas quentes e tem presença sazonal perto da costa.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O melhor para elas fica entre 27 e 27,9 °C. A espécie vive em águas quentes e tem presença sazonal perto da costa.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O melhor para elas fica entre 27 e 27,9 °C. A espécie vive em águas quentes e tem presença sazonal perto da costa.\n\n📚 Fontes:\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-12",
+      "categoria": "aparencia",
+      "curto": "O bonito-cachorro Auxis rochei não tem bexiga natatória, a bolsa de gás que ajuda muitos peixes a flutuar.",
+      "longo": "Um estudo de 1973 comparou parentes dos atuns e notou que os mais densos, como ele, não têm essa bolsa. Nadar dá a sustentação que impede esses peixes de afundar.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "Swim bladder absent",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Fishery Bulletin 1973 (Magnuson)",
+          "url": "https://swfsc-publications.fisheries.noaa.gov/publications/CR/1973/7323.PDF",
+          "trecho": "have no gas bladder",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A função da bexiga natatória é conhecimento geral de apoio."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O bonito-cachorro Auxis rochei não tem bexiga natatória, a bolsa de gás que ajuda muitos peixes a flutuar.",
+          "resposta": "📚 Fonte: ICCAT Manual – Bullet tuna\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 O bonito-cachorro Auxis rochei não tem bexiga natatória, a bolsa de gás que ajuda muitos peixes a flutuar.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Um estudo de 1973 comparou parentes dos atuns e notou que os mais densos, como ele, não têm essa bolsa. Nadar dá a sustentação que impede esses peixes de afundar.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Um estudo de 1973 comparou parentes dos atuns e notou que os mais densos, como ele, não têm essa bolsa. Nadar dá a sustentação que impede esses peixes de afundar.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Um estudo de 1973 comparou parentes dos atuns e notou que os mais densos, como ele, não têm essa bolsa. Nadar dá a sustentação que impede esses peixes de afundar.\n\n📚 Fontes:\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\nFishery Bulletin 1973 (Magnuson): https://swfsc-publications.fisheries.noaa.gov/publications/CR/1973/7323.PDF\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-13",
+      "categoria": "conservacao",
+      "curto": "No nordeste do Atlântico, o tamanho médio do Auxis rochei pescado caiu de 49 para menos de 35 centímetros.",
+      "longo": "A queda foi medida entre 1995 e 2019. O manual da comissão internacional do atum (ICCAT) reúne esses dados.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "from 49 cm (SD = 1.86 cm) in 1995 to less than 35 cm (SD = 3.97 cm) in 2019",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No nordeste do Atlântico, o tamanho médio do Auxis rochei pescado caiu de 49 para menos de 35 centímetros.",
+          "resposta": "📚 Fonte: ICCAT Manual – Bullet tuna\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 No nordeste do Atlântico, o tamanho médio do Auxis rochei pescado caiu de 49 para menos de 35 centímetros.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A queda foi medida entre 1995 e 2019. O manual da comissão internacional do atum (ICCAT) reúne esses dados.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A queda foi medida entre 1995 e 2019. O manual da comissão internacional do atum (ICCAT) reúne esses dados.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 A queda foi medida entre 1995 e 2019. O manual da comissão internacional do atum (ICCAT) reúne esses dados.\n\n📚 Fontes:\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-14",
+      "categoria": "curiosidade",
+      "curto": "Todas as amostras do atum Auxis rochei testadas num distrito da Indonésia tinham microplástico.",
+      "longo": "O estudo foi feito com peixes de leilões de Muncar, na Indonésia. Fritar reduziu a quantidade em 75%, mas não eliminou as partículas.",
+      "fontes": [
+        {
+          "titulo": "J. Environ. Health Sust. Dev. 2026 (resumo)",
+          "url": "https://doaj.org/article/349c4e77663042fdb6e99fc5b600997e",
+          "trecho": "revealed microplastic contamination in all samples",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "J. Environ. Health Sust. Dev. 2026 (resumo)",
+          "url": "https://doaj.org/article/349c4e77663042fdb6e99fc5b600997e",
+          "trecho": "Frying reduced the microplastic abundance by 75%, although complete elimination was not achieved",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido só o resumo. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Todas as amostras do atum Auxis rochei testadas num distrito da Indonésia tinham microplástico.",
+          "resposta": "📚 Fonte: J. Environ. Health Sust. Dev. 2026 (resumo)\nhttps://doaj.org/article/349c4e77663042fdb6e99fc5b600997e\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 Todas as amostras do atum Auxis rochei testadas num distrito da Indonésia tinham microplástico.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo foi feito com peixes de leilões de Muncar, na Indonésia. Fritar reduziu a quantidade em 75%, mas não eliminou as partículas.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo foi feito com peixes de leilões de Muncar, na Indonésia. Fritar reduziu a quantidade em 75%, mas não eliminou as partículas.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo foi feito com peixes de leilões de Muncar, na Indonésia. Fritar reduziu a quantidade em 75%, mas não eliminou as partículas.\n\n📚 Fontes:\nJ. Environ. Health Sust. Dev. 2026 (resumo): https://doaj.org/article/349c4e77663042fdb6e99fc5b600997e\nJ. Environ. Health Sust. Dev. 2026 (resumo): https://doaj.org/article/349c4e77663042fdb6e99fc5b600997e\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-15",
+      "categoria": "alimentacao",
+      "curto": "No Sri Lanka, peixes foram a presa mais frequente no estômago do bonito-cachorro Auxis rochei.",
+      "longo": "O estudo usou DNA para identificar presas já meio digeridas. A conclusão foi que ele come de tudo um pouco, sem preferência por uma presa específica.",
+      "fontes": [
+        {
+          "titulo": "Conteúdo estomacal no Sri Lanka, 2024 (resumo)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39695009/",
+          "trecho": "While the highest occurring prey category for E. affinis and A. rochei was fish",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Conteúdo estomacal no Sri Lanka, 2024 (resumo)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39695009/",
+          "trecho": "are all nonspecific feeders",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido só o resumo."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 No Sri Lanka, peixes foram a presa mais frequente no estômago do bonito-cachorro Auxis rochei.",
+          "resposta": "📚 Fonte: Conteúdo estomacal no Sri Lanka, 2024 (resumo)\nhttps://pubmed.ncbi.nlm.nih.gov/39695009/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 No Sri Lanka, peixes foram a presa mais frequente no estômago do bonito-cachorro Auxis rochei.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo usou DNA para identificar presas já meio digeridas. A conclusão foi que ele come de tudo um pouco, sem preferência por uma presa específica.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo usou DNA para identificar presas já meio digeridas. A conclusão foi que ele come de tudo um pouco, sem preferência por uma presa específica.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo usou DNA para identificar presas já meio digeridas. A conclusão foi que ele come de tudo um pouco, sem preferência por uma presa específica.\n\n📚 Fontes:\nConteúdo estomacal no Sri Lanka, 2024 (resumo): https://pubmed.ncbi.nlm.nih.gov/39695009/\nConteúdo estomacal no Sri Lanka, 2024 (resumo): https://pubmed.ncbi.nlm.nih.gov/39695009/\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-16",
+      "categoria": "reproducao",
+      "curto": "O bonito-cachorro Auxis rochei cruza o Estreito de Gibraltar para desovar no Mediterrâneo.",
+      "longo": "Depois ele volta ao Atlântico. Os dois trajetos são feitos perto da costa, e a desova no Mediterrâneo vai de junho a setembro.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "followed by an exit towards the Atlantic Ocean through the Strait of Gibraltar",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "The spawning period in the Mediterranean Sea occurs from June to September",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O manual cita outro período de desova para o mar Egeu. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O bonito-cachorro Auxis rochei cruza o Estreito de Gibraltar para desovar no Mediterrâneo.",
+          "resposta": "📚 Fonte: ICCAT Manual – Bullet tuna\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 O bonito-cachorro Auxis rochei cruza o Estreito de Gibraltar para desovar no Mediterrâneo.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Depois ele volta ao Atlântico. Os dois trajetos são feitos perto da costa, e a desova no Mediterrâneo vai de junho a setembro.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Depois ele volta ao Atlântico. Os dois trajetos são feitos perto da costa, e a desova no Mediterrâneo vai de junho a setembro.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Depois ele volta ao Atlântico. Os dois trajetos são feitos perto da costa, e a desova no Mediterrâneo vai de junho a setembro.\n\n📚 Fontes:\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-17",
+      "categoria": "papel-ecologico",
+      "curto": "Atuns, tubarões, peixes-de-bico, dourados e barracudas comem o bonito-cachorro Auxis rochei.",
+      "longo": "O manual da comissão internacional do atum (ICCAT) descreve a espécie como parte importante da cadeia alimentar no mar.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "important element of the food chain",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Atuns, tubarões, peixes-de-bico, dourados e barracudas comem o bonito-cachorro Auxis rochei.",
+          "resposta": "📚 Fonte: ICCAT Manual – Bullet tuna\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 Atuns, tubarões, peixes-de-bico, dourados e barracudas comem o bonito-cachorro Auxis rochei.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O manual da comissão internacional do atum (ICCAT) descreve a espécie como parte importante da cadeia alimentar no mar.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O manual da comissão internacional do atum (ICCAT) descreve a espécie como parte importante da cadeia alimentar no mar.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O manual da comissão internacional do atum (ICCAT) descreve a espécie como parte importante da cadeia alimentar no mar.\n\n📚 Fontes:\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-18",
+      "categoria": "cultura",
+      "curto": "O nome científico Auxis rochei homenageia o suíço François-Étienne de la Roche, médico e estudioso de peixes.",
+      "longo": "Ele viveu de 1780 a 1813 e também foi químico e botânico. Auxis vem do grego e era o nome de um tipo de atum.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Auxis-rochei.html",
+          "trecho": "Swiss physician, chemist, botanist and ichthyologist",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O nome científico Auxis rochei homenageia o suíço François-Étienne de la Roche, médico e estudioso de peixes.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Auxis-rochei.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 O nome científico Auxis rochei homenageia o suíço François-Étienne de la Roche, médico e estudioso de peixes.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele viveu de 1780 a 1813 e também foi químico e botânico. Auxis vem do grego e era o nome de um tipo de atum.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele viveu de 1780 a 1813 e também foi químico e botânico. Auxis vem do grego e era o nome de um tipo de atum.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele viveu de 1780 a 1813 e também foi químico e botânico. Auxis vem do grego e era o nome de um tipo de atum.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Auxis-rochei.html\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-19",
+      "categoria": "ciencia",
+      "curto": "Sete espécies de parasitas foram achadas na cabeça do Auxis rochei no Mediterrâneo.",
+      "longo": "Pesquisadores examinaram 72 peixes do sudeste da Espanha e do Estreito de Gibraltar. Eram vermes e pequenos crustáceos chamados copépodes.",
+      "fontes": [
+        {
+          "titulo": "Parasitas de Auxis rochei, 2015 (resumo)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25212556/",
+          "trecho": "The head region of 72 bullet tuna Auxis rochei",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Parasitas de Auxis rochei, 2015 (resumo)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25212556/",
+          "trecho": "three monogeneans, two trematodes and two copepods",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido só o resumo. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Sete espécies de parasitas foram achadas na cabeça do Auxis rochei no Mediterrâneo.",
+          "resposta": "📚 Fonte: Parasitas de Auxis rochei, 2015 (resumo)\nhttps://pubmed.ncbi.nlm.nih.gov/25212556/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 Sete espécies de parasitas foram achadas na cabeça do Auxis rochei no Mediterrâneo.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Pesquisadores examinaram 72 peixes do sudeste da Espanha e do Estreito de Gibraltar. Eram vermes e pequenos crustáceos chamados copépodes.",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Pesquisadores examinaram 72 peixes do sudeste da Espanha e do Estreito de Gibraltar. Eram vermes e pequenos crustáceos chamados copépodes.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 Pesquisadores examinaram 72 peixes do sudeste da Espanha e do Estreito de Gibraltar. Eram vermes e pequenos crustáceos chamados copépodes.\n\n📚 Fontes:\nParasitas de Auxis rochei, 2015 (resumo): https://pubmed.ncbi.nlm.nih.gov/25212556/\nParasitas de Auxis rochei, 2015 (resumo): https://pubmed.ncbi.nlm.nih.gov/25212556/\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "bonito-cachorro-rochei-20",
+      "categoria": "curiosidade",
+      "curto": "O lado direito do fígado do Auxis rochei é tão longo que acompanha toda a cavidade do corpo.",
+      "longo": "O lado esquerdo, ao contrário, é muito reduzido. O detalhe está no manual de identificação da comissão internacional do atum (ICCAT).",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – Bullet tuna",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf",
+          "trecho": "Right lobe of liver very long, extending along the length of the body cavity and left lobe greatly reduced",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": null,
+        "bluesky": {
+          "principal": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O lado direito do fígado do Auxis rochei é tão longo que acompanha toda a cavidade do corpo.",
+          "resposta": "📚 Fonte: ICCAT Manual – Bullet tuna\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/118677"
+        },
+        "x": "🐟 Bonito-cachorro (Auxis rochei)\n\n💡 O lado direito do fígado do Auxis rochei é tão longo que acompanha toda a cavidade do corpo.",
+        "threads": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O lado esquerdo, ao contrário, é muito reduzido. O detalhe está no manual de identificação da comissão internacional do atum (ICCAT).",
+        "mastodon": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O lado esquerdo, ao contrário, é muito reduzido. O detalhe está no manual de identificação da comissão internacional do atum (ICCAT).\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Bonito-cachorro\n🔬 Auxis rochei\n🌊 Marinho-costeiro\n🛡️ Dados insuficientes no Brasil\n\n💡 O lado esquerdo, ao contrário, é muito reduzido. O detalhe está no manual de identificação da comissão internacional do atum (ICCAT).\n\n📚 Fontes:\nICCAT Manual – Bullet tuna: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_2_BLT_ENG.pdf\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 118677,
+  "ids": {
+    "jbrj": "79170",
+    "inaturalist": 118677,
+    "wikidata": "Q4131519"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 1.75,
+        "unidade": "kg",
+        "nota": "maior peso entre as populações registradas (tabela popchar; Aegean and Mediterranean Seas, 1994-96)",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 50,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento furcal",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 5,
+        "unidade": "anos",
+        "nota": "origem do registro: natureza",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "pelágico nerítico (plataforma)",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

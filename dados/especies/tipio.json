@@ -1,0 +1,801 @@
+{
+  "id": "tipio",
+  "nome": "tipio",
+  "artigo": "o",
+  "cientifico": "Sicalis luteola",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "canário-tipio",
+    "canário-da-horta",
+    "canário-do-chão",
+    "mané-mago",
+    "canário-pirrita"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Menos Preocupante (LC), 2014, item 452256 da lista (cópia local em fontes/sibbr-cache). Não aparece na Portaria MMA 1.704/2026 (busca no texto local, também pelos nomes antigos). Biomas deduzidos da distribuição do WikiAves (Piauí ao Rio Grande do Sul, leste do Centro-Oeste e campos da Amazônia) e do estudo no Rio Grande do Norte (SciELO)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597535211/large.jpg",
+      "autor": "Luciano Silveira",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/329621301",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Tipio pousado de costas entre galhos secos com espinhos, com o rosto amarelo e o dorso marrom estriado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759062858/large.jpg",
+      "autor": "PampaSorro",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/412513785",
+      "largura": 2048,
+      "altura": 2020,
+      "descricao": "Tipio de bico aberto pousado num fio, visto de lado, com o rosto e a garganta amarelos e o dorso estriado de marrom."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641691462/large.jpg",
+      "autor": "Renato Bandeira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/351621871",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Tipio de rosto e ventre amarelos pousado numa cerca de arame farpado, com árvores desfocadas ao fundo."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "tipio-01",
+      "categoria": "comportamento",
+      "curto": "Para conquistar espaço e parceira, o macho sobe até 30 metros e desce de asas paradas, cantando.",
+      "longo": "No voo nupcial descrito na Argentina, ele sobe de 15 a 30 metros e se deixa cair com as asas meio abertas e imóveis, emitindo uma série de notas. No Chile, o mesmo tipo de voo com canto marca o território na primavera.",
+      "fontes": [
+        {
+          "titulo": "El Hornero – Salvador & Salvador (1986)",
+          "url": "https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721",
+          "trecho": "se elevan a cierta altura (15 - 30 m) y se dejan caer con las alas semiextendidas e inmóviles, produciendo una serie de notas",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Atlas de Aves de Chile (ROC)",
+          "url": "https://redobservadores.cl/wp-content/uploads/2024/08/Chirihue-comun.pdf",
+          "trecho": "En primavera los machos marcan sus territorios subiendo en vuelo para luego bajar planeando y cantando",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Voo nupcial em Córdoba (Argentina) e voo territorial no atlas chileno. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597535211/large.jpg",
+          "alt": "Tipio pousado de costas entre galhos secos com espinhos, com o rosto amarelo e o dorso marrom estriado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329621301"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Para conquistar espaço e parceira, o macho sobe até 30 metros e desce de asas paradas, cantando.",
+          "resposta": "📚 Fonte: El Hornero – Salvador & Salvador (1986)\nhttps://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 Para conquistar espaço e parceira, o macho sobe até 30 metros e desce de asas paradas, cantando.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No voo nupcial descrito na Argentina, ele sobe de 15 a 30 metros e se deixa cair com as asas meio abertas e imóveis, emitindo uma série de notas. No Chile, o mesmo tipo de voo com canto marca o território na primavera.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No voo nupcial descrito na Argentina, ele sobe de 15 a 30 metros e se deixa cair com as asas meio abertas e imóveis, emitindo uma série de notas. No Chile, o mesmo tipo de voo com canto marca o território na primavera.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No voo nupcial descrito na Argentina, ele sobe de 15 a 30 metros e se deixa cair com as asas meio abertas e imóveis, emitindo uma série de notas. No Chile, o mesmo tipo de voo com canto marca o território na primavera.\n\n📚 Fontes:\nEl Hornero – Salvador & Salvador (1986): https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\nAtlas de Aves de Chile (ROC): https://redobservadores.cl/wp-content/uploads/2024/08/Chirihue-comun.pdf\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-02",
+      "categoria": "recorde",
+      "curto": "Os ovos do tipio chocam em 11 dias, o prazo mais curto entre os passarinhos de uma região argentina.",
+      "longo": "O recorde vale para os passeriformes estudados na zona de Villa María, em Córdoba, na Argentina. Só a fêmea chocou os ovos.",
+      "fontes": [
+        {
+          "titulo": "El Hornero – Salvador & Salvador (1986)",
+          "url": "https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721",
+          "trecho": "El período de incubación, el más corto observado entre los paseriformes de la zona, fue de 11 días",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Estudo de 32 ninhos na Argentina. O WikiAves dá 13 dias, por isso o texto delimita a região. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759062858/large.jpg",
+          "alt": "Tipio de bico aberto pousado num fio, visto de lado, com o rosto e a garganta amarelos e o dorso estriado de marrom.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/412513785"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos do tipio chocam em 11 dias, o prazo mais curto entre os passarinhos de uma região argentina.",
+          "resposta": "📚 Fonte: El Hornero – Salvador & Salvador (1986)\nhttps://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 Os ovos do tipio chocam em 11 dias, o prazo mais curto entre os passarinhos de uma região argentina.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O recorde vale para os passeriformes estudados na zona de Villa María, em Córdoba, na Argentina. Só a fêmea chocou os ovos.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O recorde vale para os passeriformes estudados na zona de Villa María, em Córdoba, na Argentina. Só a fêmea chocou os ovos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O recorde vale para os passeriformes estudados na zona de Villa María, em Córdoba, na Argentina. Só a fêmea chocou os ovos.\n\n📚 Fontes:\nEl Hornero – Salvador & Salvador (1986): https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-03",
+      "categoria": "reproducao",
+      "curto": "Uma fêmea de tipio de 16,5 gramas pôs cinco ovos que, juntos, somavam metade do peso dela.",
+      "longo": "A medida é de um estudo na Argentina: os cinco ovos pesavam 8,5 gramas, ou 51,5% do peso da fêmea. As posturas ali tinham de três a seis ovos.",
+      "fontes": [
+        {
+          "titulo": "El Hornero – Salvador & Salvador (1986)",
+          "url": "https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721",
+          "trecho": "un 51,5 % del peso de la misma",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Peso da fêmea, da postura e número de ovos no mesmo artigo. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641691462/large.jpg",
+          "alt": "Tipio de rosto e ventre amarelos pousado numa cerca de arame farpado, com árvores desfocadas ao fundo.\n\nFoto: Renato Bandeira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/351621871"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea de tipio de 16,5 gramas pôs cinco ovos que, juntos, somavam metade do peso dela.",
+          "resposta": "📚 Fonte: El Hornero – Salvador & Salvador (1986)\nhttps://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 Renato Bandeira (CC BY)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 Uma fêmea de tipio de 16,5 gramas pôs cinco ovos que, juntos, somavam metade do peso dela.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida é de um estudo na Argentina: os cinco ovos pesavam 8,5 gramas, ou 51,5% do peso da fêmea. As posturas ali tinham de três a seis ovos.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida é de um estudo na Argentina: os cinco ovos pesavam 8,5 gramas, ou 51,5% do peso da fêmea. As posturas ali tinham de três a seis ovos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida é de um estudo na Argentina: os cinco ovos pesavam 8,5 gramas, ou 51,5% do peso da fêmea. As posturas ali tinham de três a seis ovos.\n\n📚 Fontes:\nEl Hornero – Salvador & Salvador (1986): https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n📷 Renato Bandeira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-04",
+      "categoria": "reproducao",
+      "curto": "O filhote de tipio nasce com cerca de 1,35 grama e, dez dias depois, já pesa mais de 14 gramas.",
+      "longo": "São médias medidas na Argentina. Aos dez dias, os filhotes deixam o ninho pesando em média 14,3 gramas.",
+      "fontes": [
+        {
+          "titulo": "El Hornero – Salvador & Salvador (1986)",
+          "url": "https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721",
+          "trecho": "Los pichones de misto al nacer pesan promedio 1,35 g",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "El Hornero – Salvador & Salvador (1986)",
+          "url": "https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721",
+          "trecho": "Al dejar el nido (10 días) pesan promedio 14,3 g",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "As duas médias estão no artigo (\"misto\" é o nome da ave na Argentina). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597535211/large.jpg",
+          "alt": "Tipio pousado de costas entre galhos secos com espinhos, com o rosto amarelo e o dorso marrom estriado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329621301"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O filhote de tipio nasce com cerca de 1,35 grama e, dez dias depois, já pesa mais de 14 gramas.",
+          "resposta": "📚 Fonte: El Hornero – Salvador & Salvador (1986)\nhttps://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 O filhote de tipio nasce com cerca de 1,35 grama e, dez dias depois, já pesa mais de 14 gramas.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 São médias medidas na Argentina. Aos dez dias, os filhotes deixam o ninho pesando em média 14,3 gramas.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 São médias medidas na Argentina. Aos dez dias, os filhotes deixam o ninho pesando em média 14,3 gramas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 São médias medidas na Argentina. Aos dez dias, os filhotes deixam o ninho pesando em média 14,3 gramas.\n\n📚 Fontes:\nEl Hornero – Salvador & Salvador (1986): https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\nEl Hornero – Salvador & Salvador (1986): https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-05",
+      "categoria": "comportamento",
+      "curto": "Depois da época de ninhos, os tipios podem formar bandos de milhares de aves.",
+      "longo": "A observação vem de um estudo de cinco temporadas de reprodução em Córdoba, na Argentina. Em algumas ocasiões, os grandes bandos chegavam a milhares de indivíduos.",
+      "fontes": [
+        {
+          "titulo": "El Hornero – Salvador & Salvador (1986)",
+          "url": "https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721",
+          "trecho": "en grandes bandadas, que en ocasiones llegan a tener miles de individuos",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Estudo de 1979 a 1985 em Villa María, Argentina. | validador: são cinco temporadas, não sete | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759062858/large.jpg",
+          "alt": "Tipio de bico aberto pousado num fio, visto de lado, com o rosto e a garganta amarelos e o dorso estriado de marrom.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/412513785"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois da época de ninhos, os tipios podem formar bandos de milhares de aves.",
+          "resposta": "📚 Fonte: El Hornero – Salvador & Salvador (1986)\nhttps://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 Depois da época de ninhos, os tipios podem formar bandos de milhares de aves.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A observação vem de um estudo de cinco temporadas de reprodução em Córdoba, na Argentina. Em algumas ocasiões, os grandes bandos chegavam a milhares de indivíduos.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A observação vem de um estudo de cinco temporadas de reprodução em Córdoba, na Argentina. Em algumas ocasiões, os grandes bandos chegavam a milhares de indivíduos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A observação vem de um estudo de cinco temporadas de reprodução em Córdoba, na Argentina. Em algumas ocasiões, os grandes bandos chegavam a milhares de indivíduos.\n\n📚 Fontes:\nEl Hornero – Salvador & Salvador (1986): https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-06",
+      "categoria": "conservacao",
+      "curto": "No Nordeste, o comércio ilegal é a principal ameaça ao tipio, segundo um estudo em quatro estados.",
+      "longo": "Os pesquisadores citam cerca de cem aves à venda no Recife, em Jaboatão dos Guararapes e em Campina Grande. Elas ficavam sem comida nem água, expostas ao calor por muitas horas.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (2017)",
+          "url": "https://www.scielo.br/j/bjb/a/PWHxhFwc6xzZpGsszy7rPHt/?lang=en",
+          "trecho": "We found that the main threat is the illegal trade",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho e números no artigo da SciELO. | validador: estudo em quatro estados do Nordeste, não só no RN"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641691462/large.jpg",
+          "alt": "Tipio de rosto e ventre amarelos pousado numa cerca de arame farpado, com árvores desfocadas ao fundo.\n\nFoto: Renato Bandeira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/351621871"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Nordeste, o comércio ilegal é a principal ameaça ao tipio, segundo um estudo em quatro estados.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (2017)\nhttps://www.scielo.br/j/bjb/a/PWHxhFwc6xzZpGsszy7rPHt/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 Renato Bandeira (CC BY)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 No Nordeste, o comércio ilegal é a principal ameaça ao tipio, segundo um estudo em quatro estados.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores citam cerca de cem aves à venda no Recife, em Jaboatão dos Guararapes e em Campina Grande. Elas ficavam sem comida nem água, expostas ao calor por muitas horas.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores citam cerca de cem aves à venda no Recife, em Jaboatão dos Guararapes e em Campina Grande. Elas ficavam sem comida nem água, expostas ao calor por muitas horas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores citam cerca de cem aves à venda no Recife, em Jaboatão dos Guararapes e em Campina Grande. Elas ficavam sem comida nem água, expostas ao calor por muitas horas.\n\n📚 Fontes:\nBrazilian Journal of Biology (2017): https://www.scielo.br/j/bjb/a/PWHxhFwc6xzZpGsszy7rPHt/?lang=en\n📷 Renato Bandeira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-07",
+      "categoria": "habitat",
+      "curto": "No Rio Grande do Norte, seis ninhos de tipio foram achados numa ilhota dentro de um tanque de salina.",
+      "longo": "Era um tanque de evaporação, em Galinhos. Os ninhos tinham forma de taça e ficavam entre as moitas de capim, a poucos centímetros do chão.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (2017)",
+          "url": "https://www.scielo.br/j/bjb/a/PWHxhFwc6xzZpGsszy7rPHt/?lang=en",
+          "trecho": "Six nests were found on a small island in an evaporation tank",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Local (Salina Diamante Branco, Galinhos-RN) e descrição dos ninhos no artigo. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597535211/large.jpg",
+          "alt": "Tipio pousado de costas entre galhos secos com espinhos, com o rosto amarelo e o dorso marrom estriado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329621301"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Grande do Norte, seis ninhos de tipio foram achados numa ilhota dentro de um tanque de salina.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (2017)\nhttps://www.scielo.br/j/bjb/a/PWHxhFwc6xzZpGsszy7rPHt/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 No Rio Grande do Norte, seis ninhos de tipio foram achados numa ilhota dentro de um tanque de salina.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Era um tanque de evaporação, em Galinhos. Os ninhos tinham forma de taça e ficavam entre as moitas de capim, a poucos centímetros do chão.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Era um tanque de evaporação, em Galinhos. Os ninhos tinham forma de taça e ficavam entre as moitas de capim, a poucos centímetros do chão.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Era um tanque de evaporação, em Galinhos. Os ninhos tinham forma de taça e ficavam entre as moitas de capim, a poucos centímetros do chão.\n\n📚 Fontes:\nBrazilian Journal of Biology (2017): https://www.scielo.br/j/bjb/a/PWHxhFwc6xzZpGsszy7rPHt/?lang=en\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-08",
+      "categoria": "comportamento",
+      "curto": "Quando migram, os tipios se juntam às centenas em moitas de taquara para dormir.",
+      "longo": "De dia, eles vivem em campos limpos, secos ou úmidos, e correm pelo chão em bandos, mesmo na época de reprodução.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tipio",
+          "trecho": "Quando migra, reúnem-se às centenas em moitas de taquara para dormir.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página da espécie no WikiAves. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759062858/large.jpg",
+          "alt": "Tipio de bico aberto pousado num fio, visto de lado, com o rosto e a garganta amarelos e o dorso estriado de marrom.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/412513785"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando migram, os tipios se juntam às centenas em moitas de taquara para dormir.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tipio\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 Quando migram, os tipios se juntam às centenas em moitas de taquara para dormir.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 De dia, eles vivem em campos limpos, secos ou úmidos, e correm pelo chão em bandos, mesmo na época de reprodução.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 De dia, eles vivem em campos limpos, secos ou úmidos, e correm pelo chão em bandos, mesmo na época de reprodução.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 De dia, eles vivem em campos limpos, secos ou úmidos, e correm pelo chão em bandos, mesmo na época de reprodução.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tipio\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-09",
+      "categoria": "reproducao",
+      "curto": "Os tipios podem fazer ninhos bem perto uns dos outros: cerca de 40 casais em apenas 3 hectares.",
+      "longo": "A contagem é da temporada de 1984-85, em Córdoba, na Argentina. Nessa área, os pesquisadores acharam nove ninhos ativos ao mesmo tempo.",
+      "fontes": [
+        {
+          "titulo": "El Hornero – Salvador & Salvador (1986)",
+          "url": "https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721",
+          "trecho": "En la temporada 1984-5 había unas 40 parejas en una superficie de 3 ha, hallándose 9 nidos simultáneos",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Contagem no artigo argentino. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641691462/large.jpg",
+          "alt": "Tipio de rosto e ventre amarelos pousado numa cerca de arame farpado, com árvores desfocadas ao fundo.\n\nFoto: Renato Bandeira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/351621871"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os tipios podem fazer ninhos bem perto uns dos outros: cerca de 40 casais em apenas 3 hectares.",
+          "resposta": "📚 Fonte: El Hornero – Salvador & Salvador (1986)\nhttps://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 Renato Bandeira (CC BY)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 Os tipios podem fazer ninhos bem perto uns dos outros: cerca de 40 casais em apenas 3 hectares.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A contagem é da temporada de 1984-85, em Córdoba, na Argentina. Nessa área, os pesquisadores acharam nove ninhos ativos ao mesmo tempo.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A contagem é da temporada de 1984-85, em Córdoba, na Argentina. Nessa área, os pesquisadores acharam nove ninhos ativos ao mesmo tempo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A contagem é da temporada de 1984-85, em Córdoba, na Argentina. Nessa área, os pesquisadores acharam nove ninhos ativos ao mesmo tempo.\n\n📚 Fontes:\nEl Hornero – Salvador & Salvador (1986): https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n📷 Renato Bandeira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-10",
+      "categoria": "papel-ecologico",
+      "curto": "O chupim põe ovos em ninhos de tipio, mas os filhotes dele não vingaram num estudo na Argentina.",
+      "longo": "Seis ninhos foram parasitados. Os filhotes de chupim morreram, provavelmente por falta de alimento adequado. Os pais tipios parecem alimentar a ninhada com sementes.",
+      "fontes": [
+        {
+          "titulo": "El Hornero – Salvador & Salvador (1986)",
+          "url": "https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721",
+          "trecho": "Seis nidos fueron parasitados por el renegrido (Molothrus bonariensis), pero los pichones parásitos murieron probablemente por falta de alimento apropiado",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Parasitismo e dieta dos filhotes no mesmo artigo; \"renegrido\" é Molothrus bonariensis, o chupim. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597535211/large.jpg",
+          "alt": "Tipio pousado de costas entre galhos secos com espinhos, com o rosto amarelo e o dorso marrom estriado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329621301"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O chupim põe ovos em ninhos de tipio, mas os filhotes dele não vingaram num estudo na Argentina.",
+          "resposta": "📚 Fonte: El Hornero – Salvador & Salvador (1986)\nhttps://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 O chupim põe ovos em ninhos de tipio, mas os filhotes dele não vingaram num estudo na Argentina.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Seis ninhos foram parasitados. Os filhotes de chupim morreram, provavelmente por falta de alimento adequado. Os pais tipios parecem alimentar a ninhada com sementes.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Seis ninhos foram parasitados. Os filhotes de chupim morreram, provavelmente por falta de alimento adequado. Os pais tipios parecem alimentar a ninhada com sementes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Seis ninhos foram parasitados. Os filhotes de chupim morreram, provavelmente por falta de alimento adequado. Os pais tipios parecem alimentar a ninhada com sementes.\n\n📚 Fontes:\nEl Hornero – Salvador & Salvador (1986): https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-11",
+      "categoria": "ciencia",
+      "curto": "No Nordeste, mais da metade dos registros de tipio de um estudo se concentrou em março, abril e maio.",
+      "longo": "Foram 133 registros no Ceará, no Rio Grande do Norte, na Paraíba e em Pernambuco. Novembro e dezembro somaram só 3%. O estudo lembra que uma das subespécies aparentemente migra para o norte no inverno.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (2017)",
+          "url": "https://www.scielo.br/j/bjb/a/PWHxhFwc6xzZpGsszy7rPHt/?lang=en",
+          "trecho": "The highest number of records were in March, April, and May (51.12%) and the lowest in November and December (3%)",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Brazilian Journal of Biology (2017)",
+          "url": "https://www.scielo.br/j/bjb/a/PWHxhFwc6xzZpGsszy7rPHt/?lang=en",
+          "trecho": "The subspecies S. luteola luteiventris apparently migrates northward during austral winter",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Percentuais no resumo do artigo. | validador: dados de quatro estados do Nordeste, não só do RN"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759062858/large.jpg",
+          "alt": "Tipio de bico aberto pousado num fio, visto de lado, com o rosto e a garganta amarelos e o dorso estriado de marrom.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/412513785"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No Nordeste, mais da metade dos registros de tipio de um estudo se concentrou em março, abril e maio.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (2017)\nhttps://www.scielo.br/j/bjb/a/PWHxhFwc6xzZpGsszy7rPHt/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 No Nordeste, mais da metade dos registros de tipio de um estudo se concentrou em março, abril e maio.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 133 registros no Ceará, no Rio Grande do Norte, na Paraíba e em Pernambuco. Novembro e dezembro somaram só 3%. O estudo lembra que uma das subespécies aparentemente migra para o norte no inverno.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 133 registros no Ceará, no Rio Grande do Norte, na Paraíba e em Pernambuco. Novembro e dezembro somaram só 3%. O estudo lembra que uma das subespécies aparentemente migra para o norte no inverno.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 133 registros no Ceará, no Rio Grande do Norte, na Paraíba e em Pernambuco. Novembro e dezembro somaram só 3%. O estudo lembra que uma das subespécies aparentemente migra para o norte no inverno.\n\n📚 Fontes:\nBrazilian Journal of Biology (2017): https://www.scielo.br/j/bjb/a/PWHxhFwc6xzZpGsszy7rPHt/?lang=en\nBrazilian Journal of Biology (2017): https://www.scielo.br/j/bjb/a/PWHxhFwc6xzZpGsszy7rPHt/?lang=en\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-12",
+      "categoria": "reproducao",
+      "curto": "O ninho do tipio é uma meia esfera em moita de capim. Na Argentina, os ninhos estudados ficavam a até 40 cm do chão.",
+      "longo": "Nos ninhos estudados na Argentina, a fêmea fazia a construção e forrava o interior com raízes finas e crina.",
+      "fontes": [
+        {
+          "titulo": "El Hornero – Salvador & Salvador (1986)",
+          "url": "https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721",
+          "trecho": "en forma de semiesfera; ubicados en el interior de una mata de paja u otras gramíneas, por lo general bien ocultos",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Altura de 0 a 40 cm, forro e construção pela fêmea no artigo. | validador: o limite de 40 cm vale só para os ninhos do estudo argentino"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641691462/large.jpg",
+          "alt": "Tipio de rosto e ventre amarelos pousado numa cerca de arame farpado, com árvores desfocadas ao fundo.\n\nFoto: Renato Bandeira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/351621871"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho do tipio é uma meia esfera em moita de capim. Na Argentina, os ninhos estudados ficavam a até 40 cm do chão.",
+          "resposta": "📚 Fonte: El Hornero – Salvador & Salvador (1986)\nhttps://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 Renato Bandeira (CC BY)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 O ninho do tipio é uma meia esfera em moita de capim. Na Argentina, os ninhos estudados ficavam a até 40 cm do chão.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos ninhos estudados na Argentina, a fêmea fazia a construção e forrava o interior com raízes finas e crina.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos ninhos estudados na Argentina, a fêmea fazia a construção e forrava o interior com raízes finas e crina.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos ninhos estudados na Argentina, a fêmea fazia a construção e forrava o interior com raízes finas e crina.\n\n📚 Fontes:\nEl Hornero – Salvador & Salvador (1986): https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n📷 Renato Bandeira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-13",
+      "categoria": "aparencia",
+      "curto": "O rosto do tipio traz um desenho amarelo em volta do olho; o alto da cabeça não é amarelo.",
+      "longo": "É o que separa o macho do canário-da-terra-verdadeiro, que tem amarelo no alto da cabeça. A fêmea do tipio é parecida com o macho, com menos amarelo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tipio",
+          "trecho": "possui um distinto desenho amarelo no loro e em torno do olho",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Características no WikiAves. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597535211/large.jpg",
+          "alt": "Tipio pousado de costas entre galhos secos com espinhos, com o rosto amarelo e o dorso marrom estriado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329621301"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O rosto do tipio traz um desenho amarelo em volta do olho; o alto da cabeça não é amarelo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tipio\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 O rosto do tipio traz um desenho amarelo em volta do olho; o alto da cabeça não é amarelo.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É o que separa o macho do canário-da-terra-verdadeiro, que tem amarelo no alto da cabeça. A fêmea do tipio é parecida com o macho, com menos amarelo.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É o que separa o macho do canário-da-terra-verdadeiro, que tem amarelo no alto da cabeça. A fêmea do tipio é parecida com o macho, com menos amarelo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É o que separa o macho do canário-da-terra-verdadeiro, que tem amarelo no alto da cabeça. A fêmea do tipio é parecida com o macho, com menos amarelo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tipio\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-14",
+      "categoria": "papel-ecologico",
+      "curto": "O tipio pode servir de alimento para três falcões, entre eles o falcão-peregrino.",
+      "longo": "A informação é do atlas de aves do Chile, que cita também o quiriquiri e o falcão-de-coleira como predadores.",
+      "fontes": [
+        {
+          "titulo": "Atlas de Aves de Chile (ROC)",
+          "url": "https://redobservadores.cl/wp-content/uploads/2024/08/Chirihue-comun.pdf",
+          "trecho": "Pueden ser presa del Cernícalo (Falco sparverius), Halcón peregrino (Falco peregrinus) y Halcón perdiguero (Falco femoralis)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Falco sparverius = quiriquiri; F. femoralis = falcão-de-coleira. | validador: a fonte não diz que a predação foi vista no Chile"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759062858/large.jpg",
+          "alt": "Tipio de bico aberto pousado num fio, visto de lado, com o rosto e a garganta amarelos e o dorso estriado de marrom.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/412513785"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O tipio pode servir de alimento para três falcões, entre eles o falcão-peregrino.",
+          "resposta": "📚 Fonte: Atlas de Aves de Chile (ROC)\nhttps://redobservadores.cl/wp-content/uploads/2024/08/Chirihue-comun.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 O tipio pode servir de alimento para três falcões, entre eles o falcão-peregrino.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação é do atlas de aves do Chile, que cita também o quiriquiri e o falcão-de-coleira como predadores.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação é do atlas de aves do Chile, que cita também o quiriquiri e o falcão-de-coleira como predadores.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação é do atlas de aves do Chile, que cita também o quiriquiri e o falcão-de-coleira como predadores.\n\n📚 Fontes:\nAtlas de Aves de Chile (ROC): https://redobservadores.cl/wp-content/uploads/2024/08/Chirihue-comun.pdf\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-15",
+      "categoria": "conservacao",
+      "curto": "Na Argentina, campos cercados só por lavouras abrigam menos tipios na primavera e no verão.",
+      "longo": "Nessas estações, o estudo percorreu 192 campos nos Pampas centrais, e a ave foi menos numerosa onde a vizinhança era só de plantações. No outono, nenhum dos fatores avaliados explicou a quantidade de tipios.",
+      "fontes": [
+        {
+          "titulo": "Current Zoology (2017)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5804174/",
+          "trecho": "grassland yellow-finches responded to field surroundings, showing lower abundances at fields surrounded by pure cropland",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultado para a espécie no artigo (Pampas da Argentina). | validador: o efeito só apareceu na primavera e no verão; no outono (outros 200 campos), não"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641691462/large.jpg",
+          "alt": "Tipio de rosto e ventre amarelos pousado numa cerca de arame farpado, com árvores desfocadas ao fundo.\n\nFoto: Renato Bandeira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/351621871"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Argentina, campos cercados só por lavouras abrigam menos tipios na primavera e no verão.",
+          "resposta": "📚 Fonte: Current Zoology (2017)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5804174/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 Renato Bandeira (CC BY)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 Na Argentina, campos cercados só por lavouras abrigam menos tipios na primavera e no verão.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessas estações, o estudo percorreu 192 campos nos Pampas centrais, e a ave foi menos numerosa onde a vizinhança era só de plantações. No outono, nenhum dos fatores avaliados explicou a quantidade de tipios.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessas estações, o estudo percorreu 192 campos nos Pampas centrais, e a ave foi menos numerosa onde a vizinhança era só de plantações. No outono, nenhum dos fatores avaliados explicou a quantidade de tipios.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessas estações, o estudo percorreu 192 campos nos Pampas centrais, e a ave foi menos numerosa onde a vizinhança era só de plantações. No outono, nenhum dos fatores avaliados explicou a quantidade de tipios.\n\n📚 Fontes:\nCurrent Zoology (2017): https://pmc.ncbi.nlm.nih.gov/articles/PMC5804174/\n📷 Renato Bandeira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-16",
+      "categoria": "habitat",
+      "curto": "O tipio vive do nível do mar até 3.000 metros de altitude, nos Andes.",
+      "longo": "A faixa é do atlas de aves do Chile. O WikiAves também cita os 3.000 metros nos Andes. A espécie vai do México à Argentina.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tipio",
+          "trecho": "Nos Andes, até a 3000 metros de altitude",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Atlas de Aves de Chile (ROC)",
+          "url": "https://redobservadores.cl/wp-content/uploads/2024/08/Chirihue-comun.pdf",
+          "trecho": "lo encontramos entre el nivel del mar y los 3.000 msnm",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Altitude no atlas do ROC (nível do mar aos 3.000 m) e no WikiAves; distribuição no WikiAves. | validador: acrescentada a fonte citada no texto | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597535211/large.jpg",
+          "alt": "Tipio pousado de costas entre galhos secos com espinhos, com o rosto amarelo e o dorso marrom estriado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329621301"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O tipio vive do nível do mar até 3.000 metros de altitude, nos Andes.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tipio\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 O tipio vive do nível do mar até 3.000 metros de altitude, nos Andes.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A faixa é do atlas de aves do Chile. O WikiAves também cita os 3.000 metros nos Andes. A espécie vai do México à Argentina.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A faixa é do atlas de aves do Chile. O WikiAves também cita os 3.000 metros nos Andes. A espécie vai do México à Argentina.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A faixa é do atlas de aves do Chile. O WikiAves também cita os 3.000 metros nos Andes. A espécie vai do México à Argentina.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tipio\nAtlas de Aves de Chile (ROC): https://redobservadores.cl/wp-content/uploads/2024/08/Chirihue-comun.pdf\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-17",
+      "categoria": "alimentacao",
+      "curto": "O tipio come sementes, e na Argentina já foi visto também bicando flores de cardo.",
+      "longo": "Lá, os adultos comiam sementes de capins e de sorgo. Os pais aparentemente dão sementes até aos filhotes no ninho.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tipio",
+          "trecho": "É uma espécie granívora. Alimenta-se de sementes.",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "El Hornero – Salvador & Salvador (1986)",
+          "url": "https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721",
+          "trecho": "también se los vió picotear flores de cardo (Cynara)",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "El Hornero – Salvador & Salvador (1986)",
+          "url": "https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721",
+          "trecho": "alimentan a sus pichones aparentemente con semillas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dieta no WikiAves e no artigo argentino. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759062858/large.jpg",
+          "alt": "Tipio de bico aberto pousado num fio, visto de lado, com o rosto e a garganta amarelos e o dorso estriado de marrom.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/412513785"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O tipio come sementes, e na Argentina já foi visto também bicando flores de cardo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tipio\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 O tipio come sementes, e na Argentina já foi visto também bicando flores de cardo.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá, os adultos comiam sementes de capins e de sorgo. Os pais aparentemente dão sementes até aos filhotes no ninho.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá, os adultos comiam sementes de capins e de sorgo. Os pais aparentemente dão sementes até aos filhotes no ninho.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá, os adultos comiam sementes de capins e de sorgo. Os pais aparentemente dão sementes até aos filhotes no ninho.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tipio\nEl Hornero – Salvador & Salvador (1986): https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\nEl Hornero – Salvador & Salvador (1986): https://elhornero.avesargentinas.org.ar/home/article/download/1175/1145/1721\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-18",
+      "categoria": "curiosidade",
+      "curto": "O nome científico do tipio, Sicalis luteola, quer dizer algo como \"pequena ave amarelada\".",
+      "longo": "Segundo o WikiAves, a primeira parte vem do grego e a segunda, do latim: luteola significa amarelado.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tipio",
+          "trecho": "Pequena (ave) amarelada",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Etimologia no WikiAves. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641691462/large.jpg",
+          "alt": "Tipio de rosto e ventre amarelos pousado numa cerca de arame farpado, com árvores desfocadas ao fundo.\n\nFoto: Renato Bandeira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/351621871"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico do tipio, Sicalis luteola, quer dizer algo como \"pequena ave amarelada\".",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tipio\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 Renato Bandeira (CC BY)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 O nome científico do tipio, Sicalis luteola, quer dizer algo como \"pequena ave amarelada\".",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o WikiAves, a primeira parte vem do grego e a segunda, do latim: luteola significa amarelado.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o WikiAves, a primeira parte vem do grego e a segunda, do latim: luteola significa amarelado.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o WikiAves, a primeira parte vem do grego e a segunda, do latim: luteola significa amarelado.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tipio\n📷 Renato Bandeira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-19",
+      "categoria": "habitat",
+      "curto": "Na Amazônia, o tipio só aparece em áreas de campo, como as do Marajó e as dos arredores de Boa Vista.",
+      "longo": "O WikiAves cita ainda o médio e o baixo Amazonas. No resto do Brasil, a ave vai do Piauí ao Rio Grande do Sul.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/tipio",
+          "trecho": "Na Amazônia existe apenas em certas áreas campestres",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Distribuição no WikiAves. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597535211/large.jpg",
+          "alt": "Tipio pousado de costas entre galhos secos com espinhos, com o rosto amarelo e o dorso marrom estriado.\n\nFoto: Luciano Silveira (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/329621301"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Amazônia, o tipio só aparece em áreas de campo, como as do Marajó e as dos arredores de Boa Vista.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/tipio\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 Luciano Silveira (CC BY-SA)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 Na Amazônia, o tipio só aparece em áreas de campo, como as do Marajó e as dos arredores de Boa Vista.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves cita ainda o médio e o baixo Amazonas. No resto do Brasil, a ave vai do Piauí ao Rio Grande do Sul.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves cita ainda o médio e o baixo Amazonas. No resto do Brasil, a ave vai do Piauí ao Rio Grande do Sul.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O WikiAves cita ainda o médio e o baixo Amazonas. No resto do Brasil, a ave vai do Piauí ao Rio Grande do Sul.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/tipio\n📷 Luciano Silveira (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "tipio-20",
+      "categoria": "como-ajudar",
+      "curto": "Quer ajudar o tipio? Não compre aves tiradas da natureza e denuncie o tráfico: 0800 061 8080.",
+      "longo": "O número é da Linha Verde do Ibama. Animais silvestres só podem ser vendidos se vierem de criadouros autorizados e com nota fiscal. O tráfico só existe porque há quem compre.",
+      "fontes": [
+        {
+          "titulo": "Ibama – folder Animais Silvestres",
+          "url": "https://www.gov.br/ibama/pt-br/centrais-de-conteudo/publicacoes/arquivos/educacaoambiental/Ibama-Folder-Fiscalizao-Estradas.pdf",
+          "trecho": "O tráfico de animais só existe porque há quem compre.",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Brazilian Journal of Biology (2017)",
+          "url": "https://www.scielo.br/j/bjb/a/PWHxhFwc6xzZpGsszy7rPHt/?lang=en",
+          "trecho": "We found that the main threat is the illegal trade",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Telefone e regras no folder do Ibama; a ameaça à espécie, no artigo da SciELO. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759062858/large.jpg",
+          "alt": "Tipio de bico aberto pousado num fio, visto de lado, com o rosto e a garganta amarelos e o dorso estriado de marrom.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/412513785"
+        },
+        "bluesky": {
+          "principal": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Quer ajudar o tipio? Não compre aves tiradas da natureza e denuncie o tráfico: 0800 061 8080.",
+          "resposta": "📚 Fonte: Ibama – folder Animais Silvestres\nhttps://www.gov.br/ibama/pt-br/centrais-de-conteudo/publicacoes/arquivos/educacaoambiental/Ibama-Folder-Fiscalizao-Estradas.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/9869\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐦 Tipio (Sicalis luteola)\n\n💡 Quer ajudar o tipio? Não compre aves tiradas da natureza e denuncie o tráfico: 0800 061 8080.",
+        "threads": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é da Linha Verde do Ibama. Animais silvestres só podem ser vendidos se vierem de criadouros autorizados e com nota fiscal. O tráfico só existe porque há quem compre.",
+        "mastodon": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é da Linha Verde do Ibama. Animais silvestres só podem ser vendidos se vierem de criadouros autorizados e com nota fiscal. O tráfico só existe porque há quem compre.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Tipio\n🔬 Sicalis luteola\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é da Linha Verde do Ibama. Animais silvestres só podem ser vendidos se vierem de criadouros autorizados e com nota fiscal. O tráfico só existe porque há quem compre.\n\n📚 Fontes:\nIbama – folder Animais Silvestres: https://www.gov.br/ibama/pt-br/centrais-de-conteudo/publicacoes/arquivos/educacaoambiental/Ibama-Folder-Fiscalizao-Estradas.pdf\nBrazilian Journal of Biology (2017): https://www.scielo.br/j/bjb/a/PWHxhFwc6xzZpGsszy7rPHt/?lang=en\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 9869,
+  "ids": {
+    "jbrj": "228608",
+    "inaturalist": 9869,
+    "wikidata": "Q3114766"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 15.9,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Sicalis luteola)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "plantas e sementes",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "campo",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Sicalis luteola)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}
