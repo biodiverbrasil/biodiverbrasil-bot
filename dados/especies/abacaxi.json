@@ -95,20 +95,38 @@
     {
       "id": "abacaxi-02",
       "categoria": "recorde",
-      "curto": "É a lavoura mais valiosa entre as plantas com fotossíntese CAM, um jeito de fazer fotossíntese que gasta pouca água.",
-      "longo": "O abacaxi também é a segunda fruta tropical mais importante do mundo, segundo o estudo que sequenciou o genoma dele em 2015.",
+      "curto": "É a segunda fruta tropical mais exportada do mundo em peso: 3,2 milhões de toneladas em 2023, atrás só da banana.",
+      "longo": "O ranking compara as toneladas exportadas em 2023, segundo a FAO: banana, 19,3 milhões; abacaxi, 3,2 milhões; abacate, 2,8 milhões; manga, mangostão e goiaba, somados, 2,4 milhões. Se a conta for em dinheiro, muda: o abacate passa o abacaxi.",
       "fontes": [
         {
+          "titulo": "FAO – Frutas tropicais 2023",
+          "url": "https://openknowledge.fao.org/3/cd1972en/cd1972en.pdf",
+          "trecho": "pineapple, avocado and mango continued to be the three most significantly traded tropical fruits in terms of their export quantities in 2023, bananas aside",
+          "acessado_em": "2026-12-14"
+        },
+        {
+          "titulo": "FAO – Banana 2023",
+          "url": "https://openknowledge.fao.org/3/cd1721en/cd1721en.pdf",
+          "trecho": "global export volumes grew by 0.3 percent from their 2022 level, to 19.3 million tonnes in 2023",
+          "acessado_em": "2026-12-14"
+        },
+        {
+          "titulo": "FAO – Frutas tropicais 2023 (quantidade e valor)",
+          "url": "https://openknowledge.fao.org/3/cd1972en/cd1972en.pdf",
+          "trecho": "With global exports of approximately 3.2 million tonnes, pineapples remained the predominant commodity in quantity [...] in value terms, avocados accounted for some 60 percent",
+          "acessado_em": "2026-12-14"
+        },
+        {
           "titulo": "Nature Genetics (Ming et al., 2015)",
-          "url": "https://europepmc.org/article/MED/26523774",
-          "trecho": "most economically valuable crop possessing crassulacean acid metabolism (CAM)",
-          "acessado_em": "2026-12-18"
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4867222/",
+          "trecho": "the second most important tropical fruit after banana in terms of international trade",
+          "acessado_em": "2026-12-14"
         }
       ],
       "verificacao": {
-        "status": "pendente",
-        "nota": "Correção pedida pelo usuário em 10/12/2026: sobre ela ser a segunda fruta tropical mais importante do mundo, achei citações de compararem com banana e manga, ser \"a mais importante do mundo\" eh muito subjetivo, podemos averigurar outras listagem e como fazem esses ranks, mas podemos deixar o fato como vindo desse artigo, mesmo tendo outras medidas. | validador: conferido na fonte (atômico)",
-        "nota_agente": "Ming et al. 2015, Nature Genetics, resumo (Europe PMC): \"most economically valuable crop possessing CAM\", alta eficiência no uso da água, \"second most important tropical fruit\""
+        "status": "humano",
+        "nota": "Proposta do agente aceita pelo usuário em 23/12/2026 (revisão por sessões).",
+        "nota_agente": "A dúvida da proposta anterior foi resolvida: o texto completo do artigo de 2015 (versão dos autores, no PMC) diz \"segunda fruta tropical mais importante, depois da banana, em termos de comércio internacional\". O resumo publicado cortou essa parte. A FAO confirma a ordem em peso exportado, agora com os números do ano completo (a proposta anterior usava a estimativa preliminar). A FAO não publica uma lista única: a banana tem um relatório próprio, e a ordem veio de juntar os dois. Os dados são de fruta fresca ou seca (banana: só fresca, sem a banana-da-terra/plátano), sem suco nem enlatado. O ranking passou para o curto, que é a frase principal do post. A frase sobre fotossíntese CAM, que estava certa, virou um fato extra para não se perder."
       },
       "posts": {
         "foto": {
@@ -116,32 +134,56 @@
           "alt": "Um abacaxi pequeno e escuro, quase preto, com uma coroa de folhas cinza-esverdeadas no alto, cercado por folhagem verde.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335414495"
         },
         "bluesky": {
-          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É a lavoura mais valiosa entre as plantas com fotossíntese CAM, um jeito de fazer fotossíntese que gasta pouca água.",
-          "resposta": "📚 Fonte: Nature Genetics (Ming et al., 2015)\nhttps://europepmc.org/article/MED/26523774\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Júlio Castellain (CC BY)"
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É a segunda fruta tropical mais exportada do mundo em peso: 3,2 milhões de toneladas em 2023, atrás só da banana.",
+          "resposta": "📚 Fonte: FAO – Frutas tropicais 2023\nhttps://openknowledge.fao.org/3/cd1972en/cd1972en.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Júlio Castellain (CC BY)"
         },
-        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 É a lavoura mais valiosa entre as plantas com fotossíntese CAM, um jeito de fazer fotossíntese que gasta pouca água.",
-        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O abacaxi também é a segunda fruta tropical mais importante do mundo, segundo o estudo que sequenciou o genoma dele em 2015.",
-        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O abacaxi também é a segunda fruta tropical mais importante do mundo, segundo o estudo que sequenciou o genoma dele em 2015.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
-        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O abacaxi também é a segunda fruta tropical mais importante do mundo, segundo o estudo que sequenciou o genoma dele em 2015.\n\n📚 Fontes:\nNature Genetics (Ming et al., 2015): https://europepmc.org/article/MED/26523774\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 É a segunda fruta tropical mais exportada do mundo em peso: 3,2 milhões de toneladas em 2023, atrás só da banana.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O ranking compara as toneladas exportadas em 2023, segundo a FAO: banana, 19,3 milhões; abacaxi, 3,2 milhões; abacate, 2,8 milhões; manga, mangostão e goiaba, somados, 2,4 milhões. Se a conta for em dinheiro, muda: o abacate passa o abacaxi.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O ranking compara as toneladas exportadas em 2023, segundo a FAO: banana, 19,3 milhões; abacaxi, 3,2 milhões; abacate, 2,8 milhões; manga, mangostão e goiaba, somados, 2,4 milhões. Se a conta for em dinheiro, muda: o abacate passa o abacaxi.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O ranking compara as toneladas exportadas em 2023, segundo a FAO: banana, 19,3 milhões; abacaxi, 3,2 milhões; abacate, 2,8 milhões; manga, mangostão e goiaba, somados, 2,4 milhões. Se a conta for em dinheiro, muda: o abacate passa o abacaxi.\n\n📚 Fontes:\nFAO – Frutas tropicais 2023: https://openknowledge.fao.org/3/cd1972en/cd1972en.pdf\nFAO – Banana 2023: https://openknowledge.fao.org/3/cd1721en/cd1721en.pdf\nFAO – Frutas tropicais 2023 (quantidade e valor): https://openknowledge.fao.org/3/cd1972en/cd1972en.pdf\nNature Genetics (Ming et al., 2015): https://pmc.ncbi.nlm.nih.gov/articles/PMC4867222/\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
       }
     },
     {
       "id": "abacaxi-03",
       "categoria": "cultura",
-      "curto": "\"Ananá\" era o nome tupi-guarani dado ao abacaxi pelos indígenas do Brasil na época da chegada dos europeus.",
-      "longo": "O nome também servia para outras espécies de Ananas e para algumas bromélias do gênero Bromelia.",
+      "curto": "Naná era o nome tupi do abacaxi. O francês André Thevet já o registrou em 1557, e dele veio a palavra ananás.",
+      "longo": "Em 1557, André Thevet escreveu que a fruta que os indígenas mais usavam contra doenças se chamava \"nana\". Jean de Léry, em 1578, registrou \"Ananas\", e os portugueses Pero de Magalhães Gândavo e Gabriel Soares de Sousa (1587) escreviam \"ananases\".",
       "fontes": [
         {
-          "titulo": "ESALQ/USP – Dicionário de plantas",
-          "url": "https://www.esalq.usp.br/d-plant/node/1256",
-          "trecho": "Nome tupi-guarani dado ao abacaxi pelos índios do Brasil, ao tempo do Descobrimento, abrangendo também as demais espécies de Ananas",
-          "acessado_em": "2026-12-18"
+          "titulo": "André Thevet – Les Singularitez de la France antarctique (1557)",
+          "url": "https://fr.wikisource.org/wiki/Les_Singularitez_de_la_France_antarctique/46",
+          "trecho": "Le fruit duquel plus cômunement ils usent en, leurs maladies, est nommé nana, gros comme une moyenne citrouille",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Jean de Léry – Histoire d'un voyage faict en la terre du Brésil (1578), cap. XIII",
+          "url": "https://fr.wikisource.org/wiki/Histoire_d%E2%80%99un_voyage_faict_en_la_terre_du_Br%C3%A9sil/13",
+          "trecho": "la plante qui produit le fruict nommé par les sauvages Ananas, est de figure semblable aux glaieuls",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Pero de Magalhães Gândavo – Tractado da terra do Brasil, cap. 6 (Projeto Gutenberg)",
+          "url": "https://www.gutenberg.org/ebooks/28122",
+          "trecho": "a fruita della nasçe como alcachofres e pareçem naturalmente pinhas e saõ do mesmo tamanho, chamaõ lhes Ananaszes",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Gabriel Soares de Sousa – Tratado descritivo do Brasil em 1587, cap. LVII",
+          "url": "https://fundar.org.br/wp-content/uploads/2021/06/tratado-descritivo-do-brasil-em-1587.pdf",
+          "trecho": "Ananás é uma fruta do tamanho de uma cidra grande, mas mais comprida",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Varnhagen, nota 131 ao Tratado de Gabriel Soares de Sousa (mesma edição)",
+          "url": "https://fundar.org.br/wp-content/uploads/2021/06/tratado-descritivo-do-brasil-em-1587.pdf",
+          "trecho": "O ananás oferece exemplo de mais uma palavra indígena nossa que passou às línguas da Europa",
+          "acessado_em": "2026-12-10"
         }
       ],
       "verificacao": {
-        "status": "pendente",
-        "nota": "Correção pedida pelo usuário em 10/12/2026: abri o site da esalq e vi q a definição nao traz fontes, dei uma pesquisada e achei outros links q trazem mais info sobre isso:\nhttps://historiadaplanta.com/abacaxi-ananas-comosus/\nhttps://www.dicionarioetimologico.com.br/abacaxi/\nhttps://www.instagram.com/reel/C3A-WsuR_jn/\nhttps://abrafrutas.org/abacaxi/\nhttps://www.blogs.unicamp.br/linguistica/2018/02/23/anhanguera-abacaxi-tiete-contribuicao-das-linguas-indigenas-para-o-portugues-que-falamos-hoje/\nentao o fato de falaram de ser do descobrimento eh mt dificil de validar sem fontes validadas da epoca, entao prefiro ver o q tem de registro de indigenas e outros locais.\no curioso eh q estou achando outras fontes de dados para plantas e origem de palavras que poderão ser usados para outras especies tambem. | validador: a ESALQ confirma o nome; saiu \"Do mesmo nome vem a palavra ananás\", que não está lá. Segue pendente o pedido de outra fonte: o blog da Unicamp só trata de \"abacaxi\", e Maroneze (2020, https://revistas.usp.br/flp/article/view/166154) contesta essa etimologia",
-        "nota_agente": "ESALQ/USP, dicionário de plantas, verbete ANANÁ 1: designação tupi-guarani dada pelos índios do Brasil ao tempo do Descobrimento; também outras Ananas e Bromelia"
+        "status": "humano",
+        "nota": "Proposta do agente aceita pelo usuário em 23/12/2026 (revisão por sessões).",
+        "nota_agente": "Nenhum dos links do usuário cita fonte primária: o História da Planta e a Abrafrutas dizem que \"nana\"/ananás significa \"fruta excelente\" sem referência, e o Dicionário Etimológico fala só em \"alguns etimologistas\"; não achei fonte séria para o sentido \"fruta excelente\" (parece eco dos cronistas, que elogiavam a fruta), então ficou de fora. O que tem registro de época é o nome: Thevet (1557) escreve \"nana\", Léry (1578) \"Ananas\" \"nommé par les sauvages\", Gândavo e Gabriel Soares (1587) \"ananazes/ananases\"; o Dicionário de tupi antigo de Navarro (2013, p. 326, via Wiktionary) traz naná/ananá como o nome tupi da planta e do fruto, do proto-tupi-guarani *nanã. Por isso a proposta troca \"na época da chegada dos europeus\" por datas e autores concretos e tira o trecho sobre Bromelia, que só a ESALQ dizia. Sobre abacaxi, o achado forte é o artigo de Bruno Maroneze (2020, revista da USP): a etimologia \"ybá + katĩ, fruta que cheira\" (citada no blog da Unicamp via Silveira Bueno) aparece pela primeira vez num dicionário de 1889, sem prova, e a palavra nomeia antes o povo Abacatis/Abacaxis (1663), o rio Abacaxis e uma missão jesuítica, e a fruta só por volta de 1757–1776 (Pe. João Daniel). Cunha (1999), citado por Maroneze, também diz que abacaxi não aparece em textos portugueses dos séculos XVI a XVIII, ao contrário de ananás."
       },
       "posts": {
         "foto": {
@@ -149,13 +191,13 @@
           "alt": "Um abacaxi silvestre em formação, cor-de-rosa e com pequenas flores lilases saindo entre os gomos espinhosos. O fundo tem folhas compridas desfocadas.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/217806653"
         },
         "bluesky": {
-          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 \"Ananá\" era o nome tupi-guarani dado ao abacaxi pelos indígenas do Brasil na época da chegada dos europeus.",
-          "resposta": "📚 Fonte: ESALQ/USP – Dicionário de plantas\nhttps://www.esalq.usp.br/d-plant/node/1256\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Naná era o nome tupi do abacaxi. O francês André Thevet já o registrou em 1557, e dele veio a palavra ananás.",
+          "resposta": "📚 Fonte: André Thevet – Les Singularitez de la France antarctique (1557)\nhttps://fr.wikisource.org/wiki/Les_Singularitez_de_la_France_antarctique/46\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
         },
-        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 \"Ananá\" era o nome tupi-guarani dado ao abacaxi pelos indígenas do Brasil na época da chegada dos europeus.",
-        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O nome também servia para outras espécies de Ananas e para algumas bromélias do gênero Bromelia.",
-        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O nome também servia para outras espécies de Ananas e para algumas bromélias do gênero Bromelia.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
-        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O nome também servia para outras espécies de Ananas e para algumas bromélias do gênero Bromelia.\n\n📚 Fontes:\nESALQ/USP – Dicionário de plantas: https://www.esalq.usp.br/d-plant/node/1256\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 Naná era o nome tupi do abacaxi. O francês André Thevet já o registrou em 1557, e dele veio a palavra ananás.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em 1557, André Thevet escreveu que a fruta que os indígenas mais usavam contra doenças se chamava \"nana\". Jean de Léry, em 1578, registrou \"Ananas\", e os portugueses Pero de Magalhães Gândavo e Gabriel Soares de Sousa (1587) escreviam \"ananases\".",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em 1557, André Thevet escreveu que a fruta que os indígenas mais usavam contra doenças se chamava \"nana\". Jean de Léry, em 1578, registrou \"Ananas\", e os portugueses Pero de Magalhães Gândavo e Gabriel Soares de Sousa (1587) escreviam \"ananases\".\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em 1557, André Thevet escreveu que a fruta que os indígenas mais usavam contra doenças se chamava \"nana\". Jean de Léry, em 1578, registrou \"Ananas\", e os portugueses Pero de Magalhães Gândavo e Gabriel Soares de Sousa (1587) escreviam \"ananases\".\n\n📚 Fontes:\nAndré Thevet – Les Singularitez de la France antarctique (1557): https://fr.wikisource.org/wiki/Les_Singularitez_de_la_France_antarctique/46\nJean de Léry – Histoire d'un voyage faict en la terre du Brésil (1578), cap. XIII: https://fr.wikisource.org/wiki/Histoire_d%E2%80%99un_voyage_faict_en_la_terre_du_Br%C3%A9sil/13\nPero de Magalhães Gândavo – Tractado da terra do Brasil, cap. 6 (Projeto Gutenberg): https://www.gutenberg.org/ebooks/28122\nGabriel Soares de Sousa – Tratado descritivo do Brasil em 1587, cap. LVII: https://fundar.org.br/wp-content/uploads/2021/06/tratado-descritivo-do-brasil-em-1587.pdf\nVarnhagen, nota 131 ao Tratado de Gabriel Soares de Sousa (mesma edição): https://fundar.org.br/wp-content/uploads/2021/06/tratado-descritivo-do-brasil-em-1587.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
       }
     },
     {
@@ -652,6 +694,82 @@
         "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A maioria tinha folhas espinhosas. A falta de espinhos interessa ao melhoramento: segundo a Embrapa, é crucial para vender a planta em vaso ou como flor de corte.",
         "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A maioria tinha folhas espinhosas. A falta de espinhos interessa ao melhoramento: segundo a Embrapa, é crucial para vender a planta em vaso ou como flor de corte.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
         "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A maioria tinha folhas espinhosas. A falta de espinhos interessa ao melhoramento: segundo a Embrapa, é crucial para vender a planta em vaso ou como flor de corte.\n\n📚 Fontes:\nEmbrapa Mandioca e Fruticultura: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/653901/1/documento146.pdf\nEmbrapa – Abacaxi em Foco 37: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/655608/1/abacaxi37.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-19",
+      "categoria": "curiosidade",
+      "curto": "É a lavoura mais valiosa entre as plantas com fotossíntese CAM, um jeito de fazer fotossíntese que gasta pouca água.",
+      "longo": "Nesse tipo de fotossíntese, a planta usa a água com muita eficiência. Quem aponta o abacaxi como a lavoura CAM de maior valor econômico é o estudo que leu o genoma dele, publicado em 2015.",
+      "fontes": [
+        {
+          "titulo": "Nature Genetics (Ming et al., 2015)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4867222/",
+          "trecho": "the most economically valuable crop possessing crassulacean acid metabolism (CAM), a photosynthetic carbon assimilation pathway with high water use efficiency",
+          "acessado_em": "2026-12-14"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sugerido por agente na correção de abacaxi-02 (23/12/2026)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271955302/large.jpeg",
+          "alt": "Um abacaxi pequeno e rosado, ainda verde no centro dos gomos, cresce no meio de folhas longas e arroxeadas com espinhos nas bordas. Em volta há mato e galhos secos.\n\nFoto: Daniel Dias (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/157277265"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É a lavoura mais valiosa entre as plantas com fotossíntese CAM, um jeito de fazer fotossíntese que gasta pouca água.",
+          "resposta": "📚 Fonte: Nature Genetics (Ming et al., 2015)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4867222/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Daniel Dias (CC BY-SA)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 É a lavoura mais valiosa entre as plantas com fotossíntese CAM, um jeito de fazer fotossíntese que gasta pouca água.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Nesse tipo de fotossíntese, a planta usa a água com muita eficiência. Quem aponta o abacaxi como a lavoura CAM de maior valor econômico é o estudo que leu o genoma dele, publicado em 2015.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Nesse tipo de fotossíntese, a planta usa a água com muita eficiência. Quem aponta o abacaxi como a lavoura CAM de maior valor econômico é o estudo que leu o genoma dele, publicado em 2015.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Nesse tipo de fotossíntese, a planta usa a água com muita eficiência. Quem aponta o abacaxi como a lavoura CAM de maior valor econômico é o estudo que leu o genoma dele, publicado em 2015.\n\n📚 Fontes:\nNature Genetics (Ming et al., 2015): https://pmc.ncbi.nlm.nih.gov/articles/PMC4867222/\n📷 Daniel Dias (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "abacaxi-20",
+      "categoria": "curiosidade",
+      "curto": "A origem da palavra abacaxi é incerta: antes de nomear a fruta, ela foi nome de um povo indígena da Amazônia.",
+      "longo": "Os dicionários dizem que abacaxi vem do tupi ybá (\"fruta\") + katĩ (\"que cheira\"). Um estudo de 2020 contesta essa explicação: a palavra aparece primeiro, em 1663, como nome de um povo indígena, depois de um rio e de uma missão jesuítica no Amazonas, e só no século XVIII como nome da fruta.",
+      "fontes": [
+        {
+          "titulo": "Filologia e Linguística Portuguesa (Maroneze, 2020)",
+          "url": "https://revistas.usp.br/flp/article/view/166154",
+          "trecho": "a unidade lexical abacaxi designou um povo indígena, um rio e uma missão jesuítica, no mínimo um século antes de passar a designar uma fruta",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Filologia e Linguística Portuguesa (Maroneze, 2020) – etimologia consensual",
+          "url": "https://doi.org/10.11606/issn.2176-9419.v22iEspecialp205-215",
+          "trecho": "A hipótese etimológica consensual para abacaxi é que esta unidade lexical se origina do tupi, pela junção dos elementos yvá “fruta” e katĩ “que recende”",
+          "acessado_em": "2026-12-10"
+        },
+        {
+          "titulo": "Filologia e Linguística Portuguesa (Maroneze, 2020) – datação",
+          "url": "https://revistas.usp.br/flp/pt_BR/article/view/166154/167249",
+          "trecho": "a grafia abacatis para o povo indígena, encontrada numa relação de povos indígenas apresentada pelo Pe. Simão de Vasconcellos [...] datada de 1663",
+          "acessado_em": "2026-12-10"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sugerido por agente na correção de abacaxi-03 (23/12/2026)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609321312/large.jpg",
+          "alt": "Um abacaxi pequeno e escuro, quase preto, com uma coroa de folhas cinza-esverdeadas no alto, cercado por folhagem verde.\n\nFoto: Júlio Castellain (CC BY), via iNaturalist: https://www.inaturalist.org/observations/335414495"
+        },
+        "bluesky": {
+          "principal": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A origem da palavra abacaxi é incerta: antes de nomear a fruta, ela foi nome de um povo indígena da Amazônia.",
+          "resposta": "📚 Fonte: Filologia e Linguística Portuguesa (Maroneze, 2020)\nhttps://revistas.usp.br/flp/article/view/166154\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/122965\n📷 Júlio Castellain (CC BY)"
+        },
+        "x": "🍍 Abacaxi (Ananas comosus)\n\n💡 A origem da palavra abacaxi é incerta: antes de nomear a fruta, ela foi nome de um povo indígena da Amazônia.",
+        "threads": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os dicionários dizem que abacaxi vem do tupi ybá (\"fruta\") + katĩ (\"que cheira\"). Um estudo de 2020 contesta essa explicação: a palavra aparece primeiro, em 1663, como nome de um povo indígena, depois de um rio e de uma missão jesuítica no Amazonas, e só no século XVIII como nome da fruta.",
+        "mastodon": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os dicionários dizem que abacaxi vem do tupi ybá (\"fruta\") + katĩ (\"que cheira\"). Um estudo de 2020 contesta essa explicação: a palavra aparece primeiro, em 1663, como nome de um povo indígena, depois de um rio e de uma missão jesuítica no Amazonas, e só no século XVIII como nome da fruta.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🍍 Abacaxi\n🔬 Ananas comosus\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os dicionários dizem que abacaxi vem do tupi ybá (\"fruta\") + katĩ (\"que cheira\"). Um estudo de 2020 contesta essa explicação: a palavra aparece primeiro, em 1663, como nome de um povo indígena, depois de um rio e de uma missão jesuítica no Amazonas, e só no século XVIII como nome da fruta.\n\n📚 Fontes:\nFilologia e Linguística Portuguesa (Maroneze, 2020): https://revistas.usp.br/flp/article/view/166154\nFilologia e Linguística Portuguesa (Maroneze, 2020) – etimologia consensual: https://doi.org/10.11606/issn.2176-9419.v22iEspecialp205-215\nFilologia e Linguística Portuguesa (Maroneze, 2020) – datação: https://revistas.usp.br/flp/pt_BR/article/view/166154/167249\n📷 Júlio Castellain (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
       }
     }
   ],
