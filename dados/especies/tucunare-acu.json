@@ -1,0 +1,777 @@
+{
+  "id": "tucunare-acu",
+  "nome": "tucunaré-açu",
+  "artigo": "o",
+  "cientifico": "Cichla temensis",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "tucunaré-paca"
+  ],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Menos Preocupante (LC) na avaliação de 2014, conferido na cópia local da lista do SiBBr em 23/12/2026. Não consta da Portaria MMA 1.667/2026. Existe ficha SALVE mais nova (doi 10.37002/salve.ficha.35186.2, 2025) que não abriu: conferir. Não endêmica: Brasil, Venezuela e Colômbia (Reiss et al., 2012)."
+  },
+  "fotos": [
+    {
+      "url": "https://raw.githubusercontent.com/biodiverbrasil/biodiverbrasil-bot/main/dados/fotos/tucunare-acu-1.jpg",
+      "autor": "Wellerson Santana",
+      "licenca": "cc-by-sa",
+      "link": "https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG",
+      "largura": 1280,
+      "altura": 680,
+      "descricao": "Um tucunaré grande, amarelo-esverdeado, com três barras escuras, barriga alaranjada e um calombo na testa. Uma pessoa de camisa azul-clara, da qual não se vê o rosto, o segura à beira de um rio com mata ao fundo.",
+      "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG",
+      "alteracao": "recortada"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/biodiverbrasil/biodiverbrasil-bot/main/dados/fotos/tucunare-acu-2.jpg",
+      "autor": "Wellerson Santana",
+      "licenca": "cc-by-sa",
+      "link": "https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG",
+      "largura": 1280,
+      "altura": 660,
+      "descricao": "Um tucunaré escuro, coberto de pintas claras em fileiras, com nadadeiras vermelhas e uma isca artificial na boca. Uma pessoa de luvas pretas, da qual não se vê o rosto, o segura dentro de um barco, num rio.",
+      "url_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG",
+      "alteracao": "recortada"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/biodiverbrasil/biodiverbrasil-bot/main/dados/fotos/tucunare-acu-3.jpg",
+      "autor": "Nick Loveland",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/279027128",
+      "largura": 944,
+      "altura": 960,
+      "descricao": "Um tucunaré amarelado, com três barras escuras e uma mancha redonda na cauda. Uma pessoa de camisa azul, com o rosto desfocado, o segura com um alicate de pesca, com um rio e mata ao fundo.",
+      "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/501033573/large.jpg",
+      "alteracao": "rosto desfocado"
+    }
+  ],
+  "fatos": [
+    {
+      "id": "tucunare-acu-01",
+      "categoria": "aparencia",
+      "curto": "Tucunaré-açu e tucunaré-paca são o mesmo peixe: a cor muda conforme a época de reprodução.",
+      "longo": "O açu é amarelo-dourado, com três barras escuras. O paca é cinza ou marrom, cheio de pintas claras. Já foram tidos como espécies diferentes, ou como macho e fêmea.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Reiss & Grothues, 2015)",
+          "url": "https://scielo.br/j/ni/a/G7QbDq59XHPcrr5JDCf6ytr/?lang=en",
+          "trecho": "the variants are all members of the same species",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG",
+          "alt": "Um tucunaré grande, amarelo-esverdeado, com três barras escuras, barriga alaranjada e um calombo na testa. Um homem de boné e óculos escuros o segura à beira de um rio com mata ao fundo.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Tucunaré-açu e tucunaré-paca são o mesmo peixe: a cor muda conforme a época de reprodução.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Reiss & Grothues, 2015)\nhttps://scielo.br/j/ni/a/G7QbDq59XHPcrr5JDCf6ytr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 Tucunaré-açu e tucunaré-paca são o mesmo peixe: a cor muda conforme a época de reprodução.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O açu é amarelo-dourado, com três barras escuras. O paca é cinza ou marrom, cheio de pintas claras. Já foram tidos como espécies diferentes, ou como macho e fêmea.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O açu é amarelo-dourado, com três barras escuras. O paca é cinza ou marrom, cheio de pintas claras. Já foram tidos como espécies diferentes, ou como macho e fêmea.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O açu é amarelo-dourado, com três barras escuras. O paca é cinza ou marrom, cheio de pintas claras. Já foram tidos como espécies diferentes, ou como macho e fêmea.\n\n📚 Fontes:\nNeotropical Ichthyology (Reiss & Grothues, 2015): https://scielo.br/j/ni/a/G7QbDq59XHPcrr5JDCf6ytr/?lang=en\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-02",
+      "categoria": "comportamento",
+      "curto": "O tucunaré-açu pode ficar até dois meses sem comer na época da reprodução.",
+      "longo": "O casal guarda junto o ninho, os ovos e os filhotes por um longo período. A reserva de gordura acumulada antes é gasta nesse jejum.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Reiss & Grothues, 2015)",
+          "url": "https://scielo.br/j/ni/a/G7QbDq59XHPcrr5JDCf6ytr/?lang=en",
+          "trecho": "They fast for up to two months during their reproductive period",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG",
+          "alt": "Um tucunaré escuro, coberto de pintas claras em fileiras, com nadadeiras vermelhas e uma isca artificial na boca. Um homem de boné o segura dentro de um barco, num rio cercado de mata.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O tucunaré-açu pode ficar até dois meses sem comer na época da reprodução.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Reiss & Grothues, 2015)\nhttps://scielo.br/j/ni/a/G7QbDq59XHPcrr5JDCf6ytr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 O tucunaré-açu pode ficar até dois meses sem comer na época da reprodução.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal guarda junto o ninho, os ovos e os filhotes por um longo período. A reserva de gordura acumulada antes é gasta nesse jejum.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal guarda junto o ninho, os ovos e os filhotes por um longo período. A reserva de gordura acumulada antes é gasta nesse jejum.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal guarda junto o ninho, os ovos e os filhotes por um longo período. A reserva de gordura acumulada antes é gasta nesse jejum.\n\n📚 Fontes:\nNeotropical Ichthyology (Reiss & Grothues, 2015): https://scielo.br/j/ni/a/G7QbDq59XHPcrr5JDCf6ytr/?lang=en\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-03",
+      "categoria": "recorde",
+      "curto": "O tucunaré-açu é o maior dos tucunarés: nenhuma outra das 15 espécies do gênero cresce tanto.",
+      "longo": "A conta de 15 espécies é de uma revisão de 2006. A FishBase registra para ele até 99 centímetros de comprimento.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Reiss et al., 2012)",
+          "url": "https://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en",
+          "trecho": "Cichla temensis is the largest species of the genus",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://fishbase.se/summary/Cichla-temensis",
+          "trecho": "Max length : 99.0 cm TL male/unsexed",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo (SciELO) e na ficha da FishBase."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501033573/large.jpg",
+          "alt": "Um tucunaré amarelado, com três barras escuras e uma mancha redonda na cauda. Um homem de camisa azul o segura com um alicate de pesca, com um rio e mata ao fundo.\n\nFoto: Nick Loveland (CC0), via iNaturalist: https://www.inaturalist.org/observations/279027128"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O tucunaré-açu é o maior dos tucunarés: nenhuma outra das 15 espécies do gênero cresce tanto.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Reiss et al., 2012)\nhttps://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Nick Loveland (CC0)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 O tucunaré-açu é o maior dos tucunarés: nenhuma outra das 15 espécies do gênero cresce tanto.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A conta de 15 espécies é de uma revisão de 2006. A FishBase registra para ele até 99 centímetros de comprimento.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A conta de 15 espécies é de uma revisão de 2006. A FishBase registra para ele até 99 centímetros de comprimento.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A conta de 15 espécies é de uma revisão de 2006. A FishBase registra para ele até 99 centímetros de comprimento.\n\n📚 Fontes:\nNeotropical Ichthyology (Reiss et al., 2012): https://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en\nFishBase: https://fishbase.se/summary/Cichla-temensis\n📷 Nick Loveland (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-04",
+      "categoria": "ciencia",
+      "curto": "As escamas do tucunaré-açu têm anéis que ajudam a calcular a idade do peixe.",
+      "longo": "Num estudo em Barcelos (AM), no rio Negro, os anéis serviram para estimar o crescimento e uma longevidade de 14 anos.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Campos et al., 2015)",
+          "url": "https://doi.org/10.1590/1982-0224-20140090",
+          "trecho": "corroborate the validity of using growth rings in scales as indicators to estimate the age and growth rate of Cichla temensis",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto. A longevidade é estimada por fórmula (tempo para chegar a 95% do tamanho máximo)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG",
+          "alt": "Um tucunaré grande, amarelo-esverdeado, com três barras escuras, barriga alaranjada e um calombo na testa. Um homem de boné e óculos escuros o segura à beira de um rio com mata ao fundo.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As escamas do tucunaré-açu têm anéis que ajudam a calcular a idade do peixe.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Campos et al., 2015)\nhttps://doi.org/10.1590/1982-0224-20140090\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 As escamas do tucunaré-açu têm anéis que ajudam a calcular a idade do peixe.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Barcelos (AM), no rio Negro, os anéis serviram para estimar o crescimento e uma longevidade de 14 anos.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Barcelos (AM), no rio Negro, os anéis serviram para estimar o crescimento e uma longevidade de 14 anos.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Barcelos (AM), no rio Negro, os anéis serviram para estimar o crescimento e uma longevidade de 14 anos.\n\n📚 Fontes:\nNeotropical Ichthyology (Campos et al., 2015): https://doi.org/10.1590/1982-0224-20140090\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-05",
+      "categoria": "reproducao",
+      "curto": "Em cerca de 300 ninhos de tucunaré-açu observados, nenhum tinha peixe com a cor de paca, cheia de pintas.",
+      "longo": "Só peixes com a cor viva do açu foram vistos desovando ou cuidando de filhotes. As observações são de guias de pesca e de um dos autores do estudo.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Reiss et al., 2012)",
+          "url": "https://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en",
+          "trecho": "have been noted on any of an estimated three hundred undisturbed nests viewed",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG",
+          "alt": "Um tucunaré escuro, coberto de pintas claras em fileiras, com nadadeiras vermelhas e uma isca artificial na boca. Um homem de boné o segura dentro de um barco, num rio cercado de mata.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em cerca de 300 ninhos de tucunaré-açu observados, nenhum tinha peixe com a cor de paca, cheia de pintas.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Reiss et al., 2012)\nhttps://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 Em cerca de 300 ninhos de tucunaré-açu observados, nenhum tinha peixe com a cor de paca, cheia de pintas.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Só peixes com a cor viva do açu foram vistos desovando ou cuidando de filhotes. As observações são de guias de pesca e de um dos autores do estudo.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Só peixes com a cor viva do açu foram vistos desovando ou cuidando de filhotes. As observações são de guias de pesca e de um dos autores do estudo.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Só peixes com a cor viva do açu foram vistos desovando ou cuidando de filhotes. As observações são de guias de pesca e de um dos autores do estudo.\n\n📚 Fontes:\nNeotropical Ichthyology (Reiss et al., 2012): https://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-06",
+      "categoria": "comportamento",
+      "curto": "Marcados num rio da Venezuela, alguns tucunarés-açus grandes viajaram até 21 quilômetros.",
+      "longo": "Foram exceção: a maioria dos tucunarés recapturados estava a menos de 1 quilômetro de onde tinha sido marcada. O estudo foi no rio Cinaruco, com três espécies.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Hoeinghaus et al., 2003)",
+          "url": "https://doi.org/10.1590/s1679-62252003000200006",
+          "trecho": "a few large C. temensis moved up to 21 km",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501033573/large.jpg",
+          "alt": "Um tucunaré amarelado, com três barras escuras e uma mancha redonda na cauda. Um homem de camisa azul o segura com um alicate de pesca, com um rio e mata ao fundo.\n\nFoto: Nick Loveland (CC0), via iNaturalist: https://www.inaturalist.org/observations/279027128"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Marcados num rio da Venezuela, alguns tucunarés-açus grandes viajaram até 21 quilômetros.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Hoeinghaus et al., 2003)\nhttps://doi.org/10.1590/s1679-62252003000200006\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Nick Loveland (CC0)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 Marcados num rio da Venezuela, alguns tucunarés-açus grandes viajaram até 21 quilômetros.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram exceção: a maioria dos tucunarés recapturados estava a menos de 1 quilômetro de onde tinha sido marcada. O estudo foi no rio Cinaruco, com três espécies.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram exceção: a maioria dos tucunarés recapturados estava a menos de 1 quilômetro de onde tinha sido marcada. O estudo foi no rio Cinaruco, com três espécies.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram exceção: a maioria dos tucunarés recapturados estava a menos de 1 quilômetro de onde tinha sido marcada. O estudo foi no rio Cinaruco, com três espécies.\n\n📚 Fontes:\nNeotropical Ichthyology (Hoeinghaus et al., 2003): https://doi.org/10.1590/s1679-62252003000200006\n📷 Nick Loveland (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-07",
+      "categoria": "aparencia",
+      "curto": "O macho maduro do tucunaré-açu ganha um calombo na testa antes da desova.",
+      "longo": "Um estudo citado pelos autores achou ali muita gordura, em gotinhas que se esgotam depois da desova. Em outros peixes da família, o calombo é atribuído a inchaço.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Reiss & Grothues, 2015)",
+          "url": "https://scielo.br/j/ni/a/G7QbDq59XHPcrr5JDCf6ytr/?lang=en",
+          "trecho": "it contained large quantities of lipid in the form of oil droplets that were depleted after spawning",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG",
+          "alt": "Um tucunaré grande, amarelo-esverdeado, com três barras escuras, barriga alaranjada e um calombo na testa. Um homem de boné e óculos escuros o segura à beira de um rio com mata ao fundo.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho maduro do tucunaré-açu ganha um calombo na testa antes da desova.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Reiss & Grothues, 2015)\nhttps://scielo.br/j/ni/a/G7QbDq59XHPcrr5JDCf6ytr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 O macho maduro do tucunaré-açu ganha um calombo na testa antes da desova.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo citado pelos autores achou ali muita gordura, em gotinhas que se esgotam depois da desova. Em outros peixes da família, o calombo é atribuído a inchaço.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo citado pelos autores achou ali muita gordura, em gotinhas que se esgotam depois da desova. Em outros peixes da família, o calombo é atribuído a inchaço.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo citado pelos autores achou ali muita gordura, em gotinhas que se esgotam depois da desova. Em outros peixes da família, o calombo é atribuído a inchaço.\n\n📚 Fontes:\nNeotropical Ichthyology (Reiss & Grothues, 2015): https://scielo.br/j/ni/a/G7QbDq59XHPcrr5JDCf6ytr/?lang=en\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-08",
+      "categoria": "cultura",
+      "curto": "Só em 2011, 7.293 pescadores esportivos foram ao rio Negro, onde o tucunaré é a grande atração.",
+      "longo": "O número é do órgão de turismo do Amazonas. O estudo calcula uma receita de mais de 22 milhões de dólares naquele ano. A atração são os tucunarés em geral, não só o açu.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (Thomé-Souza et al., 2014)",
+          "url": "https://scielo.br/j/aa/a/kTLMnstpRtbxJd3D6BDzQ8w/?lang=en",
+          "trecho": "7,293 anglers fished the Negro River in 2011",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG",
+          "alt": "Um tucunaré escuro, coberto de pintas claras em fileiras, com nadadeiras vermelhas e uma isca artificial na boca. Um homem de boné o segura dentro de um barco, num rio cercado de mata.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Só em 2011, 7.293 pescadores esportivos foram ao rio Negro, onde o tucunaré é a grande atração.",
+          "resposta": "📚 Fonte: Acta Amazonica (Thomé-Souza et al., 2014)\nhttps://scielo.br/j/aa/a/kTLMnstpRtbxJd3D6BDzQ8w/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 Só em 2011, 7.293 pescadores esportivos foram ao rio Negro, onde o tucunaré é a grande atração.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é do órgão de turismo do Amazonas. O estudo calcula uma receita de mais de 22 milhões de dólares naquele ano. A atração são os tucunarés em geral, não só o açu.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é do órgão de turismo do Amazonas. O estudo calcula uma receita de mais de 22 milhões de dólares naquele ano. A atração são os tucunarés em geral, não só o açu.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é do órgão de turismo do Amazonas. O estudo calcula uma receita de mais de 22 milhões de dólares naquele ano. A atração são os tucunarés em geral, não só o açu.\n\n📚 Fontes:\nActa Amazonica (Thomé-Souza et al., 2014): https://scielo.br/j/aa/a/kTLMnstpRtbxJd3D6BDzQ8w/?lang=en\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-09",
+      "categoria": "conservacao",
+      "curto": "O tucunaré-açu fica mais fácil de pescar justo quando está guardando os filhotes.",
+      "longo": "Depois do ninho, quando os filhotes já nadam, o casal continua por perto para protegê-los.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Reiss et al., 2012)",
+          "url": "https://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en",
+          "trecho": "fry-guarding parental pairs are particularly susceptible to capture by angling",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501033573/large.jpg",
+          "alt": "Um tucunaré amarelado, com três barras escuras e uma mancha redonda na cauda. Um homem de camisa azul o segura com um alicate de pesca, com um rio e mata ao fundo.\n\nFoto: Nick Loveland (CC0), via iNaturalist: https://www.inaturalist.org/observations/279027128"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O tucunaré-açu fica mais fácil de pescar justo quando está guardando os filhotes.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Reiss et al., 2012)\nhttps://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Nick Loveland (CC0)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 O tucunaré-açu fica mais fácil de pescar justo quando está guardando os filhotes.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois do ninho, quando os filhotes já nadam, o casal continua por perto para protegê-los.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois do ninho, quando os filhotes já nadam, o casal continua por perto para protegê-los.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois do ninho, quando os filhotes já nadam, o casal continua por perto para protegê-los.\n\n📚 Fontes:\nNeotropical Ichthyology (Reiss et al., 2012): https://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en\n📷 Nick Loveland (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-10",
+      "categoria": "ciencia",
+      "curto": "As pintas claras do tucunaré-paca podem ser camuflagem para caçar na floresta alagada, sugerem cientistas.",
+      "longo": "O fundo escuro lembra a água e a madeira submersa do igapó, e as pintas lembram a luz que passa entre as árvores. É uma hipótese dos autores.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Reiss et al., 2012)",
+          "url": "https://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en",
+          "trecho": "The paca color pattern may enhance crypsis of foraging C. temensis in the flooded igapó environment",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG",
+          "alt": "Um tucunaré grande, amarelo-esverdeado, com três barras escuras, barriga alaranjada e um calombo na testa. Um homem de boné e óculos escuros o segura à beira de um rio com mata ao fundo.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As pintas claras do tucunaré-paca podem ser camuflagem para caçar na floresta alagada, sugerem cientistas.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Reiss et al., 2012)\nhttps://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 As pintas claras do tucunaré-paca podem ser camuflagem para caçar na floresta alagada, sugerem cientistas.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O fundo escuro lembra a água e a madeira submersa do igapó, e as pintas lembram a luz que passa entre as árvores. É uma hipótese dos autores.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O fundo escuro lembra a água e a madeira submersa do igapó, e as pintas lembram a luz que passa entre as árvores. É uma hipótese dos autores.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O fundo escuro lembra a água e a madeira submersa do igapó, e as pintas lembram a luz que passa entre as árvores. É uma hipótese dos autores.\n\n📚 Fontes:\nNeotropical Ichthyology (Reiss et al., 2012): https://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-11",
+      "categoria": "alimentacao",
+      "curto": "O tucunaré-açu é caçador de peixes e come principalmente os pequenos.",
+      "longo": "Segundo a FishBase, entram no cardápio sobretudo caracídeos com menos de 10 centímetros.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://fishbase.se/summary/Cichla-temensis",
+          "trecho": "feed mainly on small fish",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na ficha da FishBase. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG",
+          "alt": "Um tucunaré escuro, coberto de pintas claras em fileiras, com nadadeiras vermelhas e uma isca artificial na boca. Um homem de boné o segura dentro de um barco, num rio cercado de mata.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O tucunaré-açu é caçador de peixes e come principalmente os pequenos.",
+          "resposta": "📚 Fonte: FishBase\nhttps://fishbase.se/summary/Cichla-temensis\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 O tucunaré-açu é caçador de peixes e come principalmente os pequenos.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a FishBase, entram no cardápio sobretudo caracídeos com menos de 10 centímetros.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a FishBase, entram no cardápio sobretudo caracídeos com menos de 10 centímetros.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a FishBase, entram no cardápio sobretudo caracídeos com menos de 10 centímetros.\n\n📚 Fontes:\nFishBase: https://fishbase.se/summary/Cichla-temensis\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-12",
+      "categoria": "aparencia",
+      "curto": "Antes de desovar, o tucunaré-açu engorda tanto que o corpo alongado fica com jeito de bloco.",
+      "longo": "Com a cor de paca, ele tem forma de fuso. Com a cor de açu, fica mais alto e com a barriga maior. O estudo liga a mudança às reservas acumuladas para o jejum.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Reiss & Grothues, 2015)",
+          "url": "https://scielo.br/j/ni/a/G7QbDq59XHPcrr5JDCf6ytr/?lang=en",
+          "trecho": "The açu extreme presents what is best described as a block-like shape",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501033573/large.jpg",
+          "alt": "Um tucunaré amarelado, com três barras escuras e uma mancha redonda na cauda. Um homem de camisa azul o segura com um alicate de pesca, com um rio e mata ao fundo.\n\nFoto: Nick Loveland (CC0), via iNaturalist: https://www.inaturalist.org/observations/279027128"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes de desovar, o tucunaré-açu engorda tanto que o corpo alongado fica com jeito de bloco.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Reiss & Grothues, 2015)\nhttps://scielo.br/j/ni/a/G7QbDq59XHPcrr5JDCf6ytr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Nick Loveland (CC0)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 Antes de desovar, o tucunaré-açu engorda tanto que o corpo alongado fica com jeito de bloco.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Com a cor de paca, ele tem forma de fuso. Com a cor de açu, fica mais alto e com a barriga maior. O estudo liga a mudança às reservas acumuladas para o jejum.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Com a cor de paca, ele tem forma de fuso. Com a cor de açu, fica mais alto e com a barriga maior. O estudo liga a mudança às reservas acumuladas para o jejum.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Com a cor de paca, ele tem forma de fuso. Com a cor de açu, fica mais alto e com a barriga maior. O estudo liga a mudança às reservas acumuladas para o jejum.\n\n📚 Fontes:\nNeotropical Ichthyology (Reiss & Grothues, 2015): https://scielo.br/j/ni/a/G7QbDq59XHPcrr5JDCf6ytr/?lang=en\n📷 Nick Loveland (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-13",
+      "categoria": "conservacao",
+      "curto": "No médio rio Negro, a pesca mata mais tucunarés-açus do que as causas naturais.",
+      "longo": "O estudo estimou mortalidade por pesca de 0,75 ao ano, contra 0,49 de mortalidade natural.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Campos et al., 2020)",
+          "url": "https://scielo.br/j/bjb/a/TvQprgzJ94vRXJzNxgM3QSs/?lang=en",
+          "trecho": "the fishing mortality was equal to 0.75",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG",
+          "alt": "Um tucunaré grande, amarelo-esverdeado, com três barras escuras, barriga alaranjada e um calombo na testa. Um homem de boné e óculos escuros o segura à beira de um rio com mata ao fundo.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No médio rio Negro, a pesca mata mais tucunarés-açus do que as causas naturais.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Campos et al., 2020)\nhttps://scielo.br/j/bjb/a/TvQprgzJ94vRXJzNxgM3QSs/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 No médio rio Negro, a pesca mata mais tucunarés-açus do que as causas naturais.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo estimou mortalidade por pesca de 0,75 ao ano, contra 0,49 de mortalidade natural.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo estimou mortalidade por pesca de 0,75 ao ano, contra 0,49 de mortalidade natural.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo estimou mortalidade por pesca de 0,75 ao ano, contra 0,49 de mortalidade natural.\n\n📚 Fontes:\nBrazilian Journal of Biology (Campos et al., 2020): https://scielo.br/j/bjb/a/TvQprgzJ94vRXJzNxgM3QSs/?lang=en\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-14",
+      "categoria": "habitat",
+      "curto": "O tucunaré-açu vive em rios de água preta que enchem e secam muito ao longo do ano.",
+      "longo": "Ele ocorre no Brasil, na Venezuela e na Colômbia, nas bacias dos rios Negro, Orinoco e Branco e no baixo Madeira.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Reiss et al., 2012)",
+          "url": "https://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en",
+          "trecho": "The species occurs in blackwater flood pulse rivers with extremely variable seasonal environments",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG",
+          "alt": "Um tucunaré escuro, coberto de pintas claras em fileiras, com nadadeiras vermelhas e uma isca artificial na boca. Um homem de boné o segura dentro de um barco, num rio cercado de mata.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O tucunaré-açu vive em rios de água preta que enchem e secam muito ao longo do ano.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Reiss et al., 2012)\nhttps://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 O tucunaré-açu vive em rios de água preta que enchem e secam muito ao longo do ano.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele ocorre no Brasil, na Venezuela e na Colômbia, nas bacias dos rios Negro, Orinoco e Branco e no baixo Madeira.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele ocorre no Brasil, na Venezuela e na Colômbia, nas bacias dos rios Negro, Orinoco e Branco e no baixo Madeira.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele ocorre no Brasil, na Venezuela e na Colômbia, nas bacias dos rios Negro, Orinoco e Branco e no baixo Madeira.\n\n📚 Fontes:\nNeotropical Ichthyology (Reiss et al., 2012): https://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-15",
+      "categoria": "como-ajudar",
+      "curto": "Soltar o tucunaré pescado por esporte funciona: num teste na bacia do rio Negro, só 3,5% dos açus morreram.",
+      "longo": "Os peixes foram observados por 72 horas. Entre os tucunarés testados, de três tipos, só morreram os menores de 42 centímetros.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (Thomé-Souza et al., 2014)",
+          "url": "https://scielo.br/j/aa/a/kTLMnstpRtbxJd3D6BDzQ8w/?lang=en",
+          "trecho": "catch-and-release sport fishing of peacock bass does not result in substantial mortality in the Negro River basin",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO). No artigo, C. temensis aparece como \"speckled peacock bass\"/paca; intervalo de ±5,0."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501033573/large.jpg",
+          "alt": "Um tucunaré amarelado, com três barras escuras e uma mancha redonda na cauda. Um homem de camisa azul o segura com um alicate de pesca, com um rio e mata ao fundo.\n\nFoto: Nick Loveland (CC0), via iNaturalist: https://www.inaturalist.org/observations/279027128"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Soltar o tucunaré pescado por esporte funciona: num teste na bacia do rio Negro, só 3,5% dos açus morreram.",
+          "resposta": "📚 Fonte: Acta Amazonica (Thomé-Souza et al., 2014)\nhttps://scielo.br/j/aa/a/kTLMnstpRtbxJd3D6BDzQ8w/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Nick Loveland (CC0)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 Soltar o tucunaré pescado por esporte funciona: num teste na bacia do rio Negro, só 3,5% dos açus morreram.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os peixes foram observados por 72 horas. Entre os tucunarés testados, de três tipos, só morreram os menores de 42 centímetros.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os peixes foram observados por 72 horas. Entre os tucunarés testados, de três tipos, só morreram os menores de 42 centímetros.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os peixes foram observados por 72 horas. Entre os tucunarés testados, de três tipos, só morreram os menores de 42 centímetros.\n\n📚 Fontes:\nActa Amazonica (Thomé-Souza et al., 2014): https://scielo.br/j/aa/a/kTLMnstpRtbxJd3D6BDzQ8w/?lang=en\n📷 Nick Loveland (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-16",
+      "categoria": "recorde",
+      "curto": "Um tucunaré-açu de 12,24 quilos, pescado no rio Negro em 1994, está no guia de recordes do Ibama.",
+      "longo": "O guia é de 2009, então a marca pode ter sido superada depois.",
+      "fontes": [
+        {
+          "titulo": "Ibama – Guia de recordes (2009)",
+          "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2009-guia-de-recordes-peixes-de-agua-doce-2009-parte2.pdf",
+          "trecho": "12,24kg/27 lb 0 oz",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF do guia do Ibama (2009)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG",
+          "alt": "Um tucunaré grande, amarelo-esverdeado, com três barras escuras, barriga alaranjada e um calombo na testa. Um homem de boné e óculos escuros o segura à beira de um rio com mata ao fundo.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um tucunaré-açu de 12,24 quilos, pescado no rio Negro em 1994, está no guia de recordes do Ibama.",
+          "resposta": "📚 Fonte: Ibama – Guia de recordes (2009)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 Um tucunaré-açu de 12,24 quilos, pescado no rio Negro em 1994, está no guia de recordes do Ibama.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guia é de 2009, então a marca pode ter sido superada depois.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guia é de 2009, então a marca pode ter sido superada depois.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guia é de 2009, então a marca pode ter sido superada depois.\n\n📚 Fontes:\nIbama – Guia de recordes (2009): https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/gestao-pesqueira/publicacoes/2009-guia-de-recordes-peixes-de-agua-doce-2009-parte2.pdf\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-17",
+      "categoria": "alimentacao",
+      "curto": "Quanto maior o tucunaré-açu, maior o peixe que ele engole, mostra um estudo no Amazonas.",
+      "longo": "O resultado vem do estômago de peixes dos rios Aracá e Demeni, na bacia do rio Negro. As presas eram de várias espécies.",
+      "fontes": [
+        {
+          "titulo": "Ecology of Freshwater Fish (Aguiar-Santos et al., 2018)",
+          "url": "https://doi.org/10.1111/eff.12416",
+          "trecho": "The length of the ingested prey increased with the size of speckled peacock bass",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no resumo do artigo, via OpenAlex."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG",
+          "alt": "Um tucunaré escuro, coberto de pintas claras em fileiras, com nadadeiras vermelhas e uma isca artificial na boca. Um homem de boné o segura dentro de um barco, num rio cercado de mata.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Quanto maior o tucunaré-açu, maior o peixe que ele engole, mostra um estudo no Amazonas.",
+          "resposta": "📚 Fonte: Ecology of Freshwater Fish (Aguiar-Santos et al., 2018)\nhttps://doi.org/10.1111/eff.12416\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 Quanto maior o tucunaré-açu, maior o peixe que ele engole, mostra um estudo no Amazonas.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O resultado vem do estômago de peixes dos rios Aracá e Demeni, na bacia do rio Negro. As presas eram de várias espécies.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O resultado vem do estômago de peixes dos rios Aracá e Demeni, na bacia do rio Negro. As presas eram de várias espécies.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O resultado vem do estômago de peixes dos rios Aracá e Demeni, na bacia do rio Negro. As presas eram de várias espécies.\n\n📚 Fontes:\nEcology of Freshwater Fish (Aguiar-Santos et al., 2018): https://doi.org/10.1111/eff.12416\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-18",
+      "categoria": "reproducao",
+      "curto": "O tucunaré-açu leva cerca de três anos para começar a se reproduzir.",
+      "longo": "No médio rio Negro, a primeira maturação foi estimada em 31,1 centímetros. O tamanho mínimo de pesca citado no estudo era menor: 25 centímetros.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Campos et al., 2020)",
+          "url": "https://scielo.br/j/bjb/a/TvQprgzJ94vRXJzNxgM3QSs/?lang=en",
+          "trecho": "was estimated in 31.1 cm",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501033573/large.jpg",
+          "alt": "Um tucunaré amarelado, com três barras escuras e uma mancha redonda na cauda. Um homem de camisa azul o segura com um alicate de pesca, com um rio e mata ao fundo.\n\nFoto: Nick Loveland (CC0), via iNaturalist: https://www.inaturalist.org/observations/279027128"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O tucunaré-açu leva cerca de três anos para começar a se reproduzir.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Campos et al., 2020)\nhttps://scielo.br/j/bjb/a/TvQprgzJ94vRXJzNxgM3QSs/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Nick Loveland (CC0)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 O tucunaré-açu leva cerca de três anos para começar a se reproduzir.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No médio rio Negro, a primeira maturação foi estimada em 31,1 centímetros. O tamanho mínimo de pesca citado no estudo era menor: 25 centímetros.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No médio rio Negro, a primeira maturação foi estimada em 31,1 centímetros. O tamanho mínimo de pesca citado no estudo era menor: 25 centímetros.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No médio rio Negro, a primeira maturação foi estimada em 31,1 centímetros. O tamanho mínimo de pesca citado no estudo era menor: 25 centímetros.\n\n📚 Fontes:\nBrazilian Journal of Biology (Campos et al., 2020): https://scielo.br/j/bjb/a/TvQprgzJ94vRXJzNxgM3QSs/?lang=en\n📷 Nick Loveland (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-19",
+      "categoria": "cultura",
+      "curto": "Tucunaré é comida do dia a dia: cerca de 18% do peixe consumido na zona rural da bacia do rio Negro.",
+      "longo": "O dado vale para os tucunarés em geral. O tucunaré-açu é uma das espécies da região.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (Thomé-Souza et al., 2014)",
+          "url": "https://scielo.br/j/aa/a/kTLMnstpRtbxJd3D6BDzQ8w/?lang=en",
+          "trecho": "Peacock bass represents about 18% of rural fish consumption in the Negro River basin",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG",
+          "alt": "Um tucunaré grande, amarelo-esverdeado, com três barras escuras, barriga alaranjada e um calombo na testa. Um homem de boné e óculos escuros o segura à beira de um rio com mata ao fundo.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_14.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Tucunaré é comida do dia a dia: cerca de 18% do peixe consumido na zona rural da bacia do rio Negro.",
+          "resposta": "📚 Fonte: Acta Amazonica (Thomé-Souza et al., 2014)\nhttps://scielo.br/j/aa/a/kTLMnstpRtbxJd3D6BDzQ8w/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 Tucunaré é comida do dia a dia: cerca de 18% do peixe consumido na zona rural da bacia do rio Negro.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado vale para os tucunarés em geral. O tucunaré-açu é uma das espécies da região.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado vale para os tucunarés em geral. O tucunaré-açu é uma das espécies da região.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado vale para os tucunarés em geral. O tucunaré-açu é uma das espécies da região.\n\n📚 Fontes:\nActa Amazonica (Thomé-Souza et al., 2014): https://scielo.br/j/aa/a/kTLMnstpRtbxJd3D6BDzQ8w/?lang=en\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "id": "tucunare-acu-20",
+      "categoria": "conservacao",
+      "curto": "Regras que protegiam o tucunaré-açu mas liberavam a pesca do paca não faziam sentido: é a mesma espécie.",
+      "longo": "Os autores do estudo que esclareceu a confusão dizem que essas regras não tinham valor para o manejo da pesca.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Reiss et al., 2012)",
+          "url": "https://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en",
+          "trecho": "These regulations can now be seen to have had no management value",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (SciELO)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG/960px-Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG",
+          "alt": "Um tucunaré escuro, coberto de pintas claras em fileiras, com nadadeiras vermelhas e uma isca artificial na boca. Um homem de boné o segura dentro de um barco, num rio cercado de mata.\n\nFoto: Wellerson Santana (CC BY-SA), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pesca_Esportiva_na_Amaz%C3%B4nia_20.JPG"
+        },
+        "bluesky": {
+          "principal": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Regras que protegiam o tucunaré-açu mas liberavam a pesca do paca não faziam sentido: é a mesma espécie.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Reiss et al., 2012)\nhttps://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/342473\n📷 Wellerson Santana (CC BY-SA)"
+        },
+        "x": "🐟 Tucunaré-açu (Cichla temensis)\n\n💡 Regras que protegiam o tucunaré-açu mas liberavam a pesca do paca não faziam sentido: é a mesma espécie.",
+        "threads": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores do estudo que esclareceu a confusão dizem que essas regras não tinham valor para o manejo da pesca.",
+        "mastodon": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores do estudo que esclareceu a confusão dizem que essas regras não tinham valor para o manejo da pesca.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Tucunaré-açu\n🔬 Cichla temensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores do estudo que esclareceu a confusão dizem que essas regras não tinham valor para o manejo da pesca.\n\n📚 Fontes:\nNeotropical Ichthyology (Reiss et al., 2012): https://scielo.br/j/ni/a/x4SnXbTyRxKJDYFW6CC8Rbn/?lang=en\n📷 Wellerson Santana (CC BY-SA), via Wikimedia Commons\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 342473,
+  "ids": {
+    "jbrj": "29065",
+    "inaturalist": 342473,
+    "wikidata": "Q150564"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 12.24,
+        "unidade": "kg",
+        "nota": "maior peso publicado",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 99,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "bentopelágico (fundo e meia-água)",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

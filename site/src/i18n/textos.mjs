@@ -263,7 +263,13 @@ export const REDES_BIO = ['bluesky', 'telegram', 'mastodon', 'pinterest', 'youtu
 export const viaFoto = (t, foto) => (/\/\/commons\.wikimedia\.org\//.test(foto?.link || '') ? t.via.replace('iNaturalist', 'Wikimedia Commons') : t.via);
 export const LICENCAS = { 'cc-by': 'CC BY', 'cc-by-sa': 'CC BY-SA', cc0: 'CC0', 'cc-by-nc': 'CC BY-NC' };
 // nome da licença no idioma da página (pd = domínio público, 18/12/2026)
-export const licencaFoto = (t, foto) => (foto.licenca === 'pd' ? t.dominioPublico : LICENCAS[foto.licenca] || foto.licenca);
+// foto editada para tirar o rosto de alguém: a licença pede avisar a mudança (24/12/2026)
+const ALTERACOES = {
+  recortada: { pt: 'recortada', en: 'cropped', es: 'recortada', zh: '已裁剪' },
+  'rosto desfocado': { pt: 'rosto desfocado', en: 'face blurred', es: 'rostro desenfocado', zh: '面部已模糊' },
+};
+export const licencaFoto = (t, foto) => (foto.licenca === 'pd' ? t.dominioPublico : LICENCAS[foto.licenca] || foto.licenca)
+  + (foto.alteracao ? `, ${ALTERACOES[foto.alteracao]?.[t.locale.slice(0, 2)] || foto.alteracao}` : '');
 
 export function dataCurta(lang, iso) {
   return new Date(iso).toLocaleDateString(T[lang].locale, { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'America/Sao_Paulo' });

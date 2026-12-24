@@ -118,7 +118,7 @@ Exemplo:
 2. **Abra cada imagem** e escreva a `descricao`: 1 a 3 frases objetivas sobre o que aparece (o animal ou a planta, a postura, a cor, o ambiente). Não invente o que não dá para ver, e não diga "foto de" logo no começo. O crédito é acrescentado sozinho no texto alternativo.
 3. Se uma foto estiver ruim (desfocada, sem a espécie visível, mostrando um animal morto ou em cativeiro, ou estranha), apague-a da lista `fotos`. Fique com 2 a 4 boas.
 4. Já existem fotos descritas para `lobo-guara`, `tamandua-bandeira`, `boto-cor-de-rosa`, `mico-leao-dourado` e `araucaria` em `dados/fotos-ja-descritas.json`: copie para `fotos` como a primeira foto e busque as outras (o boto pode trocar de foto, porque a atual é um close estranho da boca).
-5. Faltou foto? Procure no **Wikimedia Commons**, só fotos **feitas no Brasil**, com licença CC BY, CC BY-SA, CC0 ou **domínio público** (`"licenca": "pd"`, decisão de 18/12/2026). Confira na página do arquivo o lugar, o autor e a licença, e cite o autor também no domínio público.
+5. Faltou foto? Procure no **Wikimedia Commons**, só fotos **feitas no Brasil**, com licença CC BY, CC BY-SA, CC0 ou **domínio público** (`"licenca": "pd"`, decisão de 18/12/2026). Confira na página do arquivo o lugar, o autor e a licença, e cite o autor também no domínio público. **Rosto de pessoa na foto:** prefira outra foto; se não houver, recorte ou desfoque o rosto, salve em `dados/fotos/<id>-<nº>.jpg` e preencha `url` (a editada, no raw do GitHub), `url_original` e `alteracao` (`recortada` ou `rosto desfocado`), que aparece no crédito (24/12/2026).
 
 ---
 

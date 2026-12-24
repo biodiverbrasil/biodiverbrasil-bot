@@ -68,8 +68,12 @@ export function fotoDoFato(e, indice) {
   return e.fotos[indice % e.fotos.length];
 }
 
+// Edições aceitas nas fotos: só para tirar o rosto de pessoas (decisão de 24/12/2026).
+export const ALTERACOES = new Set(['recortada', 'rosto desfocado']);
+
 export function creditoFoto(f) {
-  return `${f.autor} (${LICENCAS[f.licenca]})`;
+  // foto editada (24/12/2026): as licenças pedem avisar a mudança; a original fica em url_original
+  return `${f.autor} (${LICENCAS[f.licenca]}${f.alteracao ? `, ${f.alteracao}` : ''})`;
 }
 
 // De onde veio a foto, pelo link (18/12/2026: passou a haver fotos do Wikimedia Commons).
@@ -172,6 +176,8 @@ export function validarEspecie(e) {
   for (const [i, f] of (e.fotos || []).entries()) {
     if (!LICENCAS[f.licenca]) erros.push(`foto ${i + 1}: licença não permitida (${f.licenca})`);
     if (!f.descricao) erros.push(`foto ${i + 1}: falta a descrição`);
+    if (!f.alteracao !== !f.url_original) erros.push(`foto ${i + 1}: foto editada precisa de alteracao e url_original`);
+    if (f.alteracao && !ALTERACOES.has(f.alteracao)) erros.push(`foto ${i + 1}: alteracao deve ser ${[...ALTERACOES].join(' ou ')}`);
     if (f.descricao && tamanho(textoAlternativo(f)) > LIMITES.alt) erros.push(`foto ${i + 1}: texto alternativo longo demais`);
   }
   validarCamposDeJogo(e, erros);
