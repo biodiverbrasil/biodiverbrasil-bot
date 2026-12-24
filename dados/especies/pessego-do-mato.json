@@ -1,0 +1,779 @@
+{
+  "id": "pessego-do-mato",
+  "nome": "Pêssego-do-mato",
+  "artigo": "o",
+  "cientifico": "Eugenia myrcianthes",
+  "grupo": "planta",
+  "emoji": "🌳",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "pêssego-do-mato-gaúcho",
+    "pessegueiro-do-mato",
+    "ubajaí",
+    "ubajay"
+  ],
+  "nomes_indigenas": [
+    {
+      "nome": "yvahai",
+      "lingua": "guarani",
+      "significado": "\"yva\" quer dizer fruta; \"hai\", ácida",
+      "fontes": [
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "la palabra ubajai se origina en el nombre de este árbol en guaraní -yvahai-, donde “yva” significa fruta y “hai” quiere decir ácida",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto de Carrere 2008. Vera-Jiménez et al. 2026 (Plants) também registra \"yva hái\" para a espécie no Paraguai."
+      }
+    }
+  ],
+  "biomas": [
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista da flora ameaçada (Portaria GM/MMA 1.783/2026), conferido no texto em 24/12/2026, também pelo sinônimo Hexachlamys edulis. Não achei avaliação do CNCFlora, por isso NE. Biomas e endemismo: Flora e Funga do Brasil (web service do JBRJ, FB10466). Nomes: ESALQ-USP e Armstrong et al. 2026."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351880879/large.jpg",
+      "autor": "Thomaz Ricardo Favreto Sinani",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/199529204",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um fruto redondo e alaranjado, de casca lisa, está preso a um galho fino. Em volta há folhas verdes e compridas, e o céu claro aparece ao fundo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568127184/large.jpg",
+      "autor": "rafa perazzolo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/314546850",
+      "largura": 1152,
+      "altura": 2048,
+      "descricao": "Duas flores brancas com muitos fios finos de pontas amareladas crescem em um galho marrom. Acima delas há três folhas novas, verde-claras e cobertas de pelos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444487309/large.jpeg",
+      "autor": "rafa perazzolo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/248725751",
+      "largura": 921,
+      "altura": 2048,
+      "descricao": "Três frutos redondos, amarelo-alaranjados e com manchas escuras, estão na palma de uma mão aberta. O fundo é um gramado verde."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "pessego-do-mato-01",
+      "categoria": "cultura",
+      "curto": "Em guarani, o pêssego-do-mato se chama yvahai: \"yva\" é fruta e \"hai\" é ácida.",
+      "longo": "Desse nome vem ubajai, como a árvore é conhecida no Uruguai. Num estudo feito na Argentina, ela aparece como ubajay. No Brasil, também há registro do nome ubajaí, no Paraná.",
+      "fontes": [
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "la palabra ubajai se origina en el nombre de este árbol en guaraní -yvahai-, donde “yva” significa fruta y “hai” quiere decir ácida",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Armstrong et al. 2026 (Plants)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13165059/",
+          "trecho": "pessegueiro-do-mato, ubajaí",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Arena et al. 2021 (Heliyon)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/",
+          "trecho": "“ubajay”, is certainly an underutilized and prominent species",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Carrere 2008 – El ubajai; Armstrong et al. 2026 (Plants). | validador: a Argentina não estava nas fontes citadas; acrescentada Arena et al. 2021, com a grafia \"ubajay\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351880879/large.jpg",
+          "alt": "Um fruto redondo e alaranjado, de casca lisa, está preso a um galho fino. Em volta há folhas verdes e compridas, e o céu claro aparece ao fundo.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/199529204"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Em guarani, o pêssego-do-mato se chama yvahai: \"yva\" é fruta e \"hai\" é ácida.",
+          "resposta": "📚 Fonte: Carrere 2008 – El ubajai\nhttps://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 Em guarani, o pêssego-do-mato se chama yvahai: \"yva\" é fruta e \"hai\" é ácida.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Desse nome vem ubajai, como a árvore é conhecida no Uruguai. Num estudo feito na Argentina, ela aparece como ubajay. No Brasil, também há registro do nome ubajaí, no Paraná.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Desse nome vem ubajai, como a árvore é conhecida no Uruguai. Num estudo feito na Argentina, ela aparece como ubajay. No Brasil, também há registro do nome ubajaí, no Paraná.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Desse nome vem ubajai, como a árvore é conhecida no Uruguai. Num estudo feito na Argentina, ela aparece como ubajay. No Brasil, também há registro do nome ubajaí, no Paraná.\n\n📚 Fontes:\nCarrere 2008 – El ubajai: https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\nArmstrong et al. 2026 (Plants): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13165059/\nArena et al. 2021 (Heliyon): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-02",
+      "categoria": "aparencia",
+      "curto": "O pêssego-do-mato não é pêssego: é parente da pitanga, do mesmo gênero, Eugenia.",
+      "longo": "A planta é da família Myrtaceae e do gênero Eugenia, o mesmo da pitanga (Eugenia uniflora) e da uvaia (Eugenia pyriformis). O fruto é amarelo e arredondado.",
+      "fontes": [
+        {
+          "titulo": "Armstrong et al. 2026 (Plants)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13165059/",
+          "trecho": "E. myrcianthes , E. neoverrucosa , E. pyriformis , and E. uniflora",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil – Mazine et al.",
+          "url": "https://floradobrasil.jbrj.gov.br/FB10466",
+          "trecho": "Eugenia myrcianthes Nied.",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Arena et al. 2021 (Heliyon)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/",
+          "trecho": "fruit tree species with yellow globose drupes",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Família e gênero conferidos na Flora e Funga do Brasil; pitanga e uvaia, em Armstrong et al. 2026. Trechos conferidos no texto aberto das fontes em 24/12/2026: Armstrong et al. 2026 (Plants); Flora e Funga do Brasil – Mazine et al.; Arena et al. 2021 (Heliyon). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568127184/large.jpg",
+          "alt": "Duas flores brancas com muitos fios finos de pontas amareladas crescem em um galho marrom. Acima delas há três folhas novas, verde-claras e cobertas de pelos.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314546850"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O pêssego-do-mato não é pêssego: é parente da pitanga, do mesmo gênero, Eugenia.",
+          "resposta": "📚 Fonte: Armstrong et al. 2026 (Plants)\nhttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC13165059/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 O pêssego-do-mato não é pêssego: é parente da pitanga, do mesmo gênero, Eugenia.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A planta é da família Myrtaceae e do gênero Eugenia, o mesmo da pitanga (Eugenia uniflora) e da uvaia (Eugenia pyriformis). O fruto é amarelo e arredondado.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A planta é da família Myrtaceae e do gênero Eugenia, o mesmo da pitanga (Eugenia uniflora) e da uvaia (Eugenia pyriformis). O fruto é amarelo e arredondado.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A planta é da família Myrtaceae e do gênero Eugenia, o mesmo da pitanga (Eugenia uniflora) e da uvaia (Eugenia pyriformis). O fruto é amarelo e arredondado.\n\n📚 Fontes:\nArmstrong et al. 2026 (Plants): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13165059/\nFlora e Funga do Brasil – Mazine et al.: https://floradobrasil.jbrj.gov.br/FB10466\nArena et al. 2021 (Heliyon): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-03",
+      "categoria": "curiosidade",
+      "curto": "Livros diziam que o fruto do pêssego-do-mato tem cheiro repugnante; um autor foi conferir e discordou.",
+      "longo": "O uruguaio Ricardo Carrere tinha repetido a informação em um livro de 2001. Anos depois, achou frutos maduros, cheirou e corrigiu o erro: para ele, o aroma é só diferente do das frutas mais conhecidas.",
+      "fontes": [
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "comprobé que los mismos no tienen olor desagradable y menos aún repugnante o nauseabundo",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Carrere 2008 – El ubajai."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444487309/large.jpeg",
+          "alt": "Três frutos redondos, amarelo-alaranjados e com manchas escuras, estão na palma de uma mão aberta. O fundo é um gramado verde.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/248725751"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Livros diziam que o fruto do pêssego-do-mato tem cheiro repugnante; um autor foi conferir e discordou.",
+          "resposta": "📚 Fonte: Carrere 2008 – El ubajai\nhttps://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 Livros diziam que o fruto do pêssego-do-mato tem cheiro repugnante; um autor foi conferir e discordou.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O uruguaio Ricardo Carrere tinha repetido a informação em um livro de 2001. Anos depois, achou frutos maduros, cheirou e corrigiu o erro: para ele, o aroma é só diferente do das frutas mais conhecidas.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O uruguaio Ricardo Carrere tinha repetido a informação em um livro de 2001. Anos depois, achou frutos maduros, cheirou e corrigiu o erro: para ele, o aroma é só diferente do das frutas mais conhecidas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O uruguaio Ricardo Carrere tinha repetido a informação em um livro de 2001. Anos depois, achou frutos maduros, cheirou e corrigiu o erro: para ele, o aroma é só diferente do das frutas mais conhecidas.\n\n📚 Fontes:\nCarrere 2008 – El ubajai: https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-04",
+      "categoria": "ciencia",
+      "curto": "O pêssego-do-mato é suculento: quase 90% do fruto maduro é água.",
+      "longo": "Em frutos colhidos na Argentina, a proporção de água no fruto maduro foi de 87,5%, a maior entre as fases estudadas. Cada um pesava em média cerca de 40 gramas.",
+      "fontes": [
+        {
+          "titulo": "Arena et al. 2021 (Heliyon)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/",
+          "trecho": "Fruit water content was significantly higher in Ripe stage (87.5%)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Arena et al. 2021 (Heliyon)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351880879/large.jpg",
+          "alt": "Um fruto redondo e alaranjado, de casca lisa, está preso a um galho fino. Em volta há folhas verdes e compridas, e o céu claro aparece ao fundo.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/199529204"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O pêssego-do-mato é suculento: quase 90% do fruto maduro é água.",
+          "resposta": "📚 Fonte: Arena et al. 2021 (Heliyon)\nhttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 O pêssego-do-mato é suculento: quase 90% do fruto maduro é água.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Em frutos colhidos na Argentina, a proporção de água no fruto maduro foi de 87,5%, a maior entre as fases estudadas. Cada um pesava em média cerca de 40 gramas.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Em frutos colhidos na Argentina, a proporção de água no fruto maduro foi de 87,5%, a maior entre as fases estudadas. Cada um pesava em média cerca de 40 gramas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Em frutos colhidos na Argentina, a proporção de água no fruto maduro foi de 87,5%, a maior entre as fases estudadas. Cada um pesava em média cerca de 40 gramas.\n\n📚 Fontes:\nArena et al. 2021 (Heliyon): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-05",
+      "categoria": "reproducao",
+      "curto": "Da flor ao fruto amarelo, o pêssego-do-mato leva cerca de 42 dias.",
+      "longo": "O tempo foi medido em árvores na Argentina, a partir do auge da florada. Aos 21 dias o fruto ainda estava verde, e aos 35 começava a amarelar.",
+      "fontes": [
+        {
+          "titulo": "Arena et al. 2021 (Heliyon)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/",
+          "trecho": "fruits with all yellow skin (fruits with 42 dafb)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Arena et al. 2021 (Heliyon)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568127184/large.jpg",
+          "alt": "Duas flores brancas com muitos fios finos de pontas amareladas crescem em um galho marrom. Acima delas há três folhas novas, verde-claras e cobertas de pelos.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314546850"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Da flor ao fruto amarelo, o pêssego-do-mato leva cerca de 42 dias.",
+          "resposta": "📚 Fonte: Arena et al. 2021 (Heliyon)\nhttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 Da flor ao fruto amarelo, o pêssego-do-mato leva cerca de 42 dias.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O tempo foi medido em árvores na Argentina, a partir do auge da florada. Aos 21 dias o fruto ainda estava verde, e aos 35 começava a amarelar.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O tempo foi medido em árvores na Argentina, a partir do auge da florada. Aos 21 dias o fruto ainda estava verde, e aos 35 começava a amarelar.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O tempo foi medido em árvores na Argentina, a partir do auge da florada. Aos 21 dias o fruto ainda estava verde, e aos 35 começava a amarelar.\n\n📚 Fontes:\nArena et al. 2021 (Heliyon): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-06",
+      "categoria": "papel-ecologico",
+      "curto": "O pêssego-do-mato dá alimento farto para a fauna e ajuda a recompor áreas degradadas.",
+      "longo": "Pesquisadores da Argentina o descrevem como uma planta pioneira e rústica, indispensável em plantios mistos para recuperar áreas de preservação permanente.",
+      "fontes": [
+        {
+          "titulo": "Arena et al. 2021 (Heliyon)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/",
+          "trecho": "a provider of abundant food for fauna and indispensable in mixed plantations destined to recompose degraded areas for permanent preservation",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Arena et al. 2021 (Heliyon)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444487309/large.jpeg",
+          "alt": "Três frutos redondos, amarelo-alaranjados e com manchas escuras, estão na palma de uma mão aberta. O fundo é um gramado verde.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/248725751"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O pêssego-do-mato dá alimento farto para a fauna e ajuda a recompor áreas degradadas.",
+          "resposta": "📚 Fonte: Arena et al. 2021 (Heliyon)\nhttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 O pêssego-do-mato dá alimento farto para a fauna e ajuda a recompor áreas degradadas.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Pesquisadores da Argentina o descrevem como uma planta pioneira e rústica, indispensável em plantios mistos para recuperar áreas de preservação permanente.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Pesquisadores da Argentina o descrevem como uma planta pioneira e rústica, indispensável em plantios mistos para recuperar áreas de preservação permanente.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Pesquisadores da Argentina o descrevem como uma planta pioneira e rústica, indispensável em plantios mistos para recuperar áreas de preservação permanente.\n\n📚 Fontes:\nArena et al. 2021 (Heliyon): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-07",
+      "categoria": "ciencia",
+      "curto": "Mudas de pêssego-do-mato aguentaram 50 dias de solo encharcado até quase parar a fotossíntese.",
+      "longo": "Sem rega, esse limite chegou antes, aos 22 dias. O estudo brasileiro de 2022 concluiu que a espécie é sensível à falta e ao excesso de água, mas consegue se ajustar e tem potencial de recuperação.",
+      "fontes": [
+        {
+          "titulo": "Santos et al. 2022 (Brazilian Journal of Biology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36000691/",
+          "trecho": "seedlings reached P0 at 22 and 50 days under water deficit and flooding, respectively",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Santos et al. 2022 (Brazilian Journal of Biology)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351880879/large.jpg",
+          "alt": "Um fruto redondo e alaranjado, de casca lisa, está preso a um galho fino. Em volta há folhas verdes e compridas, e o céu claro aparece ao fundo.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/199529204"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Mudas de pêssego-do-mato aguentaram 50 dias de solo encharcado até quase parar a fotossíntese.",
+          "resposta": "📚 Fonte: Santos et al. 2022 (Brazilian Journal of Biology)\nhttps://pubmed.ncbi.nlm.nih.gov/36000691/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 Mudas de pêssego-do-mato aguentaram 50 dias de solo encharcado até quase parar a fotossíntese.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Sem rega, esse limite chegou antes, aos 22 dias. O estudo brasileiro de 2022 concluiu que a espécie é sensível à falta e ao excesso de água, mas consegue se ajustar e tem potencial de recuperação.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Sem rega, esse limite chegou antes, aos 22 dias. O estudo brasileiro de 2022 concluiu que a espécie é sensível à falta e ao excesso de água, mas consegue se ajustar e tem potencial de recuperação.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Sem rega, esse limite chegou antes, aos 22 dias. O estudo brasileiro de 2022 concluiu que a espécie é sensível à falta e ao excesso de água, mas consegue se ajustar e tem potencial de recuperação.\n\n📚 Fontes:\nSantos et al. 2022 (Brazilian Journal of Biology): https://pubmed.ncbi.nlm.nih.gov/36000691/\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-08",
+      "categoria": "aparencia",
+      "curto": "Quando brota, o pêssego-do-mato se enche de folhas novas cor-de-rosa.",
+      "longo": "No Uruguai, a árvore se cobre de flores branco-creme em agosto. Depois da florada, as folhas novas rosadas substituem a folhagem do ano anterior.",
+      "fontes": [
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "llama la atención el color rosado de las hojas nuevas que sustituyen al follaje del año anterior",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Carrere 2008 – El ubajai. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568127184/large.jpg",
+          "alt": "Duas flores brancas com muitos fios finos de pontas amareladas crescem em um galho marrom. Acima delas há três folhas novas, verde-claras e cobertas de pelos.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314546850"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Quando brota, o pêssego-do-mato se enche de folhas novas cor-de-rosa.",
+          "resposta": "📚 Fonte: Carrere 2008 – El ubajai\nhttps://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 Quando brota, o pêssego-do-mato se enche de folhas novas cor-de-rosa.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 No Uruguai, a árvore se cobre de flores branco-creme em agosto. Depois da florada, as folhas novas rosadas substituem a folhagem do ano anterior.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 No Uruguai, a árvore se cobre de flores branco-creme em agosto. Depois da florada, as folhas novas rosadas substituem a folhagem do ano anterior.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 No Uruguai, a árvore se cobre de flores branco-creme em agosto. Depois da florada, as folhas novas rosadas substituem a folhagem do ano anterior.\n\n📚 Fontes:\nCarrere 2008 – El ubajai: https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-09",
+      "categoria": "curiosidade",
+      "curto": "De 192 frutos de pêssego-do-mato abertos no Uruguai, um tinha sete sementes.",
+      "longo": "O comum é uma só: foi assim em 163 frutos, ou 85% do total. Outros 26 tinham duas sementes, dois tinham três, e um chegou a sete.",
+      "fontes": [
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "163 de ellos (85%) tenían una sola semilla",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Carrere 2008 – El ubajai."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444487309/large.jpeg",
+          "alt": "Três frutos redondos, amarelo-alaranjados e com manchas escuras, estão na palma de uma mão aberta. O fundo é um gramado verde.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/248725751"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 De 192 frutos de pêssego-do-mato abertos no Uruguai, um tinha sete sementes.",
+          "resposta": "📚 Fonte: Carrere 2008 – El ubajai\nhttps://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 De 192 frutos de pêssego-do-mato abertos no Uruguai, um tinha sete sementes.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O comum é uma só: foi assim em 163 frutos, ou 85% do total. Outros 26 tinham duas sementes, dois tinham três, e um chegou a sete.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O comum é uma só: foi assim em 163 frutos, ou 85% do total. Outros 26 tinham duas sementes, dois tinham três, e um chegou a sete.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O comum é uma só: foi assim em 163 frutos, ou 85% do total. Outros 26 tinham duas sementes, dois tinham três, e um chegou a sete.\n\n📚 Fontes:\nCarrere 2008 – El ubajai: https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-10",
+      "categoria": "habitat",
+      "curto": "O pêssego-do-mato é nativo do Cerrado e da Mata Atlântica, da Bahia ao Rio Grande do Sul.",
+      "longo": "A Flora e Funga do Brasil registra a espécie em oito estados e no Distrito Federal, em campo limpo, cerrado e florestas, inclusive a mata com araucárias. Ela pode ser arbusto ou árvore.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Mazine et al.",
+          "url": "https://floradobrasil.jbrj.gov.br/FB10466",
+          "trecho": "\"phytogeographicDomain\":[\"Cerrado\",\"Mata Atlântica\"]",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no web service do JBRJ: MS, MG, SP, BA, DF, GO, SC, RS e PR. Trechos conferidos no texto aberto das fontes em 24/12/2026: Flora e Funga do Brasil – Mazine et al.."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351880879/large.jpg",
+          "alt": "Um fruto redondo e alaranjado, de casca lisa, está preso a um galho fino. Em volta há folhas verdes e compridas, e o céu claro aparece ao fundo.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/199529204"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O pêssego-do-mato é nativo do Cerrado e da Mata Atlântica, da Bahia ao Rio Grande do Sul.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Mazine et al.\nhttps://floradobrasil.jbrj.gov.br/FB10466\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 O pêssego-do-mato é nativo do Cerrado e da Mata Atlântica, da Bahia ao Rio Grande do Sul.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra a espécie em oito estados e no Distrito Federal, em campo limpo, cerrado e florestas, inclusive a mata com araucárias. Ela pode ser arbusto ou árvore.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra a espécie em oito estados e no Distrito Federal, em campo limpo, cerrado e florestas, inclusive a mata com araucárias. Ela pode ser arbusto ou árvore.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra a espécie em oito estados e no Distrito Federal, em campo limpo, cerrado e florestas, inclusive a mata com araucárias. Ela pode ser arbusto ou árvore.\n\n📚 Fontes:\nFlora e Funga do Brasil – Mazine et al.: https://floradobrasil.jbrj.gov.br/FB10466\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-11",
+      "categoria": "cultura",
+      "curto": "Com o fruto do pêssego-do-mato dá para fazer doce, sorvete, vitamina e até vinagre.",
+      "longo": "No Uruguai, o autor Ricardo Carrere conta que frutos juntados em um parque viraram doce, sorvete, vitamina com leite e cheesecake. O vinagre é um uso citado em um guia de plantas do país.",
+      "fontes": [
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "se procedió a hacer más dulce, así como un licuado, helado y hasta un cheese cake",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "Con el fruto se elabora vinagre",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Carrere 2008 – El ubajai."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568127184/large.jpg",
+          "alt": "Duas flores brancas com muitos fios finos de pontas amareladas crescem em um galho marrom. Acima delas há três folhas novas, verde-claras e cobertas de pelos.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314546850"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Com o fruto do pêssego-do-mato dá para fazer doce, sorvete, vitamina e até vinagre.",
+          "resposta": "📚 Fonte: Carrere 2008 – El ubajai\nhttps://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 Com o fruto do pêssego-do-mato dá para fazer doce, sorvete, vitamina e até vinagre.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 No Uruguai, o autor Ricardo Carrere conta que frutos juntados em um parque viraram doce, sorvete, vitamina com leite e cheesecake. O vinagre é um uso citado em um guia de plantas do país.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 No Uruguai, o autor Ricardo Carrere conta que frutos juntados em um parque viraram doce, sorvete, vitamina com leite e cheesecake. O vinagre é um uso citado em um guia de plantas do país.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 No Uruguai, o autor Ricardo Carrere conta que frutos juntados em um parque viraram doce, sorvete, vitamina com leite e cheesecake. O vinagre é um uso citado em um guia de plantas do país.\n\n📚 Fontes:\nCarrere 2008 – El ubajai: https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\nCarrere 2008 – El ubajai: https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-12",
+      "categoria": "recorde",
+      "curto": "O pêssego-do-mato pode chegar a 15 metros de altura, mas costuma ser bem menor.",
+      "longo": "A altura de 15 metros é citada em um estudo da Argentina. No Uruguai, autores descrevem árvores de 3 a 10 metros, muito ramificadas e de copa arredondada.",
+      "fontes": [
+        {
+          "titulo": "Arena et al. 2021 (Heliyon)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/",
+          "trecho": "can reach up to 15 m",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "Árbol de poco tamaño, muy ramificado, de copa globosa",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Arena et al. 2021 (Heliyon); Carrere 2008 – El ubajai."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444487309/large.jpeg",
+          "alt": "Três frutos redondos, amarelo-alaranjados e com manchas escuras, estão na palma de uma mão aberta. O fundo é um gramado verde.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/248725751"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O pêssego-do-mato pode chegar a 15 metros de altura, mas costuma ser bem menor.",
+          "resposta": "📚 Fonte: Arena et al. 2021 (Heliyon)\nhttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 O pêssego-do-mato pode chegar a 15 metros de altura, mas costuma ser bem menor.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A altura de 15 metros é citada em um estudo da Argentina. No Uruguai, autores descrevem árvores de 3 a 10 metros, muito ramificadas e de copa arredondada.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A altura de 15 metros é citada em um estudo da Argentina. No Uruguai, autores descrevem árvores de 3 a 10 metros, muito ramificadas e de copa arredondada.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A altura de 15 metros é citada em um estudo da Argentina. No Uruguai, autores descrevem árvores de 3 a 10 metros, muito ramificadas e de copa arredondada.\n\n📚 Fontes:\nArena et al. 2021 (Heliyon): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\nCarrere 2008 – El ubajai: https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-13",
+      "categoria": "ciencia",
+      "curto": "Três moscas-das-frutas foram achadas no pêssego-do-mato em Mato Grosso do Sul, algo inédito.",
+      "longo": "O registro foi feito em Porto Murtinho, no Chaco brasileiro, e publicado em 2023. As espécies são Anastrepha zenildae, Neosilba inesperata e Neosilba zadolicha, nunca antes associadas a essa planta.",
+      "fontes": [
+        {
+          "titulo": "Coelho & Uchoa 2023 (Neotropical Entomology)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37341901/",
+          "trecho": "Anastrepha zenildae, Neosilba inesperata, and Neosilba zadolicha in Eugenia myrcianthes",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Coelho & Uchoa 2023 (Neotropical Entomology)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351880879/large.jpg",
+          "alt": "Um fruto redondo e alaranjado, de casca lisa, está preso a um galho fino. Em volta há folhas verdes e compridas, e o céu claro aparece ao fundo.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/199529204"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Três moscas-das-frutas foram achadas no pêssego-do-mato em Mato Grosso do Sul, algo inédito.",
+          "resposta": "📚 Fonte: Coelho & Uchoa 2023 (Neotropical Entomology)\nhttps://pubmed.ncbi.nlm.nih.gov/37341901/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 Três moscas-das-frutas foram achadas no pêssego-do-mato em Mato Grosso do Sul, algo inédito.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O registro foi feito em Porto Murtinho, no Chaco brasileiro, e publicado em 2023. As espécies são Anastrepha zenildae, Neosilba inesperata e Neosilba zadolicha, nunca antes associadas a essa planta.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O registro foi feito em Porto Murtinho, no Chaco brasileiro, e publicado em 2023. As espécies são Anastrepha zenildae, Neosilba inesperata e Neosilba zadolicha, nunca antes associadas a essa planta.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O registro foi feito em Porto Murtinho, no Chaco brasileiro, e publicado em 2023. As espécies são Anastrepha zenildae, Neosilba inesperata e Neosilba zadolicha, nunca antes associadas a essa planta.\n\n📚 Fontes:\nCoelho & Uchoa 2023 (Neotropical Entomology): https://pubmed.ncbi.nlm.nih.gov/37341901/\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-14",
+      "categoria": "habitat",
+      "curto": "O pêssego-do-mato gosta de solo arenoso e nasce perto de rios.",
+      "longo": "A espécie cresce espontaneamente perto de cursos d'água. No Uruguai, faz parte da mata de beira e das ilhas do rio Uruguai, mas em trechos mais altos, um pouco afastados da água.",
+      "fontes": [
+        {
+          "titulo": "Arena et al. 2021 (Heliyon)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/",
+          "trecho": "it grows spontaneously near water courses",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "más frecuentemente en suelos arenosos",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Arena et al. 2021 (Heliyon); Carrere 2008 – El ubajai."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568127184/large.jpg",
+          "alt": "Duas flores brancas com muitos fios finos de pontas amareladas crescem em um galho marrom. Acima delas há três folhas novas, verde-claras e cobertas de pelos.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314546850"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O pêssego-do-mato gosta de solo arenoso e nasce perto de rios.",
+          "resposta": "📚 Fonte: Arena et al. 2021 (Heliyon)\nhttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 O pêssego-do-mato gosta de solo arenoso e nasce perto de rios.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A espécie cresce espontaneamente perto de cursos d'água. No Uruguai, faz parte da mata de beira e das ilhas do rio Uruguai, mas em trechos mais altos, um pouco afastados da água.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A espécie cresce espontaneamente perto de cursos d'água. No Uruguai, faz parte da mata de beira e das ilhas do rio Uruguai, mas em trechos mais altos, um pouco afastados da água.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A espécie cresce espontaneamente perto de cursos d'água. No Uruguai, faz parte da mata de beira e das ilhas do rio Uruguai, mas em trechos mais altos, um pouco afastados da água.\n\n📚 Fontes:\nArena et al. 2021 (Heliyon): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\nCarrere 2008 – El ubajai: https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-15",
+      "categoria": "reproducao",
+      "curto": "A semente do pêssego-do-mato pode levar até três meses para brotar.",
+      "longo": "Um técnico florestal uruguaio recomenda deixar a semente de molho por 24 horas e plantar logo em seguida. As árvores que ele plantou deram os primeiros frutos aos 8 ou 9 anos, sem cuidado especial.",
+      "fontes": [
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "la germinación es lenta y puede llevar hasta 3 meses",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "empezaron a fructificar a los 8-9 años",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Carrere 2008 – El ubajai."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444487309/large.jpeg",
+          "alt": "Três frutos redondos, amarelo-alaranjados e com manchas escuras, estão na palma de uma mão aberta. O fundo é um gramado verde.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/248725751"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A semente do pêssego-do-mato pode levar até três meses para brotar.",
+          "resposta": "📚 Fonte: Carrere 2008 – El ubajai\nhttps://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 A semente do pêssego-do-mato pode levar até três meses para brotar.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Um técnico florestal uruguaio recomenda deixar a semente de molho por 24 horas e plantar logo em seguida. As árvores que ele plantou deram os primeiros frutos aos 8 ou 9 anos, sem cuidado especial.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Um técnico florestal uruguaio recomenda deixar a semente de molho por 24 horas e plantar logo em seguida. As árvores que ele plantou deram os primeiros frutos aos 8 ou 9 anos, sem cuidado especial.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Um técnico florestal uruguaio recomenda deixar a semente de molho por 24 horas e plantar logo em seguida. As árvores que ele plantou deram os primeiros frutos aos 8 ou 9 anos, sem cuidado especial.\n\n📚 Fontes:\nCarrere 2008 – El ubajai: https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\nCarrere 2008 – El ubajai: https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-16",
+      "categoria": "ciencia",
+      "curto": "O amarelo do pêssego-do-mato tem luteína, o principal carotenoide encontrado no fruto.",
+      "longo": "Os carotenoides aumentam enquanto o fruto amadurece e o verde da clorofila diminui. Além da luteína, um estudo da Argentina achou beta-criptoxantina e betacaroteno.",
+      "fontes": [
+        {
+          "titulo": "Arena et al. 2021 (Heliyon)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/",
+          "trecho": "lutein is the main carotenoid found",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Arena et al. 2021 (Heliyon). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351880879/large.jpg",
+          "alt": "Um fruto redondo e alaranjado, de casca lisa, está preso a um galho fino. Em volta há folhas verdes e compridas, e o céu claro aparece ao fundo.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/199529204"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O amarelo do pêssego-do-mato tem luteína, o principal carotenoide encontrado no fruto.",
+          "resposta": "📚 Fonte: Arena et al. 2021 (Heliyon)\nhttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 O amarelo do pêssego-do-mato tem luteína, o principal carotenoide encontrado no fruto.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Os carotenoides aumentam enquanto o fruto amadurece e o verde da clorofila diminui. Além da luteína, um estudo da Argentina achou beta-criptoxantina e betacaroteno.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Os carotenoides aumentam enquanto o fruto amadurece e o verde da clorofila diminui. Além da luteína, um estudo da Argentina achou beta-criptoxantina e betacaroteno.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Os carotenoides aumentam enquanto o fruto amadurece e o verde da clorofila diminui. Além da luteína, um estudo da Argentina achou beta-criptoxantina e betacaroteno.\n\n📚 Fontes:\nArena et al. 2021 (Heliyon): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-17",
+      "categoria": "papel-ecologico",
+      "curto": "As flores do pêssego-do-mato dão néctar e pólen, e as abelhas fazem mel com ele.",
+      "longo": "No Uruguai, a árvore é descrita como planta de néctar valiosa, que chega a render colheitas de mel. Um estudo em Corrientes, na Argentina, também a lista como fonte de pólen e néctar.",
+      "fontes": [
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "planta nectarífera de valor, que llega a dar cosechas de miel originadas de su néctar",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Carrere 2008 – El ubajai."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568127184/large.jpg",
+          "alt": "Duas flores brancas com muitos fios finos de pontas amareladas crescem em um galho marrom. Acima delas há três folhas novas, verde-claras e cobertas de pelos.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314546850"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 As flores do pêssego-do-mato dão néctar e pólen, e as abelhas fazem mel com ele.",
+          "resposta": "📚 Fonte: Carrere 2008 – El ubajai\nhttps://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 As flores do pêssego-do-mato dão néctar e pólen, e as abelhas fazem mel com ele.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 No Uruguai, a árvore é descrita como planta de néctar valiosa, que chega a render colheitas de mel. Um estudo em Corrientes, na Argentina, também a lista como fonte de pólen e néctar.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 No Uruguai, a árvore é descrita como planta de néctar valiosa, que chega a render colheitas de mel. Um estudo em Corrientes, na Argentina, também a lista como fonte de pólen e néctar.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 No Uruguai, a árvore é descrita como planta de néctar valiosa, que chega a render colheitas de mel. Um estudo em Corrientes, na Argentina, também a lista como fonte de pólen e néctar.\n\n📚 Fontes:\nCarrere 2008 – El ubajai: https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-18",
+      "categoria": "cultura",
+      "curto": "A madeira do pêssego-do-mato é flexível e dura, boa para cabo de ferramenta.",
+      "longo": "O uso é citado para o Uruguai, onde a madeira também serve para peças torneadas. A casca pode ser usada para preparar tanino.",
+      "fontes": [
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "bastante flexible, resistente y dura, que puede ser usada para cabos de herramientas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Carrere 2008 – El ubajai."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444487309/large.jpeg",
+          "alt": "Três frutos redondos, amarelo-alaranjados e com manchas escuras, estão na palma de uma mão aberta. O fundo é um gramado verde.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/248725751"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 A madeira do pêssego-do-mato é flexível e dura, boa para cabo de ferramenta.",
+          "resposta": "📚 Fonte: Carrere 2008 – El ubajai\nhttps://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 A madeira do pêssego-do-mato é flexível e dura, boa para cabo de ferramenta.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O uso é citado para o Uruguai, onde a madeira também serve para peças torneadas. A casca pode ser usada para preparar tanino.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O uso é citado para o Uruguai, onde a madeira também serve para peças torneadas. A casca pode ser usada para preparar tanino.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O uso é citado para o Uruguai, onde a madeira também serve para peças torneadas. A casca pode ser usada para preparar tanino.\n\n📚 Fontes:\nCarrere 2008 – El ubajai: https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-19",
+      "categoria": "conservacao",
+      "curto": "O pêssego-do-mato não aparece na lista oficial de plantas ameaçadas do Brasil, publicada em 2026.",
+      "longo": "Ficar fora da lista não prova que a espécie está segura. Não encontramos uma avaliação de risco publicada para ela no Brasil e, por isso, aqui ela aparece como Não Avaliada.",
+      "fontes": [
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf",
+          "trecho": "2562 Myrtaceae Eugenia moonioides EN 2563 Myrtaceae Eugenia myrciariifolia EN 2564 Myrtaceae Eugenia myrobalana EN",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ausência conferida no texto da Portaria GM/MMA 1.783/2026 (em ordem alfabética, E. myrcianthes viria entre moonioides e myrciariifolia); sinônimo Hexachlamys também ausente. O trecho mostra o ponto da lista em que ela estaria. Trechos conferidos no texto aberto das fontes em 24/12/2026: Portaria GM/MMA 1.783/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351880879/large.jpg",
+          "alt": "Um fruto redondo e alaranjado, de casca lisa, está preso a um galho fino. Em volta há folhas verdes e compridas, e o céu claro aparece ao fundo.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/199529204"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 O pêssego-do-mato não aparece na lista oficial de plantas ameaçadas do Brasil, publicada em 2026.",
+          "resposta": "📚 Fonte: Portaria GM/MMA 1.783/2026\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 O pêssego-do-mato não aparece na lista oficial de plantas ameaçadas do Brasil, publicada em 2026.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Ficar fora da lista não prova que a espécie está segura. Não encontramos uma avaliação de risco publicada para ela no Brasil e, por isso, aqui ela aparece como Não Avaliada.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Ficar fora da lista não prova que a espécie está segura. Não encontramos uma avaliação de risco publicada para ela no Brasil e, por isso, aqui ela aparece como Não Avaliada.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Ficar fora da lista não prova que a espécie está segura. Não encontramos uma avaliação de risco publicada para ela no Brasil e, por isso, aqui ela aparece como Não Avaliada.\n\n📚 Fontes:\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pessego-do-mato-20",
+      "categoria": "como-ajudar",
+      "curto": "Quer ajudar o pêssego-do-mato? Plante: ele nasce de semente e dá fruta para gente e bichos.",
+      "longo": "Um estudo da Argentina indica a espécie para plantios mistos em áreas degradadas. Ela também brota da raiz. No Brasil, os frutos amadurecem de setembro a janeiro, época de juntar as sementes.",
+      "fontes": [
+        {
+          "titulo": "Arena et al. 2021 (Heliyon)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/",
+          "trecho": "or from September to January in Brazil",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Carrere 2008 – El ubajai",
+          "url": "https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf",
+          "trecho": "El ubajai se produce de semilla, aunque también nace de brotes de raíz",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Arena et al. 2021 (Heliyon); Carrere 2008 – El ubajai."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568127184/large.jpg",
+          "alt": "Duas flores brancas com muitos fios finos de pontas amareladas crescem em um galho marrom. Acima delas há três folhas novas, verde-claras e cobertas de pelos.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314546850"
+        },
+        "bluesky": {
+          "principal": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Quer ajudar o pêssego-do-mato? Plante: ele nasce de semente e dá fruta para gente e bichos.",
+          "resposta": "📚 Fonte: Arena et al. 2021 (Heliyon)\nhttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/357300\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Pêssego-do-mato (Eugenia myrcianthes)\n\n💡 Quer ajudar o pêssego-do-mato? Plante: ele nasce de semente e dá fruta para gente e bichos.",
+        "threads": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Um estudo da Argentina indica a espécie para plantios mistos em áreas degradadas. Ela também brota da raiz. No Brasil, os frutos amadurecem de setembro a janeiro, época de juntar as sementes.",
+        "mastodon": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Um estudo da Argentina indica a espécie para plantios mistos em áreas degradadas. Ela também brota da raiz. No Brasil, os frutos amadurecem de setembro a janeiro, época de juntar as sementes.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌳 Pêssego-do-mato\n🔬 Eugenia myrcianthes\n🌳 Cerrado · Mata Atlântica\n\n💡 Um estudo da Argentina indica a espécie para plantios mistos em áreas degradadas. Ela também brota da raiz. No Brasil, os frutos amadurecem de setembro a janeiro, época de juntar as sementes.\n\n📚 Fontes:\nArena et al. 2021 (Heliyon): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605201/\nCarrere 2008 – El ubajai: https://www.huertasurbanas.com/wp-content/uploads/2012/06/Ubajai.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 357300,
+  "ids": {
+    "jbrj": "10466",
+    "inaturalist": 357300,
+    "wikidata": "Q17594933"
+  }
+}

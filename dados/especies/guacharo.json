@@ -1,0 +1,810 @@
+{
+  "id": "guacharo",
+  "nome": "guácharo",
+  "artigo": "o",
+  "cientifico": "Steatornis caripensis",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "oilbird"
+  ],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Menos Preocupante no Livro Vermelho 2018 (avaliação de 2013, SiBBr). Não consta na Portaria MMA 1.704/2026. Também ocorre em outros países, como Venezuela, Colômbia e Trinidad."
+  },
+  "inaturalist_taxon_id": 19727,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742896/large.jpg",
+      "autor": "Miguel",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/396821473",
+      "largura": 2048,
+      "altura": 1808,
+      "descricao": "Guácharo de frente, pousado num galho coberto de liquens, à noite. A plumagem é marrom-avermelhada, com pintas brancas no peito, e os olhos são escuros."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742954/large.jpg",
+      "autor": "Miguel",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/396821473",
+      "largura": 2048,
+      "altura": 1957,
+      "descricao": "Guácharo de lado, pousado num galho entre folhas verdes, à noite. O olho aparece vermelho, e o corpo marrom tem pintas brancas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "guacharo-01",
+      "categoria": "recorde",
+      "curto": "O guácharo é a única ave do mundo que é noturna e come frutos.",
+      "longo": "O guácharo é a única ave noturna frugívora do mundo. Entre os parentes dele estão os urutaus e os bacuraus.",
+      "fontes": [
+        {
+          "titulo": "Bulletin of the British Ornithologists' Club (Whittaker et al., 2004)",
+          "url": "https://archive.org/download/biostor-111827/biostor-111827.pdf",
+          "trecho": "is unique in being the only nocturnal avian frugivore in the world",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742896/large.jpg",
+          "alt": "Guácharo de frente, pousado num galho coberto de liquens, à noite. A plumagem é marrom-avermelhada, com pintas brancas no peito, e os olhos são escuros.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guácharo é a única ave do mundo que é noturna e come frutos.",
+          "resposta": "📚 Fonte: Bulletin of the British Ornithologists' Club (Whittaker et al., 2004)\nhttps://archive.org/download/biostor-111827/biostor-111827.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 O guácharo é a única ave do mundo que é noturna e come frutos.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guácharo é a única ave noturna frugívora do mundo. Entre os parentes dele estão os urutaus e os bacuraus.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guácharo é a única ave noturna frugívora do mundo. Entre os parentes dele estão os urutaus e os bacuraus.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guácharo é a única ave noturna frugívora do mundo. Entre os parentes dele estão os urutaus e os bacuraus.\n\n📚 Fontes:\nBulletin of the British Ornithologists' Club (Whittaker et al., 2004): https://archive.org/download/biostor-111827/biostor-111827.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-02",
+      "categoria": "ciencia",
+      "curto": "O guácharo se orienta no escuro pelo eco, como os morcegos: só dois grupos de aves fazem isso.",
+      "longo": "Fora dos mamíferos, os únicos animais conhecidos que usam a ecolocalização são dois grupos de aves. O guácharo é um deles, ao lado de alguns andorinhões.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Physiology (Brinkløv et al., 2013)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/",
+          "trecho": "The only non-mammalian echolocators discovered to date are two groups of birds",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O outro grupo são os \"swiftlets\", citados no título do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742954/large.jpg",
+          "alt": "Guácharo de lado, pousado num galho entre folhas verdes, à noite. O olho aparece vermelho, e o corpo marrom tem pintas brancas.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guácharo se orienta no escuro pelo eco, como os morcegos: só dois grupos de aves fazem isso.",
+          "resposta": "📚 Fonte: Frontiers in Physiology (Brinkløv et al., 2013)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 O guácharo se orienta no escuro pelo eco, como os morcegos: só dois grupos de aves fazem isso.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora dos mamíferos, os únicos animais conhecidos que usam a ecolocalização são dois grupos de aves. O guácharo é um deles, ao lado de alguns andorinhões.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora dos mamíferos, os únicos animais conhecidos que usam a ecolocalização são dois grupos de aves. O guácharo é um deles, ao lado de alguns andorinhões.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora dos mamíferos, os únicos animais conhecidos que usam a ecolocalização são dois grupos de aves. O guácharo é um deles, ao lado de alguns andorinhões.\n\n📚 Fontes:\nFrontiers in Physiology (Brinkløv et al., 2013): https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-03",
+      "categoria": "reproducao",
+      "curto": "O filhote de guácharo engorda tanto que chega a pesar uma vez e meia o peso de um adulto.",
+      "longo": "Em Trinidad, o peso máximo vem por volta do 70º dia de vida. O filhote só deixa o ninho entre 90 e 125 dias depois de nascer.",
+      "fontes": [
+        {
+          "titulo": "Zoologica (Snow, 1961)",
+          "url": "https://archive.org/download/biostor-194073/biostor-194073.pdf",
+          "trecho": "reaching a weight half as much again as the adult's weight at about the 70th day",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742896/large.jpg",
+          "alt": "Guácharo de frente, pousado num galho coberto de liquens, à noite. A plumagem é marrom-avermelhada, com pintas brancas no peito, e os olhos são escuros.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O filhote de guácharo engorda tanto que chega a pesar uma vez e meia o peso de um adulto.",
+          "resposta": "📚 Fonte: Zoologica (Snow, 1961)\nhttps://archive.org/download/biostor-194073/biostor-194073.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 O filhote de guácharo engorda tanto que chega a pesar uma vez e meia o peso de um adulto.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Trinidad, o peso máximo vem por volta do 70º dia de vida. O filhote só deixa o ninho entre 90 e 125 dias depois de nascer.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Trinidad, o peso máximo vem por volta do 70º dia de vida. O filhote só deixa o ninho entre 90 e 125 dias depois de nascer.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Trinidad, o peso máximo vem por volta do 70º dia de vida. O filhote só deixa o ninho entre 90 e 125 dias depois de nascer.\n\n📚 Fontes:\nZoologica (Snow, 1961): https://archive.org/download/biostor-194073/biostor-194073.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-04",
+      "categoria": "aparencia",
+      "curto": "O olho do guácharo tem cerca de 1 milhão de bastonetes por milímetro quadrado, recorde entre vertebrados.",
+      "longo": "Os bastonetes são as células da visão que funcionam com pouca luz. A densidade na retina do guácharo é maior do que a de qualquer outro vertebrado conhecido.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Physiology (Brinkløv et al., 2013)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/",
+          "trecho": "higher rod density (~1,000,000 mm −2 ) than any other vertebrate",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742954/large.jpg",
+          "alt": "Guácharo de lado, pousado num galho entre folhas verdes, à noite. O olho aparece vermelho, e o corpo marrom tem pintas brancas.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O olho do guácharo tem cerca de 1 milhão de bastonetes por milímetro quadrado, recorde entre vertebrados.",
+          "resposta": "📚 Fonte: Frontiers in Physiology (Brinkløv et al., 2013)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 O olho do guácharo tem cerca de 1 milhão de bastonetes por milímetro quadrado, recorde entre vertebrados.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bastonetes são as células da visão que funcionam com pouca luz. A densidade na retina do guácharo é maior do que a de qualquer outro vertebrado conhecido.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bastonetes são as células da visão que funcionam com pouca luz. A densidade na retina do guácharo é maior do que a de qualquer outro vertebrado conhecido.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os bastonetes são as células da visão que funcionam com pouca luz. A densidade na retina do guácharo é maior do que a de qualquer outro vertebrado conhecido.\n\n📚 Fontes:\nFrontiers in Physiology (Brinkløv et al., 2013): https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-05",
+      "categoria": "papel-ecologico",
+      "curto": "O guácharo planta florestas de longe: leva sementes, em média, a 10 km do lugar onde comeu.",
+      "longo": "O estudo, feito na Colômbia, achou distâncias de até 47,6 km e sementes de até 29 mm de largura. Foi a maior média de dispersão relatada até então, com sementes de pelo menos 52 espécies.",
+      "fontes": [
+        {
+          "titulo": "Scientific Reports (Stevenson et al., 2021)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7801487/",
+          "trecho": "Oilbirds dispersed seeds up to 29 mm wide, with a mean dispersal distance of 10.1 km (range 0–47.6 km)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742896/large.jpg",
+          "alt": "Guácharo de frente, pousado num galho coberto de liquens, à noite. A plumagem é marrom-avermelhada, com pintas brancas no peito, e os olhos são escuros.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guácharo planta florestas de longe: leva sementes, em média, a 10 km do lugar onde comeu.",
+          "resposta": "📚 Fonte: Scientific Reports (Stevenson et al., 2021)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC7801487/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 O guácharo planta florestas de longe: leva sementes, em média, a 10 km do lugar onde comeu.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, feito na Colômbia, achou distâncias de até 47,6 km e sementes de até 29 mm de largura. Foi a maior média de dispersão relatada até então, com sementes de pelo menos 52 espécies.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, feito na Colômbia, achou distâncias de até 47,6 km e sementes de até 29 mm de largura. Foi a maior média de dispersão relatada até então, com sementes de pelo menos 52 espécies.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, feito na Colômbia, achou distâncias de até 47,6 km e sementes de até 29 mm de largura. Foi a maior média de dispersão relatada até então, com sementes de pelo menos 52 espécies.\n\n📚 Fontes:\nScientific Reports (Stevenson et al., 2021): https://pmc.ncbi.nlm.nih.gov/articles/PMC7801487/\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-06",
+      "categoria": "curiosidade",
+      "curto": "O primeiro registro confirmado do guácharo no Brasil foi feito com restos achados numa trilha, em 1998.",
+      "longo": "Os restos, recentes, estavam numa trilha de terra firme perto do rio Javari, no Amazonas. Cinco penas foram guardadas na coleção do INPA como prova.",
+      "fontes": [
+        {
+          "titulo": "Bulletin of the British Ornithologists' Club (Whittaker et al., 2004)",
+          "url": "https://archive.org/download/biostor-111827/biostor-111827.pdf",
+          "trecho": "as material evidence for this, the first confirmed Brazilian record",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742954/large.jpg",
+          "alt": "Guácharo de lado, pousado num galho entre folhas verdes, à noite. O olho aparece vermelho, e o corpo marrom tem pintas brancas.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O primeiro registro confirmado do guácharo no Brasil foi feito com restos achados numa trilha, em 1998.",
+          "resposta": "📚 Fonte: Bulletin of the British Ornithologists' Club (Whittaker et al., 2004)\nhttps://archive.org/download/biostor-111827/biostor-111827.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 O primeiro registro confirmado do guácharo no Brasil foi feito com restos achados numa trilha, em 1998.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os restos, recentes, estavam numa trilha de terra firme perto do rio Javari, no Amazonas. Cinco penas foram guardadas na coleção do INPA como prova.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os restos, recentes, estavam numa trilha de terra firme perto do rio Javari, no Amazonas. Cinco penas foram guardadas na coleção do INPA como prova.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os restos, recentes, estavam numa trilha de terra firme perto do rio Javari, no Amazonas. Cinco penas foram guardadas na coleção do INPA como prova.\n\n📚 Fontes:\nBulletin of the British Ornithologists' Club (Whittaker et al., 2004): https://archive.org/download/biostor-111827/biostor-111827.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-07",
+      "categoria": "cultura",
+      "curto": "Povos indígenas extraíam dos filhotes de guácharo um óleo claro e sem cheiro, usado para cozinhar e iluminar.",
+      "longo": "Os filhotes, muito gordos, eram cozidos para tirar o óleo. O uso principal era na cozinha, e em alguns lugares ele servia para iluminação. O nome em inglês, oilbird, quer dizer \"ave do óleo\".",
+      "fontes": [
+        {
+          "titulo": "Bulletin of the British Ornithologists' Club (Whittaker et al., 2004)",
+          "url": "https://archive.org/download/biostor-111827/biostor-111827.pdf",
+          "trecho": "nestlings were collected by indigenous peoples and cooked to extract a clear, odourless oil that was used mostly for cooking",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742896/large.jpg",
+          "alt": "Guácharo de frente, pousado num galho coberto de liquens, à noite. A plumagem é marrom-avermelhada, com pintas brancas no peito, e os olhos são escuros.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Povos indígenas extraíam dos filhotes de guácharo um óleo claro e sem cheiro, usado para cozinhar e iluminar.",
+          "resposta": "📚 Fonte: Bulletin of the British Ornithologists' Club (Whittaker et al., 2004)\nhttps://archive.org/download/biostor-111827/biostor-111827.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 Povos indígenas extraíam dos filhotes de guácharo um óleo claro e sem cheiro, usado para cozinhar e iluminar.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes, muito gordos, eram cozidos para tirar o óleo. O uso principal era na cozinha, e em alguns lugares ele servia para iluminação. O nome em inglês, oilbird, quer dizer \"ave do óleo\".",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes, muito gordos, eram cozidos para tirar o óleo. O uso principal era na cozinha, e em alguns lugares ele servia para iluminação. O nome em inglês, oilbird, quer dizer \"ave do óleo\".\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes, muito gordos, eram cozidos para tirar o óleo. O uso principal era na cozinha, e em alguns lugares ele servia para iluminação. O nome em inglês, oilbird, quer dizer \"ave do óleo\".\n\n📚 Fontes:\nBulletin of the British Ornithologists' Club (Whittaker et al., 2004): https://archive.org/download/biostor-111827/biostor-111827.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-08",
+      "categoria": "comportamento",
+      "curto": "O guácharo não dorme todo dia na caverna: em média, só passa um a cada três dias dentro dela.",
+      "longo": "Aves seguidas por GPS na Venezuela passaram a maioria dos dias paradas em árvores da floresta, onde regurgitam as sementes dos frutos que comeram.",
+      "fontes": [
+        {
+          "titulo": "PLoS ONE (Holland et al., 2009)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2788423/",
+          "trecho": "On average, they spend only every 3 rd day in a cave, individuals spent most days sitting quietly in trees",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742954/large.jpg",
+          "alt": "Guácharo de lado, pousado num galho entre folhas verdes, à noite. O olho aparece vermelho, e o corpo marrom tem pintas brancas.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guácharo não dorme todo dia na caverna: em média, só passa um a cada três dias dentro dela.",
+          "resposta": "📚 Fonte: PLoS ONE (Holland et al., 2009)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2788423/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 O guácharo não dorme todo dia na caverna: em média, só passa um a cada três dias dentro dela.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves seguidas por GPS na Venezuela passaram a maioria dos dias paradas em árvores da floresta, onde regurgitam as sementes dos frutos que comeram.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves seguidas por GPS na Venezuela passaram a maioria dos dias paradas em árvores da floresta, onde regurgitam as sementes dos frutos que comeram.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Aves seguidas por GPS na Venezuela passaram a maioria dos dias paradas em árvores da floresta, onde regurgitam as sementes dos frutos que comeram.\n\n📚 Fontes:\nPLoS ONE (Holland et al., 2009): https://pmc.ncbi.nlm.nih.gov/articles/PMC2788423/\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-09",
+      "categoria": "curiosidade",
+      "curto": "Uma colônia de guácharos na Venezuela fica numa caverna a 228 metros da fronteira com o Brasil.",
+      "longo": "A caverna fica no Cerro Urutani. A colônia é conhecida desde 1978, vinte anos antes do primeiro registro confirmado da ave em território brasileiro.",
+      "fontes": [
+        {
+          "titulo": "Bulletin of the British Ornithologists' Club (Whittaker et al., 2004)",
+          "url": "https://archive.org/download/biostor-111827/biostor-111827.pdf",
+          "trecho": "The cave entrance is 228 m from Brazilian territory",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742896/large.jpg",
+          "alt": "Guácharo de frente, pousado num galho coberto de liquens, à noite. A plumagem é marrom-avermelhada, com pintas brancas no peito, e os olhos são escuros.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma colônia de guácharos na Venezuela fica numa caverna a 228 metros da fronteira com o Brasil.",
+          "resposta": "📚 Fonte: Bulletin of the British Ornithologists' Club (Whittaker et al., 2004)\nhttps://archive.org/download/biostor-111827/biostor-111827.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 Uma colônia de guácharos na Venezuela fica numa caverna a 228 metros da fronteira com o Brasil.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A caverna fica no Cerro Urutani. A colônia é conhecida desde 1978, vinte anos antes do primeiro registro confirmado da ave em território brasileiro.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A caverna fica no Cerro Urutani. A colônia é conhecida desde 1978, vinte anos antes do primeiro registro confirmado da ave em território brasileiro.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A caverna fica no Cerro Urutani. A colônia é conhecida desde 1978, vinte anos antes do primeiro registro confirmado da ave em território brasileiro.\n\n📚 Fontes:\nBulletin of the British Ornithologists' Club (Whittaker et al., 2004): https://archive.org/download/biostor-111827/biostor-111827.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-10",
+      "categoria": "comportamento",
+      "curto": "Em noite de lua clara, o guácharo faz menos cliques e mais fracos do que em noite escura.",
+      "longo": "O estudo foi feito em Trinidad. Com o céu limpo e enluarado, a ave reduz a energia e o número de cliques da ecolocalização, em comparação com noites sem lua.",
+      "fontes": [
+        {
+          "titulo": "Royal Society Open Science (2017)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451837/",
+          "trecho": "oilbirds reduce both the energy and number of clicks in their CBs under conditions of clear, moonlit skies",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742954/large.jpg",
+          "alt": "Guácharo de lado, pousado num galho entre folhas verdes, à noite. O olho aparece vermelho, e o corpo marrom tem pintas brancas.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em noite de lua clara, o guácharo faz menos cliques e mais fracos do que em noite escura.",
+          "resposta": "📚 Fonte: Royal Society Open Science (2017)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5451837/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 Em noite de lua clara, o guácharo faz menos cliques e mais fracos do que em noite escura.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo foi feito em Trinidad. Com o céu limpo e enluarado, a ave reduz a energia e o número de cliques da ecolocalização, em comparação com noites sem lua.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo foi feito em Trinidad. Com o céu limpo e enluarado, a ave reduz a energia e o número de cliques da ecolocalização, em comparação com noites sem lua.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo foi feito em Trinidad. Com o céu limpo e enluarado, a ave reduz a energia e o número de cliques da ecolocalização, em comparação com noites sem lua.\n\n📚 Fontes:\nRoyal Society Open Science (2017): https://pmc.ncbi.nlm.nih.gov/articles/PMC5451837/\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-11",
+      "categoria": "alimentacao",
+      "curto": "O guácharo engole frutos inteiros de até 6 cm de comprimento e depois regurgita as sementes.",
+      "longo": "Os frutos podem ter até 6 por 3 centímetros. Em Trinidad, a dieta estudada tinha principalmente frutos de palmeiras e das famílias do louro (Lauraceae) e do breu (Burseraceae).",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Physiology (Brinkløv et al., 2013)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/",
+          "trecho": "They swallow the fruits whole (up to 6 × 3 cm), digest the pericarp, and regurgitate the seeds",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Zoologica (Snow, 1962)",
+          "url": "https://archive.org/download/biostor-194057/biostor-194057.pdf",
+          "trecho": "8 species of Lauraceae, 2 species of Burseraceae",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742896/large.jpg",
+          "alt": "Guácharo de frente, pousado num galho coberto de liquens, à noite. A plumagem é marrom-avermelhada, com pintas brancas no peito, e os olhos são escuros.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guácharo engole frutos inteiros de até 6 cm de comprimento e depois regurgita as sementes.",
+          "resposta": "📚 Fonte: Frontiers in Physiology (Brinkløv et al., 2013)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 O guácharo engole frutos inteiros de até 6 cm de comprimento e depois regurgita as sementes.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os frutos podem ter até 6 por 3 centímetros. Em Trinidad, a dieta estudada tinha principalmente frutos de palmeiras e das famílias do louro (Lauraceae) e do breu (Burseraceae).",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os frutos podem ter até 6 por 3 centímetros. Em Trinidad, a dieta estudada tinha principalmente frutos de palmeiras e das famílias do louro (Lauraceae) e do breu (Burseraceae).\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os frutos podem ter até 6 por 3 centímetros. Em Trinidad, a dieta estudada tinha principalmente frutos de palmeiras e das famílias do louro (Lauraceae) e do breu (Burseraceae).\n\n📚 Fontes:\nFrontiers in Physiology (Brinkløv et al., 2013): https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/\nZoologica (Snow, 1962): https://archive.org/download/biostor-194057/biostor-194057.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-12",
+      "categoria": "cultura",
+      "curto": "Em Trinidad, o guácharo é chamado de \"diablotin\", diabinho em francês.",
+      "longo": "Os gritos dentro das cavernas ajudam a entender a fama: em Trinidad, um pesquisador descreveu um coro de guinchos e rosnados a qualquer perturbação. O nome caripensis significa \"de Caripe\", na Venezuela.",
+      "fontes": [
+        {
+          "titulo": "((o))eco – Guácharos: pequenos demônios",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/28290-guacharos-pequenos-demonios.pdf",
+          "trecho": "em Trindad é chamado de diablotin , francês para “diabinho”",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Zoologica (Snow, 1961)",
+          "url": "https://archive.org/download/biostor-194073/biostor-194073.pdf",
+          "trecho": "any disturbance will at once elicit a chorus of screams and snarls",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742954/large.jpg",
+          "alt": "Guácharo de lado, pousado num galho entre folhas verdes, à noite. O olho aparece vermelho, e o corpo marrom tem pintas brancas.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Trinidad, o guácharo é chamado de \"diablotin\", diabinho em francês.",
+          "resposta": "📚 Fonte: ((o))eco – Guácharos: pequenos demônios\nhttps://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/28290-guacharos-pequenos-demonios.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 Em Trinidad, o guácharo é chamado de \"diablotin\", diabinho em francês.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os gritos dentro das cavernas ajudam a entender a fama: em Trinidad, um pesquisador descreveu um coro de guinchos e rosnados a qualquer perturbação. O nome caripensis significa \"de Caripe\", na Venezuela.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os gritos dentro das cavernas ajudam a entender a fama: em Trinidad, um pesquisador descreveu um coro de guinchos e rosnados a qualquer perturbação. O nome caripensis significa \"de Caripe\", na Venezuela.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os gritos dentro das cavernas ajudam a entender a fama: em Trinidad, um pesquisador descreveu um coro de guinchos e rosnados a qualquer perturbação. O nome caripensis significa \"de Caripe\", na Venezuela.\n\n📚 Fontes:\n((o))eco – Guácharos: pequenos demônios: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/28290-guacharos-pequenos-demonios.pdf\nZoologica (Snow, 1961): https://archive.org/download/biostor-194073/biostor-194073.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-13",
+      "categoria": "ciencia",
+      "curto": "Um guácharo seguido por rádio na Venezuela voou 240 km numa única noite, até outra caverna.",
+      "longo": "O estudo acompanhou dez aves com transmissores. Elas buscavam comida a até 150 km da caverna.",
+      "fontes": [
+        {
+          "titulo": "Bulletin of the British Ornithologists' Club (Whittaker et al., 2004)",
+          "url": "https://archive.org/download/biostor-111827/biostor-111827.pdf",
+          "trecho": "one bird moved 240 km in a single night to another roosting cave",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742896/large.jpg",
+          "alt": "Guácharo de frente, pousado num galho coberto de liquens, à noite. A plumagem é marrom-avermelhada, com pintas brancas no peito, e os olhos são escuros.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um guácharo seguido por rádio na Venezuela voou 240 km numa única noite, até outra caverna.",
+          "resposta": "📚 Fonte: Bulletin of the British Ornithologists' Club (Whittaker et al., 2004)\nhttps://archive.org/download/biostor-111827/biostor-111827.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 Um guácharo seguido por rádio na Venezuela voou 240 km numa única noite, até outra caverna.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo acompanhou dez aves com transmissores. Elas buscavam comida a até 150 km da caverna.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo acompanhou dez aves com transmissores. Elas buscavam comida a até 150 km da caverna.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo acompanhou dez aves com transmissores. Elas buscavam comida a até 150 km da caverna.\n\n📚 Fontes:\nBulletin of the British Ornithologists' Club (Whittaker et al., 2004): https://archive.org/download/biostor-111827/biostor-111827.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-14",
+      "categoria": "reproducao",
+      "curto": "O ninho do guácharo é feito principalmente de comida regurgitada e cresce ano após ano.",
+      "longo": "O mesmo ninho é usado por muitos anos e vira um montículo de formato cilíndrico. O casal ocupa o ninho o ano todo, mesmo fora da época de reprodução.",
+      "fontes": [
+        {
+          "titulo": "Zoologica (Snow, 1961)",
+          "url": "https://archive.org/download/biostor-194073/biostor-194073.pdf",
+          "trecho": "adults occupy their nests all the time, whether they are breeding or not",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742954/large.jpg",
+          "alt": "Guácharo de lado, pousado num galho entre folhas verdes, à noite. O olho aparece vermelho, e o corpo marrom tem pintas brancas.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho do guácharo é feito principalmente de comida regurgitada e cresce ano após ano.",
+          "resposta": "📚 Fonte: Zoologica (Snow, 1961)\nhttps://archive.org/download/biostor-194073/biostor-194073.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 O ninho do guácharo é feito principalmente de comida regurgitada e cresce ano após ano.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo ninho é usado por muitos anos e vira um montículo de formato cilíndrico. O casal ocupa o ninho o ano todo, mesmo fora da época de reprodução.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo ninho é usado por muitos anos e vira um montículo de formato cilíndrico. O casal ocupa o ninho o ano todo, mesmo fora da época de reprodução.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo ninho é usado por muitos anos e vira um montículo de formato cilíndrico. O casal ocupa o ninho o ano todo, mesmo fora da época de reprodução.\n\n📚 Fontes:\nZoologica (Snow, 1961): https://archive.org/download/biostor-194073/biostor-194073.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-15",
+      "categoria": "aparencia",
+      "curto": "O guácharo chega a 1 metro de ponta a ponta das asas e pesa cerca de 400 gramas.",
+      "longo": "Ele mede cerca de 45 centímetros de comprimento. Apesar das asas compridas, consegue voar devagar, fazer manobras e pairar em espaços estreitos.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Physiology (Brinkløv et al., 2013)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/",
+          "trecho": "and of hovering in narrow spaces",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742896/large.jpg",
+          "alt": "Guácharo de frente, pousado num galho coberto de liquens, à noite. A plumagem é marrom-avermelhada, com pintas brancas no peito, e os olhos são escuros.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guácharo chega a 1 metro de ponta a ponta das asas e pesa cerca de 400 gramas.",
+          "resposta": "📚 Fonte: Frontiers in Physiology (Brinkløv et al., 2013)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 O guácharo chega a 1 metro de ponta a ponta das asas e pesa cerca de 400 gramas.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele mede cerca de 45 centímetros de comprimento. Apesar das asas compridas, consegue voar devagar, fazer manobras e pairar em espaços estreitos.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele mede cerca de 45 centímetros de comprimento. Apesar das asas compridas, consegue voar devagar, fazer manobras e pairar em espaços estreitos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele mede cerca de 45 centímetros de comprimento. Apesar das asas compridas, consegue voar devagar, fazer manobras e pairar em espaços estreitos.\n\n📚 Fontes:\nFrontiers in Physiology (Brinkløv et al., 2013): https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-16",
+      "categoria": "conservacao",
+      "curto": "Na Venezuela, cerca de 40% dos pontos usados por guácharos com GPS ficavam fora do parque nacional.",
+      "longo": "Só 57% dos locais de alimentação e 59% dos de descanso estavam dentro dos limites do parque, segundo os pontos de GPS.",
+      "fontes": [
+        {
+          "titulo": "PLoS ONE (Holland et al., 2009)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2788423/",
+          "trecho": "57.1% of foraging sites and 59.4±17.0% of roosting sites fell inside the boundaries of current national park",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742954/large.jpg",
+          "alt": "Guácharo de lado, pousado num galho entre folhas verdes, à noite. O olho aparece vermelho, e o corpo marrom tem pintas brancas.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Venezuela, cerca de 40% dos pontos usados por guácharos com GPS ficavam fora do parque nacional.",
+          "resposta": "📚 Fonte: PLoS ONE (Holland et al., 2009)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2788423/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 Na Venezuela, cerca de 40% dos pontos usados por guácharos com GPS ficavam fora do parque nacional.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Só 57% dos locais de alimentação e 59% dos de descanso estavam dentro dos limites do parque, segundo os pontos de GPS.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Só 57% dos locais de alimentação e 59% dos de descanso estavam dentro dos limites do parque, segundo os pontos de GPS.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Só 57% dos locais de alimentação e 59% dos de descanso estavam dentro dos limites do parque, segundo os pontos de GPS.\n\n📚 Fontes:\nPLoS ONE (Holland et al., 2009): https://pmc.ncbi.nlm.nih.gov/articles/PMC2788423/\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-17",
+      "categoria": "alimentacao",
+      "curto": "Filhote de guácharo come, por noite, de um quarto a um terço do próprio peso.",
+      "longo": "A medida foi feita em Trinidad, por um pesquisador que acompanhou os ninhos numa caverna.",
+      "fontes": [
+        {
+          "titulo": "Zoologica (Snow, 1961)",
+          "url": "https://archive.org/download/biostor-194073/biostor-194073.pdf",
+          "trecho": "Nestlings eat about one-third or one-quarter of their body weight during each night",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742896/large.jpg",
+          "alt": "Guácharo de frente, pousado num galho coberto de liquens, à noite. A plumagem é marrom-avermelhada, com pintas brancas no peito, e os olhos são escuros.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Filhote de guácharo come, por noite, de um quarto a um terço do próprio peso.",
+          "resposta": "📚 Fonte: Zoologica (Snow, 1961)\nhttps://archive.org/download/biostor-194073/biostor-194073.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 Filhote de guácharo come, por noite, de um quarto a um terço do próprio peso.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida foi feita em Trinidad, por um pesquisador que acompanhou os ninhos numa caverna.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida foi feita em Trinidad, por um pesquisador que acompanhou os ninhos numa caverna.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida foi feita em Trinidad, por um pesquisador que acompanhou os ninhos numa caverna.\n\n📚 Fontes:\nZoologica (Snow, 1961): https://archive.org/download/biostor-194073/biostor-194073.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-18",
+      "categoria": "aparencia",
+      "curto": "O guácharo tem cerdas compridas em volta do bico, que podem chegar a 5 cm.",
+      "longo": "A plumagem é marrom-avermelhada, com manchas brancas na nuca e nas asas.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Physiology (Brinkløv et al., 2013)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/",
+          "trecho": "long rictal bristles around the beak",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "((o))eco – Guácharos: pequenos demônios",
+          "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/28290-guacharos-pequenos-demonios.pdf",
+          "trecho": "com cerdas de até 5 cm de comprimento",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742954/large.jpg",
+          "alt": "Guácharo de lado, pousado num galho entre folhas verdes, à noite. O olho aparece vermelho, e o corpo marrom tem pintas brancas.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guácharo tem cerdas compridas em volta do bico, que podem chegar a 5 cm.",
+          "resposta": "📚 Fonte: Frontiers in Physiology (Brinkløv et al., 2013)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 O guácharo tem cerdas compridas em volta do bico, que podem chegar a 5 cm.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem é marrom-avermelhada, com manchas brancas na nuca e nas asas.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem é marrom-avermelhada, com manchas brancas na nuca e nas asas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A plumagem é marrom-avermelhada, com manchas brancas na nuca e nas asas.\n\n📚 Fontes:\nFrontiers in Physiology (Brinkløv et al., 2013): https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/\n((o))eco – Guácharos: pequenos demônios: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/28290-guacharos-pequenos-demonios.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-19",
+      "categoria": "ciencia",
+      "curto": "O guácharo também deve usar o faro: os órgãos do olfato dele são grandes e cheios de nervos.",
+      "longo": "Para os pesquisadores, isso sugere que o cheiro tem papel importante na busca por alimento.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Physiology (Brinkløv et al., 2013)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/",
+          "trecho": "Oilbirds have large, heavily innervated olfactory organs, suggesting that sense of smell plays an important role in foraging",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742896/large.jpg",
+          "alt": "Guácharo de frente, pousado num galho coberto de liquens, à noite. A plumagem é marrom-avermelhada, com pintas brancas no peito, e os olhos são escuros.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O guácharo também deve usar o faro: os órgãos do olfato dele são grandes e cheios de nervos.",
+          "resposta": "📚 Fonte: Frontiers in Physiology (Brinkløv et al., 2013)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 O guácharo também deve usar o faro: os órgãos do olfato dele são grandes e cheios de nervos.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os pesquisadores, isso sugere que o cheiro tem papel importante na busca por alimento.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os pesquisadores, isso sugere que o cheiro tem papel importante na busca por alimento.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os pesquisadores, isso sugere que o cheiro tem papel importante na busca por alimento.\n\n📚 Fontes:\nFrontiers in Physiology (Brinkløv et al., 2013): https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-20",
+      "categoria": "conservacao",
+      "curto": "Cinco colônias pequenas de guácharo tinham sido exterminadas em Trinidad quando a ilha foi estudada, nos anos 1960.",
+      "longo": "Na época, o pesquisador estimou cerca de 1.460 adultos na ilha, divididos em oito colônias.",
+      "fontes": [
+        {
+          "titulo": "Zoologica (Snow, 1962)",
+          "url": "https://archive.org/download/biostor-194057/biostor-194057.pdf",
+          "trecho": "Five small colonies have been exterminated in recent years",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dado histórico (Snow, 1962). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742954/large.jpg",
+          "alt": "Guácharo de lado, pousado num galho entre folhas verdes, à noite. O olho aparece vermelho, e o corpo marrom tem pintas brancas.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Cinco colônias pequenas de guácharo tinham sido exterminadas em Trinidad quando a ilha foi estudada, nos anos 1960.",
+          "resposta": "📚 Fonte: Zoologica (Snow, 1962)\nhttps://archive.org/download/biostor-194057/biostor-194057.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 Cinco colônias pequenas de guácharo tinham sido exterminadas em Trinidad quando a ilha foi estudada, nos anos 1960.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época, o pesquisador estimou cerca de 1.460 adultos na ilha, divididos em oito colônias.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época, o pesquisador estimou cerca de 1.460 adultos na ilha, divididos em oito colônias.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época, o pesquisador estimou cerca de 1.460 adultos na ilha, divididos em oito colônias.\n\n📚 Fontes:\nZoologica (Snow, 1962): https://archive.org/download/biostor-194057/biostor-194057.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guacharo-21",
+      "categoria": "como-ajudar",
+      "curto": "Viu ou fotografou um guácharo no Brasil? Registre: há só 7 observações do país no iNaturalist.",
+      "longo": "O número é de dezembro de 2026. Em 2004, pesquisadores pediram mais trabalho de campo no oeste da Amazônia para localizar a ave e confirmar a situação dela. Foto com data e local ajuda.",
+      "fontes": [
+        {
+          "titulo": "iNaturalist – guácharo no Brasil",
+          "url": "https://www.inaturalist.org/observations?place_id=6878&taxon_id=19727",
+          "trecho": "\"total_results\":7",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Bulletin of the British Ornithologists' Club (Whittaker et al., 2004)",
+          "url": "https://archive.org/download/biostor-111827/biostor-111827.pdf",
+          "trecho": "should aim to locate Oilbirds and confirm their status",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Contagem pela API do iNaturalist (place_id 6878) em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727742896/large.jpg",
+          "alt": "Guácharo de frente, pousado num galho coberto de liquens, à noite. A plumagem é marrom-avermelhada, com pintas brancas no peito, e os olhos são escuros.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/396821473"
+        },
+        "bluesky": {
+          "principal": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Viu ou fotografou um guácharo no Brasil? Registre: há só 7 observações do país no iNaturalist.",
+          "resposta": "📚 Fonte: iNaturalist – guácharo no Brasil\nhttps://www.inaturalist.org/observations?place_id=6878&taxon_id=19727\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/19727\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Guácharo (Steatornis caripensis)\n\n💡 Viu ou fotografou um guácharo no Brasil? Registre: há só 7 observações do país no iNaturalist.",
+        "threads": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é de dezembro de 2026. Em 2004, pesquisadores pediram mais trabalho de campo no oeste da Amazônia para localizar a ave e confirmar a situação dela. Foto com data e local ajuda.",
+        "mastodon": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é de dezembro de 2026. Em 2004, pesquisadores pediram mais trabalho de campo no oeste da Amazônia para localizar a ave e confirmar a situação dela. Foto com data e local ajuda.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guácharo\n🔬 Steatornis caripensis\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é de dezembro de 2026. Em 2004, pesquisadores pediram mais trabalho de campo no oeste da Amazônia para localizar a ave e confirmar a situação dela. Foto com data e local ajuda.\n\n📚 Fontes:\niNaturalist – guácharo no Brasil: https://www.inaturalist.org/observations?place_id=6878&taxon_id=19727\nBulletin of the British Ornithologists' Club (Whittaker et al., 2004): https://archive.org/download/biostor-111827/biostor-111827.pdf\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "ids": {
+    "jbrj": "230155",
+    "inaturalist": 19727,
+    "wikidata": "Q213785"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 408,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Steatornis caripensis)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "frutos e néctar",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Steatornis caripensis)",
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

@@ -1,0 +1,749 @@
+{
+  "id": "cantador-galego",
+  "nome": "Cantador-galego",
+  "artigo": "o",
+  "cientifico": "Hypocnemis subflava",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "surpresa",
+  "outros_nomes": [],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Menos Preocupante na avaliação do ICMBio de 2013. Não consta da Portaria GM/MMA 1.704/2026 (de Hypocnemis, só hypoxantha ochraceiventris, ochrogyna e striata) nem das listas NT e DD 2026, conferidas em 24/12/2026. Não é endêmica: ocorre também no Peru e na Bolívia."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/291085665",
+      "largura": 1024,
+      "altura": 1024,
+      "descricao": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "cantador-galego-01",
+      "categoria": "comportamento",
+      "curto": "O macho do cantador-galego reage ao canto de outra espécie como se fosse de um rival da sua.",
+      "longo": "No sudoeste da Amazônia, o cantador-galego divide a região com um parente próximo, Hypocnemis peruviana. Os cantos dos machos são tão parecidos que, nos testes, cada espécie respondeu com força ao canto da outra na defesa do território.",
+      "fontes": [
+        {
+          "titulo": "Tobias & Seddon 2009 (Evolution)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19659594/",
+          "trecho": "songs in both sexes elicit strong territorial responses within and between species",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Tobias & Seddon 2009 (Evolution)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho do cantador-galego reage ao canto de outra espécie como se fosse de um rival da sua.",
+          "resposta": "📚 Fonte: Tobias & Seddon 2009 (Evolution)\nhttps://pubmed.ncbi.nlm.nih.gov/19659594/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 O macho do cantador-galego reage ao canto de outra espécie como se fosse de um rival da sua.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No sudoeste da Amazônia, o cantador-galego divide a região com um parente próximo, Hypocnemis peruviana. Os cantos dos machos são tão parecidos que, nos testes, cada espécie respondeu com força ao canto da outra na defesa do território.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No sudoeste da Amazônia, o cantador-galego divide a região com um parente próximo, Hypocnemis peruviana. Os cantos dos machos são tão parecidos que, nos testes, cada espécie respondeu com força ao canto da outra na defesa do território.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No sudoeste da Amazônia, o cantador-galego divide a região com um parente próximo, Hypocnemis peruviana. Os cantos dos machos são tão parecidos que, nos testes, cada espécie respondeu com força ao canto da outra na defesa do território.\n\n📚 Fontes:\nTobias & Seddon 2009 (Evolution): https://pubmed.ncbi.nlm.nih.gov/19659594/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-02",
+      "categoria": "ciencia",
+      "curto": "Em um teste no Peru, nenhuma fêmea de cantador-galego respondeu ao canto do macho de outra espécie.",
+      "longo": "Os machos não separam o canto da própria espécie do canto do parente vizinho. Já as fêmeas do teste, mantidas em cativeiro, vocalizaram mais ao ouvir um macho da própria espécie.",
+      "fontes": [
+        {
+          "titulo": "Seddon & Tobias 2010 (Proceedings B)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2894922/",
+          "trecho": "no captive female responded to playback of heterospecific song",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Seddon & Tobias 2010 (Proceedings B)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em um teste no Peru, nenhuma fêmea de cantador-galego respondeu ao canto do macho de outra espécie.",
+          "resposta": "📚 Fonte: Seddon & Tobias 2010 (Proceedings B)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2894922/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 Em um teste no Peru, nenhuma fêmea de cantador-galego respondeu ao canto do macho de outra espécie.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos não separam o canto da própria espécie do canto do parente vizinho. Já as fêmeas do teste, mantidas em cativeiro, vocalizaram mais ao ouvir um macho da própria espécie.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos não separam o canto da própria espécie do canto do parente vizinho. Já as fêmeas do teste, mantidas em cativeiro, vocalizaram mais ao ouvir um macho da própria espécie.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos não separam o canto da própria espécie do canto do parente vizinho. Já as fêmeas do teste, mantidas em cativeiro, vocalizaram mais ao ouvir um macho da própria espécie.\n\n📚 Fontes:\nSeddon & Tobias 2010 (Proceedings B): https://pmc.ncbi.nlm.nih.gov/articles/PMC2894922/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-03",
+      "categoria": "habitat",
+      "curto": "O cantador-galego é especialista em taboca: vive principalmente nas manchas de bambu da Amazônia.",
+      "longo": "A área de vida da ave se limita às manchas de bambu nativo do gênero Guadua. No Alto Purus, entre o Acre e o Amazonas, ela foi comum em toda a área estudada.",
+      "fontes": [
+        {
+          "titulo": "Aves do Alto Purus (Papéis Avulsos de Zoologia)",
+          "url": "https://www.scielo.br/j/paz/a/WVC3Gb69gGgwqqKyd5dCwCw/?lang=en",
+          "trecho": "Bamboo habitat specialist, with home range areas limited to bamboo patches of the genus Guadua spp.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Aves do Alto Purus (Papéis Avulsos de Zoologia)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O cantador-galego é especialista em taboca: vive principalmente nas manchas de bambu da Amazônia.",
+          "resposta": "📚 Fonte: Aves do Alto Purus (Papéis Avulsos de Zoologia)\nhttps://www.scielo.br/j/paz/a/WVC3Gb69gGgwqqKyd5dCwCw/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 O cantador-galego é especialista em taboca: vive principalmente nas manchas de bambu da Amazônia.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A área de vida da ave se limita às manchas de bambu nativo do gênero Guadua. No Alto Purus, entre o Acre e o Amazonas, ela foi comum em toda a área estudada.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A área de vida da ave se limita às manchas de bambu nativo do gênero Guadua. No Alto Purus, entre o Acre e o Amazonas, ela foi comum em toda a área estudada.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A área de vida da ave se limita às manchas de bambu nativo do gênero Guadua. No Alto Purus, entre o Acre e o Amazonas, ela foi comum em toda a área estudada.\n\n📚 Fontes:\nAves do Alto Purus (Papéis Avulsos de Zoologia): https://www.scielo.br/j/paz/a/WVC3Gb69gGgwqqKyd5dCwCw/?lang=en\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-04",
+      "categoria": "reproducao",
+      "curto": "Folhas secas de bambu formam 80% da camada de fora do ninho do cantador-galego.",
+      "longo": "O ninho tem forma de bolsa e fica pendurado em forquilhas de plantas jovens. No Peru, a camada externa também tinha musgo verde e folhas em decomposição, tudo tecido com raízes finas e fios de fungo.",
+      "fontes": [
+        {
+          "titulo": "David & Londoño 2013 (Wilson Journal of Ornithology)",
+          "url": "http://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf",
+          "trecho": "was composed of large dried bamboo (Guadua spp.) leaves (80%), green moss (10%)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: David & Londoño 2013 (Wilson Journal of Ornithology)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Folhas secas de bambu formam 80% da camada de fora do ninho do cantador-galego.",
+          "resposta": "📚 Fonte: David & Londoño 2013 (Wilson Journal of Ornithology)\nhttp://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 Folhas secas de bambu formam 80% da camada de fora do ninho do cantador-galego.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho tem forma de bolsa e fica pendurado em forquilhas de plantas jovens. No Peru, a camada externa também tinha musgo verde e folhas em decomposição, tudo tecido com raízes finas e fios de fungo.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho tem forma de bolsa e fica pendurado em forquilhas de plantas jovens. No Peru, a camada externa também tinha musgo verde e folhas em decomposição, tudo tecido com raízes finas e fios de fungo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho tem forma de bolsa e fica pendurado em forquilhas de plantas jovens. No Peru, a camada externa também tinha musgo verde e folhas em decomposição, tudo tecido com raízes finas e fios de fungo.\n\n📚 Fontes:\nDavid & Londoño 2013 (Wilson Journal of Ornithology): http://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-05",
+      "categoria": "comportamento",
+      "curto": "Uma fêmea de cantador-galego pode chocar os ovos por mais de 15 horas seguidas.",
+      "longo": "Em três ocasiões, em ninhos no Peru, a fêmea ficou no ninho boa parte da tarde e a noite inteira, entre 15 e 16 horas sem sair. Durante o dia, macho e fêmea se revezam no choco.",
+      "fontes": [
+        {
+          "titulo": "David & Londoño 2013 (Wilson Journal of Ornithology)",
+          "url": "http://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf",
+          "trecho": "generating a long incubation event between 15 and 16 continuous hours",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: David & Londoño 2013 (Wilson Journal of Ornithology). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea de cantador-galego pode chocar os ovos por mais de 15 horas seguidas.",
+          "resposta": "📚 Fonte: David & Londoño 2013 (Wilson Journal of Ornithology)\nhttp://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 Uma fêmea de cantador-galego pode chocar os ovos por mais de 15 horas seguidas.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em três ocasiões, em ninhos no Peru, a fêmea ficou no ninho boa parte da tarde e a noite inteira, entre 15 e 16 horas sem sair. Durante o dia, macho e fêmea se revezam no choco.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em três ocasiões, em ninhos no Peru, a fêmea ficou no ninho boa parte da tarde e a noite inteira, entre 15 e 16 horas sem sair. Durante o dia, macho e fêmea se revezam no choco.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em três ocasiões, em ninhos no Peru, a fêmea ficou no ninho boa parte da tarde e a noite inteira, entre 15 e 16 horas sem sair. Durante o dia, macho e fêmea se revezam no choco.\n\n📚 Fontes:\nDavid & Londoño 2013 (Wilson Journal of Ornithology): http://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-06",
+      "categoria": "ciencia",
+      "curto": "Por mais de um século, o cantador-galego e um parente foram tratados como uma espécie só.",
+      "longo": "As aves do grupo eram reunidas em uma única espécie de ampla distribuição. Diferenças de voz, de genética e de forma levaram à separação em seis espécies, em 2007.",
+      "fontes": [
+        {
+          "titulo": "Seddon & Tobias 2010 (Proceedings B)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2894922/",
+          "trecho": "as was the case with H. peruviana and H. subflava for over a century",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/cantador-galego",
+          "trecho": "foi recentemente separada em seis diferentes táxons a partir de diferenças vocais, genéticas e morfológicas entre as populações",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Seddon & Tobias 2010 (Proceedings B); WikiAves."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Por mais de um século, o cantador-galego e um parente foram tratados como uma espécie só.",
+          "resposta": "📚 Fonte: Seddon & Tobias 2010 (Proceedings B)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2894922/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 Por mais de um século, o cantador-galego e um parente foram tratados como uma espécie só.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As aves do grupo eram reunidas em uma única espécie de ampla distribuição. Diferenças de voz, de genética e de forma levaram à separação em seis espécies, em 2007.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As aves do grupo eram reunidas em uma única espécie de ampla distribuição. Diferenças de voz, de genética e de forma levaram à separação em seis espécies, em 2007.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As aves do grupo eram reunidas em uma única espécie de ampla distribuição. Diferenças de voz, de genética e de forma levaram à separação em seis espécies, em 2007.\n\n📚 Fontes:\nSeddon & Tobias 2010 (Proceedings B): https://pmc.ncbi.nlm.nih.gov/articles/PMC2894922/\nWikiAves: https://www.wikiaves.com.br/wiki/cantador-galego\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-07",
+      "categoria": "aparencia",
+      "curto": "Cabeça preta pintada de branco e barriga amarela: esse é o macho do cantador-galego.",
+      "longo": "A ave mede 12 centímetros e tem uma faixa branca acima dos olhos, três barras de pintas brancas nas asas e flancos alaranjados. Na fêmea, as pintas são de um bege claro.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/cantador-galego",
+          "trecho": "Cabeça preta com pintas brancas, faixa superciliar branca",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: WikiAves."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Cabeça preta pintada de branco e barriga amarela: esse é o macho do cantador-galego.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/cantador-galego\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 Cabeça preta pintada de branco e barriga amarela: esse é o macho do cantador-galego.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A ave mede 12 centímetros e tem uma faixa branca acima dos olhos, três barras de pintas brancas nas asas e flancos alaranjados. Na fêmea, as pintas são de um bege claro.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A ave mede 12 centímetros e tem uma faixa branca acima dos olhos, três barras de pintas brancas nas asas e flancos alaranjados. Na fêmea, as pintas são de um bege claro.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A ave mede 12 centímetros e tem uma faixa branca acima dos olhos, três barras de pintas brancas nas asas e flancos alaranjados. Na fêmea, as pintas são de um bege claro.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/cantador-galego\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-08",
+      "categoria": "habitat",
+      "curto": "Em 16 hectares de mata com taboca, no Acre, cabem até seis casais de cantador-galego.",
+      "longo": "As áreas de vida medem em média 0,65 hectare e não se sobrepõem. O tamanho é pequeno em comparação com o de outras espécies.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/cantador-galego",
+          "trecho": "em 16 hectares é possível encontar até seis casais da espécie",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pedroza & Guilherme 2019, citados pelo WikiAves; o artigo original não abriu (403). Trechos conferidos no texto aberto das fontes em 24/12/2026: WikiAves. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 16 hectares de mata com taboca, no Acre, cabem até seis casais de cantador-galego.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/cantador-galego\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 Em 16 hectares de mata com taboca, no Acre, cabem até seis casais de cantador-galego.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As áreas de vida medem em média 0,65 hectare e não se sobrepõem. O tamanho é pequeno em comparação com o de outras espécies.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As áreas de vida medem em média 0,65 hectare e não se sobrepõem. O tamanho é pequeno em comparação com o de outras espécies.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As áreas de vida medem em média 0,65 hectare e não se sobrepõem. O tamanho é pequeno em comparação com o de outras espécies.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/cantador-galego\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-09",
+      "categoria": "alimentacao",
+      "curto": "O cantador-galego procura comida nas folhas de bambu, por cima e por baixo de cada uma.",
+      "longo": "A dieta inclui borboletas, grilos, lagartas, besouros e aranhas. No Acre, pesquisadores também viram a ave comendo larvas de artrópodes.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/cantador-galego",
+          "trecho": "Comumente forrageia nas folhas de bambu à procura de presas, observando as partes de baixo e de cima das folhas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: WikiAves. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O cantador-galego procura comida nas folhas de bambu, por cima e por baixo de cada uma.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/cantador-galego\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 O cantador-galego procura comida nas folhas de bambu, por cima e por baixo de cada uma.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta inclui borboletas, grilos, lagartas, besouros e aranhas. No Acre, pesquisadores também viram a ave comendo larvas de artrópodes.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta inclui borboletas, grilos, lagartas, besouros e aranhas. No Acre, pesquisadores também viram a ave comendo larvas de artrópodes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta inclui borboletas, grilos, lagartas, besouros e aranhas. No Acre, pesquisadores também viram a ave comendo larvas de artrópodes.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/cantador-galego\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-10",
+      "categoria": "reproducao",
+      "curto": "O filhote do cantador-galego nasce com 2,3 gramas e sai do ninho 11 dias depois.",
+      "longo": "Em um ninho acompanhado no Peru, os filhotes tinham 11,8 gramas no 11º dia, cerca de cinco vezes o peso do primeiro dia. O tempo no ninho foi três dias menor que a média de outras aves da América do Sul.",
+      "fontes": [
+        {
+          "titulo": "David & Londoño 2013 (Wilson Journal of Ornithology)",
+          "url": "http://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf",
+          "trecho": "leading to a nestling period of 11 days",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Média de comparação: nove passeriformes de ninho aberto com cuidado dos dois pais (14,1 dias). Trechos conferidos no texto aberto das fontes em 24/12/2026: David & Londoño 2013 (Wilson Journal of Ornithology)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O filhote do cantador-galego nasce com 2,3 gramas e sai do ninho 11 dias depois.",
+          "resposta": "📚 Fonte: David & Londoño 2013 (Wilson Journal of Ornithology)\nhttp://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 O filhote do cantador-galego nasce com 2,3 gramas e sai do ninho 11 dias depois.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em um ninho acompanhado no Peru, os filhotes tinham 11,8 gramas no 11º dia, cerca de cinco vezes o peso do primeiro dia. O tempo no ninho foi três dias menor que a média de outras aves da América do Sul.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em um ninho acompanhado no Peru, os filhotes tinham 11,8 gramas no 11º dia, cerca de cinco vezes o peso do primeiro dia. O tempo no ninho foi três dias menor que a média de outras aves da América do Sul.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em um ninho acompanhado no Peru, os filhotes tinham 11,8 gramas no 11º dia, cerca de cinco vezes o peso do primeiro dia. O tempo no ninho foi três dias menor que a média de outras aves da América do Sul.\n\n📚 Fontes:\nDavid & Londoño 2013 (Wilson Journal of Ornithology): http://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-11",
+      "categoria": "papel-ecologico",
+      "curto": "Os ninhos do cantador-galego alimentam outros animais: predadores levaram seis de sete no Peru.",
+      "longo": "O estudo foi feito no Parque Nacional de Manu e mostra uma perda de 85,7% dos ninhos encontrados. A predação é apontada como a principal causa de fracasso dos ninhos de aves tropicais.",
+      "fontes": [
+        {
+          "titulo": "David & Londoño 2013 (Wilson Journal of Ornithology)",
+          "url": "http://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf",
+          "trecho": "Six of the seven nests in our study were depredated, which corresponds to 85.7% of nests found",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: David & Londoño 2013 (Wilson Journal of Ornithology)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ninhos do cantador-galego alimentam outros animais: predadores levaram seis de sete no Peru.",
+          "resposta": "📚 Fonte: David & Londoño 2013 (Wilson Journal of Ornithology)\nhttp://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 Os ninhos do cantador-galego alimentam outros animais: predadores levaram seis de sete no Peru.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo foi feito no Parque Nacional de Manu e mostra uma perda de 85,7% dos ninhos encontrados. A predação é apontada como a principal causa de fracasso dos ninhos de aves tropicais.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo foi feito no Parque Nacional de Manu e mostra uma perda de 85,7% dos ninhos encontrados. A predação é apontada como a principal causa de fracasso dos ninhos de aves tropicais.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo foi feito no Parque Nacional de Manu e mostra uma perda de 85,7% dos ninhos encontrados. A predação é apontada como a principal causa de fracasso dos ninhos de aves tropicais.\n\n📚 Fontes:\nDavid & Londoño 2013 (Wilson Journal of Ornithology): http://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-12",
+      "categoria": "ciencia",
+      "curto": "O cantador-galego do Acre canta mais parecido com o vizinho de outra espécie do que com o parente.",
+      "longo": "A subespécie que ocorre no Brasil, collinsi, vive ao lado de Hypocnemis peruviana, e os cantos das duas são muito semelhantes. Já a outra subespécie do cantador-galego, que vive longe desse vizinho, canta de um jeito mais diferente.",
+      "fontes": [
+        {
+          "titulo": "Kirschel et al. 2019 (Proceedings B)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6532499/",
+          "trecho": "songs of H. s. collinsi are more similar to sympatric H. p. peruviana than they are to their own allopatric conspecifics",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Kirschel et al. 2019 (Proceedings B)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O cantador-galego do Acre canta mais parecido com o vizinho de outra espécie do que com o parente.",
+          "resposta": "📚 Fonte: Kirschel et al. 2019 (Proceedings B)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6532499/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 O cantador-galego do Acre canta mais parecido com o vizinho de outra espécie do que com o parente.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie que ocorre no Brasil, collinsi, vive ao lado de Hypocnemis peruviana, e os cantos das duas são muito semelhantes. Já a outra subespécie do cantador-galego, que vive longe desse vizinho, canta de um jeito mais diferente.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie que ocorre no Brasil, collinsi, vive ao lado de Hypocnemis peruviana, e os cantos das duas são muito semelhantes. Já a outra subespécie do cantador-galego, que vive longe desse vizinho, canta de um jeito mais diferente.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie que ocorre no Brasil, collinsi, vive ao lado de Hypocnemis peruviana, e os cantos das duas são muito semelhantes. Já a outra subespécie do cantador-galego, que vive longe desse vizinho, canta de um jeito mais diferente.\n\n📚 Fontes:\nKirschel et al. 2019 (Proceedings B): https://pmc.ncbi.nlm.nih.gov/articles/PMC6532499/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-13",
+      "categoria": "comportamento",
+      "curto": "O casal de cantador-galego costuma ficar junto por muito tempo e defende o território o ano todo.",
+      "longo": "Nas aves desse grupo, macho e fêmea formam parcerias longas, dividem o cuidado com os filhotes e protegem juntos a mesma área. Os dois também cantam em dueto, que o macho começa.",
+      "fontes": [
+        {
+          "titulo": "Seddon & Tobias 2010 (Proceedings B)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2894922/",
+          "trecho": "Males and females typically form long-term partnerships, with both sexes contributing equally to parental care, and cooperating to defend stable, year-round territories",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Seddon & Tobias 2010 (Proceedings B). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal de cantador-galego costuma ficar junto por muito tempo e defende o território o ano todo.",
+          "resposta": "📚 Fonte: Seddon & Tobias 2010 (Proceedings B)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2894922/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 O casal de cantador-galego costuma ficar junto por muito tempo e defende o território o ano todo.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas aves desse grupo, macho e fêmea formam parcerias longas, dividem o cuidado com os filhotes e protegem juntos a mesma área. Os dois também cantam em dueto, que o macho começa.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas aves desse grupo, macho e fêmea formam parcerias longas, dividem o cuidado com os filhotes e protegem juntos a mesma área. Os dois também cantam em dueto, que o macho começa.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas aves desse grupo, macho e fêmea formam parcerias longas, dividem o cuidado com os filhotes e protegem juntos a mesma área. Os dois também cantam em dueto, que o macho começa.\n\n📚 Fontes:\nSeddon & Tobias 2010 (Proceedings B): https://pmc.ncbi.nlm.nih.gov/articles/PMC2894922/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-14",
+      "categoria": "curiosidade",
+      "curto": "O nome científico do cantador-galego significa ave amarelada com caneleira.",
+      "longo": "Hypocnemis vem do grego e se refere à armadura que protege a canela. Subflava vem do latim e quer dizer amarelado, quase amarelo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/cantador-galego",
+          "trecho": "(Ave) amarelada com caneleira",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: WikiAves."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico do cantador-galego significa ave amarelada com caneleira.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/cantador-galego\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 O nome científico do cantador-galego significa ave amarelada com caneleira.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Hypocnemis vem do grego e se refere à armadura que protege a canela. Subflava vem do latim e quer dizer amarelado, quase amarelo.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Hypocnemis vem do grego e se refere à armadura que protege a canela. Subflava vem do latim e quer dizer amarelado, quase amarelo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Hypocnemis vem do grego e se refere à armadura que protege a canela. Subflava vem do latim e quer dizer amarelado, quase amarelo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/cantador-galego\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-15",
+      "categoria": "reproducao",
+      "curto": "O cantador-galego põe dois ovos, e o segundo só vem dois dias depois do primeiro.",
+      "longo": "Os sete ninhos estudados no Peru tinham dois ovos ou dois filhotes. Os ovos são brancos com manchas marrom-escuras, e o desenho varia: alguns têm poucas pintas, outros são cobertos por uma rede de riscos.",
+      "fontes": [
+        {
+          "titulo": "David & Londoño 2013 (Wilson Journal of Ornithology)",
+          "url": "http://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf",
+          "trecho": "The second egg was laid two days after the first egg was laid",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: David & Londoño 2013 (Wilson Journal of Ornithology). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O cantador-galego põe dois ovos, e o segundo só vem dois dias depois do primeiro.",
+          "resposta": "📚 Fonte: David & Londoño 2013 (Wilson Journal of Ornithology)\nhttp://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 O cantador-galego põe dois ovos, e o segundo só vem dois dias depois do primeiro.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os sete ninhos estudados no Peru tinham dois ovos ou dois filhotes. Os ovos são brancos com manchas marrom-escuras, e o desenho varia: alguns têm poucas pintas, outros são cobertos por uma rede de riscos.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os sete ninhos estudados no Peru tinham dois ovos ou dois filhotes. Os ovos são brancos com manchas marrom-escuras, e o desenho varia: alguns têm poucas pintas, outros são cobertos por uma rede de riscos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os sete ninhos estudados no Peru tinham dois ovos ou dois filhotes. Os ovos são brancos com manchas marrom-escuras, e o desenho varia: alguns têm poucas pintas, outros são cobertos por uma rede de riscos.\n\n📚 Fontes:\nDavid & Londoño 2013 (Wilson Journal of Ornithology): http://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-16",
+      "categoria": "alimentacao",
+      "curto": "Os pais levam comida ao filhote mais de sete vezes por hora nos últimos dias de ninho.",
+      "longo": "Nos três primeiros dias, em um ninho no Peru, eram cerca de duas visitas por hora. Entre o 9º e o 11º dia, a média subiu para 7,19, com borboletas, grilos, lagartas, besouros e aranhas.",
+      "fontes": [
+        {
+          "titulo": "David & Londoño 2013 (Wilson Journal of Ornithology)",
+          "url": "http://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf",
+          "trecho": "Nestling feeding rates increased with age of the nestlings up to 7.19 trips/hr",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: David & Londoño 2013 (Wilson Journal of Ornithology)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pais levam comida ao filhote mais de sete vezes por hora nos últimos dias de ninho.",
+          "resposta": "📚 Fonte: David & Londoño 2013 (Wilson Journal of Ornithology)\nhttp://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 Os pais levam comida ao filhote mais de sete vezes por hora nos últimos dias de ninho.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos três primeiros dias, em um ninho no Peru, eram cerca de duas visitas por hora. Entre o 9º e o 11º dia, a média subiu para 7,19, com borboletas, grilos, lagartas, besouros e aranhas.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos três primeiros dias, em um ninho no Peru, eram cerca de duas visitas por hora. Entre o 9º e o 11º dia, a média subiu para 7,19, com borboletas, grilos, lagartas, besouros e aranhas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos três primeiros dias, em um ninho no Peru, eram cerca de duas visitas por hora. Entre o 9º e o 11º dia, a média subiu para 7,19, com borboletas, grilos, lagartas, besouros e aranhas.\n\n📚 Fontes:\nDavid & Londoño 2013 (Wilson Journal of Ornithology): http://www.zoology.ubc.ca/~jankowsk/David&Londono2013Wilson.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-17",
+      "categoria": "ciencia",
+      "curto": "Cada macho de cantador-galego tem um canto próprio, e dá para reconhecer a maioria pela gravação.",
+      "longo": "Uma análise de gravações feitas no Peru identificou corretamente 86,7% dos machos só pelo canto. Para os pesquisadores, essa assinatura pode ajudar a fêmea a reconhecer o parceiro.",
+      "fontes": [
+        {
+          "titulo": "Seddon & Tobias 2010 (Proceedings B)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2894922/",
+          "trecho": "This indicated that male songs contain potential cues to individual identity and hence recognition by females.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Seddon & Tobias 2010 (Proceedings B)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Cada macho de cantador-galego tem um canto próprio, e dá para reconhecer a maioria pela gravação.",
+          "resposta": "📚 Fonte: Seddon & Tobias 2010 (Proceedings B)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2894922/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 Cada macho de cantador-galego tem um canto próprio, e dá para reconhecer a maioria pela gravação.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma análise de gravações feitas no Peru identificou corretamente 86,7% dos machos só pelo canto. Para os pesquisadores, essa assinatura pode ajudar a fêmea a reconhecer o parceiro.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma análise de gravações feitas no Peru identificou corretamente 86,7% dos machos só pelo canto. Para os pesquisadores, essa assinatura pode ajudar a fêmea a reconhecer o parceiro.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma análise de gravações feitas no Peru identificou corretamente 86,7% dos machos só pelo canto. Para os pesquisadores, essa assinatura pode ajudar a fêmea a reconhecer o parceiro.\n\n📚 Fontes:\nSeddon & Tobias 2010 (Proceedings B): https://pmc.ncbi.nlm.nih.gov/articles/PMC2894922/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-18",
+      "categoria": "conservacao",
+      "curto": "O cantador-galego foi avaliado como Menos Preocupante no Brasil, a categoria de menor risco.",
+      "longo": "A avaliação do ICMBio é de 2013. No Brasil, a ave ocorre só no Acre e no extremo sul do Amazonas; fora daqui, vive no Peru e na Bolívia.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Hypocnemis subflava",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/cantador-galego",
+          "trecho": "neste último no estado do Acre e no extremo sul do Amazonas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Categoria conferida na lista do Livro Vermelho do ICMBio publicada no SiBBr. Trechos conferidos no texto aberto das fontes em 24/12/2026: ICMBio – Livro Vermelho (via SiBBr); WikiAves."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O cantador-galego foi avaliado como Menos Preocupante no Brasil, a categoria de menor risco.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 O cantador-galego foi avaliado como Menos Preocupante no Brasil, a categoria de menor risco.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação do ICMBio é de 2013. No Brasil, a ave ocorre só no Acre e no extremo sul do Amazonas; fora daqui, vive no Peru e na Bolívia.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação do ICMBio é de 2013. No Brasil, a ave ocorre só no Acre e no extremo sul do Amazonas; fora daqui, vive no Peru e na Bolívia.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação do ICMBio é de 2013. No Brasil, a ave ocorre só no Acre e no extremo sul do Amazonas; fora daqui, vive no Peru e na Bolívia.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nWikiAves: https://www.wikiaves.com.br/wiki/cantador-galego\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-19",
+      "categoria": "habitat",
+      "curto": "A floresta de taboca, casa do cantador-galego, cobre cerca de 160 mil km² entre Brasil e Peru.",
+      "longo": "Nessa região, os bambus do gênero Guadua dominam a mata. Eles têm um ciclo próprio: depois de 28 anos, morrem em massa, e a planta seca pode virar combustível para o fogo.",
+      "fontes": [
+        {
+          "titulo": "Ferreira et al. 2020 (Ambio)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31797166/",
+          "trecho": "About 160 000 km2 of forests in the border zone between Brazil and Peru are dominated by semi-scandent bamboos (Guadua spp.).",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Ferreira et al. 2020 (Ambio)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31797166/",
+          "trecho": "The bamboo life cycle ends in a mass mortality event every 28 years",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos conferidos no texto aberto das fontes em 24/12/2026: Ferreira et al. 2020 (Ambio)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A floresta de taboca, casa do cantador-galego, cobre cerca de 160 mil km² entre Brasil e Peru.",
+          "resposta": "📚 Fonte: Ferreira et al. 2020 (Ambio)\nhttps://pubmed.ncbi.nlm.nih.gov/31797166/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 A floresta de taboca, casa do cantador-galego, cobre cerca de 160 mil km² entre Brasil e Peru.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessa região, os bambus do gênero Guadua dominam a mata. Eles têm um ciclo próprio: depois de 28 anos, morrem em massa, e a planta seca pode virar combustível para o fogo.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessa região, os bambus do gênero Guadua dominam a mata. Eles têm um ciclo próprio: depois de 28 anos, morrem em massa, e a planta seca pode virar combustível para o fogo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessa região, os bambus do gênero Guadua dominam a mata. Eles têm um ciclo próprio: depois de 28 anos, morrem em massa, e a planta seca pode virar combustível para o fogo.\n\n📚 Fontes:\nFerreira et al. 2020 (Ambio): https://pubmed.ncbi.nlm.nih.gov/31797166/\nFerreira et al. 2020 (Ambio): https://pubmed.ncbi.nlm.nih.gov/31797166/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "cantador-galego-20",
+      "categoria": "conservacao",
+      "curto": "Com o clima mais seco, a mata de taboca onde vive o cantador-galego pode passar a pegar fogo.",
+      "longo": "Hoje quase não há incêndios naturais na região, segundo um estudo de 2020. Os autores alertam que secas mais fortes e a morte em massa dos bambus podem mudar isso e, com o tempo, transformar a floresta em savana.",
+      "fontes": [
+        {
+          "titulo": "Ferreira et al. 2020 (Ambio)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31797166/",
+          "trecho": "the forests may start to catch fire that has escaped from inhabited areas or even started naturally",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O estudo é sobre as florestas com bambu Guadua; não mede o efeito sobre a ave. Trechos conferidos no texto aberto das fontes em 24/12/2026: Ferreira et al. 2020 (Ambio)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523686484/large.jpg",
+          "alt": "Uma ave pequena de barriga amarela está pousada em um galho fino, entre folhas verdes. A cabeça é preta com riscos brancos, e o bico é fino e comprido.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/291085665"
+        },
+        "bluesky": {
+          "principal": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Com o clima mais seco, a mata de taboca onde vive o cantador-galego pode passar a pegar fogo.",
+          "resposta": "📚 Fonte: Ferreira et al. 2020 (Ambio)\nhttps://pubmed.ncbi.nlm.nih.gov/31797166/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/72941\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🐦 Cantador-galego (Hypocnemis subflava)\n\n💡 Com o clima mais seco, a mata de taboca onde vive o cantador-galego pode passar a pegar fogo.",
+        "threads": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Hoje quase não há incêndios naturais na região, segundo um estudo de 2020. Os autores alertam que secas mais fortes e a morte em massa dos bambus podem mudar isso e, com o tempo, transformar a floresta em savana.",
+        "mastodon": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Hoje quase não há incêndios naturais na região, segundo um estudo de 2020. Os autores alertam que secas mais fortes e a morte em massa dos bambus podem mudar isso e, com o tempo, transformar a floresta em savana.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Cantador-galego\n🔬 Hypocnemis subflava\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Hoje quase não há incêndios naturais na região, segundo um estudo de 2020. Os autores alertam que secas mais fortes e a morte em massa dos bambus podem mudar isso e, com o tempo, transformar a floresta em savana.\n\n📚 Fontes:\nFerreira et al. 2020 (Ambio): https://pubmed.ncbi.nlm.nih.gov/31797166/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 72941,
+  "ids": {
+    "jbrj": "228239",
+    "inaturalist": 72941,
+    "wikidata": "Q1274727"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 12.29,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Hypocnemis subflava)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Hypocnemis subflava)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

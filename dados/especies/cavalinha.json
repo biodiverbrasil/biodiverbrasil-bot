@@ -1,0 +1,768 @@
+{
+  "id": "cavalinha",
+  "nome": "cavalinha",
+  "artigo": "a",
+  "cientifico": "Scomber colias",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "cavala"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Menos Preocupante (LC) no Livro Vermelho do ICMBio (avaliação de 2012); não consta na lista de peixes ameaçados da Portaria GM/MMA 1.667/2026. Estudos brasileiros antigos chamam a espécie de Scomber japonicus."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484877914/large.jpg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/269670616",
+      "largura": 1532,
+      "altura": 2048,
+      "descricao": "Várias cavalinhas pescadas, empilhadas umas sobre as outras. Têm corpo alongado e prateado, dorso azul-esverdeado, manchas cinzentas na barriga e olhos grandes."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601007698/large.jpg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/331318973",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Cavalinhas pescadas, lado a lado sob pedras de gelo. O dorso é azulado com riscos escuros ondulados, a barriga tem pintas cinzentas e a cauda é amarelada."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "cavalinha-01",
+      "categoria": "ciencia",
+      "curto": "Uma estrutura do ouvido da cavalinha ajuda a descobrir em que parte do litoral ela foi pescada.",
+      "longo": "É o otólito, cuja composição química muda de um lugar para outro. Com ela, pesquisadores acertaram a origem de 90% dos peixes de São Paulo, 74% dos de Santa Catarina e 65% dos do Rio de Janeiro.",
+      "fontes": [
+        {
+          "titulo": "Biology and Life Sciences Forum (2022)",
+          "url": "https://www.mdpi.com/2673-9976/13/1/39",
+          "trecho": "accuracies of 74% (SC), 90% (SP), and 65% (RJ)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte. | validador: conferido na fonte (atômico, só pelo resumo do artigo)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484877914/large.jpg",
+          "alt": "Várias cavalinhas pescadas, empilhadas umas sobre as outras. Têm corpo alongado e prateado, dorso azul-esverdeado, manchas cinzentas na barriga e olhos grandes.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269670616"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma estrutura do ouvido da cavalinha ajuda a descobrir em que parte do litoral ela foi pescada.",
+          "resposta": "📚 Fonte: Biology and Life Sciences Forum (2022)\nhttps://www.mdpi.com/2673-9976/13/1/39\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 Uma estrutura do ouvido da cavalinha ajuda a descobrir em que parte do litoral ela foi pescada.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É o otólito, cuja composição química muda de um lugar para outro. Com ela, pesquisadores acertaram a origem de 90% dos peixes de São Paulo, 74% dos de Santa Catarina e 65% dos do Rio de Janeiro.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É o otólito, cuja composição química muda de um lugar para outro. Com ela, pesquisadores acertaram a origem de 90% dos peixes de São Paulo, 74% dos de Santa Catarina e 65% dos do Rio de Janeiro.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É o otólito, cuja composição química muda de um lugar para outro. Com ela, pesquisadores acertaram a origem de 90% dos peixes de São Paulo, 74% dos de Santa Catarina e 65% dos do Rio de Janeiro.\n\n📚 Fontes:\nBiology and Life Sciences Forum (2022): https://www.mdpi.com/2673-9976/13/1/39\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-02",
+      "categoria": "alimentacao",
+      "curto": "A cavalinha também come cavalinha: peixes da própria espécie apareceram na dieta dela.",
+      "longo": "O estudo foi feito no arquipélago da Madeira, em Portugal. Zooplâncton, principalmente copépodes, e peixes foram os alimentos mais importantes.",
+      "fontes": [
+        {
+          "titulo": "Journal of Fish Biology (2021)",
+          "url": "https://doi.org/10.1111/jfb.14766",
+          "trecho": "a higher proportion of fish, namely Atlantic saury Scomberesox saurus and S. colias",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no resumo do artigo (texto completo não lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601007698/large.jpg",
+          "alt": "Cavalinhas pescadas, lado a lado sob pedras de gelo. O dorso é azulado com riscos escuros ondulados, a barriga tem pintas cinzentas e a cauda é amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331318973"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cavalinha também come cavalinha: peixes da própria espécie apareceram na dieta dela.",
+          "resposta": "📚 Fonte: Journal of Fish Biology (2021)\nhttps://doi.org/10.1111/jfb.14766\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 A cavalinha também come cavalinha: peixes da própria espécie apareceram na dieta dela.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo foi feito no arquipélago da Madeira, em Portugal. Zooplâncton, principalmente copépodes, e peixes foram os alimentos mais importantes.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo foi feito no arquipélago da Madeira, em Portugal. Zooplâncton, principalmente copépodes, e peixes foram os alimentos mais importantes.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo foi feito no arquipélago da Madeira, em Portugal. Zooplâncton, principalmente copépodes, e peixes foram os alimentos mais importantes.\n\n📚 Fontes:\nJournal of Fish Biology (2021): https://doi.org/10.1111/jfb.14766\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-03",
+      "categoria": "papel-ecologico",
+      "curto": "Atuns, espadartes, tubarões, golfinhos e focas comem cavalinha.",
+      "longo": "Ela come sobretudo zooplâncton e peixes pequenos. Assim, faz a ligação entre a base e o topo da cadeia alimentar do mar.",
+      "fontes": [
+        {
+          "titulo": "GigaByte (2022)",
+          "url": "https://doi.org/10.46471/gigabyte.40",
+          "trecho": "This species acts as a link between primary producers and top predators",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484877914/large.jpg",
+          "alt": "Várias cavalinhas pescadas, empilhadas umas sobre as outras. Têm corpo alongado e prateado, dorso azul-esverdeado, manchas cinzentas na barriga e olhos grandes.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269670616"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Atuns, espadartes, tubarões, golfinhos e focas comem cavalinha.",
+          "resposta": "📚 Fonte: GigaByte (2022)\nhttps://doi.org/10.46471/gigabyte.40\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 Atuns, espadartes, tubarões, golfinhos e focas comem cavalinha.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela come sobretudo zooplâncton e peixes pequenos. Assim, faz a ligação entre a base e o topo da cadeia alimentar do mar.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela come sobretudo zooplâncton e peixes pequenos. Assim, faz a ligação entre a base e o topo da cadeia alimentar do mar.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela come sobretudo zooplâncton e peixes pequenos. Assim, faz a ligação entre a base e o topo da cadeia alimentar do mar.\n\n📚 Fontes:\nGigaByte (2022): https://doi.org/10.46471/gigabyte.40\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-04",
+      "categoria": "reproducao",
+      "curto": "A cavalinha do Sudeste e do Sul do Brasil já se reproduz no primeiro ano de vida, com cerca de 21 centímetros.",
+      "longo": "A medida vai do focinho até a forquilha da cauda. O estudo é de 1985.",
+      "fontes": [
+        {
+          "titulo": "Boletim do Instituto de Pesca (1985)",
+          "url": "https://institutodepesca.org/index.php/bip/article/view/108",
+          "trecho": "The species reproduces from the first year of life (approximately 210 mm FL)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A fonte chama o peixe de Scomber japonicus, nome usado antes para a população do Atlântico Sul; hoje S. colias. Trecho conferido no resumo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601007698/large.jpg",
+          "alt": "Cavalinhas pescadas, lado a lado sob pedras de gelo. O dorso é azulado com riscos escuros ondulados, a barriga tem pintas cinzentas e a cauda é amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331318973"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cavalinha do Sudeste e do Sul do Brasil já se reproduz no primeiro ano de vida, com cerca de 21 centímetros.",
+          "resposta": "📚 Fonte: Boletim do Instituto de Pesca (1985)\nhttps://institutodepesca.org/index.php/bip/article/view/108\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 A cavalinha do Sudeste e do Sul do Brasil já se reproduz no primeiro ano de vida, com cerca de 21 centímetros.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida vai do focinho até a forquilha da cauda. O estudo é de 1985.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida vai do focinho até a forquilha da cauda. O estudo é de 1985.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida vai do focinho até a forquilha da cauda. O estudo é de 1985.\n\n📚 Fontes:\nBoletim do Instituto de Pesca (1985): https://institutodepesca.org/index.php/bip/article/view/108\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-05",
+      "categoria": "ciencia",
+      "curto": "A cavalinha do Atlântico Sul já foi chamada de Scomber japonicus, nome de um peixe do Pacífico.",
+      "longo": "A genética separou os dois: Scomber colias no Atlântico e Scomber japonicus no Pacífico. Em 2017, um estudo na Argentina propôs trocar o nome usado para o peixe local.",
+      "fontes": [
+        {
+          "titulo": "Genetica (2007)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16897460/",
+          "trecho": "recognition of two different species, S. colias in the Atlantic, and S. japonicus in the Pacific",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Mol. Biology Research Communications (2017)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5640896/",
+          "trecho": "the current specific name of Argentine mackerel S. japonicus should be changed to S. colias",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484877914/large.jpg",
+          "alt": "Várias cavalinhas pescadas, empilhadas umas sobre as outras. Têm corpo alongado e prateado, dorso azul-esverdeado, manchas cinzentas na barriga e olhos grandes.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269670616"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cavalinha do Atlântico Sul já foi chamada de Scomber japonicus, nome de um peixe do Pacífico.",
+          "resposta": "📚 Fonte: Genetica (2007)\nhttps://pubmed.ncbi.nlm.nih.gov/16897460/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 A cavalinha do Atlântico Sul já foi chamada de Scomber japonicus, nome de um peixe do Pacífico.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A genética separou os dois: Scomber colias no Atlântico e Scomber japonicus no Pacífico. Em 2017, um estudo na Argentina propôs trocar o nome usado para o peixe local.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A genética separou os dois: Scomber colias no Atlântico e Scomber japonicus no Pacífico. Em 2017, um estudo na Argentina propôs trocar o nome usado para o peixe local.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A genética separou os dois: Scomber colias no Atlântico e Scomber japonicus no Pacífico. Em 2017, um estudo na Argentina propôs trocar o nome usado para o peixe local.\n\n📚 Fontes:\nGenetica (2007): https://pubmed.ncbi.nlm.nih.gov/16897460/\nMol. Biology Research Communications (2017): https://pmc.ncbi.nlm.nih.gov/articles/PMC5640896/\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-06",
+      "categoria": "conservacao",
+      "curto": "A cavalinha é pescada no Brasil sem nenhuma norma específica para ela na legislação pesqueira.",
+      "longo": "A informação é de um estudo sobre a espécie no Sudeste e no Sul. A gestão considerava um estoque só, mas os resultados indicam que os estoques não são homogêneos.",
+      "fontes": [
+        {
+          "titulo": "Biology and Life Sciences Forum (2022)",
+          "url": "https://www.mdpi.com/2673-9976/13/1/39",
+          "trecho": "the species is not covered by any specific regulatory act in the Brazilian fisheries legislation",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Situação na data do estudo (2022). | validador: conferido na fonte (atômico, só pelo resumo do artigo)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601007698/large.jpg",
+          "alt": "Cavalinhas pescadas, lado a lado sob pedras de gelo. O dorso é azulado com riscos escuros ondulados, a barriga tem pintas cinzentas e a cauda é amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331318973"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cavalinha é pescada no Brasil sem nenhuma norma específica para ela na legislação pesqueira.",
+          "resposta": "📚 Fonte: Biology and Life Sciences Forum (2022)\nhttps://www.mdpi.com/2673-9976/13/1/39\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 A cavalinha é pescada no Brasil sem nenhuma norma específica para ela na legislação pesqueira.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação é de um estudo sobre a espécie no Sudeste e no Sul. A gestão considerava um estoque só, mas os resultados indicam que os estoques não são homogêneos.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação é de um estudo sobre a espécie no Sudeste e no Sul. A gestão considerava um estoque só, mas os resultados indicam que os estoques não são homogêneos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação é de um estudo sobre a espécie no Sudeste e no Sul. A gestão considerava um estoque só, mas os resultados indicam que os estoques não são homogêneos.\n\n📚 Fontes:\nBiology and Life Sciences Forum (2022): https://www.mdpi.com/2673-9976/13/1/39\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-07",
+      "categoria": "alimentacao",
+      "curto": "No mar Adriático, o principal alimento da cavalinha são as salpas, animais do grupo dos taliáceos.",
+      "longo": "Os pesquisadores identificaram 39 tipos de presa no estômago dos peixes, entre eles larvas de anchova.",
+      "fontes": [
+        {
+          "titulo": "Biology (2023)",
+          "url": "https://doi.org/10.3390/biology12020272",
+          "trecho": "the main prey was represented by thaliaceans, particularly Salpidae, in all the areas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484877914/large.jpg",
+          "alt": "Várias cavalinhas pescadas, empilhadas umas sobre as outras. Têm corpo alongado e prateado, dorso azul-esverdeado, manchas cinzentas na barriga e olhos grandes.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269670616"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No mar Adriático, o principal alimento da cavalinha são as salpas, animais do grupo dos taliáceos.",
+          "resposta": "📚 Fonte: Biology (2023)\nhttps://doi.org/10.3390/biology12020272\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 No mar Adriático, o principal alimento da cavalinha são as salpas, animais do grupo dos taliáceos.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores identificaram 39 tipos de presa no estômago dos peixes, entre eles larvas de anchova.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores identificaram 39 tipos de presa no estômago dos peixes, entre eles larvas de anchova.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores identificaram 39 tipos de presa no estômago dos peixes, entre eles larvas de anchova.\n\n📚 Fontes:\nBiology (2023): https://doi.org/10.3390/biology12020272\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-08",
+      "categoria": "papel-ecologico",
+      "curto": "Parte do que se sabe sobre a reprodução da cavalinha no Brasil veio de estômagos de atuns.",
+      "longo": "Os pesquisadores encontraram ali cavalinhas jovens, engolidas perto da borda da plataforma continental. Com isso, estimaram quando a reprodução começa.",
+      "fontes": [
+        {
+          "titulo": "Boletim do Instituto de Pesca (1985)",
+          "url": "https://institutodepesca.org/index.php/bip/article/view/108",
+          "trecho": "collected from stomachs of tunas caught in the epipelagic zone",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A fonte chama o peixe de Scomber japonicus, nome usado antes para a população do Atlântico Sul; hoje S. colias. Trecho conferido no resumo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601007698/large.jpg",
+          "alt": "Cavalinhas pescadas, lado a lado sob pedras de gelo. O dorso é azulado com riscos escuros ondulados, a barriga tem pintas cinzentas e a cauda é amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331318973"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Parte do que se sabe sobre a reprodução da cavalinha no Brasil veio de estômagos de atuns.",
+          "resposta": "📚 Fonte: Boletim do Instituto de Pesca (1985)\nhttps://institutodepesca.org/index.php/bip/article/view/108\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 Parte do que se sabe sobre a reprodução da cavalinha no Brasil veio de estômagos de atuns.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores encontraram ali cavalinhas jovens, engolidas perto da borda da plataforma continental. Com isso, estimaram quando a reprodução começa.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores encontraram ali cavalinhas jovens, engolidas perto da borda da plataforma continental. Com isso, estimaram quando a reprodução começa.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores encontraram ali cavalinhas jovens, engolidas perto da borda da plataforma continental. Com isso, estimaram quando a reprodução começa.\n\n📚 Fontes:\nBoletim do Instituto de Pesca (1985): https://institutodepesca.org/index.php/bip/article/view/108\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-09",
+      "categoria": "conservacao",
+      "curto": "No golfo de Cádis, no sudoeste da Europa, 9 em cada 10 cavalinhas tinham microplástico no estômago.",
+      "longo": "Foram analisados 104 estômagos, com média de 5,4 partículas por peixe. As fibras eram 91,1% do material.",
+      "fontes": [
+        {
+          "titulo": "Marine Pollution Bulletin (2024)",
+          "url": "https://doi.org/10.1016/j.marpolbul.2024.116049",
+          "trecho": "Out of the 104 analyzed stomachs, 90.4 % contained some type of MPs",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no resumo do artigo (texto completo não lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484877914/large.jpg",
+          "alt": "Várias cavalinhas pescadas, empilhadas umas sobre as outras. Têm corpo alongado e prateado, dorso azul-esverdeado, manchas cinzentas na barriga e olhos grandes.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269670616"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No golfo de Cádis, no sudoeste da Europa, 9 em cada 10 cavalinhas tinham microplástico no estômago.",
+          "resposta": "📚 Fonte: Marine Pollution Bulletin (2024)\nhttps://doi.org/10.1016/j.marpolbul.2024.116049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 No golfo de Cádis, no sudoeste da Europa, 9 em cada 10 cavalinhas tinham microplástico no estômago.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram analisados 104 estômagos, com média de 5,4 partículas por peixe. As fibras eram 91,1% do material.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram analisados 104 estômagos, com média de 5,4 partículas por peixe. As fibras eram 91,1% do material.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram analisados 104 estômagos, com média de 5,4 partículas por peixe. As fibras eram 91,1% do material.\n\n📚 Fontes:\nMarine Pollution Bulletin (2024): https://doi.org/10.1016/j.marpolbul.2024.116049\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-10",
+      "categoria": "comportamento",
+      "curto": "A cavalinha forma cardumes e chega às águas costeiras, mais quentes e rasas, em suas migrações.",
+      "longo": "Ela se desloca para se alimentar e para desovar.",
+      "fontes": [
+        {
+          "titulo": "Biology and Life Sciences Forum (2022)",
+          "url": "https://www.mdpi.com/2673-9976/13/1/39",
+          "trecho": "often inhabits the warmer, shallower waters of coastal regions in its migration to feeding and spawning grounds",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601007698/large.jpg",
+          "alt": "Cavalinhas pescadas, lado a lado sob pedras de gelo. O dorso é azulado com riscos escuros ondulados, a barriga tem pintas cinzentas e a cauda é amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331318973"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cavalinha forma cardumes e chega às águas costeiras, mais quentes e rasas, em suas migrações.",
+          "resposta": "📚 Fonte: Biology and Life Sciences Forum (2022)\nhttps://www.mdpi.com/2673-9976/13/1/39\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 A cavalinha forma cardumes e chega às águas costeiras, mais quentes e rasas, em suas migrações.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela se desloca para se alimentar e para desovar.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela se desloca para se alimentar e para desovar.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela se desloca para se alimentar e para desovar.\n\n📚 Fontes:\nBiology and Life Sciences Forum (2022): https://www.mdpi.com/2673-9976/13/1/39\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-11",
+      "categoria": "ciencia",
+      "curto": "O genoma da cavalinha tem cerca de 814 milhões de pares de bases e 27.675 genes que codificam proteínas.",
+      "longo": "Publicado em 2022, foi o primeiro de alta qualidade do gênero Scomber.",
+      "fontes": [
+        {
+          "titulo": "GigaByte (2022)",
+          "url": "https://doi.org/10.46471/gigabyte.40",
+          "trecho": "The estimated genome size is 814 Mbp",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484877914/large.jpg",
+          "alt": "Várias cavalinhas pescadas, empilhadas umas sobre as outras. Têm corpo alongado e prateado, dorso azul-esverdeado, manchas cinzentas na barriga e olhos grandes.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269670616"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O genoma da cavalinha tem cerca de 814 milhões de pares de bases e 27.675 genes que codificam proteínas.",
+          "resposta": "📚 Fonte: GigaByte (2022)\nhttps://doi.org/10.46471/gigabyte.40\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 O genoma da cavalinha tem cerca de 814 milhões de pares de bases e 27.675 genes que codificam proteínas.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Publicado em 2022, foi o primeiro de alta qualidade do gênero Scomber.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Publicado em 2022, foi o primeiro de alta qualidade do gênero Scomber.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Publicado em 2022, foi o primeiro de alta qualidade do gênero Scomber.\n\n📚 Fontes:\nGigaByte (2022): https://doi.org/10.46471/gigabyte.40\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-12",
+      "categoria": "recorde",
+      "curto": "O maior comprimento registrado para a cavalinha no FishBase é de 55 centímetros.",
+      "longo": "A medida é do comprimento total, até a ponta da cauda.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/54736",
+          "trecho": "55.0 cm TL male/unsexed",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601007698/large.jpg",
+          "alt": "Cavalinhas pescadas, lado a lado sob pedras de gelo. O dorso é azulado com riscos escuros ondulados, a barriga tem pintas cinzentas e a cauda é amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331318973"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O maior comprimento registrado para a cavalinha no FishBase é de 55 centímetros.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/54736\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 O maior comprimento registrado para a cavalinha no FishBase é de 55 centímetros.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida é do comprimento total, até a ponta da cauda.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida é do comprimento total, até a ponta da cauda.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida é do comprimento total, até a ponta da cauda.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/54736\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-13",
+      "categoria": "reproducao",
+      "curto": "No Sudeste e no Sul do Brasil, o começo da reprodução da cavalinha muda com a latitude: vai de julho a setembro.",
+      "longo": "Em toda a região, o período termina em dezembro.",
+      "fontes": [
+        {
+          "titulo": "Boletim do Instituto de Pesca (1985)",
+          "url": "https://institutodepesca.org/index.php/bip/article/view/108",
+          "trecho": "the beginning of the reproduction changes from July to September according to the latitude and finishes in December",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A fonte chama o peixe de Scomber japonicus, nome usado antes para a população do Atlântico Sul; hoje S. colias. Trecho conferido no resumo. | validador: conferido na fonte (atômico, só pelo resumo do artigo)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484877914/large.jpg",
+          "alt": "Várias cavalinhas pescadas, empilhadas umas sobre as outras. Têm corpo alongado e prateado, dorso azul-esverdeado, manchas cinzentas na barriga e olhos grandes.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269670616"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Sudeste e no Sul do Brasil, o começo da reprodução da cavalinha muda com a latitude: vai de julho a setembro.",
+          "resposta": "📚 Fonte: Boletim do Instituto de Pesca (1985)\nhttps://institutodepesca.org/index.php/bip/article/view/108\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 No Sudeste e no Sul do Brasil, o começo da reprodução da cavalinha muda com a latitude: vai de julho a setembro.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em toda a região, o período termina em dezembro.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em toda a região, o período termina em dezembro.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em toda a região, o período termina em dezembro.\n\n📚 Fontes:\nBoletim do Instituto de Pesca (1985): https://institutodepesca.org/index.php/bip/article/view/108\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-14",
+      "categoria": "habitat",
+      "curto": "A cavalinha pode ser encontrada desde águas costeiras até cerca de 300 metros de profundidade.",
+      "longo": "Ela vive nos dois lados do Atlântico, no Mediterrâneo e no sul do mar Negro.",
+      "fontes": [
+        {
+          "titulo": "GigaByte (2022)",
+          "url": "https://doi.org/10.46471/gigabyte.40",
+          "trecho": "Scomber colias is usually found at depths of up to 300 m",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/54736",
+          "trecho": "eastern and western coasts, including the Mediterranean and southern Black Sea",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601007698/large.jpg",
+          "alt": "Cavalinhas pescadas, lado a lado sob pedras de gelo. O dorso é azulado com riscos escuros ondulados, a barriga tem pintas cinzentas e a cauda é amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331318973"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cavalinha pode ser encontrada desde águas costeiras até cerca de 300 metros de profundidade.",
+          "resposta": "📚 Fonte: GigaByte (2022)\nhttps://doi.org/10.46471/gigabyte.40\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 A cavalinha pode ser encontrada desde águas costeiras até cerca de 300 metros de profundidade.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela vive nos dois lados do Atlântico, no Mediterrâneo e no sul do mar Negro.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela vive nos dois lados do Atlântico, no Mediterrâneo e no sul do mar Negro.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela vive nos dois lados do Atlântico, no Mediterrâneo e no sul do mar Negro.\n\n📚 Fontes:\nGigaByte (2022): https://doi.org/10.46471/gigabyte.40\nFishBase: https://www.fishbase.se/summary/54736\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-15",
+      "categoria": "papel-ecologico",
+      "curto": "A dieta de uma ave marinha, a cagarra, revelou um pico de cavalinhas no Atlântico em 2016.",
+      "longo": "Os pesquisadores estudaram as cagarras que fazem ninho nas ilhas Selvagens, de Portugal, e compararam com dados da pesca.",
+      "fontes": [
+        {
+          "titulo": "Marine Environmental Research (2021)",
+          "url": "https://doi.org/10.1016/j.marenvres.2020.105232",
+          "trecho": "In 2016 there was a peak in the abundance of the Atlantic chub mackerel Scomber colias",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no resumo do artigo (texto completo não lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484877914/large.jpg",
+          "alt": "Várias cavalinhas pescadas, empilhadas umas sobre as outras. Têm corpo alongado e prateado, dorso azul-esverdeado, manchas cinzentas na barriga e olhos grandes.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269670616"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta de uma ave marinha, a cagarra, revelou um pico de cavalinhas no Atlântico em 2016.",
+          "resposta": "📚 Fonte: Marine Environmental Research (2021)\nhttps://doi.org/10.1016/j.marenvres.2020.105232\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 A dieta de uma ave marinha, a cagarra, revelou um pico de cavalinhas no Atlântico em 2016.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores estudaram as cagarras que fazem ninho nas ilhas Selvagens, de Portugal, e compararam com dados da pesca.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores estudaram as cagarras que fazem ninho nas ilhas Selvagens, de Portugal, e compararam com dados da pesca.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores estudaram as cagarras que fazem ninho nas ilhas Selvagens, de Portugal, e compararam com dados da pesca.\n\n📚 Fontes:\nMarine Environmental Research (2021): https://doi.org/10.1016/j.marenvres.2020.105232\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-16",
+      "categoria": "curiosidade",
+      "curto": "A cavalinha virou um dos alvos da frota de cerco do Brasil quando a sardinha-verdadeira ficou escassa.",
+      "longo": "A mudança começou em 1996, após a queda na pesca da sardinha. Outras espécies também viraram alvo, como a corvina.",
+      "fontes": [
+        {
+          "titulo": "Biology (Schroeder et al., 2024)",
+          "url": "https://doi.org/10.3390/biology14010013",
+          "trecho": "From 1996 onwards, the purse seine fleet started to target other pelagic species",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601007698/large.jpg",
+          "alt": "Cavalinhas pescadas, lado a lado sob pedras de gelo. O dorso é azulado com riscos escuros ondulados, a barriga tem pintas cinzentas e a cauda é amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331318973"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cavalinha virou um dos alvos da frota de cerco do Brasil quando a sardinha-verdadeira ficou escassa.",
+          "resposta": "📚 Fonte: Biology (Schroeder et al., 2024)\nhttps://doi.org/10.3390/biology14010013\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 A cavalinha virou um dos alvos da frota de cerco do Brasil quando a sardinha-verdadeira ficou escassa.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A mudança começou em 1996, após a queda na pesca da sardinha. Outras espécies também viraram alvo, como a corvina.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A mudança começou em 1996, após a queda na pesca da sardinha. Outras espécies também viraram alvo, como a corvina.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A mudança começou em 1996, após a queda na pesca da sardinha. Outras espécies também viraram alvo, como a corvina.\n\n📚 Fontes:\nBiology (Schroeder et al., 2024): https://doi.org/10.3390/biology14010013\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-17",
+      "categoria": "ciencia",
+      "curto": "Do Marrocos à Namíbia, as cavalinhas da costa africana formam uma única população genética.",
+      "longo": "O estudo analisou 1.169 peixes de 33 locais e não achou diferença entre eles. O resultado combina com a capacidade de migração da espécie.",
+      "fontes": [
+        {
+          "titulo": "PeerJ (2024)",
+          "url": "https://doi.org/10.7717/peerj.17928",
+          "trecho": "one homogeneous population across the studied area with null overall differentiation",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484877914/large.jpg",
+          "alt": "Várias cavalinhas pescadas, empilhadas umas sobre as outras. Têm corpo alongado e prateado, dorso azul-esverdeado, manchas cinzentas na barriga e olhos grandes.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269670616"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Do Marrocos à Namíbia, as cavalinhas da costa africana formam uma única população genética.",
+          "resposta": "📚 Fonte: PeerJ (2024)\nhttps://doi.org/10.7717/peerj.17928\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 Do Marrocos à Namíbia, as cavalinhas da costa africana formam uma única população genética.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou 1.169 peixes de 33 locais e não achou diferença entre eles. O resultado combina com a capacidade de migração da espécie.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou 1.169 peixes de 33 locais e não achou diferença entre eles. O resultado combina com a capacidade de migração da espécie.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou 1.169 peixes de 33 locais e não achou diferença entre eles. O resultado combina com a capacidade de migração da espécie.\n\n📚 Fontes:\nPeerJ (2024): https://doi.org/10.7717/peerj.17928\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-18",
+      "categoria": "conservacao",
+      "curto": "O mercúrio nas cavalinhas das ilhas Canárias caiu para menos da metade entre 1973 e 2021.",
+      "longo": "A média passou de 0,23 para 0,11 miligrama por quilo. Os autores sugerem que a queda pode vir das leis contra a poluição.",
+      "fontes": [
+        {
+          "titulo": "Environ. Science and Pollution Research (2023)",
+          "url": "https://doi.org/10.1007/s11356-022-24378-7",
+          "trecho": "having less than half in 2021 with 0.11 ± 0.01 mg/kg",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no resumo do artigo (texto completo não lido). As médias dão 0,11/0,23 = 48%. | validador: conferido na fonte (atômico, só pelo resumo do artigo)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601007698/large.jpg",
+          "alt": "Cavalinhas pescadas, lado a lado sob pedras de gelo. O dorso é azulado com riscos escuros ondulados, a barriga tem pintas cinzentas e a cauda é amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331318973"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O mercúrio nas cavalinhas das ilhas Canárias caiu para menos da metade entre 1973 e 2021.",
+          "resposta": "📚 Fonte: Environ. Science and Pollution Research (2023)\nhttps://doi.org/10.1007/s11356-022-24378-7\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 O mercúrio nas cavalinhas das ilhas Canárias caiu para menos da metade entre 1973 e 2021.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A média passou de 0,23 para 0,11 miligrama por quilo. Os autores sugerem que a queda pode vir das leis contra a poluição.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A média passou de 0,23 para 0,11 miligrama por quilo. Os autores sugerem que a queda pode vir das leis contra a poluição.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A média passou de 0,23 para 0,11 miligrama por quilo. Os autores sugerem que a queda pode vir das leis contra a poluição.\n\n📚 Fontes:\nEnviron. Science and Pollution Research (2023): https://doi.org/10.1007/s11356-022-24378-7\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-19",
+      "categoria": "habitat",
+      "curto": "No estado do Rio de Janeiro, 84% da pesca de cavalinha vinha da baía da Ilha Grande e das águas vizinhas.",
+      "longo": "Os dados são de 1993 a 1997. Os peixes eram capturados da superfície até 60 metros, com mais frequência entre 21 e 30 metros.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Ciências do Mar (Paiva & Té, 2002)",
+          "url": "https://doi.org/10.32360/acmar.v35i1-2.30889",
+          "trecho": "situated in the Ilha Grande Bay and adjacent waters, reaching 84% of its annual production",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A fonte chama o peixe de Scomber japonicus, nome usado antes para a população do Atlântico Sul; hoje S. colias. Trecho conferido no resumo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484877914/large.jpg",
+          "alt": "Várias cavalinhas pescadas, empilhadas umas sobre as outras. Têm corpo alongado e prateado, dorso azul-esverdeado, manchas cinzentas na barriga e olhos grandes.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/269670616"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No estado do Rio de Janeiro, 84% da pesca de cavalinha vinha da baía da Ilha Grande e das águas vizinhas.",
+          "resposta": "📚 Fonte: Arquivos de Ciências do Mar (Paiva & Té, 2002)\nhttps://doi.org/10.32360/acmar.v35i1-2.30889\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 No estado do Rio de Janeiro, 84% da pesca de cavalinha vinha da baía da Ilha Grande e das águas vizinhas.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dados são de 1993 a 1997. Os peixes eram capturados da superfície até 60 metros, com mais frequência entre 21 e 30 metros.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dados são de 1993 a 1997. Os peixes eram capturados da superfície até 60 metros, com mais frequência entre 21 e 30 metros.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dados são de 1993 a 1997. Os peixes eram capturados da superfície até 60 metros, com mais frequência entre 21 e 30 metros.\n\n📚 Fontes:\nArquivos de Ciências do Mar (Paiva & Té, 2002): https://doi.org/10.32360/acmar.v35i1-2.30889\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "cavalinha-20",
+      "categoria": "ciencia",
+      "curto": "Em cavalinhas de Santa Catarina, cientistas acharam um verme nunca antes registrado no Atlântico Sul.",
+      "longo": "O parasita Hysterothylacium fabri estava no intestino dos peixes. O estudo analisou 20 cavalinhas e confirmou a identificação com DNA.",
+      "fontes": [
+        {
+          "titulo": "Parasitology Research (2020)",
+          "url": "https://doi.org/10.1007/s00436-020-06683-7",
+          "trecho": "This species is being recorded for the first time in the South Atlantic and S. colias",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no resumo do artigo (texto completo não lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601007698/large.jpg",
+          "alt": "Cavalinhas pescadas, lado a lado sob pedras de gelo. O dorso é azulado com riscos escuros ondulados, a barriga tem pintas cinzentas e a cauda é amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/331318973"
+        },
+        "bluesky": {
+          "principal": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em cavalinhas de Santa Catarina, cientistas acharam um verme nunca antes registrado no Atlântico Sul.",
+          "resposta": "📚 Fonte: Parasitology Research (2020)\nhttps://doi.org/10.1007/s00436-020-06683-7\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/69841\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Cavalinha (Scomber colias)\n\n💡 Em cavalinhas de Santa Catarina, cientistas acharam um verme nunca antes registrado no Atlântico Sul.",
+        "threads": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O parasita Hysterothylacium fabri estava no intestino dos peixes. O estudo analisou 20 cavalinhas e confirmou a identificação com DNA.",
+        "mastodon": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O parasita Hysterothylacium fabri estava no intestino dos peixes. O estudo analisou 20 cavalinhas e confirmou a identificação com DNA.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Cavalinha\n🔬 Scomber colias\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O parasita Hysterothylacium fabri estava no intestino dos peixes. O estudo analisou 20 cavalinhas e confirmou a identificação com DNA.\n\n📚 Fontes:\nParasitology Research (2020): https://doi.org/10.1007/s00436-020-06683-7\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 69841,
+  "ids": {
+    "jbrj": "32689",
+    "inaturalist": 69841,
+    "wikidata": "Q1934719"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "comprimento",
+        "valor": 55,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 7,
+        "unidade": "anos",
+        "nota": "idade máxima observada numa população (tabela popchar; off southern Spain (Oct 2003 - Sept 2004))",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "pelágico nerítico (plataforma)",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

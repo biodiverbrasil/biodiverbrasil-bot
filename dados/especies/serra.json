@@ -1,0 +1,791 @@
+{
+  "id": "serra",
+  "nome": "serra",
+  "artigo": "a",
+  "cientifico": "Scomberomorus brasiliensis",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "sororoca",
+    "cavala",
+    "serra-pininga",
+    "escalda-mar"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+      "trecho": "Pouco Preocupante",
+      "acessado_em": "2026-12-23"
+    },
+    "nota": "Pouco Preocupante (LC) na lista do Livro Vermelho do ICMBio (2012), na cópia local do SiBBr. Não aparece nas Portarias 1.704/2026 e 1.667/2026 (busca nas cópias em texto). Existe ficha SALVE de 2025 (doi 10.37002/salve.ficha.15516.2), que não abriu (403). A base de origem indica NT na lista de SP; não conferi. Um estudo de 2024 considera a pesca insustentável no Nordeste (ver fato). Não é endêmica: vai de Belize ao Rio Grande do Sul (ICCAT)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701047046/large.jpg",
+      "autor": "Gabriel Cardoso Fialho",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/383051378",
+      "largura": 649,
+      "altura": 1535,
+      "descricao": "Peixe comprido e prateado, com fileiras de pintas amareladas na lateral, deitado sobre uma superfície verde ao lado de outros peixes."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522114770/large.jpg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/290255338",
+      "largura": 2000,
+      "altura": 1500,
+      "descricao": "Cabeça e parte do corpo de um peixe prateado, de perfil, numa bandeja branca. O focinho é pontudo, e há pintas amareladas na lateral."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "serra-01",
+      "categoria": "aparencia",
+      "curto": "A serra ganha pintas conforme cresce: são cerca de 30 com 20 centímetros e 60 quando chega aos 60 centímetros.",
+      "longo": "As pintas são redondas, de um bronze amarelado, e ficam em fileiras na lateral prateada do corpo.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf",
+          "trecho": "Number of spots increases with the fish growth, 20 cm FL with 30 spots; 50 and 60 cm with 45 and 60 spots",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o manual. O comprimento é o furcal (até a forquilha da cauda). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701047046/large.jpg",
+          "alt": "Peixe comprido e prateado, com fileiras de pintas amareladas na lateral, deitado sobre uma superfície verde ao lado de outros peixes.\n\nFoto: Gabriel Cardoso Fialho (CC0), via iNaturalist: https://www.inaturalist.org/observations/383051378"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A serra ganha pintas conforme cresce: são cerca de 30 com 20 centímetros e 60 quando chega aos 60 centímetros.",
+          "resposta": "📚 Fonte: ICCAT Manual\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Gabriel Cardoso Fialho (CC0)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 A serra ganha pintas conforme cresce: são cerca de 30 com 20 centímetros e 60 quando chega aos 60 centímetros.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As pintas são redondas, de um bronze amarelado, e ficam em fileiras na lateral prateada do corpo.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As pintas são redondas, de um bronze amarelado, e ficam em fileiras na lateral prateada do corpo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As pintas são redondas, de um bronze amarelado, e ficam em fileiras na lateral prateada do corpo.\n\n📚 Fontes:\nICCAT Manual: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf\n📷 Gabriel Cardoso Fialho (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-02",
+      "categoria": "alimentacao",
+      "curto": "Num estudo no Paraná, um só estômago de serra tinha 59 cristalinos, as lentes dos olhos das presas.",
+      "longo": "O estudo examinou 74 serras. Havia peixe em todos os estômagos com alimento, e lula em 5,4% deles.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology",
+          "url": "https://doi.org/10.1590/1519-6984.246180",
+          "trecho": "crystalline lenses, which could number up to 59 in a single stomach",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Brazilian Journal of Biology",
+          "url": "https://doi.org/10.1590/1519-6984.246180",
+          "trecho": "Three prey groups were found: ‘fish’ Frequency of Occurrence 100%",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a fonte aberta e copiei o trecho dela."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522114770/large.jpg",
+          "alt": "Cabeça e parte do corpo de um peixe prateado, de perfil, numa bandeja branca. O focinho é pontudo, e há pintas amareladas na lateral.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/290255338"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Paraná, um só estômago de serra tinha 59 cristalinos, as lentes dos olhos das presas.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology\nhttps://doi.org/10.1590/1519-6984.246180\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 Num estudo no Paraná, um só estômago de serra tinha 59 cristalinos, as lentes dos olhos das presas.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo examinou 74 serras. Havia peixe em todos os estômagos com alimento, e lula em 5,4% deles.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo examinou 74 serras. Havia peixe em todos os estômagos com alimento, e lula em 5,4% deles.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo examinou 74 serras. Havia peixe em todos os estômagos com alimento, e lula em 5,4% deles.\n\n📚 Fontes:\nBrazilian Journal of Biology: https://doi.org/10.1590/1519-6984.246180\nBrazilian Journal of Biology: https://doi.org/10.1590/1519-6984.246180\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-03",
+      "categoria": "ciencia",
+      "curto": "Pelas contas de um estudo, a serra fêmea pode chegar a quase 26 anos, e o macho, a 15.",
+      "longo": "A idade foi lida em 831 otólitos, estruturas do ouvido do peixe que ganham um anel por ano. O resultado é uma estimativa.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (2009)",
+          "url": "https://doi.org/10.1590/s1679-62252009000400016",
+          "trecho": "males have an approximate longevity of 15.5 years, whereas female longevity is 25.9 years",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o resumo. É longevidade estimada por modelo; o manual da ICCAT cita idade máxima observada de 10 anos. O texto diz que é estimativa. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701047046/large.jpg",
+          "alt": "Peixe comprido e prateado, com fileiras de pintas amareladas na lateral, deitado sobre uma superfície verde ao lado de outros peixes.\n\nFoto: Gabriel Cardoso Fialho (CC0), via iNaturalist: https://www.inaturalist.org/observations/383051378"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pelas contas de um estudo, a serra fêmea pode chegar a quase 26 anos, e o macho, a 15.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (2009)\nhttps://doi.org/10.1590/s1679-62252009000400016\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Gabriel Cardoso Fialho (CC0)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 Pelas contas de um estudo, a serra fêmea pode chegar a quase 26 anos, e o macho, a 15.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A idade foi lida em 831 otólitos, estruturas do ouvido do peixe que ganham um anel por ano. O resultado é uma estimativa.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A idade foi lida em 831 otólitos, estruturas do ouvido do peixe que ganham um anel por ano. O resultado é uma estimativa.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A idade foi lida em 831 otólitos, estruturas do ouvido do peixe que ganham um anel por ano. O resultado é uma estimativa.\n\n📚 Fontes:\nNeotropical Ichthyology (2009): https://doi.org/10.1590/s1679-62252009000400016\n📷 Gabriel Cardoso Fialho (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-04",
+      "categoria": "cultura",
+      "curto": "No Norte e no Nordeste, a serra tem até rede com o nome dela: a \"serreira\".",
+      "longo": "É uma rede de emalhar usada para pescar esse peixe. No Sul do país, ele é chamado de sororoca.",
+      "fontes": [
+        {
+          "titulo": "Ocean and Coastal Research (2021)",
+          "url": "https://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en",
+          "trecho": "is targeted by a specific gillnet named “serreira”",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a fonte aberta e copiei o trecho dela."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522114770/large.jpg",
+          "alt": "Cabeça e parte do corpo de um peixe prateado, de perfil, numa bandeja branca. O focinho é pontudo, e há pintas amareladas na lateral.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/290255338"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Norte e no Nordeste, a serra tem até rede com o nome dela: a \"serreira\".",
+          "resposta": "📚 Fonte: Ocean and Coastal Research (2021)\nhttps://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 No Norte e no Nordeste, a serra tem até rede com o nome dela: a \"serreira\".",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma rede de emalhar usada para pescar esse peixe. No Sul do país, ele é chamado de sororoca.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma rede de emalhar usada para pescar esse peixe. No Sul do país, ele é chamado de sororoca.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma rede de emalhar usada para pescar esse peixe. No Sul do país, ele é chamado de sororoca.\n\n📚 Fontes:\nOcean and Coastal Research (2021): https://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-05",
+      "categoria": "comportamento",
+      "curto": "A serra pode percorrer mais de 300 milhas náuticas em sua migração, cerca de 555 quilômetros.",
+      "longo": "A conclusão é de um estudo da pesca no Maranhão, que seria só uma parte desse circuito.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (2001)",
+          "url": "https://doi.org/10.1590/s1519-69842001000400003",
+          "trecho": "the Maranhão coast is just a part of the migration circuit of S. brasiliensis that may exceed 300 nautical miles",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o resumo. 300 milhas náuticas x 1,852 = 555,6 km."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701047046/large.jpg",
+          "alt": "Peixe comprido e prateado, com fileiras de pintas amareladas na lateral, deitado sobre uma superfície verde ao lado de outros peixes.\n\nFoto: Gabriel Cardoso Fialho (CC0), via iNaturalist: https://www.inaturalist.org/observations/383051378"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A serra pode percorrer mais de 300 milhas náuticas em sua migração, cerca de 555 quilômetros.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (2001)\nhttps://doi.org/10.1590/s1519-69842001000400003\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Gabriel Cardoso Fialho (CC0)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 A serra pode percorrer mais de 300 milhas náuticas em sua migração, cerca de 555 quilômetros.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um estudo da pesca no Maranhão, que seria só uma parte desse circuito.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um estudo da pesca no Maranhão, que seria só uma parte desse circuito.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um estudo da pesca no Maranhão, que seria só uma parte desse circuito.\n\n📚 Fontes:\nBrazilian Journal of Biology (2001): https://doi.org/10.1590/s1519-69842001000400003\n📷 Gabriel Cardoso Fialho (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-06",
+      "categoria": "reproducao",
+      "curto": "Uma fêmea de serra pode carregar mais de 870 mil óvulos.",
+      "longo": "A estimativa, de 871.523 óvulos, é de um estudo no Rio Grande do Norte. Lá, a serra se reproduz o ano todo, com pico em dezembro.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Ciências do Mar (2007)",
+          "url": "https://repositorio.ufc.br/bitstream/riufc/53885/1/2007_art_jtaxlima.pdf",
+          "trecho": "A fecundidade absoluta foi estimada em 871.523 óvulos",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a fonte aberta e copiei o trecho dela."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522114770/large.jpg",
+          "alt": "Cabeça e parte do corpo de um peixe prateado, de perfil, numa bandeja branca. O focinho é pontudo, e há pintas amareladas na lateral.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/290255338"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea de serra pode carregar mais de 870 mil óvulos.",
+          "resposta": "📚 Fonte: Arquivos de Ciências do Mar (2007)\nhttps://repositorio.ufc.br/bitstream/riufc/53885/1/2007_art_jtaxlima.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 Uma fêmea de serra pode carregar mais de 870 mil óvulos.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A estimativa, de 871.523 óvulos, é de um estudo no Rio Grande do Norte. Lá, a serra se reproduz o ano todo, com pico em dezembro.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A estimativa, de 871.523 óvulos, é de um estudo no Rio Grande do Norte. Lá, a serra se reproduz o ano todo, com pico em dezembro.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A estimativa, de 871.523 óvulos, é de um estudo no Rio Grande do Norte. Lá, a serra se reproduz o ano todo, com pico em dezembro.\n\n📚 Fontes:\nArquivos de Ciências do Mar (2007): https://repositorio.ufc.br/bitstream/riufc/53885/1/2007_art_jtaxlima.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-07",
+      "categoria": "aparencia",
+      "curto": "A serra não tem bexiga natatória, o órgão com gás que ajuda muitos peixes a flutuar.",
+      "longo": "A ausência está descrita no manual da ICCAT, a comissão internacional que cuida dos atuns do Atlântico.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf",
+          "trecho": "Swim bladder absent",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o manual. A explicação do que é a bexiga natatória é definição geral."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701047046/large.jpg",
+          "alt": "Peixe comprido e prateado, com fileiras de pintas amareladas na lateral, deitado sobre uma superfície verde ao lado de outros peixes.\n\nFoto: Gabriel Cardoso Fialho (CC0), via iNaturalist: https://www.inaturalist.org/observations/383051378"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A serra não tem bexiga natatória, o órgão com gás que ajuda muitos peixes a flutuar.",
+          "resposta": "📚 Fonte: ICCAT Manual\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Gabriel Cardoso Fialho (CC0)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 A serra não tem bexiga natatória, o órgão com gás que ajuda muitos peixes a flutuar.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A ausência está descrita no manual da ICCAT, a comissão internacional que cuida dos atuns do Atlântico.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A ausência está descrita no manual da ICCAT, a comissão internacional que cuida dos atuns do Atlântico.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A ausência está descrita no manual da ICCAT, a comissão internacional que cuida dos atuns do Atlântico.\n\n📚 Fontes:\nICCAT Manual: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf\n📷 Gabriel Cardoso Fialho (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-08",
+      "categoria": "conservacao",
+      "curto": "No Nordeste, a pesca da serra passou do sustentável, segundo um estudo publicado em 2024.",
+      "longo": "A pesquisa encontrou retirada excessiva de peixes em reprodução e poucos adultos com mais de 60 centímetros.",
+      "fontes": [
+        {
+          "titulo": "Fisheries Management and Ecology (2024)",
+          "url": "https://doi.org/10.1111/fme.12688",
+          "trecho": "the species is unsustainably exploited in the study area",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Fisheries Management and Ecology (2024)",
+          "url": "https://doi.org/10.1111/fme.12688",
+          "trecho": "excessive withdrawal of spawners and reduced numbers of adults larger than 60 cm",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a fonte aberta e copiei o trecho dela."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522114770/large.jpg",
+          "alt": "Cabeça e parte do corpo de um peixe prateado, de perfil, numa bandeja branca. O focinho é pontudo, e há pintas amareladas na lateral.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/290255338"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Nordeste, a pesca da serra passou do sustentável, segundo um estudo publicado em 2024.",
+          "resposta": "📚 Fonte: Fisheries Management and Ecology (2024)\nhttps://doi.org/10.1111/fme.12688\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 No Nordeste, a pesca da serra passou do sustentável, segundo um estudo publicado em 2024.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesquisa encontrou retirada excessiva de peixes em reprodução e poucos adultos com mais de 60 centímetros.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesquisa encontrou retirada excessiva de peixes em reprodução e poucos adultos com mais de 60 centímetros.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesquisa encontrou retirada excessiva de peixes em reprodução e poucos adultos com mais de 60 centímetros.\n\n📚 Fontes:\nFisheries Management and Ecology (2024): https://doi.org/10.1111/fme.12688\nFisheries Management and Ecology (2024): https://doi.org/10.1111/fme.12688\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-09",
+      "categoria": "ciencia",
+      "curto": "Até os anos 1970, a serra era confundida com outra espécie, Scomberomorus maculatus.",
+      "longo": "A serra só ganhou nome científico próprio em 1978, dado por Collette, Russo e Zavala-Camin.",
+      "fontes": [
+        {
+          "titulo": "Ocean and Coastal Research (2021)",
+          "url": "https://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en",
+          "trecho": "Until the 1970s, S. brasiliensis was confused with S. maculatus",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Arquivos de Ciências do Mar (2007)",
+          "url": "https://repositorio.ufc.br/bitstream/riufc/53885/1/2007_art_jtaxlima.pdf",
+          "trecho": "Scomberomorus brasiliensis (Collette, Russo & Zavala-Camin, 1978)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a fonte aberta e copiei o trecho dela."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701047046/large.jpg",
+          "alt": "Peixe comprido e prateado, com fileiras de pintas amareladas na lateral, deitado sobre uma superfície verde ao lado de outros peixes.\n\nFoto: Gabriel Cardoso Fialho (CC0), via iNaturalist: https://www.inaturalist.org/observations/383051378"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Até os anos 1970, a serra era confundida com outra espécie, Scomberomorus maculatus.",
+          "resposta": "📚 Fonte: Ocean and Coastal Research (2021)\nhttps://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Gabriel Cardoso Fialho (CC0)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 Até os anos 1970, a serra era confundida com outra espécie, Scomberomorus maculatus.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A serra só ganhou nome científico próprio em 1978, dado por Collette, Russo e Zavala-Camin.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A serra só ganhou nome científico próprio em 1978, dado por Collette, Russo e Zavala-Camin.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A serra só ganhou nome científico próprio em 1978, dado por Collette, Russo e Zavala-Camin.\n\n📚 Fontes:\nOcean and Coastal Research (2021): https://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en\nArquivos de Ciências do Mar (2007): https://repositorio.ufc.br/bitstream/riufc/53885/1/2007_art_jtaxlima.pdf\n📷 Gabriel Cardoso Fialho (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-10",
+      "categoria": "papel-ecologico",
+      "curto": "No Sul do Brasil, já se registrou uma tartaruga-verde predando uma serra.",
+      "longo": "O caso foi publicado em 2016 como o primeiro registro dessa predação.",
+      "fontes": [
+        {
+          "titulo": "Marine Biodiversity (2016)",
+          "url": "https://link.springer.com/article/10.1007/s12526-016-0503-4",
+          "trecho": "First record of predation on the zoanthid Palythoa caribaeorum (Anthozoa, Cnidaria) and the fish Scomberomorus brasiliensis (Scombridae) by the green turtle",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Só o título e os dados da publicação abrem sem assinatura; o fato não vai além deles."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522114770/large.jpg",
+          "alt": "Cabeça e parte do corpo de um peixe prateado, de perfil, numa bandeja branca. O focinho é pontudo, e há pintas amareladas na lateral.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/290255338"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Sul do Brasil, já se registrou uma tartaruga-verde predando uma serra.",
+          "resposta": "📚 Fonte: Marine Biodiversity (2016)\nhttps://link.springer.com/article/10.1007/s12526-016-0503-4\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 No Sul do Brasil, já se registrou uma tartaruga-verde predando uma serra.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso foi publicado em 2016 como o primeiro registro dessa predação.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso foi publicado em 2016 como o primeiro registro dessa predação.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso foi publicado em 2016 como o primeiro registro dessa predação.\n\n📚 Fontes:\nMarine Biodiversity (2016): https://link.springer.com/article/10.1007/s12526-016-0503-4\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-11",
+      "categoria": "recorde",
+      "curto": "A maior serra registrada tinha 1,25 metro, e a mais pesada, 6,7 quilos.",
+      "longo": "Os números são os máximos reunidos no manual da ICCAT. O comprimento é medido até a forquilha da cauda.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf",
+          "trecho": "maximum size of 125 cm fork length (FL) (Collette and Nauen, 1983) and maximum weight of 6.7 kg",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a fonte aberta e copiei o trecho dela."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701047046/large.jpg",
+          "alt": "Peixe comprido e prateado, com fileiras de pintas amareladas na lateral, deitado sobre uma superfície verde ao lado de outros peixes.\n\nFoto: Gabriel Cardoso Fialho (CC0), via iNaturalist: https://www.inaturalist.org/observations/383051378"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A maior serra registrada tinha 1,25 metro, e a mais pesada, 6,7 quilos.",
+          "resposta": "📚 Fonte: ICCAT Manual\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Gabriel Cardoso Fialho (CC0)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 A maior serra registrada tinha 1,25 metro, e a mais pesada, 6,7 quilos.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os números são os máximos reunidos no manual da ICCAT. O comprimento é medido até a forquilha da cauda.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os números são os máximos reunidos no manual da ICCAT. O comprimento é medido até a forquilha da cauda.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os números são os máximos reunidos no manual da ICCAT. O comprimento é medido até a forquilha da cauda.\n\n📚 Fontes:\nICCAT Manual: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf\n📷 Gabriel Cardoso Fialho (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-12",
+      "categoria": "cultura",
+      "curto": "A serra é peixe de pescador artesanal: em 2007, 99,7% do que foi desembarcado veio da pesca de pequena escala.",
+      "longo": "Naquele ano foram desembarcadas 8.873 toneladas.",
+      "fontes": [
+        {
+          "titulo": "Ocean and Coastal Research (2021)",
+          "url": "https://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en",
+          "trecho": "In 2007, 8,873 tons of Brazilian Spanish mackerel were landed, 99.7% from the small-scale fishery",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a fonte aberta e copiei o trecho dela."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522114770/large.jpg",
+          "alt": "Cabeça e parte do corpo de um peixe prateado, de perfil, numa bandeja branca. O focinho é pontudo, e há pintas amareladas na lateral.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/290255338"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A serra é peixe de pescador artesanal: em 2007, 99,7% do que foi desembarcado veio da pesca de pequena escala.",
+          "resposta": "📚 Fonte: Ocean and Coastal Research (2021)\nhttps://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 A serra é peixe de pescador artesanal: em 2007, 99,7% do que foi desembarcado veio da pesca de pequena escala.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Naquele ano foram desembarcadas 8.873 toneladas.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Naquele ano foram desembarcadas 8.873 toneladas.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Naquele ano foram desembarcadas 8.873 toneladas.\n\n📚 Fontes:\nOcean and Coastal Research (2021): https://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-13",
+      "categoria": "comportamento",
+      "curto": "Na costa brasileira, a serra acompanha a migração das sardinhas.",
+      "longo": "O deslocamento vai na direção norte-nordeste, entre outubro e maio.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf",
+          "trecho": "S. brasiliensis follows the migration of sardines",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a fonte aberta e copiei o trecho dela."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701047046/large.jpg",
+          "alt": "Peixe comprido e prateado, com fileiras de pintas amareladas na lateral, deitado sobre uma superfície verde ao lado de outros peixes.\n\nFoto: Gabriel Cardoso Fialho (CC0), via iNaturalist: https://www.inaturalist.org/observations/383051378"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na costa brasileira, a serra acompanha a migração das sardinhas.",
+          "resposta": "📚 Fonte: ICCAT Manual\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Gabriel Cardoso Fialho (CC0)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 Na costa brasileira, a serra acompanha a migração das sardinhas.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O deslocamento vai na direção norte-nordeste, entre outubro e maio.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O deslocamento vai na direção norte-nordeste, entre outubro e maio.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O deslocamento vai na direção norte-nordeste, entre outubro e maio.\n\n📚 Fontes:\nICCAT Manual: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf\n📷 Gabriel Cardoso Fialho (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-14",
+      "categoria": "aparencia",
+      "curto": "Os dentes da serra são fortes, achatados e triangulares, parecidos com facas.",
+      "longo": "A descrição é do manual da ICCAT, a comissão internacional que cuida dos atuns do Atlântico.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf",
+          "trecho": "strong, compressed, triangular or knife-like teeth",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a fonte aberta e copiei o trecho dela. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522114770/large.jpg",
+          "alt": "Cabeça e parte do corpo de um peixe prateado, de perfil, numa bandeja branca. O focinho é pontudo, e há pintas amareladas na lateral.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/290255338"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dentes da serra são fortes, achatados e triangulares, parecidos com facas.",
+          "resposta": "📚 Fonte: ICCAT Manual\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 Os dentes da serra são fortes, achatados e triangulares, parecidos com facas.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição é do manual da ICCAT, a comissão internacional que cuida dos atuns do Atlântico.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição é do manual da ICCAT, a comissão internacional que cuida dos atuns do Atlântico.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição é do manual da ICCAT, a comissão internacional que cuida dos atuns do Atlântico.\n\n📚 Fontes:\nICCAT Manual: https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_11_BRS_ENG.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-15",
+      "categoria": "ciencia",
+      "curto": "As serras do leste da Venezuela ao Sul do Brasil formam um único estoque genético.",
+      "longo": "A conclusão é de um estudo de DNA publicado em 2020.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Marine Science (2020)",
+          "url": "https://www.frontiersin.org/articles/10.3389/fmars.2020.558902/full",
+          "trecho": "a single genetic stock of S. brasiliensis between eastern Venezuela and southern Brazil",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a fonte aberta e copiei o trecho dela."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701047046/large.jpg",
+          "alt": "Peixe comprido e prateado, com fileiras de pintas amareladas na lateral, deitado sobre uma superfície verde ao lado de outros peixes.\n\nFoto: Gabriel Cardoso Fialho (CC0), via iNaturalist: https://www.inaturalist.org/observations/383051378"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As serras do leste da Venezuela ao Sul do Brasil formam um único estoque genético.",
+          "resposta": "📚 Fonte: Frontiers in Marine Science (2020)\nhttps://www.frontiersin.org/articles/10.3389/fmars.2020.558902/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Gabriel Cardoso Fialho (CC0)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 As serras do leste da Venezuela ao Sul do Brasil formam um único estoque genético.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um estudo de DNA publicado em 2020.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um estudo de DNA publicado em 2020.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um estudo de DNA publicado em 2020.\n\n📚 Fontes:\nFrontiers in Marine Science (2020): https://www.frontiersin.org/articles/10.3389/fmars.2020.558902/full\n📷 Gabriel Cardoso Fialho (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-16",
+      "categoria": "papel-ecologico",
+      "curto": "Num estudo no Rio Grande do Norte, 31% das serras levavam crustáceos parasitas na boca ou nas brânquias.",
+      "longo": "Os parasitas são isópodes. Cada peixe parasitado tinha de um a quatro deles.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (2005)",
+          "url": "https://doi.org/10.1590/s0101-81752005000400041",
+          "trecho": "Dos exemplares de S. brasiliensis capturados 31 % estavam parasitados",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a fonte aberta e copiei o trecho dela. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522114770/large.jpg",
+          "alt": "Cabeça e parte do corpo de um peixe prateado, de perfil, numa bandeja branca. O focinho é pontudo, e há pintas amareladas na lateral.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/290255338"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Rio Grande do Norte, 31% das serras levavam crustáceos parasitas na boca ou nas brânquias.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (2005)\nhttps://doi.org/10.1590/s0101-81752005000400041\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 Num estudo no Rio Grande do Norte, 31% das serras levavam crustáceos parasitas na boca ou nas brânquias.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os parasitas são isópodes. Cada peixe parasitado tinha de um a quatro deles.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os parasitas são isópodes. Cada peixe parasitado tinha de um a quatro deles.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os parasitas são isópodes. Cada peixe parasitado tinha de um a quatro deles.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (2005): https://doi.org/10.1590/s0101-81752005000400041\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-17",
+      "categoria": "reproducao",
+      "curto": "No Paraná, metade das serras já pode se reproduzir com cerca de 45 centímetros e um ano e cinco meses de idade.",
+      "longo": "A desova vai de outubro a junho, com pico de janeiro a março. As fêmeas eram maiores que os machos.",
+      "fontes": [
+        {
+          "titulo": "Ocean and Coastal Research (2021)",
+          "url": "https://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en",
+          "trecho": "Maturity occurred at L 50 = 446.46 mm, t 50 = 1.4 years",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Ocean and Coastal Research (2021)",
+          "url": "https://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en",
+          "trecho": "females were larger than males",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o artigo: primeira maturidade com 44,6 cm e 1,4 ano. No Rio Grande do Norte, outro estudo achou valores bem menores (28 cm nas fêmeas e 34,5 cm nos machos). | validador: fora da amostra; 45 cm é o tamanho em que metade está madura, não o início"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701047046/large.jpg",
+          "alt": "Peixe comprido e prateado, com fileiras de pintas amareladas na lateral, deitado sobre uma superfície verde ao lado de outros peixes.\n\nFoto: Gabriel Cardoso Fialho (CC0), via iNaturalist: https://www.inaturalist.org/observations/383051378"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Paraná, metade das serras já pode se reproduzir com cerca de 45 centímetros e um ano e cinco meses de idade.",
+          "resposta": "📚 Fonte: Ocean and Coastal Research (2021)\nhttps://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Gabriel Cardoso Fialho (CC0)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 No Paraná, metade das serras já pode se reproduzir com cerca de 45 centímetros e um ano e cinco meses de idade.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A desova vai de outubro a junho, com pico de janeiro a março. As fêmeas eram maiores que os machos.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A desova vai de outubro a junho, com pico de janeiro a março. As fêmeas eram maiores que os machos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A desova vai de outubro a junho, com pico de janeiro a março. As fêmeas eram maiores que os machos.\n\n📚 Fontes:\nOcean and Coastal Research (2021): https://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en\nOcean and Coastal Research (2021): https://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en\n📷 Gabriel Cardoso Fialho (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-18",
+      "categoria": "conservacao",
+      "curto": "No Rio Grande do Norte, 52% das serras pegas num estudo não passavam do tamanho médio da primeira maturidade.",
+      "longo": "Os autores apontam que redes de malha pequena capturam peixes jovens, o que prejudica a renovação da espécie. Foram 145 serras, entre 2003 e 2004.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Ciências do Mar (2007)",
+          "url": "https://repositorio.ufc.br/bitstream/riufc/53885/1/2007_art_jtaxlima.pdf",
+          "trecho": "Dentre o total de 145 peixes capturados 52% estavam com tamanho igual ou inferior a média",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a fonte aberta e copiei o trecho dela."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522114770/large.jpg",
+          "alt": "Cabeça e parte do corpo de um peixe prateado, de perfil, numa bandeja branca. O focinho é pontudo, e há pintas amareladas na lateral.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/290255338"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio Grande do Norte, 52% das serras pegas num estudo não passavam do tamanho médio da primeira maturidade.",
+          "resposta": "📚 Fonte: Arquivos de Ciências do Mar (2007)\nhttps://repositorio.ufc.br/bitstream/riufc/53885/1/2007_art_jtaxlima.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 No Rio Grande do Norte, 52% das serras pegas num estudo não passavam do tamanho médio da primeira maturidade.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores apontam que redes de malha pequena capturam peixes jovens, o que prejudica a renovação da espécie. Foram 145 serras, entre 2003 e 2004.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores apontam que redes de malha pequena capturam peixes jovens, o que prejudica a renovação da espécie. Foram 145 serras, entre 2003 e 2004.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores apontam que redes de malha pequena capturam peixes jovens, o que prejudica a renovação da espécie. Foram 145 serras, entre 2003 e 2004.\n\n📚 Fontes:\nArquivos de Ciências do Mar (2007): https://repositorio.ufc.br/bitstream/riufc/53885/1/2007_art_jtaxlima.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-19",
+      "categoria": "curiosidade",
+      "curto": "O nome Scomberomorus junta a palavra latina para \"cavala\" com a grega para \"bobo\".",
+      "longo": "A explicação está no FishBase, uma base de dados mundial sobre peixes.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/119",
+          "trecho": "scomber = mackerel + Greek, moros = silly, stupid",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a fonte aberta e copiei o trecho dela."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701047046/large.jpg",
+          "alt": "Peixe comprido e prateado, com fileiras de pintas amareladas na lateral, deitado sobre uma superfície verde ao lado de outros peixes.\n\nFoto: Gabriel Cardoso Fialho (CC0), via iNaturalist: https://www.inaturalist.org/observations/383051378"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome Scomberomorus junta a palavra latina para \"cavala\" com a grega para \"bobo\".",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/119\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Gabriel Cardoso Fialho (CC0)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 O nome Scomberomorus junta a palavra latina para \"cavala\" com a grega para \"bobo\".",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A explicação está no FishBase, uma base de dados mundial sobre peixes.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A explicação está no FishBase, uma base de dados mundial sobre peixes.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A explicação está no FishBase, uma base de dados mundial sobre peixes.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/119\n📷 Gabriel Cardoso Fialho (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "serra-20",
+      "categoria": "como-ajudar",
+      "curto": "Ao comprar serra, prefira peixes maiores, para dar aos jovens a chance de se reproduzir.",
+      "longo": "No Paraná, metade das serras já está madura com cerca de 45 centímetros, e todas, com cerca de 59, medidos até a forquilha da cauda. São dados de pesquisa, não um tamanho mínimo legal. A captura de jovens prejudica a renovação da população.",
+      "fontes": [
+        {
+          "titulo": "Ocean and Coastal Research (2021)",
+          "url": "https://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en",
+          "trecho": "Maturity occurred at L 50 = 446.46 mm, t 50 = 1.4 years",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Arquivos de Ciências do Mar (2007)",
+          "url": "https://repositorio.ufc.br/bitstream/riufc/53885/1/2007_art_jtaxlima.pdf",
+          "trecho": "determina a captura de juvenis, o que prejudica o recrutamento da espécie",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A dica é minha, a partir das duas fontes: maturidade com 44,6 cm (Paraná) e efeito da captura de juvenis (Rio Grande do Norte). Não é o tamanho mínimo legal; não encontrei norma lida que defina um. | validador: os 45 cm são o tamanho em que só metade está madura; retirados como limite de compra"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522114770/large.jpg",
+          "alt": "Cabeça e parte do corpo de um peixe prateado, de perfil, numa bandeja branca. O focinho é pontudo, e há pintas amareladas na lateral.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/290255338"
+        },
+        "bluesky": {
+          "principal": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao comprar serra, prefira peixes maiores, para dar aos jovens a chance de se reproduzir.",
+          "resposta": "📚 Fonte: Ocean and Coastal Research (2021)\nhttps://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/188361\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Serra (Scomberomorus brasiliensis)\n\n💡 Ao comprar serra, prefira peixes maiores, para dar aos jovens a chance de se reproduzir.",
+        "threads": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Paraná, metade das serras já está madura com cerca de 45 centímetros, e todas, com cerca de 59, medidos até a forquilha da cauda. São dados de pesquisa, não um tamanho mínimo legal. A captura de jovens prejudica a renovação da população.",
+        "mastodon": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Paraná, metade das serras já está madura com cerca de 45 centímetros, e todas, com cerca de 59, medidos até a forquilha da cauda. São dados de pesquisa, não um tamanho mínimo legal. A captura de jovens prejudica a renovação da população.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Serra\n🔬 Scomberomorus brasiliensis\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Paraná, metade das serras já está madura com cerca de 45 centímetros, e todas, com cerca de 59, medidos até a forquilha da cauda. São dados de pesquisa, não um tamanho mínimo legal. A captura de jovens prejudica a renovação da população.\n\n📚 Fontes:\nOcean and Coastal Research (2021): https://scielo.br/j/ocr/a/dFPqjJcM5Z9gfbvChw7FvrD/?lang=en\nArquivos de Ciências do Mar (2007): https://repositorio.ufc.br/bitstream/riufc/53885/1/2007_art_jtaxlima.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 188361,
+  "ids": {
+    "jbrj": "52898",
+    "inaturalist": 188361,
+    "wikidata": "Q311059"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 6.71,
+        "unidade": "kg",
+        "nota": "maior peso publicado",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 125,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento furcal",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "associado a recifes",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

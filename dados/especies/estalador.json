@@ -1,0 +1,743 @@
+{
+  "id": "estalador",
+  "nome": "estalador",
+  "artigo": "o",
+  "cientifico": "Corythopis delalandi",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "estalador-do-sul"
+  ],
+  "biomas": [
+    "Mata Atlântica",
+    "Cerrado"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "LC (2014) na cópia local da lista do ICMBio no SiBBr; não aparece na Portaria MMA 1.704/2026 (busca no texto em 23/12/2026). A pista da base dizia NT, mas não achei a origem; a ficha do SALVE respondeu 403. CONFERIR. O WikiAves informa que já esteve em listas estaduais de ameaçadas (RS e SC). Não endêmica: Argentina, Bolívia e Paraguai."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436286265/large.jpeg",
+      "autor": "Miguel",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/244578017",
+      "largura": 1895,
+      "altura": 1975,
+      "descricao": "Uma ave pequena pousada num galho, vista de frente. Tem o peito preto com riscos que descem pela barriga branca, a garganta amarelada, a cabeça cinza e o bico alaranjado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776053289/large.jpg",
+      "autor": "Pedro Henrique Maloso Ramos",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/420950387",
+      "largura": 2048,
+      "altura": 1691,
+      "descricao": "Uma ave de costas marrons pousada num galho dentro da mata, vista de lado. O bico é alaranjado, as pernas são rosadas, e o peito branco tem riscos pretos."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "curiosidade",
+      "curto": "O estalador ganhou esse nome porque bate o bico e faz um som parecido com um estalo.",
+      "longo": "O som serve de alerta quando há algum perigo. Ele é diferente do canto da ave.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – estalador",
+          "url": "https://www.wikiaves.com.br/wiki/estalador",
+          "trecho": "produz um som de batida do bico parecido com um estalo (razão do nome comum), usado como alerta de algum perigo",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página da espécie no WikiAves."
+      },
+      "id": "estalador-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436286265/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho, vista de frente. Tem o peito preto com riscos que descem pela barriga branca, a garganta amarelada, a cabeça cinza e o bico alaranjado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/244578017"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estalador ganhou esse nome porque bate o bico e faz um som parecido com um estalo.",
+          "resposta": "📚 Fonte: WikiAves – estalador\nhttps://www.wikiaves.com.br/wiki/estalador\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O estalador ganhou esse nome porque bate o bico e faz um som parecido com um estalo.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O som serve de alerta quando há algum perigo. Ele é diferente do canto da ave.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O som serve de alerta quando há algum perigo. Ele é diferente do canto da ave.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O som serve de alerta quando há algum perigo. Ele é diferente do canto da ave.\n\n📚 Fontes:\nWikiAves – estalador: https://www.wikiaves.com.br/wiki/estalador\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Entre os estaladores, só a fêmea choca os ovos, por 17 dias.",
+      "longo": "Em geral são dois ovos. O estudo acompanhou ninhos no Sudeste do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Journal of Natural History (2020)",
+          "url": "https://doi.org/10.1080/00222933.2020.1830193",
+          "trecho": "Two eggs are usually laid and incubation, done solely by the female, lasts for 17 days",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo, lido no Semantic Scholar; o texto completo é fechado."
+      },
+      "id": "estalador-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776053289/large.jpg",
+          "alt": "Uma ave de costas marrons pousada num galho dentro da mata, vista de lado. O bico é alaranjado, as pernas são rosadas, e o peito branco tem riscos pretos.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/420950387"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os estaladores, só a fêmea choca os ovos, por 17 dias.",
+          "resposta": "📚 Fonte: Journal of Natural History (2020)\nhttps://doi.org/10.1080/00222933.2020.1830193\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 Entre os estaladores, só a fêmea choca os ovos, por 17 dias.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em geral são dois ovos. O estudo acompanhou ninhos no Sudeste do Brasil.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em geral são dois ovos. O estudo acompanhou ninhos no Sudeste do Brasil.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em geral são dois ovos. O estudo acompanhou ninhos no Sudeste do Brasil.\n\n📚 Fontes:\nJournal of Natural History (2020): https://doi.org/10.1080/00222933.2020.1830193\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "O estalador defende o seu território contra outros estaladores o ano inteiro.",
+      "longo": "Segundo o estudo, feito no Sudeste do Brasil, o macho possivelmente mantém o mesmo território por toda a vida reprodutiva.",
+      "fontes": [
+        {
+          "titulo": "Journal of Natural History (2020)",
+          "url": "https://doi.org/10.1080/00222933.2020.1830193",
+          "trecho": "hold throughout the year, possibly during the entire reproductive life of the male",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo. | validador: conferido na fonte (atômico)"
+      },
+      "id": "estalador-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436286265/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho, vista de frente. Tem o peito preto com riscos que descem pela barriga branca, a garganta amarelada, a cabeça cinza e o bico alaranjado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/244578017"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estalador defende o seu território contra outros estaladores o ano inteiro.",
+          "resposta": "📚 Fonte: Journal of Natural History (2020)\nhttps://doi.org/10.1080/00222933.2020.1830193\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O estalador defende o seu território contra outros estaladores o ano inteiro.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o estudo, feito no Sudeste do Brasil, o macho possivelmente mantém o mesmo território por toda a vida reprodutiva.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o estudo, feito no Sudeste do Brasil, o macho possivelmente mantém o mesmo território por toda a vida reprodutiva.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o estudo, feito no Sudeste do Brasil, o macho possivelmente mantém o mesmo território por toda a vida reprodutiva.\n\n📚 Fontes:\nJournal of Natural History (2020): https://doi.org/10.1080/00222933.2020.1830193\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "O estalador já foi classificado na família errada: a anatomia mostrou que ele era outro tipo de ave.",
+      "longo": "Em 1968, um estudo recomendou tirar o gênero Corythopis da família Conopophagidae e levá-lo para a dos tiranídeos. Pesaram a siringe, órgão do canto, e a disposição das penas.",
+      "fontes": [
+        {
+          "titulo": "Postilla 114, Yale (1968)",
+          "url": "https://elischolar.library.yale.edu/peabody_museum_natural_history_postilla/114",
+          "trecho": "particularly the pterylosis and syringeal structure, it shows strong affinities with the Tyrannidae",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo na página da Universidade Yale. Hoje a espécie fica em Rhynchocyclidae (WikiAves)."
+      },
+      "id": "estalador-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776053289/large.jpg",
+          "alt": "Uma ave de costas marrons pousada num galho dentro da mata, vista de lado. O bico é alaranjado, as pernas são rosadas, e o peito branco tem riscos pretos.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/420950387"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estalador já foi classificado na família errada: a anatomia mostrou que ele era outro tipo de ave.",
+          "resposta": "📚 Fonte: Postilla 114, Yale (1968)\nhttps://elischolar.library.yale.edu/peabody_museum_natural_history_postilla/114\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O estalador já foi classificado na família errada: a anatomia mostrou que ele era outro tipo de ave.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 1968, um estudo recomendou tirar o gênero Corythopis da família Conopophagidae e levá-lo para a dos tiranídeos. Pesaram a siringe, órgão do canto, e a disposição das penas.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 1968, um estudo recomendou tirar o gênero Corythopis da família Conopophagidae e levá-lo para a dos tiranídeos. Pesaram a siringe, órgão do canto, e a disposição das penas.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 1968, um estudo recomendou tirar o gênero Corythopis da família Conopophagidae e levá-lo para a dos tiranídeos. Pesaram a siringe, órgão do canto, e a disposição das penas.\n\n📚 Fontes:\nPostilla 114, Yale (1968): https://elischolar.library.yale.edu/peabody_museum_natural_history_postilla/114\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "O ninho do estalador é uma cúpula no chão da mata, com a entrada de lado.",
+      "longo": "A estrutura leva fibras vegetais, pecíolos de folhas e fios de um fungo parecidos com crina de cavalo. Por fora, folhas secas e musgos.",
+      "fontes": [
+        {
+          "titulo": "Journal of Natural History (2020)",
+          "url": "https://doi.org/10.1080/00222933.2020.1830193",
+          "trecho": "a dome, somewhat elliptical in shape and with a side entrance, placed on the forest litter",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo; quatro ninhos. \"Horsehair fungus\" foi traduzido pela descrição do nome."
+      },
+      "id": "estalador-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436286265/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho, vista de frente. Tem o peito preto com riscos que descem pela barriga branca, a garganta amarelada, a cabeça cinza e o bico alaranjado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/244578017"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho do estalador é uma cúpula no chão da mata, com a entrada de lado.",
+          "resposta": "📚 Fonte: Journal of Natural History (2020)\nhttps://doi.org/10.1080/00222933.2020.1830193\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O ninho do estalador é uma cúpula no chão da mata, com a entrada de lado.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A estrutura leva fibras vegetais, pecíolos de folhas e fios de um fungo parecidos com crina de cavalo. Por fora, folhas secas e musgos.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A estrutura leva fibras vegetais, pecíolos de folhas e fios de um fungo parecidos com crina de cavalo. Por fora, folhas secas e musgos.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A estrutura leva fibras vegetais, pecíolos de folhas e fios de um fungo parecidos com crina de cavalo. Por fora, folhas secas e musgos.\n\n📚 Fontes:\nJournal of Natural History (2020): https://doi.org/10.1080/00222933.2020.1830193\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "O estalador voa muito bem, mas prefere se afastar caminhando.",
+      "longo": "Para cantar, ele costuma pousar nos galhos mais baixos das árvores.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – estalador",
+          "url": "https://www.wikiaves.com.br/wiki/estalador",
+          "trecho": "Voa muito bem, apesar de preferir afastar-se caminhando",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do WikiAves. | validador: conferido na fonte (atômico)"
+      },
+      "id": "estalador-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776053289/large.jpg",
+          "alt": "Uma ave de costas marrons pousada num galho dentro da mata, vista de lado. O bico é alaranjado, as pernas são rosadas, e o peito branco tem riscos pretos.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/420950387"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estalador voa muito bem, mas prefere se afastar caminhando.",
+          "resposta": "📚 Fonte: WikiAves – estalador\nhttps://www.wikiaves.com.br/wiki/estalador\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O estalador voa muito bem, mas prefere se afastar caminhando.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Para cantar, ele costuma pousar nos galhos mais baixos das árvores.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Para cantar, ele costuma pousar nos galhos mais baixos das árvores.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Para cantar, ele costuma pousar nos galhos mais baixos das árvores.\n\n📚 Fontes:\nWikiAves – estalador: https://www.wikiaves.com.br/wiki/estalador\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "No sul da Bahia, o canto do estalador é traduzido como \"Eu sou terribili\".",
+      "longo": "O canto tem cinco ou seis notas agudas e levemente tremuladas. É mais ouvido entre julho e dezembro.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – estalador",
+          "url": "https://www.wikiaves.com.br/wiki/estalador",
+          "trecho": "No sul da Bahia é traduzido por “Eu sou terribili”",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do WikiAves."
+      },
+      "id": "estalador-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436286265/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho, vista de frente. Tem o peito preto com riscos que descem pela barriga branca, a garganta amarelada, a cabeça cinza e o bico alaranjado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/244578017"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No sul da Bahia, o canto do estalador é traduzido como \"Eu sou terribili\".",
+          "resposta": "📚 Fonte: WikiAves – estalador\nhttps://www.wikiaves.com.br/wiki/estalador\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 No sul da Bahia, o canto do estalador é traduzido como \"Eu sou terribili\".",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto tem cinco ou seis notas agudas e levemente tremuladas. É mais ouvido entre julho e dezembro.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto tem cinco ou seis notas agudas e levemente tremuladas. É mais ouvido entre julho e dezembro.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto tem cinco ou seis notas agudas e levemente tremuladas. É mais ouvido entre julho e dezembro.\n\n📚 Fontes:\nWikiAves – estalador: https://www.wikiaves.com.br/wiki/estalador\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "O estalador salta ou voa do chão para apanhar insetos nas folhas dos arbustos.",
+      "longo": "A caça acontece no sub-bosque, a parte baixa da mata.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – estalador",
+          "url": "https://www.wikiaves.com.br/wiki/estalador",
+          "trecho": "Apanha insetos nas folhas dos arbustos do sub-bosque, voando ou saltando a partir do chão",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do WikiAves."
+      },
+      "id": "estalador-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776053289/large.jpg",
+          "alt": "Uma ave de costas marrons pousada num galho dentro da mata, vista de lado. O bico é alaranjado, as pernas são rosadas, e o peito branco tem riscos pretos.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/420950387"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estalador salta ou voa do chão para apanhar insetos nas folhas dos arbustos.",
+          "resposta": "📚 Fonte: WikiAves – estalador\nhttps://www.wikiaves.com.br/wiki/estalador\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O estalador salta ou voa do chão para apanhar insetos nas folhas dos arbustos.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A caça acontece no sub-bosque, a parte baixa da mata.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A caça acontece no sub-bosque, a parte baixa da mata.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A caça acontece no sub-bosque, a parte baixa da mata.\n\n📚 Fontes:\nWikiAves – estalador: https://www.wikiaves.com.br/wiki/estalador\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "O estalador prefere matas preservadas, e por isso serve de indicador da qualidade do ambiente.",
+      "longo": "Ele já entrou em listas de animais ameaçados de estados como Rio Grande do Sul e Santa Catarina, por causa da perda de habitat.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – estalador",
+          "url": "https://www.wikiaves.com.br/wiki/estalador",
+          "trecho": "Como prefere ambientes preservados, funciona como um excelente indicador da qualidade ecológica local",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do WikiAves; as listas estaduais não foram abertas."
+      },
+      "id": "estalador-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436286265/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho, vista de frente. Tem o peito preto com riscos que descem pela barriga branca, a garganta amarelada, a cabeça cinza e o bico alaranjado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/244578017"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estalador prefere matas preservadas, e por isso serve de indicador da qualidade do ambiente.",
+          "resposta": "📚 Fonte: WikiAves – estalador\nhttps://www.wikiaves.com.br/wiki/estalador\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O estalador prefere matas preservadas, e por isso serve de indicador da qualidade do ambiente.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele já entrou em listas de animais ameaçados de estados como Rio Grande do Sul e Santa Catarina, por causa da perda de habitat.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele já entrou em listas de animais ameaçados de estados como Rio Grande do Sul e Santa Catarina, por causa da perda de habitat.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele já entrou em listas de animais ameaçados de estados como Rio Grande do Sul e Santa Catarina, por causa da perda de habitat.\n\n📚 Fontes:\nWikiAves – estalador: https://www.wikiaves.com.br/wiki/estalador\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "O território de um estalador tem, em média, pouco mais de um hectare.",
+      "longo": "A área de vida ficou entre 1,08 e 1,42 hectare, conforme o método de cálculo. Foram nove áreas medidas no Sudeste do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Journal of Natural History (2020)",
+          "url": "https://doi.org/10.1080/00222933.2020.1830193",
+          "trecho": "A mean home range size of 1.08 ± 0.44 ha was estimated using the MCP and of 1.42 ± 0.47 ha using the KDE",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo (n = 9)."
+      },
+      "id": "estalador-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776053289/large.jpg",
+          "alt": "Uma ave de costas marrons pousada num galho dentro da mata, vista de lado. O bico é alaranjado, as pernas são rosadas, e o peito branco tem riscos pretos.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/420950387"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O território de um estalador tem, em média, pouco mais de um hectare.",
+          "resposta": "📚 Fonte: Journal of Natural History (2020)\nhttps://doi.org/10.1080/00222933.2020.1830193\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O território de um estalador tem, em média, pouco mais de um hectare.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A área de vida ficou entre 1,08 e 1,42 hectare, conforme o método de cálculo. Foram nove áreas medidas no Sudeste do Brasil.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A área de vida ficou entre 1,08 e 1,42 hectare, conforme o método de cálculo. Foram nove áreas medidas no Sudeste do Brasil.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A área de vida ficou entre 1,08 e 1,42 hectare, conforme o método de cálculo. Foram nove áreas medidas no Sudeste do Brasil.\n\n📚 Fontes:\nJournal of Natural History (2020): https://doi.org/10.1080/00222933.2020.1830193\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "O estalador tem um desenho preto no peito e um bico grande, alaranjado na parte de baixo.",
+      "longo": "Os olhos são grandes e negros, com penas brancas em volta. Esses traços facilitam a identificação.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – estalador",
+          "url": "https://www.wikiaves.com.br/wiki/estalador",
+          "trecho": "O desenho do negro do peito, o bico grande e alaranjado na parte inferior",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do WikiAves."
+      },
+      "id": "estalador-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436286265/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho, vista de frente. Tem o peito preto com riscos que descem pela barriga branca, a garganta amarelada, a cabeça cinza e o bico alaranjado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/244578017"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estalador tem um desenho preto no peito e um bico grande, alaranjado na parte de baixo.",
+          "resposta": "📚 Fonte: WikiAves – estalador\nhttps://www.wikiaves.com.br/wiki/estalador\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O estalador tem um desenho preto no peito e um bico grande, alaranjado na parte de baixo.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os olhos são grandes e negros, com penas brancas em volta. Esses traços facilitam a identificação.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os olhos são grandes e negros, com penas brancas em volta. Esses traços facilitam a identificação.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os olhos são grandes e negros, com penas brancas em volta. Esses traços facilitam a identificação.\n\n📚 Fontes:\nWikiAves – estalador: https://www.wikiaves.com.br/wiki/estalador\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Em maio de 2025, o estalador foi registrado pela primeira vez em Monte Carmelo, em Minas Gerais.",
+      "longo": "A ave estava no Parque da Matinha, perto de um trecho de cerradão. Ao notar os observadores, passou a emitir estalos secos.",
+      "fontes": [
+        {
+          "titulo": "Revista Espinhaço (2025)",
+          "url": "https://revistas.ufvjm.edu.br/revista-espinhaco/article/download/763/599/2380",
+          "trecho": "Na manhã do dia 23 de maio de 2025, C. delalandi teve sua vocalização detectada",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo."
+      },
+      "id": "estalador-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776053289/large.jpg",
+          "alt": "Uma ave de costas marrons pousada num galho dentro da mata, vista de lado. O bico é alaranjado, as pernas são rosadas, e o peito branco tem riscos pretos.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/420950387"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em maio de 2025, o estalador foi registrado pela primeira vez em Monte Carmelo, em Minas Gerais.",
+          "resposta": "📚 Fonte: Revista Espinhaço (2025)\nhttps://revistas.ufvjm.edu.br/revista-espinhaco/article/download/763/599/2380\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 Em maio de 2025, o estalador foi registrado pela primeira vez em Monte Carmelo, em Minas Gerais.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A ave estava no Parque da Matinha, perto de um trecho de cerradão. Ao notar os observadores, passou a emitir estalos secos.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A ave estava no Parque da Matinha, perto de um trecho de cerradão. Ao notar os observadores, passou a emitir estalos secos.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A ave estava no Parque da Matinha, perto de um trecho de cerradão. Ao notar os observadores, passou a emitir estalos secos.\n\n📚 Fontes:\nRevista Espinhaço (2025): https://revistas.ufvjm.edu.br/revista-espinhaco/article/download/763/599/2380\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Os filhotes de estalador deixam o ninho com 14 ou 15 dias, alimentados pelo pai e pela mãe.",
+      "longo": "O acompanhamento foi feito em ninhos no Sudeste do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Journal of Natural History (2020)",
+          "url": "https://doi.org/10.1080/00222933.2020.1830193",
+          "trecho": "Both parents feed the nestlings, which fledge when 14–15 days old",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo."
+      },
+      "id": "estalador-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436286265/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho, vista de frente. Tem o peito preto com riscos que descem pela barriga branca, a garganta amarelada, a cabeça cinza e o bico alaranjado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/244578017"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes de estalador deixam o ninho com 14 ou 15 dias, alimentados pelo pai e pela mãe.",
+          "resposta": "📚 Fonte: Journal of Natural History (2020)\nhttps://doi.org/10.1080/00222933.2020.1830193\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 Os filhotes de estalador deixam o ninho com 14 ou 15 dias, alimentados pelo pai e pela mãe.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O acompanhamento foi feito em ninhos no Sudeste do Brasil.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O acompanhamento foi feito em ninhos no Sudeste do Brasil.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O acompanhamento foi feito em ninhos no Sudeste do Brasil.\n\n📚 Fontes:\nJournal of Natural History (2020): https://doi.org/10.1080/00222933.2020.1830193\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "O estalador às vezes segue formigas de correição, junto com outras aves.",
+      "longo": "Fora esses grupos, ele vive sozinho ou em casal.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – estalador",
+          "url": "https://www.wikiaves.com.br/wiki/estalador",
+          "trecho": "algumas vezes associando-se a outras aves em grupos seguindo formigas de correição",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do WikiAves. | validador: conferido na fonte (atômico)"
+      },
+      "id": "estalador-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776053289/large.jpg",
+          "alt": "Uma ave de costas marrons pousada num galho dentro da mata, vista de lado. O bico é alaranjado, as pernas são rosadas, e o peito branco tem riscos pretos.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/420950387"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estalador às vezes segue formigas de correição, junto com outras aves.",
+          "resposta": "📚 Fonte: WikiAves – estalador\nhttps://www.wikiaves.com.br/wiki/estalador\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O estalador às vezes segue formigas de correição, junto com outras aves.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora esses grupos, ele vive sozinho ou em casal.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora esses grupos, ele vive sozinho ou em casal.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Fora esses grupos, ele vive sozinho ou em casal.\n\n📚 Fontes:\nWikiAves – estalador: https://www.wikiaves.com.br/wiki/estalador\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Viu ou ouviu um estalador? Registre no WikiAves, no eBird ou no iNaturalist.",
+      "longo": "Em Monte Carmelo (MG), os pesquisadores não acharam registros anteriores nessas plataformas e incluíram o deles. Dados assim ajudam a conhecer onde a espécie vive.",
+      "fontes": [
+        {
+          "titulo": "Revista Espinhaço (2025)",
+          "url": "https://revistas.ufvjm.edu.br/revista-espinhaco/article/download/763/599/2380",
+          "trecho": "O novo registro foi posteriormente inserido nessas três plataformas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo; o convite ao leitor é nosso, com base na prática descrita. | validador: conferido na fonte (atômico)"
+      },
+      "id": "estalador-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436286265/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho, vista de frente. Tem o peito preto com riscos que descem pela barriga branca, a garganta amarelada, a cabeça cinza e o bico alaranjado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/244578017"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Viu ou ouviu um estalador? Registre no WikiAves, no eBird ou no iNaturalist.",
+          "resposta": "📚 Fonte: Revista Espinhaço (2025)\nhttps://revistas.ufvjm.edu.br/revista-espinhaco/article/download/763/599/2380\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 Viu ou ouviu um estalador? Registre no WikiAves, no eBird ou no iNaturalist.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Monte Carmelo (MG), os pesquisadores não acharam registros anteriores nessas plataformas e incluíram o deles. Dados assim ajudam a conhecer onde a espécie vive.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Monte Carmelo (MG), os pesquisadores não acharam registros anteriores nessas plataformas e incluíram o deles. Dados assim ajudam a conhecer onde a espécie vive.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Monte Carmelo (MG), os pesquisadores não acharam registros anteriores nessas plataformas e incluíram o deles. Dados assim ajudam a conhecer onde a espécie vive.\n\n📚 Fontes:\nRevista Espinhaço (2025): https://revistas.ufvjm.edu.br/revista-espinhaco/article/download/763/599/2380\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "O nome científico do estalador significa \"ave com face de cotovia de Delalande\".",
+      "longo": "A homenagem é ao naturalista francês Pierre Antoine Delalande, que coletou espécies no Brasil entre 1818 e 1822.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – estalador",
+          "url": "https://www.wikiaves.com.br/wiki/estalador",
+          "trecho": "(Ave) com face de cotovia de Delalande",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do WikiAves."
+      },
+      "id": "estalador-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776053289/large.jpg",
+          "alt": "Uma ave de costas marrons pousada num galho dentro da mata, vista de lado. O bico é alaranjado, as pernas são rosadas, e o peito branco tem riscos pretos.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/420950387"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico do estalador significa \"ave com face de cotovia de Delalande\".",
+          "resposta": "📚 Fonte: WikiAves – estalador\nhttps://www.wikiaves.com.br/wiki/estalador\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O nome científico do estalador significa \"ave com face de cotovia de Delalande\".",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A homenagem é ao naturalista francês Pierre Antoine Delalande, que coletou espécies no Brasil entre 1818 e 1822.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A homenagem é ao naturalista francês Pierre Antoine Delalande, que coletou espécies no Brasil entre 1818 e 1822.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A homenagem é ao naturalista francês Pierre Antoine Delalande, que coletou espécies no Brasil entre 1818 e 1822.\n\n📚 Fontes:\nWikiAves – estalador: https://www.wikiaves.com.br/wiki/estalador\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "O estalador vive no interior de matas ciliares, cerradões e matas secas.",
+      "longo": "Além do Brasil, ocorre na Argentina, na Bolívia e no Paraguai.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – estalador",
+          "url": "https://www.wikiaves.com.br/wiki/estalador",
+          "trecho": "Encontrado no interior das matas ciliares, cerradões e matas secas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do WikiAves."
+      },
+      "id": "estalador-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436286265/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho, vista de frente. Tem o peito preto com riscos que descem pela barriga branca, a garganta amarelada, a cabeça cinza e o bico alaranjado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/244578017"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estalador vive no interior de matas ciliares, cerradões e matas secas.",
+          "resposta": "📚 Fonte: WikiAves – estalador\nhttps://www.wikiaves.com.br/wiki/estalador\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O estalador vive no interior de matas ciliares, cerradões e matas secas.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Além do Brasil, ocorre na Argentina, na Bolívia e no Paraguai.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Além do Brasil, ocorre na Argentina, na Bolívia e no Paraguai.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Além do Brasil, ocorre na Argentina, na Bolívia e no Paraguai.\n\n📚 Fontes:\nWikiAves – estalador: https://www.wikiaves.com.br/wiki/estalador\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "O estalador se reproduz de agosto a dezembro, do fim da seca ao meio da estação chuvosa.",
+      "longo": "Para chegar a esse período, os pesquisadores juntaram os próprios dados, do Sudeste do Brasil, aos de ciência cidadã.",
+      "fontes": [
+        {
+          "titulo": "Journal of Natural History (2020)",
+          "url": "https://doi.org/10.1080/00222933.2020.1830193",
+          "trecho": "the breeding season extends from August to December",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo."
+      },
+      "id": "estalador-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776053289/large.jpg",
+          "alt": "Uma ave de costas marrons pousada num galho dentro da mata, vista de lado. O bico é alaranjado, as pernas são rosadas, e o peito branco tem riscos pretos.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/420950387"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estalador se reproduz de agosto a dezembro, do fim da seca ao meio da estação chuvosa.",
+          "resposta": "📚 Fonte: Journal of Natural History (2020)\nhttps://doi.org/10.1080/00222933.2020.1830193\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O estalador se reproduz de agosto a dezembro, do fim da seca ao meio da estação chuvosa.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Para chegar a esse período, os pesquisadores juntaram os próprios dados, do Sudeste do Brasil, aos de ciência cidadã.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Para chegar a esse período, os pesquisadores juntaram os próprios dados, do Sudeste do Brasil, aos de ciência cidadã.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Para chegar a esse período, os pesquisadores juntaram os próprios dados, do Sudeste do Brasil, aos de ciência cidadã.\n\n📚 Fontes:\nJournal of Natural History (2020): https://doi.org/10.1080/00222933.2020.1830193\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "O estalador é uma ave pequena: mede 13 a 14 centímetros e pesa de 14 a 18 gramas.",
+      "longo": "O tarso, a parte da perna logo acima dos dedos, tem cerca de 23 milímetros.",
+      "fontes": [
+        {
+          "titulo": "Oiseaux.net – Southern Antpipit",
+          "url": "https://www.oiseaux.net/birds/southern.antpipit.html",
+          "trecho": "Taille 13 à 14 cm Poids 14 à 18 g",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha do Oiseaux.net."
+      },
+      "id": "estalador-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436286265/large.jpeg",
+          "alt": "Uma ave pequena pousada num galho, vista de frente. Tem o peito preto com riscos que descem pela barriga branca, a garganta amarelada, a cabeça cinza e o bico alaranjado.\n\nFoto: Miguel (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/244578017"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estalador é uma ave pequena: mede 13 a 14 centímetros e pesa de 14 a 18 gramas.",
+          "resposta": "📚 Fonte: Oiseaux.net – Southern Antpipit\nhttps://www.oiseaux.net/birds/southern.antpipit.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Miguel (CC BY-SA)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 O estalador é uma ave pequena: mede 13 a 14 centímetros e pesa de 14 a 18 gramas.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O tarso, a parte da perna logo acima dos dedos, tem cerca de 23 milímetros.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O tarso, a parte da perna logo acima dos dedos, tem cerca de 23 milímetros.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O tarso, a parte da perna logo acima dos dedos, tem cerca de 23 milímetros.\n\n📚 Fontes:\nOiseaux.net – Southern Antpipit: https://www.oiseaux.net/birds/southern.antpipit.html\n📷 Miguel (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Um parque de 130 hectares em Monte Carmelo (MG), onde o estalador foi visto, sofre pressão de condomínios e lavouras.",
+      "longo": "O Parque da Matinha é formado por reservas legais. Os autores do registro o descrevem como um dos últimos grandes remanescentes da área.",
+      "fontes": [
+        {
+          "titulo": "Revista Espinhaço (2025)",
+          "url": "https://revistas.ufvjm.edu.br/revista-espinhaco/article/download/763/599/2380",
+          "trecho": "esse é um dos últimos grandes remanescentes existentes na área",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo; registro de um indivíduo em 2025. | validador: conferido na fonte (atômico)"
+      },
+      "id": "estalador-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776053289/large.jpg",
+          "alt": "Uma ave de costas marrons pousada num galho dentro da mata, vista de lado. O bico é alaranjado, as pernas são rosadas, e o peito branco tem riscos pretos.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/420950387"
+        },
+        "bluesky": {
+          "principal": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um parque de 130 hectares em Monte Carmelo (MG), onde o estalador foi visto, sofre pressão de condomínios e lavouras.",
+          "resposta": "📚 Fonte: Revista Espinhaço (2025)\nhttps://revistas.ufvjm.edu.br/revista-espinhaco/article/download/763/599/2380\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/17264\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Estalador (Corythopis delalandi)\n\n💡 Um parque de 130 hectares em Monte Carmelo (MG), onde o estalador foi visto, sofre pressão de condomínios e lavouras.",
+        "threads": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O Parque da Matinha é formado por reservas legais. Os autores do registro o descrevem como um dos últimos grandes remanescentes da área.",
+        "mastodon": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O Parque da Matinha é formado por reservas legais. Os autores do registro o descrevem como um dos últimos grandes remanescentes da área.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Estalador\n🔬 Corythopis delalandi\n🌳 Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O Parque da Matinha é formado por reservas legais. Os autores do registro o descrevem como um dos últimos grandes remanescentes da área.\n\n📚 Fontes:\nRevista Espinhaço (2025): https://revistas.ufvjm.edu.br/revista-espinhaco/article/download/763/599/2380\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 17264,
+  "ids": {
+    "jbrj": "227854",
+    "inaturalist": 17264,
+    "wikidata": "Q545585"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 15,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Corythopis delalandi)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Corythopis delalandi)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

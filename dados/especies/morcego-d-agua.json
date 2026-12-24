@@ -1,0 +1,802 @@
+{
+  "id": "morcego-d-agua",
+  "nome": "morcego-d'água",
+  "artigo": "o",
+  "cientifico": "Myotis riparius",
+  "grupo": "mamifero",
+  "emoji": "🦇",
+  "tipo": "surpresa",
+  "outros_nomes": [],
+  "outros_nomes_base": [
+    "morcego"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pantanal",
+    "Caatinga"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na cópia local da lista do Livro Vermelho no SiBBr (Myotis riparius, 2013). Não aparece no texto da Portaria MMA 1.704/2026, conferido em 23/12/2026. Biomas: lista da Sociedade Brasileira de Mastozoologia; Caatinga por Novaes et al. 2017. Registros no Pampa podem ser de Myotis pampa."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251328558/large.jpeg",
+      "autor": "Ericson Cernawsky Igual",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/146214112",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um morcego de pelo cinza-escuro pendurado de cabeça para baixo num canto de rocha clara, com as asas fechadas junto ao corpo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472333039/large.jpeg",
+      "autor": "Lucas Mantelo Cruz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/262970873",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um morcego pequeno, de pelo marrom nas costas e amarelado na barriga, seguro por uma mão com luva clara. A boca entreaberta mostra os dentes."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444700363/large.jpeg",
+      "autor": "Carlos Henrique Russi",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/248835382",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um morcego de pelo marrom-dourado, com a boca aberta e as orelhas pontudas, seguro por uma mão com luva preta. O fundo é escuro."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "morcego-d-agua-01",
+      "categoria": "alimentacao",
+      "curto": "O morcego-d'água faz jus ao nome: é um comedor de insetos que caça voando sobre a água.",
+      "longo": "A espécie também procura alimento em trilhas, clareiras e áreas abertas ao longo de riachos.",
+      "fontes": [
+        {
+          "titulo": "Novaes et al. 2017, Mammalian Species",
+          "url": "https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A",
+          "trecho": "is an insectivore that forages over water",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "PPBio/INPA",
+          "url": "https://ppbio.inpa.gov.br/en/node/1244",
+          "trecho": "They are often found foraging in open areas, along streams, as well as in trails inside forests and clearings",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251328558/large.jpeg",
+          "alt": "Um morcego de pelo cinza-escuro pendurado de cabeça para baixo num canto de rocha clara, com as asas fechadas junto ao corpo.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/146214112"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego-d'água faz jus ao nome: é um comedor de insetos que caça voando sobre a água.",
+          "resposta": "📚 Fonte: Novaes et al. 2017, Mammalian Species\nhttps://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O morcego-d'água faz jus ao nome: é um comedor de insetos que caça voando sobre a água.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie também procura alimento em trilhas, clareiras e áreas abertas ao longo de riachos.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie também procura alimento em trilhas, clareiras e áreas abertas ao longo de riachos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie também procura alimento em trilhas, clareiras e áreas abertas ao longo de riachos.\n\n📚 Fontes:\nNovaes et al. 2017, Mammalian Species: https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\nPPBio/INPA: https://ppbio.inpa.gov.br/en/node/1244\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-02",
+      "categoria": "aparencia",
+      "curto": "O morcego-d'água pesa só de 4 a 7 gramas e tem cerca de 4,5 centímetros da cabeça ao fim do corpo.",
+      "longo": "A medida não conta a cauda, que tem de 2,8 a 4,8 centímetros.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (Plazi)",
+          "url": "https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50",
+          "trecho": "Head-body ¢. 43-45 mm",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472333039/large.jpeg",
+          "alt": "Um morcego pequeno, de pelo marrom nas costas e amarelado na barriga, seguro por uma mão com luva clara. A boca entreaberta mostra os dentes.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262970873"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego-d'água pesa só de 4 a 7 gramas e tem cerca de 4,5 centímetros da cabeça ao fim do corpo.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (Plazi)\nhttps://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O morcego-d'água pesa só de 4 a 7 gramas e tem cerca de 4,5 centímetros da cabeça ao fim do corpo.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida não conta a cauda, que tem de 2,8 a 4,8 centímetros.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida não conta a cauda, que tem de 2,8 a 4,8 centímetros.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida não conta a cauda, que tem de 2,8 a 4,8 centímetros.\n\n📚 Fontes:\nHandbook of the Mammals of the World (Plazi): https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-03",
+      "categoria": "curiosidade",
+      "curto": "O som de orientação do morcego-d'água despenca de cerca de 103 para 62 quilohertz em só 4,4 milésimos de segundo.",
+      "longo": "São médias medidas na América do Sul. Os sons usados pelos morcegos para se orientar são agudos demais para o ouvido humano.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (Plazi)",
+          "url": "https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50",
+          "trecho": "duration of 4-4 milliseconds",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Prefeitura do Rio – Cartilha de morcegos",
+          "url": "https://vigilanciasanitaria.prefeitura.rio/wp-content/uploads/sites/84/2023/04/CartilhaMorcegosA5_v6.pdf",
+          "trecho": "ondas de altíssima frequência inaudíveis pelo homem",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento. No texto digitalizado, 4-4 e 102-7 são 4,4 e 102,7."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444700363/large.jpeg",
+          "alt": "Um morcego de pelo marrom-dourado, com a boca aberta e as orelhas pontudas, seguro por uma mão com luva preta. O fundo é escuro.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/248835382"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O som de orientação do morcego-d'água despenca de cerca de 103 para 62 quilohertz em só 4,4 milésimos de segundo.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (Plazi)\nhttps://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O som de orientação do morcego-d'água despenca de cerca de 103 para 62 quilohertz em só 4,4 milésimos de segundo.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 São médias medidas na América do Sul. Os sons usados pelos morcegos para se orientar são agudos demais para o ouvido humano.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 São médias medidas na América do Sul. Os sons usados pelos morcegos para se orientar são agudos demais para o ouvido humano.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 São médias medidas na América do Sul. Os sons usados pelos morcegos para se orientar são agudos demais para o ouvido humano.\n\n📚 Fontes:\nHandbook of the Mammals of the World (Plazi): https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\nPrefeitura do Rio – Cartilha de morcegos: https://vigilanciasanitaria.prefeitura.rio/wp-content/uploads/sites/84/2023/04/CartilhaMorcegosA5_v6.pdf\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-04",
+      "categoria": "comportamento",
+      "curto": "Na mata do Sudeste, o morcego-d'água faz dois turnos: as cinco primeiras horas da noite e as duas últimas.",
+      "longo": "Ele deixa o abrigo pouco antes do pôr do sol.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (Plazi)",
+          "url": "https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50",
+          "trecho": "its activity is concentrated in two periods: first five hours after sunset and last two hours before sunrise",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251328558/large.jpeg",
+          "alt": "Um morcego de pelo cinza-escuro pendurado de cabeça para baixo num canto de rocha clara, com as asas fechadas junto ao corpo.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/146214112"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Na mata do Sudeste, o morcego-d'água faz dois turnos: as cinco primeiras horas da noite e as duas últimas.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (Plazi)\nhttps://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 Na mata do Sudeste, o morcego-d'água faz dois turnos: as cinco primeiras horas da noite e as duas últimas.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele deixa o abrigo pouco antes do pôr do sol.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele deixa o abrigo pouco antes do pôr do sol.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele deixa o abrigo pouco antes do pôr do sol.\n\n📚 Fontes:\nHandbook of the Mammals of the World (Plazi): https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-05",
+      "categoria": "ciencia",
+      "curto": "O morcego-d'água pode ser mais de uma espécie escondida sob o mesmo nome.",
+      "longo": "A cor do pelo e o crânio mudam muito de uma região para outra, e isso levantou a suspeita. Faltam estudos genéticos para responder.",
+      "fontes": [
+        {
+          "titulo": "Novaes et al. 2022, Vertebrate Zoology",
+          "url": "https://tb.plazi.org/GgServer/xml/82D3CB15485E5E8D9D46CA7924F7F923",
+          "trecho": "which has raised suspicions that this species is, in fact, a cryptic taxonomic complex",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472333039/large.jpeg",
+          "alt": "Um morcego pequeno, de pelo marrom nas costas e amarelado na barriga, seguro por uma mão com luva clara. A boca entreaberta mostra os dentes.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262970873"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego-d'água pode ser mais de uma espécie escondida sob o mesmo nome.",
+          "resposta": "📚 Fonte: Novaes et al. 2022, Vertebrate Zoology\nhttps://tb.plazi.org/GgServer/xml/82D3CB15485E5E8D9D46CA7924F7F923\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O morcego-d'água pode ser mais de uma espécie escondida sob o mesmo nome.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor do pelo e o crânio mudam muito de uma região para outra, e isso levantou a suspeita. Faltam estudos genéticos para responder.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor do pelo e o crânio mudam muito de uma região para outra, e isso levantou a suspeita. Faltam estudos genéticos para responder.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor do pelo e o crânio mudam muito de uma região para outra, e isso levantou a suspeita. Faltam estudos genéticos para responder.\n\n📚 Fontes:\nNovaes et al. 2022, Vertebrate Zoology: https://tb.plazi.org/GgServer/xml/82D3CB15485E5E8D9D46CA7924F7F923\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-06",
+      "categoria": "habitat",
+      "curto": "O morcego-d'água já foi achado dormindo sob a casca de uma árvore e também no telhado de uma casa rural.",
+      "longo": "Os dois abrigos foram descritos na Argentina. No Brasil, há registros em cavernas e em fendas de rochas.",
+      "fontes": [
+        {
+          "titulo": "Novaes et al. 2017, Mammalian Species",
+          "url": "https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A",
+          "trecho": "were found roosting under tree bark",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Handbook of the Mammals of the World (Plazi)",
+          "url": "https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50",
+          "trecho": "they were found in caves and crevices in rocky outcrops",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444700363/large.jpeg",
+          "alt": "Um morcego de pelo marrom-dourado, com a boca aberta e as orelhas pontudas, seguro por uma mão com luva preta. O fundo é escuro.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/248835382"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego-d'água já foi achado dormindo sob a casca de uma árvore e também no telhado de uma casa rural.",
+          "resposta": "📚 Fonte: Novaes et al. 2017, Mammalian Species\nhttps://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O morcego-d'água já foi achado dormindo sob a casca de uma árvore e também no telhado de uma casa rural.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois abrigos foram descritos na Argentina. No Brasil, há registros em cavernas e em fendas de rochas.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois abrigos foram descritos na Argentina. No Brasil, há registros em cavernas e em fendas de rochas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois abrigos foram descritos na Argentina. No Brasil, há registros em cavernas e em fendas de rochas.\n\n📚 Fontes:\nNovaes et al. 2017, Mammalian Species: https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\nHandbook of the Mammals of the World (Plazi): https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-07",
+      "categoria": "aparencia",
+      "curto": "O morcego-d'água muda de cor conforme a região: avermelhado na Amazônia, marrom ou quase preto no Sudeste.",
+      "longo": "Há exceções nos dois lugares. O tom avermelhado também é o mais comum na América Central.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (Plazi)",
+          "url": "https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50",
+          "trecho": "Specimens from Central America and Amazon Basin generally have reddish brown or cinnamon-brown dorsal fur",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Handbook of the Mammals of the World (Plazi)",
+          "url": "https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50",
+          "trecho": "have brownish or blackish dorsal fur",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251328558/large.jpeg",
+          "alt": "Um morcego de pelo cinza-escuro pendurado de cabeça para baixo num canto de rocha clara, com as asas fechadas junto ao corpo.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/146214112"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego-d'água muda de cor conforme a região: avermelhado na Amazônia, marrom ou quase preto no Sudeste.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (Plazi)\nhttps://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O morcego-d'água muda de cor conforme a região: avermelhado na Amazônia, marrom ou quase preto no Sudeste.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Há exceções nos dois lugares. O tom avermelhado também é o mais comum na América Central.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Há exceções nos dois lugares. O tom avermelhado também é o mais comum na América Central.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Há exceções nos dois lugares. O tom avermelhado também é o mais comum na América Central.\n\n📚 Fontes:\nHandbook of the Mammals of the World (Plazi): https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\nHandbook of the Mammals of the World (Plazi): https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-08",
+      "categoria": "comportamento",
+      "curto": "O morcego-d'água divide a casa: num telhado da Argentina, vivia com outras três espécies de morcego.",
+      "longo": "Os vizinhos eram dois outros Myotis e o morcego Molossus molossus. Seus grupos podem chegar a 50 animais.",
+      "fontes": [
+        {
+          "titulo": "Novaes et al. 2017, Mammalian Species",
+          "url": "https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A",
+          "trecho": "This species can form gregarious groups of up to 50 individuals",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472333039/large.jpeg",
+          "alt": "Um morcego pequeno, de pelo marrom nas costas e amarelado na barriga, seguro por uma mão com luva clara. A boca entreaberta mostra os dentes.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262970873"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego-d'água divide a casa: num telhado da Argentina, vivia com outras três espécies de morcego.",
+          "resposta": "📚 Fonte: Novaes et al. 2017, Mammalian Species\nhttps://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O morcego-d'água divide a casa: num telhado da Argentina, vivia com outras três espécies de morcego.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os vizinhos eram dois outros Myotis e o morcego Molossus molossus. Seus grupos podem chegar a 50 animais.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os vizinhos eram dois outros Myotis e o morcego Molossus molossus. Seus grupos podem chegar a 50 animais.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os vizinhos eram dois outros Myotis e o morcego Molossus molossus. Seus grupos podem chegar a 50 animais.\n\n📚 Fontes:\nNovaes et al. 2017, Mammalian Species: https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-09",
+      "categoria": "alimentacao",
+      "curto": "Besouros, moscas, mariposas e gafanhotos: o morcego-d'água come vários tipos de insetos, todos pegos em voo.",
+      "longo": "Esses quatro grupos são os que mais aparecem na dieta descrita para a espécie.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (Plazi)",
+          "url": "https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50",
+          "trecho": "Its diet includes a large variety of insects, particularly Coleoptera, Diptera, Lepidoptera, and Orthoptera, caught in flight",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444700363/large.jpeg",
+          "alt": "Um morcego de pelo marrom-dourado, com a boca aberta e as orelhas pontudas, seguro por uma mão com luva preta. O fundo é escuro.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/248835382"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Besouros, moscas, mariposas e gafanhotos: o morcego-d'água come vários tipos de insetos, todos pegos em voo.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (Plazi)\nhttps://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 Besouros, moscas, mariposas e gafanhotos: o morcego-d'água come vários tipos de insetos, todos pegos em voo.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Esses quatro grupos são os que mais aparecem na dieta descrita para a espécie.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Esses quatro grupos são os que mais aparecem na dieta descrita para a espécie.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Esses quatro grupos são os que mais aparecem na dieta descrita para a espécie.\n\n📚 Fontes:\nHandbook of the Mammals of the World (Plazi): https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-10",
+      "categoria": "papel-ecologico",
+      "curto": "O morcego-d'água é um dos muitos morcegos que comem insetos, grupo que ajuda a controlar essas populações.",
+      "longo": "Segundo a Prefeitura do Rio, cerca de 70% das espécies de morcego se alimentam de insetos, no campo e na cidade.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura do Rio – Cartilha de morcegos",
+          "url": "https://vigilanciasanitaria.prefeitura.rio/wp-content/uploads/sites/84/2023/04/CartilhaMorcegosA5_v6.pdf",
+          "trecho": "têm a importante missão de controlar a população de insetos",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Novaes et al. 2017, Mammalian Species",
+          "url": "https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A",
+          "trecho": "is an insectivore that forages over water",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251328558/large.jpeg",
+          "alt": "Um morcego de pelo cinza-escuro pendurado de cabeça para baixo num canto de rocha clara, com as asas fechadas junto ao corpo.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/146214112"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego-d'água é um dos muitos morcegos que comem insetos, grupo que ajuda a controlar essas populações.",
+          "resposta": "📚 Fonte: Prefeitura do Rio – Cartilha de morcegos\nhttps://vigilanciasanitaria.prefeitura.rio/wp-content/uploads/sites/84/2023/04/CartilhaMorcegosA5_v6.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O morcego-d'água é um dos muitos morcegos que comem insetos, grupo que ajuda a controlar essas populações.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a Prefeitura do Rio, cerca de 70% das espécies de morcego se alimentam de insetos, no campo e na cidade.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a Prefeitura do Rio, cerca de 70% das espécies de morcego se alimentam de insetos, no campo e na cidade.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a Prefeitura do Rio, cerca de 70% das espécies de morcego se alimentam de insetos, no campo e na cidade.\n\n📚 Fontes:\nPrefeitura do Rio – Cartilha de morcegos: https://vigilanciasanitaria.prefeitura.rio/wp-content/uploads/sites/84/2023/04/CartilhaMorcegosA5_v6.pdf\nNovaes et al. 2017, Mammalian Species: https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-11",
+      "categoria": "reproducao",
+      "curto": "No Uruguai, pesquisadores registraram o nascimento de um morcego-d'água: um filhote só, em novembro.",
+      "longo": "Nas florestas úmidas da América do Sul, a maioria dos nascimentos parece ocorrer nas épocas quentes e chuvosas.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (Plazi)",
+          "url": "https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50",
+          "trecho": "Birth of one young was observed in November in Uruguay",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472333039/large.jpeg",
+          "alt": "Um morcego pequeno, de pelo marrom nas costas e amarelado na barriga, seguro por uma mão com luva clara. A boca entreaberta mostra os dentes.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262970873"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No Uruguai, pesquisadores registraram o nascimento de um morcego-d'água: um filhote só, em novembro.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (Plazi)\nhttps://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 No Uruguai, pesquisadores registraram o nascimento de um morcego-d'água: um filhote só, em novembro.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas florestas úmidas da América do Sul, a maioria dos nascimentos parece ocorrer nas épocas quentes e chuvosas.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas florestas úmidas da América do Sul, a maioria dos nascimentos parece ocorrer nas épocas quentes e chuvosas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas florestas úmidas da América do Sul, a maioria dos nascimentos parece ocorrer nas épocas quentes e chuvosas.\n\n📚 Fontes:\nHandbook of the Mammals of the World (Plazi): https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-12",
+      "categoria": "habitat",
+      "curto": "O morcego-d'água vive do nível do mar, no Pará, até cerca de 2.000 metros de altitude, na Costa Rica.",
+      "longo": "A maior parte dos registros, porém, vem de terras baixas.",
+      "fontes": [
+        {
+          "titulo": "Novaes et al. 2017, Mammalian Species",
+          "url": "https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A",
+          "trecho": "It occurs from sea level (Mocambo, Pará, Brazil—Wilson 2008) to about 2,000 m of elevation",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444700363/large.jpeg",
+          "alt": "Um morcego de pelo marrom-dourado, com a boca aberta e as orelhas pontudas, seguro por uma mão com luva preta. O fundo é escuro.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/248835382"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego-d'água vive do nível do mar, no Pará, até cerca de 2.000 metros de altitude, na Costa Rica.",
+          "resposta": "📚 Fonte: Novaes et al. 2017, Mammalian Species\nhttps://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O morcego-d'água vive do nível do mar, no Pará, até cerca de 2.000 metros de altitude, na Costa Rica.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A maior parte dos registros, porém, vem de terras baixas.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A maior parte dos registros, porém, vem de terras baixas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A maior parte dos registros, porém, vem de terras baixas.\n\n📚 Fontes:\nNovaes et al. 2017, Mammalian Species: https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-13",
+      "categoria": "ciencia",
+      "curto": "Descrito em 1960 como subespécie de outro morcego, o morcego-d'água só virou espécie própria em 1973.",
+      "longo": "O primeiro exemplar descrito veio do Panamá. O outro morcego é o Myotis simus.",
+      "fontes": [
+        {
+          "titulo": "Novaes et al. 2017, Mammalian Species",
+          "url": "https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A",
+          "trecho": "raised riparius to the species level",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251328558/large.jpeg",
+          "alt": "Um morcego de pelo cinza-escuro pendurado de cabeça para baixo num canto de rocha clara, com as asas fechadas junto ao corpo.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/146214112"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Descrito em 1960 como subespécie de outro morcego, o morcego-d'água só virou espécie própria em 1973.",
+          "resposta": "📚 Fonte: Novaes et al. 2017, Mammalian Species\nhttps://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 Descrito em 1960 como subespécie de outro morcego, o morcego-d'água só virou espécie própria em 1973.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O primeiro exemplar descrito veio do Panamá. O outro morcego é o Myotis simus.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O primeiro exemplar descrito veio do Panamá. O outro morcego é o Myotis simus.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O primeiro exemplar descrito veio do Panamá. O outro morcego é o Myotis simus.\n\n📚 Fontes:\nNovaes et al. 2017, Mammalian Species: https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-14",
+      "categoria": "como-ajudar",
+      "curto": "Achou um morcego-d'água ou outro morcego em casa? Não toque nem mate: chame o serviço de zoonoses da sua cidade.",
+      "longo": "Qualquer espécie de morcego pode pegar raiva, e matar esses animais é crime ambiental. Quem teve contato ou foi mordido deve procurar logo uma unidade de saúde.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura do Rio – Cartilha de morcegos",
+          "url": "https://vigilanciasanitaria.prefeitura.rio/wp-content/uploads/sites/84/2023/04/CartilhaMorcegosA5_v6.pdf",
+          "trecho": "Nunca espante ou mesmo toque em morcegos que entrem em casa",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Prefeitura do Rio – Cartilha de morcegos",
+          "url": "https://vigilanciasanitaria.prefeitura.rio/wp-content/uploads/sites/84/2023/04/CartilhaMorcegosA5_v6.pdf",
+          "trecho": "é considerado crime ambiental e passível de penalidades",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472333039/large.jpeg",
+          "alt": "Um morcego pequeno, de pelo marrom nas costas e amarelado na barriga, seguro por uma mão com luva clara. A boca entreaberta mostra os dentes.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262970873"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Achou um morcego-d'água ou outro morcego em casa? Não toque nem mate: chame o serviço de zoonoses da sua cidade.",
+          "resposta": "📚 Fonte: Prefeitura do Rio – Cartilha de morcegos\nhttps://vigilanciasanitaria.prefeitura.rio/wp-content/uploads/sites/84/2023/04/CartilhaMorcegosA5_v6.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 Achou um morcego-d'água ou outro morcego em casa? Não toque nem mate: chame o serviço de zoonoses da sua cidade.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Qualquer espécie de morcego pode pegar raiva, e matar esses animais é crime ambiental. Quem teve contato ou foi mordido deve procurar logo uma unidade de saúde.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Qualquer espécie de morcego pode pegar raiva, e matar esses animais é crime ambiental. Quem teve contato ou foi mordido deve procurar logo uma unidade de saúde.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Qualquer espécie de morcego pode pegar raiva, e matar esses animais é crime ambiental. Quem teve contato ou foi mordido deve procurar logo uma unidade de saúde.\n\n📚 Fontes:\nPrefeitura do Rio – Cartilha de morcegos: https://vigilanciasanitaria.prefeitura.rio/wp-content/uploads/sites/84/2023/04/CartilhaMorcegosA5_v6.pdf\nPrefeitura do Rio – Cartilha de morcegos: https://vigilanciasanitaria.prefeitura.rio/wp-content/uploads/sites/84/2023/04/CartilhaMorcegosA5_v6.pdf\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-15",
+      "categoria": "habitat",
+      "curto": "O morcego-d'água vive de Honduras para o sul, em todos os países da América do Sul, menos no Chile.",
+      "longo": "Ele vive também na ilha de Trinidad, no Caribe.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (Plazi)",
+          "url": "https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50",
+          "trecho": "S into all South American countries, except Chile",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444700363/large.jpeg",
+          "alt": "Um morcego de pelo marrom-dourado, com a boca aberta e as orelhas pontudas, seguro por uma mão com luva preta. O fundo é escuro.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/248835382"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego-d'água vive de Honduras para o sul, em todos os países da América do Sul, menos no Chile.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (Plazi)\nhttps://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O morcego-d'água vive de Honduras para o sul, em todos os países da América do Sul, menos no Chile.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele vive também na ilha de Trinidad, no Caribe.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele vive também na ilha de Trinidad, no Caribe.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele vive também na ilha de Trinidad, no Caribe.\n\n📚 Fontes:\nHandbook of the Mammals of the World (Plazi): https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-16",
+      "categoria": "curiosidade",
+      "curto": "No pelo do morcego-d'água vivem moscas parasitas do gênero Basilia; no Brasil, já foram achadas quatro espécies.",
+      "longo": "Elas são da família Nycteribiidae. Também há registro de um ácaro na espécie, no Brasil.",
+      "fontes": [
+        {
+          "titulo": "Novaes et al. 2017, Mammalian Species",
+          "url": "https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A",
+          "trecho": "Ectoparasites include the Nycteribiidae dipterans Basilia anceps in Brazil",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251328558/large.jpeg",
+          "alt": "Um morcego de pelo cinza-escuro pendurado de cabeça para baixo num canto de rocha clara, com as asas fechadas junto ao corpo.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/146214112"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No pelo do morcego-d'água vivem moscas parasitas do gênero Basilia; no Brasil, já foram achadas quatro espécies.",
+          "resposta": "📚 Fonte: Novaes et al. 2017, Mammalian Species\nhttps://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 No pelo do morcego-d'água vivem moscas parasitas do gênero Basilia; no Brasil, já foram achadas quatro espécies.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas são da família Nycteribiidae. Também há registro de um ácaro na espécie, no Brasil.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas são da família Nycteribiidae. Também há registro de um ácaro na espécie, no Brasil.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas são da família Nycteribiidae. Também há registro de um ácaro na espécie, no Brasil.\n\n📚 Fontes:\nNovaes et al. 2017, Mammalian Species: https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-17",
+      "categoria": "habitat",
+      "curto": "O morcego-d'água aparece até sobre plantações, mas na Guiana Francesa mostrou preferência por mata preservada.",
+      "longo": "O PPBio, programa de pesquisa em biodiversidade, o descreve como muito tolerante a ambientes alterados.",
+      "fontes": [
+        {
+          "titulo": "Novaes et al. 2017, Mammalian Species",
+          "url": "https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A",
+          "trecho": "showed a strong association with primary forests, with a preference for preserved habitats",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "PPBio/INPA",
+          "url": "https://ppbio.inpa.gov.br/en/node/1244",
+          "trecho": "being able to be found flying on plantations, deciduous forests and well preserved forests",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472333039/large.jpeg",
+          "alt": "Um morcego pequeno, de pelo marrom nas costas e amarelado na barriga, seguro por uma mão com luva clara. A boca entreaberta mostra os dentes.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262970873"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego-d'água aparece até sobre plantações, mas na Guiana Francesa mostrou preferência por mata preservada.",
+          "resposta": "📚 Fonte: Novaes et al. 2017, Mammalian Species\nhttps://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O morcego-d'água aparece até sobre plantações, mas na Guiana Francesa mostrou preferência por mata preservada.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O PPBio, programa de pesquisa em biodiversidade, o descreve como muito tolerante a ambientes alterados.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O PPBio, programa de pesquisa em biodiversidade, o descreve como muito tolerante a ambientes alterados.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O PPBio, programa de pesquisa em biodiversidade, o descreve como muito tolerante a ambientes alterados.\n\n📚 Fontes:\nNovaes et al. 2017, Mammalian Species: https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\nPPBio/INPA: https://ppbio.inpa.gov.br/en/node/1244\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-18",
+      "categoria": "aparencia",
+      "curto": "O pelo do morcego-d'água é longo e lanoso: nas costas, os fios chegam a 9 milímetros, num corpo de uns 45.",
+      "longo": "Na barriga, cada fio tem a base marrom-escura e a ponta amarelada.",
+      "fontes": [
+        {
+          "titulo": "Novaes et al. 2017, Mammalian Species",
+          "url": "https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A",
+          "trecho": "has long woolly fur. Ventral hairs are bicolored, with dark-brown bases and yellowish tips",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Handbook of the Mammals of the World (via Plazi)",
+          "url": "https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50",
+          "trecho": "Head-body ¢. 43-45 mm",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento. | validador: fonte acrescentada para o tamanho do corpo (43 a 45 mm), que não está em Novaes et al. 2017"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444700363/large.jpeg",
+          "alt": "Um morcego de pelo marrom-dourado, com a boca aberta e as orelhas pontudas, seguro por uma mão com luva preta. O fundo é escuro.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/248835382"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O pelo do morcego-d'água é longo e lanoso: nas costas, os fios chegam a 9 milímetros, num corpo de uns 45.",
+          "resposta": "📚 Fonte: Novaes et al. 2017, Mammalian Species\nhttps://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O pelo do morcego-d'água é longo e lanoso: nas costas, os fios chegam a 9 milímetros, num corpo de uns 45.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Na barriga, cada fio tem a base marrom-escura e a ponta amarelada.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Na barriga, cada fio tem a base marrom-escura e a ponta amarelada.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Na barriga, cada fio tem a base marrom-escura e a ponta amarelada.\n\n📚 Fontes:\nNovaes et al. 2017, Mammalian Species: https://tb.plazi.org/GgServer/xml/03F3712DFFFFFFA3CB56FB81FA13F85A\nHandbook of the Mammals of the World (via Plazi): https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-19",
+      "categoria": "conservacao",
+      "curto": "O morcego-d'água não está ameaçado: tem ampla distribuição e vive em várias áreas protegidas.",
+      "longo": "A lista vermelha da IUCN o classifica como Pouco Preocupante. As populações parecem grandes, sem sinal de queda.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (Plazi)",
+          "url": "https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50",
+          "trecho": "is widespread, apparent has large populations with no decline, and occurs in several protected areas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251328558/large.jpeg",
+          "alt": "Um morcego de pelo cinza-escuro pendurado de cabeça para baixo num canto de rocha clara, com as asas fechadas junto ao corpo.\n\nFoto: Ericson Cernawsky Igual (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/146214112"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego-d'água não está ameaçado: tem ampla distribuição e vive em várias áreas protegidas.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (Plazi)\nhttps://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Ericson Cernawsky Igual (CC BY-SA)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O morcego-d'água não está ameaçado: tem ampla distribuição e vive em várias áreas protegidas.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista vermelha da IUCN o classifica como Pouco Preocupante. As populações parecem grandes, sem sinal de queda.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista vermelha da IUCN o classifica como Pouco Preocupante. As populações parecem grandes, sem sinal de queda.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista vermelha da IUCN o classifica como Pouco Preocupante. As populações parecem grandes, sem sinal de queda.\n\n📚 Fontes:\nHandbook of the Mammals of the World (Plazi): https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n📷 Ericson Cernawsky Igual (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-d-agua-20",
+      "categoria": "comportamento",
+      "curto": "O morcego-d'água parece não ir longe: na Costa Rica, os marcados eram recapturados perto do mesmo lugar.",
+      "longo": "Isso sugere que cada um usa uma área pequena. A espécie voa mais nas partes baixas da floresta, mas também explora as copas.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (Plazi)",
+          "url": "https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50",
+          "trecho": "Short recapture distances in Costa Rica indicate small home ranges",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto do artigo ou documento."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472333039/large.jpeg",
+          "alt": "Um morcego pequeno, de pelo marrom nas costas e amarelado na barriga, seguro por uma mão com luva clara. A boca entreaberta mostra os dentes.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262970873"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego-d'água parece não ir longe: na Costa Rica, os marcados eram recapturados perto do mesmo lugar.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (Plazi)\nhttps://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/40301\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🦇 Morcego-d'água (Myotis riparius)\n\n💡 O morcego-d'água parece não ir longe: na Costa Rica, os marcados eram recapturados perto do mesmo lugar.",
+        "threads": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso sugere que cada um usa uma área pequena. A espécie voa mais nas partes baixas da floresta, mas também explora as copas.",
+        "mastodon": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso sugere que cada um usa uma área pequena. A espécie voa mais nas partes baixas da floresta, mas também explora as copas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego-d'água\n🔬 Myotis riparius\n🌳 Amazônia · Cerrado · Mata Atlântica · Pantanal · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso sugere que cada um usa uma área pequena. A espécie voa mais nas partes baixas da floresta, mas também explora as copas.\n\n📚 Fontes:\nHandbook of the Mammals of the World (Plazi): https://tb.plazi.org/GgServer/xml/4C3D87E8FF506AE8FA7B93D91F4FBE50\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 40301,
+  "ids": {
+    "jbrj": "85860",
+    "inaturalist": 40301,
+    "wikidata": "Q1877141"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 5.55,
+        "unidade": "g",
+        "fontes": [
+          {
+            "titulo": "EltonTraits 1.0",
+            "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+            "licenca": "CC0 1.0 (registro do figshare)",
+            "versao": "1.0 (2014; figshare 2016)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "insetívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

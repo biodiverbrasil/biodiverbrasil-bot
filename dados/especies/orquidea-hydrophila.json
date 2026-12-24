@@ -1,0 +1,789 @@
+{
+  "id": "orquidea-hydrophila",
+  "nome": "orquídea",
+  "artigo": "a",
+  "cientifico": "Gomesa hydrophila",
+  "grupo": "planta",
+  "emoji": "🌼",
+  "tipo": "surpresa",
+  "outros_nomes": [],
+  "biomas": [
+    "Cerrado"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "SiBBr – Lista Vermelha da Flora (CNCFlora)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045"
+    },
+    "nota": "Pouco Preocupante (LC) na lista do CNCFlora de 2014 (cópia local em fontes/sibbr-cache), com o nome Coppensia hydrophila, sinônimo de G. hydrophila. Não aparece na Portaria MMA 1.783/2026, que lista outras quatro Gomesa (busca na cópia local em texto). Bioma e endemismo: web service da Flora e Funga do Brasil, FB122236 (só Cerrado, não endêmica). Há registros de herbário e do iNaturalist em estados fora da Flora do Brasil (RJ, BA, PE, PB, RS), e ela consta nas listas estaduais do RS via SiBBr (EN em 2002, DD em 2014); os fatos usam só os do DF, GO e MG. Sem nome popular próprio nas fontes."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459960190/large.jpeg",
+      "autor": "Matias Baranzelli",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/256526493",
+      "largura": 1152,
+      "altura": 2048,
+      "descricao": "Haste fina e escura de uma orquídea com três flores amarelas de centro marrom-avermelhado e vários botões fechados. Ao fundo, um campo com capim, uma pedra e neblina."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298934093/large.jpg",
+      "autor": "Reinaldo de Oliveira Elias",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/172221320",
+      "largura": 2048,
+      "altura": 2048,
+      "descricao": "Uma flor de orquídea vista de perto, segurada por dedos, sobre fundo preto. O labelo amarelo, largo, está coberto de gotas de água, e o centro e as pétalas têm manchas marrom-avermelhadas."
+    }
+  ],
+  "inaturalist_taxon_id": 1479928,
+  "fatos": [
+    {
+      "id": "orquidea-hydrophila-01",
+      "categoria": "habitat",
+      "curto": "Botânicos já a encontraram em plena floração em campos úmidos do Cerrado que tinham sido queimados.",
+      "longo": "Uma dessas coletas foi feita em Brasília, em novembro de 2011: campo limpo permanentemente úmido, de solo escuro e argiloso, em área queimada. Outra é da Chapada dos Veadeiros, em Goiás, de abril de 2000, num campo com água na superfície.",
+      "fontes": [
+        {
+          "titulo": "GBIF – herbário da UFMG",
+          "url": "https://www.gbif.org/occurrence/1993815762",
+          "trecho": "Em plena floração [...] Campo limpo inundável (permanentemente úmido). Solo argiloso, profundo, escuro, úmido. Área queimada",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "GBIF – herbário Cenargen",
+          "url": "https://www.gbif.org/occurrence/1095214833",
+          "trecho": "Em campo limpo permanentemente úmido,com água na superfície. Área anteriormente queimada. Em plena floração.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "etiquetas de herbário de Batista & Bianchetti 3177 (DF, 13/11/2011) e Batista 1081 (GO, 23/04/2000); as etiquetas não dizem que o fogo causa a floração"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459960190/large.jpeg",
+          "alt": "Haste fina e escura de uma orquídea com três flores amarelas de centro marrom-avermelhado e vários botões fechados. Ao fundo, um campo com capim, uma pedra e neblina.\n\nFoto: Matias Baranzelli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256526493"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Botânicos já a encontraram em plena floração em campos úmidos do Cerrado que tinham sido queimados.",
+          "resposta": "📚 Fonte: GBIF – herbário da UFMG\nhttps://www.gbif.org/occurrence/1993815762\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Matias Baranzelli (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Botânicos já a encontraram em plena floração em campos úmidos do Cerrado que tinham sido queimados.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma dessas coletas foi feita em Brasília, em novembro de 2011: campo limpo permanentemente úmido, de solo escuro e argiloso, em área queimada. Outra é da Chapada dos Veadeiros, em Goiás, de abril de 2000, num campo com água na superfície.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma dessas coletas foi feita em Brasília, em novembro de 2011: campo limpo permanentemente úmido, de solo escuro e argiloso, em área queimada. Outra é da Chapada dos Veadeiros, em Goiás, de abril de 2000, num campo com água na superfície.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma dessas coletas foi feita em Brasília, em novembro de 2011: campo limpo permanentemente úmido, de solo escuro e argiloso, em área queimada. Outra é da Chapada dos Veadeiros, em Goiás, de abril de 2000, num campo com água na superfície.\n\n📚 Fontes:\nGBIF – herbário da UFMG: https://www.gbif.org/occurrence/1993815762\nGBIF – herbário Cenargen: https://www.gbif.org/occurrence/1095214833\n📷 Matias Baranzelli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-02",
+      "categoria": "habitat",
+      "curto": "Esta orquídea não vive em árvores: cresce no chão e é adaptada a áreas úmidas.",
+      "longo": "Ela aparece como exemplo de planta terrestre numa revisão sobre a subtribo Oncidiinae, grupo de orquídeas que reúne ervas terrestres e epífitas, de encostas bem drenadas a áreas alagadas.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (Oncidiinae)",
+          "url": "https://www.scielo.br/j/abb/a/sM9KqXzy7bjcXtkNyy6m5sF/?lang=en",
+          "trecho": "The terrestrial Gomesa hydrophila, adapted to wetlands",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "legenda da figura 1 e introdução da revisão"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298934093/large.jpg",
+          "alt": "Uma flor de orquídea vista de perto, segurada por dedos, sobre fundo preto. O labelo amarelo, largo, está coberto de gotas de água, e o centro e as pétalas têm manchas marrom-avermelhadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172221320"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Esta orquídea não vive em árvores: cresce no chão e é adaptada a áreas úmidas.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (Oncidiinae)\nhttps://www.scielo.br/j/abb/a/sM9KqXzy7bjcXtkNyy6m5sF/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Esta orquídea não vive em árvores: cresce no chão e é adaptada a áreas úmidas.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela aparece como exemplo de planta terrestre numa revisão sobre a subtribo Oncidiinae, grupo de orquídeas que reúne ervas terrestres e epífitas, de encostas bem drenadas a áreas alagadas.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela aparece como exemplo de planta terrestre numa revisão sobre a subtribo Oncidiinae, grupo de orquídeas que reúne ervas terrestres e epífitas, de encostas bem drenadas a áreas alagadas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela aparece como exemplo de planta terrestre numa revisão sobre a subtribo Oncidiinae, grupo de orquídeas que reúne ervas terrestres e epífitas, de encostas bem drenadas a áreas alagadas.\n\n📚 Fontes:\nActa Botanica Brasilica (Oncidiinae): https://www.scielo.br/j/abb/a/sM9KqXzy7bjcXtkNyy6m5sF/?lang=en\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-03",
+      "categoria": "aparencia",
+      "curto": "Pétalas e sépalas amarelas com pintas castanhas cercam um labelo amarelo.",
+      "longo": "O labelo é a pétala diferente das orquídeas. A descrição é de uma planta coletada em Brasília em 2011, que tinha também um calo marrom-amarelado.",
+      "fontes": [
+        {
+          "titulo": "GBIF – herbário da UFMG",
+          "url": "https://www.gbif.org/occurrence/1993815762",
+          "trecho": "sépalas e pétalas amarelos com pintas castanhas, labelo amarelo, calo marrom-amarelado",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "etiqueta Batista & Bianchetti 3177 (UFMG 161223)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459960190/large.jpeg",
+          "alt": "Haste fina e escura de uma orquídea com três flores amarelas de centro marrom-avermelhado e vários botões fechados. Ao fundo, um campo com capim, uma pedra e neblina.\n\nFoto: Matias Baranzelli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256526493"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pétalas e sépalas amarelas com pintas castanhas cercam um labelo amarelo.",
+          "resposta": "📚 Fonte: GBIF – herbário da UFMG\nhttps://www.gbif.org/occurrence/1993815762\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Matias Baranzelli (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Pétalas e sépalas amarelas com pintas castanhas cercam um labelo amarelo.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O labelo é a pétala diferente das orquídeas. A descrição é de uma planta coletada em Brasília em 2011, que tinha também um calo marrom-amarelado.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O labelo é a pétala diferente das orquídeas. A descrição é de uma planta coletada em Brasília em 2011, que tinha também um calo marrom-amarelado.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O labelo é a pétala diferente das orquídeas. A descrição é de uma planta coletada em Brasília em 2011, que tinha também um calo marrom-amarelado.\n\n📚 Fontes:\nGBIF – herbário da UFMG: https://www.gbif.org/occurrence/1993815762\n📷 Matias Baranzelli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-04",
+      "categoria": "habitat",
+      "curto": "Na Chapada dos Veadeiros, foi achada num campo com água sobre a superfície do solo.",
+      "longo": "O campo, permanentemente úmido, rodeava uma mata de galeria em Teresina de Goiás. O solo era escuro, e a planta tinha flores amarelas. A coleta é de janeiro de 2008.",
+      "fontes": [
+        {
+          "titulo": "GBIF – herbário da UFMG",
+          "url": "https://www.gbif.org/occurrence/1087642683",
+          "trecho": "campo limpo permanentemente úmido [...] Solo hidromórfico, escuro, com água sobre a superfície",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "etiqueta Batista 2387 (UFMG 120068), 04/01/2008"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298934093/large.jpg",
+          "alt": "Uma flor de orquídea vista de perto, segurada por dedos, sobre fundo preto. O labelo amarelo, largo, está coberto de gotas de água, e o centro e as pétalas têm manchas marrom-avermelhadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172221320"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Chapada dos Veadeiros, foi achada num campo com água sobre a superfície do solo.",
+          "resposta": "📚 Fonte: GBIF – herbário da UFMG\nhttps://www.gbif.org/occurrence/1087642683\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Na Chapada dos Veadeiros, foi achada num campo com água sobre a superfície do solo.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O campo, permanentemente úmido, rodeava uma mata de galeria em Teresina de Goiás. O solo era escuro, e a planta tinha flores amarelas. A coleta é de janeiro de 2008.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O campo, permanentemente úmido, rodeava uma mata de galeria em Teresina de Goiás. O solo era escuro, e a planta tinha flores amarelas. A coleta é de janeiro de 2008.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O campo, permanentemente úmido, rodeava uma mata de galeria em Teresina de Goiás. O solo era escuro, e a planta tinha flores amarelas. A coleta é de janeiro de 2008.\n\n📚 Fontes:\nGBIF – herbário da UFMG: https://www.gbif.org/occurrence/1087642683\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-05",
+      "categoria": "aparencia",
+      "curto": "As flores variam tanto que as pétalas podem ser amarelas com pintas ou inteiramente marrons.",
+      "longo": "Numa mesma área da Chapada dos Veadeiros, em 2001, um botânico anotou pétalas e sépalas que iam do marrom completo ao marrom-claro com pintas discretas. O labelo era amarelo.",
+      "fontes": [
+        {
+          "titulo": "GBIF – herbário Cenargen",
+          "url": "https://www.gbif.org/occurrence/1095216805",
+          "trecho": "coloração bastante variável. Sépalos e pétalos desde completamente marrons, a marrom claro com pintas um pouco mais escuras",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "GBIF – herbário da UFMG",
+          "url": "https://www.gbif.org/occurrence/1993815762",
+          "trecho": "sépalas e pétalas amarelos com pintas castanhas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "etiquetas Batista 1219 (GO) e Batista & Bianchetti 3177 (DF)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459960190/large.jpeg",
+          "alt": "Haste fina e escura de uma orquídea com três flores amarelas de centro marrom-avermelhado e vários botões fechados. Ao fundo, um campo com capim, uma pedra e neblina.\n\nFoto: Matias Baranzelli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256526493"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 As flores variam tanto que as pétalas podem ser amarelas com pintas ou inteiramente marrons.",
+          "resposta": "📚 Fonte: GBIF – herbário Cenargen\nhttps://www.gbif.org/occurrence/1095216805\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Matias Baranzelli (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 As flores variam tanto que as pétalas podem ser amarelas com pintas ou inteiramente marrons.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa mesma área da Chapada dos Veadeiros, em 2001, um botânico anotou pétalas e sépalas que iam do marrom completo ao marrom-claro com pintas discretas. O labelo era amarelo.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa mesma área da Chapada dos Veadeiros, em 2001, um botânico anotou pétalas e sépalas que iam do marrom completo ao marrom-claro com pintas discretas. O labelo era amarelo.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Numa mesma área da Chapada dos Veadeiros, em 2001, um botânico anotou pétalas e sépalas que iam do marrom completo ao marrom-claro com pintas discretas. O labelo era amarelo.\n\n📚 Fontes:\nGBIF – herbário Cenargen: https://www.gbif.org/occurrence/1095216805\nGBIF – herbário da UFMG: https://www.gbif.org/occurrence/1993815762\n📷 Matias Baranzelli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-06",
+      "categoria": "curiosidade",
+      "curto": "Um site especializado em orquídeas a apelida de \"o Oncidium que ama a umidade\".",
+      "longo": "O apelido em inglês é \"The Moisture Loving Oncidium\", porque a espécie já foi classificada no gênero Oncidium. O mesmo site conta que ela cresce em brejos e campos brejosos.",
+      "fontes": [
+        {
+          "titulo": "Orchid Species (orchidspecies.com)",
+          "url": "https://orchidspecies.com/onchydrophyllum.htm",
+          "trecho": "The Moisture Loving Oncidium",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página da espécie, ainda com o nome Oncidium hydrophilum | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298934093/large.jpg",
+          "alt": "Uma flor de orquídea vista de perto, segurada por dedos, sobre fundo preto. O labelo amarelo, largo, está coberto de gotas de água, e o centro e as pétalas têm manchas marrom-avermelhadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172221320"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um site especializado em orquídeas a apelida de \"o Oncidium que ama a umidade\".",
+          "resposta": "📚 Fonte: Orchid Species (orchidspecies.com)\nhttps://orchidspecies.com/onchydrophyllum.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Um site especializado em orquídeas a apelida de \"o Oncidium que ama a umidade\".",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O apelido em inglês é \"The Moisture Loving Oncidium\", porque a espécie já foi classificada no gênero Oncidium. O mesmo site conta que ela cresce em brejos e campos brejosos.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O apelido em inglês é \"The Moisture Loving Oncidium\", porque a espécie já foi classificada no gênero Oncidium. O mesmo site conta que ela cresce em brejos e campos brejosos.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O apelido em inglês é \"The Moisture Loving Oncidium\", porque a espécie já foi classificada no gênero Oncidium. O mesmo site conta que ela cresce em brejos e campos brejosos.\n\n📚 Fontes:\nOrchid Species (orchidspecies.com): https://orchidspecies.com/onchydrophyllum.htm\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-07",
+      "categoria": "ciencia",
+      "curto": "Outra suposta espécie de orquídea, a Gomesa chapadensis, hoje é considerada a mesma planta.",
+      "longo": "A Flora e Funga do Brasil lista Gomesa chapadensis entre os sinônimos de Gomesa hydrophila. Na prática, são dois nomes científicos para uma espécie só.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Meneguzzo",
+          "url": "https://floradobrasil.jbrj.gov.br/FB122236",
+          "trecho": "Tem como sinônimo HETEROTIPICO [...] Gomesa chapadensis (V.P.Castro & Campacci) M.W.Chase & N.H.Williams",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "web service v2 do JBRJ, resource_relationship; \"da Chapada\" vem do epíteto chapadensis | validador: saiu \"da Chapada\", inferência tirada só do epíteto"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459960190/large.jpeg",
+          "alt": "Haste fina e escura de uma orquídea com três flores amarelas de centro marrom-avermelhado e vários botões fechados. Ao fundo, um campo com capim, uma pedra e neblina.\n\nFoto: Matias Baranzelli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256526493"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Outra suposta espécie de orquídea, a Gomesa chapadensis, hoje é considerada a mesma planta.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Meneguzzo\nhttps://floradobrasil.jbrj.gov.br/FB122236\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Matias Baranzelli (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Outra suposta espécie de orquídea, a Gomesa chapadensis, hoje é considerada a mesma planta.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A Flora e Funga do Brasil lista Gomesa chapadensis entre os sinônimos de Gomesa hydrophila. Na prática, são dois nomes científicos para uma espécie só.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A Flora e Funga do Brasil lista Gomesa chapadensis entre os sinônimos de Gomesa hydrophila. Na prática, são dois nomes científicos para uma espécie só.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A Flora e Funga do Brasil lista Gomesa chapadensis entre os sinônimos de Gomesa hydrophila. Na prática, são dois nomes científicos para uma espécie só.\n\n📚 Fontes:\nFlora e Funga do Brasil – Meneguzzo: https://floradobrasil.jbrj.gov.br/FB122236\n📷 Matias Baranzelli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-08",
+      "categoria": "aparencia",
+      "curto": "A haste com flores pode chegar a 80 centímetros de altura.",
+      "longo": "A medida vem de plantas coletadas em 1978 num campo muito molhado do Distrito Federal, perto do Núcleo Bandeirante.",
+      "fontes": [
+        {
+          "titulo": "GBIF – herbário da UnB",
+          "url": "https://www.gbif.org/occurrence/1213544625",
+          "trecho": "orchid with inflorescences to 80 cm tall [...] In very wet grassy campo",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "etiqueta Ratter et al. 4293, 11/1978; o orchidspecies.com fala em até 200 cm, usei o valor conservador"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298934093/large.jpg",
+          "alt": "Uma flor de orquídea vista de perto, segurada por dedos, sobre fundo preto. O labelo amarelo, largo, está coberto de gotas de água, e o centro e as pétalas têm manchas marrom-avermelhadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172221320"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A haste com flores pode chegar a 80 centímetros de altura.",
+          "resposta": "📚 Fonte: GBIF – herbário da UnB\nhttps://www.gbif.org/occurrence/1213544625\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 A haste com flores pode chegar a 80 centímetros de altura.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida vem de plantas coletadas em 1978 num campo muito molhado do Distrito Federal, perto do Núcleo Bandeirante.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida vem de plantas coletadas em 1978 num campo muito molhado do Distrito Federal, perto do Núcleo Bandeirante.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida vem de plantas coletadas em 1978 num campo muito molhado do Distrito Federal, perto do Núcleo Bandeirante.\n\n📚 Fontes:\nGBIF – herbário da UnB: https://www.gbif.org/occurrence/1213544625\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-09",
+      "categoria": "ciencia",
+      "curto": "Ela já passou por quatro gêneros: Oncidium, Coppensia, Ampliglossum e, desde 2009, Gomesa.",
+      "longo": "O nome original era Oncidium hydrophilum. A mudança para Gomesa veio com um estudo da subtribo Oncidiinae publicado na revista Annals of Botany.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Meneguzzo",
+          "url": "https://floradobrasil.jbrj.gov.br/FB122236",
+          "trecho": "Tem como sinônimo BASIONIMO [...] Oncidium hydrophilum Barb.Rodr.",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Annals of Botany (Chase et al., 2009)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2720657/",
+          "trecho": "Oncidium hydrophilum Barb.Rodr., Gen. Sp. Orchid. 1: 92. 1877",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "sinônimos no web service do JBRJ; combinação nova em Chase et al. 2009 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459960190/large.jpeg",
+          "alt": "Haste fina e escura de uma orquídea com três flores amarelas de centro marrom-avermelhado e vários botões fechados. Ao fundo, um campo com capim, uma pedra e neblina.\n\nFoto: Matias Baranzelli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256526493"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela já passou por quatro gêneros: Oncidium, Coppensia, Ampliglossum e, desde 2009, Gomesa.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Meneguzzo\nhttps://floradobrasil.jbrj.gov.br/FB122236\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Matias Baranzelli (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Ela já passou por quatro gêneros: Oncidium, Coppensia, Ampliglossum e, desde 2009, Gomesa.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome original era Oncidium hydrophilum. A mudança para Gomesa veio com um estudo da subtribo Oncidiinae publicado na revista Annals of Botany.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome original era Oncidium hydrophilum. A mudança para Gomesa veio com um estudo da subtribo Oncidiinae publicado na revista Annals of Botany.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome original era Oncidium hydrophilum. A mudança para Gomesa veio com um estudo da subtribo Oncidiinae publicado na revista Annals of Botany.\n\n📚 Fontes:\nFlora e Funga do Brasil – Meneguzzo: https://floradobrasil.jbrj.gov.br/FB122236\nAnnals of Botany (Chase et al., 2009): https://pmc.ncbi.nlm.nih.gov/articles/PMC2720657/\n📷 Matias Baranzelli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-10",
+      "categoria": "ciencia",
+      "curto": "Foi um estudo de 2009 que juntou Oncidium brasileiros, como ela, ao gênero Gomesa.",
+      "longo": "Os Oncidium do Brasil formavam um grupo bem sustentado com Gomesa. Segundo os autores, as semelhanças com os outros Oncidium surgiram em separado, ligadas à polinização por abelhas que coletam óleo.",
+      "fontes": [
+        {
+          "titulo": "Annals of Botany (Chase et al., 2009)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2720657/",
+          "trecho": "form a well-supported clade with Gomesa",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Chase et al. 2009 (PMC2720657); Gomesa hydrophila está no tratamento taxonômico"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298934093/large.jpg",
+          "alt": "Uma flor de orquídea vista de perto, segurada por dedos, sobre fundo preto. O labelo amarelo, largo, está coberto de gotas de água, e o centro e as pétalas têm manchas marrom-avermelhadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172221320"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi um estudo de 2009 que juntou Oncidium brasileiros, como ela, ao gênero Gomesa.",
+          "resposta": "📚 Fonte: Annals of Botany (Chase et al., 2009)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2720657/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Foi um estudo de 2009 que juntou Oncidium brasileiros, como ela, ao gênero Gomesa.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os Oncidium do Brasil formavam um grupo bem sustentado com Gomesa. Segundo os autores, as semelhanças com os outros Oncidium surgiram em separado, ligadas à polinização por abelhas que coletam óleo.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os Oncidium do Brasil formavam um grupo bem sustentado com Gomesa. Segundo os autores, as semelhanças com os outros Oncidium surgiram em separado, ligadas à polinização por abelhas que coletam óleo.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os Oncidium do Brasil formavam um grupo bem sustentado com Gomesa. Segundo os autores, as semelhanças com os outros Oncidium surgiram em separado, ligadas à polinização por abelhas que coletam óleo.\n\n📚 Fontes:\nAnnals of Botany (Chase et al., 2009): https://pmc.ncbi.nlm.nih.gov/articles/PMC2720657/\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-11",
+      "categoria": "habitat",
+      "curto": "No Brasil, a flora oficial a registra num só bioma, o Cerrado, em cinco estados e no Distrito Federal.",
+      "longo": "Os estados são Goiás, Minas Gerais, São Paulo, Tocantins e Paraná. A vegetação indicada é o campo limpo. A espécie não é exclusiva do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Meneguzzo",
+          "url": "https://floradobrasil.jbrj.gov.br/FB122236",
+          "trecho": "\"phytogeographicDomain\":[\"Cerrado\"] [...] \"vegetationType\":[\"Campo Limpo\"]",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "web service v2 do JBRJ: DF, GO, MG, SP, TO, PR; Cerrado; não endêmica | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459960190/large.jpeg",
+          "alt": "Haste fina e escura de uma orquídea com três flores amarelas de centro marrom-avermelhado e vários botões fechados. Ao fundo, um campo com capim, uma pedra e neblina.\n\nFoto: Matias Baranzelli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256526493"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a flora oficial a registra num só bioma, o Cerrado, em cinco estados e no Distrito Federal.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Meneguzzo\nhttps://floradobrasil.jbrj.gov.br/FB122236\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Matias Baranzelli (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 No Brasil, a flora oficial a registra num só bioma, o Cerrado, em cinco estados e no Distrito Federal.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os estados são Goiás, Minas Gerais, São Paulo, Tocantins e Paraná. A vegetação indicada é o campo limpo. A espécie não é exclusiva do Brasil.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os estados são Goiás, Minas Gerais, São Paulo, Tocantins e Paraná. A vegetação indicada é o campo limpo. A espécie não é exclusiva do Brasil.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os estados são Goiás, Minas Gerais, São Paulo, Tocantins e Paraná. A vegetação indicada é o campo limpo. A espécie não é exclusiva do Brasil.\n\n📚 Fontes:\nFlora e Funga do Brasil – Meneguzzo: https://floradobrasil.jbrj.gov.br/FB122236\n📷 Matias Baranzelli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-12",
+      "categoria": "conservacao",
+      "curto": "O tipo de lugar onde ela vive está sumindo: o Cerrado perdeu mais de 580 mil hectares de áreas úmidas.",
+      "longo": "A perda de vegetação nativa dessas áreas ocorreu entre 1985 e 2020, e 61% viraram uso agropecuário. Os campos úmidos são protegidos por lei, mas ficam de fora de mapas e licenciamentos.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/campos-umidos-do-cerrado-sao-legalmente-protegidos-mas-estao-esquecidos-na-pratica/55287",
+          "trecho": "entre 1985 e 2020 mais de 580 mil hectares de vegetação nativa em áreas úmidas do Cerrado foram perdidos, 61% deles convertidos para uso agropecuário",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "reportagem de 10/07/2025; não cita esta orquídea; o habitat dela vem das etiquetas de herbário | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298934093/large.jpg",
+          "alt": "Uma flor de orquídea vista de perto, segurada por dedos, sobre fundo preto. O labelo amarelo, largo, está coberto de gotas de água, e o centro e as pétalas têm manchas marrom-avermelhadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172221320"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O tipo de lugar onde ela vive está sumindo: o Cerrado perdeu mais de 580 mil hectares de áreas úmidas.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/campos-umidos-do-cerrado-sao-legalmente-protegidos-mas-estao-esquecidos-na-pratica/55287\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 O tipo de lugar onde ela vive está sumindo: o Cerrado perdeu mais de 580 mil hectares de áreas úmidas.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A perda de vegetação nativa dessas áreas ocorreu entre 1985 e 2020, e 61% viraram uso agropecuário. Os campos úmidos são protegidos por lei, mas ficam de fora de mapas e licenciamentos.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A perda de vegetação nativa dessas áreas ocorreu entre 1985 e 2020, e 61% viraram uso agropecuário. Os campos úmidos são protegidos por lei, mas ficam de fora de mapas e licenciamentos.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A perda de vegetação nativa dessas áreas ocorreu entre 1985 e 2020, e 61% viraram uso agropecuário. Os campos úmidos são protegidos por lei, mas ficam de fora de mapas e licenciamentos.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/campos-umidos-do-cerrado-sao-legalmente-protegidos-mas-estao-esquecidos-na-pratica/55287\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-13",
+      "categoria": "aparencia",
+      "curto": "No Distrito Federal, um botânico anotou que os pseudobulbos dela estavam enterrados.",
+      "longo": "Pseudobulbos são caules engrossados de muitas orquídeas. Em outra coleta, na Chapada dos Veadeiros, eles eram verde-claros e tinham de 3 a 4 centímetros de altura.",
+      "fontes": [
+        {
+          "titulo": "GBIF – herbário HEPH",
+          "url": "https://www.gbif.org/occurrence/4427183411",
+          "trecho": "labelo amarelo e pseudobulbos enterrados",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "GBIF – herbário da UEFS",
+          "url": "https://www.gbif.org/occurrence/1094835173",
+          "trecho": "Bulbos 3 - 4 cm alt, verdes claros",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "etiquetas Salles 1730 (DF, 1990) e Pastore 1806 (GO, 2007)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459960190/large.jpeg",
+          "alt": "Haste fina e escura de uma orquídea com três flores amarelas de centro marrom-avermelhado e vários botões fechados. Ao fundo, um campo com capim, uma pedra e neblina.\n\nFoto: Matias Baranzelli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256526493"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Distrito Federal, um botânico anotou que os pseudobulbos dela estavam enterrados.",
+          "resposta": "📚 Fonte: GBIF – herbário HEPH\nhttps://www.gbif.org/occurrence/4427183411\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Matias Baranzelli (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 No Distrito Federal, um botânico anotou que os pseudobulbos dela estavam enterrados.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pseudobulbos são caules engrossados de muitas orquídeas. Em outra coleta, na Chapada dos Veadeiros, eles eram verde-claros e tinham de 3 a 4 centímetros de altura.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pseudobulbos são caules engrossados de muitas orquídeas. Em outra coleta, na Chapada dos Veadeiros, eles eram verde-claros e tinham de 3 a 4 centímetros de altura.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pseudobulbos são caules engrossados de muitas orquídeas. Em outra coleta, na Chapada dos Veadeiros, eles eram verde-claros e tinham de 3 a 4 centímetros de altura.\n\n📚 Fontes:\nGBIF – herbário HEPH: https://www.gbif.org/occurrence/4427183411\nGBIF – herbário da UEFS: https://www.gbif.org/occurrence/1094835173\n📷 Matias Baranzelli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-14",
+      "categoria": "habitat",
+      "curto": "Também foi encontrada em veredas, em Brasília e em Uberlândia (MG).",
+      "longo": "Em 2008, plantas de cerca de 55 centímetros foram coletadas numa vereda da Floresta Nacional de Brasília. A de Uberlândia é de outubro de 1997.",
+      "fontes": [
+        {
+          "titulo": "GBIF – herbário do IBGE",
+          "url": "https://www.gbif.org/occurrence/4455836040",
+          "trecho": "Erva ca. 55 cm altura. Flor com sépalas marrons e pétalas amarelas. Habitat: Vereda",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "GBIF – herbário da UFU",
+          "url": "https://www.gbif.org/occurrence/1090783184",
+          "trecho": "Vereda.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "etiquetas Munhoz et al. 5379 (FLONA de Brasília, 11/11/2008) e Araújo 1576 (Uberlândia, 20/10/1997)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298934093/large.jpg",
+          "alt": "Uma flor de orquídea vista de perto, segurada por dedos, sobre fundo preto. O labelo amarelo, largo, está coberto de gotas de água, e o centro e as pétalas têm manchas marrom-avermelhadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172221320"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Também foi encontrada em veredas, em Brasília e em Uberlândia (MG).",
+          "resposta": "📚 Fonte: GBIF – herbário do IBGE\nhttps://www.gbif.org/occurrence/4455836040\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Também foi encontrada em veredas, em Brasília e em Uberlândia (MG).",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2008, plantas de cerca de 55 centímetros foram coletadas numa vereda da Floresta Nacional de Brasília. A de Uberlândia é de outubro de 1997.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2008, plantas de cerca de 55 centímetros foram coletadas numa vereda da Floresta Nacional de Brasília. A de Uberlândia é de outubro de 1997.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2008, plantas de cerca de 55 centímetros foram coletadas numa vereda da Floresta Nacional de Brasília. A de Uberlândia é de outubro de 1997.\n\n📚 Fontes:\nGBIF – herbário do IBGE: https://www.gbif.org/occurrence/4455836040\nGBIF – herbário da UFU: https://www.gbif.org/occurrence/1090783184\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-15",
+      "categoria": "conservacao",
+      "curto": "O comércio internacional desta orquídea é controlado: ela está no Apêndice II da CITES.",
+      "longo": "A CITES é a convenção que regula o comércio internacional de espécies silvestres. A lista registra a planta no Brasil e no Paraguai.",
+      "fontes": [
+        {
+          "titulo": "CITES, Apêndice II (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1627933285407",
+          "trecho": "Gomesa hydrophila [...] Current Listing: II [...] Brazil, Paraguay",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "cópia local da lista em fontes/sibbr-cache"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459960190/large.jpeg",
+          "alt": "Haste fina e escura de uma orquídea com três flores amarelas de centro marrom-avermelhado e vários botões fechados. Ao fundo, um campo com capim, uma pedra e neblina.\n\nFoto: Matias Baranzelli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256526493"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O comércio internacional desta orquídea é controlado: ela está no Apêndice II da CITES.",
+          "resposta": "📚 Fonte: CITES, Apêndice II (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1627933285407\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Matias Baranzelli (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 O comércio internacional desta orquídea é controlado: ela está no Apêndice II da CITES.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A CITES é a convenção que regula o comércio internacional de espécies silvestres. A lista registra a planta no Brasil e no Paraguai.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A CITES é a convenção que regula o comércio internacional de espécies silvestres. A lista registra a planta no Brasil e no Paraguai.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A CITES é a convenção que regula o comércio internacional de espécies silvestres. A lista registra a planta no Brasil e no Paraguai.\n\n📚 Fontes:\nCITES, Apêndice II (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1627933285407\n📷 Matias Baranzelli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-16",
+      "categoria": "curiosidade",
+      "curto": "Pode ser abundante num lugar e pouco comum em outro.",
+      "longo": "Em 2004, foi anotada como abundante num campo limpo úmido de Alto Paraíso de Goiás. Em Brasília, em 2011, outros botânicos escreveram \"pouco comum\" na etiqueta da coleta.",
+      "fontes": [
+        {
+          "titulo": "GBIF – herbário HEPH",
+          "url": "https://www.gbif.org/occurrence/4427183407",
+          "trecho": "Abundante, Uso ornamental; Herbácea, flor amarela; Campo limpo úmido",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "GBIF – herbário da UFMG",
+          "url": "https://www.gbif.org/occurrence/1993815762",
+          "trecho": "pouco comum; Campo limpo inundável",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "etiquetas Salles & Jesus 3001B (GO, 19/02/2004) e Batista & Bianchetti 3177 (DF)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298934093/large.jpg",
+          "alt": "Uma flor de orquídea vista de perto, segurada por dedos, sobre fundo preto. O labelo amarelo, largo, está coberto de gotas de água, e o centro e as pétalas têm manchas marrom-avermelhadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172221320"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pode ser abundante num lugar e pouco comum em outro.",
+          "resposta": "📚 Fonte: GBIF – herbário HEPH\nhttps://www.gbif.org/occurrence/4427183407\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Pode ser abundante num lugar e pouco comum em outro.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2004, foi anotada como abundante num campo limpo úmido de Alto Paraíso de Goiás. Em Brasília, em 2011, outros botânicos escreveram \"pouco comum\" na etiqueta da coleta.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2004, foi anotada como abundante num campo limpo úmido de Alto Paraíso de Goiás. Em Brasília, em 2011, outros botânicos escreveram \"pouco comum\" na etiqueta da coleta.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2004, foi anotada como abundante num campo limpo úmido de Alto Paraíso de Goiás. Em Brasília, em 2011, outros botânicos escreveram \"pouco comum\" na etiqueta da coleta.\n\n📚 Fontes:\nGBIF – herbário HEPH: https://www.gbif.org/occurrence/4427183407\nGBIF – herbário da UFMG: https://www.gbif.org/occurrence/1993815762\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-17",
+      "categoria": "ciencia",
+      "curto": "Entre as parentes dela já estudadas, 84,7% são polinizadas por abelhas.",
+      "longo": "O número é de uma revisão de 92 espécies da subtribo Oncidiinae. As demais recebem vespas, beija-flores, borboletas e moscas.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (Oncidiinae)",
+          "url": "https://www.scielo.br/j/abb/a/sM9KqXzy7bjcXtkNyy6m5sF/?lang=en",
+          "trecho": "84.7 % are pollinated by bees, 6.5 % by wasps, 4.3 % by hummingbirds, 3.2 % by butterflies and 3.2 % by flies",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "o dado é da subtribo, não da espécie; o texto diz \"parentes\" | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459960190/large.jpeg",
+          "alt": "Haste fina e escura de uma orquídea com três flores amarelas de centro marrom-avermelhado e vários botões fechados. Ao fundo, um campo com capim, uma pedra e neblina.\n\nFoto: Matias Baranzelli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256526493"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre as parentes dela já estudadas, 84,7% são polinizadas por abelhas.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (Oncidiinae)\nhttps://www.scielo.br/j/abb/a/sM9KqXzy7bjcXtkNyy6m5sF/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Matias Baranzelli (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Entre as parentes dela já estudadas, 84,7% são polinizadas por abelhas.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é de uma revisão de 92 espécies da subtribo Oncidiinae. As demais recebem vespas, beija-flores, borboletas e moscas.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é de uma revisão de 92 espécies da subtribo Oncidiinae. As demais recebem vespas, beija-flores, borboletas e moscas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é de uma revisão de 92 espécies da subtribo Oncidiinae. As demais recebem vespas, beija-flores, borboletas e moscas.\n\n📚 Fontes:\nActa Botanica Brasilica (Oncidiinae): https://www.scielo.br/j/abb/a/sM9KqXzy7bjcXtkNyy6m5sF/?lang=en\n📷 Matias Baranzelli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-18",
+      "categoria": "reproducao",
+      "curto": "Botânicos já a encontraram em plena floração em outubro, novembro, março e abril.",
+      "longo": "São quatro coletas de herbário, feitas entre 1996 e 2011: duas no Distrito Federal, em outubro e novembro, e duas na Chapada dos Veadeiros, em março e abril.",
+      "fontes": [
+        {
+          "titulo": "GBIF – herbário Cenargen",
+          "url": "https://www.gbif.org/occurrence/1095218129",
+          "trecho": "Área com Buritis, anteriormente queimada. Em plena floração.",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "GBIF – herbário da UFMG",
+          "url": "https://www.gbif.org/occurrence/1993815762",
+          "trecho": "Em plena floração",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "GBIF – herbário Cenargen",
+          "url": "https://www.gbif.org/occurrence/1095216805",
+          "trecho": "Em plena floração",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "GBIF – herbário Cenargen",
+          "url": "https://www.gbif.org/occurrence/1095214833",
+          "trecho": "Em plena floração",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "datas das etiquetas: 28/10/1996, 13/11/2011, 25/03/2001 e 23/04/2000; não é um estudo da época de floração"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298934093/large.jpg",
+          "alt": "Uma flor de orquídea vista de perto, segurada por dedos, sobre fundo preto. O labelo amarelo, largo, está coberto de gotas de água, e o centro e as pétalas têm manchas marrom-avermelhadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172221320"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Botânicos já a encontraram em plena floração em outubro, novembro, março e abril.",
+          "resposta": "📚 Fonte: GBIF – herbário Cenargen\nhttps://www.gbif.org/occurrence/1095218129\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Botânicos já a encontraram em plena floração em outubro, novembro, março e abril.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 São quatro coletas de herbário, feitas entre 1996 e 2011: duas no Distrito Federal, em outubro e novembro, e duas na Chapada dos Veadeiros, em março e abril.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 São quatro coletas de herbário, feitas entre 1996 e 2011: duas no Distrito Federal, em outubro e novembro, e duas na Chapada dos Veadeiros, em março e abril.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 São quatro coletas de herbário, feitas entre 1996 e 2011: duas no Distrito Federal, em outubro e novembro, e duas na Chapada dos Veadeiros, em março e abril.\n\n📚 Fontes:\nGBIF – herbário Cenargen: https://www.gbif.org/occurrence/1095218129\nGBIF – herbário da UFMG: https://www.gbif.org/occurrence/1993815762\nGBIF – herbário Cenargen: https://www.gbif.org/occurrence/1095216805\nGBIF – herbário Cenargen: https://www.gbif.org/occurrence/1095214833\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-19",
+      "categoria": "curiosidade",
+      "curto": "Já foi coletada a mais de 1.400 metros de altitude, na Chapada dos Veadeiros.",
+      "longo": "A planta estava a 1.443 metros, na rodovia GO-118, entre Alto Paraíso de Goiás e Teresina de Goiás. Tinha botões amarronzados e labelo amarelo sem manchas.",
+      "fontes": [
+        {
+          "titulo": "GBIF – herbário da UEFS",
+          "url": "https://www.gbif.org/occurrence/1094835173",
+          "trecho": "Botões amarronzados. Labelo amarelo sem manchas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "etiqueta Pastore 1806, 12/03/2007, campo elevation = 1443"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459960190/large.jpeg",
+          "alt": "Haste fina e escura de uma orquídea com três flores amarelas de centro marrom-avermelhado e vários botões fechados. Ao fundo, um campo com capim, uma pedra e neblina.\n\nFoto: Matias Baranzelli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256526493"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Já foi coletada a mais de 1.400 metros de altitude, na Chapada dos Veadeiros.",
+          "resposta": "📚 Fonte: GBIF – herbário da UEFS\nhttps://www.gbif.org/occurrence/1094835173\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Matias Baranzelli (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Já foi coletada a mais de 1.400 metros de altitude, na Chapada dos Veadeiros.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A planta estava a 1.443 metros, na rodovia GO-118, entre Alto Paraíso de Goiás e Teresina de Goiás. Tinha botões amarronzados e labelo amarelo sem manchas.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A planta estava a 1.443 metros, na rodovia GO-118, entre Alto Paraíso de Goiás e Teresina de Goiás. Tinha botões amarronzados e labelo amarelo sem manchas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A planta estava a 1.443 metros, na rodovia GO-118, entre Alto Paraíso de Goiás e Teresina de Goiás. Tinha botões amarronzados e labelo amarelo sem manchas.\n\n📚 Fontes:\nGBIF – herbário da UEFS: https://www.gbif.org/occurrence/1094835173\n📷 Matias Baranzelli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-20",
+      "categoria": "conservacao",
+      "curto": "Há registros dela em áreas protegidas, como o Parque Nacional da Serra da Canastra (MG).",
+      "longo": "Também foi coletada no Parque Estadual da Serra do Cabral (MG) e na Floresta Nacional de Brasília. Na avaliação nacional de 2014, a espécie ficou como Pouco Preocupante.",
+      "fontes": [
+        {
+          "titulo": "GBIF – herbário da UFMG",
+          "url": "https://www.gbif.org/occurrence/1087642672",
+          "trecho": "Erva terrestre, campo limpo permanentemente úmido. [...] Sépalas e pétalas amarelas com máculas avermelhadas",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "GBIF – herbário da Unicamp",
+          "url": "https://www.gbif.org/occurrence/1089114994",
+          "trecho": "Erva terrestre ca. 60cm. Flor amarela.; Campo úmido.",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "CNCFlora – Lista Vermelha (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045",
+          "trecho": "Coppensia hydrophila [...] LC [...] Pouco Preocupante [...] 2014",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "campo locality das etiquetas Batista & Carvalho 2337 e Guarçoni & Scatigna 2042; FLONA na etiqueta Munhoz et al. 5379"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298934093/large.jpg",
+          "alt": "Uma flor de orquídea vista de perto, segurada por dedos, sobre fundo preto. O labelo amarelo, largo, está coberto de gotas de água, e o centro e as pétalas têm manchas marrom-avermelhadas.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/172221320"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Há registros dela em áreas protegidas, como o Parque Nacional da Serra da Canastra (MG).",
+          "resposta": "📚 Fonte: GBIF – herbário da UFMG\nhttps://www.gbif.org/occurrence/1087642672\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Há registros dela em áreas protegidas, como o Parque Nacional da Serra da Canastra (MG).",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Também foi coletada no Parque Estadual da Serra do Cabral (MG) e na Floresta Nacional de Brasília. Na avaliação nacional de 2014, a espécie ficou como Pouco Preocupante.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Também foi coletada no Parque Estadual da Serra do Cabral (MG) e na Floresta Nacional de Brasília. Na avaliação nacional de 2014, a espécie ficou como Pouco Preocupante.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Também foi coletada no Parque Estadual da Serra do Cabral (MG) e na Floresta Nacional de Brasília. Na avaliação nacional de 2014, a espécie ficou como Pouco Preocupante.\n\n📚 Fontes:\nGBIF – herbário da UFMG: https://www.gbif.org/occurrence/1087642672\nGBIF – herbário da Unicamp: https://www.gbif.org/occurrence/1089114994\nCNCFlora – Lista Vermelha (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "orquidea-hydrophila-21",
+      "categoria": "como-ajudar",
+      "curto": "Quer uma orquídea em casa? Pergunte de onde ela veio e não compre plantas tiradas da natureza.",
+      "longo": "A orientação foi divulgada pelo Instituto Nacional da Mata Atlântica e vale para qualquer planta nativa, como orquídeas, bromélias e cactos. A extração pode levar espécies à extinção.",
+      "fontes": [
+        {
+          "titulo": "Instituto Nacional da Mata Atlântica",
+          "url": "https://www.gov.br/inma/pt-br/assuntos/noticias/extracao-ilegal-ameaca-populacoes-naturais-de-plantas-da-mata-atlantica",
+          "trecho": "busque saber a origem e não incentive a extração de plantas da natureza, porque isso pode levar à extinção da espécie",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "orientação geral, não específica desta espécie"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459960190/large.jpeg",
+          "alt": "Haste fina e escura de uma orquídea com três flores amarelas de centro marrom-avermelhado e vários botões fechados. Ao fundo, um campo com capim, uma pedra e neblina.\n\nFoto: Matias Baranzelli (CC BY), via iNaturalist: https://www.inaturalist.org/observations/256526493"
+        },
+        "bluesky": {
+          "principal": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Quer uma orquídea em casa? Pergunte de onde ela veio e não compre plantas tiradas da natureza.",
+          "resposta": "📚 Fonte: Instituto Nacional da Mata Atlântica\nhttps://www.gov.br/inma/pt-br/assuntos/noticias/extracao-ilegal-ameaca-populacoes-naturais-de-plantas-da-mata-atlantica\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1479928\n📷 Matias Baranzelli (CC BY)"
+        },
+        "x": "🌼 Orquídea (Gomesa hydrophila)\n\n💡 Quer uma orquídea em casa? Pergunte de onde ela veio e não compre plantas tiradas da natureza.",
+        "threads": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A orientação foi divulgada pelo Instituto Nacional da Mata Atlântica e vale para qualquer planta nativa, como orquídeas, bromélias e cactos. A extração pode levar espécies à extinção.",
+        "mastodon": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A orientação foi divulgada pelo Instituto Nacional da Mata Atlântica e vale para qualquer planta nativa, como orquídeas, bromélias e cactos. A extração pode levar espécies à extinção.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Orquídea\n🔬 Gomesa hydrophila\n🌳 Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A orientação foi divulgada pelo Instituto Nacional da Mata Atlântica e vale para qualquer planta nativa, como orquídeas, bromélias e cactos. A extração pode levar espécies à extinção.\n\n📚 Fontes:\nInstituto Nacional da Mata Atlântica: https://www.gov.br/inma/pt-br/assuntos/noticias/extracao-ilegal-ameaca-populacoes-naturais-de-plantas-da-mata-atlantica\n📷 Matias Baranzelli (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "ids": {
+    "jbrj": "122236",
+    "inaturalist": 1479928,
+    "wikidata": "Q7092053"
+  }
+}

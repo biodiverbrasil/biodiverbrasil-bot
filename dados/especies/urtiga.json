@@ -1,0 +1,751 @@
+{
+  "id": "urtiga",
+  "nome": "urtiga",
+  "artigo": "a",
+  "cientifico": "Urera caracasana",
+  "grupo": "planta",
+  "emoji": "🌿",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "urtiga-branca",
+    "urtiga-cipó"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não avaliada (NE): Urera caracasana não consta da Portaria GM/MMA 1.783/2026 (busca por \"Urera\" na cópia local do texto) nem da cópia local da lista LC do CNCFlora no SiBBr (fontes/sibbr-cache/drt1565629935045.json). Gaglioti (2010) propôs LC só para o estado de São Paulo. Flora e Funga do Brasil (web service, FB15077): nome aceito, nativa, não endêmica, arbusto ou árvore, domínios Amazônia, Caatinga, Cerrado e Mata Atlântica. A dissertação de Gaglioti diz \"todas as regiões e biomas\"; segui a Flora e Funga. O nome \"urtiga\" vale para várias plantas da família; a base usa para esta, e o Urera baccifera já é o urtigão."
+  },
+  "inaturalist_taxon_id": 286503,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674974397/large.jpg",
+      "autor": "yongestation",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/369523965",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Ramo de urtiga coberto de cachos densos de frutinhos alaranjados, bem pequenos e redondos. Em volta, folhas verdes e largas de várias plantas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121449654/large.jpg",
+      "autor": "João Vitor Oliveira de Souza",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/74331572",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Ramo de urtiga com folhas verdes, enrugadas e de borda serrilhada. Ao longo do galho há cachos de frutinhos entre o laranja e o vermelho."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675723941/large.jpg",
+      "autor": "Fabrício Mil Homens Riella",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/369916859",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Galhos escuros de urtiga com folhas largas e arredondadas, iluminadas por trás. No meio deles, cachos de frutinhos alaranjados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475627678/large.jpeg",
+      "autor": "filipeprates",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/264849777",
+      "largura": 1152,
+      "altura": 2048,
+      "descricao": "Tronco fino de urtiga quase todo encoberto por cachos muito ramificados, de cor verde-amarelada. Ao fundo, a vegetação de uma mata."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "urtiga-01",
+      "categoria": "reproducao",
+      "curto": "Uma única urtiga desta espécie pode produzir mais de 1,5 milhão de sementes por ano.",
+      "longo": "A estimativa foi feita com dez árvores na floresta de Los Tuxtlas, no México. O total por árvore ia de 40 mil a 1,6 milhão de sementes. Cada semente mede menos de 1 milímetro.",
+      "fontes": [
+        {
+          "titulo": "Tree Physiology, 1987 – sementes de Urera caracasana",
+          "url": "https://doi.org/10.1093/treephys/3.4.375",
+          "trecho": "Annual seed production by 10 trees was estimated to range from 0.4 x 10(5) to 1.6 x 10(6) seeds per tree.",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt)",
+          "url": "https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf",
+          "trecho": "sementes 0,5-0,8mm diâm.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tree Physiology, 1987 – sementes de Urera caracasana: Só o resumo foi lido (Europe PMC). Gaglioti, 2010 – Urticaceae de São Paulo (IBt): Trechos da dissertação lidos no PDF."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674974397/large.jpg",
+          "alt": "Ramo de urtiga coberto de cachos densos de frutinhos alaranjados, bem pequenos e redondos. Em volta, folhas verdes e largas de várias plantas.\n\nFoto: yongestation (CC BY), via iNaturalist: https://www.inaturalist.org/observations/369523965"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Uma única urtiga desta espécie pode produzir mais de 1,5 milhão de sementes por ano.",
+          "resposta": "📚 Fonte: Tree Physiology, 1987 – sementes de Urera caracasana\nhttps://doi.org/10.1093/treephys/3.4.375\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 yongestation (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 Uma única urtiga desta espécie pode produzir mais de 1,5 milhão de sementes por ano.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A estimativa foi feita com dez árvores na floresta de Los Tuxtlas, no México. O total por árvore ia de 40 mil a 1,6 milhão de sementes. Cada semente mede menos de 1 milímetro.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A estimativa foi feita com dez árvores na floresta de Los Tuxtlas, no México. O total por árvore ia de 40 mil a 1,6 milhão de sementes. Cada semente mede menos de 1 milímetro.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A estimativa foi feita com dez árvores na floresta de Los Tuxtlas, no México. O total por árvore ia de 40 mil a 1,6 milhão de sementes. Cada semente mede menos de 1 milímetro.\n\n📚 Fontes:\nTree Physiology, 1987 – sementes de Urera caracasana: https://doi.org/10.1093/treephys/3.4.375\nGaglioti, 2010 – Urticaceae de São Paulo (IBt): https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n📷 yongestation (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-02",
+      "categoria": "curiosidade",
+      "curto": "O pelo da urtiga queima porque tem ponta frágil, de silicatos: ela quebra ao toque e solta o líquido.",
+      "longo": "Só o ápice é quebradiço; a base do pelo é lignificada, como madeira. Na espécie Urera caracasana, esses pelos ficam nas duas faces da folha.",
+      "fontes": [
+        {
+          "titulo": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt)",
+          "url": "https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf",
+          "trecho": "o ápice é frágil e ao ser encostado rompe-se, liberando o líquido urente",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos da dissertação lidos no PDF."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121449654/large.jpg",
+          "alt": "Ramo de urtiga com folhas verdes, enrugadas e de borda serrilhada. Ao longo do galho há cachos de frutinhos entre o laranja e o vermelho.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/74331572"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O pelo da urtiga queima porque tem ponta frágil, de silicatos: ela quebra ao toque e solta o líquido.",
+          "resposta": "📚 Fonte: Gaglioti, 2010 – Urticaceae de São Paulo (IBt)\nhttps://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 O pelo da urtiga queima porque tem ponta frágil, de silicatos: ela quebra ao toque e solta o líquido.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Só o ápice é quebradiço; a base do pelo é lignificada, como madeira. Na espécie Urera caracasana, esses pelos ficam nas duas faces da folha.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Só o ápice é quebradiço; a base do pelo é lignificada, como madeira. Na espécie Urera caracasana, esses pelos ficam nas duas faces da folha.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Só o ápice é quebradiço; a base do pelo é lignificada, como madeira. Na espécie Urera caracasana, esses pelos ficam nas duas faces da folha.\n\n📚 Fontes:\nGaglioti, 2010 – Urticaceae de São Paulo (IBt): https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-03",
+      "categoria": "papel-ecologico",
+      "curto": "No México, 15 espécies de aves visitaram esta urtiga e espalharam as suas sementes.",
+      "longo": "Havia aves que moram na região e aves migratórias. O estudo foi feito na floresta tropical de Los Tuxtlas, no estado de Veracruz.",
+      "fontes": [
+        {
+          "titulo": "Tree Physiology, 1987 – sementes de Urera caracasana",
+          "url": "https://doi.org/10.1093/treephys/3.4.375",
+          "trecho": "Fifteen species of resident and migratory birds were observed to visit the plants and disperse the seeds.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Só o resumo foi lido (Europe PMC)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675723941/large.jpg",
+          "alt": "Galhos escuros de urtiga com folhas largas e arredondadas, iluminadas por trás. No meio deles, cachos de frutinhos alaranjados.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/369916859"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No México, 15 espécies de aves visitaram esta urtiga e espalharam as suas sementes.",
+          "resposta": "📚 Fonte: Tree Physiology, 1987 – sementes de Urera caracasana\nhttps://doi.org/10.1093/treephys/3.4.375\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 No México, 15 espécies de aves visitaram esta urtiga e espalharam as suas sementes.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Havia aves que moram na região e aves migratórias. O estudo foi feito na floresta tropical de Los Tuxtlas, no estado de Veracruz.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Havia aves que moram na região e aves migratórias. O estudo foi feito na floresta tropical de Los Tuxtlas, no estado de Veracruz.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Havia aves que moram na região e aves migratórias. O estudo foi feito na floresta tropical de Los Tuxtlas, no estado de Veracruz.\n\n📚 Fontes:\nTree Physiology, 1987 – sementes de Urera caracasana: https://doi.org/10.1093/treephys/3.4.375\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-04",
+      "categoria": "ciencia",
+      "curto": "A urtiga teve o maior teor de vitamina C entre seis plantas alimentícias da Amazônia comparadas num estudo.",
+      "longo": "Foram 101 miligramas de ácido ascórbico por 100 gramas de planta fresca. As seis são plantas alimentícias não convencionais, as PANC. Isso não é convite para provar: os pelos dela queimam a pele.",
+      "fontes": [
+        {
+          "titulo": "European Food Research and Technology, 2026",
+          "url": "https://doi.org/10.1007/s00217-026-05307-1",
+          "trecho": "U. caracasana exhibited the highest ascorbic acid content (101.43 mg·100 g⁻¹ FW)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Só o resumo foi lido (Europe PMC). O resumo não diz que parte da planta foi analisada."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475627678/large.jpeg",
+          "alt": "Tronco fino de urtiga quase todo encoberto por cachos muito ramificados, de cor verde-amarelada. Ao fundo, a vegetação de uma mata.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/264849777"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A urtiga teve o maior teor de vitamina C entre seis plantas alimentícias da Amazônia comparadas num estudo.",
+          "resposta": "📚 Fonte: European Food Research and Technology, 2026\nhttps://doi.org/10.1007/s00217-026-05307-1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 filipeprates (CC0)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 A urtiga teve o maior teor de vitamina C entre seis plantas alimentícias da Amazônia comparadas num estudo.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Foram 101 miligramas de ácido ascórbico por 100 gramas de planta fresca. As seis são plantas alimentícias não convencionais, as PANC. Isso não é convite para provar: os pelos dela queimam a pele.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Foram 101 miligramas de ácido ascórbico por 100 gramas de planta fresca. As seis são plantas alimentícias não convencionais, as PANC. Isso não é convite para provar: os pelos dela queimam a pele.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Foram 101 miligramas de ácido ascórbico por 100 gramas de planta fresca. As seis são plantas alimentícias não convencionais, as PANC. Isso não é convite para provar: os pelos dela queimam a pele.\n\n📚 Fontes:\nEuropean Food Research and Technology, 2026: https://doi.org/10.1007/s00217-026-05307-1\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-05",
+      "categoria": "aparencia",
+      "curto": "O \"frutinho\" alaranjado da urtiga é a flor que engordou: a parte carnosa vem do perigônio, não do fruto.",
+      "longo": "O perigônio é o conjunto de peças que envolve a flor. Na maturação, ele fica carnoso e laranja e cobre o fruto verdadeiro, seco e com cerca de 1 milímetro.",
+      "fontes": [
+        {
+          "titulo": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt)",
+          "url": "https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf",
+          "trecho": "perigônio carnoso alaranjado na maturação, 1,5-2,8x1,2-2,4mm",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos da dissertação lidos no PDF. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674974397/large.jpg",
+          "alt": "Ramo de urtiga coberto de cachos densos de frutinhos alaranjados, bem pequenos e redondos. Em volta, folhas verdes e largas de várias plantas.\n\nFoto: yongestation (CC BY), via iNaturalist: https://www.inaturalist.org/observations/369523965"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O \"frutinho\" alaranjado da urtiga é a flor que engordou: a parte carnosa vem do perigônio, não do fruto.",
+          "resposta": "📚 Fonte: Gaglioti, 2010 – Urticaceae de São Paulo (IBt)\nhttps://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 yongestation (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 O \"frutinho\" alaranjado da urtiga é a flor que engordou: a parte carnosa vem do perigônio, não do fruto.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O perigônio é o conjunto de peças que envolve a flor. Na maturação, ele fica carnoso e laranja e cobre o fruto verdadeiro, seco e com cerca de 1 milímetro.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O perigônio é o conjunto de peças que envolve a flor. Na maturação, ele fica carnoso e laranja e cobre o fruto verdadeiro, seco e com cerca de 1 milímetro.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O perigônio é o conjunto de peças que envolve a flor. Na maturação, ele fica carnoso e laranja e cobre o fruto verdadeiro, seco e com cerca de 1 milímetro.\n\n📚 Fontes:\nGaglioti, 2010 – Urticaceae de São Paulo (IBt): https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n📷 yongestation (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-06",
+      "categoria": "reproducao",
+      "curto": "A semente da urtiga espera por luz: precisa de ao menos 4 horas por dia sem a sombra da copa para germinar logo.",
+      "longo": "Sob uma pequena abertura na copa, a maioria germinou em duas semanas. Na sombra da floresta, foi bem mais lento e não passou de 40%. O experimento foi feito no México.",
+      "fontes": [
+        {
+          "titulo": "Tree Physiology, 1987 – sementes de Urera caracasana",
+          "url": "https://doi.org/10.1093/treephys/3.4.375",
+          "trecho": "A minimum of 4 h daily exposure to unfiltered natural light was required for rapid germination in the forest.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Só o resumo foi lido (Europe PMC)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121449654/large.jpg",
+          "alt": "Ramo de urtiga com folhas verdes, enrugadas e de borda serrilhada. Ao longo do galho há cachos de frutinhos entre o laranja e o vermelho.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/74331572"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A semente da urtiga espera por luz: precisa de ao menos 4 horas por dia sem a sombra da copa para germinar logo.",
+          "resposta": "📚 Fonte: Tree Physiology, 1987 – sementes de Urera caracasana\nhttps://doi.org/10.1093/treephys/3.4.375\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 A semente da urtiga espera por luz: precisa de ao menos 4 horas por dia sem a sombra da copa para germinar logo.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Sob uma pequena abertura na copa, a maioria germinou em duas semanas. Na sombra da floresta, foi bem mais lento e não passou de 40%. O experimento foi feito no México.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Sob uma pequena abertura na copa, a maioria germinou em duas semanas. Na sombra da floresta, foi bem mais lento e não passou de 40%. O experimento foi feito no México.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Sob uma pequena abertura na copa, a maioria germinou em duas semanas. Na sombra da floresta, foi bem mais lento e não passou de 40%. O experimento foi feito no México.\n\n📚 Fontes:\nTree Physiology, 1987 – sementes de Urera caracasana: https://doi.org/10.1093/treephys/3.4.375\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-07",
+      "categoria": "cultura",
+      "curto": "Apesar dos pelos que ardem, esta urtiga é plantada como cerca viva em muitas regiões da América tropical.",
+      "longo": "Os pelos desencorajam quem tenta passar. Quando a cerca fica alta demais, é podada e rebrota com ramos longos e retos. Ela também aparece em quintais maias do leste do Yucatán, no México.",
+      "fontes": [
+        {
+          "titulo": "Useful Tropical Plants – Urera caracasana",
+          "url": "https://tropical.theferns.info/viewtropical.php?id=Urera+caracasana",
+          "trecho": "With its stinging hairs to discourage intrusion, the plant is commonly used as a hedge.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha lida."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675723941/large.jpg",
+          "alt": "Galhos escuros de urtiga com folhas largas e arredondadas, iluminadas por trás. No meio deles, cachos de frutinhos alaranjados.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/369916859"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Apesar dos pelos que ardem, esta urtiga é plantada como cerca viva em muitas regiões da América tropical.",
+          "resposta": "📚 Fonte: Useful Tropical Plants – Urera caracasana\nhttps://tropical.theferns.info/viewtropical.php?id=Urera+caracasana\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 Apesar dos pelos que ardem, esta urtiga é plantada como cerca viva em muitas regiões da América tropical.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os pelos desencorajam quem tenta passar. Quando a cerca fica alta demais, é podada e rebrota com ramos longos e retos. Ela também aparece em quintais maias do leste do Yucatán, no México.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os pelos desencorajam quem tenta passar. Quando a cerca fica alta demais, é podada e rebrota com ramos longos e retos. Ela também aparece em quintais maias do leste do Yucatán, no México.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os pelos desencorajam quem tenta passar. Quando a cerca fica alta demais, é podada e rebrota com ramos longos e retos. Ela também aparece em quintais maias do leste do Yucatán, no México.\n\n📚 Fontes:\nUseful Tropical Plants – Urera caracasana: https://tropical.theferns.info/viewtropical.php?id=Urera+caracasana\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-08",
+      "categoria": "papel-ecologico",
+      "curto": "A urtiga é uma árvore pioneira: cresce rápido e ocupa as clareiras abertas na floresta.",
+      "longo": "Espécies pioneiras são as primeiras a chegar quando uma árvore cai e deixa a luz entrar. O comportamento foi descrito numa floresta tropical do México.",
+      "fontes": [
+        {
+          "titulo": "Tree Physiology, 1987 – sementes de Urera caracasana",
+          "url": "https://doi.org/10.1093/treephys/3.4.375",
+          "trecho": "a small, fast-growing evergreen pioneer tree which colonizes openings in the tropical rain forest",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Só o resumo foi lido (Europe PMC). A definição de pioneira é conhecimento geral."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475627678/large.jpeg",
+          "alt": "Tronco fino de urtiga quase todo encoberto por cachos muito ramificados, de cor verde-amarelada. Ao fundo, a vegetação de uma mata.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/264849777"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A urtiga é uma árvore pioneira: cresce rápido e ocupa as clareiras abertas na floresta.",
+          "resposta": "📚 Fonte: Tree Physiology, 1987 – sementes de Urera caracasana\nhttps://doi.org/10.1093/treephys/3.4.375\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 filipeprates (CC0)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 A urtiga é uma árvore pioneira: cresce rápido e ocupa as clareiras abertas na floresta.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Espécies pioneiras são as primeiras a chegar quando uma árvore cai e deixa a luz entrar. O comportamento foi descrito numa floresta tropical do México.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Espécies pioneiras são as primeiras a chegar quando uma árvore cai e deixa a luz entrar. O comportamento foi descrito numa floresta tropical do México.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Espécies pioneiras são as primeiras a chegar quando uma árvore cai e deixa a luz entrar. O comportamento foi descrito numa floresta tropical do México.\n\n📚 Fontes:\nTree Physiology, 1987 – sementes de Urera caracasana: https://doi.org/10.1093/treephys/3.4.375\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-09",
+      "categoria": "curiosidade",
+      "curto": "A urtiga arde bem menos que o urtigão, seu parente próximo: a dor é passageira.",
+      "longo": "O urtigão é a Urera baccifera, do mesmo gênero. A comparação é de uma ficha sobre plantas tropicais úteis, que por isso a considera menos eficiente como cerca do que o urtigão.",
+      "fontes": [
+        {
+          "titulo": "Useful Tropical Plants – Urera caracasana",
+          "url": "https://tropical.theferns.info/viewtropical.php?id=Urera+caracasana",
+          "trecho": "the pain produced is ephemeral and not nearly so severe as that of the related Urera baccifera",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha lida."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674974397/large.jpg",
+          "alt": "Ramo de urtiga coberto de cachos densos de frutinhos alaranjados, bem pequenos e redondos. Em volta, folhas verdes e largas de várias plantas.\n\nFoto: yongestation (CC BY), via iNaturalist: https://www.inaturalist.org/observations/369523965"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A urtiga arde bem menos que o urtigão, seu parente próximo: a dor é passageira.",
+          "resposta": "📚 Fonte: Useful Tropical Plants – Urera caracasana\nhttps://tropical.theferns.info/viewtropical.php?id=Urera+caracasana\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 yongestation (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 A urtiga arde bem menos que o urtigão, seu parente próximo: a dor é passageira.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O urtigão é a Urera baccifera, do mesmo gênero. A comparação é de uma ficha sobre plantas tropicais úteis, que por isso a considera menos eficiente como cerca do que o urtigão.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O urtigão é a Urera baccifera, do mesmo gênero. A comparação é de uma ficha sobre plantas tropicais úteis, que por isso a considera menos eficiente como cerca do que o urtigão.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O urtigão é a Urera baccifera, do mesmo gênero. A comparação é de uma ficha sobre plantas tropicais úteis, que por isso a considera menos eficiente como cerca do que o urtigão.\n\n📚 Fontes:\nUseful Tropical Plants – Urera caracasana: https://tropical.theferns.info/viewtropical.php?id=Urera+caracasana\n📷 yongestation (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-10",
+      "categoria": "ciencia",
+      "curto": "Cada folha da urtiga dura cerca de três meses, e a planta não para de fazer folhas novas na estação das chuvas.",
+      "longo": "No Panamá, a vida média foi de 93 dias. A capacidade de fazer fotossíntese diminui conforme a folha envelhece, mas mais devagar que na embaúba estudada ao lado.",
+      "fontes": [
+        {
+          "titulo": "American Journal of Botany, 2002 – idade das folhas",
+          "url": "https://doi.org/10.3732/ajb.89.12.1925",
+          "trecho": "These species continuously produce short-lived leaves (74 and 93 d, respectively) during the rainy season",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Só o resumo foi lido (Europe PMC). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121449654/large.jpg",
+          "alt": "Ramo de urtiga com folhas verdes, enrugadas e de borda serrilhada. Ao longo do galho há cachos de frutinhos entre o laranja e o vermelho.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/74331572"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Cada folha da urtiga dura cerca de três meses, e a planta não para de fazer folhas novas na estação das chuvas.",
+          "resposta": "📚 Fonte: American Journal of Botany, 2002 – idade das folhas\nhttps://doi.org/10.3732/ajb.89.12.1925\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 Cada folha da urtiga dura cerca de três meses, e a planta não para de fazer folhas novas na estação das chuvas.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Panamá, a vida média foi de 93 dias. A capacidade de fazer fotossíntese diminui conforme a folha envelhece, mas mais devagar que na embaúba estudada ao lado.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Panamá, a vida média foi de 93 dias. A capacidade de fazer fotossíntese diminui conforme a folha envelhece, mas mais devagar que na embaúba estudada ao lado.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Panamá, a vida média foi de 93 dias. A capacidade de fazer fotossíntese diminui conforme a folha envelhece, mas mais devagar que na embaúba estudada ao lado.\n\n📚 Fontes:\nAmerican Journal of Botany, 2002 – idade das folhas: https://doi.org/10.3732/ajb.89.12.1925\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-11",
+      "categoria": "cultura",
+      "curto": "Povos indígenas do Brasil usam a fibra de urtigas do gênero Urera para fazer papel, cordas e tecidos.",
+      "longo": "O gênero tem cerca de 35 espécies, cinco delas no Brasil. No caso da Urera caracasana, uma ficha de plantas úteis cita a fibra forte da casca, usada em redes e em roupas tradicionais.",
+      "fontes": [
+        {
+          "titulo": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt)",
+          "url": "https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf",
+          "trecho": "Os indígenas no Brasil utilizam as fibras de Urera para fabricação de papel, cordas e tecidos",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Useful Tropical Plants – Urera caracasana",
+          "url": "https://tropical.theferns.info/viewtropical.php?id=Urera+caracasana",
+          "trecho": "A strong fibre is obtained from the bark. It is used to make nets",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt): Trechos da dissertação lidos no PDF. Useful Tropical Plants – Urera caracasana: Ficha lida."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675723941/large.jpg",
+          "alt": "Galhos escuros de urtiga com folhas largas e arredondadas, iluminadas por trás. No meio deles, cachos de frutinhos alaranjados.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/369916859"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Povos indígenas do Brasil usam a fibra de urtigas do gênero Urera para fazer papel, cordas e tecidos.",
+          "resposta": "📚 Fonte: Gaglioti, 2010 – Urticaceae de São Paulo (IBt)\nhttps://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 Povos indígenas do Brasil usam a fibra de urtigas do gênero Urera para fazer papel, cordas e tecidos.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O gênero tem cerca de 35 espécies, cinco delas no Brasil. No caso da Urera caracasana, uma ficha de plantas úteis cita a fibra forte da casca, usada em redes e em roupas tradicionais.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O gênero tem cerca de 35 espécies, cinco delas no Brasil. No caso da Urera caracasana, uma ficha de plantas úteis cita a fibra forte da casca, usada em redes e em roupas tradicionais.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O gênero tem cerca de 35 espécies, cinco delas no Brasil. No caso da Urera caracasana, uma ficha de plantas úteis cita a fibra forte da casca, usada em redes e em roupas tradicionais.\n\n📚 Fontes:\nGaglioti, 2010 – Urticaceae de São Paulo (IBt): https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\nUseful Tropical Plants – Urera caracasana: https://tropical.theferns.info/viewtropical.php?id=Urera+caracasana\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-12",
+      "categoria": "ciencia",
+      "curto": "O \"caracasana\" do nome científico da urtiga vem de Caracas: a planta descrita em 1798 era de lá.",
+      "longo": "O botânico Jacquin a descreveu e ilustrou como Urtica caracasana. A dissertação que conta essa história chama as ilustrações dele de belíssimas.",
+      "fontes": [
+        {
+          "titulo": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt)",
+          "url": "https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf",
+          "trecho": "Jacquin (1798) baseado em uma coleta proveniente de Caracas (Venezuela) descreveu e ilustrou Urtica caracasana",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos da dissertação lidos no PDF."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475627678/large.jpeg",
+          "alt": "Tronco fino de urtiga quase todo encoberto por cachos muito ramificados, de cor verde-amarelada. Ao fundo, a vegetação de uma mata.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/264849777"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O \"caracasana\" do nome científico da urtiga vem de Caracas: a planta descrita em 1798 era de lá.",
+          "resposta": "📚 Fonte: Gaglioti, 2010 – Urticaceae de São Paulo (IBt)\nhttps://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 filipeprates (CC0)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 O \"caracasana\" do nome científico da urtiga vem de Caracas: a planta descrita em 1798 era de lá.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O botânico Jacquin a descreveu e ilustrou como Urtica caracasana. A dissertação que conta essa história chama as ilustrações dele de belíssimas.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O botânico Jacquin a descreveu e ilustrou como Urtica caracasana. A dissertação que conta essa história chama as ilustrações dele de belíssimas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O botânico Jacquin a descreveu e ilustrou como Urtica caracasana. A dissertação que conta essa história chama as ilustrações dele de belíssimas.\n\n📚 Fontes:\nGaglioti, 2010 – Urticaceae de São Paulo (IBt): https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-13",
+      "categoria": "aparencia",
+      "curto": "Na mesma urtiga há folhas de formatos diferentes: as jovens da ponta têm a base em forma de coração.",
+      "longo": "As outras folhas do ramo têm a base arredondada. O nome disso é anisofilia. A variação é tanta que um botânico do século 19 chegou a descrever quatro variedades da espécie.",
+      "fontes": [
+        {
+          "titulo": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt)",
+          "url": "https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf",
+          "trecho": "As folhas jovens do ápice apresentam a base cordada, enquanto as folhas de outras partes do ramo apresentam a base arredondada",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos da dissertação lidos no PDF."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674974397/large.jpg",
+          "alt": "Ramo de urtiga coberto de cachos densos de frutinhos alaranjados, bem pequenos e redondos. Em volta, folhas verdes e largas de várias plantas.\n\nFoto: yongestation (CC BY), via iNaturalist: https://www.inaturalist.org/observations/369523965"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na mesma urtiga há folhas de formatos diferentes: as jovens da ponta têm a base em forma de coração.",
+          "resposta": "📚 Fonte: Gaglioti, 2010 – Urticaceae de São Paulo (IBt)\nhttps://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 yongestation (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 Na mesma urtiga há folhas de formatos diferentes: as jovens da ponta têm a base em forma de coração.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As outras folhas do ramo têm a base arredondada. O nome disso é anisofilia. A variação é tanta que um botânico do século 19 chegou a descrever quatro variedades da espécie.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As outras folhas do ramo têm a base arredondada. O nome disso é anisofilia. A variação é tanta que um botânico do século 19 chegou a descrever quatro variedades da espécie.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As outras folhas do ramo têm a base arredondada. O nome disso é anisofilia. A variação é tanta que um botânico do século 19 chegou a descrever quatro variedades da espécie.\n\n📚 Fontes:\nGaglioti, 2010 – Urticaceae de São Paulo (IBt): https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n📷 yongestation (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-14",
+      "categoria": "conservacao",
+      "curto": "A urtiga não está na lista nacional da flora ameaçada, e em São Paulo foi proposta como Pouco Preocupante.",
+      "longo": "A proposta para São Paulo é de uma dissertação do Instituto de Botânica, de 2010. A espécie tem distribuição ampla: há registros em 22 unidades da federação.",
+      "fontes": [
+        {
+          "titulo": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt)",
+          "url": "https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf",
+          "trecho": "Categoria de conservação proposta: LC (SP).",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf",
+          "trecho": "Lista Nacional Oficial de Espécies da Flora Ameaçadas de Extinção",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil – Gaglioti, A.L.; Suchoronczek, A.",
+          "url": "https://floradobrasil.jbrj.gov.br/FB15077",
+          "trecho": "locationid: BR-MT, BR-SE, BR-PE, BR-SC, BR-RR, BR-SP, BR-MA, BR-MS, BR-ES, BR-AM, BR-TO, BR-PR, BR-PA, BR-BA, BR-AL, BR-CE, BR-RO, BR-GO, BR-RJ, BR-PI, BR-AC, BR-MG",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt): Trechos da dissertação lidos no PDF. Portaria GM/MMA 1.783/2026: Busca no texto do PDF. Busca por \"Urera\": nenhum resultado. As 22 UFs vêm da Flora e Funga do Brasil (web service, FB15077). | validador: acrescentada a fonte das 22 unidades da federação (contagem no web service do JBRJ)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121449654/large.jpg",
+          "alt": "Ramo de urtiga com folhas verdes, enrugadas e de borda serrilhada. Ao longo do galho há cachos de frutinhos entre o laranja e o vermelho.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/74331572"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A urtiga não está na lista nacional da flora ameaçada, e em São Paulo foi proposta como Pouco Preocupante.",
+          "resposta": "📚 Fonte: Gaglioti, 2010 – Urticaceae de São Paulo (IBt)\nhttps://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 A urtiga não está na lista nacional da flora ameaçada, e em São Paulo foi proposta como Pouco Preocupante.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A proposta para São Paulo é de uma dissertação do Instituto de Botânica, de 2010. A espécie tem distribuição ampla: há registros em 22 unidades da federação.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A proposta para São Paulo é de uma dissertação do Instituto de Botânica, de 2010. A espécie tem distribuição ampla: há registros em 22 unidades da federação.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A proposta para São Paulo é de uma dissertação do Instituto de Botânica, de 2010. A espécie tem distribuição ampla: há registros em 22 unidades da federação.\n\n📚 Fontes:\nGaglioti, 2010 – Urticaceae de São Paulo (IBt): https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\nFlora e Funga do Brasil – Gaglioti, A.L.; Suchoronczek, A.: https://floradobrasil.jbrj.gov.br/FB15077\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-15",
+      "categoria": "curiosidade",
+      "curto": "No Panamá, a urtiga perde todas as folhas na seca e guarda energia nos ramos para recomeçar.",
+      "longo": "As reservas de açúcares e amido na madeira dos ramos variaram quatro vezes ao longo do ano e passaram de 25% no pico. O máximo foi na seca, e o mínimo, nas chuvas.",
+      "fontes": [
+        {
+          "titulo": "Oecologia, 2002 – reservas em árvores do Panamá",
+          "url": "https://doi.org/10.1007/s00442-002-0888-6",
+          "trecho": "a 4-fold difference was observed between dry season maxima and wet season minima in branch wood tissue",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Só o resumo foi lido (Europe PMC). O resumo chama a planta de \"fully drought-deciduous\". No México, outro estudo a descreve como sempre-verde."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675723941/large.jpg",
+          "alt": "Galhos escuros de urtiga com folhas largas e arredondadas, iluminadas por trás. No meio deles, cachos de frutinhos alaranjados.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/369916859"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Panamá, a urtiga perde todas as folhas na seca e guarda energia nos ramos para recomeçar.",
+          "resposta": "📚 Fonte: Oecologia, 2002 – reservas em árvores do Panamá\nhttps://doi.org/10.1007/s00442-002-0888-6\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 No Panamá, a urtiga perde todas as folhas na seca e guarda energia nos ramos para recomeçar.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As reservas de açúcares e amido na madeira dos ramos variaram quatro vezes ao longo do ano e passaram de 25% no pico. O máximo foi na seca, e o mínimo, nas chuvas.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As reservas de açúcares e amido na madeira dos ramos variaram quatro vezes ao longo do ano e passaram de 25% no pico. O máximo foi na seca, e o mínimo, nas chuvas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As reservas de açúcares e amido na madeira dos ramos variaram quatro vezes ao longo do ano e passaram de 25% no pico. O máximo foi na seca, e o mínimo, nas chuvas.\n\n📚 Fontes:\nOecologia, 2002 – reservas em árvores do Panamá: https://doi.org/10.1007/s00442-002-0888-6\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-16",
+      "categoria": "reproducao",
+      "curto": "A urtiga costuma ter plantas macho e plantas fêmea separadas; é raro uma só ter os dois tipos de flor.",
+      "longo": "Nas fêmeas, as flores ficam em cachos simétricos e muito ramificados, de 4 a 10 centímetros, que vão do verde ao alaranjado. Nos machos, formam bolinhas amareladas nas pontas.",
+      "fontes": [
+        {
+          "titulo": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt)",
+          "url": "https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf",
+          "trecho": "Arbustos a árvores dióicos, raro monóicos, 2-8m",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos da dissertação lidos no PDF."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475627678/large.jpeg",
+          "alt": "Tronco fino de urtiga quase todo encoberto por cachos muito ramificados, de cor verde-amarelada. Ao fundo, a vegetação de uma mata.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/264849777"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A urtiga costuma ter plantas macho e plantas fêmea separadas; é raro uma só ter os dois tipos de flor.",
+          "resposta": "📚 Fonte: Gaglioti, 2010 – Urticaceae de São Paulo (IBt)\nhttps://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 filipeprates (CC0)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 A urtiga costuma ter plantas macho e plantas fêmea separadas; é raro uma só ter os dois tipos de flor.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Nas fêmeas, as flores ficam em cachos simétricos e muito ramificados, de 4 a 10 centímetros, que vão do verde ao alaranjado. Nos machos, formam bolinhas amareladas nas pontas.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Nas fêmeas, as flores ficam em cachos simétricos e muito ramificados, de 4 a 10 centímetros, que vão do verde ao alaranjado. Nos machos, formam bolinhas amareladas nas pontas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Nas fêmeas, as flores ficam em cachos simétricos e muito ramificados, de 4 a 10 centímetros, que vão do verde ao alaranjado. Nos machos, formam bolinhas amareladas nas pontas.\n\n📚 Fontes:\nGaglioti, 2010 – Urticaceae de São Paulo (IBt): https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-17",
+      "categoria": "habitat",
+      "curto": "Esta urtiga vai do México à Argentina, do nível do mar até 2.300 metros de altitude.",
+      "longo": "No Brasil, vive no interior da mata e em locais úmidos, em florestas da Amazônia e da Mata Atlântica e também na restinga e nas matas de beira de rio.",
+      "fontes": [
+        {
+          "titulo": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt)",
+          "url": "https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf",
+          "trecho": "ocorrendo desde o México, América Central até a Argentina, em florestas pluviais e florestas de pinheiros, desde o nível do mar até 2300m",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil – Gaglioti, A.L.; Suchoronczek, A.",
+          "url": "https://floradobrasil.jbrj.gov.br/FB15077",
+          "trecho": "\"phytogeographicDomain\":[\"Amazônia\",\"Caatinga\",\"Cerrado\",\"Mata Atlântica\"]",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt): Trechos da dissertação lidos no PDF. Flora e Funga do Brasil – Gaglioti, A.L.; Suchoronczek, A.: Conferido no web service do JBRJ. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674974397/large.jpg",
+          "alt": "Ramo de urtiga coberto de cachos densos de frutinhos alaranjados, bem pequenos e redondos. Em volta, folhas verdes e largas de várias plantas.\n\nFoto: yongestation (CC BY), via iNaturalist: https://www.inaturalist.org/observations/369523965"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Esta urtiga vai do México à Argentina, do nível do mar até 2.300 metros de altitude.",
+          "resposta": "📚 Fonte: Gaglioti, 2010 – Urticaceae de São Paulo (IBt)\nhttps://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 yongestation (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 Esta urtiga vai do México à Argentina, do nível do mar até 2.300 metros de altitude.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Brasil, vive no interior da mata e em locais úmidos, em florestas da Amazônia e da Mata Atlântica e também na restinga e nas matas de beira de rio.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Brasil, vive no interior da mata e em locais úmidos, em florestas da Amazônia e da Mata Atlântica e também na restinga e nas matas de beira de rio.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Brasil, vive no interior da mata e em locais úmidos, em florestas da Amazônia e da Mata Atlântica e também na restinga e nas matas de beira de rio.\n\n📚 Fontes:\nGaglioti, 2010 – Urticaceae de São Paulo (IBt): https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\nFlora e Funga do Brasil – Gaglioti, A.L.; Suchoronczek, A.: https://floradobrasil.jbrj.gov.br/FB15077\n📷 yongestation (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-18",
+      "categoria": "cultura",
+      "curto": "Entre os Kichwa de Loreto, no Equador, a urtiga ficou entre as cinco plantas mais usadas.",
+      "longo": "O levantamento serviu de base para um jardim etnobotânico na Amazônia equatoriana. No terreno escolhido, de 1,5 hectare, havia 150 espécies úteis para a comunidade.",
+      "fontes": [
+        {
+          "titulo": "Biodiversity and Conservation, 2011 – Kichwa de Loreto",
+          "url": "https://doi.org/10.1007/s10531-010-9984-9",
+          "trecho": "Ilex guayusa ranked most popular, followed by Myroxylon balsamum, Cedrela odorata, Banisteriopsis caapi, and Urera caracasana",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Só o resumo foi lido (Europe PMC)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121449654/large.jpg",
+          "alt": "Ramo de urtiga com folhas verdes, enrugadas e de borda serrilhada. Ao longo do galho há cachos de frutinhos entre o laranja e o vermelho.\n\nFoto: João Vitor Oliveira de Souza (CC BY), via iNaturalist: https://www.inaturalist.org/observations/74331572"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Entre os Kichwa de Loreto, no Equador, a urtiga ficou entre as cinco plantas mais usadas.",
+          "resposta": "📚 Fonte: Biodiversity and Conservation, 2011 – Kichwa de Loreto\nhttps://doi.org/10.1007/s10531-010-9984-9\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 João Vitor Oliveira de Souza (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 Entre os Kichwa de Loreto, no Equador, a urtiga ficou entre as cinco plantas mais usadas.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O levantamento serviu de base para um jardim etnobotânico na Amazônia equatoriana. No terreno escolhido, de 1,5 hectare, havia 150 espécies úteis para a comunidade.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O levantamento serviu de base para um jardim etnobotânico na Amazônia equatoriana. No terreno escolhido, de 1,5 hectare, havia 150 espécies úteis para a comunidade.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O levantamento serviu de base para um jardim etnobotânico na Amazônia equatoriana. No terreno escolhido, de 1,5 hectare, havia 150 espécies úteis para a comunidade.\n\n📚 Fontes:\nBiodiversity and Conservation, 2011 – Kichwa de Loreto: https://doi.org/10.1007/s10531-010-9984-9\n📷 João Vitor Oliveira de Souza (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-19",
+      "categoria": "reproducao",
+      "curto": "A flor da urtiga não depende de abelha nem de beija-flor: na família dela, quem leva o pólen é o vento.",
+      "longo": "Os estames, as peças que produzem o pólen, ficam dobrados no botão, e as anteras se abrem de modo explosivo. São traços ligados à polinização pelo vento.",
+      "fontes": [
+        {
+          "titulo": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt)",
+          "url": "https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf",
+          "trecho": "A polinização em Urticaceae é anemófila.",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Acta Botanica Brasilica – pólen de urtigas",
+          "url": "https://www.scielo.br/j/abb/a/phZbc49MSF5ZmK3fGMZyjFP/?lang=en",
+          "trecho": "inflexed stamens in the floral bud and basifixed anthers with longitudinal and explosive dehiscence are considered adaptive features for wind pollination",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt): Trechos da dissertação lidos no PDF. Acta Botanica Brasilica – pólen de urtigas: Artigo lido no SciELO. Dado da família e da tribo Urticeae, não medido em U. caracasana. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675723941/large.jpg",
+          "alt": "Galhos escuros de urtiga com folhas largas e arredondadas, iluminadas por trás. No meio deles, cachos de frutinhos alaranjados.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/369916859"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A flor da urtiga não depende de abelha nem de beija-flor: na família dela, quem leva o pólen é o vento.",
+          "resposta": "📚 Fonte: Gaglioti, 2010 – Urticaceae de São Paulo (IBt)\nhttps://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 A flor da urtiga não depende de abelha nem de beija-flor: na família dela, quem leva o pólen é o vento.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os estames, as peças que produzem o pólen, ficam dobrados no botão, e as anteras se abrem de modo explosivo. São traços ligados à polinização pelo vento.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os estames, as peças que produzem o pólen, ficam dobrados no botão, e as anteras se abrem de modo explosivo. São traços ligados à polinização pelo vento.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os estames, as peças que produzem o pólen, ficam dobrados no botão, e as anteras se abrem de modo explosivo. São traços ligados à polinização pelo vento.\n\n📚 Fontes:\nGaglioti, 2010 – Urticaceae de São Paulo (IBt): https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\nActa Botanica Brasilica – pólen de urtigas: https://www.scielo.br/j/abb/a/phZbc49MSF5ZmK3fGMZyjFP/?lang=en\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "urtiga-20",
+      "categoria": "ciencia",
+      "curto": "O ardor das urtigas vem de uma mistura com acetilcolina e histamina, substâncias que o nosso corpo também produz.",
+      "longo": "Uma terceira substância citada é o 5-hidroxitriptofano, ou compostos parecidos. A explicação vale para as urtigas da família em geral, não só para esta espécie.",
+      "fontes": [
+        {
+          "titulo": "Gaglioti, 2010 – Urticaceae de São Paulo (IBt)",
+          "url": "https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf",
+          "trecho": "provocada por três componentes ativos de acetilcolinas, histaminas e 5-hidroxitriptofano ou substâncias correlatas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trechos da dissertação lidos no PDF. Que o corpo humano também produz acetilcolina e histamina é conhecimento geral."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475627678/large.jpeg",
+          "alt": "Tronco fino de urtiga quase todo encoberto por cachos muito ramificados, de cor verde-amarelada. Ao fundo, a vegetação de uma mata.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/264849777"
+        },
+        "bluesky": {
+          "principal": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O ardor das urtigas vem de uma mistura com acetilcolina e histamina, substâncias que o nosso corpo também produz.",
+          "resposta": "📚 Fonte: Gaglioti, 2010 – Urticaceae de São Paulo (IBt)\nhttps://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286503\n📷 filipeprates (CC0)"
+        },
+        "x": "🌿 Urtiga (Urera caracasana)\n\n💡 O ardor das urtigas vem de uma mistura com acetilcolina e histamina, substâncias que o nosso corpo também produz.",
+        "threads": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Uma terceira substância citada é o 5-hidroxitriptofano, ou compostos parecidos. A explicação vale para as urtigas da família em geral, não só para esta espécie.",
+        "mastodon": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Uma terceira substância citada é o 5-hidroxitriptofano, ou compostos parecidos. A explicação vale para as urtigas da família em geral, não só para esta espécie.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Urtiga\n🔬 Urera caracasana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Uma terceira substância citada é o 5-hidroxitriptofano, ou compostos parecidos. A explicação vale para as urtigas da família em geral, não só para esta espécie.\n\n📚 Fontes:\nGaglioti, 2010 – Urticaceae de São Paulo (IBt): https://smastr16.blob.core.windows.net/pgibt/2013/09/Andre_Luiz_Gaglioti_MS.pdf\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "ids": {
+    "jbrj": "15077",
+    "inaturalist": 286503,
+    "wikidata": "Q15554002"
+  }
+}

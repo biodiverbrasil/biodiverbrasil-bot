@@ -1,0 +1,805 @@
+{
+  "id": "briba",
+  "nome": "briba",
+  "artigo": "a",
+  "cientifico": "Hemidactylus agrius",
+  "grupo": "reptil",
+  "emoji": "🦎",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "lagartixa",
+    "osga",
+    "víbora"
+  ],
+  "biomas": [
+    "Caatinga",
+    "Cerrado"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "LC (2014) na cópia local da lista do ICMBio no SiBBr; não aparece na Portaria MMA 1.704/2026 (busca no texto em 23/12/2026). Só há registros no Nordeste do Brasil (Reptile Database). Parte dos estudos a trata como endêmica da Caatinga; há um registro no Cerrado do Maranhão, por isso os dois biomas. Nomes populares: Reptile Database."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131539580/large.jpeg",
+      "autor": "Helio Lourencini",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/80264617",
+      "largura": 2048,
+      "altura": 1957,
+      "descricao": "Uma lagartixa marrom-clara com manchas escuras sobre uma moldura escura, junto a uma parede azulada. A cauda é curta, lisa e acinzentada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598284175/large.jpg",
+      "autor": "Thomaz de Carvalho Callado",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/329993321",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma lagartixa clara com pontinhos escuros sai de um buraco redondo numa madeira de tinta azul descascada. O corpo tem pequenas saliências e o olho é grande."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59307734/large.jpg",
+      "autor": "Paulo Nogueira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/37413854",
+      "largura": 581,
+      "altura": 1032,
+      "descricao": "Uma lagartixa bege com pintas escuras, de cabeça para baixo sobre uma superfície de madeira. A cauda é longa e curvada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257717338/large.jpeg",
+      "autor": "Átila Almeida",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/149549215",
+      "largura": 1601,
+      "altura": 1117,
+      "descricao": "Uma lagartixa pequena, marrom com manchas escuras, sobre a mão de uma pessoa. A cauda é listrada e termina em tom alaranjado."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "briba-01",
+      "categoria": "comportamento",
+      "curto": "De dia, a briba se esconde debaixo da casca das árvores; à noite, fica ativa.",
+      "longo": "Num estudo em Pentecoste, no Ceará, 84% dos animais achados de dia estavam sob cascas. Alguns estavam dentro de cupinzeiros.",
+      "fontes": [
+        {
+          "titulo": "North-Western Journal of Zoology (2015)",
+          "url": "https://biozoojournals.ro/nwjz/content/v11n1/nwjz_141512_Passos.pdf",
+          "trecho": "beneath trunk barks of trees (84.4%, n = 38), followed by a few ones inside termite nests (4.4%)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo; hábito noturno confirmado em Andrade et al. (2020). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131539580/large.jpeg",
+          "alt": "Uma lagartixa marrom-clara com manchas escuras sobre uma moldura escura, junto a uma parede azulada. A cauda é curta, lisa e acinzentada.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/80264617"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 De dia, a briba se esconde debaixo da casca das árvores; à noite, fica ativa.",
+          "resposta": "📚 Fonte: North-Western Journal of Zoology (2015)\nhttps://biozoojournals.ro/nwjz/content/v11n1/nwjz_141512_Passos.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 De dia, a briba se esconde debaixo da casca das árvores; à noite, fica ativa.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Pentecoste, no Ceará, 84% dos animais achados de dia estavam sob cascas. Alguns estavam dentro de cupinzeiros.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Pentecoste, no Ceará, 84% dos animais achados de dia estavam sob cascas. Alguns estavam dentro de cupinzeiros.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Pentecoste, no Ceará, 84% dos animais achados de dia estavam sob cascas. Alguns estavam dentro de cupinzeiros.\n\n📚 Fontes:\nNorth-Western Journal of Zoology (2015): https://biozoojournals.ro/nwjz/content/v11n1/nwjz_141512_Passos.pdf\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-02",
+      "categoria": "comportamento",
+      "curto": "Se alguém tira a casca onde a briba se esconde, ela foge correndo para cima e girando em volta do tronco.",
+      "longo": "Pesquisadores descreveram a fuga em Pentecoste, no Ceará. Os esconderijos ficavam, em média, a pouco mais de 1 metro do chão.",
+      "fontes": [
+        {
+          "titulo": "North-Western Journal of Zoology (2015)",
+          "url": "https://biozoojournals.ro/nwjz/content/v11n1/nwjz_141512_Passos.pdf",
+          "trecho": "even if barks are removed, lizards are still able to escape, running up and spinning around the trunk",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo (altura média de 113,8 cm)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598284175/large.jpg",
+          "alt": "Uma lagartixa clara com pontinhos escuros sai de um buraco redondo numa madeira de tinta azul descascada. O corpo tem pequenas saliências e o olho é grande.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/329993321"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Se alguém tira a casca onde a briba se esconde, ela foge correndo para cima e girando em volta do tronco.",
+          "resposta": "📚 Fonte: North-Western Journal of Zoology (2015)\nhttps://biozoojournals.ro/nwjz/content/v11n1/nwjz_141512_Passos.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 Se alguém tira a casca onde a briba se esconde, ela foge correndo para cima e girando em volta do tronco.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores descreveram a fuga em Pentecoste, no Ceará. Os esconderijos ficavam, em média, a pouco mais de 1 metro do chão.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores descreveram a fuga em Pentecoste, no Ceará. Os esconderijos ficavam, em média, a pouco mais de 1 metro do chão.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores descreveram a fuga em Pentecoste, no Ceará. Os esconderijos ficavam, em média, a pouco mais de 1 metro do chão.\n\n📚 Fontes:\nNorth-Western Journal of Zoology (2015): https://biozoojournals.ro/nwjz/content/v11n1/nwjz_141512_Passos.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-03",
+      "categoria": "curiosidade",
+      "curto": "Mais da metade das bribas de um estudo no Rio Grande do Norte já tinha regenerado a cauda.",
+      "longo": "Foram 31 de 59 animais examinados na Estação Ecológica do Seridó.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Conservation and Biology (2020)",
+          "url": "https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf",
+          "trecho": "We observed tail regeneration in 31 of 59 individuals (52.5%)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59307734/large.jpg",
+          "alt": "Uma lagartixa bege com pintas escuras, de cabeça para baixo sobre uma superfície de madeira. A cauda é longa e curvada.\n\nFoto: Paulo Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37413854"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Mais da metade das bribas de um estudo no Rio Grande do Norte já tinha regenerado a cauda.",
+          "resposta": "📚 Fonte: Herpetological Conservation and Biology (2020)\nhttps://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Paulo Nogueira (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 Mais da metade das bribas de um estudo no Rio Grande do Norte já tinha regenerado a cauda.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 31 de 59 animais examinados na Estação Ecológica do Seridó.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 31 de 59 animais examinados na Estação Ecológica do Seridó.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 31 de 59 animais examinados na Estação Ecológica do Seridó.\n\n📚 Fontes:\nHerpetological Conservation and Biology (2020): https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n📷 Paulo Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-04",
+      "categoria": "alimentacao",
+      "curto": "Uma briba adulta foi encontrada com um filhote da própria espécie no estômago.",
+      "longo": "Os pesquisadores registraram o caso como canibalismo, na Estação Ecológica do Seridó (RN). Foi o único vertebrado achado na dieta da espécie nesse estudo.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Conservation and Biology (2020)",
+          "url": "https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf",
+          "trecho": "a conspecific juvenile in the stomach of an adult female (42.6 mm SVL), characterizing a case of cannibalism",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo. \"Filhote\" traduz \"juvenile\"."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257717338/large.jpeg",
+          "alt": "Uma lagartixa pequena, marrom com manchas escuras, sobre a mão de uma pessoa. A cauda é listrada e termina em tom alaranjado.\n\nFoto: Átila Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/149549215"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma briba adulta foi encontrada com um filhote da própria espécie no estômago.",
+          "resposta": "📚 Fonte: Herpetological Conservation and Biology (2020)\nhttps://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Átila Almeida (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 Uma briba adulta foi encontrada com um filhote da própria espécie no estômago.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores registraram o caso como canibalismo, na Estação Ecológica do Seridó (RN). Foi o único vertebrado achado na dieta da espécie nesse estudo.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores registraram o caso como canibalismo, na Estação Ecológica do Seridó (RN). Foi o único vertebrado achado na dieta da espécie nesse estudo.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores registraram o caso como canibalismo, na Estação Ecológica do Seridó (RN). Foi o único vertebrado achado na dieta da espécie nesse estudo.\n\n📚 Fontes:\nHerpetological Conservation and Biology (2020): https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n📷 Átila Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-05",
+      "categoria": "ciencia",
+      "curto": "Cauda bifurcada e dedo a mais: as duas coisas já foram vistas em bribas do Rio Grande do Norte.",
+      "longo": "São casos raros. Numa população estudada, dedos extras apareceram em 1,6% dos animais e caudas bifurcadas, em 3,1%.",
+      "fontes": [
+        {
+          "titulo": "UFRN – dissertação de Andrade (2014), resumo",
+          "url": "https://repositorio.ufrn.br/jspui/handle/123456789/19439",
+          "trecho": "Cases of polydactyly and tail bifurcation were recorded in the population, with frequencies of 1.6% and 3.1%",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo da dissertação no repositório da UFRN."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131539580/large.jpeg",
+          "alt": "Uma lagartixa marrom-clara com manchas escuras sobre uma moldura escura, junto a uma parede azulada. A cauda é curta, lisa e acinzentada.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/80264617"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Cauda bifurcada e dedo a mais: as duas coisas já foram vistas em bribas do Rio Grande do Norte.",
+          "resposta": "📚 Fonte: UFRN – dissertação de Andrade (2014), resumo\nhttps://repositorio.ufrn.br/jspui/handle/123456789/19439\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 Cauda bifurcada e dedo a mais: as duas coisas já foram vistas em bribas do Rio Grande do Norte.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 São casos raros. Numa população estudada, dedos extras apareceram em 1,6% dos animais e caudas bifurcadas, em 3,1%.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 São casos raros. Numa população estudada, dedos extras apareceram em 1,6% dos animais e caudas bifurcadas, em 3,1%.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 São casos raros. Numa população estudada, dedos extras apareceram em 1,6% dos animais e caudas bifurcadas, em 3,1%.\n\n📚 Fontes:\nUFRN – dissertação de Andrade (2014), resumo: https://repositorio.ufrn.br/jspui/handle/123456789/19439\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-06",
+      "categoria": "reproducao",
+      "curto": "A briba pode usar ninho comunitário, com ovos reunidos no mesmo lugar.",
+      "longo": "Ovos de um desses ninhos foram incubados em laboratório na UFRN, e deles nasceram dois filhotes.",
+      "fontes": [
+        {
+          "titulo": "UFRN – dissertação de Andrade (2014), resumo",
+          "url": "https://repositorio.ufrn.br/jspui/handle/123456789/19439",
+          "trecho": "two neonates were obtained from a communal nest incubated in the laboratory",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo da dissertação; ninho comunitário também citado em Andrade et al. (2020), a partir de Bezerra et al. (2011). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598284175/large.jpg",
+          "alt": "Uma lagartixa clara com pontinhos escuros sai de um buraco redondo numa madeira de tinta azul descascada. O corpo tem pequenas saliências e o olho é grande.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/329993321"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A briba pode usar ninho comunitário, com ovos reunidos no mesmo lugar.",
+          "resposta": "📚 Fonte: UFRN – dissertação de Andrade (2014), resumo\nhttps://repositorio.ufrn.br/jspui/handle/123456789/19439\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 A briba pode usar ninho comunitário, com ovos reunidos no mesmo lugar.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ovos de um desses ninhos foram incubados em laboratório na UFRN, e deles nasceram dois filhotes.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ovos de um desses ninhos foram incubados em laboratório na UFRN, e deles nasceram dois filhotes.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ovos de um desses ninhos foram incubados em laboratório na UFRN, e deles nasceram dois filhotes.\n\n📚 Fontes:\nUFRN – dissertação de Andrade (2014), resumo: https://repositorio.ufrn.br/jspui/handle/123456789/19439\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-07",
+      "categoria": "alimentacao",
+      "curto": "Larvas de insetos, cupins e aranhas são a base da comida da briba no Seridó, no Rio Grande do Norte.",
+      "longo": "A dieta muda com o tempo. Na seca pesam mais larvas, aranhas e ortópteros, o grupo de grilos e gafanhotos.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Conservation and Biology (2020)",
+          "url": "https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf",
+          "trecho": "The diet was composed mainly by insect larvae, termites, and spiders",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59307734/large.jpg",
+          "alt": "Uma lagartixa bege com pintas escuras, de cabeça para baixo sobre uma superfície de madeira. A cauda é longa e curvada.\n\nFoto: Paulo Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37413854"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Larvas de insetos, cupins e aranhas são a base da comida da briba no Seridó, no Rio Grande do Norte.",
+          "resposta": "📚 Fonte: Herpetological Conservation and Biology (2020)\nhttps://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Paulo Nogueira (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 Larvas de insetos, cupins e aranhas são a base da comida da briba no Seridó, no Rio Grande do Norte.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta muda com o tempo. Na seca pesam mais larvas, aranhas e ortópteros, o grupo de grilos e gafanhotos.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta muda com o tempo. Na seca pesam mais larvas, aranhas e ortópteros, o grupo de grilos e gafanhotos.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta muda com o tempo. Na seca pesam mais larvas, aranhas e ortópteros, o grupo de grilos e gafanhotos.\n\n📚 Fontes:\nHerpetological Conservation and Biology (2020): https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n📷 Paulo Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-08",
+      "categoria": "alimentacao",
+      "curto": "Escorpião também entra no cardápio da briba, junto com grilos, gafanhotos e aranhas.",
+      "longo": "Num estudo no Ceará, 12% dos animais examinados tinham comido escorpião. Os ortópteros foram a presa mais frequente, com 24%.",
+      "fontes": [
+        {
+          "titulo": "North-Western Journal of Zoology (2015)",
+          "url": "https://biozoojournals.ro/nwjz/content/v11n1/nwjz_141512_Passos.pdf",
+          "trecho": "The most frequent consumed preys were orthopterans (24%), spiders and scorpions (both 12%)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo; ortópteros são o grupo de grilos e gafanhotos."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257717338/large.jpeg",
+          "alt": "Uma lagartixa pequena, marrom com manchas escuras, sobre a mão de uma pessoa. A cauda é listrada e termina em tom alaranjado.\n\nFoto: Átila Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/149549215"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Escorpião também entra no cardápio da briba, junto com grilos, gafanhotos e aranhas.",
+          "resposta": "📚 Fonte: North-Western Journal of Zoology (2015)\nhttps://biozoojournals.ro/nwjz/content/v11n1/nwjz_141512_Passos.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Átila Almeida (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 Escorpião também entra no cardápio da briba, junto com grilos, gafanhotos e aranhas.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Ceará, 12% dos animais examinados tinham comido escorpião. Os ortópteros foram a presa mais frequente, com 24%.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Ceará, 12% dos animais examinados tinham comido escorpião. Os ortópteros foram a presa mais frequente, com 24%.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Ceará, 12% dos animais examinados tinham comido escorpião. Os ortópteros foram a presa mais frequente, com 24%.\n\n📚 Fontes:\nNorth-Western Journal of Zoology (2015): https://biozoojournals.ro/nwjz/content/v11n1/nwjz_141512_Passos.pdf\n📷 Átila Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-09",
+      "categoria": "alimentacao",
+      "curto": "A briba caça de tocaia: passa mais de 98% do tempo parada, à espera.",
+      "longo": "O comportamento, chamado de senta-e-espera, foi medido numa tese da UFRN. A briba ficou em movimento no máximo 1,6% do tempo observado.",
+      "fontes": [
+        {
+          "titulo": "UFRN – tese de Andrade (2018), resumo",
+          "url": "https://repositorio.ufrn.br/jspui/handle/123456789/26942",
+          "trecho": "both species are foragers of the sit-and-wait type, remaining in stationary posture during most of the observed time",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo da tese no repositório da UFRN (PTM ≤ 1,6%)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131539580/large.jpeg",
+          "alt": "Uma lagartixa marrom-clara com manchas escuras sobre uma moldura escura, junto a uma parede azulada. A cauda é curta, lisa e acinzentada.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/80264617"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A briba caça de tocaia: passa mais de 98% do tempo parada, à espera.",
+          "resposta": "📚 Fonte: UFRN – tese de Andrade (2018), resumo\nhttps://repositorio.ufrn.br/jspui/handle/123456789/26942\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 A briba caça de tocaia: passa mais de 98% do tempo parada, à espera.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento, chamado de senta-e-espera, foi medido numa tese da UFRN. A briba ficou em movimento no máximo 1,6% do tempo observado.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento, chamado de senta-e-espera, foi medido numa tese da UFRN. A briba ficou em movimento no máximo 1,6% do tempo observado.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento, chamado de senta-e-espera, foi medido numa tese da UFRN. A briba ficou em movimento no máximo 1,6% do tempo observado.\n\n📚 Fontes:\nUFRN – tese de Andrade (2018), resumo: https://repositorio.ufrn.br/jspui/handle/123456789/26942\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-10",
+      "categoria": "curiosidade",
+      "curto": "Pesquisadores já registraram a briba comendo restos de pele trocada.",
+      "longo": "O caso, chamado de queratofagia, foi descrito como inédito numa tese da UFRN de 2018. O trabalho estudou a briba e uma parente, a Hemidactylus brasilianus.",
+      "fontes": [
+        {
+          "titulo": "UFRN – tese de Andrade (2018), resumo",
+          "url": "https://repositorio.ufrn.br/jspui/handle/123456789/26942",
+          "trecho": "unprecedented cases of keratophagy and malocophagy were registered",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo da tese; a frase segue com \"on H. agrius and H. brasilianus\". Keratophagy = comer pele trocada (tradução minha)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598284175/large.jpg",
+          "alt": "Uma lagartixa clara com pontinhos escuros sai de um buraco redondo numa madeira de tinta azul descascada. O corpo tem pequenas saliências e o olho é grande.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/329993321"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores já registraram a briba comendo restos de pele trocada.",
+          "resposta": "📚 Fonte: UFRN – tese de Andrade (2018), resumo\nhttps://repositorio.ufrn.br/jspui/handle/123456789/26942\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 Pesquisadores já registraram a briba comendo restos de pele trocada.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso, chamado de queratofagia, foi descrito como inédito numa tese da UFRN de 2018. O trabalho estudou a briba e uma parente, a Hemidactylus brasilianus.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso, chamado de queratofagia, foi descrito como inédito numa tese da UFRN de 2018. O trabalho estudou a briba e uma parente, a Hemidactylus brasilianus.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O caso, chamado de queratofagia, foi descrito como inédito numa tese da UFRN de 2018. O trabalho estudou a briba e uma parente, a Hemidactylus brasilianus.\n\n📚 Fontes:\nUFRN – tese de Andrade (2018), resumo: https://repositorio.ufrn.br/jspui/handle/123456789/26942\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-11",
+      "categoria": "aparencia",
+      "curto": "Na briba, as fêmeas são maiores, mas os machos têm a cabeça proporcionalmente mais comprida e larga.",
+      "longo": "Num estudo no Rio Grande do Norte, as fêmeas mediam em média 4,7 centímetros sem a cauda; os machos, 4,5.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Conservation and Biology (2020)",
+          "url": "https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf",
+          "trecho": "males had relatively longer and wider heads than females",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo (47,4 mm e 44,9 mm do focinho à cloaca). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59307734/large.jpg",
+          "alt": "Uma lagartixa bege com pintas escuras, de cabeça para baixo sobre uma superfície de madeira. A cauda é longa e curvada.\n\nFoto: Paulo Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37413854"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na briba, as fêmeas são maiores, mas os machos têm a cabeça proporcionalmente mais comprida e larga.",
+          "resposta": "📚 Fonte: Herpetological Conservation and Biology (2020)\nhttps://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Paulo Nogueira (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 Na briba, as fêmeas são maiores, mas os machos têm a cabeça proporcionalmente mais comprida e larga.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Rio Grande do Norte, as fêmeas mediam em média 4,7 centímetros sem a cauda; os machos, 4,5.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Rio Grande do Norte, as fêmeas mediam em média 4,7 centímetros sem a cauda; os machos, 4,5.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Rio Grande do Norte, as fêmeas mediam em média 4,7 centímetros sem a cauda; os machos, 4,5.\n\n📚 Fontes:\nHerpetological Conservation and Biology (2020): https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n📷 Paulo Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-12",
+      "categoria": "cultura",
+      "curto": "O agrius do nome científico da briba quer dizer \"que vive nos campos\", \"selvagem\".",
+      "longo": "A palavra vem do latim e do grego. A espécie foi descrita em 1978 por Vanzolini, com animais de Valença, no Piauí.",
+      "fontes": [
+        {
+          "titulo": "Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Hemidactylus&species=agrius",
+          "trecho": "living in the fields; wild, savage, harsh",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página da espécie no Reptile Database (etimologia e localidade-tipo)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257717338/large.jpeg",
+          "alt": "Uma lagartixa pequena, marrom com manchas escuras, sobre a mão de uma pessoa. A cauda é listrada e termina em tom alaranjado.\n\nFoto: Átila Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/149549215"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O agrius do nome científico da briba quer dizer \"que vive nos campos\", \"selvagem\".",
+          "resposta": "📚 Fonte: Reptile Database\nhttps://reptile-database.reptarium.cz/species?genus=Hemidactylus&species=agrius\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Átila Almeida (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 O agrius do nome científico da briba quer dizer \"que vive nos campos\", \"selvagem\".",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A palavra vem do latim e do grego. A espécie foi descrita em 1978 por Vanzolini, com animais de Valença, no Piauí.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A palavra vem do latim e do grego. A espécie foi descrita em 1978 por Vanzolini, com animais de Valença, no Piauí.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A palavra vem do latim e do grego. A espécie foi descrita em 1978 por Vanzolini, com animais de Valença, no Piauí.\n\n📚 Fontes:\nReptile Database: https://reptile-database.reptarium.cz/species?genus=Hemidactylus&species=agrius\n📷 Átila Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-13",
+      "categoria": "habitat",
+      "curto": "No Seridó potiguar, a briba prefere os afloramentos de rocha: foi lá que apareceram 7 em cada 10.",
+      "longo": "O dado é de um estudo de um ano na Estação Ecológica do Seridó. No Ceará, outro estudo a encontrou principalmente em árvores.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Conservation and Biology (2020)",
+          "url": "https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf",
+          "trecho": "We recorded most lizards (69.7%) in the Rocky Outcrop habitat",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo dos dois artigos (2020 e 2015)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131539580/large.jpeg",
+          "alt": "Uma lagartixa marrom-clara com manchas escuras sobre uma moldura escura, junto a uma parede azulada. A cauda é curta, lisa e acinzentada.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/80264617"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 No Seridó potiguar, a briba prefere os afloramentos de rocha: foi lá que apareceram 7 em cada 10.",
+          "resposta": "📚 Fonte: Herpetological Conservation and Biology (2020)\nhttps://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 No Seridó potiguar, a briba prefere os afloramentos de rocha: foi lá que apareceram 7 em cada 10.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de um estudo de um ano na Estação Ecológica do Seridó. No Ceará, outro estudo a encontrou principalmente em árvores.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de um estudo de um ano na Estação Ecológica do Seridó. No Ceará, outro estudo a encontrou principalmente em árvores.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de um estudo de um ano na Estação Ecológica do Seridó. No Ceará, outro estudo a encontrou principalmente em árvores.\n\n📚 Fontes:\nHerpetological Conservation and Biology (2020): https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-14",
+      "categoria": "habitat",
+      "curto": "A briba vive no Nordeste do Brasil, quase sempre na Caatinga.",
+      "longo": "Um artigo de 2020 cita um único registro no Cerrado. No começo, a espécie era considerada exclusiva da Caatinga.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Conservation and Biology (2020)",
+          "url": "https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf",
+          "trecho": "with a single occurrence record in Cerrado (Andrade et al. 2004)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo; Passos et al. (2015) também conta a extensão ao Cerrado."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598284175/large.jpg",
+          "alt": "Uma lagartixa clara com pontinhos escuros sai de um buraco redondo numa madeira de tinta azul descascada. O corpo tem pequenas saliências e o olho é grande.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/329993321"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A briba vive no Nordeste do Brasil, quase sempre na Caatinga.",
+          "resposta": "📚 Fonte: Herpetological Conservation and Biology (2020)\nhttps://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 A briba vive no Nordeste do Brasil, quase sempre na Caatinga.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um artigo de 2020 cita um único registro no Cerrado. No começo, a espécie era considerada exclusiva da Caatinga.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um artigo de 2020 cita um único registro no Cerrado. No começo, a espécie era considerada exclusiva da Caatinga.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um artigo de 2020 cita um único registro no Cerrado. No começo, a espécie era considerada exclusiva da Caatinga.\n\n📚 Fontes:\nHerpetological Conservation and Biology (2020): https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-15",
+      "categoria": "comportamento",
+      "curto": "Na época de chuva, o pico de atividade da briba observado no Seridó foi entre 22h e 23h.",
+      "longo": "Na seca, houve dois picos aparentes: das 18h às 20h e da meia-noite às 3h. A diferença não foi estatisticamente significativa. As observações foram feitas na Estação Ecológica do Seridó (RN).",
+      "fontes": [
+        {
+          "titulo": "Herpetological Conservation and Biology (2020)",
+          "url": "https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf",
+          "trecho": "a single apparent peak between 2200 and 2300",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo; a diferença entre as estações não foi estatisticamente significativa, por isso o fato fala em picos observados. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59307734/large.jpg",
+          "alt": "Uma lagartixa bege com pintas escuras, de cabeça para baixo sobre uma superfície de madeira. A cauda é longa e curvada.\n\nFoto: Paulo Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37413854"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de chuva, o pico de atividade da briba observado no Seridó foi entre 22h e 23h.",
+          "resposta": "📚 Fonte: Herpetological Conservation and Biology (2020)\nhttps://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Paulo Nogueira (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 Na época de chuva, o pico de atividade da briba observado no Seridó foi entre 22h e 23h.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na seca, houve dois picos aparentes: das 18h às 20h e da meia-noite às 3h. A diferença não foi estatisticamente significativa. As observações foram feitas na Estação Ecológica do Seridó (RN).",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na seca, houve dois picos aparentes: das 18h às 20h e da meia-noite às 3h. A diferença não foi estatisticamente significativa. As observações foram feitas na Estação Ecológica do Seridó (RN).\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na seca, houve dois picos aparentes: das 18h às 20h e da meia-noite às 3h. A diferença não foi estatisticamente significativa. As observações foram feitas na Estação Ecológica do Seridó (RN).\n\n📚 Fontes:\nHerpetological Conservation and Biology (2020): https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n📷 Paulo Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-16",
+      "categoria": "ciencia",
+      "curto": "A temperatura do corpo da briba muda com o lugar: 23,2 °C na serra e 26,2 °C na Caatinga típica.",
+      "longo": "A comparação está numa tese da UFRN de 2018. O trabalho registrou a espécie ativa das 18h às 5h.",
+      "fontes": [
+        {
+          "titulo": "UFRN – tese de Andrade (2018), resumo",
+          "url": "https://repositorio.ufrn.br/jspui/handle/123456789/26942",
+          "trecho": "the Tb of H. agrius in the typical Caatinga was considerably higher (Tb = 26.2 °C)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo da tese no repositório da UFRN; números lidos no resumo. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257717338/large.jpeg",
+          "alt": "Uma lagartixa pequena, marrom com manchas escuras, sobre a mão de uma pessoa. A cauda é listrada e termina em tom alaranjado.\n\nFoto: Átila Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/149549215"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A temperatura do corpo da briba muda com o lugar: 23,2 °C na serra e 26,2 °C na Caatinga típica.",
+          "resposta": "📚 Fonte: UFRN – tese de Andrade (2018), resumo\nhttps://repositorio.ufrn.br/jspui/handle/123456789/26942\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Átila Almeida (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 A temperatura do corpo da briba muda com o lugar: 23,2 °C na serra e 26,2 °C na Caatinga típica.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação está numa tese da UFRN de 2018. O trabalho registrou a espécie ativa das 18h às 5h.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação está numa tese da UFRN de 2018. O trabalho registrou a espécie ativa das 18h às 5h.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação está numa tese da UFRN de 2018. O trabalho registrou a espécie ativa das 18h às 5h.\n\n📚 Fontes:\nUFRN – tese de Andrade (2018), resumo: https://repositorio.ufrn.br/jspui/handle/123456789/26942\n📷 Átila Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-17",
+      "categoria": "curiosidade",
+      "curto": "O Brasil tem só três lagartixas nativas do gênero Hemidactylus, e a briba é uma delas.",
+      "longo": "A lagartixa-de-parede mais espalhada, a Hemidactylus mabouia, veio da África.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Conservation and Biology (2020)",
+          "url": "https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf",
+          "trecho": "Besides the exotic H. mabouia, three native species are known to occur in Brazil",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo de 2020; H. mabouia \"is native to Africa\"."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131539580/large.jpeg",
+          "alt": "Uma lagartixa marrom-clara com manchas escuras sobre uma moldura escura, junto a uma parede azulada. A cauda é curta, lisa e acinzentada.\n\nFoto: Helio Lourencini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/80264617"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O Brasil tem só três lagartixas nativas do gênero Hemidactylus, e a briba é uma delas.",
+          "resposta": "📚 Fonte: Herpetological Conservation and Biology (2020)\nhttps://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Helio Lourencini (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 O Brasil tem só três lagartixas nativas do gênero Hemidactylus, e a briba é uma delas.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A lagartixa-de-parede mais espalhada, a Hemidactylus mabouia, veio da África.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A lagartixa-de-parede mais espalhada, a Hemidactylus mabouia, veio da África.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A lagartixa-de-parede mais espalhada, a Hemidactylus mabouia, veio da África.\n\n📚 Fontes:\nHerpetological Conservation and Biology (2020): https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n📷 Helio Lourencini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-18",
+      "categoria": "ciencia",
+      "curto": "Rara em outras partes da Caatinga, a briba apareceu com relativa frequência no Seridó.",
+      "longo": "Os autores de um estudo de 2013 trataram isso como novidade. Mesmo assim, ela somou só 2,3% dos registros de lagartos.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (2013)",
+          "url": "https://www.redalyc.org/pdf/1991/199128991023.pdf",
+          "trecho": "The relatively common occurrence of H. agrius is a quite relevant novelty, as it was a rare species in other areas of the Caatinga",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598284175/large.jpg",
+          "alt": "Uma lagartixa clara com pontinhos escuros sai de um buraco redondo numa madeira de tinta azul descascada. O corpo tem pequenas saliências e o olho é grande.\n\nFoto: Thomaz de Carvalho Callado (CC BY), via iNaturalist: https://www.inaturalist.org/observations/329993321"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Rara em outras partes da Caatinga, a briba apareceu com relativa frequência no Seridó.",
+          "resposta": "📚 Fonte: Biota Neotropica (2013)\nhttps://www.redalyc.org/pdf/1991/199128991023.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Thomaz de Carvalho Callado (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 Rara em outras partes da Caatinga, a briba apareceu com relativa frequência no Seridó.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores de um estudo de 2013 trataram isso como novidade. Mesmo assim, ela somou só 2,3% dos registros de lagartos.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores de um estudo de 2013 trataram isso como novidade. Mesmo assim, ela somou só 2,3% dos registros de lagartos.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores de um estudo de 2013 trataram isso como novidade. Mesmo assim, ela somou só 2,3% dos registros de lagartos.\n\n📚 Fontes:\nBiota Neotropica (2013): https://www.redalyc.org/pdf/1991/199128991023.pdf\n📷 Thomaz de Carvalho Callado (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-19",
+      "categoria": "conservacao",
+      "curto": "A briba vive numa área protegida do sertão potiguar: a Estação Ecológica do Seridó.",
+      "longo": "São cerca de 1.165 hectares de Caatinga em Serra Negra do Norte. No Brasil, a espécie está na categoria Pouco Preocupante.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Conservation and Biology (2020)",
+          "url": "https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf",
+          "trecho": "comprises about 1,165 ha and is located in the municipality of Serra Negra do Norte",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo; categoria nacional na lista do ICMBio via SiBBr (LC, 2014)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59307734/large.jpg",
+          "alt": "Uma lagartixa bege com pintas escuras, de cabeça para baixo sobre uma superfície de madeira. A cauda é longa e curvada.\n\nFoto: Paulo Nogueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/37413854"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A briba vive numa área protegida do sertão potiguar: a Estação Ecológica do Seridó.",
+          "resposta": "📚 Fonte: Herpetological Conservation and Biology (2020)\nhttps://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Paulo Nogueira (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 A briba vive numa área protegida do sertão potiguar: a Estação Ecológica do Seridó.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 São cerca de 1.165 hectares de Caatinga em Serra Negra do Norte. No Brasil, a espécie está na categoria Pouco Preocupante.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 São cerca de 1.165 hectares de Caatinga em Serra Negra do Norte. No Brasil, a espécie está na categoria Pouco Preocupante.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 São cerca de 1.165 hectares de Caatinga em Serra Negra do Norte. No Brasil, a espécie está na categoria Pouco Preocupante.\n\n📚 Fontes:\nHerpetological Conservation and Biology (2020): https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n📷 Paulo Nogueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "briba-20",
+      "categoria": "conservacao",
+      "curto": "Uma lagartixa trazida da África pode se tornar um problema para a briba, alertam pesquisadores.",
+      "longo": "A Hemidactylus mabouia já teve impacto negativo sobre outras lagartixas nativas. Ela não havia sido registrada na Estação Ecológica do Seridó, onde a briba foi estudada.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Conservation and Biology (2020)",
+          "url": "https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf",
+          "trecho": "has resulted in negative impacts on populations of other native geckos",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo; os autores tratam a ameaça como potencial."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257717338/large.jpeg",
+          "alt": "Uma lagartixa pequena, marrom com manchas escuras, sobre a mão de uma pessoa. A cauda é listrada e termina em tom alaranjado.\n\nFoto: Átila Almeida (CC BY), via iNaturalist: https://www.inaturalist.org/observations/149549215"
+        },
+        "bluesky": {
+          "principal": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma lagartixa trazida da África pode se tornar um problema para a briba, alertam pesquisadores.",
+          "resposta": "📚 Fonte: Herpetological Conservation and Biology (2020)\nhttps://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/34528\n📷 Átila Almeida (CC BY)"
+        },
+        "x": "🦎 Briba (Hemidactylus agrius)\n\n💡 Uma lagartixa trazida da África pode se tornar um problema para a briba, alertam pesquisadores.",
+        "threads": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A Hemidactylus mabouia já teve impacto negativo sobre outras lagartixas nativas. Ela não havia sido registrada na Estação Ecológica do Seridó, onde a briba foi estudada.",
+        "mastodon": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A Hemidactylus mabouia já teve impacto negativo sobre outras lagartixas nativas. Ela não havia sido registrada na Estação Ecológica do Seridó, onde a briba foi estudada.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🦎 Briba\n🔬 Hemidactylus agrius\n🌳 Caatinga · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A Hemidactylus mabouia já teve impacto negativo sobre outras lagartixas nativas. Ela não havia sido registrada na Estação Ecológica do Seridó, onde a briba foi estudada.\n\n📚 Fontes:\nHerpetological Conservation and Biology (2020): https://herpconbio.org/Volume_15/Issue_3/Andrade_etal_2020.pdf\n📷 Átila Almeida (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 34528,
+  "ids": {
+    "jbrj": "78898",
+    "inaturalist": 34528,
+    "wikidata": "Q3130033"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 6.1,
+        "unidade": "g",
+        "nota": "estimada por equação alométrica comprimento→massa (Feldman et al. 2016, equação de Gekkonidae); não é pesagem",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento_rostro_cloaca",
+        "valor": 6.6,
+        "unidade": "cm",
+        "nota": "convertido de mm",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "min": 1,
+        "max": 2,
+        "unidade": "ovos ou filhotes por ninhada",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "carnívoro",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "arborícola, saxícola (rochas), terrestre",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "nota": "categoria única da fonte (Diurnal/Nocturnal/Cathemeral/Crepuscular): falso = não é a principal",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

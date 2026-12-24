@@ -1,0 +1,759 @@
+{
+  "id": "aratu-marinheiro",
+  "nome": "aratu-marinheiro",
+  "artigo": "o",
+  "cientifico": "Aratus pisonii",
+  "grupo": "invertebrado",
+  "emoji": "🦀",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "aratu",
+    "marinheiro",
+    "caranguejo-arborícola",
+    "almofala"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2012, conferida na cópia local da lista do SiBBr (item 445333). Não consta da Portaria GM/MMA 1.667/2026 (busca por \"Aratus\" em lotes/fotos-tmp/_p1667.txt). A base indica VU na lista do estado do RJ, sem fonte aberta. Nome: a lista trazia \"aratu\", mas esse nome também é usado para Goniopsis cruentata; usei \"aratu-marinheiro\", do Catálogo Taxonômico da Fauna do Brasil (id 100716). \"Almofala\" é citado na revista Yemaya para o Nordeste. Não endêmica: da Flórida ao Brasil e no Pacífico, da Nicarágua ao Peru."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612733963/large.jpg",
+      "autor": "Inacio Oliveira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/337103444",
+      "largura": 2048,
+      "altura": 1462,
+      "descricao": "Um caranguejo de carapaça preta brilhante e marrom sobre um tronco de casca rachada. As pinças e as bordas das pernas são vermelhas, e os olhos ficam nos cantos da frente do corpo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399478879/large.jpeg",
+      "autor": "Lucas Rodrigues",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/225325676",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um caranguejo cinza e amarelo agarrado a um poste de madeira, de cabeça para baixo. Só uma pinça, vermelha, está à vista, e ao fundo há raízes de mangue."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344144021/large.jpeg",
+      "autor": "Jean Martins",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/195594889",
+      "largura": 1610,
+      "altura": 2048,
+      "descricao": "Um caranguejo escuro, de corpo em forma de trapézio, agarrado a um tronco cinzento e cheio de sulcos. As pernas têm bordas avermelhadas e pontas finas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "aratu-marinheiro-01",
+      "categoria": "comportamento",
+      "curto": "Para fugir das aves, este caranguejo pula da árvore para a água, onde os peixes podem pegá-lo.",
+      "longo": "Num experimento, os ataques de peixes foram quase três vezes maiores quando se simulava o ataque de uma ave. No mangue, ele passa a maior parte do tempo acima da água, onde o risco é menor.",
+      "fontes": [
+        {
+          "titulo": "Yeager et al. (2016), resumo no SESYNC",
+          "url": "https://www.sesync.org/research/terrestrial-aquatic-food-web-subsidy-potentially-mediated-multiple-predator-effects",
+          "trecho": "may jump off mangrove trees to escape avian predators, making them vulnerable to fish predation",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo de Yeager et al. (2016)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612733963/large.jpg",
+          "alt": "Um caranguejo de carapaça preta brilhante e marrom sobre um tronco de casca rachada. As pinças e as bordas das pernas são vermelhas, e os olhos ficam nos cantos da frente do corpo.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337103444"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Para fugir das aves, este caranguejo pula da árvore para a água, onde os peixes podem pegá-lo.",
+          "resposta": "📚 Fonte: Yeager et al. (2016), resumo no SESYNC\nhttps://www.sesync.org/research/terrestrial-aquatic-food-web-subsidy-potentially-mediated-multiple-predator-effects\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Para fugir das aves, este caranguejo pula da árvore para a água, onde os peixes podem pegá-lo.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num experimento, os ataques de peixes foram quase três vezes maiores quando se simulava o ataque de uma ave. No mangue, ele passa a maior parte do tempo acima da água, onde o risco é menor.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num experimento, os ataques de peixes foram quase três vezes maiores quando se simulava o ataque de uma ave. No mangue, ele passa a maior parte do tempo acima da água, onde o risco é menor.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num experimento, os ataques de peixes foram quase três vezes maiores quando se simulava o ataque de uma ave. No mangue, ele passa a maior parte do tempo acima da água, onde o risco é menor.\n\n📚 Fontes:\nYeager et al. (2016), resumo no SESYNC: https://www.sesync.org/research/terrestrial-aquatic-food-web-subsidy-potentially-mediated-multiple-predator-effects\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-02",
+      "categoria": "alimentacao",
+      "curto": "Folhas frescas de mangue formam cerca de 84% da dieta do aratu-marinheiro.",
+      "longo": "A estimativa é de estudos citados por pesquisadores que trabalham com a espécie na Flórida. Ele tem um estilo de vida raro entre os caranguejos: vive nas árvores.",
+      "fontes": [
+        {
+          "titulo": "Southeastern Naturalist (Riley et al., 2014)",
+          "url": "https://eaglehill.us/SENAonline/articles/SENA-13-4/52-Riley.shtml",
+          "trecho": "consume large amounts of fresh mangrove leaves, which make up an estimated 84% of their diet",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "o artigo cita Beever et al. (1979) e Erickson et al. (2003); \"unique arboreal lifestyle\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399478879/large.jpeg",
+          "alt": "Um caranguejo cinza e amarelo agarrado a um poste de madeira, de cabeça para baixo. Só uma pinça, vermelha, está à vista, e ao fundo há raízes de mangue.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/225325676"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Folhas frescas de mangue formam cerca de 84% da dieta do aratu-marinheiro.",
+          "resposta": "📚 Fonte: Southeastern Naturalist (Riley et al., 2014)\nhttps://eaglehill.us/SENAonline/articles/SENA-13-4/52-Riley.shtml\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Folhas frescas de mangue formam cerca de 84% da dieta do aratu-marinheiro.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A estimativa é de estudos citados por pesquisadores que trabalham com a espécie na Flórida. Ele tem um estilo de vida raro entre os caranguejos: vive nas árvores.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A estimativa é de estudos citados por pesquisadores que trabalham com a espécie na Flórida. Ele tem um estilo de vida raro entre os caranguejos: vive nas árvores.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A estimativa é de estudos citados por pesquisadores que trabalham com a espécie na Flórida. Ele tem um estilo de vida raro entre os caranguejos: vive nas árvores.\n\n📚 Fontes:\nSoutheastern Naturalist (Riley et al., 2014): https://eaglehill.us/SENAonline/articles/SENA-13-4/52-Riley.shtml\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-03",
+      "categoria": "recorde",
+      "curto": "Nos Estados Unidos, este caranguejo avançou para o norte 62 km por década ao longo de um século.",
+      "longo": "Ele foi mais rápido que as próprias árvores do mangue, que avançaram de 13 a 45 km por década. Hoje, vive também em marismas, áreas alagadas de capim onde não há mangue.",
+      "fontes": [
+        {
+          "titulo": "Southeastern Naturalist (Riley et al., 2014)",
+          "url": "https://eaglehill.us/SENAonline/articles/SENA-13-4/52-Riley.shtml",
+          "trecho": "the species has moved northward at a rate of 62 km per decade over the last century",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "cálculo com o limite de 1918 (Miami) e o atual (Geórgia) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344144021/large.jpeg",
+          "alt": "Um caranguejo escuro, de corpo em forma de trapézio, agarrado a um tronco cinzento e cheio de sulcos. As pernas têm bordas avermelhadas e pontas finas.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195594889"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos Estados Unidos, este caranguejo avançou para o norte 62 km por década ao longo de um século.",
+          "resposta": "📚 Fonte: Southeastern Naturalist (Riley et al., 2014)\nhttps://eaglehill.us/SENAonline/articles/SENA-13-4/52-Riley.shtml\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Nos Estados Unidos, este caranguejo avançou para o norte 62 km por década ao longo de um século.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele foi mais rápido que as próprias árvores do mangue, que avançaram de 13 a 45 km por década. Hoje, vive também em marismas, áreas alagadas de capim onde não há mangue.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele foi mais rápido que as próprias árvores do mangue, que avançaram de 13 a 45 km por década. Hoje, vive também em marismas, áreas alagadas de capim onde não há mangue.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele foi mais rápido que as próprias árvores do mangue, que avançaram de 13 a 45 km por década. Hoje, vive também em marismas, áreas alagadas de capim onde não há mangue.\n\n📚 Fontes:\nSoutheastern Naturalist (Riley et al., 2014): https://eaglehill.us/SENAonline/articles/SENA-13-4/52-Riley.shtml\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-04",
+      "categoria": "comportamento",
+      "curto": "Cada aratu-marinheiro tem uma árvore que serve de casa, de onde sai para comer.",
+      "longo": "Pesquisas na Flórida mostram que ele anda pela copa, pelas raízes e pela lama quando a maré permite. Quanto mais longe da árvore, mais raras são as saídas.",
+      "fontes": [
+        {
+          "titulo": "Ecology and Evolution (Griffen et al., 2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12289396/",
+          "trecho": "crabs in the mangrove occupy a home tree as a base from which to forage",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "o artigo cita Cannizzo e Griffen (2016)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612733963/large.jpg",
+          "alt": "Um caranguejo de carapaça preta brilhante e marrom sobre um tronco de casca rachada. As pinças e as bordas das pernas são vermelhas, e os olhos ficam nos cantos da frente do corpo.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337103444"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Cada aratu-marinheiro tem uma árvore que serve de casa, de onde sai para comer.",
+          "resposta": "📚 Fonte: Ecology and Evolution (Griffen et al., 2025)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC12289396/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Cada aratu-marinheiro tem uma árvore que serve de casa, de onde sai para comer.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisas na Flórida mostram que ele anda pela copa, pelas raízes e pela lama quando a maré permite. Quanto mais longe da árvore, mais raras são as saídas.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisas na Flórida mostram que ele anda pela copa, pelas raízes e pela lama quando a maré permite. Quanto mais longe da árvore, mais raras são as saídas.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisas na Flórida mostram que ele anda pela copa, pelas raízes e pela lama quando a maré permite. Quanto mais longe da árvore, mais raras são as saídas.\n\n📚 Fontes:\nEcology and Evolution (Griffen et al., 2025): https://pmc.ncbi.nlm.nih.gov/articles/PMC12289396/\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-05",
+      "categoria": "papel-ecologico",
+      "curto": "Pequeno, ele é o maior comedor de folhas do mangue-vermelho na Flórida, em Belize e no Panamá.",
+      "longo": "Ele prefere essa árvore, mas também consome folhas de outros mangues. Não encontramos a mesma comparação feita em manguezais brasileiros.",
+      "fontes": [
+        {
+          "titulo": "Southeastern Naturalist (Riley et al., 2014)",
+          "url": "https://eaglehill.us/SENAonline/articles/SENA-13-4/52-Riley.shtml",
+          "trecho": "They are the dominant folivore on Red Mangrove in Florida, Belize, and Panama",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "o artigo cita Feller et al. (2013)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399478879/large.jpeg",
+          "alt": "Um caranguejo cinza e amarelo agarrado a um poste de madeira, de cabeça para baixo. Só uma pinça, vermelha, está à vista, e ao fundo há raízes de mangue.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/225325676"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pequeno, ele é o maior comedor de folhas do mangue-vermelho na Flórida, em Belize e no Panamá.",
+          "resposta": "📚 Fonte: Southeastern Naturalist (Riley et al., 2014)\nhttps://eaglehill.us/SENAonline/articles/SENA-13-4/52-Riley.shtml\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Pequeno, ele é o maior comedor de folhas do mangue-vermelho na Flórida, em Belize e no Panamá.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele prefere essa árvore, mas também consome folhas de outros mangues. Não encontramos a mesma comparação feita em manguezais brasileiros.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele prefere essa árvore, mas também consome folhas de outros mangues. Não encontramos a mesma comparação feita em manguezais brasileiros.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele prefere essa árvore, mas também consome folhas de outros mangues. Não encontramos a mesma comparação feita em manguezais brasileiros.\n\n📚 Fontes:\nSoutheastern Naturalist (Riley et al., 2014): https://eaglehill.us/SENAonline/articles/SENA-13-4/52-Riley.shtml\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-06",
+      "categoria": "reproducao",
+      "curto": "Uma fêmea carrega, em média, cerca de 9 mil ovos, cada um com menos de um terço de milímetro.",
+      "longo": "Os números são de um estudo no manguezal de Itacuruçá, no litoral do Rio de Janeiro. Os ovos mediam em média 0,27 milímetro.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Nicolau e Oshiro, 2002)",
+          "url": "https://www.scielo.br/j/rbzool/a/5S7YsnK5xFq7DNvd8GtjLpb/?lang=pt",
+          "trecho": "the average fecundity estimated to the specie was 9081 ± 3684 eggs",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo: 9.081 ± 3.684 ovos; 0,24 a 0,29 mm"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344144021/large.jpeg",
+          "alt": "Um caranguejo escuro, de corpo em forma de trapézio, agarrado a um tronco cinzento e cheio de sulcos. As pernas têm bordas avermelhadas e pontas finas.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195594889"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea carrega, em média, cerca de 9 mil ovos, cada um com menos de um terço de milímetro.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Nicolau e Oshiro, 2002)\nhttps://www.scielo.br/j/rbzool/a/5S7YsnK5xFq7DNvd8GtjLpb/?lang=pt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Uma fêmea carrega, em média, cerca de 9 mil ovos, cada um com menos de um terço de milímetro.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os números são de um estudo no manguezal de Itacuruçá, no litoral do Rio de Janeiro. Os ovos mediam em média 0,27 milímetro.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os números são de um estudo no manguezal de Itacuruçá, no litoral do Rio de Janeiro. Os ovos mediam em média 0,27 milímetro.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os números são de um estudo no manguezal de Itacuruçá, no litoral do Rio de Janeiro. Os ovos mediam em média 0,27 milímetro.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Nicolau e Oshiro, 2002): https://www.scielo.br/j/rbzool/a/5S7YsnK5xFq7DNvd8GtjLpb/?lang=pt\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-07",
+      "categoria": "ciencia",
+      "curto": "Píeres de barcos funcionam como pontes para este caranguejo se espalhar pela costa dos Estados Unidos.",
+      "longo": "As estruturas imitam o mangue, com sombra e apoio vertical. Nos píeres, ele cresce e se reproduz de modo parecido ao que faz no mangue.",
+      "fontes": [
+        {
+          "titulo": "Ecology and Evolution (Griffen et al., 2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12289396/",
+          "trecho": "boat docks appear to act as stepping stones that are facilitating the northward range expansion of this species",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "píer = \"boat dock\"; \"vertical structure with abundant shade\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612733963/large.jpg",
+          "alt": "Um caranguejo de carapaça preta brilhante e marrom sobre um tronco de casca rachada. As pinças e as bordas das pernas são vermelhas, e os olhos ficam nos cantos da frente do corpo.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337103444"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Píeres de barcos funcionam como pontes para este caranguejo se espalhar pela costa dos Estados Unidos.",
+          "resposta": "📚 Fonte: Ecology and Evolution (Griffen et al., 2025)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC12289396/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Píeres de barcos funcionam como pontes para este caranguejo se espalhar pela costa dos Estados Unidos.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As estruturas imitam o mangue, com sombra e apoio vertical. Nos píeres, ele cresce e se reproduz de modo parecido ao que faz no mangue.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As estruturas imitam o mangue, com sombra e apoio vertical. Nos píeres, ele cresce e se reproduz de modo parecido ao que faz no mangue.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As estruturas imitam o mangue, com sombra e apoio vertical. Nos píeres, ele cresce e se reproduz de modo parecido ao que faz no mangue.\n\n📚 Fontes:\nEcology and Evolution (Griffen et al., 2025): https://pmc.ncbi.nlm.nih.gov/articles/PMC12289396/\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-08",
+      "categoria": "cultura",
+      "curto": "No Nordeste, marisqueiras usam este caranguejo como isca para atrair o aratu que elas pescam.",
+      "longo": "Ali, ele é chamado de almofala. O relato está na revista Yemaya, dedicada à pesca artesanal, num texto sobre mulheres que coletam crustáceos.",
+      "fontes": [
+        {
+          "titulo": "Revista Yemaya – ICSF (Beatriz Mesquita)",
+          "url": "https://demo2.icsf.net/wp-content/uploads/2021/06/2396_art_Yemaya-61_Art13_SPA_Recogiendo-crustceos_Beatriz-Mesquita.pdf",
+          "trecho": "cebos, producidos con otros pequeños cangrejos llamados almofala (Aratus pisonii)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto de Beatriz Mesquita"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399478879/large.jpeg",
+          "alt": "Um caranguejo cinza e amarelo agarrado a um poste de madeira, de cabeça para baixo. Só uma pinça, vermelha, está à vista, e ao fundo há raízes de mangue.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/225325676"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Nordeste, marisqueiras usam este caranguejo como isca para atrair o aratu que elas pescam.",
+          "resposta": "📚 Fonte: Revista Yemaya – ICSF (Beatriz Mesquita)\nhttps://demo2.icsf.net/wp-content/uploads/2021/06/2396_art_Yemaya-61_Art13_SPA_Recogiendo-crustceos_Beatriz-Mesquita.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 No Nordeste, marisqueiras usam este caranguejo como isca para atrair o aratu que elas pescam.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali, ele é chamado de almofala. O relato está na revista Yemaya, dedicada à pesca artesanal, num texto sobre mulheres que coletam crustáceos.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali, ele é chamado de almofala. O relato está na revista Yemaya, dedicada à pesca artesanal, num texto sobre mulheres que coletam crustáceos.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali, ele é chamado de almofala. O relato está na revista Yemaya, dedicada à pesca artesanal, num texto sobre mulheres que coletam crustáceos.\n\n📚 Fontes:\nRevista Yemaya – ICSF (Beatriz Mesquita): https://demo2.icsf.net/wp-content/uploads/2021/06/2396_art_Yemaya-61_Art13_SPA_Recogiendo-crustceos_Beatriz-Mesquita.pdf\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-09",
+      "categoria": "alimentacao",
+      "curto": "Além de folhas, o aratu-marinheiro come insetos, caramujos, peixes mortos e até outros caranguejos.",
+      "longo": "Ele prefere a comida de origem animal quando ela aparece. Mesmo assim, as plantas continuam sendo a maior parte da dieta.",
+      "fontes": [
+        {
+          "titulo": "PLoS ONE (Potter et al., 2022)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9352013/",
+          "trecho": "documented feeding on insects, gastropods, dead fish, and other crabs",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "\"opportunistic omnivore\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344144021/large.jpeg",
+          "alt": "Um caranguejo escuro, de corpo em forma de trapézio, agarrado a um tronco cinzento e cheio de sulcos. As pernas têm bordas avermelhadas e pontas finas.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195594889"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de folhas, o aratu-marinheiro come insetos, caramujos, peixes mortos e até outros caranguejos.",
+          "resposta": "📚 Fonte: PLoS ONE (Potter et al., 2022)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9352013/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Além de folhas, o aratu-marinheiro come insetos, caramujos, peixes mortos e até outros caranguejos.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele prefere a comida de origem animal quando ela aparece. Mesmo assim, as plantas continuam sendo a maior parte da dieta.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele prefere a comida de origem animal quando ela aparece. Mesmo assim, as plantas continuam sendo a maior parte da dieta.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele prefere a comida de origem animal quando ela aparece. Mesmo assim, as plantas continuam sendo a maior parte da dieta.\n\n📚 Fontes:\nPLoS ONE (Potter et al., 2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9352013/\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-10",
+      "categoria": "reproducao",
+      "curto": "Na hora de chocar e soltar os ovos, as fêmeas parecem ir para a beira do mangue, junto da água.",
+      "longo": "A pista veio de Ubatuba (SP): em vários meses, os pesquisadores acharam mais fêmeas que machos nas coletas. A reprodução ali tem pico no verão.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Leme e Negreiros-Fransozo, 1998)",
+          "url": "https://www.scielo.sa.cr/j/rbt/a/5wPd7vLstVghqPGgxcpQc4L/?lang=en",
+          "trecho": "migration of females to mangrove fringes at the time of incubation and spawning",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "o artigo apresenta como sugestão (\"suggesting\")"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612733963/large.jpg",
+          "alt": "Um caranguejo de carapaça preta brilhante e marrom sobre um tronco de casca rachada. As pinças e as bordas das pernas são vermelhas, e os olhos ficam nos cantos da frente do corpo.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337103444"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na hora de chocar e soltar os ovos, as fêmeas parecem ir para a beira do mangue, junto da água.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Leme e Negreiros-Fransozo, 1998)\nhttps://www.scielo.sa.cr/j/rbt/a/5wPd7vLstVghqPGgxcpQc4L/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Na hora de chocar e soltar os ovos, as fêmeas parecem ir para a beira do mangue, junto da água.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A pista veio de Ubatuba (SP): em vários meses, os pesquisadores acharam mais fêmeas que machos nas coletas. A reprodução ali tem pico no verão.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A pista veio de Ubatuba (SP): em vários meses, os pesquisadores acharam mais fêmeas que machos nas coletas. A reprodução ali tem pico no verão.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A pista veio de Ubatuba (SP): em vários meses, os pesquisadores acharam mais fêmeas que machos nas coletas. A reprodução ali tem pico no verão.\n\n📚 Fontes:\nRevista de Biología Tropical (Leme e Negreiros-Fransozo, 1998): https://www.scielo.sa.cr/j/rbt/a/5wPd7vLstVghqPGgxcpQc4L/?lang=en\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-11",
+      "categoria": "aparencia",
+      "curto": "É um caranguejo pequeno: em Ubatuba (SP), o maior de 1.078 animais tinha 2,6 centímetros de largura.",
+      "longo": "O menor media só 4,2 milímetros de carapaça. A média, tanto de machos quanto de fêmeas, foi de 1,7 centímetro.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Leme e Negreiros-Fransozo, 1998)",
+          "url": "https://www.scielo.sa.cr/j/rbt/a/5wPd7vLstVghqPGgxcpQc4L/?lang=en",
+          "trecho": "Carapace width ranged from 4.2 to 25.9 mm",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "média de 16,8 mm no mesmo artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399478879/large.jpeg",
+          "alt": "Um caranguejo cinza e amarelo agarrado a um poste de madeira, de cabeça para baixo. Só uma pinça, vermelha, está à vista, e ao fundo há raízes de mangue.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/225325676"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É um caranguejo pequeno: em Ubatuba (SP), o maior de 1.078 animais tinha 2,6 centímetros de largura.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Leme e Negreiros-Fransozo, 1998)\nhttps://www.scielo.sa.cr/j/rbt/a/5wPd7vLstVghqPGgxcpQc4L/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 É um caranguejo pequeno: em Ubatuba (SP), o maior de 1.078 animais tinha 2,6 centímetros de largura.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O menor media só 4,2 milímetros de carapaça. A média, tanto de machos quanto de fêmeas, foi de 1,7 centímetro.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O menor media só 4,2 milímetros de carapaça. A média, tanto de machos quanto de fêmeas, foi de 1,7 centímetro.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O menor media só 4,2 milímetros de carapaça. A média, tanto de machos quanto de fêmeas, foi de 1,7 centímetro.\n\n📚 Fontes:\nRevista de Biología Tropical (Leme e Negreiros-Fransozo, 1998): https://www.scielo.sa.cr/j/rbt/a/5wPd7vLstVghqPGgxcpQc4L/?lang=en\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-12",
+      "categoria": "papel-ecologico",
+      "curto": "Ao virar comida de peixe, este caranguejo leva para a água a energia das folhas do mangue.",
+      "longo": "No Caribe, ele chegou a 29% do volume da dieta de um peixe comum, o pargo Lutjanus griseus. A proporção mudava muito de um lugar para outro.",
+      "fontes": [
+        {
+          "titulo": "Yeager et al. (2016), resumo no SESYNC",
+          "url": "https://www.sesync.org/research/terrestrial-aquatic-food-web-subsidy-potentially-mediated-multiple-predator-effects",
+          "trecho": "Aratus represented up to 29% of diet by volume",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "\"mangrove-derived carbon\" no resumo; no texto, energia = carbono das folhas | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344144021/large.jpeg",
+          "alt": "Um caranguejo escuro, de corpo em forma de trapézio, agarrado a um tronco cinzento e cheio de sulcos. As pernas têm bordas avermelhadas e pontas finas.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195594889"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao virar comida de peixe, este caranguejo leva para a água a energia das folhas do mangue.",
+          "resposta": "📚 Fonte: Yeager et al. (2016), resumo no SESYNC\nhttps://www.sesync.org/research/terrestrial-aquatic-food-web-subsidy-potentially-mediated-multiple-predator-effects\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Ao virar comida de peixe, este caranguejo leva para a água a energia das folhas do mangue.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Caribe, ele chegou a 29% do volume da dieta de um peixe comum, o pargo Lutjanus griseus. A proporção mudava muito de um lugar para outro.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Caribe, ele chegou a 29% do volume da dieta de um peixe comum, o pargo Lutjanus griseus. A proporção mudava muito de um lugar para outro.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Caribe, ele chegou a 29% do volume da dieta de um peixe comum, o pargo Lutjanus griseus. A proporção mudava muito de um lugar para outro.\n\n📚 Fontes:\nYeager et al. (2016), resumo no SESYNC: https://www.sesync.org/research/terrestrial-aquatic-food-web-subsidy-potentially-mediated-multiple-predator-effects\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-13",
+      "categoria": "ciencia",
+      "curto": "Num experimento, só a comida de origem animal fez o aratu-marinheiro investir mais na reprodução.",
+      "longo": "Quando a dieta tinha mais plantas, ele comia mais e digeria pior. Carne demais, por outro lado, pareceu prejudicar a sobrevivência.",
+      "fontes": [
+        {
+          "titulo": "Aquatic Biology (Riley et al., 2014)",
+          "url": "https://www.int-res.com/journals/ab/articles/ab00543",
+          "trecho": "only consumption of animal material increased reproductive investment",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "lido no resumo do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612733963/large.jpg",
+          "alt": "Um caranguejo de carapaça preta brilhante e marrom sobre um tronco de casca rachada. As pinças e as bordas das pernas são vermelhas, e os olhos ficam nos cantos da frente do corpo.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337103444"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num experimento, só a comida de origem animal fez o aratu-marinheiro investir mais na reprodução.",
+          "resposta": "📚 Fonte: Aquatic Biology (Riley et al., 2014)\nhttps://www.int-res.com/journals/ab/articles/ab00543\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Num experimento, só a comida de origem animal fez o aratu-marinheiro investir mais na reprodução.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando a dieta tinha mais plantas, ele comia mais e digeria pior. Carne demais, por outro lado, pareceu prejudicar a sobrevivência.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando a dieta tinha mais plantas, ele comia mais e digeria pior. Carne demais, por outro lado, pareceu prejudicar a sobrevivência.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando a dieta tinha mais plantas, ele comia mais e digeria pior. Carne demais, por outro lado, pareceu prejudicar a sobrevivência.\n\n📚 Fontes:\nAquatic Biology (Riley et al., 2014): https://www.int-res.com/journals/ab/articles/ab00543\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-14",
+      "categoria": "reproducao",
+      "curto": "Antes de virar caranguejo, a larva passa por cinco fases em cerca de um mês.",
+      "longo": "São quatro fases chamadas zoé e uma chamada megalopa. A sequência foi descrita em animais criados em laboratório.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Leme e Negreiros-Fransozo, 1998)",
+          "url": "https://www.scielo.sa.cr/j/rbt/a/5wPd7vLstVghqPGgxcpQc4L/?lang=en",
+          "trecho": "four zoeal stages and a megalopa instar in approximately one month",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "o artigo cita Warner (1968), \"reared in laboratory\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399478879/large.jpeg",
+          "alt": "Um caranguejo cinza e amarelo agarrado a um poste de madeira, de cabeça para baixo. Só uma pinça, vermelha, está à vista, e ao fundo há raízes de mangue.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/225325676"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Antes de virar caranguejo, a larva passa por cinco fases em cerca de um mês.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Leme e Negreiros-Fransozo, 1998)\nhttps://www.scielo.sa.cr/j/rbt/a/5wPd7vLstVghqPGgxcpQc4L/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Antes de virar caranguejo, a larva passa por cinco fases em cerca de um mês.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 São quatro fases chamadas zoé e uma chamada megalopa. A sequência foi descrita em animais criados em laboratório.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 São quatro fases chamadas zoé e uma chamada megalopa. A sequência foi descrita em animais criados em laboratório.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 São quatro fases chamadas zoé e uma chamada megalopa. A sequência foi descrita em animais criados em laboratório.\n\n📚 Fontes:\nRevista de Biología Tropical (Leme e Negreiros-Fransozo, 1998): https://www.scielo.sa.cr/j/rbt/a/5wPd7vLstVghqPGgxcpQc4L/?lang=en\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-15",
+      "categoria": "curiosidade",
+      "curto": "Em Trinidad, no Caribe, um estudo viu este caranguejo comer mais algas e madeira podre do que folhas.",
+      "longo": "O resultado, de 1977, difere do que se vê na Flórida, onde as folhas de mangue dominam a dieta. O cardápio pode mudar de um lugar para outro.",
+      "fontes": [
+        {
+          "titulo": "Naturalis (von Hagen, 1977)",
+          "url": "https://repository.naturalis.nl/pub/506193",
+          "trecho": "Aratus was found to feed mainly on algae and decayed wood, not on mangrove leaves",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Southeastern Naturalist (Riley et al., 2014)",
+          "url": "https://eaglehill.us/SENAonline/articles/SENA-13-4/52-Riley.shtml",
+          "trecho": "consume large amounts of fresh mangrove leaves, which make up an estimated 84% of their diet",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "comparação com Riley et al. (2014) | validador: acrescentada a fonte da comparação com a Flórida"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344144021/large.jpeg",
+          "alt": "Um caranguejo escuro, de corpo em forma de trapézio, agarrado a um tronco cinzento e cheio de sulcos. As pernas têm bordas avermelhadas e pontas finas.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195594889"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Trinidad, no Caribe, um estudo viu este caranguejo comer mais algas e madeira podre do que folhas.",
+          "resposta": "📚 Fonte: Naturalis (von Hagen, 1977)\nhttps://repository.naturalis.nl/pub/506193\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Em Trinidad, no Caribe, um estudo viu este caranguejo comer mais algas e madeira podre do que folhas.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O resultado, de 1977, difere do que se vê na Flórida, onde as folhas de mangue dominam a dieta. O cardápio pode mudar de um lugar para outro.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O resultado, de 1977, difere do que se vê na Flórida, onde as folhas de mangue dominam a dieta. O cardápio pode mudar de um lugar para outro.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O resultado, de 1977, difere do que se vê na Flórida, onde as folhas de mangue dominam a dieta. O cardápio pode mudar de um lugar para outro.\n\n📚 Fontes:\nNaturalis (von Hagen, 1977): https://repository.naturalis.nl/pub/506193\nSoutheastern Naturalist (Riley et al., 2014): https://eaglehill.us/SENAonline/articles/SENA-13-4/52-Riley.shtml\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-16",
+      "categoria": "aparencia",
+      "curto": "O aratu-marinheiro não tem as duas pinças iguais, como outros caranguejos têm.",
+      "longo": "Os cientistas chamam isso de heteroquelia. Por causa dela, um estudo sobre a dieta de caranguejos precisou medir as duas pinças de cada animal.",
+      "fontes": [
+        {
+          "titulo": "PLoS ONE (Potter et al., 2022)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9352013/",
+          "trecho": "Both claws were measured for A. pisonii because this species is heterochelous",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "métodos do artigo | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612733963/large.jpg",
+          "alt": "Um caranguejo de carapaça preta brilhante e marrom sobre um tronco de casca rachada. As pinças e as bordas das pernas são vermelhas, e os olhos ficam nos cantos da frente do corpo.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337103444"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O aratu-marinheiro não tem as duas pinças iguais, como outros caranguejos têm.",
+          "resposta": "📚 Fonte: PLoS ONE (Potter et al., 2022)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9352013/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 O aratu-marinheiro não tem as duas pinças iguais, como outros caranguejos têm.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os cientistas chamam isso de heteroquelia. Por causa dela, um estudo sobre a dieta de caranguejos precisou medir as duas pinças de cada animal.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os cientistas chamam isso de heteroquelia. Por causa dela, um estudo sobre a dieta de caranguejos precisou medir as duas pinças de cada animal.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os cientistas chamam isso de heteroquelia. Por causa dela, um estudo sobre a dieta de caranguejos precisou medir as duas pinças de cada animal.\n\n📚 Fontes:\nPLoS ONE (Potter et al., 2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9352013/\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-17",
+      "categoria": "habitat",
+      "curto": "O aratu-marinheiro vive nos dois lados das Américas: no Atlântico e no Pacífico.",
+      "longo": "No Atlântico, vai da Flórida ao Brasil. No Pacífico, da Nicarágua ao Peru. É comum na parte alta dos manguezais.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Leme e Negreiros-Fransozo, 1998)",
+          "url": "https://www.scielo.sa.cr/j/rbt/a/5wPd7vLstVghqPGgxcpQc4L/?lang=en",
+          "trecho": "widely distributed in the western Atlantic from central Florida to Brazil, and in the eastern Pacific from Nicaragua to Peru",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "hoje chega à Geórgia, segundo Riley et al. (2014)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399478879/large.jpeg",
+          "alt": "Um caranguejo cinza e amarelo agarrado a um poste de madeira, de cabeça para baixo. Só uma pinça, vermelha, está à vista, e ao fundo há raízes de mangue.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/225325676"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O aratu-marinheiro vive nos dois lados das Américas: no Atlântico e no Pacífico.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Leme e Negreiros-Fransozo, 1998)\nhttps://www.scielo.sa.cr/j/rbt/a/5wPd7vLstVghqPGgxcpQc4L/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 O aratu-marinheiro vive nos dois lados das Américas: no Atlântico e no Pacífico.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Atlântico, vai da Flórida ao Brasil. No Pacífico, da Nicarágua ao Peru. É comum na parte alta dos manguezais.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Atlântico, vai da Flórida ao Brasil. No Pacífico, da Nicarágua ao Peru. É comum na parte alta dos manguezais.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Atlântico, vai da Flórida ao Brasil. No Pacífico, da Nicarágua ao Peru. É comum na parte alta dos manguezais.\n\n📚 Fontes:\nRevista de Biología Tropical (Leme e Negreiros-Fransozo, 1998): https://www.scielo.sa.cr/j/rbt/a/5wPd7vLstVghqPGgxcpQc4L/?lang=en\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-18",
+      "categoria": "conservacao",
+      "curto": "O lar do aratu-marinheiro perde espaço: manguezais dão lugar a salinas, criação de camarão, hotéis e casas.",
+      "longo": "O alerta é do ICMBio, no plano de ação para os manguezais do Brasil. Lá, essa troca aparece entre as ameaças às espécies e às comunidades tradicionais.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Manguezal",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-manguezal/1-ciclo/pan-manguezal-sumario.pdf",
+          "trecho": "Os mangues vêm sendo constantemente substituídos para a implantação de salinas, empreendimentos turísticos e habitacionais, carcinicultura",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto sobre o ecossistema, não sobre a espécie"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344144021/large.jpeg",
+          "alt": "Um caranguejo escuro, de corpo em forma de trapézio, agarrado a um tronco cinzento e cheio de sulcos. As pernas têm bordas avermelhadas e pontas finas.\n\nFoto: Jean Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/195594889"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O lar do aratu-marinheiro perde espaço: manguezais dão lugar a salinas, criação de camarão, hotéis e casas.",
+          "resposta": "📚 Fonte: ICMBio – PAN Manguezal\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-manguezal/1-ciclo/pan-manguezal-sumario.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Jean Martins (CC BY)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 O lar do aratu-marinheiro perde espaço: manguezais dão lugar a salinas, criação de camarão, hotéis e casas.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta é do ICMBio, no plano de ação para os manguezais do Brasil. Lá, essa troca aparece entre as ameaças às espécies e às comunidades tradicionais.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta é do ICMBio, no plano de ação para os manguezais do Brasil. Lá, essa troca aparece entre as ameaças às espécies e às comunidades tradicionais.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta é do ICMBio, no plano de ação para os manguezais do Brasil. Lá, essa troca aparece entre as ameaças às espécies e às comunidades tradicionais.\n\n📚 Fontes:\nICMBio – PAN Manguezal: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-manguezal/1-ciclo/pan-manguezal-sumario.pdf\n📷 Jean Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-19",
+      "categoria": "reproducao",
+      "curto": "No litoral do Rio de Janeiro, há fêmeas com ovos quase o ano todo, menos no inverno.",
+      "longo": "O pico foi em fevereiro e março. O estudo examinou 783 caranguejos do manguezal de Itacuruçá durante um ano.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Nicolau e Oshiro, 2002)",
+          "url": "https://www.scielo.br/j/rbzool/a/5S7YsnK5xFq7DNvd8GtjLpb/?lang=pt",
+          "trecho": "The ovigerous females were found almost during the whole year, except in the winter",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "coletas de abril de 2000 a abril de 2001"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612733963/large.jpg",
+          "alt": "Um caranguejo de carapaça preta brilhante e marrom sobre um tronco de casca rachada. As pinças e as bordas das pernas são vermelhas, e os olhos ficam nos cantos da frente do corpo.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/337103444"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No litoral do Rio de Janeiro, há fêmeas com ovos quase o ano todo, menos no inverno.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Nicolau e Oshiro, 2002)\nhttps://www.scielo.br/j/rbzool/a/5S7YsnK5xFq7DNvd8GtjLpb/?lang=pt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 No litoral do Rio de Janeiro, há fêmeas com ovos quase o ano todo, menos no inverno.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O pico foi em fevereiro e março. O estudo examinou 783 caranguejos do manguezal de Itacuruçá durante um ano.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O pico foi em fevereiro e março. O estudo examinou 783 caranguejos do manguezal de Itacuruçá durante um ano.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O pico foi em fevereiro e março. O estudo examinou 783 caranguejos do manguezal de Itacuruçá durante um ano.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Nicolau e Oshiro, 2002): https://www.scielo.br/j/rbzool/a/5S7YsnK5xFq7DNvd8GtjLpb/?lang=pt\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "aratu-marinheiro-20",
+      "categoria": "como-ajudar",
+      "curto": "Viu um caranguejo pequeno num tronco de mangue? Fotografe e registre no iNaturalist, sem tirar do lugar.",
+      "longo": "São só 244 registros da espécie no Brasil, contados em 23 de dezembro de 2026. Cada foto com data e local ajuda a mostrar onde ela vive.",
+      "fontes": [
+        {
+          "titulo": "iNaturalist",
+          "url": "https://api.inaturalist.org/v1/observations?taxon_name=Aratus%20pisonii&place_id=6878&per_page=0&verifiable=true",
+          "trecho": "{\"total_results\":244,\"page\":1,\"per_page\":0,\"results\":[]}",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "contagem pela API do iNaturalist (place_id 6878 = Brasil); o convite é do projeto | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399478879/large.jpeg",
+          "alt": "Um caranguejo cinza e amarelo agarrado a um poste de madeira, de cabeça para baixo. Só uma pinça, vermelha, está à vista, e ao fundo há raízes de mangue.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/225325676"
+        },
+        "bluesky": {
+          "principal": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Viu um caranguejo pequeno num tronco de mangue? Fotografe e registre no iNaturalist, sem tirar do lugar.",
+          "resposta": "📚 Fonte: iNaturalist\nhttps://api.inaturalist.org/v1/observations?taxon_name=Aratus%20pisonii&place_id=6878&per_page=0&verifiable=true\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/84965\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🦀 Aratu-marinheiro (Aratus pisonii)\n\n💡 Viu um caranguejo pequeno num tronco de mangue? Fotografe e registre no iNaturalist, sem tirar do lugar.",
+        "threads": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 São só 244 registros da espécie no Brasil, contados em 23 de dezembro de 2026. Cada foto com data e local ajuda a mostrar onde ela vive.",
+        "mastodon": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 São só 244 registros da espécie no Brasil, contados em 23 de dezembro de 2026. Cada foto com data e local ajuda a mostrar onde ela vive.\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro",
+        "instagram": "🦀 Aratu-marinheiro\n🔬 Aratus pisonii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 São só 244 registros da espécie no Brasil, contados em 23 de dezembro de 2026. Cada foto com data e local ajuda a mostrar onde ela vive.\n\n📚 Fontes:\niNaturalist: https://api.inaturalist.org/v1/observations?taxon_name=Aratus%20pisonii&place_id=6878&per_page=0&verifiable=true\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Invertebrados #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 84965,
+  "ids": {
+    "jbrj": "100716",
+    "inaturalist": 84965,
+    "wikidata": "Q4128024"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "comprimento",
+        "valor": 2.68,
+        "unidade": "cm",
+        "nota": "tipo de medida: CW",
+        "fontes": [
+          {
+            "titulo": "SeaLifeBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente plantas ou detritos",
+      "fontes": [
+        {
+          "titulo": "SeaLifeBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "bentônico (vive no fundo)",
+      "fontes": [
+        {
+          "titulo": "SeaLifeBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

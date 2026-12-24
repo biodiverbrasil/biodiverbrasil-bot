@@ -1,0 +1,780 @@
+{
+  "id": "quina-quina",
+  "nome": "quina-quina",
+  "artigo": "a",
+  "cientifico": "Coutarea hexandra",
+  "grupo": "planta",
+  "emoji": "🌸",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "quina",
+    "quineira",
+    "murta-do-mato",
+    "quina-brava",
+    "quina-de-pernambuco",
+    "murtinha",
+    "capança-vermelha",
+    "quina-quina-rosa"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "O gênero não aparece no texto local da Portaria GM/MMA 1.783/2026, e não achei avaliação nacional (o endereço do perfil no CNCFlora dá 404): fica NE. Biomas e endemismo pelo web service da Flora e Funga do Brasil (FB13915, nome aceito, nativa, não endêmica, 27 UFs). O nome da lista (capirona) vem da base; nenhuma fonte lida o usa para esta espécie, e quina-quina aparece em vários artigos brasileiros."
+  },
+  "nomes_indigenas": [
+    {
+      "nome": "Jihui Moca",
+      "povo": "Chácobo (Bolívia)",
+      "fontes": [
+        {
+          "titulo": "J. Ethnobiology and Ethnomedicine (2017), etnobotânica Chácobo",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634836/",
+          "trecho": "Jihui Moca (Ch)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "tabela de espécies do artigo; (Ch) marca os nomes em chácobo"
+      }
+    }
+  ],
+  "inaturalist_taxon_id": 286154,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767823294/large.jpg",
+      "autor": "Pablo Cauã da Silva Toledo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/416883979",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um ramo de quina-quina carregado de flores e botões, com folhas verdes em volta. As flores são cor-de-rosa, em forma de funil, com pontas abertas como uma estrela e estames amarelados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593349026/large.jpg",
+      "autor": "Paulo C. O. Cunha",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/327506915",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Galhos de quina-quina contra o céu azul, com duas flores rosadas abertas no centro. Em volta há folhas verdes brilhantes e botões compridos e claros."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463323964/large.jpeg",
+      "autor": "Victor Hugo B. Galvão",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/258258377",
+      "largura": 1152,
+      "altura": 2048,
+      "descricao": "Uma quina-quina florida vista de baixo, com muitos cachos de flores rosadas pendendo entre as folhas escuras. Ao fundo aparecem outras árvores."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "quina-quina-01",
+      "categoria": "ciencia",
+      "curto": "Tem fama de substituir a quina verdadeira, mas um estudo de 2024 não achou quinino na casca dela.",
+      "longo": "A quina-quina é usada no Brasil no lugar das plantas do gênero Cinchona, ricas em quinino. Três métodos de análise do extrato da casca não detectaram a substância.",
+      "fontes": [
+        {
+          "titulo": "BioMed Research International (Pilon et al., 2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11584258/",
+          "trecho": "Quinine was not detected in Ch-E.",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "BioMed Research International (Pilon et al., 2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11584258/",
+          "trecho": "used in Brazil as a substitute for Cinchona spp.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pilon et al. 2024: TLC, espectrofotometria e HPLC"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767823294/large.jpg",
+          "alt": "Um ramo de quina-quina carregado de flores e botões, com folhas verdes em volta. As flores são cor-de-rosa, em forma de funil, com pontas abertas como uma estrela e estames amarelados.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416883979"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Tem fama de substituir a quina verdadeira, mas um estudo de 2024 não achou quinino na casca dela.",
+          "resposta": "📚 Fonte: BioMed Research International (Pilon et al., 2024)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11584258/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 Tem fama de substituir a quina verdadeira, mas um estudo de 2024 não achou quinino na casca dela.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A quina-quina é usada no Brasil no lugar das plantas do gênero Cinchona, ricas em quinino. Três métodos de análise do extrato da casca não detectaram a substância.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A quina-quina é usada no Brasil no lugar das plantas do gênero Cinchona, ricas em quinino. Três métodos de análise do extrato da casca não detectaram a substância.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A quina-quina é usada no Brasil no lugar das plantas do gênero Cinchona, ricas em quinino. Três métodos de análise do extrato da casca não detectaram a substância.\n\n📚 Fontes:\nBioMed Research International (Pilon et al., 2024): https://pmc.ncbi.nlm.nih.gov/articles/PMC11584258/\nBioMed Research International (Pilon et al., 2024): https://pmc.ncbi.nlm.nih.gov/articles/PMC11584258/\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-02",
+      "categoria": "habitat",
+      "curto": "Cresce em todos os 26 estados brasileiros e no Distrito Federal, e em seis biomas.",
+      "longo": "A Flora e Funga do Brasil registra a espécie na Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal. Ela é nativa, mas não é exclusiva do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Barbosa",
+          "url": "https://floradobrasil.jbrj.gov.br/FB13915",
+          "trecho": "\"establishmentmeans\":\"Nativa\" [...] \"phytogeographicDomain\":[\"Amazônia\",\"Caatinga\",\"Cerrado\",\"Mata Atlântica\",\"Pampa\",\"Pantanal\"]",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "web service v2 do JBRJ: 27 locationid (26 estados e DF)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593349026/large.jpg",
+          "alt": "Galhos de quina-quina contra o céu azul, com duas flores rosadas abertas no centro. Em volta há folhas verdes brilhantes e botões compridos e claros.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/327506915"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cresce em todos os 26 estados brasileiros e no Distrito Federal, e em seis biomas.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Barbosa\nhttps://floradobrasil.jbrj.gov.br/FB13915\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 Cresce em todos os 26 estados brasileiros e no Distrito Federal, e em seis biomas.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil registra a espécie na Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal. Ela é nativa, mas não é exclusiva do Brasil.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil registra a espécie na Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal. Ela é nativa, mas não é exclusiva do Brasil.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil registra a espécie na Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa e Pantanal. Ela é nativa, mas não é exclusiva do Brasil.\n\n📚 Fontes:\nFlora e Funga do Brasil – Barbosa: https://floradobrasil.jbrj.gov.br/FB13915\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-03",
+      "categoria": "reproducao",
+      "curto": "As sementes têm asas finas como membranas e ficam dentro de cápsulas lenhosas.",
+      "longo": "A cápsula é achatada e se abre para soltar as sementes. As asas são inteiras, sem recortes.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Pessoa e Barbosa)",
+          "url": "https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/",
+          "trecho": "oblongas, aladas, alas inteiras, membranáceas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "descrição em Pessoa & Barbosa (Cariri Paraibano)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463323964/large.jpeg",
+          "alt": "Uma quina-quina florida vista de baixo, com muitos cachos de flores rosadas pendendo entre as folhas escuras. Ao fundo aparecem outras árvores.\n\nFoto: Victor Hugo B. Galvão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/258258377"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As sementes têm asas finas como membranas e ficam dentro de cápsulas lenhosas.",
+          "resposta": "📚 Fonte: Rodriguésia (Pessoa e Barbosa)\nhttps://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Victor Hugo B. Galvão (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 As sementes têm asas finas como membranas e ficam dentro de cápsulas lenhosas.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A cápsula é achatada e se abre para soltar as sementes. As asas são inteiras, sem recortes.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A cápsula é achatada e se abre para soltar as sementes. As asas são inteiras, sem recortes.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A cápsula é achatada e se abre para soltar as sementes. As asas são inteiras, sem recortes.\n\n📚 Fontes:\nRodriguésia (Pessoa e Barbosa): https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/\n📷 Victor Hugo B. Galvão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-04",
+      "categoria": "como-ajudar",
+      "curto": "Por ser pequena, é uma nativa indicada para plantar em ruas estreitas e sob a fiação elétrica.",
+      "longo": "A recomendação é da obra Árvores Brasileiras, citada pelo banco de dados Useful Tropical Plants. A planta cresce melhor a pleno sol e prefere solo úmido.",
+      "fontes": [
+        {
+          "titulo": "Useful Tropical Plants",
+          "url": "https://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra",
+          "trecho": "its small size makes it suitable for planting in narrow streets and under power lines",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Useful Tropical Plants, citando Lorenzi 2002 | validador: tirado \"calçadas\", que não está na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767823294/large.jpg",
+          "alt": "Um ramo de quina-quina carregado de flores e botões, com folhas verdes em volta. As flores são cor-de-rosa, em forma de funil, com pontas abertas como uma estrela e estames amarelados.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416883979"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Por ser pequena, é uma nativa indicada para plantar em ruas estreitas e sob a fiação elétrica.",
+          "resposta": "📚 Fonte: Useful Tropical Plants\nhttps://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 Por ser pequena, é uma nativa indicada para plantar em ruas estreitas e sob a fiação elétrica.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A recomendação é da obra Árvores Brasileiras, citada pelo banco de dados Useful Tropical Plants. A planta cresce melhor a pleno sol e prefere solo úmido.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A recomendação é da obra Árvores Brasileiras, citada pelo banco de dados Useful Tropical Plants. A planta cresce melhor a pleno sol e prefere solo úmido.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A recomendação é da obra Árvores Brasileiras, citada pelo banco de dados Useful Tropical Plants. A planta cresce melhor a pleno sol e prefere solo úmido.\n\n📚 Fontes:\nUseful Tropical Plants: https://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-05",
+      "categoria": "ciencia",
+      "curto": "Em laboratório, o extrato da casca reduziu a paralisia causada pelo veneno da surucucu, mas só se misturado antes.",
+      "longo": "O teste usou nervo e músculo de camundongos. Quando o extrato foi aplicado depois do veneno, não funcionou. Em caso de picada, o caminho é procurar atendimento médico.",
+      "fontes": [
+        {
+          "titulo": "BioMed Research International (Pilon et al., 2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11584258/",
+          "trecho": "Ch-E attenuated the venom-induced neuromuscular blockade only under the pre-venom incubation protocol.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pilon et al. 2024, veneno de Lachesis muta muta; a última frase é orientação de segurança | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593349026/large.jpg",
+          "alt": "Galhos de quina-quina contra o céu azul, com duas flores rosadas abertas no centro. Em volta há folhas verdes brilhantes e botões compridos e claros.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/327506915"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em laboratório, o extrato da casca reduziu a paralisia causada pelo veneno da surucucu, mas só se misturado antes.",
+          "resposta": "📚 Fonte: BioMed Research International (Pilon et al., 2024)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11584258/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 Em laboratório, o extrato da casca reduziu a paralisia causada pelo veneno da surucucu, mas só se misturado antes.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O teste usou nervo e músculo de camundongos. Quando o extrato foi aplicado depois do veneno, não funcionou. Em caso de picada, o caminho é procurar atendimento médico.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O teste usou nervo e músculo de camundongos. Quando o extrato foi aplicado depois do veneno, não funcionou. Em caso de picada, o caminho é procurar atendimento médico.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O teste usou nervo e músculo de camundongos. Quando o extrato foi aplicado depois do veneno, não funcionou. Em caso de picada, o caminho é procurar atendimento médico.\n\n📚 Fontes:\nBioMed Research International (Pilon et al., 2024): https://pmc.ncbi.nlm.nih.gov/articles/PMC11584258/\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-06",
+      "categoria": "aparencia",
+      "curto": "A flor é um funil branco-rosado, com o tubo geralmente curvo e seis lobos na ponta.",
+      "longo": "O tubo mede cerca de 3 centímetros. Os estames e o estilete ficam para fora da flor.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Pessoa e Barbosa)",
+          "url": "https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/",
+          "trecho": "Corola infundibuliforme, prefloração imbricada, alvo-rosada",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Rodriguésia (Pessoa e Barbosa)",
+          "url": "https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/",
+          "trecho": "Flores andróginas, 6-meras",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "descrição em Pessoa & Barbosa; na Serra da Fumaça (BA) a corola foi descrita como alva"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463323964/large.jpeg",
+          "alt": "Uma quina-quina florida vista de baixo, com muitos cachos de flores rosadas pendendo entre as folhas escuras. Ao fundo aparecem outras árvores.\n\nFoto: Victor Hugo B. Galvão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/258258377"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A flor é um funil branco-rosado, com o tubo geralmente curvo e seis lobos na ponta.",
+          "resposta": "📚 Fonte: Rodriguésia (Pessoa e Barbosa)\nhttps://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Victor Hugo B. Galvão (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 A flor é um funil branco-rosado, com o tubo geralmente curvo e seis lobos na ponta.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O tubo mede cerca de 3 centímetros. Os estames e o estilete ficam para fora da flor.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O tubo mede cerca de 3 centímetros. Os estames e o estilete ficam para fora da flor.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O tubo mede cerca de 3 centímetros. Os estames e o estilete ficam para fora da flor.\n\n📚 Fontes:\nRodriguésia (Pessoa e Barbosa): https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/\nRodriguésia (Pessoa e Barbosa): https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/\n📷 Victor Hugo B. Galvão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-07",
+      "categoria": "cultura",
+      "curto": "Quineira, murta-do-mato, quina-brava e quina-de-pernambuco são outros nomes dela no Brasil.",
+      "longo": "Os nomes aparecem num levantamento de plantas usadas contra a malária no país. No Cariri paraibano, ela é conhecida como quina-quina.",
+      "fontes": [
+        {
+          "titulo": "J. Ethnobiology and Ethnomedicine (Botsaris, 2007)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1891273/",
+          "trecho": "Quina-quina, Quina-brava, Quina-de-pernambuco, Quineira, Murta do mato",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Rodriguésia (Pessoa e Barbosa)",
+          "url": "https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/",
+          "trecho": "É conhecida popularmente como \"quina-quina\".",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tabela 1 de Botsaris 2007; Pessoa & Barbosa | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767823294/large.jpg",
+          "alt": "Um ramo de quina-quina carregado de flores e botões, com folhas verdes em volta. As flores são cor-de-rosa, em forma de funil, com pontas abertas como uma estrela e estames amarelados.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416883979"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Quineira, murta-do-mato, quina-brava e quina-de-pernambuco são outros nomes dela no Brasil.",
+          "resposta": "📚 Fonte: J. Ethnobiology and Ethnomedicine (Botsaris, 2007)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC1891273/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 Quineira, murta-do-mato, quina-brava e quina-de-pernambuco são outros nomes dela no Brasil.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os nomes aparecem num levantamento de plantas usadas contra a malária no país. No Cariri paraibano, ela é conhecida como quina-quina.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os nomes aparecem num levantamento de plantas usadas contra a malária no país. No Cariri paraibano, ela é conhecida como quina-quina.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os nomes aparecem num levantamento de plantas usadas contra a malária no país. No Cariri paraibano, ela é conhecida como quina-quina.\n\n📚 Fontes:\nJ. Ethnobiology and Ethnomedicine (Botsaris, 2007): https://pmc.ncbi.nlm.nih.gov/articles/PMC1891273/\nRodriguésia (Pessoa e Barbosa): https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-08",
+      "categoria": "conservacao",
+      "curto": "O corte para uso medicinal reduziu drasticamente a população desta árvore em lugares como o Brasil.",
+      "longo": "A informação vem da obra Árvores Brasileiras, citada pelo banco de dados Useful Tropical Plants. Segundo o banco, a planta é muito usada no lugar do quinino contra a malária.",
+      "fontes": [
+        {
+          "titulo": "Useful Tropical Plants",
+          "url": "https://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra",
+          "trecho": "in areas such as Brazil, the population has been drastically reduced because the plants have been cut down for their medicinal uses",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Useful Tropical Plants, citando Lorenzi 2002 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593349026/large.jpg",
+          "alt": "Galhos de quina-quina contra o céu azul, com duas flores rosadas abertas no centro. Em volta há folhas verdes brilhantes e botões compridos e claros.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/327506915"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O corte para uso medicinal reduziu drasticamente a população desta árvore em lugares como o Brasil.",
+          "resposta": "📚 Fonte: Useful Tropical Plants\nhttps://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 O corte para uso medicinal reduziu drasticamente a população desta árvore em lugares como o Brasil.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A informação vem da obra Árvores Brasileiras, citada pelo banco de dados Useful Tropical Plants. Segundo o banco, a planta é muito usada no lugar do quinino contra a malária.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A informação vem da obra Árvores Brasileiras, citada pelo banco de dados Useful Tropical Plants. Segundo o banco, a planta é muito usada no lugar do quinino contra a malária.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A informação vem da obra Árvores Brasileiras, citada pelo banco de dados Useful Tropical Plants. Segundo o banco, a planta é muito usada no lugar do quinino contra a malária.\n\n📚 Fontes:\nUseful Tropical Plants: https://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-09",
+      "categoria": "aparencia",
+      "curto": "Entre as 21 rubiáceas estudadas no Cariri paraibano, só ela tem flores com simetria bilateral.",
+      "longo": "A família é a mesma do café. Ali, as flores das outras espécies têm simetria radial, como uma estrela. Na simetria bilateral, a flor só se divide em duas metades iguais num único sentido.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Pessoa e Barbosa)",
+          "url": "https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/",
+          "trecho": "actinomorfas, raro zigomorfa (Coutarea)",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Rodriguésia (Pessoa e Barbosa)",
+          "url": "https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/",
+          "trecho": "21 espécies de Rubiaceae na área",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "descrição da família em Pessoa & Barbosa; no estudo, Coutarea tem uma só espécie"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463323964/large.jpeg",
+          "alt": "Uma quina-quina florida vista de baixo, com muitos cachos de flores rosadas pendendo entre as folhas escuras. Ao fundo aparecem outras árvores.\n\nFoto: Victor Hugo B. Galvão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/258258377"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Entre as 21 rubiáceas estudadas no Cariri paraibano, só ela tem flores com simetria bilateral.",
+          "resposta": "📚 Fonte: Rodriguésia (Pessoa e Barbosa)\nhttps://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Victor Hugo B. Galvão (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 Entre as 21 rubiáceas estudadas no Cariri paraibano, só ela tem flores com simetria bilateral.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A família é a mesma do café. Ali, as flores das outras espécies têm simetria radial, como uma estrela. Na simetria bilateral, a flor só se divide em duas metades iguais num único sentido.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A família é a mesma do café. Ali, as flores das outras espécies têm simetria radial, como uma estrela. Na simetria bilateral, a flor só se divide em duas metades iguais num único sentido.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A família é a mesma do café. Ali, as flores das outras espécies têm simetria radial, como uma estrela. Na simetria bilateral, a flor só se divide em duas metades iguais num único sentido.\n\n📚 Fontes:\nRodriguésia (Pessoa e Barbosa): https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/\nRodriguésia (Pessoa e Barbosa): https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/\n📷 Victor Hugo B. Galvão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-10",
+      "categoria": "cultura",
+      "curto": "No quilombo São Roque, no Sul do Brasil, mulheres e homens a apontaram entre as plantas importantes.",
+      "longo": "Um estudo avaliou com a comunidade 14 plantas nativas da Mata Atlântica. A quina ficou entre as três classificadas como importantes pelos dois grupos.",
+      "fontes": [
+        {
+          "titulo": "J. Ethnobiology and Ethnomedicine (Cantelli et al., 2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11409768/",
+          "trecho": "Quina (Coutarea hexandra), and Cipó-milome (Aristolochia triangularis) were similarly classified as important by both groups",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Cantelli et al. 2024; comunidade entre Praia Grande (SC) e Mampituba (RS). Na lista livre do estudo, \"quina\" reúne C. hexandra e outras espécies não identificadas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767823294/large.jpg",
+          "alt": "Um ramo de quina-quina carregado de flores e botões, com folhas verdes em volta. As flores são cor-de-rosa, em forma de funil, com pontas abertas como uma estrela e estames amarelados.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416883979"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 No quilombo São Roque, no Sul do Brasil, mulheres e homens a apontaram entre as plantas importantes.",
+          "resposta": "📚 Fonte: J. Ethnobiology and Ethnomedicine (Cantelli et al., 2024)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11409768/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 No quilombo São Roque, no Sul do Brasil, mulheres e homens a apontaram entre as plantas importantes.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Um estudo avaliou com a comunidade 14 plantas nativas da Mata Atlântica. A quina ficou entre as três classificadas como importantes pelos dois grupos.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Um estudo avaliou com a comunidade 14 plantas nativas da Mata Atlântica. A quina ficou entre as três classificadas como importantes pelos dois grupos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Um estudo avaliou com a comunidade 14 plantas nativas da Mata Atlântica. A quina ficou entre as três classificadas como importantes pelos dois grupos.\n\n📚 Fontes:\nJ. Ethnobiology and Ethnomedicine (Cantelli et al., 2024): https://pmc.ncbi.nlm.nih.gov/articles/PMC11409768/\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-11",
+      "categoria": "ciencia",
+      "curto": "Pesquisadores de Sergipe testaram o extrato da casca e viram redução da dor e do inchaço em roedores.",
+      "longo": "O estudo partiu do uso popular da planta. O extrato aquoso reduziu o inchaço da pata de ratos e respostas à dor. São testes em animais, não uma recomendação de uso.",
+      "fontes": [
+        {
+          "titulo": "Rev. Brasileira de Farmacognosia (Lucena et al., 2006)",
+          "url": "https://doi.org/10.1590/S0102-695X2006000100012",
+          "trecho": "These results showed that aqueous extract of C. hexandra has low acute toxicity, as well as, anti-inflammatory and antinociceptive effects",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo de Lucena et al. 2006 (UFS)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593349026/large.jpg",
+          "alt": "Galhos de quina-quina contra o céu azul, com duas flores rosadas abertas no centro. Em volta há folhas verdes brilhantes e botões compridos e claros.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/327506915"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Pesquisadores de Sergipe testaram o extrato da casca e viram redução da dor e do inchaço em roedores.",
+          "resposta": "📚 Fonte: Rev. Brasileira de Farmacognosia (Lucena et al., 2006)\nhttps://doi.org/10.1590/S0102-695X2006000100012\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 Pesquisadores de Sergipe testaram o extrato da casca e viram redução da dor e do inchaço em roedores.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O estudo partiu do uso popular da planta. O extrato aquoso reduziu o inchaço da pata de ratos e respostas à dor. São testes em animais, não uma recomendação de uso.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O estudo partiu do uso popular da planta. O extrato aquoso reduziu o inchaço da pata de ratos e respostas à dor. São testes em animais, não uma recomendação de uso.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O estudo partiu do uso popular da planta. O extrato aquoso reduziu o inchaço da pata de ratos e respostas à dor. São testes em animais, não uma recomendação de uso.\n\n📚 Fontes:\nRev. Brasileira de Farmacognosia (Lucena et al., 2006): https://doi.org/10.1590/S0102-695X2006000100012\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-12",
+      "categoria": "recorde",
+      "curto": "Costuma ter de 4 a 6 metros, mas na Costa Rica há registros de árvores de até 18 metros.",
+      "longo": "A planta também pode ser só um arbusto, com ramos que se apoiam na vegetação em volta. Na forma de árvore, a copa é densa e arredondada.",
+      "fontes": [
+        {
+          "titulo": "Useful Tropical Plants",
+          "url": "https://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra",
+          "trecho": "In some areas, such as Costa Rica, specimens up to 18 metres tall have occasionally been recorded",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Useful Tropical Plants, citando a Flora of Costa Rica"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463323964/large.jpeg",
+          "alt": "Uma quina-quina florida vista de baixo, com muitos cachos de flores rosadas pendendo entre as folhas escuras. Ao fundo aparecem outras árvores.\n\nFoto: Victor Hugo B. Galvão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/258258377"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Costuma ter de 4 a 6 metros, mas na Costa Rica há registros de árvores de até 18 metros.",
+          "resposta": "📚 Fonte: Useful Tropical Plants\nhttps://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Victor Hugo B. Galvão (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 Costuma ter de 4 a 6 metros, mas na Costa Rica há registros de árvores de até 18 metros.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A planta também pode ser só um arbusto, com ramos que se apoiam na vegetação em volta. Na forma de árvore, a copa é densa e arredondada.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A planta também pode ser só um arbusto, com ramos que se apoiam na vegetação em volta. Na forma de árvore, a copa é densa e arredondada.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A planta também pode ser só um arbusto, com ramos que se apoiam na vegetação em volta. Na forma de árvore, a copa é densa e arredondada.\n\n📚 Fontes:\nUseful Tropical Plants: https://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra\n📷 Victor Hugo B. Galvão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-13",
+      "categoria": "reproducao",
+      "curto": "Na Caatinga do Cariri paraibano, dá flores e frutos de fevereiro a julho.",
+      "longo": "Já na Serra da Fumaça, na Bahia, as flores apareceram em dezembro e janeiro, e os frutos, em março.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Pessoa e Barbosa)",
+          "url": "https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/",
+          "trecho": "Floresce e frutifica de fevereiro a julho.",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Biota Neotropica (Sousa et al., 2013)",
+          "url": "https://www.redalyc.org/pdf/1991/199128991031.pdf",
+          "trecho": "Floresce na área, em dezembro e janeiro e frutifica em março.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pessoa & Barbosa; Sousa et al. 2013 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767823294/large.jpg",
+          "alt": "Um ramo de quina-quina carregado de flores e botões, com folhas verdes em volta. As flores são cor-de-rosa, em forma de funil, com pontas abertas como uma estrela e estames amarelados.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416883979"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na Caatinga do Cariri paraibano, dá flores e frutos de fevereiro a julho.",
+          "resposta": "📚 Fonte: Rodriguésia (Pessoa e Barbosa)\nhttps://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 Na Caatinga do Cariri paraibano, dá flores e frutos de fevereiro a julho.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Já na Serra da Fumaça, na Bahia, as flores apareceram em dezembro e janeiro, e os frutos, em março.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Já na Serra da Fumaça, na Bahia, as flores apareceram em dezembro e janeiro, e os frutos, em março.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Já na Serra da Fumaça, na Bahia, as flores apareceram em dezembro e janeiro, e os frutos, em março.\n\n📚 Fontes:\nRodriguésia (Pessoa e Barbosa): https://www.scielo.br/j/rod/a/tYq95rypfJYPmwztppFtJBd/\nBiota Neotropica (Sousa et al., 2013): https://www.redalyc.org/pdf/1991/199128991031.pdf\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-14",
+      "categoria": "conservacao",
+      "curto": "Numa comunidade quilombola de Santa Catarina, moradores a consideraram em risco, porque o que se usa é a casca.",
+      "longo": "Segundo os autores do estudo, a retirada da casca pode ameaçar a conservação da planta. Na comunidade, ela é usada para febre, dor de estômago e feridas superficiais.",
+      "fontes": [
+        {
+          "titulo": "J. Ethnobiology and Ethnomedicine (Cantelli et al., 2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11409768/",
+          "trecho": "The part used for medicinal treatments is the bark, which can pose risks to its conservation. In the workshops, the species was considered at risk",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "discussão de Cantelli et al. 2024"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593349026/large.jpg",
+          "alt": "Galhos de quina-quina contra o céu azul, com duas flores rosadas abertas no centro. Em volta há folhas verdes brilhantes e botões compridos e claros.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/327506915"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Numa comunidade quilombola de Santa Catarina, moradores a consideraram em risco, porque o que se usa é a casca.",
+          "resposta": "📚 Fonte: J. Ethnobiology and Ethnomedicine (Cantelli et al., 2024)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11409768/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 Numa comunidade quilombola de Santa Catarina, moradores a consideraram em risco, porque o que se usa é a casca.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Segundo os autores do estudo, a retirada da casca pode ameaçar a conservação da planta. Na comunidade, ela é usada para febre, dor de estômago e feridas superficiais.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Segundo os autores do estudo, a retirada da casca pode ameaçar a conservação da planta. Na comunidade, ela é usada para febre, dor de estômago e feridas superficiais.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Segundo os autores do estudo, a retirada da casca pode ameaçar a conservação da planta. Na comunidade, ela é usada para febre, dor de estômago e feridas superficiais.\n\n📚 Fontes:\nJ. Ethnobiology and Ethnomedicine (Cantelli et al., 2024): https://pmc.ncbi.nlm.nih.gov/articles/PMC11409768/\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-15",
+      "categoria": "habitat",
+      "curto": "A distribuição dela vai do México à Argentina, passando pela América Central.",
+      "longo": "Na América do Sul, também está em países como Bolívia, Peru, Colômbia e nas Guianas. Há registro ainda em Trinidad, no Caribe.",
+      "fontes": [
+        {
+          "titulo": "Useful Tropical Plants",
+          "url": "https://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra",
+          "trecho": "S. America - Argentina, Paraguay, Brazil, Bolivia, Peru, Ecuador, Colombia, Venezuela, the Guyanas; C. America - Panama to Mexico; Caribbean- Trinidad",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Useful Tropical Plants, Range"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463323964/large.jpeg",
+          "alt": "Uma quina-quina florida vista de baixo, com muitos cachos de flores rosadas pendendo entre as folhas escuras. Ao fundo aparecem outras árvores.\n\nFoto: Victor Hugo B. Galvão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/258258377"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A distribuição dela vai do México à Argentina, passando pela América Central.",
+          "resposta": "📚 Fonte: Useful Tropical Plants\nhttps://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Victor Hugo B. Galvão (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 A distribuição dela vai do México à Argentina, passando pela América Central.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na América do Sul, também está em países como Bolívia, Peru, Colômbia e nas Guianas. Há registro ainda em Trinidad, no Caribe.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na América do Sul, também está em países como Bolívia, Peru, Colômbia e nas Guianas. Há registro ainda em Trinidad, no Caribe.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na América do Sul, também está em países como Bolívia, Peru, Colômbia e nas Guianas. Há registro ainda em Trinidad, no Caribe.\n\n📚 Fontes:\nUseful Tropical Plants: https://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra\n📷 Victor Hugo B. Galvão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-16",
+      "categoria": "curiosidade",
+      "curto": "A madeira dura e flexível vira cabo de ferramenta, lenha e carvão.",
+      "longo": "Como o tronco é fino, de 15 a 25 centímetros de diâmetro, ela raramente serve para peças maiores. A madeira também dura pouco.",
+      "fontes": [
+        {
+          "titulo": "Useful Tropical Plants",
+          "url": "https://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra",
+          "trecho": "The wood is usually too small to be of much use apart from items such as tool handles.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Useful Tropical Plants, Other Uses"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767823294/large.jpg",
+          "alt": "Um ramo de quina-quina carregado de flores e botões, com folhas verdes em volta. As flores são cor-de-rosa, em forma de funil, com pontas abertas como uma estrela e estames amarelados.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416883979"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A madeira dura e flexível vira cabo de ferramenta, lenha e carvão.",
+          "resposta": "📚 Fonte: Useful Tropical Plants\nhttps://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 A madeira dura e flexível vira cabo de ferramenta, lenha e carvão.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Como o tronco é fino, de 15 a 25 centímetros de diâmetro, ela raramente serve para peças maiores. A madeira também dura pouco.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Como o tronco é fino, de 15 a 25 centímetros de diâmetro, ela raramente serve para peças maiores. A madeira também dura pouco.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Como o tronco é fino, de 15 a 25 centímetros de diâmetro, ela raramente serve para peças maiores. A madeira também dura pouco.\n\n📚 Fontes:\nUseful Tropical Plants: https://tropical.theferns.info/viewtropical.php?id=Coutarea+hexandra\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-17",
+      "categoria": "aparencia",
+      "curto": "O fruto maduro é marrom, em forma de cápsula, e coberto de pequenos poros chamados lenticelas.",
+      "longo": "Na Serra da Fumaça (BA), as cápsulas tinham de 3 a quase 5 centímetros. Os ramos também têm lenticelas.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sousa et al., 2013)",
+          "url": "https://www.redalyc.org/pdf/1991/199128991031.pdf",
+          "trecho": "frutos capsulares fortemente lenticelados",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Biota Neotropica (Sousa et al., 2013)",
+          "url": "https://www.redalyc.org/pdf/1991/199128991031.pdf",
+          "trecho": "30-33 × 40-48 mm compr., oblonga, marrom na maturação, glabra",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "descrição em Sousa et al. 2013"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593349026/large.jpg",
+          "alt": "Galhos de quina-quina contra o céu azul, com duas flores rosadas abertas no centro. Em volta há folhas verdes brilhantes e botões compridos e claros.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/327506915"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O fruto maduro é marrom, em forma de cápsula, e coberto de pequenos poros chamados lenticelas.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sousa et al., 2013)\nhttps://www.redalyc.org/pdf/1991/199128991031.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 O fruto maduro é marrom, em forma de cápsula, e coberto de pequenos poros chamados lenticelas.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na Serra da Fumaça (BA), as cápsulas tinham de 3 a quase 5 centímetros. Os ramos também têm lenticelas.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na Serra da Fumaça (BA), as cápsulas tinham de 3 a quase 5 centímetros. Os ramos também têm lenticelas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na Serra da Fumaça (BA), as cápsulas tinham de 3 a quase 5 centímetros. Os ramos também têm lenticelas.\n\n📚 Fontes:\nBiota Neotropica (Sousa et al., 2013): https://www.redalyc.org/pdf/1991/199128991031.pdf\nBiota Neotropica (Sousa et al., 2013): https://www.redalyc.org/pdf/1991/199128991031.pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-18",
+      "categoria": "cultura",
+      "curto": "O povo Chácobo, da Bolívia, a chama de Jihui Moca e a usa contra febre e problemas de estômago.",
+      "longo": "O registro vem de um levantamento das plantas conhecidas pelos Chácobo no departamento de Beni. A casca é a parte usada para a febre e a dor de estômago.",
+      "fontes": [
+        {
+          "titulo": "J. Ethnobiology and Ethnomedicine (2017), etnobotânica Chácobo",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634836/",
+          "trecho": "Stomach ache, Bark); Endocrine system (Gallbladder, Bark); Infections and infestations (Malaria and fever, Bark)",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "J. Ethnobiology and Ethnomedicine (2017), etnobotânica Chácobo",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634836/",
+          "trecho": "Jihui Moca (Ch)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "tabela de espécies e usos (artigo de 2017 sobre os Chácobo)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463323964/large.jpeg",
+          "alt": "Uma quina-quina florida vista de baixo, com muitos cachos de flores rosadas pendendo entre as folhas escuras. Ao fundo aparecem outras árvores.\n\nFoto: Victor Hugo B. Galvão (CC BY), via iNaturalist: https://www.inaturalist.org/observations/258258377"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O povo Chácobo, da Bolívia, a chama de Jihui Moca e a usa contra febre e problemas de estômago.",
+          "resposta": "📚 Fonte: J. Ethnobiology and Ethnomedicine (2017), etnobotânica Chácobo\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5634836/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Victor Hugo B. Galvão (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 O povo Chácobo, da Bolívia, a chama de Jihui Moca e a usa contra febre e problemas de estômago.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O registro vem de um levantamento das plantas conhecidas pelos Chácobo no departamento de Beni. A casca é a parte usada para a febre e a dor de estômago.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O registro vem de um levantamento das plantas conhecidas pelos Chácobo no departamento de Beni. A casca é a parte usada para a febre e a dor de estômago.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O registro vem de um levantamento das plantas conhecidas pelos Chácobo no departamento de Beni. A casca é a parte usada para a febre e a dor de estômago.\n\n📚 Fontes:\nJ. Ethnobiology and Ethnomedicine (2017), etnobotânica Chácobo: https://pmc.ncbi.nlm.nih.gov/articles/PMC5634836/\nJ. Ethnobiology and Ethnomedicine (2017), etnobotânica Chácobo: https://pmc.ncbi.nlm.nih.gov/articles/PMC5634836/\n📷 Victor Hugo B. Galvão (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-19",
+      "categoria": "habitat",
+      "curto": "Na Bahia, foi encontrada em campo rupestre, a 780 metros de altitude.",
+      "longo": "O registro é da Serra da Fumaça, no complexo das Serras da Jacobina, em solo argiloso. Ali, as plantas tinham de 0,8 a 7 metros de altura.",
+      "fontes": [
+        {
+          "titulo": "Biota Neotropica (Sousa et al., 2013)",
+          "url": "https://www.redalyc.org/pdf/1991/199128991031.pdf",
+          "trecho": "Foi encontrada associada a vegetação de campo rupestre em solo argiloso, a 780 m de altitude.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sousa et al. 2013"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767823294/large.jpg",
+          "alt": "Um ramo de quina-quina carregado de flores e botões, com folhas verdes em volta. As flores são cor-de-rosa, em forma de funil, com pontas abertas como uma estrela e estames amarelados.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/416883979"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na Bahia, foi encontrada em campo rupestre, a 780 metros de altitude.",
+          "resposta": "📚 Fonte: Biota Neotropica (Sousa et al., 2013)\nhttps://www.redalyc.org/pdf/1991/199128991031.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 Na Bahia, foi encontrada em campo rupestre, a 780 metros de altitude.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O registro é da Serra da Fumaça, no complexo das Serras da Jacobina, em solo argiloso. Ali, as plantas tinham de 0,8 a 7 metros de altura.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O registro é da Serra da Fumaça, no complexo das Serras da Jacobina, em solo argiloso. Ali, as plantas tinham de 0,8 a 7 metros de altura.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O registro é da Serra da Fumaça, no complexo das Serras da Jacobina, em solo argiloso. Ali, as plantas tinham de 0,8 a 7 metros de altura.\n\n📚 Fontes:\nBiota Neotropica (Sousa et al., 2013): https://www.redalyc.org/pdf/1991/199128991031.pdf\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "quina-quina-20",
+      "categoria": "ciencia",
+      "curto": "Foi descrita em 1760 com outro nome, Portlandia hexandra, e só em 1889 foi para o gênero atual.",
+      "longo": "A primeira descrição é de Jacquin, e a mudança para Coutarea foi feita por Schumann, na Flora Brasiliensis.",
+      "fontes": [
+        {
+          "titulo": "Adansonia (Molino et al., 2022), via Plazi",
+          "url": "https://tb.plazi.org/GgServer/xml/6C71879EFE9DFB7EFF325491FAE5FB92",
+          "trecho": "Portlandia hexandra Jacq., Enum. Syst. Pl. : 16 [Aug.-Sep. 1760]",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Adansonia (Molino et al., 2022), via Plazi",
+          "url": "https://tb.plazi.org/GgServer/xml/6C71879EFE9DFB7EFF325491FAE5FB92",
+          "trecho": "Fl. Bras.[Martius] 6 (6): 185 [15 June 1889] (Schumann 1889)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "tratamento em Molino et al. 2022, via Plazi"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593349026/large.jpg",
+          "alt": "Galhos de quina-quina contra o céu azul, com duas flores rosadas abertas no centro. Em volta há folhas verdes brilhantes e botões compridos e claros.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/327506915"
+        },
+        "bluesky": {
+          "principal": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Foi descrita em 1760 com outro nome, Portlandia hexandra, e só em 1889 foi para o gênero atual.",
+          "resposta": "📚 Fonte: Adansonia (Molino et al., 2022), via Plazi\nhttps://tb.plazi.org/GgServer/xml/6C71879EFE9DFB7EFF325491FAE5FB92\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/286154\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌸 Quina-quina (Coutarea hexandra)\n\n💡 Foi descrita em 1760 com outro nome, Portlandia hexandra, e só em 1889 foi para o gênero atual.",
+        "threads": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A primeira descrição é de Jacquin, e a mudança para Coutarea foi feita por Schumann, na Flora Brasiliensis.",
+        "mastodon": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A primeira descrição é de Jacquin, e a mudança para Coutarea foi feita por Schumann, na Flora Brasiliensis.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌸 Quina-quina\n🔬 Coutarea hexandra\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A primeira descrição é de Jacquin, e a mudança para Coutarea foi feita por Schumann, na Flora Brasiliensis.\n\n📚 Fontes:\nAdansonia (Molino et al., 2022), via Plazi: https://tb.plazi.org/GgServer/xml/6C71879EFE9DFB7EFF325491FAE5FB92\nAdansonia (Molino et al., 2022), via Plazi: https://tb.plazi.org/GgServer/xml/6C71879EFE9DFB7EFF325491FAE5FB92\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "ids": {
+    "jbrj": "13915",
+    "inaturalist": 286154,
+    "wikidata": "Q15290491"
+  }
+}

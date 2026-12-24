@@ -1,0 +1,724 @@
+{
+  "id": "pacu",
+  "nome": "pacu",
+  "artigo": "o",
+  "cientifico": "Piaractus mesopotamicus",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "caranha",
+    "pacu-caranha"
+  ],
+  "biomas": [
+    "Pantanal",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NT",
+    "fonte": {
+      "titulo": "ICMBio – Espécies quase ameaçadas (2026)",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/fauna-brasileira/lista-de-especies-quase-ameacadas-e-dados-insuficientes/especies-nt-2026.xlsx"
+    },
+    "nota": "Quase Ameaçada (NT): o nome consta da lista de quase ameaçadas do ICMBio de 2026 (cópia local da planilha) e já era NT na avaliação de 2014 (SiBBr, item 448008). Não aparece no texto local da Portaria GM/MMA 1.667/2026. Não endêmica: bacia Paraná-Paraguai, que também banha países vizinhos. Biomas deduzidos da distribuição (Pantanal; rio Cuiabá e alto Paraná): conferir Cerrado e Mata Atlântica no Catálogo da Fauna."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+      "autor": "R Vasconcellos",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/218740489",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "pacu-01",
+      "categoria": "alimentacao",
+      "curto": "Na enchente do Pantanal, ele fica embaixo das palmeiras carandás esperando os frutos caírem.",
+      "longo": "A cena foi observada em campo por pesquisadores da Embrapa Pantanal. O carandá é a palmeira Copernicia alba.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/793419/1/BP10.pdf",
+          "trecho": "os pacus, durante a enchente, costumam ficar embaixo das palmeiras carandás (Copernicia alba) aguardando a queda dos seus frutos",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto extraído do PDF (Boletim de Pesquisa 10)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Na enchente do Pantanal, ele fica embaixo das palmeiras carandás esperando os frutos caírem.",
+          "resposta": "📚 Fonte: Embrapa Pantanal\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/793419/1/BP10.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 Na enchente do Pantanal, ele fica embaixo das palmeiras carandás esperando os frutos caírem.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 A cena foi observada em campo por pesquisadores da Embrapa Pantanal. O carandá é a palmeira Copernicia alba.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 A cena foi observada em campo por pesquisadores da Embrapa Pantanal. O carandá é a palmeira Copernicia alba.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 A cena foi observada em campo por pesquisadores da Embrapa Pantanal. O carandá é a palmeira Copernicia alba.\n\n📚 Fontes:\nEmbrapa Pantanal: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/793419/1/BP10.pdf\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-02",
+      "categoria": "curiosidade",
+      "curto": "Quando falta oxigênio na água, o lábio de baixo do pacu ganha uma saliência em poucas horas.",
+      "longo": "A mudança ajuda o peixe a respirar junto à superfície. Em laboratório, as estruturas se formaram por completo em menos de 6 horas e sumiram em menos de 3 horas.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (2016)",
+          "url": "https://scielo.br/j/ni/a/byHqSSMhNvDpWFp8YPjXJck/?lang=en",
+          "trecho": "develop reversible dermal protuberances in the jaws to optimize aquatic surface respiration",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fernández-Osuna & Scarabotti 2016; o prazo de reversão é do experimento do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Quando falta oxigênio na água, o lábio de baixo do pacu ganha uma saliência em poucas horas.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (2016)\nhttps://scielo.br/j/ni/a/byHqSSMhNvDpWFp8YPjXJck/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 Quando falta oxigênio na água, o lábio de baixo do pacu ganha uma saliência em poucas horas.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 A mudança ajuda o peixe a respirar junto à superfície. Em laboratório, as estruturas se formaram por completo em menos de 6 horas e sumiram em menos de 3 horas.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 A mudança ajuda o peixe a respirar junto à superfície. Em laboratório, as estruturas se formaram por completo em menos de 6 horas e sumiram em menos de 3 horas.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 A mudança ajuda o peixe a respirar junto à superfície. Em laboratório, as estruturas se formaram por completo em menos de 6 horas e sumiram em menos de 3 horas.\n\n📚 Fontes:\nNeotropical Ichthyology (2016): https://scielo.br/j/ni/a/byHqSSMhNvDpWFp8YPjXJck/?lang=en\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-03",
+      "categoria": "papel-ecologico",
+      "curto": "O pacu ajuda a espalhar palmeiras: leva sementes inteiras no intestino, e os peixes maiores levam mais.",
+      "longo": "No Pantanal, frutos da palmeira tucum foram o alimento mais importante do pacu na estação chuvosa, presentes em 73% dos peixes examinados. Os peixes maiores tinham mais sementes intactas.",
+      "fontes": [
+        {
+          "titulo": "Biotropica (Galetti et al., 2008)",
+          "url": "https://agris.fao.org/search/es/records/65dfc18363b8185d9caeadd1",
+          "trecho": "The most important food item in the diet of the pacu in the wet season was fruits of the palm Bactris glaucescens",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo na base Agris; 'planta' é metáfora para dispersão; nome tucum na publicação da Embrapa Pantanal | validador: (fora da amostra) \"planta palmeiras\" era metáfora não sinalizada"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 O pacu ajuda a espalhar palmeiras: leva sementes inteiras no intestino, e os peixes maiores levam mais.",
+          "resposta": "📚 Fonte: Biotropica (Galetti et al., 2008)\nhttps://agris.fao.org/search/es/records/65dfc18363b8185d9caeadd1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 O pacu ajuda a espalhar palmeiras: leva sementes inteiras no intestino, e os peixes maiores levam mais.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No Pantanal, frutos da palmeira tucum foram o alimento mais importante do pacu na estação chuvosa, presentes em 73% dos peixes examinados. Os peixes maiores tinham mais sementes intactas.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No Pantanal, frutos da palmeira tucum foram o alimento mais importante do pacu na estação chuvosa, presentes em 73% dos peixes examinados. Os peixes maiores tinham mais sementes intactas.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No Pantanal, frutos da palmeira tucum foram o alimento mais importante do pacu na estação chuvosa, presentes em 73% dos peixes examinados. Os peixes maiores tinham mais sementes intactas.\n\n📚 Fontes:\nBiotropica (Galetti et al., 2008): https://agris.fao.org/search/es/records/65dfc18363b8185d9caeadd1\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-04",
+      "categoria": "conservacao",
+      "curto": "Pescar os maiores pacus pode prejudicar também a floresta, porque eles são os que mais espalham sementes.",
+      "longo": "Os peixes grandes são os preferidos da pesca comercial e, ao mesmo tempo, os melhores dispersores. Por isso, os autores do estudo no Pantanal defendem mudar o manejo da pesca de peixes que comem frutos.",
+      "fontes": [
+        {
+          "titulo": "Biotropica (Galetti et al., 2008)",
+          "url": "https://agris.fao.org/search/es/records/65dfc18363b8185d9caeadd1",
+          "trecho": "Since the best seed dispersers are the largest fishes, which are preferred by commercial fisheries",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo na base Agris | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Pescar os maiores pacus pode prejudicar também a floresta, porque eles são os que mais espalham sementes.",
+          "resposta": "📚 Fonte: Biotropica (Galetti et al., 2008)\nhttps://agris.fao.org/search/es/records/65dfc18363b8185d9caeadd1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 Pescar os maiores pacus pode prejudicar também a floresta, porque eles são os que mais espalham sementes.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Os peixes grandes são os preferidos da pesca comercial e, ao mesmo tempo, os melhores dispersores. Por isso, os autores do estudo no Pantanal defendem mudar o manejo da pesca de peixes que comem frutos.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Os peixes grandes são os preferidos da pesca comercial e, ao mesmo tempo, os melhores dispersores. Por isso, os autores do estudo no Pantanal defendem mudar o manejo da pesca de peixes que comem frutos.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Os peixes grandes são os preferidos da pesca comercial e, ao mesmo tempo, os melhores dispersores. Por isso, os autores do estudo no Pantanal defendem mudar o manejo da pesca de peixes que comem frutos.\n\n📚 Fontes:\nBiotropica (Galetti et al., 2008): https://agris.fao.org/search/es/records/65dfc18363b8185d9caeadd1\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-05",
+      "categoria": "aparencia",
+      "curto": "Tem dentes grandes em forma de molar, feitos para quebrar e esmagar frutos e sementes.",
+      "longo": "Nisso, ele se parece com o tambaqui da Amazônia. Frutos e sementes fazem parte da alimentação do pacu na fase adulta.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/793419/1/BP10.pdf",
+          "trecho": "dentes molariformes grandes multicuspidados, especialmente adaptados para quebrar e esmagar os frutos e sementes",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto extraído do PDF"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Tem dentes grandes em forma de molar, feitos para quebrar e esmagar frutos e sementes.",
+          "resposta": "📚 Fonte: Embrapa Pantanal\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/793419/1/BP10.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 Tem dentes grandes em forma de molar, feitos para quebrar e esmagar frutos e sementes.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Nisso, ele se parece com o tambaqui da Amazônia. Frutos e sementes fazem parte da alimentação do pacu na fase adulta.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Nisso, ele se parece com o tambaqui da Amazônia. Frutos e sementes fazem parte da alimentação do pacu na fase adulta.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Nisso, ele se parece com o tambaqui da Amazônia. Frutos e sementes fazem parte da alimentação do pacu na fase adulta.\n\n📚 Fontes:\nEmbrapa Pantanal: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/793419/1/BP10.pdf\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-06",
+      "categoria": "ciencia",
+      "curto": "Dá para estimar a idade do pacu contando anéis nas escamas, sem precisar matar o peixe.",
+      "longo": "Num estudo no rio Cuiabá, os anéis se formavam em fevereiro, um por ano. O máximo encontrado foi de sete anéis.",
+      "fontes": [
+        {
+          "titulo": "Iheringia, Série Zoologia",
+          "url": "https://www.scielo.br/j/isz/a/DsX7MSTJHBNk4gxxrH3QqGN/?lang=en",
+          "trecho": "the maximum of seven growth rings were found in the scales of males and females",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Artigo: 'their removal also does not require sacrifice of the animal'; anéis formados em fevereiro"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Dá para estimar a idade do pacu contando anéis nas escamas, sem precisar matar o peixe.",
+          "resposta": "📚 Fonte: Iheringia, Série Zoologia\nhttps://www.scielo.br/j/isz/a/DsX7MSTJHBNk4gxxrH3QqGN/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 Dá para estimar a idade do pacu contando anéis nas escamas, sem precisar matar o peixe.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Num estudo no rio Cuiabá, os anéis se formavam em fevereiro, um por ano. O máximo encontrado foi de sete anéis.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Num estudo no rio Cuiabá, os anéis se formavam em fevereiro, um por ano. O máximo encontrado foi de sete anéis.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Num estudo no rio Cuiabá, os anéis se formavam em fevereiro, um por ano. O máximo encontrado foi de sete anéis.\n\n📚 Fontes:\nIheringia, Série Zoologia: https://www.scielo.br/j/isz/a/DsX7MSTJHBNk4gxxrH3QqGN/?lang=en\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-07",
+      "categoria": "conservacao",
+      "curto": "Um peixe pescado como pacu no alto rio Paraná era, segundo o DNA, um híbrido de tambaqui.",
+      "longo": "O tambacu, filho de tambaqui fêmea com pacu macho, foi coletado em maio de 2023. Híbridos chegam aos rios sobretudo por fugas de tanques de criação e podem competir com os peixes nativos.",
+      "fontes": [
+        {
+          "titulo": "Estudo de genética no alto rio Paraná (PMC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12463763/",
+          "trecho": "The specimen analysed was obtained from fishermen and initially identified as P. mesopotamicus",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no artigo: híbrido de C. macropomum (fêmea) e P. mesopotamicus (macho) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Um peixe pescado como pacu no alto rio Paraná era, segundo o DNA, um híbrido de tambaqui.",
+          "resposta": "📚 Fonte: Estudo de genética no alto rio Paraná (PMC)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC12463763/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 Um peixe pescado como pacu no alto rio Paraná era, segundo o DNA, um híbrido de tambaqui.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 O tambacu, filho de tambaqui fêmea com pacu macho, foi coletado em maio de 2023. Híbridos chegam aos rios sobretudo por fugas de tanques de criação e podem competir com os peixes nativos.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 O tambacu, filho de tambaqui fêmea com pacu macho, foi coletado em maio de 2023. Híbridos chegam aos rios sobretudo por fugas de tanques de criação e podem competir com os peixes nativos.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 O tambacu, filho de tambaqui fêmea com pacu macho, foi coletado em maio de 2023. Híbridos chegam aos rios sobretudo por fugas de tanques de criação e podem competir com os peixes nativos.\n\n📚 Fontes:\nEstudo de genética no alto rio Paraná (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC12463763/\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-08",
+      "categoria": "alimentacao",
+      "curto": "O cardápio muda com a estação: no alto rio Cuiabá, mais frutos na chuva e mais folhas na seca.",
+      "longo": "O estudo analisou 143 peixes coletados entre 2006 e 2007. No total, as folhas foram o principal alimento, com cerca de 45% do volume identificado.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Environmental Science (2022)",
+          "url": "https://www.frontiersin.org/articles/10.3389/fenvs.2022.883298/full",
+          "trecho": "fruits were the most abundant resource during the wet season, whereas leaves were more consumed during the dry season",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no artigo: folhas 44,86% do volume identificado"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 O cardápio muda com a estação: no alto rio Cuiabá, mais frutos na chuva e mais folhas na seca.",
+          "resposta": "📚 Fonte: Frontiers in Environmental Science (2022)\nhttps://www.frontiersin.org/articles/10.3389/fenvs.2022.883298/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 O cardápio muda com a estação: no alto rio Cuiabá, mais frutos na chuva e mais folhas na seca.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 O estudo analisou 143 peixes coletados entre 2006 e 2007. No total, as folhas foram o principal alimento, com cerca de 45% do volume identificado.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 O estudo analisou 143 peixes coletados entre 2006 e 2007. No total, as folhas foram o principal alimento, com cerca de 45% do volume identificado.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 O estudo analisou 143 peixes coletados entre 2006 e 2007. No total, as folhas foram o principal alimento, com cerca de 45% do volume identificado.\n\n📚 Fontes:\nFrontiers in Environmental Science (2022): https://www.frontiersin.org/articles/10.3389/fenvs.2022.883298/full\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-09",
+      "categoria": "reproducao",
+      "curto": "Uma fêmea pode ter centenas de milhares de ovócitos: a média nas cabeceiras do rio Cuiabá foi de 887 mil.",
+      "longo": "Quanto maior a fêmea, mais ovócitos ela tem. A média veio de sete fêmeas maduras coletadas nas cabeceiras.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Costa & Mateus, 2009)",
+          "url": "https://scielo.br/j/ni/a/vTCHdKCTH9spmNxVgnkbPhm/?lang=en",
+          "trecho": "a mean of 887,674 (SD = 601,040) in the headwaters",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Artigo: 'fecundity was positively correlated to the size of the female'; sete fêmeas maduras"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Uma fêmea pode ter centenas de milhares de ovócitos: a média nas cabeceiras do rio Cuiabá foi de 887 mil.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Costa & Mateus, 2009)\nhttps://scielo.br/j/ni/a/vTCHdKCTH9spmNxVgnkbPhm/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 Uma fêmea pode ter centenas de milhares de ovócitos: a média nas cabeceiras do rio Cuiabá foi de 887 mil.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Quanto maior a fêmea, mais ovócitos ela tem. A média veio de sete fêmeas maduras coletadas nas cabeceiras.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Quanto maior a fêmea, mais ovócitos ela tem. A média veio de sete fêmeas maduras coletadas nas cabeceiras.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Quanto maior a fêmea, mais ovócitos ela tem. A média veio de sete fêmeas maduras coletadas nas cabeceiras.\n\n📚 Fontes:\nNeotropical Ichthyology (Costa & Mateus, 2009): https://scielo.br/j/ni/a/vTCHdKCTH9spmNxVgnkbPhm/?lang=en\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-10",
+      "categoria": "conservacao",
+      "curto": "Conservar as matas da beira dos rios é essencial para manter as populações de pacu.",
+      "longo": "A conclusão é de um estudo no rio Cuiabá. Nas cabeceiras, os pacus dependem mais da vegetação da margem e por isso seriam mais sensíveis ao desmatamento.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Environmental Science (2022)",
+          "url": "https://www.frontiersin.org/articles/10.3389/fenvs.2022.883298/full",
+          "trecho": "the conservation of riparian and floodplain forests should be considered essential",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no artigo: comparação entre alto e baixo rio Cuiabá"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Conservar as matas da beira dos rios é essencial para manter as populações de pacu.",
+          "resposta": "📚 Fonte: Frontiers in Environmental Science (2022)\nhttps://www.frontiersin.org/articles/10.3389/fenvs.2022.883298/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 Conservar as matas da beira dos rios é essencial para manter as populações de pacu.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 A conclusão é de um estudo no rio Cuiabá. Nas cabeceiras, os pacus dependem mais da vegetação da margem e por isso seriam mais sensíveis ao desmatamento.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 A conclusão é de um estudo no rio Cuiabá. Nas cabeceiras, os pacus dependem mais da vegetação da margem e por isso seriam mais sensíveis ao desmatamento.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 A conclusão é de um estudo no rio Cuiabá. Nas cabeceiras, os pacus dependem mais da vegetação da margem e por isso seriam mais sensíveis ao desmatamento.\n\n📚 Fontes:\nFrontiers in Environmental Science (2022): https://www.frontiersin.org/articles/10.3389/fenvs.2022.883298/full\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-11",
+      "categoria": "reproducao",
+      "curto": "Antes de desovar, ele viaja rio acima em grandes cardumes.",
+      "longo": "Muitas vezes a migração começa com as primeiras chuvas. No rio Cuiabá, o período reprodutivo nas cabeceiras foi de outubro a março.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Costa & Mateus, 2009)",
+          "url": "https://scielo.br/j/ni/a/vTCHdKCTH9spmNxVgnkbPhm/?lang=en",
+          "trecho": "The reproductive period in the headwaters extended from October to March.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Artigo: 'spawns after a period of migration upriver', em cardumes grandes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Antes de desovar, ele viaja rio acima em grandes cardumes.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Costa & Mateus, 2009)\nhttps://scielo.br/j/ni/a/vTCHdKCTH9spmNxVgnkbPhm/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 Antes de desovar, ele viaja rio acima em grandes cardumes.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Muitas vezes a migração começa com as primeiras chuvas. No rio Cuiabá, o período reprodutivo nas cabeceiras foi de outubro a março.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Muitas vezes a migração começa com as primeiras chuvas. No rio Cuiabá, o período reprodutivo nas cabeceiras foi de outubro a março.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Muitas vezes a migração começa com as primeiras chuvas. No rio Cuiabá, o período reprodutivo nas cabeceiras foi de outubro a março.\n\n📚 Fontes:\nNeotropical Ichthyology (Costa & Mateus, 2009): https://scielo.br/j/ni/a/vTCHdKCTH9spmNxVgnkbPhm/?lang=en\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-12",
+      "categoria": "cultura",
+      "curto": "No Pantanal, pescadores usam dois frutos, o tucum e a laranjinha, para pescar pacu.",
+      "longo": "O tucum é uma palmeira nativa, e a laranjinha (Pouteria glomerata) é uma árvore da mata ciliar.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/793419/1/BP10.pdf",
+          "trecho": "fruto de árvore que cresce na mata ciliar são utilizados pelos pescadores para a pesca do pacu",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto extraído do PDF"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No Pantanal, pescadores usam dois frutos, o tucum e a laranjinha, para pescar pacu.",
+          "resposta": "📚 Fonte: Embrapa Pantanal\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/793419/1/BP10.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 No Pantanal, pescadores usam dois frutos, o tucum e a laranjinha, para pescar pacu.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 O tucum é uma palmeira nativa, e a laranjinha (Pouteria glomerata) é uma árvore da mata ciliar.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 O tucum é uma palmeira nativa, e a laranjinha (Pouteria glomerata) é uma árvore da mata ciliar.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 O tucum é uma palmeira nativa, e a laranjinha (Pouteria glomerata) é uma árvore da mata ciliar.\n\n📚 Fontes:\nEmbrapa Pantanal: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/793419/1/BP10.pdf\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-13",
+      "categoria": "conservacao",
+      "curto": "No Pantanal de Mato Grosso do Sul, um estudo de 2007 concluiu que o pacu era pescado em excesso.",
+      "longo": "Os dados eram de peixes desembarcados em 1996 e 1997. Os autores pediram medidas para restringir a pesca.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Peixer et al., 2007)",
+          "url": "https://scielo.br/j/bjb/a/dNGnkpjV7M9Fx7GtyGBD7zg/?lang=en",
+          "trecho": "the pacu is overexploited in the area",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no artigo | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No Pantanal de Mato Grosso do Sul, um estudo de 2007 concluiu que o pacu era pescado em excesso.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Peixer et al., 2007)\nhttps://scielo.br/j/bjb/a/dNGnkpjV7M9Fx7GtyGBD7zg/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 No Pantanal de Mato Grosso do Sul, um estudo de 2007 concluiu que o pacu era pescado em excesso.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Os dados eram de peixes desembarcados em 1996 e 1997. Os autores pediram medidas para restringir a pesca.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Os dados eram de peixes desembarcados em 1996 e 1997. Os autores pediram medidas para restringir a pesca.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Os dados eram de peixes desembarcados em 1996 e 1997. Os autores pediram medidas para restringir a pesca.\n\n📚 Fontes:\nBrazilian Journal of Biology (Peixer et al., 2007): https://scielo.br/j/bjb/a/dNGnkpjV7M9Fx7GtyGBD7zg/?lang=en\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-14",
+      "categoria": "aparencia",
+      "curto": "As fêmeas ficam maiores que os machos, mas eles crescem mais rápido.",
+      "longo": "No rio Cuiabá, o comprimento máximo estimado foi de cerca de 59 cm para as fêmeas e 50 cm para os machos.",
+      "fontes": [
+        {
+          "titulo": "Iheringia, Série Zoologia",
+          "url": "https://www.scielo.br/j/isz/a/DsX7MSTJHBNk4gxxrH3QqGN/?lang=en",
+          "trecho": "Females presented greater asymptotic length than males (59.23 cm and 50.00 cm, respectively).",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Valores são o comprimento assintótico do modelo de crescimento"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 As fêmeas ficam maiores que os machos, mas eles crescem mais rápido.",
+          "resposta": "📚 Fonte: Iheringia, Série Zoologia\nhttps://www.scielo.br/j/isz/a/DsX7MSTJHBNk4gxxrH3QqGN/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 As fêmeas ficam maiores que os machos, mas eles crescem mais rápido.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No rio Cuiabá, o comprimento máximo estimado foi de cerca de 59 cm para as fêmeas e 50 cm para os machos.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No rio Cuiabá, o comprimento máximo estimado foi de cerca de 59 cm para as fêmeas e 50 cm para os machos.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No rio Cuiabá, o comprimento máximo estimado foi de cerca de 59 cm para as fêmeas e 50 cm para os machos.\n\n📚 Fontes:\nIheringia, Série Zoologia: https://www.scielo.br/j/isz/a/DsX7MSTJHBNk4gxxrH3QqGN/?lang=en\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-15",
+      "categoria": "ciencia",
+      "curto": "Quanto vive um pacu? Os cálculos dos cientistas vão de menos de 5 a quase 20 anos.",
+      "longo": "Um estudo de 2007 estimou 8,4 anos e comparou com trabalhos anteriores, que davam 4,6 e 19,6 anos. A diferença se deve em parte ao método e à amostra pequena de um deles.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Peixer et al., 2007)",
+          "url": "https://scielo.br/j/bjb/a/dNGnkpjV7M9Fx7GtyGBD7zg/?lang=en",
+          "trecho": "found a very high estimate for longevity, 19.6 years",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no artigo: 8,40 anos; Vaz 2001, 4,6; Ferraz de Lima et al. 1984, 19,6 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Quanto vive um pacu? Os cálculos dos cientistas vão de menos de 5 a quase 20 anos.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Peixer et al., 2007)\nhttps://scielo.br/j/bjb/a/dNGnkpjV7M9Fx7GtyGBD7zg/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 Quanto vive um pacu? Os cálculos dos cientistas vão de menos de 5 a quase 20 anos.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Um estudo de 2007 estimou 8,4 anos e comparou com trabalhos anteriores, que davam 4,6 e 19,6 anos. A diferença se deve em parte ao método e à amostra pequena de um deles.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Um estudo de 2007 estimou 8,4 anos e comparou com trabalhos anteriores, que davam 4,6 e 19,6 anos. A diferença se deve em parte ao método e à amostra pequena de um deles.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Um estudo de 2007 estimou 8,4 anos e comparou com trabalhos anteriores, que davam 4,6 e 19,6 anos. A diferença se deve em parte ao método e à amostra pequena de um deles.\n\n📚 Fontes:\nBrazilian Journal of Biology (Peixer et al., 2007): https://scielo.br/j/bjb/a/dNGnkpjV7M9Fx7GtyGBD7zg/?lang=en\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-16",
+      "categoria": "curiosidade",
+      "curto": "Nos anos 1970, a pesca no Pantanal mirava os grandes bagres. Depois, o pacu passou a liderar as capturas.",
+      "longo": "Pintado e cachara eram as espécies mais pescadas. Num boletim da Embrapa com dados dos anos 1990, o pacu já aparecia em primeiro lugar na pesca comercial e esportiva.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/793419/1/BP10.pdf",
+          "trecho": "Na década de 70, as espécies mais pescadas eram o pintado e a cachara, grandes bagres carnívoros",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto extraído do PDF, que cita Catella et al. 1996 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Nos anos 1970, a pesca no Pantanal mirava os grandes bagres. Depois, o pacu passou a liderar as capturas.",
+          "resposta": "📚 Fonte: Embrapa Pantanal\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/793419/1/BP10.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 Nos anos 1970, a pesca no Pantanal mirava os grandes bagres. Depois, o pacu passou a liderar as capturas.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Pintado e cachara eram as espécies mais pescadas. Num boletim da Embrapa com dados dos anos 1990, o pacu já aparecia em primeiro lugar na pesca comercial e esportiva.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Pintado e cachara eram as espécies mais pescadas. Num boletim da Embrapa com dados dos anos 1990, o pacu já aparecia em primeiro lugar na pesca comercial e esportiva.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Pintado e cachara eram as espécies mais pescadas. Num boletim da Embrapa com dados dos anos 1990, o pacu já aparecia em primeiro lugar na pesca comercial e esportiva.\n\n📚 Fontes:\nEmbrapa Pantanal: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/793419/1/BP10.pdf\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-17",
+      "categoria": "reproducao",
+      "curto": "Metade dos pacus já pode se reproduzir com cerca de 35 cm de comprimento.",
+      "longo": "No rio Cuiabá, todos os peixes estavam prontos para a reprodução com 44 cm, medida bem próxima do tamanho mínimo de captura citado no estudo, de 45 cm.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Ichthyology (Costa & Mateus, 2009)",
+          "url": "https://scielo.br/j/ni/a/vTCHdKCTH9spmNxVgnkbPhm/?lang=en",
+          "trecho": "The mean total length at first maturity (L50) was estimated to be 34.89 cm",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "L50 = 34,89 cm; L100 = 44 cm; regra de 45 cm como citada em 2009"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Metade dos pacus já pode se reproduzir com cerca de 35 cm de comprimento.",
+          "resposta": "📚 Fonte: Neotropical Ichthyology (Costa & Mateus, 2009)\nhttps://scielo.br/j/ni/a/vTCHdKCTH9spmNxVgnkbPhm/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 Metade dos pacus já pode se reproduzir com cerca de 35 cm de comprimento.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No rio Cuiabá, todos os peixes estavam prontos para a reprodução com 44 cm, medida bem próxima do tamanho mínimo de captura citado no estudo, de 45 cm.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No rio Cuiabá, todos os peixes estavam prontos para a reprodução com 44 cm, medida bem próxima do tamanho mínimo de captura citado no estudo, de 45 cm.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No rio Cuiabá, todos os peixes estavam prontos para a reprodução com 44 cm, medida bem próxima do tamanho mínimo de captura citado no estudo, de 45 cm.\n\n📚 Fontes:\nNeotropical Ichthyology (Costa & Mateus, 2009): https://scielo.br/j/ni/a/vTCHdKCTH9spmNxVgnkbPhm/?lang=en\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-18",
+      "categoria": "habitat",
+      "curto": "O pacu é nativo da bacia dos rios Paraná e Paraguai, onde fica o Pantanal.",
+      "longo": "No rio Cuiabá, ele usa trechos diferentes ao longo da vida: a parte alta é área de reprodução, e a parte baixa, de berçário e crescimento.",
+      "fontes": [
+        {
+          "titulo": "Estudo de genética no alto rio Paraná (PMC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12463763/",
+          "trecho": "native to the Paraná‐Paraguay basin",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Frontiers in Environmental Science (2022)",
+          "url": "https://www.frontiersin.org/articles/10.3389/fenvs.2022.883298/full",
+          "trecho": "the lower catchment is an important nursery and growth area",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido nos dois artigos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 O pacu é nativo da bacia dos rios Paraná e Paraguai, onde fica o Pantanal.",
+          "resposta": "📚 Fonte: Estudo de genética no alto rio Paraná (PMC)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC12463763/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 O pacu é nativo da bacia dos rios Paraná e Paraguai, onde fica o Pantanal.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No rio Cuiabá, ele usa trechos diferentes ao longo da vida: a parte alta é área de reprodução, e a parte baixa, de berçário e crescimento.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No rio Cuiabá, ele usa trechos diferentes ao longo da vida: a parte alta é área de reprodução, e a parte baixa, de berçário e crescimento.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 No rio Cuiabá, ele usa trechos diferentes ao longo da vida: a parte alta é área de reprodução, e a parte baixa, de berçário e crescimento.\n\n📚 Fontes:\nEstudo de genética no alto rio Paraná (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC12463763/\nFrontiers in Environmental Science (2022): https://www.frontiersin.org/articles/10.3389/fenvs.2022.883298/full\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    },
+    {
+      "id": "pacu-19",
+      "categoria": "aparencia",
+      "curto": "Pode passar de 70 centímetros de comprimento.",
+      "longo": "Num estudo no rio Cuiabá, os peixes analisados tinham de 34 a 75 cm, com média de cerca de 44 cm.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Environmental Science (2022)",
+          "url": "https://www.frontiersin.org/articles/10.3389/fenvs.2022.883298/full",
+          "trecho": "The pacu is a lotic species that can reach lengths of more than 70 cm",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no artigo: 34 a 75 cm, média 43,78"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387099634/large.jpeg",
+          "alt": "Um pacu de perfil dentro da água, nadando para a esquerda perto do fundo de pedras e cascalho. O corpo é alto e escuro, em tom azulado, e a cauda é bifurcada.\n\nFoto: R Vasconcellos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/218740489"
+        },
+        "bluesky": {
+          "principal": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Pode passar de 70 centímetros de comprimento.",
+          "resposta": "📚 Fonte: Frontiers in Environmental Science (2022)\nhttps://www.frontiersin.org/articles/10.3389/fenvs.2022.883298/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/141754\n📷 R Vasconcellos (CC BY)"
+        },
+        "x": "🐟 Pacu (Piaractus mesopotamicus)\n\n💡 Pode passar de 70 centímetros de comprimento.",
+        "threads": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Num estudo no rio Cuiabá, os peixes analisados tinham de 34 a 75 cm, com média de cerca de 44 cm.",
+        "mastodon": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Num estudo no rio Cuiabá, os peixes analisados tinham de 34 a 75 cm, com média de cerca de 44 cm.\n\n#BiodiversidadeBrasileira #Peixes #Pantanal",
+        "instagram": "🐟 Pacu\n🔬 Piaractus mesopotamicus\n🌳 Pantanal · Cerrado · Mata Atlântica\n🛡️ Quase ameaçada no Brasil\n\n💡 Num estudo no rio Cuiabá, os peixes analisados tinham de 34 a 75 cm, com média de cerca de 44 cm.\n\n📚 Fontes:\nFrontiers in Environmental Science (2022): https://www.frontiersin.org/articles/10.3389/fenvs.2022.883298/full\n📷 R Vasconcellos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Pantanal"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 141754,
+  "ids": {
+    "jbrj": "82742",
+    "inaturalist": 141754,
+    "wikidata": "Q345262"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 20,
+        "unidade": "kg",
+        "nota": "maior peso publicado",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 40.5,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento padrão (sem a nadadeira caudal)",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente plantas ou detritos",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "demersal (junto ao fundo)",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

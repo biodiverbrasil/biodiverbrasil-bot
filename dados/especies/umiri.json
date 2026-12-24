@@ -1,0 +1,760 @@
+{
+  "id": "umiri",
+  "nome": "umiri",
+  "artigo": "o",
+  "cientifico": "Humiria balsamifera",
+  "grupo": "planta",
+  "emoji": "🌿",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "umirizeiro",
+    "umiri-de-cheiro",
+    "umiri-do-pará",
+    "mirim",
+    "muréua"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada (Portaria GM/MMA 1.783/2026, conferida no texto do PDF). Sem avaliação LC aberta para confirmar (o CNCFlora exige JavaScript), por isso NE."
+  },
+  "nomes_indigenas": [
+    {
+      "nome": "mureua",
+      "povo": "Tiriyó",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi – Cavalcante (1979)",
+          "url": "https://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf",
+          "trecho": "dos índios Tiriyó",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Grafia como aparece no verbete (o OCR do PDF tem ruídos)"
+      }
+    }
+  ],
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256513133/large.jpg",
+      "autor": "B. Phalan",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/148909360",
+      "largura": 1923,
+      "altura": 1923,
+      "descricao": "Close de flores de umiri. A do centro está aberta, com cinco pétalas esbranquiçadas e estames claros no meio; em volta há botões verdes, flores já murchas e folhas verdes."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703622573/large.jpg",
+      "autor": "Joao Quental",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/384386934",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Ramo de umiri visto de cima, com um cacho de botões verde-claros e uma flor branca aberta. As folhas são verdes, brilhantes e arredondadas na ponta."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200614699/large.jpeg",
+      "autor": "Enrique Salazar",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/118718080",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Uma mão segura um cacho de pequenas flores brancas de umiri, entre folhas verdes e brilhantes."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404747065/large.jpeg",
+      "autor": "vitordematos12",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/228108713",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Ramos baixos de umiri com frutos verdes e arredondados. As folhas estão cobertas de gotas de água, e há folhas secas no chão."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "umiri-01",
+      "categoria": "aparencia",
+      "curto": "A mesma espécie pode ser um arbusto com menos de 1 metro ou uma árvore de 30 metros de altura.",
+      "longo": "Na campina amazônica, de solo de areia branca, o umiri às vezes fica baixinho. Na mata, chega ao porte de árvore grande.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi – Cavalcante (1979)",
+          "url": "https://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf",
+          "trecho": "porém, na mata, atinge até 30m de altura",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Verbete Humiria balsamifera, p. 22-25"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256513133/large.jpg",
+          "alt": "Close de flores de umiri. A do centro está aberta, com cinco pétalas esbranquiçadas e estames claros no meio; em volta há botões verdes, flores já murchas e folhas verdes.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148909360"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A mesma espécie pode ser um arbusto com menos de 1 metro ou uma árvore de 30 metros de altura.",
+          "resposta": "📚 Fonte: Museu Goeldi – Cavalcante (1979)\nhttps://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 A mesma espécie pode ser um arbusto com menos de 1 metro ou uma árvore de 30 metros de altura.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na campina amazônica, de solo de areia branca, o umiri às vezes fica baixinho. Na mata, chega ao porte de árvore grande.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na campina amazônica, de solo de areia branca, o umiri às vezes fica baixinho. Na mata, chega ao porte de árvore grande.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Na campina amazônica, de solo de areia branca, o umiri às vezes fica baixinho. Na mata, chega ao porte de árvore grande.\n\n📚 Fontes:\nMuseu Goeldi – Cavalcante (1979): https://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-02",
+      "categoria": "papel-ecologico",
+      "curto": "Em um ano, pesquisadores contaram quase 1,4 mil visitas de animais às flores do umiri nos Lençóis Maranhenses.",
+      "longo": "Eram 49 tipos de visitantes, quase todos abelhas e vespas. Moscas, borboletas, besouros, formigas e beija-flores apareceram bem menos.",
+      "fontes": [
+        {
+          "titulo": "Scientia Plena (2024)",
+          "url": "https://scientiaplena.org.br/sp/article/download/7368/2698",
+          "trecho": "49 morphospecies, 94.75% of which were bees and wasps",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O resumo diz 1393 visitantes e os resultados, 1383; por isso “quase 1,4 mil”"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703622573/large.jpg",
+          "alt": "Ramo de umiri visto de cima, com um cacho de botões verde-claros e uma flor branca aberta. As folhas são verdes, brilhantes e arredondadas na ponta.\n\nFoto: Joao Quental (CC BY), via iNaturalist: https://www.inaturalist.org/observations/384386934"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em um ano, pesquisadores contaram quase 1,4 mil visitas de animais às flores do umiri nos Lençóis Maranhenses.",
+          "resposta": "📚 Fonte: Scientia Plena (2024)\nhttps://scientiaplena.org.br/sp/article/download/7368/2698\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 Joao Quental (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 Em um ano, pesquisadores contaram quase 1,4 mil visitas de animais às flores do umiri nos Lençóis Maranhenses.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Eram 49 tipos de visitantes, quase todos abelhas e vespas. Moscas, borboletas, besouros, formigas e beija-flores apareceram bem menos.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Eram 49 tipos de visitantes, quase todos abelhas e vespas. Moscas, borboletas, besouros, formigas e beija-flores apareceram bem menos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Eram 49 tipos de visitantes, quase todos abelhas e vespas. Moscas, borboletas, besouros, formigas e beija-flores apareceram bem menos.\n\n📚 Fontes:\nScientia Plena (2024): https://scientiaplena.org.br/sp/article/download/7368/2698\n📷 Joao Quental (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-03",
+      "categoria": "cultura",
+      "curto": "Nas ilhas do Salgado, no Pará, gente saía em novembro para colher umiri e voltava com a canoa carregada.",
+      "longo": "O relato, de 1979, é de um livro do Museu Goeldi e cita Curuçá e Marapanim. Os frutos mais procurados eram os das árvores das campinas.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi – Cavalcante (1979)",
+          "url": "https://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf",
+          "trecho": "muitas pessoas vão ali realizar a",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Verbete Humiria balsamifera; publicação de 1979"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200614699/large.jpeg",
+          "alt": "Uma mão segura um cacho de pequenas flores brancas de umiri, entre folhas verdes e brilhantes.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/118718080"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Nas ilhas do Salgado, no Pará, gente saía em novembro para colher umiri e voltava com a canoa carregada.",
+          "resposta": "📚 Fonte: Museu Goeldi – Cavalcante (1979)\nhttps://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 Nas ilhas do Salgado, no Pará, gente saía em novembro para colher umiri e voltava com a canoa carregada.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O relato, de 1979, é de um livro do Museu Goeldi e cita Curuçá e Marapanim. Os frutos mais procurados eram os das árvores das campinas.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O relato, de 1979, é de um livro do Museu Goeldi e cita Curuçá e Marapanim. Os frutos mais procurados eram os das árvores das campinas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O relato, de 1979, é de um livro do Museu Goeldi e cita Curuçá e Marapanim. Os frutos mais procurados eram os das árvores das campinas.\n\n📚 Fontes:\nMuseu Goeldi – Cavalcante (1979): https://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-04",
+      "categoria": "reproducao",
+      "curto": "Cada flor do umiri dura menos de um dia, mas uma única planta pode produzir até 50 mil delas.",
+      "longo": "No Maranhão, as flores começam a abrir às 7 da manhã. No fim da tarde, as pétalas já se soltam com facilidade.",
+      "fontes": [
+        {
+          "titulo": "Scientia Plena (2024)",
+          "url": "https://scientiaplena.org.br/sp/article/download/7368/2698",
+          "trecho": "which open at 7:00 am and last less than a day",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo, resultados e discussão (estimated at up to 50 thousand per plant)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404747065/large.jpeg",
+          "alt": "Ramos baixos de umiri com frutos verdes e arredondados. As folhas estão cobertas de gotas de água, e há folhas secas no chão.\n\nFoto: vitordematos12 (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/228108713"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Cada flor do umiri dura menos de um dia, mas uma única planta pode produzir até 50 mil delas.",
+          "resposta": "📚 Fonte: Scientia Plena (2024)\nhttps://scientiaplena.org.br/sp/article/download/7368/2698\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 vitordematos12 (CC BY-SA)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 Cada flor do umiri dura menos de um dia, mas uma única planta pode produzir até 50 mil delas.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Maranhão, as flores começam a abrir às 7 da manhã. No fim da tarde, as pétalas já se soltam com facilidade.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Maranhão, as flores começam a abrir às 7 da manhã. No fim da tarde, as pétalas já se soltam com facilidade.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Maranhão, as flores começam a abrir às 7 da manhã. No fim da tarde, as pétalas já se soltam com facilidade.\n\n📚 Fontes:\nScientia Plena (2024): https://scientiaplena.org.br/sp/article/download/7368/2698\n📷 vitordematos12 (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-05",
+      "categoria": "curiosidade",
+      "curto": "A casca do umiri produz um bálsamo perfumado, comparado ao bálsamo-do-peru.",
+      "longo": "Segundo Ducke, citado em um livro do Museu Goeldi de 1979, só as árvores velhas da floresta o produzem. Seria, provavelmente, efeito de uma doença causada por bactéria.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi – Cavalcante (1979)",
+          "url": "https://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf",
+          "trecho": "de doença da árvore pela ação de uma espécie de bactéria",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Verbete Humiria balsamifera, citando Ducke"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256513133/large.jpg",
+          "alt": "Close de flores de umiri. A do centro está aberta, com cinco pétalas esbranquiçadas e estames claros no meio; em volta há botões verdes, flores já murchas e folhas verdes.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148909360"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A casca do umiri produz um bálsamo perfumado, comparado ao bálsamo-do-peru.",
+          "resposta": "📚 Fonte: Museu Goeldi – Cavalcante (1979)\nhttps://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 A casca do umiri produz um bálsamo perfumado, comparado ao bálsamo-do-peru.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo Ducke, citado em um livro do Museu Goeldi de 1979, só as árvores velhas da floresta o produzem. Seria, provavelmente, efeito de uma doença causada por bactéria.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo Ducke, citado em um livro do Museu Goeldi de 1979, só as árvores velhas da floresta o produzem. Seria, provavelmente, efeito de uma doença causada por bactéria.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Segundo Ducke, citado em um livro do Museu Goeldi de 1979, só as árvores velhas da floresta o produzem. Seria, provavelmente, efeito de uma doença causada por bactéria.\n\n📚 Fontes:\nMuseu Goeldi – Cavalcante (1979): https://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-06",
+      "categoria": "ciencia",
+      "curto": "O que chamamos de umiri talvez não seja uma planta só: um estudo de 2021 aponta um complexo de espécies.",
+      "longo": "Os pesquisadores mediram 345 plantas de 6 países e 69 localidades. As formas variam muito, mas se sobrepõem.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (2021)",
+          "url": "https://www.scielo.br/j/abb/a/PgHmCmBs7sHqJmTZ5kxdJ5K/?lang=en",
+          "trecho": "A total of 345 individuals from 6 countries and 69 localities were examined in this work",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Acta Botanica Brasilica (2021)",
+          "url": "https://www.scielo.br/j/abb/a/PgHmCmBs7sHqJmTZ5kxdJ5K/?lang=en",
+          "trecho": "is a species complex",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Título, métodos e discussão do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703622573/large.jpg",
+          "alt": "Ramo de umiri visto de cima, com um cacho de botões verde-claros e uma flor branca aberta. As folhas são verdes, brilhantes e arredondadas na ponta.\n\nFoto: Joao Quental (CC BY), via iNaturalist: https://www.inaturalist.org/observations/384386934"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O que chamamos de umiri talvez não seja uma planta só: um estudo de 2021 aponta um complexo de espécies.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (2021)\nhttps://www.scielo.br/j/abb/a/PgHmCmBs7sHqJmTZ5kxdJ5K/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 Joao Quental (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 O que chamamos de umiri talvez não seja uma planta só: um estudo de 2021 aponta um complexo de espécies.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os pesquisadores mediram 345 plantas de 6 países e 69 localidades. As formas variam muito, mas se sobrepõem.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os pesquisadores mediram 345 plantas de 6 países e 69 localidades. As formas variam muito, mas se sobrepõem.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Os pesquisadores mediram 345 plantas de 6 países e 69 localidades. As formas variam muito, mas se sobrepõem.\n\n📚 Fontes:\nActa Botanica Brasilica (2021): https://www.scielo.br/j/abb/a/PgHmCmBs7sHqJmTZ5kxdJ5K/?lang=en\nActa Botanica Brasilica (2021): https://www.scielo.br/j/abb/a/PgHmCmBs7sHqJmTZ5kxdJ5K/?lang=en\n📷 Joao Quental (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-07",
+      "categoria": "habitat",
+      "curto": "Areia branca e pobre é com ele: o umiri é uma das árvores típicas das campinas da Amazônia.",
+      "longo": "A espécie também cresce no Cerrado do centro do Brasil e em morros de arenito do norte da América do Sul. É a mais comum e espalhada do seu gênero.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (2021)",
+          "url": "https://www.scielo.br/j/abb/a/PgHmCmBs7sHqJmTZ5kxdJ5K/?lang=en",
+          "trecho": "by far the most common, and widely distributed species in the genus occurring in sandy habitats such as Campina",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Museu Goeldi – Cavalcante (1979)",
+          "url": "https://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf",
+          "trecho": "onde é uma das árvores típicas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução do artigo e verbete do Museu Goeldi"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200614699/large.jpeg",
+          "alt": "Uma mão segura um cacho de pequenas flores brancas de umiri, entre folhas verdes e brilhantes.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/118718080"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Areia branca e pobre é com ele: o umiri é uma das árvores típicas das campinas da Amazônia.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (2021)\nhttps://www.scielo.br/j/abb/a/PgHmCmBs7sHqJmTZ5kxdJ5K/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 Areia branca e pobre é com ele: o umiri é uma das árvores típicas das campinas da Amazônia.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A espécie também cresce no Cerrado do centro do Brasil e em morros de arenito do norte da América do Sul. É a mais comum e espalhada do seu gênero.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A espécie também cresce no Cerrado do centro do Brasil e em morros de arenito do norte da América do Sul. É a mais comum e espalhada do seu gênero.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A espécie também cresce no Cerrado do centro do Brasil e em morros de arenito do norte da América do Sul. É a mais comum e espalhada do seu gênero.\n\n📚 Fontes:\nActa Botanica Brasilica (2021): https://www.scielo.br/j/abb/a/PgHmCmBs7sHqJmTZ5kxdJ5K/?lang=en\nMuseu Goeldi – Cavalcante (1979): https://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-08",
+      "categoria": "reproducao",
+      "curto": "O umiri precisa de vizinhos: quase não dá fruto quando a flor recebe o próprio pólen.",
+      "longo": "Em testes com a variedade floribunda, no Maranhão, menos de 1% dessas flores formou fruto. Com pólen de outra planta, a taxa subiu para 52,4%.",
+      "fontes": [
+        {
+          "titulo": "Scientia Plena (2024)",
+          "url": "https://scientiaplena.org.br/sp/article/download/7368/2698",
+          "trecho": "The highest fruiting success occurred in cross-pollination between different individuals, with 52.4% fruit formation",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tabela 2 e resultados | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404747065/large.jpeg",
+          "alt": "Ramos baixos de umiri com frutos verdes e arredondados. As folhas estão cobertas de gotas de água, e há folhas secas no chão.\n\nFoto: vitordematos12 (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/228108713"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O umiri precisa de vizinhos: quase não dá fruto quando a flor recebe o próprio pólen.",
+          "resposta": "📚 Fonte: Scientia Plena (2024)\nhttps://scientiaplena.org.br/sp/article/download/7368/2698\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 vitordematos12 (CC BY-SA)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 O umiri precisa de vizinhos: quase não dá fruto quando a flor recebe o próprio pólen.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em testes com a variedade floribunda, no Maranhão, menos de 1% dessas flores formou fruto. Com pólen de outra planta, a taxa subiu para 52,4%.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em testes com a variedade floribunda, no Maranhão, menos de 1% dessas flores formou fruto. Com pólen de outra planta, a taxa subiu para 52,4%.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em testes com a variedade floribunda, no Maranhão, menos de 1% dessas flores formou fruto. Com pólen de outra planta, a taxa subiu para 52,4%.\n\n📚 Fontes:\nScientia Plena (2024): https://scientiaplena.org.br/sp/article/download/7368/2698\n📷 vitordematos12 (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-09",
+      "categoria": "papel-ecologico",
+      "curto": "A jandaíra, abelha nativa, foi a visitante mais frequente das flores do umiri nos Lençóis Maranhenses.",
+      "longo": "Ela respondeu por cerca de 37% das visitas e apareceu nos 12 meses do ano. O que ela e as outras abelhas buscavam era o néctar.",
+      "fontes": [
+        {
+          "titulo": "Scientia Plena (2024)",
+          "url": "https://scientiaplena.org.br/sp/article/download/7368/2698",
+          "trecho": "Melipona (Melipona) subnitida (37.24%)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados; jandaíra = Melipona subnitida | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256513133/large.jpg",
+          "alt": "Close de flores de umiri. A do centro está aberta, com cinco pétalas esbranquiçadas e estames claros no meio; em volta há botões verdes, flores já murchas e folhas verdes.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148909360"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A jandaíra, abelha nativa, foi a visitante mais frequente das flores do umiri nos Lençóis Maranhenses.",
+          "resposta": "📚 Fonte: Scientia Plena (2024)\nhttps://scientiaplena.org.br/sp/article/download/7368/2698\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 A jandaíra, abelha nativa, foi a visitante mais frequente das flores do umiri nos Lençóis Maranhenses.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Ela respondeu por cerca de 37% das visitas e apareceu nos 12 meses do ano. O que ela e as outras abelhas buscavam era o néctar.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Ela respondeu por cerca de 37% das visitas e apareceu nos 12 meses do ano. O que ela e as outras abelhas buscavam era o néctar.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Ela respondeu por cerca de 37% das visitas e apareceu nos 12 meses do ano. O que ela e as outras abelhas buscavam era o néctar.\n\n📚 Fontes:\nScientia Plena (2024): https://scientiaplena.org.br/sp/article/download/7368/2698\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-10",
+      "categoria": "conservacao",
+      "curto": "No Maranhão, umiris adultos dominam uma área de restinga, mas as plantas jovens são poucas.",
+      "longo": "Em um assentamento de Morros, eles eram 71% das plantas adultas e só 10% das jovens. Os autores citam como causas prováveis a dificuldade de germinação e o fogo.",
+      "fontes": [
+        {
+          "titulo": "Cadernos de Agroecologia (2018)",
+          "url": "https://cadernos.aba-agroecologia.org.br/cadernos/article/download/1022/533/2508",
+          "trecho": "apenas 16 indivíduos (10%) indicando baixo nível de regeneração da espécie na área",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados e conclusão; assentamento Rio Pirangi, onde se chama mirim"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703622573/large.jpg",
+          "alt": "Ramo de umiri visto de cima, com um cacho de botões verde-claros e uma flor branca aberta. As folhas são verdes, brilhantes e arredondadas na ponta.\n\nFoto: Joao Quental (CC BY), via iNaturalist: https://www.inaturalist.org/observations/384386934"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 No Maranhão, umiris adultos dominam uma área de restinga, mas as plantas jovens são poucas.",
+          "resposta": "📚 Fonte: Cadernos de Agroecologia (2018)\nhttps://cadernos.aba-agroecologia.org.br/cadernos/article/download/1022/533/2508\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 Joao Quental (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 No Maranhão, umiris adultos dominam uma área de restinga, mas as plantas jovens são poucas.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em um assentamento de Morros, eles eram 71% das plantas adultas e só 10% das jovens. Os autores citam como causas prováveis a dificuldade de germinação e o fogo.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em um assentamento de Morros, eles eram 71% das plantas adultas e só 10% das jovens. Os autores citam como causas prováveis a dificuldade de germinação e o fogo.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em um assentamento de Morros, eles eram 71% das plantas adultas e só 10% das jovens. Os autores citam como causas prováveis a dificuldade de germinação e o fogo.\n\n📚 Fontes:\nCadernos de Agroecologia (2018): https://cadernos.aba-agroecologia.org.br/cadernos/article/download/1022/533/2508\n📷 Joao Quental (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-11",
+      "categoria": "curiosidade",
+      "curto": "O fruto maduro do umiri é roxo-escuro ou preto, doce e tem só 1 a 1,5 centímetro de comprimento.",
+      "longo": "Um livro do Museu Goeldi conta que ele é muito apreciado por moradores do interior, por indígenas e por pássaros.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi – Cavalcante (1979)",
+          "url": "https://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf",
+          "trecho": "de sabor doce",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Verbete Humiria balsamifera; medidas de 1-1,5 cm | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200614699/large.jpeg",
+          "alt": "Uma mão segura um cacho de pequenas flores brancas de umiri, entre folhas verdes e brilhantes.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/118718080"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O fruto maduro do umiri é roxo-escuro ou preto, doce e tem só 1 a 1,5 centímetro de comprimento.",
+          "resposta": "📚 Fonte: Museu Goeldi – Cavalcante (1979)\nhttps://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 O fruto maduro do umiri é roxo-escuro ou preto, doce e tem só 1 a 1,5 centímetro de comprimento.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um livro do Museu Goeldi conta que ele é muito apreciado por moradores do interior, por indígenas e por pássaros.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um livro do Museu Goeldi conta que ele é muito apreciado por moradores do interior, por indígenas e por pássaros.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Um livro do Museu Goeldi conta que ele é muito apreciado por moradores do interior, por indígenas e por pássaros.\n\n📚 Fontes:\nMuseu Goeldi – Cavalcante (1979): https://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-12",
+      "categoria": "cultura",
+      "curto": "Planta cheirosa: na Amazônia, o umiri é usado popularmente como perfume.",
+      "longo": "A planta também aparece na medicina tradicional da região. Entre seus nomes estão umiri-de-cheiro e umiri-do-pará.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (2021)",
+          "url": "https://www.scielo.br/j/rod/a/bqcNKtb7hmcPTF3VXdn5cMF/?lang=en",
+          "trecho": "is popularly used in the Amazon as a perfume",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução do artigo; o uso medicinal é só relatado"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404747065/large.jpeg",
+          "alt": "Ramos baixos de umiri com frutos verdes e arredondados. As folhas estão cobertas de gotas de água, e há folhas secas no chão.\n\nFoto: vitordematos12 (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/228108713"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Planta cheirosa: na Amazônia, o umiri é usado popularmente como perfume.",
+          "resposta": "📚 Fonte: Rodriguésia (2021)\nhttps://www.scielo.br/j/rod/a/bqcNKtb7hmcPTF3VXdn5cMF/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 vitordematos12 (CC BY-SA)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 Planta cheirosa: na Amazônia, o umiri é usado popularmente como perfume.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A planta também aparece na medicina tradicional da região. Entre seus nomes estão umiri-de-cheiro e umiri-do-pará.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A planta também aparece na medicina tradicional da região. Entre seus nomes estão umiri-de-cheiro e umiri-do-pará.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A planta também aparece na medicina tradicional da região. Entre seus nomes estão umiri-de-cheiro e umiri-do-pará.\n\n📚 Fontes:\nRodriguésia (2021): https://www.scielo.br/j/rod/a/bqcNKtb7hmcPTF3VXdn5cMF/?lang=en\n📷 vitordematos12 (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-13",
+      "categoria": "reproducao",
+      "curto": "Nos Lençóis Maranhenses, o umiri tem flores e frutos em todos os meses do ano.",
+      "longo": "O pico das flores foi em junho e o dos frutos maduros, em setembro. A observação acompanhou 20 plantas durante 2017.",
+      "fontes": [
+        {
+          "titulo": "Scientia Plena (2024)",
+          "url": "https://scientiaplena.org.br/sp/article/download/7368/2698",
+          "trecho": "Floral buds and flowers occurred in all months of 2017, with a peak in June",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados da fenologia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256513133/large.jpg",
+          "alt": "Close de flores de umiri. A do centro está aberta, com cinco pétalas esbranquiçadas e estames claros no meio; em volta há botões verdes, flores já murchas e folhas verdes.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148909360"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Nos Lençóis Maranhenses, o umiri tem flores e frutos em todos os meses do ano.",
+          "resposta": "📚 Fonte: Scientia Plena (2024)\nhttps://scientiaplena.org.br/sp/article/download/7368/2698\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 Nos Lençóis Maranhenses, o umiri tem flores e frutos em todos os meses do ano.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O pico das flores foi em junho e o dos frutos maduros, em setembro. A observação acompanhou 20 plantas durante 2017.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O pico das flores foi em junho e o dos frutos maduros, em setembro. A observação acompanhou 20 plantas durante 2017.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O pico das flores foi em junho e o dos frutos maduros, em setembro. A observação acompanhou 20 plantas durante 2017.\n\n📚 Fontes:\nScientia Plena (2024): https://scientiaplena.org.br/sp/article/download/7368/2698\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-14",
+      "categoria": "papel-ecologico",
+      "curto": "Uma abelha do lusco-fusco visita o umiri com pouca luz, por no máximo meia hora.",
+      "longo": "É a Megalopta amoena, registrada nas flores às 5 da manhã e entre 17 e 18 horas. O estudo foi feito nos Lençóis Maranhenses.",
+      "fontes": [
+        {
+          "titulo": "Scientia Plena (2024)",
+          "url": "https://scientiaplena.org.br/sp/article/download/7368/2698",
+          "trecho": "only in low light incidence and for a restricted period of no more than 30 minutes",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados e tabela 3"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703622573/large.jpg",
+          "alt": "Ramo de umiri visto de cima, com um cacho de botões verde-claros e uma flor branca aberta. As folhas são verdes, brilhantes e arredondadas na ponta.\n\nFoto: Joao Quental (CC BY), via iNaturalist: https://www.inaturalist.org/observations/384386934"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Uma abelha do lusco-fusco visita o umiri com pouca luz, por no máximo meia hora.",
+          "resposta": "📚 Fonte: Scientia Plena (2024)\nhttps://scientiaplena.org.br/sp/article/download/7368/2698\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 Joao Quental (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 Uma abelha do lusco-fusco visita o umiri com pouca luz, por no máximo meia hora.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 É a Megalopta amoena, registrada nas flores às 5 da manhã e entre 17 e 18 horas. O estudo foi feito nos Lençóis Maranhenses.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 É a Megalopta amoena, registrada nas flores às 5 da manhã e entre 17 e 18 horas. O estudo foi feito nos Lençóis Maranhenses.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 É a Megalopta amoena, registrada nas flores às 5 da manhã e entre 17 e 18 horas. O estudo foi feito nos Lençóis Maranhenses.\n\n📚 Fontes:\nScientia Plena (2024): https://scientiaplena.org.br/sp/article/download/7368/2698\n📷 Joao Quental (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-15",
+      "categoria": "aparencia",
+      "curto": "A flor do umiri é branca, tem cerca de 5 milímetros e solta um cheiro adocicado durante o dia.",
+      "longo": "As flores ficam reunidas em cachos com 22 a 134 botões. Cada uma tem 20 estames, as peças que levam o pólen.",
+      "fontes": [
+        {
+          "titulo": "Scientia Plena (2024)",
+          "url": "https://scientiaplena.org.br/sp/article/download/7368/2698",
+          "trecho": "The sweetish odor released by the flowers was observed from the time of anthesis until the end of the day",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Biologia floral, var. floribunda no Maranhão | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200614699/large.jpeg",
+          "alt": "Uma mão segura um cacho de pequenas flores brancas de umiri, entre folhas verdes e brilhantes.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/118718080"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A flor do umiri é branca, tem cerca de 5 milímetros e solta um cheiro adocicado durante o dia.",
+          "resposta": "📚 Fonte: Scientia Plena (2024)\nhttps://scientiaplena.org.br/sp/article/download/7368/2698\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 A flor do umiri é branca, tem cerca de 5 milímetros e solta um cheiro adocicado durante o dia.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As flores ficam reunidas em cachos com 22 a 134 botões. Cada uma tem 20 estames, as peças que levam o pólen.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As flores ficam reunidas em cachos com 22 a 134 botões. Cada uma tem 20 estames, as peças que levam o pólen.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 As flores ficam reunidas em cachos com 22 a 134 botões. Cada uma tem 20 estames, as peças que levam o pólen.\n\n📚 Fontes:\nScientia Plena (2024): https://scientiaplena.org.br/sp/article/download/7368/2698\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-16",
+      "categoria": "conservacao",
+      "curto": "Agroflorestas podem ganhar um aliado: pesquisadores do Maranhão recomendam o umiri nesses plantios.",
+      "longo": "O estudo viu na planta um alto potencial para sistemas agroflorestais da região. Ela se desenvolve mesmo em solos ácidos e pobres em nutrientes.",
+      "fontes": [
+        {
+          "titulo": "Cadernos de Agroecologia (2018)",
+          "url": "https://cadernos.aba-agroecologia.org.br/cadernos/article/download/1022/533/2508",
+          "trecho": "alternativa de elevado potencial para a composição de sistemas agroflorestais na região",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados e conclusão"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404747065/large.jpeg",
+          "alt": "Ramos baixos de umiri com frutos verdes e arredondados. As folhas estão cobertas de gotas de água, e há folhas secas no chão.\n\nFoto: vitordematos12 (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/228108713"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Agroflorestas podem ganhar um aliado: pesquisadores do Maranhão recomendam o umiri nesses plantios.",
+          "resposta": "📚 Fonte: Cadernos de Agroecologia (2018)\nhttps://cadernos.aba-agroecologia.org.br/cadernos/article/download/1022/533/2508\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 vitordematos12 (CC BY-SA)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 Agroflorestas podem ganhar um aliado: pesquisadores do Maranhão recomendam o umiri nesses plantios.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O estudo viu na planta um alto potencial para sistemas agroflorestais da região. Ela se desenvolve mesmo em solos ácidos e pobres em nutrientes.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O estudo viu na planta um alto potencial para sistemas agroflorestais da região. Ela se desenvolve mesmo em solos ácidos e pobres em nutrientes.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O estudo viu na planta um alto potencial para sistemas agroflorestais da região. Ela se desenvolve mesmo em solos ácidos e pobres em nutrientes.\n\n📚 Fontes:\nCadernos de Agroecologia (2018): https://cadernos.aba-agroecologia.org.br/cadernos/article/download/1022/533/2508\n📷 vitordematos12 (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-17",
+      "categoria": "papel-ecologico",
+      "curto": "Aves, répteis e mamíferos se alimentam dos frutos do umiri, e nós também.",
+      "longo": "A lista está em um estudo feito no Maranhão. Os autores destacam que a frutificação prolongada pode sustentar vários animais que comem frutos.",
+      "fontes": [
+        {
+          "titulo": "Scientia Plena (2024)",
+          "url": "https://scientiaplena.org.br/sp/article/download/7368/2698",
+          "trecho": "drupaceous fruits that serve as food for various birds, reptiles, and mammals, including humans",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução e conclusão"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256513133/large.jpg",
+          "alt": "Close de flores de umiri. A do centro está aberta, com cinco pétalas esbranquiçadas e estames claros no meio; em volta há botões verdes, flores já murchas e folhas verdes.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/148909360"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Aves, répteis e mamíferos se alimentam dos frutos do umiri, e nós também.",
+          "resposta": "📚 Fonte: Scientia Plena (2024)\nhttps://scientiaplena.org.br/sp/article/download/7368/2698\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 Aves, répteis e mamíferos se alimentam dos frutos do umiri, e nós também.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A lista está em um estudo feito no Maranhão. Os autores destacam que a frutificação prolongada pode sustentar vários animais que comem frutos.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A lista está em um estudo feito no Maranhão. Os autores destacam que a frutificação prolongada pode sustentar vários animais que comem frutos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A lista está em um estudo feito no Maranhão. Os autores destacam que a frutificação prolongada pode sustentar vários animais que comem frutos.\n\n📚 Fontes:\nScientia Plena (2024): https://scientiaplena.org.br/sp/article/download/7368/2698\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-18",
+      "categoria": "ciencia",
+      "curto": "De tão variável, o umiri já acumulou cerca de 29 nomes científicos.",
+      "longo": "Em 1961, o botânico Cuatrecasas reuniu tudo em uma só espécie, com 14 variedades. A revisão mais recente reconhece 10.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi – Cavalcante (1979)",
+          "url": "https://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf",
+          "trecho": "extensa sinonímia (cerca de 29 nomes), agora reduzida a 14 variedades",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Scientia Plena (2024)",
+          "url": "https://scientiaplena.org.br/sp/article/download/7368/2698",
+          "trecho": "recognized the existence of only 10 varieties",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Museu Goeldi (1979) e Scientia Plena (2024)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703622573/large.jpg",
+          "alt": "Ramo de umiri visto de cima, com um cacho de botões verde-claros e uma flor branca aberta. As folhas são verdes, brilhantes e arredondadas na ponta.\n\nFoto: Joao Quental (CC BY), via iNaturalist: https://www.inaturalist.org/observations/384386934"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 De tão variável, o umiri já acumulou cerca de 29 nomes científicos.",
+          "resposta": "📚 Fonte: Museu Goeldi – Cavalcante (1979)\nhttps://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 Joao Quental (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 De tão variável, o umiri já acumulou cerca de 29 nomes científicos.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em 1961, o botânico Cuatrecasas reuniu tudo em uma só espécie, com 14 variedades. A revisão mais recente reconhece 10.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em 1961, o botânico Cuatrecasas reuniu tudo em uma só espécie, com 14 variedades. A revisão mais recente reconhece 10.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Em 1961, o botânico Cuatrecasas reuniu tudo em uma só espécie, com 14 variedades. A revisão mais recente reconhece 10.\n\n📚 Fontes:\nMuseu Goeldi – Cavalcante (1979): https://repositorio.museu-goeldi.br/bitstream/mgoeldi/768/1/Pub%20Avul%20n33%201979%20CAVALCANTE.pdf\nScientia Plena (2024): https://scientiaplena.org.br/sp/article/download/7368/2698\n📷 Joao Quental (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-19",
+      "categoria": "curiosidade",
+      "curto": "A madeira de algumas espécies do gênero do umiri já foi usada em rodas e em construção pesada.",
+      "longo": "O registro, de 1950, fala da América tropical e não diz quais são as espécies de Humiria. O gênero tem 5, segundo um estudo de 2024.",
+      "fontes": [
+        {
+          "titulo": "NYBG – Cuatrecasas (1961)",
+          "url": "https://sweetgum.nybg.org/science/vh/monographs-details/?irn=55166",
+          "trecho": "some species of Humiria are used in tropical America for heavy construction, wheels, etc.",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Scientia Plena (2024)",
+          "url": "https://scientiaplena.org.br/sp/article/download/7368/2698",
+          "trecho": "The genus Humiria comprises 5 species",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Usos: citação de Metcalfe e Chalk (1950) na monografia; vale para o gênero"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200614699/large.jpeg",
+          "alt": "Uma mão segura um cacho de pequenas flores brancas de umiri, entre folhas verdes e brilhantes.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/118718080"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A madeira de algumas espécies do gênero do umiri já foi usada em rodas e em construção pesada.",
+          "resposta": "📚 Fonte: NYBG – Cuatrecasas (1961)\nhttps://sweetgum.nybg.org/science/vh/monographs-details/?irn=55166\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 A madeira de algumas espécies do gênero do umiri já foi usada em rodas e em construção pesada.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O registro, de 1950, fala da América tropical e não diz quais são as espécies de Humiria. O gênero tem 5, segundo um estudo de 2024.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O registro, de 1950, fala da América tropical e não diz quais são as espécies de Humiria. O gênero tem 5, segundo um estudo de 2024.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 O registro, de 1950, fala da América tropical e não diz quais são as espécies de Humiria. O gênero tem 5, segundo um estudo de 2024.\n\n📚 Fontes:\nNYBG – Cuatrecasas (1961): https://sweetgum.nybg.org/science/vh/monographs-details/?irn=55166\nScientia Plena (2024): https://scientiaplena.org.br/sp/article/download/7368/2698\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "umiri-20",
+      "categoria": "habitat",
+      "curto": "Da Amazônia ao Sudeste, o umiri é nativo de quatro biomas brasileiros.",
+      "longo": "A Flora e Funga do Brasil registra a espécie na Amazônia, na Caatinga, no Cerrado e na Mata Atlântica. São 17 estados, entre eles Amazonas, Bahia e Rio de Janeiro.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Cardoso, Barata & Zartman",
+          "url": "https://floradobrasil.jbrj.gov.br/FB7975",
+          "trecho": "\"phytogeographicDomain\":[\"Amazônia\",\"Caatinga\",\"Cerrado\",\"Mata Atlântica\"]",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resposta do web service do JBRJ para a espécie | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404747065/large.jpeg",
+          "alt": "Ramos baixos de umiri com frutos verdes e arredondados. As folhas estão cobertas de gotas de água, e há folhas secas no chão.\n\nFoto: vitordematos12 (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/228108713"
+        },
+        "bluesky": {
+          "principal": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 Da Amazônia ao Sudeste, o umiri é nativo de quatro biomas brasileiros.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Cardoso, Barata & Zartman\nhttps://floradobrasil.jbrj.gov.br/FB7975\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/120159\n📷 vitordematos12 (CC BY-SA)"
+        },
+        "x": "🌿 Umiri (Humiria balsamifera)\n\n💡 Da Amazônia ao Sudeste, o umiri é nativo de quatro biomas brasileiros.",
+        "threads": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra a espécie na Amazônia, na Caatinga, no Cerrado e na Mata Atlântica. São 17 estados, entre eles Amazonas, Bahia e Rio de Janeiro.",
+        "mastodon": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra a espécie na Amazônia, na Caatinga, no Cerrado e na Mata Atlântica. São 17 estados, entre eles Amazonas, Bahia e Rio de Janeiro.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Umiri\n🔬 Humiria balsamifera\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica\n\n💡 A Flora e Funga do Brasil registra a espécie na Amazônia, na Caatinga, no Cerrado e na Mata Atlântica. São 17 estados, entre eles Amazonas, Bahia e Rio de Janeiro.\n\n📚 Fontes:\nFlora e Funga do Brasil – Cardoso, Barata & Zartman: https://floradobrasil.jbrj.gov.br/FB7975\n📷 vitordematos12 (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 120159,
+  "ids": {
+    "jbrj": "7975",
+    "inaturalist": 120159,
+    "wikidata": "Q1286337"
+  }
+}

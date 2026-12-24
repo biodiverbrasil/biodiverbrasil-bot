@@ -1,0 +1,754 @@
+{
+  "id": "salvinia",
+  "nome": "salvínia",
+  "artigo": "a",
+  "cientifico": "Salvinia molesta",
+  "grupo": "planta",
+  "emoji": "🌿",
+  "tipo": "conhecida",
+  "outros_nomes": [],
+  "biomas": [
+    "Mata Atlântica",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista da flora ameaçada (Portaria GM/MMA 1.783/2026), conferido no texto extraído do PDF (nenhuma Salvinia). Sem avaliação nacional aberta, por isso NE. Nome aceito, biomas (Mata Atlântica e Pampa), estados e \"não endêmica\": Flora e Funga do Brasil (web service do JBRJ, FB606403). \"Salvínia\" é nome usado para várias espécies do gênero; o Jardim da Botânica da USP o registra para esta."
+  },
+  "inaturalist_taxon_id": 78976,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373541794/large.jpeg",
+      "autor": "Patrícia Mees",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/211264052",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Dezenas de salvínias flutuam lado a lado na água escura. As folhas são pequenas, dobradas e empilhadas, verdes nas pontas e marrons nas partes mais velhas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287436250/large.jpg",
+      "autor": "Yoannis Domínguez",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/166009995",
+      "largura": 2048,
+      "altura": 1366,
+      "descricao": "Close de folhas verdes de salvínia na beira da água, abertas em leque e dobradas ao meio. Gotas de água arredondadas estão sobre a superfície delas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496873340/large.jpeg",
+      "autor": "Paulo C. O. Cunha",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/276711420",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Grupos de salvínias verde-claras flutuam em água rasa e amarronzada, entre gravetos e folhas secas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388720226/large.jpeg",
+      "autor": "Jhonatan Matheus",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/219606671",
+      "largura": 2048,
+      "altura": 1519,
+      "descricao": "Uma salvínia vista de cima, com três ramos de folhas verdes e aveludadas flutuando na água. Os pelos claros cobrem as folhas, e há algumas gotas entre elas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "salvinia-01",
+      "categoria": "ciencia",
+      "curto": "Mergulhada, ela não se molha: os pelos das folhas seguram uma camada de ar por muitos dias.",
+      "longo": "Os pelos da face de cima repelem a água com força. Quando a folha é empurrada para baixo, o ar fica preso entre eles. O efeito interessa à tecnologia, por exemplo para reduzir o arrasto de navios.",
+      "fontes": [
+        {
+          "titulo": "Journal of the Royal Society Interface (Konrad et al., 2021)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8672068",
+          "trecho": "When pushed under water, a persistent air layer develops between the trichomes and is held for many days",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Artigo completo no PMC, introdução. A frase sobre os dias vale para as folhas do gênero Salvinia."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373541794/large.jpeg",
+          "alt": "Dezenas de salvínias flutuam lado a lado na água escura. As folhas são pequenas, dobradas e empilhadas, verdes nas pontas e marrons nas partes mais velhas.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/211264052"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Mergulhada, ela não se molha: os pelos das folhas seguram uma camada de ar por muitos dias.",
+          "resposta": "📚 Fonte: Journal of the Royal Society Interface (Konrad et al., 2021)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8672068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Mergulhada, ela não se molha: os pelos das folhas seguram uma camada de ar por muitos dias.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Os pelos da face de cima repelem a água com força. Quando a folha é empurrada para baixo, o ar fica preso entre eles. O efeito interessa à tecnologia, por exemplo para reduzir o arrasto de navios.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Os pelos da face de cima repelem a água com força. Quando a folha é empurrada para baixo, o ar fica preso entre eles. O efeito interessa à tecnologia, por exemplo para reduzir o arrasto de navios.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Os pelos da face de cima repelem a água com força. Quando a folha é empurrada para baixo, o ar fica preso entre eles. O efeito interessa à tecnologia, por exemplo para reduzir o arrasto de navios.\n\n📚 Fontes:\nJournal of the Royal Society Interface (Konrad et al., 2021): https://pmc.ncbi.nlm.nih.gov/articles/PMC8672068\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-02",
+      "categoria": "recorde",
+      "curto": "Num verão australiano, o número de folhas dobrava a cada 2,2 dias.",
+      "longo": "A medida é de Queensland. No inverno do mesmo lugar, a duplicação levava de 40 a 60 dias.",
+      "fontes": [
+        {
+          "titulo": "EPPO",
+          "url": "https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf",
+          "trecho": "reported doubling times for leaves are 2.2 days in mid- summer and 40–60 days in winter for Queensland, Australia",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da EPPO, que cita Farrell (1979). A fonte fala em \"doubling times for leaves\". | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287436250/large.jpg",
+          "alt": "Close de folhas verdes de salvínia na beira da água, abertas em leque e dobradas ao meio. Gotas de água arredondadas estão sobre a superfície delas.\n\nFoto: Yoannis Domínguez (CC BY), via iNaturalist: https://www.inaturalist.org/observations/166009995"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Num verão australiano, o número de folhas dobrava a cada 2,2 dias.",
+          "resposta": "📚 Fonte: EPPO\nhttps://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Yoannis Domínguez (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Num verão australiano, o número de folhas dobrava a cada 2,2 dias.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 A medida é de Queensland. No inverno do mesmo lugar, a duplicação levava de 40 a 60 dias.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 A medida é de Queensland. No inverno do mesmo lugar, a duplicação levava de 40 a 60 dias.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 A medida é de Queensland. No inverno do mesmo lugar, a duplicação levava de 40 a 60 dias.\n\n📚 Fontes:\nEPPO: https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n📷 Yoannis Domínguez (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-03",
+      "categoria": "curiosidade",
+      "curto": "As folhas absorvem óleo em menos de 30 segundos, e cientistas pensam nelas para limpar vazamentos em lagos.",
+      "longo": "Entre as salvínias comparadas num instituto alemão, esta foi a que absorveu mais. O segredo está na ponta dos pelos, em forma de batedor de ovos. Depois, as folhas podem ser recolhidas junto com o óleo.",
+      "fontes": [
+        {
+          "titulo": "KIT (Instituto de Tecnologia de Karlsruhe)",
+          "url": "https://www.kit.edu/kit/english/pi_2016_115_nanofur-for-oil-spill-cleanup.php",
+          "trecho": "After less than 30 seconds, the leaves reach maximum absorption and can be skimmed off together with the absorbed oil",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Comunicado do KIT (2016)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496873340/large.jpeg",
+          "alt": "Grupos de salvínias verde-claras flutuam em água rasa e amarronzada, entre gravetos e folhas secas.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/276711420"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 As folhas absorvem óleo em menos de 30 segundos, e cientistas pensam nelas para limpar vazamentos em lagos.",
+          "resposta": "📚 Fonte: KIT (Instituto de Tecnologia de Karlsruhe)\nhttps://www.kit.edu/kit/english/pi_2016_115_nanofur-for-oil-spill-cleanup.php\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 As folhas absorvem óleo em menos de 30 segundos, e cientistas pensam nelas para limpar vazamentos em lagos.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Entre as salvínias comparadas num instituto alemão, esta foi a que absorveu mais. O segredo está na ponta dos pelos, em forma de batedor de ovos. Depois, as folhas podem ser recolhidas junto com o óleo.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Entre as salvínias comparadas num instituto alemão, esta foi a que absorveu mais. O segredo está na ponta dos pelos, em forma de batedor de ovos. Depois, as folhas podem ser recolhidas junto com o óleo.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Entre as salvínias comparadas num instituto alemão, esta foi a que absorveu mais. O segredo está na ponta dos pelos, em forma de batedor de ovos. Depois, as folhas podem ser recolhidas junto com o óleo.\n\n📚 Fontes:\nKIT (Instituto de Tecnologia de Karlsruhe): https://www.kit.edu/kit/english/pi_2016_115_nanofur-for-oil-spill-cleanup.php\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-04",
+      "categoria": "reproducao",
+      "curto": "Não gera esporos viáveis. Mesmo assim se espalhou pelo mundo, multiplicando-se por pedaços da própria planta.",
+      "longo": "Esta samambaia flutuante é um híbrido estéril. A reprodução parece ser principalmente, talvez só, vegetativa.",
+      "fontes": [
+        {
+          "titulo": "Biological Invasions (Holt et al., 2023)",
+          "url": "https://par.nsf.gov/servlets/purl/10414241",
+          "trecho": "Salvinia molesta does not produce viable spores",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "EPPO",
+          "url": "https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf",
+          "trecho": "the plant is sterile, and the sporocarps contain only empty sporangia or deformed spores",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Holt et al. (2023), introdução; esterilidade também na ficha da EPPO. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388720226/large.jpeg",
+          "alt": "Uma salvínia vista de cima, com três ramos de folhas verdes e aveludadas flutuando na água. Os pelos claros cobrem as folhas, e há algumas gotas entre elas.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219606671"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Não gera esporos viáveis. Mesmo assim se espalhou pelo mundo, multiplicando-se por pedaços da própria planta.",
+          "resposta": "📚 Fonte: Biological Invasions (Holt et al., 2023)\nhttps://par.nsf.gov/servlets/purl/10414241\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Não gera esporos viáveis. Mesmo assim se espalhou pelo mundo, multiplicando-se por pedaços da própria planta.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Esta samambaia flutuante é um híbrido estéril. A reprodução parece ser principalmente, talvez só, vegetativa.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Esta samambaia flutuante é um híbrido estéril. A reprodução parece ser principalmente, talvez só, vegetativa.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Esta samambaia flutuante é um híbrido estéril. A reprodução parece ser principalmente, talvez só, vegetativa.\n\n📚 Fontes:\nBiological Invasions (Holt et al., 2023): https://par.nsf.gov/servlets/purl/10414241\nEPPO: https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-05",
+      "categoria": "papel-ecologico",
+      "curto": "Na Papua-Nova Guiné, um besouro levado do Brasil controlou a invasão dela: sobrou menos de 1% da densidade anterior.",
+      "longo": "A salvínia chegou ao rio Sepik no início dos anos 1970 e formou tapetes grossos. O besouro Cyrtobagous salviniae foi instalado numa lagoa em 1982 e, em dois anos, levado a outras 130 lagoas e lagos. O controle demorou, em geral, de 12 a 18 meses.",
+      "fontes": [
+        {
+          "titulo": "Environmental Conservation (Thomas e Room, 1986)",
+          "url": "https://resolve.cambridge.org/core/journals/environmental-conservation/article/successful-control-of-the-floating-weed-salvinia-molesta-in-papua-new-guinea-a-useful-biological-invasion-neutralizes-a-disastrous-one/7F04D241E4F1D632CE358FF8FAE78607",
+          "trecho": "An equilibrium appeared to be reached with the Salvinia present at < 1% of its former populationdensity",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo na Cambridge."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373541794/large.jpeg",
+          "alt": "Dezenas de salvínias flutuam lado a lado na água escura. As folhas são pequenas, dobradas e empilhadas, verdes nas pontas e marrons nas partes mais velhas.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/211264052"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Na Papua-Nova Guiné, um besouro levado do Brasil controlou a invasão dela: sobrou menos de 1% da densidade anterior.",
+          "resposta": "📚 Fonte: Environmental Conservation (Thomas e Room, 1986)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Na Papua-Nova Guiné, um besouro levado do Brasil controlou a invasão dela: sobrou menos de 1% da densidade anterior.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 A salvínia chegou ao rio Sepik no início dos anos 1970 e formou tapetes grossos. O besouro Cyrtobagous salviniae foi instalado numa lagoa em 1982 e, em dois anos, levado a outras 130 lagoas e lagos. O controle demorou, em geral, de 12 a 18 meses.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 A salvínia chegou ao rio Sepik no início dos anos 1970 e formou tapetes grossos. O besouro Cyrtobagous salviniae foi instalado numa lagoa em 1982 e, em dois anos, levado a outras 130 lagoas e lagos. O controle demorou, em geral, de 12 a 18 meses.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 A salvínia chegou ao rio Sepik no início dos anos 1970 e formou tapetes grossos. O besouro Cyrtobagous salviniae foi instalado numa lagoa em 1982 e, em dois anos, levado a outras 130 lagoas e lagos. O controle demorou, em geral, de 12 a 18 meses.\n\n📚 Fontes:\nEnvironmental Conservation (Thomas e Room, 1986): https://resolve.cambridge.org/core/journals/environmental-conservation/article/successful-control-of-the-floating-weed-salvinia-molesta-in-papua-new-guinea-a-useful-biological-invasion-neutralizes-a-disastrous-one/7F04D241E4F1D632CE358FF8FAE78607\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-06",
+      "categoria": "ciencia",
+      "curto": "É um híbrido, e uma das espécies que lhe deram origem é um mistério: pode estar extinta ou nunca ter sido descrita.",
+      "longo": "Pesquisadores compararam o DNA dos cloroplastos de 14 espécies de Salvinia para achar a linhagem materna. Nenhuma das analisadas serviu. Eles sugerem começar a busca pelo sudeste do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Biological Invasions (Holt et al., 2023)",
+          "url": "https://par.nsf.gov/servlets/purl/10414241",
+          "trecho": "maternal progenitor is either an undescribed or extinct species",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Holt et al. (2023), resumo, métodos (94 amostras, 14 espécies) e discussão (\"southeastern Brazil\", na área comum com S. herzogii, que no artigo inclui o Sul). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287436250/large.jpg",
+          "alt": "Close de folhas verdes de salvínia na beira da água, abertas em leque e dobradas ao meio. Gotas de água arredondadas estão sobre a superfície delas.\n\nFoto: Yoannis Domínguez (CC BY), via iNaturalist: https://www.inaturalist.org/observations/166009995"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 É um híbrido, e uma das espécies que lhe deram origem é um mistério: pode estar extinta ou nunca ter sido descrita.",
+          "resposta": "📚 Fonte: Biological Invasions (Holt et al., 2023)\nhttps://par.nsf.gov/servlets/purl/10414241\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Yoannis Domínguez (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 É um híbrido, e uma das espécies que lhe deram origem é um mistério: pode estar extinta ou nunca ter sido descrita.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Pesquisadores compararam o DNA dos cloroplastos de 14 espécies de Salvinia para achar a linhagem materna. Nenhuma das analisadas serviu. Eles sugerem começar a busca pelo sudeste do Brasil.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Pesquisadores compararam o DNA dos cloroplastos de 14 espécies de Salvinia para achar a linhagem materna. Nenhuma das analisadas serviu. Eles sugerem começar a busca pelo sudeste do Brasil.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Pesquisadores compararam o DNA dos cloroplastos de 14 espécies de Salvinia para achar a linhagem materna. Nenhuma das analisadas serviu. Eles sugerem começar a busca pelo sudeste do Brasil.\n\n📚 Fontes:\nBiological Invasions (Holt et al., 2023): https://par.nsf.gov/servlets/purl/10414241\n📷 Yoannis Domínguez (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-07",
+      "categoria": "curiosidade",
+      "curto": "Em 1962, ela cobria mais de um quarto do lago Kariba, no rio Zambeze, na África.",
+      "longo": "Um dos nomes dela em inglês é \"Kariba weed\", a erva daninha de Kariba. A espécie já ocorre em mais de 20 países africanos.",
+      "fontes": [
+        {
+          "titulo": "EPPO",
+          "url": "https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf",
+          "trecho": "over a quarter of the lake was covered by the plant",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da EPPO (história da introdução e nomes comuns)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496873340/large.jpeg",
+          "alt": "Grupos de salvínias verde-claras flutuam em água rasa e amarronzada, entre gravetos e folhas secas.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/276711420"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Em 1962, ela cobria mais de um quarto do lago Kariba, no rio Zambeze, na África.",
+          "resposta": "📚 Fonte: EPPO\nhttps://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Em 1962, ela cobria mais de um quarto do lago Kariba, no rio Zambeze, na África.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Um dos nomes dela em inglês é \"Kariba weed\", a erva daninha de Kariba. A espécie já ocorre em mais de 20 países africanos.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Um dos nomes dela em inglês é \"Kariba weed\", a erva daninha de Kariba. A espécie já ocorre em mais de 20 países africanos.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Um dos nomes dela em inglês é \"Kariba weed\", a erva daninha de Kariba. A espécie já ocorre em mais de 20 países africanos.\n\n📚 Fontes:\nEPPO: https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-08",
+      "categoria": "habitat",
+      "curto": "Invasora em muitos países, aqui ela está em casa: é nativa do Brasil, da Mata Atlântica e do Pampa.",
+      "longo": "A Flora e Funga do Brasil a registra como nativa em seis estados: Minas Gerais, Rio de Janeiro, São Paulo, Paraná, Santa Catarina e Rio Grande do Sul.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Pena, Miranda, Schwartsburd, Oliveira e Smith-Braga",
+          "url": "https://floradobrasil.jbrj.gov.br/FB606403",
+          "trecho": "\"establishmentmeans\":\"Nativa\",\"occurrenceremarks\":{\"endemism\":\"Não endemica\",\"phytogeographicDomain\":[\"Mata Atlântica\",\"Pampa\"]}",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Web service do JBRJ (FB606403): Nativa, Não endêmica, domínios Mata Atlântica e Pampa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388720226/large.jpeg",
+          "alt": "Uma salvínia vista de cima, com três ramos de folhas verdes e aveludadas flutuando na água. Os pelos claros cobrem as folhas, e há algumas gotas entre elas.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219606671"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Invasora em muitos países, aqui ela está em casa: é nativa do Brasil, da Mata Atlântica e do Pampa.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Pena, Miranda, Schwartsburd, Oliveira e Smith-Braga\nhttps://floradobrasil.jbrj.gov.br/FB606403\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Invasora em muitos países, aqui ela está em casa: é nativa do Brasil, da Mata Atlântica e do Pampa.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 A Flora e Funga do Brasil a registra como nativa em seis estados: Minas Gerais, Rio de Janeiro, São Paulo, Paraná, Santa Catarina e Rio Grande do Sul.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 A Flora e Funga do Brasil a registra como nativa em seis estados: Minas Gerais, Rio de Janeiro, São Paulo, Paraná, Santa Catarina e Rio Grande do Sul.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 A Flora e Funga do Brasil a registra como nativa em seis estados: Minas Gerais, Rio de Janeiro, São Paulo, Paraná, Santa Catarina e Rio Grande do Sul.\n\n📚 Fontes:\nFlora e Funga do Brasil – Pena, Miranda, Schwartsburd, Oliveira e Smith-Braga: https://floradobrasil.jbrj.gov.br/FB606403\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-09",
+      "categoria": "ciencia",
+      "curto": "Os pelos repelem a água, mas a pontinha deles a atrai. É esse contraste que ajuda a prender o ar.",
+      "longo": "Quatro pelos se unem na ponta, como um batedor de ovos. A cera que repele a água cobre tudo, menos essa ponta. Ali a superfície da água fica ancorada, e o ar continua preso embaixo.",
+      "fontes": [
+        {
+          "titulo": "Journal of the Royal Society Interface (Konrad et al., 2021)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8672068",
+          "trecho": "the tip pad shows no wax and is hydrophilic",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Artigo no PMC, introdução (tip pad hidrofílico)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373541794/large.jpeg",
+          "alt": "Dezenas de salvínias flutuam lado a lado na água escura. As folhas são pequenas, dobradas e empilhadas, verdes nas pontas e marrons nas partes mais velhas.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/211264052"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Os pelos repelem a água, mas a pontinha deles a atrai. É esse contraste que ajuda a prender o ar.",
+          "resposta": "📚 Fonte: Journal of the Royal Society Interface (Konrad et al., 2021)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8672068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Os pelos repelem a água, mas a pontinha deles a atrai. É esse contraste que ajuda a prender o ar.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Quatro pelos se unem na ponta, como um batedor de ovos. A cera que repele a água cobre tudo, menos essa ponta. Ali a superfície da água fica ancorada, e o ar continua preso embaixo.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Quatro pelos se unem na ponta, como um batedor de ovos. A cera que repele a água cobre tudo, menos essa ponta. Ali a superfície da água fica ancorada, e o ar continua preso embaixo.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Quatro pelos se unem na ponta, como um batedor de ovos. A cera que repele a água cobre tudo, menos essa ponta. Ali a superfície da água fica ancorada, e o ar continua preso embaixo.\n\n📚 Fontes:\nJournal of the Royal Society Interface (Konrad et al., 2021): https://pmc.ncbi.nlm.nih.gov/articles/PMC8672068\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-10",
+      "categoria": "aparencia",
+      "curto": "O que parece raiz é uma folha: das três que nascem juntas, duas flutuam e uma fica debaixo d’água.",
+      "longo": "As folhas saem em grupos de três ao longo do caule. A submersa tem aparência de raiz. As outras duas podem ficar dobradas ao meio e já foram comparadas às asas de uma borboleta.",
+      "fontes": [
+        {
+          "titulo": "EPPO",
+          "url": "https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf",
+          "trecho": "One of the fronds is submerged and is root-like in appearance",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da EPPO, Morphology."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287436250/large.jpg",
+          "alt": "Close de folhas verdes de salvínia na beira da água, abertas em leque e dobradas ao meio. Gotas de água arredondadas estão sobre a superfície delas.\n\nFoto: Yoannis Domínguez (CC BY), via iNaturalist: https://www.inaturalist.org/observations/166009995"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 O que parece raiz é uma folha: das três que nascem juntas, duas flutuam e uma fica debaixo d’água.",
+          "resposta": "📚 Fonte: EPPO\nhttps://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Yoannis Domínguez (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 O que parece raiz é uma folha: das três que nascem juntas, duas flutuam e uma fica debaixo d’água.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 As folhas saem em grupos de três ao longo do caule. A submersa tem aparência de raiz. As outras duas podem ficar dobradas ao meio e já foram comparadas às asas de uma borboleta.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 As folhas saem em grupos de três ao longo do caule. A submersa tem aparência de raiz. As outras duas podem ficar dobradas ao meio e já foram comparadas às asas de uma borboleta.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 As folhas saem em grupos de três ao longo do caule. A submersa tem aparência de raiz. As outras duas podem ficar dobradas ao meio e já foram comparadas às asas de uma borboleta.\n\n📚 Fontes:\nEPPO: https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n📷 Yoannis Domínguez (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-11",
+      "categoria": "conservacao",
+      "curto": "Cresce bem mais em água que recebe efluentes da aquicultura, ricos em nitrogênio e fósforo.",
+      "longo": "Num estudo brasileiro, a capacidade de suporte estimada para a planta foi de 3 gramas por m² num reservatório sem impacto. No que recebia efluente de aquicultura, chegou a 37,4 gramas por m² (peso seco).",
+      "fontes": [
+        {
+          "titulo": "Acta Limnologica Brasiliensia (Pistori et al., 2010)",
+          "url": "https://scielo.br/j/alb/a/5RBSF4vmfKDtPnNKSH9nsCM/?lang=en",
+          "trecho": "the growth of Salvinia molesta is favored by the aquaculture effluent",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo no SciELO. A fonte diz \"aquaculture\"; o efluente eleva nitrogênio e fósforo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496873340/large.jpeg",
+          "alt": "Grupos de salvínias verde-claras flutuam em água rasa e amarronzada, entre gravetos e folhas secas.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/276711420"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Cresce bem mais em água que recebe efluentes da aquicultura, ricos em nitrogênio e fósforo.",
+          "resposta": "📚 Fonte: Acta Limnologica Brasiliensia (Pistori et al., 2010)\nhttps://scielo.br/j/alb/a/5RBSF4vmfKDtPnNKSH9nsCM/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Cresce bem mais em água que recebe efluentes da aquicultura, ricos em nitrogênio e fósforo.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Num estudo brasileiro, a capacidade de suporte estimada para a planta foi de 3 gramas por m² num reservatório sem impacto. No que recebia efluente de aquicultura, chegou a 37,4 gramas por m² (peso seco).",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Num estudo brasileiro, a capacidade de suporte estimada para a planta foi de 3 gramas por m² num reservatório sem impacto. No que recebia efluente de aquicultura, chegou a 37,4 gramas por m² (peso seco).\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Num estudo brasileiro, a capacidade de suporte estimada para a planta foi de 3 gramas por m² num reservatório sem impacto. No que recebia efluente de aquicultura, chegou a 37,4 gramas por m² (peso seco).\n\n📚 Fontes:\nActa Limnologica Brasiliensia (Pistori et al., 2010): https://scielo.br/j/alb/a/5RBSF4vmfKDtPnNKSH9nsCM/?lang=en\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-12",
+      "categoria": "ciencia",
+      "curto": "Os pelos amortecem a chuva: absorvem parte da energia das gotas que batem na folha.",
+      "longo": "Pesquisadores filmaram gotas com câmera de alta velocidade. A maior parte da energia foi absorvida pela resposta elástica dos pelos e da folha. Gotas que rolam por cima ainda sugam a água presa embaixo deles.",
+      "fontes": [
+        {
+          "titulo": "Journal of the Royal Society Interface (Konrad et al., 2021)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8672068",
+          "trecho": "The largest portion of the kinetic energy of a rain drop is absorbed by elastic responses of the trichomes and the leaf",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo no PMC."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388720226/large.jpeg",
+          "alt": "Uma salvínia vista de cima, com três ramos de folhas verdes e aveludadas flutuando na água. Os pelos claros cobrem as folhas, e há algumas gotas entre elas.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219606671"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Os pelos amortecem a chuva: absorvem parte da energia das gotas que batem na folha.",
+          "resposta": "📚 Fonte: Journal of the Royal Society Interface (Konrad et al., 2021)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8672068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Os pelos amortecem a chuva: absorvem parte da energia das gotas que batem na folha.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Pesquisadores filmaram gotas com câmera de alta velocidade. A maior parte da energia foi absorvida pela resposta elástica dos pelos e da folha. Gotas que rolam por cima ainda sugam a água presa embaixo deles.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Pesquisadores filmaram gotas com câmera de alta velocidade. A maior parte da energia foi absorvida pela resposta elástica dos pelos e da folha. Gotas que rolam por cima ainda sugam a água presa embaixo deles.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Pesquisadores filmaram gotas com câmera de alta velocidade. A maior parte da energia foi absorvida pela resposta elástica dos pelos e da folha. Gotas que rolam por cima ainda sugam a água presa embaixo deles.\n\n📚 Fontes:\nJournal of the Royal Society Interface (Konrad et al., 2021): https://pmc.ncbi.nlm.nih.gov/articles/PMC8672068\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-13",
+      "categoria": "habitat",
+      "curto": "As plantas se entrelaçam em tapetes flutuantes, e alguns já chegaram a 1 metro de espessura.",
+      "longo": "Isso acontece quando plantas vivas e mortas crescem umas sobre as outras. A espécie prefere água parada ou lenta, como a de lagos, canais, valas e arrozais.",
+      "fontes": [
+        {
+          "titulo": "EPPO",
+          "url": "https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf",
+          "trecho": "Mats as thick as 1 m have also been reported",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da EPPO, Morphology e Habitats."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373541794/large.jpeg",
+          "alt": "Dezenas de salvínias flutuam lado a lado na água escura. As folhas são pequenas, dobradas e empilhadas, verdes nas pontas e marrons nas partes mais velhas.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/211264052"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 As plantas se entrelaçam em tapetes flutuantes, e alguns já chegaram a 1 metro de espessura.",
+          "resposta": "📚 Fonte: EPPO\nhttps://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 As plantas se entrelaçam em tapetes flutuantes, e alguns já chegaram a 1 metro de espessura.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Isso acontece quando plantas vivas e mortas crescem umas sobre as outras. A espécie prefere água parada ou lenta, como a de lagos, canais, valas e arrozais.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Isso acontece quando plantas vivas e mortas crescem umas sobre as outras. A espécie prefere água parada ou lenta, como a de lagos, canais, valas e arrozais.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Isso acontece quando plantas vivas e mortas crescem umas sobre as outras. A espécie prefere água parada ou lenta, como a de lagos, canais, valas e arrozais.\n\n📚 Fontes:\nEPPO: https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-14",
+      "categoria": "como-ajudar",
+      "curto": "Tem salvínia no aquário ou no laguinho? Nunca jogue a sobra em rios, lagos ou canais.",
+      "longo": "Ela é vendida como planta ornamental, e o descarte de material de aquário é um dos caminhos pelos quais pode chegar à natureza. Limpar e secar equipamentos de pesca e canoagem também ajuda a não espalhá-la.",
+      "fontes": [
+        {
+          "titulo": "EPPO",
+          "url": "https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf",
+          "trecho": "unintentionally through the disposal of aquarium material",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da EPPO, Pathways for movement (escrita para a Europa); o conselho decorre das vias de dispersão citadas e da campanha \"Check, Clean and Dry\"."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287436250/large.jpg",
+          "alt": "Close de folhas verdes de salvínia na beira da água, abertas em leque e dobradas ao meio. Gotas de água arredondadas estão sobre a superfície delas.\n\nFoto: Yoannis Domínguez (CC BY), via iNaturalist: https://www.inaturalist.org/observations/166009995"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Tem salvínia no aquário ou no laguinho? Nunca jogue a sobra em rios, lagos ou canais.",
+          "resposta": "📚 Fonte: EPPO\nhttps://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Yoannis Domínguez (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Tem salvínia no aquário ou no laguinho? Nunca jogue a sobra em rios, lagos ou canais.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Ela é vendida como planta ornamental, e o descarte de material de aquário é um dos caminhos pelos quais pode chegar à natureza. Limpar e secar equipamentos de pesca e canoagem também ajuda a não espalhá-la.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Ela é vendida como planta ornamental, e o descarte de material de aquário é um dos caminhos pelos quais pode chegar à natureza. Limpar e secar equipamentos de pesca e canoagem também ajuda a não espalhá-la.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Ela é vendida como planta ornamental, e o descarte de material de aquário é um dos caminhos pelos quais pode chegar à natureza. Limpar e secar equipamentos de pesca e canoagem também ajuda a não espalhá-la.\n\n📚 Fontes:\nEPPO: https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n📷 Yoannis Domínguez (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-15",
+      "categoria": "aparencia",
+      "curto": "Ela muda de cara conforme o espaço: folhas pequenas em água aberta, grandes e dobradas quando está apertada.",
+      "longo": "São três fases de crescimento. A primeira é típica das plantas que invadem água aberta. Na última, das populações maduras, as folhas são maiores, muito dobradas e bem juntas.",
+      "fontes": [
+        {
+          "titulo": "EPPO",
+          "url": "https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf",
+          "trecho": "The small-leaved primary stage is typical of plants invading open water",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da EPPO, Description. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496873340/large.jpeg",
+          "alt": "Grupos de salvínias verde-claras flutuam em água rasa e amarronzada, entre gravetos e folhas secas.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/276711420"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Ela muda de cara conforme o espaço: folhas pequenas em água aberta, grandes e dobradas quando está apertada.",
+          "resposta": "📚 Fonte: EPPO\nhttps://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Ela muda de cara conforme o espaço: folhas pequenas em água aberta, grandes e dobradas quando está apertada.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 São três fases de crescimento. A primeira é típica das plantas que invadem água aberta. Na última, das populações maduras, as folhas são maiores, muito dobradas e bem juntas.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 São três fases de crescimento. A primeira é típica das plantas que invadem água aberta. Na última, das populações maduras, as folhas são maiores, muito dobradas e bem juntas.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 São três fases de crescimento. A primeira é típica das plantas que invadem água aberta. Na última, das populações maduras, as folhas são maiores, muito dobradas e bem juntas.\n\n📚 Fontes:\nEPPO: https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-16",
+      "categoria": "curiosidade",
+      "curto": "Pode ajudar a limpar a água: num teste com efluente de tilápias, os tanques com ela retiraram 72% do fósforo.",
+      "longo": "Nos tanques sem plantas, a remoção foi de 50%. O aguapé e a alface-d’água, testados no mesmo estudo, tiveram resultado ainda melhor, acima de 80%.",
+      "fontes": [
+        {
+          "titulo": "Scientia Agricola (Henry-Silva e Camargo, 2006)",
+          "url": "https://scielo.br/j/sa/a/jwTtqXHNvdrp9PCCq9WwWHS/?lang=en",
+          "trecho": "S. molesta (72.1% total phosphorus and 42.7% total nitrogen) and the control (50.3% total phosphorus and 22.8% total nitrogen)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo no SciELO. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388720226/large.jpeg",
+          "alt": "Uma salvínia vista de cima, com três ramos de folhas verdes e aveludadas flutuando na água. Os pelos claros cobrem as folhas, e há algumas gotas entre elas.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219606671"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Pode ajudar a limpar a água: num teste com efluente de tilápias, os tanques com ela retiraram 72% do fósforo.",
+          "resposta": "📚 Fonte: Scientia Agricola (Henry-Silva e Camargo, 2006)\nhttps://scielo.br/j/sa/a/jwTtqXHNvdrp9PCCq9WwWHS/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Pode ajudar a limpar a água: num teste com efluente de tilápias, os tanques com ela retiraram 72% do fósforo.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Nos tanques sem plantas, a remoção foi de 50%. O aguapé e a alface-d’água, testados no mesmo estudo, tiveram resultado ainda melhor, acima de 80%.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Nos tanques sem plantas, a remoção foi de 50%. O aguapé e a alface-d’água, testados no mesmo estudo, tiveram resultado ainda melhor, acima de 80%.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Nos tanques sem plantas, a remoção foi de 50%. O aguapé e a alface-d’água, testados no mesmo estudo, tiveram resultado ainda melhor, acima de 80%.\n\n📚 Fontes:\nScientia Agricola (Henry-Silva e Camargo, 2006): https://scielo.br/j/sa/a/jwTtqXHNvdrp9PCCq9WwWHS/?lang=en\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-17",
+      "categoria": "conservacao",
+      "curto": "Os tapetes que a salvínia forma barram a luz do sol e reduzem o oxigênio da água, o que afeta peixes e outros seres.",
+      "longo": "A decomposição das plantas pode baixar ainda mais o oxigênio. A água embaixo do tapete também fica mais ácida.",
+      "fontes": [
+        {
+          "titulo": "EPPO",
+          "url": "https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf",
+          "trecho": "blocking sunlight, resulting in decreases in dissolved oxygen and pH",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da EPPO, Environmental and social impact. | validador: saiu \"cobre a água por inteiro\", que a fonte não diz"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373541794/large.jpeg",
+          "alt": "Dezenas de salvínias flutuam lado a lado na água escura. As folhas são pequenas, dobradas e empilhadas, verdes nas pontas e marrons nas partes mais velhas.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/211264052"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Os tapetes que a salvínia forma barram a luz do sol e reduzem o oxigênio da água, o que afeta peixes e outros seres.",
+          "resposta": "📚 Fonte: EPPO\nhttps://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Os tapetes que a salvínia forma barram a luz do sol e reduzem o oxigênio da água, o que afeta peixes e outros seres.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 A decomposição das plantas pode baixar ainda mais o oxigênio. A água embaixo do tapete também fica mais ácida.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 A decomposição das plantas pode baixar ainda mais o oxigênio. A água embaixo do tapete também fica mais ácida.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 A decomposição das plantas pode baixar ainda mais o oxigênio. A água embaixo do tapete também fica mais ácida.\n\n📚 Fontes:\nEPPO: https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-18",
+      "categoria": "recorde",
+      "curto": "Está na lista das 100 piores espécies invasoras do mundo, fora da área de onde é nativa.",
+      "longo": "Ela já invadiu águas doces no sul da África, na Ásia, na Austrália, na Europa e nos Estados Unidos. O crescimento rápido e as mudanças que causa nos ecossistemas pesaram nessa classificação.",
+      "fontes": [
+        {
+          "titulo": "Biological Invasions (Holt et al., 2023)",
+          "url": "https://par.nsf.gov/servlets/purl/10414241",
+          "trecho": "ranked among the 100 worst invasive species worldwide",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Holt et al. (2023), introdução (Luque et al., 2014)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287436250/large.jpg",
+          "alt": "Close de folhas verdes de salvínia na beira da água, abertas em leque e dobradas ao meio. Gotas de água arredondadas estão sobre a superfície delas.\n\nFoto: Yoannis Domínguez (CC BY), via iNaturalist: https://www.inaturalist.org/observations/166009995"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Está na lista das 100 piores espécies invasoras do mundo, fora da área de onde é nativa.",
+          "resposta": "📚 Fonte: Biological Invasions (Holt et al., 2023)\nhttps://par.nsf.gov/servlets/purl/10414241\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Yoannis Domínguez (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Está na lista das 100 piores espécies invasoras do mundo, fora da área de onde é nativa.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Ela já invadiu águas doces no sul da África, na Ásia, na Austrália, na Europa e nos Estados Unidos. O crescimento rápido e as mudanças que causa nos ecossistemas pesaram nessa classificação.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Ela já invadiu águas doces no sul da África, na Ásia, na Austrália, na Europa e nos Estados Unidos. O crescimento rápido e as mudanças que causa nos ecossistemas pesaram nessa classificação.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Ela já invadiu águas doces no sul da África, na Ásia, na Austrália, na Europa e nos Estados Unidos. O crescimento rápido e as mudanças que causa nos ecossistemas pesaram nessa classificação.\n\n📚 Fontes:\nBiological Invasions (Holt et al., 2023): https://par.nsf.gov/servlets/purl/10414241\n📷 Yoannis Domínguez (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-19",
+      "categoria": "ciencia",
+      "curto": "Não é um clone só: o DNA mostrou várias linhagens espalhadas pelo mundo, sinal de que o híbrido surgiu mais de uma vez.",
+      "longo": "Como a planta se multiplica por pedaços, era possível que a invasão toda viesse de um único indivíduo. O estudo achou 13 variantes genéticas nas áreas invadidas.",
+      "fontes": [
+        {
+          "titulo": "Biological Invasions (Holt et al., 2023)",
+          "url": "https://par.nsf.gov/servlets/purl/10414241",
+          "trecho": "a single clone does not dominate the invasive range",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Holt et al. (2023), resumo e discussão (13 haplótipos)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496873340/large.jpeg",
+          "alt": "Grupos de salvínias verde-claras flutuam em água rasa e amarronzada, entre gravetos e folhas secas.\n\nFoto: Paulo C. O. Cunha (CC BY), via iNaturalist: https://www.inaturalist.org/observations/276711420"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Não é um clone só: o DNA mostrou várias linhagens espalhadas pelo mundo, sinal de que o híbrido surgiu mais de uma vez.",
+          "resposta": "📚 Fonte: Biological Invasions (Holt et al., 2023)\nhttps://par.nsf.gov/servlets/purl/10414241\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Paulo C. O. Cunha (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 Não é um clone só: o DNA mostrou várias linhagens espalhadas pelo mundo, sinal de que o híbrido surgiu mais de uma vez.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Como a planta se multiplica por pedaços, era possível que a invasão toda viesse de um único indivíduo. O estudo achou 13 variantes genéticas nas áreas invadidas.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Como a planta se multiplica por pedaços, era possível que a invasão toda viesse de um único indivíduo. O estudo achou 13 variantes genéticas nas áreas invadidas.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Como a planta se multiplica por pedaços, era possível que a invasão toda viesse de um único indivíduo. O estudo achou 13 variantes genéticas nas áreas invadidas.\n\n📚 Fontes:\nBiological Invasions (Holt et al., 2023): https://par.nsf.gov/servlets/purl/10414241\n📷 Paulo C. O. Cunha (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-20",
+      "categoria": "habitat",
+      "curto": "É de água doce, mas aguenta algum sal: sobrevive com cerca de 20% da salinidade do mar, embora cresça menos.",
+      "longo": "Ela prefere águas tropicais, calmas e abrigadas. Também resiste a geadas ocasionais, mas morre se o frio muito intenso persistir.",
+      "fontes": [
+        {
+          "titulo": "EPPO",
+          "url": "https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf",
+          "trecho": "Plants can survive in waters with a salinity of around 20% of that of sea water",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da EPPO, Environmental requirements."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388720226/large.jpeg",
+          "alt": "Uma salvínia vista de cima, com três ramos de folhas verdes e aveludadas flutuando na água. Os pelos claros cobrem as folhas, e há algumas gotas entre elas.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219606671"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 É de água doce, mas aguenta algum sal: sobrevive com cerca de 20% da salinidade do mar, embora cresça menos.",
+          "resposta": "📚 Fonte: EPPO\nhttps://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 É de água doce, mas aguenta algum sal: sobrevive com cerca de 20% da salinidade do mar, embora cresça menos.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Ela prefere águas tropicais, calmas e abrigadas. Também resiste a geadas ocasionais, mas morre se o frio muito intenso persistir.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Ela prefere águas tropicais, calmas e abrigadas. Também resiste a geadas ocasionais, mas morre se o frio muito intenso persistir.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Ela prefere águas tropicais, calmas e abrigadas. Também resiste a geadas ocasionais, mas morre se o frio muito intenso persistir.\n\n📚 Fontes:\nEPPO: https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "salvinia-21",
+      "categoria": "cultura",
+      "curto": "É brasileira, com coletas de 1923, mas só ganhou o nome Salvinia molesta em 1972, quando já crescia em outros países.",
+      "longo": "Segundo a EPPO, a primeira população fora da área nativa surgiu no Sri Lanka, em 1939. No lago Kariba, na África, ela foi vista em 1959.",
+      "fontes": [
+        {
+          "titulo": "Biological Invasions (Holt et al., 2023)",
+          "url": "https://par.nsf.gov/servlets/purl/10414241",
+          "trecho": "with the first (native) Brazilian collections from 1923",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "EPPO",
+          "url": "https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf",
+          "trecho": "population established outside the native range was in Sri Lanka in 1939",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Holt et al. (2023), introdução e discussão. A EPPO cita uma população no Sri Lanka já em 1939, data que diverge da \"primeira vez fora do Brasil\" do artigo. | validador: saiu \"notada pela ciência primeiro na África\", que a EPPO contradiz (Sri Lanka, 1939)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373541794/large.jpeg",
+          "alt": "Dezenas de salvínias flutuam lado a lado na água escura. As folhas são pequenas, dobradas e empilhadas, verdes nas pontas e marrons nas partes mais velhas.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/211264052"
+        },
+        "bluesky": {
+          "principal": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 É brasileira, com coletas de 1923, mas só ganhou o nome Salvinia molesta em 1972, quando já crescia em outros países.",
+          "resposta": "📚 Fonte: Biological Invasions (Holt et al., 2023)\nhttps://par.nsf.gov/servlets/purl/10414241\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/78976\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Salvínia (Salvinia molesta)\n\n💡 É brasileira, com coletas de 1923, mas só ganhou o nome Salvinia molesta em 1972, quando já crescia em outros países.",
+        "threads": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Segundo a EPPO, a primeira população fora da área nativa surgiu no Sri Lanka, em 1939. No lago Kariba, na África, ela foi vista em 1959.",
+        "mastodon": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Segundo a EPPO, a primeira população fora da área nativa surgiu no Sri Lanka, em 1939. No lago Kariba, na África, ela foi vista em 1959.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Salvínia\n🔬 Salvinia molesta\n🌳 Mata Atlântica · Pampa\n\n💡 Segundo a EPPO, a primeira população fora da área nativa surgiu no Sri Lanka, em 1939. No lago Kariba, na África, ela foi vista em 1959.\n\n📚 Fontes:\nBiological Invasions (Holt et al., 2023): https://par.nsf.gov/servlets/purl/10414241\nEPPO: https://gd.eppo.int/taxon/SAVMO/download/datasheet_pdf\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "ids": {
+    "jbrj": "606403",
+    "inaturalist": 78976,
+    "wikidata": "Q2716094"
+  }
+}

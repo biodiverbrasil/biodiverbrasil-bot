@@ -1,0 +1,795 @@
+{
+  "id": "golfinho-rotador",
+  "nome": "golfinho-rotador",
+  "artigo": "o",
+  "cientifico": "Stenella longirostris",
+  "grupo": "mamifero",
+  "emoji": "🐬",
+  "tipo": "surpresa",
+  "outros_nomes": [],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "ICMBio – listas NT e DD 2026",
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/fauna-brasileira/lista-de-especies-quase-ameacadas-e-dados-insuficientes"
+    },
+    "nota": "NE por falta de confirmação da categoria vigente, não por ausência de avaliação. O DD de 2012 (Livro Vermelho, via SiBBr) não vale mais: a espécie não está na planilha DD 2026, nem na NT 2026, nem na de ameaçadas 2026 do ICMBio (as três abertas em 23/12/2026). Indica reavaliação como LC; confirmar no SALVE. | nota anterior: Dados Insuficientes (DD), avaliação de 2012, conferida na cópia local da lista (fontes/sibbr-cache/drt1572557301581.json) em 23/12/2026. A espécie não aparece nos textos das Portarias MMA 1.704/2026 e 1.667/2026. A lista da Sociedade Brasileira de Mastozoologia (v2025-1, base local) traz LC no campo status_mma_2023: há indício de reavaliação para LC, mas não achei a ficha do SALVE para confirmar; conferir na revisão. | validador: sigla trocada de DD para NE"
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408354820/large.jpeg",
+      "autor": "Lindolfo Souto",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/230011319",
+      "largura": 2048,
+      "altura": 1327,
+      "descricao": "Três golfinhos nadam lado a lado na superfície do mar azul, com o focinho comprido e fino para fora da água. O dorso é cinza-escuro, os lados são mais claros e a nadadeira dorsal é triangular."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513759061/large.jpg",
+      "autor": "PampaSorro",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/285818080",
+      "largura": 904,
+      "altura": 1412,
+      "descricao": "Um golfinho de focinho comprido salta rente à superfície do mar azul. Outros nadam logo abaixo, vistos através da água."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102003461/large.jpeg",
+      "autor": "Jon Robson",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/63547757",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Grupo de golfinhos visto de cima, nadando sob a superfície de um mar verde-azulado. Três deles seguem bem juntos, à direita."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "golfinho-rotador-01",
+      "categoria": "comportamento",
+      "curto": "Num único salto, o golfinho-rotador pode girar seis vezes em torno do próprio eixo.",
+      "longo": "A observação é de Fernando de Noronha. Os giros foram vistos nos dois sentidos, horário e anti-horário, às vezes na mesma sequência. A rotação foi a mais executada entre 8.566 atividades aéreas analisadas na Baía dos Golfinhos, com 36,87% do total.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file",
+          "trecho": "Os golfinhos-rotadores foram observados girando seis vezes em torno do próprio eixo em cada rotação",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto do PDF, capítulo do Projeto Golfinho Rotador."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408354820/large.jpeg",
+          "alt": "Três golfinhos nadam lado a lado na superfície do mar azul, com o focinho comprido e fino para fora da água. O dorso é cinza-escuro, os lados são mais claros e a nadadeira dorsal é triangular.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230011319"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Num único salto, o golfinho-rotador pode girar seis vezes em torno do próprio eixo.",
+          "resposta": "📚 Fonte: ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Num único salto, o golfinho-rotador pode girar seis vezes em torno do próprio eixo.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 A observação é de Fernando de Noronha. Os giros foram vistos nos dois sentidos, horário e anti-horário, às vezes na mesma sequência. A rotação foi a mais executada entre 8.566 atividades aéreas analisadas na Baía dos Golfinhos, com 36,87% do total.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 A observação é de Fernando de Noronha. Os giros foram vistos nos dois sentidos, horário e anti-horário, às vezes na mesma sequência. A rotação foi a mais executada entre 8.566 atividades aéreas analisadas na Baía dos Golfinhos, com 36,87% do total.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 A observação é de Fernando de Noronha. Os giros foram vistos nos dois sentidos, horário e anti-horário, às vezes na mesma sequência. A rotação foi a mais executada entre 8.566 atividades aéreas analisadas na Baía dos Golfinhos, com 36,87% do total.\n\n📚 Fontes:\nICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-02",
+      "categoria": "papel-ecologico",
+      "curto": "Em Noronha, doze espécies de peixes se alimentam das fezes e dos vômitos do golfinho-rotador.",
+      "longo": "São peixes de sete famílias, que também comem plâncton ou algas à deriva. O autor do estudo considera a relação uma nova função ecológica para cetáceos: a de provedor de alimento para peixes recifais.",
+      "fontes": [
+        {
+          "titulo": "UFPE – Silva-Jr. (2005)",
+          "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf",
+          "trecho": "Doze espécies de peixes de sete famílias foram observadas alimentando-se de fezes e vômitos dos golfinhos",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo da tese. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513759061/large.jpg",
+          "alt": "Um golfinho de focinho comprido salta rente à superfície do mar azul. Outros nadam logo abaixo, vistos através da água.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/285818080"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Em Noronha, doze espécies de peixes se alimentam das fezes e dos vômitos do golfinho-rotador.",
+          "resposta": "📚 Fonte: UFPE – Silva-Jr. (2005)\nhttps://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Em Noronha, doze espécies de peixes se alimentam das fezes e dos vômitos do golfinho-rotador.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 São peixes de sete famílias, que também comem plâncton ou algas à deriva. O autor do estudo considera a relação uma nova função ecológica para cetáceos: a de provedor de alimento para peixes recifais.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 São peixes de sete famílias, que também comem plâncton ou algas à deriva. O autor do estudo considera a relação uma nova função ecológica para cetáceos: a de provedor de alimento para peixes recifais.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 São peixes de sete famílias, que também comem plâncton ou algas à deriva. O autor do estudo considera a relação uma nova função ecológica para cetáceos: a de provedor de alimento para peixes recifais.\n\n📚 Fontes:\nUFPE – Silva-Jr. (2005): https://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-03",
+      "categoria": "recorde",
+      "curto": "Um macho de golfinho-rotador fez 54 atividades aéreas em sequência, em Noronha, em 1995.",
+      "longo": "Foi em 3 de fevereiro de 1995, logo depois de cessar o trânsito de barcos diante da Baía dos Golfinhos. Rotações e caídas predominaram. Segundo a publicação, de 2009, era a maior sequência já observada pelo Projeto Golfinho Rotador.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file",
+          "trecho": "observou-se um macho executar uma seqüência com 54 atividades aéreas, com predominância de rotações e caídas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto do PDF."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102003461/large.jpeg",
+          "alt": "Grupo de golfinhos visto de cima, nadando sob a superfície de um mar verde-azulado. Três deles seguem bem juntos, à direita.\n\nFoto: Jon Robson (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/63547757"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Um macho de golfinho-rotador fez 54 atividades aéreas em sequência, em Noronha, em 1995.",
+          "resposta": "📚 Fonte: ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 Jon Robson (CC BY-SA)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Um macho de golfinho-rotador fez 54 atividades aéreas em sequência, em Noronha, em 1995.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Foi em 3 de fevereiro de 1995, logo depois de cessar o trânsito de barcos diante da Baía dos Golfinhos. Rotações e caídas predominaram. Segundo a publicação, de 2009, era a maior sequência já observada pelo Projeto Golfinho Rotador.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Foi em 3 de fevereiro de 1995, logo depois de cessar o trânsito de barcos diante da Baía dos Golfinhos. Rotações e caídas predominaram. Segundo a publicação, de 2009, era a maior sequência já observada pelo Projeto Golfinho Rotador.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Foi em 3 de fevereiro de 1995, logo depois de cessar o trânsito de barcos diante da Baía dos Golfinhos. Rotações e caídas predominaram. Segundo a publicação, de 2009, era a maior sequência já observada pelo Projeto Golfinho Rotador.\n\n📚 Fontes:\nICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n📷 Jon Robson (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-04",
+      "categoria": "alimentacao",
+      "curto": "O golfinho-rotador come à noite, quando peixes, lulas e camarões sobem das águas profundas.",
+      "longo": "Segundo a NOAA, agência dos EUA, essas presas passam o dia em águas profundas e à noite sobem e se aproximam da costa. Os golfinhos aproveitam essa migração e se alimentam ao longo da noite.",
+      "fontes": [
+        {
+          "titulo": "NOAA Fisheries – Spinner Dolphin",
+          "url": "https://www.fisheries.noaa.gov/species/spinner-dolphin",
+          "trecho": "Spinner dolphins take advantage of the nightly migration that brings their prey species to shallower depths and closer to shore by feeding throughout the night",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido na página da NOAA, seção Behavior and Diet."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408354820/large.jpeg",
+          "alt": "Três golfinhos nadam lado a lado na superfície do mar azul, com o focinho comprido e fino para fora da água. O dorso é cinza-escuro, os lados são mais claros e a nadadeira dorsal é triangular.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230011319"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 O golfinho-rotador come à noite, quando peixes, lulas e camarões sobem das águas profundas.",
+          "resposta": "📚 Fonte: NOAA Fisheries – Spinner Dolphin\nhttps://www.fisheries.noaa.gov/species/spinner-dolphin\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 O golfinho-rotador come à noite, quando peixes, lulas e camarões sobem das águas profundas.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Segundo a NOAA, agência dos EUA, essas presas passam o dia em águas profundas e à noite sobem e se aproximam da costa. Os golfinhos aproveitam essa migração e se alimentam ao longo da noite.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Segundo a NOAA, agência dos EUA, essas presas passam o dia em águas profundas e à noite sobem e se aproximam da costa. Os golfinhos aproveitam essa migração e se alimentam ao longo da noite.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Segundo a NOAA, agência dos EUA, essas presas passam o dia em águas profundas e à noite sobem e se aproximam da costa. Os golfinhos aproveitam essa migração e se alimentam ao longo da noite.\n\n📚 Fontes:\nNOAA Fisheries – Spinner Dolphin: https://www.fisheries.noaa.gov/species/spinner-dolphin\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-05",
+      "categoria": "comportamento",
+      "curto": "Grupos de quatro a seis machos de golfinho-rotador já expulsaram um tubarão da baía em Noronha.",
+      "longo": "Aconteceu em quatro ocasiões, com tubarões da espécie Carcharhinus perezi, na Baía dos Golfinhos. Ao se aproximar, os golfinhos emitiram muitos sons e curvaram o corpo. Nos confrontos observados, sempre foram os machos adultos que enfrentaram o tubarão.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file",
+          "trecho": "subgrupos de quatro a seis machos adultos expulsarem um tubarão Carcharhinus peresi do interior da Baía dos Golfinhos",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto do PDF (a fonte grafa \"peresi\"; a tese de 2005 grafa \"perezi\")."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513759061/large.jpg",
+          "alt": "Um golfinho de focinho comprido salta rente à superfície do mar azul. Outros nadam logo abaixo, vistos através da água.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/285818080"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Grupos de quatro a seis machos de golfinho-rotador já expulsaram um tubarão da baía em Noronha.",
+          "resposta": "📚 Fonte: ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Grupos de quatro a seis machos de golfinho-rotador já expulsaram um tubarão da baía em Noronha.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Aconteceu em quatro ocasiões, com tubarões da espécie Carcharhinus perezi, na Baía dos Golfinhos. Ao se aproximar, os golfinhos emitiram muitos sons e curvaram o corpo. Nos confrontos observados, sempre foram os machos adultos que enfrentaram o tubarão.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Aconteceu em quatro ocasiões, com tubarões da espécie Carcharhinus perezi, na Baía dos Golfinhos. Ao se aproximar, os golfinhos emitiram muitos sons e curvaram o corpo. Nos confrontos observados, sempre foram os machos adultos que enfrentaram o tubarão.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Aconteceu em quatro ocasiões, com tubarões da espécie Carcharhinus perezi, na Baía dos Golfinhos. Ao se aproximar, os golfinhos emitiram muitos sons e curvaram o corpo. Nos confrontos observados, sempre foram os machos adultos que enfrentaram o tubarão.\n\n📚 Fontes:\nICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-06",
+      "categoria": "conservacao",
+      "curto": "Os golfinhos-rotadores vistos por dia na Baía dos Golfinhos, em Noronha, caíram 49% de 2015 a 2025.",
+      "longo": "A média diária passou de 252 para 129 animais, segundo o Projeto Golfinho Rotador. Nenhum fator isolado explica a queda, diz um dos fundadores. As hipóteses mais fortes são mudanças climáticas, mais predadores naturais e turismo mais intenso.",
+      "fontes": [
+        {
+          "titulo": "Jornal de Brasília/Folhapress (2026)",
+          "url": "https://jornaldebrasilia.com.br/noticias/brasil/presenca-de-golfinhos-em-fernando-de-noronha-cai-quase-pela-metade-em-dez-anos/",
+          "trecho": "a média de 252 animais registrados por dia em 2015 passou a 129, uma redução de 49%",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido na reportagem de 29/07/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102003461/large.jpeg",
+          "alt": "Grupo de golfinhos visto de cima, nadando sob a superfície de um mar verde-azulado. Três deles seguem bem juntos, à direita.\n\nFoto: Jon Robson (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/63547757"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Os golfinhos-rotadores vistos por dia na Baía dos Golfinhos, em Noronha, caíram 49% de 2015 a 2025.",
+          "resposta": "📚 Fonte: Jornal de Brasília/Folhapress (2026)\nhttps://jornaldebrasilia.com.br/noticias/brasil/presenca-de-golfinhos-em-fernando-de-noronha-cai-quase-pela-metade-em-dez-anos/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 Jon Robson (CC BY-SA)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Os golfinhos-rotadores vistos por dia na Baía dos Golfinhos, em Noronha, caíram 49% de 2015 a 2025.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 A média diária passou de 252 para 129 animais, segundo o Projeto Golfinho Rotador. Nenhum fator isolado explica a queda, diz um dos fundadores. As hipóteses mais fortes são mudanças climáticas, mais predadores naturais e turismo mais intenso.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 A média diária passou de 252 para 129 animais, segundo o Projeto Golfinho Rotador. Nenhum fator isolado explica a queda, diz um dos fundadores. As hipóteses mais fortes são mudanças climáticas, mais predadores naturais e turismo mais intenso.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 A média diária passou de 252 para 129 animais, segundo o Projeto Golfinho Rotador. Nenhum fator isolado explica a queda, diz um dos fundadores. As hipóteses mais fortes são mudanças climáticas, mais predadores naturais e turismo mais intenso.\n\n📚 Fontes:\nJornal de Brasília/Folhapress (2026): https://jornaldebrasilia.com.br/noticias/brasil/presenca-de-golfinhos-em-fernando-de-noronha-cai-quase-pela-metade-em-dez-anos/\n📷 Jon Robson (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-07",
+      "categoria": "habitat",
+      "curto": "De 1990 a 2005, uma baía de Noronha teve a maior concentração regular de golfinhos do mundo.",
+      "longo": "É a Baía dos Golfinhos, no Parque Nacional Marinho. Os rotadores entraram nela em 94,71% dos 2.667 dias de observação, e a contagem chegou a 1.961 animais num só dia.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file",
+          "trecho": "foi na Baía dos Golfinhos do Parnamar de Fernando de Noronha que ocorreu a maior concentração regular de golfinhos no mundo",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto do PDF (resultados e conclusão)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408354820/large.jpeg",
+          "alt": "Três golfinhos nadam lado a lado na superfície do mar azul, com o focinho comprido e fino para fora da água. O dorso é cinza-escuro, os lados são mais claros e a nadadeira dorsal é triangular.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230011319"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 De 1990 a 2005, uma baía de Noronha teve a maior concentração regular de golfinhos do mundo.",
+          "resposta": "📚 Fonte: ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 De 1990 a 2005, uma baía de Noronha teve a maior concentração regular de golfinhos do mundo.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 É a Baía dos Golfinhos, no Parque Nacional Marinho. Os rotadores entraram nela em 94,71% dos 2.667 dias de observação, e a contagem chegou a 1.961 animais num só dia.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 É a Baía dos Golfinhos, no Parque Nacional Marinho. Os rotadores entraram nela em 94,71% dos 2.667 dias de observação, e a contagem chegou a 1.961 animais num só dia.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 É a Baía dos Golfinhos, no Parque Nacional Marinho. Os rotadores entraram nela em 94,71% dos 2.667 dias de observação, e a contagem chegou a 1.961 animais num só dia.\n\n📚 Fontes:\nICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-08",
+      "categoria": "reproducao",
+      "curto": "O filhote de golfinho-rotador mama cerca de 20 segundos, descansa 60 e volta a mamar.",
+      "longo": "Em Noronha, ele troca de fenda mamária depois da pausa. O leite é bastante gorduroso, e a amamentação foi mais frequente no início da manhã.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file",
+          "trecho": "O filhote mamava intermitentemente durante aproximadamente 20 segundos em uma fenda mamária, descansava 60 segundos",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto do PDF."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513759061/large.jpg",
+          "alt": "Um golfinho de focinho comprido salta rente à superfície do mar azul. Outros nadam logo abaixo, vistos através da água.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/285818080"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 O filhote de golfinho-rotador mama cerca de 20 segundos, descansa 60 e volta a mamar.",
+          "resposta": "📚 Fonte: ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 O filhote de golfinho-rotador mama cerca de 20 segundos, descansa 60 e volta a mamar.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Em Noronha, ele troca de fenda mamária depois da pausa. O leite é bastante gorduroso, e a amamentação foi mais frequente no início da manhã.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Em Noronha, ele troca de fenda mamária depois da pausa. O leite é bastante gorduroso, e a amamentação foi mais frequente no início da manhã.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Em Noronha, ele troca de fenda mamária depois da pausa. O leite é bastante gorduroso, e a amamentação foi mais frequente no início da manhã.\n\n📚 Fontes:\nICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-09",
+      "categoria": "curiosidade",
+      "curto": "Um par de rêmoras passou 87 dias agarrado ao mesmo golfinho-rotador, em Fernando de Noronha.",
+      "longo": "Outro par foi acompanhado por 47 dias. As rêmoras são da espécie Remora australis. O estudo supõe que ficar no mesmo golfinho aumente a chance de elas se reproduzirem.",
+      "fontes": [
+        {
+          "titulo": "UFPE – Silva-Jr. (2005)",
+          "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf",
+          "trecho": "outro par de rêmoras (ambas com marcas naturais) agarrado ao mesmo golfinho durante 87 dias",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo da tese."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102003461/large.jpeg",
+          "alt": "Grupo de golfinhos visto de cima, nadando sob a superfície de um mar verde-azulado. Três deles seguem bem juntos, à direita.\n\nFoto: Jon Robson (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/63547757"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Um par de rêmoras passou 87 dias agarrado ao mesmo golfinho-rotador, em Fernando de Noronha.",
+          "resposta": "📚 Fonte: UFPE – Silva-Jr. (2005)\nhttps://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 Jon Robson (CC BY-SA)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Um par de rêmoras passou 87 dias agarrado ao mesmo golfinho-rotador, em Fernando de Noronha.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Outro par foi acompanhado por 47 dias. As rêmoras são da espécie Remora australis. O estudo supõe que ficar no mesmo golfinho aumente a chance de elas se reproduzirem.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Outro par foi acompanhado por 47 dias. As rêmoras são da espécie Remora australis. O estudo supõe que ficar no mesmo golfinho aumente a chance de elas se reproduzirem.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Outro par foi acompanhado por 47 dias. As rêmoras são da espécie Remora australis. O estudo supõe que ficar no mesmo golfinho aumente a chance de elas se reproduzirem.\n\n📚 Fontes:\nUFPE – Silva-Jr. (2005): https://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf\n📷 Jon Robson (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-10",
+      "categoria": "aparencia",
+      "curto": "O golfinho-rotador tem três cores: dorso cinza-escuro, lados cinza-claros e ventre branco.",
+      "longo": "É o padrão da subespécie Stenella longirostris longirostris, a que ocorre em Fernando de Noronha. As cores variam bastante conforme a região do mundo e a subespécie.",
+      "fontes": [
+        {
+          "titulo": "NOAA Fisheries – Spinner Dolphin",
+          "url": "https://www.fisheries.noaa.gov/species/spinner-dolphin",
+          "trecho": "The three-part color region consists of a dark gray dorsal/back cape, a light gray side, and a white belly",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "UFPE – Silva-Jr. (2005)",
+          "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf",
+          "trecho": "O golfinho-rotador que ocorre em Fernando de Noronha pertence à sub-espécie S. l. longirostris",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cores na página da NOAA (Gray’s spinner dolphin); subespécie de Noronha na tese. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408354820/large.jpeg",
+          "alt": "Três golfinhos nadam lado a lado na superfície do mar azul, com o focinho comprido e fino para fora da água. O dorso é cinza-escuro, os lados são mais claros e a nadadeira dorsal é triangular.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230011319"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 O golfinho-rotador tem três cores: dorso cinza-escuro, lados cinza-claros e ventre branco.",
+          "resposta": "📚 Fonte: NOAA Fisheries – Spinner Dolphin\nhttps://www.fisheries.noaa.gov/species/spinner-dolphin\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 O golfinho-rotador tem três cores: dorso cinza-escuro, lados cinza-claros e ventre branco.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 É o padrão da subespécie Stenella longirostris longirostris, a que ocorre em Fernando de Noronha. As cores variam bastante conforme a região do mundo e a subespécie.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 É o padrão da subespécie Stenella longirostris longirostris, a que ocorre em Fernando de Noronha. As cores variam bastante conforme a região do mundo e a subespécie.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 É o padrão da subespécie Stenella longirostris longirostris, a que ocorre em Fernando de Noronha. As cores variam bastante conforme a região do mundo e a subespécie.\n\n📚 Fontes:\nNOAA Fisheries – Spinner Dolphin: https://www.fisheries.noaa.gov/species/spinner-dolphin\nUFPE – Silva-Jr. (2005): https://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-11",
+      "categoria": "comportamento",
+      "curto": "Quando baleias-jubarte chegam perto, golfinhos-rotadores costumam deixar a baía em Noronha.",
+      "longo": "Foi assim em 60,9% dos 23 dias com jubartes perto da Baía dos Golfinhos, entre 1990 e 2004. Os pesquisadores supõem que eles evitem a intensidade dos sons das baleias.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file",
+          "trecho": "em 60,9% dos 23 dias em que foi registrada a sua presença nas imediações da Baía dos Golfinhos",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto do PDF."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513759061/large.jpg",
+          "alt": "Um golfinho de focinho comprido salta rente à superfície do mar azul. Outros nadam logo abaixo, vistos através da água.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/285818080"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Quando baleias-jubarte chegam perto, golfinhos-rotadores costumam deixar a baía em Noronha.",
+          "resposta": "📚 Fonte: ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Quando baleias-jubarte chegam perto, golfinhos-rotadores costumam deixar a baía em Noronha.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Foi assim em 60,9% dos 23 dias com jubartes perto da Baía dos Golfinhos, entre 1990 e 2004. Os pesquisadores supõem que eles evitem a intensidade dos sons das baleias.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Foi assim em 60,9% dos 23 dias com jubartes perto da Baía dos Golfinhos, entre 1990 e 2004. Os pesquisadores supõem que eles evitem a intensidade dos sons das baleias.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Foi assim em 60,9% dos 23 dias com jubartes perto da Baía dos Golfinhos, entre 1990 e 2004. Os pesquisadores supõem que eles evitem a intensidade dos sons das baleias.\n\n📚 Fontes:\nICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-12",
+      "categoria": "ciencia",
+      "curto": "Pesquisadores separaram 73 gritos de golfinhos-rotadores de Noronha em seis tipos básicos.",
+      "longo": "Os gritos pulsados foram classificados pelo contorno do som. Segundo o estudo, eles são mais diversos e complexos do que o descrito antes para a espécie em outras partes do mundo.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file",
+          "trecho": "permitiu a classificação de 73 gritos pulsados por seu contorno espectral, identificando seis tipos básicos de gritos reconhecíveis",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto do PDF. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102003461/large.jpeg",
+          "alt": "Grupo de golfinhos visto de cima, nadando sob a superfície de um mar verde-azulado. Três deles seguem bem juntos, à direita.\n\nFoto: Jon Robson (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/63547757"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Pesquisadores separaram 73 gritos de golfinhos-rotadores de Noronha em seis tipos básicos.",
+          "resposta": "📚 Fonte: ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 Jon Robson (CC BY-SA)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Pesquisadores separaram 73 gritos de golfinhos-rotadores de Noronha em seis tipos básicos.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Os gritos pulsados foram classificados pelo contorno do som. Segundo o estudo, eles são mais diversos e complexos do que o descrito antes para a espécie em outras partes do mundo.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Os gritos pulsados foram classificados pelo contorno do som. Segundo o estudo, eles são mais diversos e complexos do que o descrito antes para a espécie em outras partes do mundo.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Os gritos pulsados foram classificados pelo contorno do som. Segundo o estudo, eles são mais diversos e complexos do que o descrito antes para a espécie em outras partes do mundo.\n\n📚 Fontes:\nICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n📷 Jon Robson (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-13",
+      "categoria": "reproducao",
+      "curto": "Uma fêmea de golfinho-rotador pode ser cortejada por até 20 machos ao mesmo tempo.",
+      "longo": "Em Noronha, os machos nadam atrás dela em formação triangular e copulam um após o outro. A espécie não forma parceiros fixos de cópula, segundo o estudo.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file",
+          "trecho": "a fêmea foi cortejada por um a até 20 machos simultaneamente, que nadavam em formação triangular posterior a ela",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto do PDF."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408354820/large.jpeg",
+          "alt": "Três golfinhos nadam lado a lado na superfície do mar azul, com o focinho comprido e fino para fora da água. O dorso é cinza-escuro, os lados são mais claros e a nadadeira dorsal é triangular.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230011319"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Uma fêmea de golfinho-rotador pode ser cortejada por até 20 machos ao mesmo tempo.",
+          "resposta": "📚 Fonte: ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Uma fêmea de golfinho-rotador pode ser cortejada por até 20 machos ao mesmo tempo.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Em Noronha, os machos nadam atrás dela em formação triangular e copulam um após o outro. A espécie não forma parceiros fixos de cópula, segundo o estudo.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Em Noronha, os machos nadam atrás dela em formação triangular e copulam um após o outro. A espécie não forma parceiros fixos de cópula, segundo o estudo.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Em Noronha, os machos nadam atrás dela em formação triangular e copulam um após o outro. A espécie não forma parceiros fixos de cópula, segundo o estudo.\n\n📚 Fontes:\nICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-14",
+      "categoria": "papel-ecologico",
+      "curto": "Pequenos tubarões arrancam pedaços do golfinho-rotador e deixam feridas redondas no corpo dele.",
+      "longo": "São os tubarões da família Dalatiidae que o estudo chama de \"cookiecutter\". Em Noronha, os pesquisadores os identificaram pelas feridas em forma de cratera e pelas cicatrizes circulares.",
+      "fontes": [
+        {
+          "titulo": "Scientia Marina – Silva-Jr. et al. (2007)",
+          "url": "https://scientiamarina.revistas.csic.es/index.php/scientiamarina/article/view/55",
+          "trecho": "spinners were preyed on by the cookiecutter sharks (Dalatiidae) as evidenced by round and crater-like wounds and circular scars",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513759061/large.jpg",
+          "alt": "Um golfinho de focinho comprido salta rente à superfície do mar azul. Outros nadam logo abaixo, vistos através da água.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/285818080"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Pequenos tubarões arrancam pedaços do golfinho-rotador e deixam feridas redondas no corpo dele.",
+          "resposta": "📚 Fonte: Scientia Marina – Silva-Jr. et al. (2007)\nhttps://scientiamarina.revistas.csic.es/index.php/scientiamarina/article/view/55\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Pequenos tubarões arrancam pedaços do golfinho-rotador e deixam feridas redondas no corpo dele.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 São os tubarões da família Dalatiidae que o estudo chama de \"cookiecutter\". Em Noronha, os pesquisadores os identificaram pelas feridas em forma de cratera e pelas cicatrizes circulares.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 São os tubarões da família Dalatiidae que o estudo chama de \"cookiecutter\". Em Noronha, os pesquisadores os identificaram pelas feridas em forma de cratera e pelas cicatrizes circulares.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 São os tubarões da família Dalatiidae que o estudo chama de \"cookiecutter\". Em Noronha, os pesquisadores os identificaram pelas feridas em forma de cratera e pelas cicatrizes circulares.\n\n📚 Fontes:\nScientia Marina – Silva-Jr. et al. (2007): https://scientiamarina.revistas.csic.es/index.php/scientiamarina/article/view/55\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-15",
+      "categoria": "curiosidade",
+      "curto": "Golfinhos-rotadores de Noronha brincam com pedaços de alga, que seguram até com a nadadeira.",
+      "longo": "Uma foto da tese mostra dois deles com o \"brinquedo\", preso à nadadeira esquerda de um. Para o autor, o jogo talvez sirva para os golfinhos interagirem.",
+      "fontes": [
+        {
+          "titulo": "UFPE – Silva-Jr. (2005)",
+          "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf",
+          "trecho": "Dois golfinhos-rotadores brincando com um pedaço de alga, um deles segurando o “brinquedo” em sua nadadeira esquerda",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido na legenda da figura 9 e na discussão da tese."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102003461/large.jpeg",
+          "alt": "Grupo de golfinhos visto de cima, nadando sob a superfície de um mar verde-azulado. Três deles seguem bem juntos, à direita.\n\nFoto: Jon Robson (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/63547757"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Golfinhos-rotadores de Noronha brincam com pedaços de alga, que seguram até com a nadadeira.",
+          "resposta": "📚 Fonte: UFPE – Silva-Jr. (2005)\nhttps://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 Jon Robson (CC BY-SA)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Golfinhos-rotadores de Noronha brincam com pedaços de alga, que seguram até com a nadadeira.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Uma foto da tese mostra dois deles com o \"brinquedo\", preso à nadadeira esquerda de um. Para o autor, o jogo talvez sirva para os golfinhos interagirem.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Uma foto da tese mostra dois deles com o \"brinquedo\", preso à nadadeira esquerda de um. Para o autor, o jogo talvez sirva para os golfinhos interagirem.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Uma foto da tese mostra dois deles com o \"brinquedo\", preso à nadadeira esquerda de um. Para o autor, o jogo talvez sirva para os golfinhos interagirem.\n\n📚 Fontes:\nUFPE – Silva-Jr. (2005): https://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf\n📷 Jon Robson (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-16",
+      "categoria": "comportamento",
+      "curto": "Para descansar, golfinhos-rotadores sobem e descem devagar em grupos de 3 a 50, em Noronha.",
+      "longo": "O movimento forma um zigue-zague vertical. Eles ficam em média 15 segundos na superfície e 2 minutos e 45 segundos submersos. O horário preferido de repouso é das 10h às 14h.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file",
+          "trecho": "Os golfinhos se dividiam em subgrupos de três a 50 indivíduos e realizavam um ziguezague vertical, com um lento deslocamento horizontal",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto do PDF. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408354820/large.jpeg",
+          "alt": "Três golfinhos nadam lado a lado na superfície do mar azul, com o focinho comprido e fino para fora da água. O dorso é cinza-escuro, os lados são mais claros e a nadadeira dorsal é triangular.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230011319"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Para descansar, golfinhos-rotadores sobem e descem devagar em grupos de 3 a 50, em Noronha.",
+          "resposta": "📚 Fonte: ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Para descansar, golfinhos-rotadores sobem e descem devagar em grupos de 3 a 50, em Noronha.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 O movimento forma um zigue-zague vertical. Eles ficam em média 15 segundos na superfície e 2 minutos e 45 segundos submersos. O horário preferido de repouso é das 10h às 14h.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 O movimento forma um zigue-zague vertical. Eles ficam em média 15 segundos na superfície e 2 minutos e 45 segundos submersos. O horário preferido de repouso é das 10h às 14h.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 O movimento forma um zigue-zague vertical. Eles ficam em média 15 segundos na superfície e 2 minutos e 45 segundos submersos. O horário preferido de repouso é das 10h às 14h.\n\n📚 Fontes:\nICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-17",
+      "categoria": "alimentacao",
+      "curto": "O golfinho-rotador caça de dois jeitos: persegue um peixe sozinho ou cerca o cardume em grupo.",
+      "longo": "As duas táticas foram registradas ao redor de Fernando de Noronha. No vômito e no estômago de golfinhos, os pesquisadores encontraram pequenas lulas oceânicas, peixes e camarões.",
+      "fontes": [
+        {
+          "titulo": "Scientia Marina – Silva-Jr. et al. (2007)",
+          "url": "https://scientiamarina.revistas.csic.es/index.php/scientiamarina/article/view/55",
+          "trecho": "Individual fish pursuit and coordinated school herding were the two hunting tactics recorded",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513759061/large.jpg",
+          "alt": "Um golfinho de focinho comprido salta rente à superfície do mar azul. Outros nadam logo abaixo, vistos através da água.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/285818080"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 O golfinho-rotador caça de dois jeitos: persegue um peixe sozinho ou cerca o cardume em grupo.",
+          "resposta": "📚 Fonte: Scientia Marina – Silva-Jr. et al. (2007)\nhttps://scientiamarina.revistas.csic.es/index.php/scientiamarina/article/view/55\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 O golfinho-rotador caça de dois jeitos: persegue um peixe sozinho ou cerca o cardume em grupo.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 As duas táticas foram registradas ao redor de Fernando de Noronha. No vômito e no estômago de golfinhos, os pesquisadores encontraram pequenas lulas oceânicas, peixes e camarões.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 As duas táticas foram registradas ao redor de Fernando de Noronha. No vômito e no estômago de golfinhos, os pesquisadores encontraram pequenas lulas oceânicas, peixes e camarões.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 As duas táticas foram registradas ao redor de Fernando de Noronha. No vômito e no estômago de golfinhos, os pesquisadores encontraram pequenas lulas oceânicas, peixes e camarões.\n\n📚 Fontes:\nScientia Marina – Silva-Jr. et al. (2007): https://scientiamarina.revistas.csic.es/index.php/scientiamarina/article/view/55\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-18",
+      "categoria": "conservacao",
+      "curto": "Em Noronha, barcos mudaram o comportamento de golfinhos-rotadores em 73,4% dos encontros.",
+      "longo": "O estudo acompanhou 128 interações entre dezembro de 2001 e abril de 2002. Entre as reações estavam ir para o mar aberto, dividir o grupo, mudar de direção e ficar mais tempo submerso.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)",
+          "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file",
+          "trecho": "ocorreram 128 interações entre golfinhos e embarcações; em 73,4% (n=94), houve impacto visível no comportamento dos animais",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto do PDF."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102003461/large.jpeg",
+          "alt": "Grupo de golfinhos visto de cima, nadando sob a superfície de um mar verde-azulado. Três deles seguem bem juntos, à direita.\n\nFoto: Jon Robson (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/63547757"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Em Noronha, barcos mudaram o comportamento de golfinhos-rotadores em 73,4% dos encontros.",
+          "resposta": "📚 Fonte: ICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009)\nhttps://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 Jon Robson (CC BY-SA)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Em Noronha, barcos mudaram o comportamento de golfinhos-rotadores em 73,4% dos encontros.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 O estudo acompanhou 128 interações entre dezembro de 2001 e abril de 2002. Entre as reações estavam ir para o mar aberto, dividir o grupo, mudar de direção e ficar mais tempo submerso.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 O estudo acompanhou 128 interações entre dezembro de 2001 e abril de 2002. Entre as reações estavam ir para o mar aberto, dividir o grupo, mudar de direção e ficar mais tempo submerso.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 O estudo acompanhou 128 interações entre dezembro de 2001 e abril de 2002. Entre as reações estavam ir para o mar aberto, dividir o grupo, mudar de direção e ficar mais tempo submerso.\n\n📚 Fontes:\nICMBio/MMA – Ilhas Oceânicas (Silva-Jr., 2009): https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/publicacoes-diversas/Mohr_et_al_2009.pdf/@@download/file\n📷 Jon Robson (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-19",
+      "categoria": "habitat",
+      "curto": "Fernando de Noronha tem registros de golfinho-rotador desde 1556.",
+      "longo": "No Brasil, a espécie já foi registrada do Arquipélago de São Pedro e São Paulo até o Rio Grande do Sul. Ela prefere águas profundas, mas se aproxima de ilhas, bancos e atóis.",
+      "fontes": [
+        {
+          "titulo": "UFPE – Silva-Jr. (2005)",
+          "url": "https://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf",
+          "trecho": "com registros para o Arquipélago de Fernando de Noronha desde 1556",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido na introdução da tese, que cita Silva (1992)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408354820/large.jpeg",
+          "alt": "Três golfinhos nadam lado a lado na superfície do mar azul, com o focinho comprido e fino para fora da água. O dorso é cinza-escuro, os lados são mais claros e a nadadeira dorsal é triangular.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/230011319"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Fernando de Noronha tem registros de golfinho-rotador desde 1556.",
+          "resposta": "📚 Fonte: UFPE – Silva-Jr. (2005)\nhttps://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Fernando de Noronha tem registros de golfinho-rotador desde 1556.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 No Brasil, a espécie já foi registrada do Arquipélago de São Pedro e São Paulo até o Rio Grande do Sul. Ela prefere águas profundas, mas se aproxima de ilhas, bancos e atóis.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 No Brasil, a espécie já foi registrada do Arquipélago de São Pedro e São Paulo até o Rio Grande do Sul. Ela prefere águas profundas, mas se aproxima de ilhas, bancos e atóis.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 No Brasil, a espécie já foi registrada do Arquipélago de São Pedro e São Paulo até o Rio Grande do Sul. Ela prefere águas profundas, mas se aproxima de ilhas, bancos e atóis.\n\n📚 Fontes:\nUFPE – Silva-Jr. (2005): https://repositorio.ufpe.br/jspui/bitstream/123456789/8756/1/arquivo8224_1.pdf\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "golfinho-rotador-20",
+      "categoria": "como-ajudar",
+      "curto": "Nadando, mergulhando ou remando, fique a pelo menos 100 metros de golfinhos e baleias.",
+      "longo": "A regra é da Portaria Conjunta IBAMA/ICMBio nº 4/2026. Durante a observação, os barcos podem ir a no máximo 5 nós e acompanhar os animais por até 60 minutos, ou 30 se houver fêmea com filhote.",
+      "fontes": [
+        {
+          "titulo": "Atlas Público – Portaria IBAMA/ICMBio 4/2026",
+          "url": "https://atlaspublico.com.br/noticias/ibama-e-icmbio-editam-nova-regra-para-observacao-de-78988",
+          "trecho": "praticantes de nado ou mergulho, em qualquer modalidade, devem manter distância mínima de 100 metros",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido na notícia de 11/08/2026 sobre a portaria; não abri o texto do Diário Oficial."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513759061/large.jpg",
+          "alt": "Um golfinho de focinho comprido salta rente à superfície do mar azul. Outros nadam logo abaixo, vistos através da água.\n\nFoto: PampaSorro (CC BY), via iNaturalist: https://www.inaturalist.org/observations/285818080"
+        },
+        "bluesky": {
+          "principal": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 Nadando, mergulhando ou remando, fique a pelo menos 100 metros de golfinhos e baleias.",
+          "resposta": "📚 Fonte: Atlas Público – Portaria IBAMA/ICMBio 4/2026\nhttps://atlaspublico.com.br/noticias/ibama-e-icmbio-editam-nova-regra-para-observacao-de-78988\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41496\n📷 PampaSorro (CC BY)"
+        },
+        "x": "🐬 Golfinho-rotador (Stenella longirostris)\n\n💡 Nadando, mergulhando ou remando, fique a pelo menos 100 metros de golfinhos e baleias.",
+        "threads": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 A regra é da Portaria Conjunta IBAMA/ICMBio nº 4/2026. Durante a observação, os barcos podem ir a no máximo 5 nós e acompanhar os animais por até 60 minutos, ou 30 se houver fêmea com filhote.",
+        "mastodon": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 A regra é da Portaria Conjunta IBAMA/ICMBio nº 4/2026. Durante a observação, os barcos podem ir a no máximo 5 nós e acompanhar os animais por até 60 minutos, ou 30 se houver fêmea com filhote.\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro",
+        "instagram": "🐬 Golfinho-rotador\n🔬 Stenella longirostris\n🌊 Marinho-costeiro\n\n💡 A regra é da Portaria Conjunta IBAMA/ICMBio nº 4/2026. Durante a observação, os barcos podem ir a no máximo 5 nós e acompanhar os animais por até 60 minutos, ou 30 se houver fêmea com filhote.\n\n📚 Fontes:\nAtlas Público – Portaria IBAMA/ICMBio 4/2026: https://atlaspublico.com.br/noticias/ibama-e-icmbio-editam-nova-regra-para-observacao-de-78988\n📷 PampaSorro (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 41496,
+  "ids": {
+    "jbrj": "49256",
+    "inaturalist": 41496,
+    "wikidata": "Q649513"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 50.5,
+        "unidade": "kg",
+        "fontes": [
+          {
+            "titulo": "EltonTraits 1.0",
+            "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+            "licenca": "CC0 1.0 (registro do figshare)",
+            "versao": "1.0 (2014; figshare 2016)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "peso_maximo",
+        "valor": 77,
+        "unidade": "kg",
+        "nota": "maior peso publicado",
+        "fontes": [
+          {
+            "titulo": "SeaLifeBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 240,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "SeaLifeBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "piscívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "pelágico (coluna d’água)",
+      "fontes": [
+        {
+          "titulo": "SeaLifeBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team / SeaLifeBase)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "catemeral",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

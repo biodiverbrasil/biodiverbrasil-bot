@@ -1,0 +1,733 @@
+{
+  "id": "amarilis",
+  "nome": "amarílis",
+  "artigo": "a",
+  "cientifico": "Hippeastrum reticulatum",
+  "grupo": "planta",
+  "emoji": "🌺",
+  "tipo": "conhecida",
+  "outros_nomes": [],
+  "biomas": [
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada (Portaria GM/MMA 1.783/2026, conferido no texto do PDF, que traz outras 11 espécies de Hippeastrum). Não consegui abrir avaliação do CNCFlora; por isso NE. Nativa, domínio Mata Atlântica (BA, ES, MG, PR, RJ, SC, SP) no web service da Flora e Funga (taxonid 4367), que não traz o campo de endemismo; marcada como não endêmica porque a Kew (POWO), vista só em resultado de busca, cita Misiones, na Argentina. O nome \"amarílis\" vale para todo o gênero (Flora de São Paulo)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110691199/large.jpeg",
+      "autor": "Marcos Maes",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/68371375",
+      "largura": 1152,
+      "altura": 2048,
+      "descricao": "Flor de amarílis vista de perto, aberta, com pétalas cor-de-rosa riscadas por linhas mais escuras e o centro mais claro. Os estames são rosados, com as pontas escuras. Atrás, a vegetação verde da mata."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484232806/large.jpeg",
+      "autor": "Henrique Bitencourt",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/269324436",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Amarílis florida no chão da mata, entre folhas secas. Duas hastes verdes sustentam várias flores cor-de-rosa, e as folhas compridas têm uma faixa clara no meio."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485897783/large.jpeg",
+      "autor": "filipeprates",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/270197113",
+      "largura": 2048,
+      "altura": 1152,
+      "descricao": "Amarílis na sombra da mata, com flores cor-de-rosa em forma de funil na ponta de uma haste inclinada. As folhas são compridas, arqueadas e verde-escuras, sobre um chão coberto de folhas secas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311316340/large.jpg",
+      "autor": "Pedro Alvaro Neves",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/178866030",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Amarílis sem flores, com três folhas largas e verde-escuras que saem do chão coberto de folhas secas. Cada folha tem uma faixa branca bem marcada no meio."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "amarilis-01",
+      "categoria": "aparencia",
+      "curto": "As pétalas rosadas desta amarílis são cobertas por uma rede de linhas magenta-escuras.",
+      "longo": "Essa rede, chamada de reticulação, é a marca da espécie e aparece no nome científico, reticulatum. As flores vão do rosa ao magenta-claro.",
+      "fontes": [
+        {
+          "titulo": "Flora Fanerogâmica do Estado de São Paulo (Dutilh, 2005)",
+          "url": "https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Liliaceae_Amaryllidaceae.pdf",
+          "trecho": "rosadas a magenta-clara, com reticulação magenta-escura conspícua",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Pacific Bulb Society",
+          "url": "https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum",
+          "trecho": "a reference to the defining feature of this species with an unusual and exquisite reticulated veining of the flower",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "tratamento 4.10; ligação com o nome na Pacific Bulb Society"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110691199/large.jpeg",
+          "alt": "Flor de amarílis vista de perto, aberta, com pétalas cor-de-rosa riscadas por linhas mais escuras e o centro mais claro. Os estames são rosados, com as pontas escuras. Atrás, a vegetação verde da mata.\n\nFoto: Marcos Maes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68371375"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 As pétalas rosadas desta amarílis são cobertas por uma rede de linhas magenta-escuras.",
+          "resposta": "📚 Fonte: Flora Fanerogâmica do Estado de São Paulo (Dutilh, 2005)\nhttps://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Liliaceae_Amaryllidaceae.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Marcos Maes (CC BY)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 As pétalas rosadas desta amarílis são cobertas por uma rede de linhas magenta-escuras.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Essa rede, chamada de reticulação, é a marca da espécie e aparece no nome científico, reticulatum. As flores vão do rosa ao magenta-claro.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Essa rede, chamada de reticulação, é a marca da espécie e aparece no nome científico, reticulatum. As flores vão do rosa ao magenta-claro.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Essa rede, chamada de reticulação, é a marca da espécie e aparece no nome científico, reticulatum. As flores vão do rosa ao magenta-claro.\n\n📚 Fontes:\nFlora Fanerogâmica do Estado de São Paulo (Dutilh, 2005): https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Liliaceae_Amaryllidaceae.pdf\nPacific Bulb Society: https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum\n📷 Marcos Maes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-02",
+      "categoria": "cultura",
+      "curto": "A amarílis brasileira não é uma Amaryllis: esse gênero só existe na África. A nossa é uma Hippeastrum.",
+      "longo": "O nome popular amarílis vale para as plantas do gênero Hippeastrum, que tem cerca de 50 espécies, quase todas da América do Sul.",
+      "fontes": [
+        {
+          "titulo": "Flora Fanerogâmica do Estado de São Paulo (Dutilh, 2005)",
+          "url": "https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Liliaceae_Amaryllidaceae.pdf",
+          "trecho": "popularmente conhecidas como “amarílis” (o gênero Amaryllis é exclusivamente africano)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "comentário do gênero"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484232806/large.jpeg",
+          "alt": "Amarílis florida no chão da mata, entre folhas secas. Duas hastes verdes sustentam várias flores cor-de-rosa, e as folhas compridas têm uma faixa clara no meio.\n\nFoto: Henrique Bitencourt (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269324436"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 A amarílis brasileira não é uma Amaryllis: esse gênero só existe na África. A nossa é uma Hippeastrum.",
+          "resposta": "📚 Fonte: Flora Fanerogâmica do Estado de São Paulo (Dutilh, 2005)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Henrique Bitencourt (CC BY-SA)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 A amarílis brasileira não é uma Amaryllis: esse gênero só existe na África. A nossa é uma Hippeastrum.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 O nome popular amarílis vale para as plantas do gênero Hippeastrum, que tem cerca de 50 espécies, quase todas da América do Sul.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 O nome popular amarílis vale para as plantas do gênero Hippeastrum, que tem cerca de 50 espécies, quase todas da América do Sul.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 O nome popular amarílis vale para as plantas do gênero Hippeastrum, que tem cerca de 50 espécies, quase todas da América do Sul.\n\n📚 Fontes:\nFlora Fanerogâmica do Estado de São Paulo (Dutilh, 2005): https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Liliaceae_Amaryllidaceae.pdf\n📷 Henrique Bitencourt (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-03",
+      "categoria": "conservacao",
+      "curto": "Num estudo das restingas do estado do Rio, esta amarílis só foi encontrada em um lugar.",
+      "longo": "Foi numa restinga de Jaconé, em Saquarema. Para os pesquisadores, o resultado preocupa, porque mostra que ela é vulnerável à extinção local.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (Candido et al., 2013)",
+          "url": "https://doi.org/10.1590/S0102-33062013000400003",
+          "trecho": "This finding is worrisome, because it shows that H. reticulatum is vulnerable to local extinction",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo e discussão do artigo de 2013"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485897783/large.jpeg",
+          "alt": "Amarílis na sombra da mata, com flores cor-de-rosa em forma de funil na ponta de uma haste inclinada. As folhas são compridas, arqueadas e verde-escuras, sobre um chão coberto de folhas secas.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/270197113"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Num estudo das restingas do estado do Rio, esta amarílis só foi encontrada em um lugar.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (Candido et al., 2013)\nhttps://doi.org/10.1590/S0102-33062013000400003\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 filipeprates (CC0)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 Num estudo das restingas do estado do Rio, esta amarílis só foi encontrada em um lugar.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Foi numa restinga de Jaconé, em Saquarema. Para os pesquisadores, o resultado preocupa, porque mostra que ela é vulnerável à extinção local.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Foi numa restinga de Jaconé, em Saquarema. Para os pesquisadores, o resultado preocupa, porque mostra que ela é vulnerável à extinção local.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Foi numa restinga de Jaconé, em Saquarema. Para os pesquisadores, o resultado preocupa, porque mostra que ela é vulnerável à extinção local.\n\n📚 Fontes:\nActa Botanica Brasilica (Candido et al., 2013): https://doi.org/10.1590/S0102-33062013000400003\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-04",
+      "categoria": "reproducao",
+      "curto": "Esta amarílis consegue formar sementes com o próprio pólen, o que é raro entre as suas parentes.",
+      "longo": "A maioria das espécies de Hippeastrum depende de polinização cruzada. Produzir sementes sozinha permite que a planta se multiplique mesmo isolada.",
+      "fontes": [
+        {
+          "titulo": "Pacific Bulb Society",
+          "url": "https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum",
+          "trecho": "H. reticulatum is an exception, since most of the species of Hippeastrum are generally self-infertile and cross-pollinated",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Herbertia 54 (Meerow, 1999)",
+          "url": "https://www.archive.org/download/herbertia00amern/herbertia00amern.pdf",
+          "trecho": "It is another one of the few species that can be successfully self-pollinated",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto da página; autopolinização também em Meerow 1999 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311316340/large.jpg",
+          "alt": "Amarílis sem flores, com três folhas largas e verde-escuras que saem do chão coberto de folhas secas. Cada folha tem uma faixa branca bem marcada no meio.\n\nFoto: Pedro Alvaro Neves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/178866030"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Esta amarílis consegue formar sementes com o próprio pólen, o que é raro entre as suas parentes.",
+          "resposta": "📚 Fonte: Pacific Bulb Society\nhttps://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Pedro Alvaro Neves (CC BY)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 Esta amarílis consegue formar sementes com o próprio pólen, o que é raro entre as suas parentes.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 A maioria das espécies de Hippeastrum depende de polinização cruzada. Produzir sementes sozinha permite que a planta se multiplique mesmo isolada.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 A maioria das espécies de Hippeastrum depende de polinização cruzada. Produzir sementes sozinha permite que a planta se multiplique mesmo isolada.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 A maioria das espécies de Hippeastrum depende de polinização cruzada. Produzir sementes sozinha permite que a planta se multiplique mesmo isolada.\n\n📚 Fontes:\nPacific Bulb Society: https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum\nHerbertia 54 (Meerow, 1999): https://www.archive.org/download/herbertia00amern/herbertia00amern.pdf\n📷 Pedro Alvaro Neves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-05",
+      "categoria": "aparencia",
+      "curto": "Algumas plantas desta amarílis têm uma listra branca no meio de cada folha, e outras não têm nenhuma.",
+      "longo": "A listra segue a nervura central. Plantas com e sem listra costumam crescer misturadas na natureza, no Brasil.",
+      "fontes": [
+        {
+          "titulo": "Flora Fanerogâmica do Estado de São Paulo (Dutilh, 2005)",
+          "url": "https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Liliaceae_Amaryllidaceae.pdf",
+          "trecho": "É evidente e muito característica a estria longitudinal branca que aparece na área central da folha de alguns exemplares",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Herbertia 54 (Meerow, 1999)",
+          "url": "https://www.archive.org/download/herbertia00amern/herbertia00amern.pdf",
+          "trecho": "Mixed population are usually observed in the wild in Brazil",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "tratamento 4.10; populações mistas em Meerow 1999 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110691199/large.jpeg",
+          "alt": "Flor de amarílis vista de perto, aberta, com pétalas cor-de-rosa riscadas por linhas mais escuras e o centro mais claro. Os estames são rosados, com as pontas escuras. Atrás, a vegetação verde da mata.\n\nFoto: Marcos Maes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68371375"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Algumas plantas desta amarílis têm uma listra branca no meio de cada folha, e outras não têm nenhuma.",
+          "resposta": "📚 Fonte: Flora Fanerogâmica do Estado de São Paulo (Dutilh, 2005)\nhttps://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Liliaceae_Amaryllidaceae.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Marcos Maes (CC BY)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 Algumas plantas desta amarílis têm uma listra branca no meio de cada folha, e outras não têm nenhuma.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 A listra segue a nervura central. Plantas com e sem listra costumam crescer misturadas na natureza, no Brasil.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 A listra segue a nervura central. Plantas com e sem listra costumam crescer misturadas na natureza, no Brasil.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 A listra segue a nervura central. Plantas com e sem listra costumam crescer misturadas na natureza, no Brasil.\n\n📚 Fontes:\nFlora Fanerogâmica do Estado de São Paulo (Dutilh, 2005): https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Liliaceae_Amaryllidaceae.pdf\nHerbertia 54 (Meerow, 1999): https://www.archive.org/download/herbertia00amern/herbertia00amern.pdf\n📷 Marcos Maes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-06",
+      "categoria": "reproducao",
+      "curto": "As sementes desta amarílis são redondas e carnudas. Nas parentes, costumam ser finas como papel.",
+      "longo": "Elas também são ricas em lipídios, que são gorduras.",
+      "fontes": [
+        {
+          "titulo": "Pacific Bulb Society",
+          "url": "https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum",
+          "trecho": "round, turgid, fleshy seeds, which are rich in lipids and usually orange-red, and not black and papery",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "a Pacific Bulb Society descreve sementes em geral vermelho-alaranjadas e a Flora de SP, pretas; a cor ficou fora do fato | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484232806/large.jpeg",
+          "alt": "Amarílis florida no chão da mata, entre folhas secas. Duas hastes verdes sustentam várias flores cor-de-rosa, e as folhas compridas têm uma faixa clara no meio.\n\nFoto: Henrique Bitencourt (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269324436"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 As sementes desta amarílis são redondas e carnudas. Nas parentes, costumam ser finas como papel.",
+          "resposta": "📚 Fonte: Pacific Bulb Society\nhttps://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Henrique Bitencourt (CC BY-SA)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 As sementes desta amarílis são redondas e carnudas. Nas parentes, costumam ser finas como papel.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Elas também são ricas em lipídios, que são gorduras.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Elas também são ricas em lipídios, que são gorduras.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Elas também são ricas em lipídios, que são gorduras.\n\n📚 Fontes:\nPacific Bulb Society: https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum\n📷 Henrique Bitencourt (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-07",
+      "categoria": "ciencia",
+      "curto": "Um único gene pode explicar a listra branca na folha desta amarílis.",
+      "longo": "Em plantas autopolinizadas, a listra aparece na proporção de 3 para 1 entre as descendentes. Isso sugere um gene com uma versão dominante.",
+      "fontes": [
+        {
+          "titulo": "Herbertia 54 (Meerow, 1999)",
+          "url": "https://www.archive.org/download/herbertia00amern/herbertia00amern.pdf",
+          "trecho": "suggesting a single gene with a dominant allele controls the character",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "artigo de Meerow no volume 54"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485897783/large.jpeg",
+          "alt": "Amarílis na sombra da mata, com flores cor-de-rosa em forma de funil na ponta de uma haste inclinada. As folhas são compridas, arqueadas e verde-escuras, sobre um chão coberto de folhas secas.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/270197113"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Um único gene pode explicar a listra branca na folha desta amarílis.",
+          "resposta": "📚 Fonte: Herbertia 54 (Meerow, 1999)\nhttps://www.archive.org/download/herbertia00amern/herbertia00amern.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 filipeprates (CC0)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 Um único gene pode explicar a listra branca na folha desta amarílis.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Em plantas autopolinizadas, a listra aparece na proporção de 3 para 1 entre as descendentes. Isso sugere um gene com uma versão dominante.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Em plantas autopolinizadas, a listra aparece na proporção de 3 para 1 entre as descendentes. Isso sugere um gene com uma versão dominante.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Em plantas autopolinizadas, a listra aparece na proporção de 3 para 1 entre as descendentes. Isso sugere um gene com uma versão dominante.\n\n📚 Fontes:\nHerbertia 54 (Meerow, 1999): https://www.archive.org/download/herbertia00amern/herbertia00amern.pdf\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-08",
+      "categoria": "cultura",
+      "curto": "Esta amarílis foi uma das primeiras do gênero a chegar aos jardins da Europa, em 1777.",
+      "longo": "Quem a introduziu foi Edward Whitaker Gray. A descrição científica veio em 1788, com o nome Amaryllis reticulata.",
+      "fontes": [
+        {
+          "titulo": "Pacific Bulb Society",
+          "url": "https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum",
+          "trecho": "introduced by Edward Whitaker Gray in 1777 and first described as Amaryllis reticulata in 1788",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto da página"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311316340/large.jpg",
+          "alt": "Amarílis sem flores, com três folhas largas e verde-escuras que saem do chão coberto de folhas secas. Cada folha tem uma faixa branca bem marcada no meio.\n\nFoto: Pedro Alvaro Neves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/178866030"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Esta amarílis foi uma das primeiras do gênero a chegar aos jardins da Europa, em 1777.",
+          "resposta": "📚 Fonte: Pacific Bulb Society\nhttps://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Pedro Alvaro Neves (CC BY)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 Esta amarílis foi uma das primeiras do gênero a chegar aos jardins da Europa, em 1777.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Quem a introduziu foi Edward Whitaker Gray. A descrição científica veio em 1788, com o nome Amaryllis reticulata.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Quem a introduziu foi Edward Whitaker Gray. A descrição científica veio em 1788, com o nome Amaryllis reticulata.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Quem a introduziu foi Edward Whitaker Gray. A descrição científica veio em 1788, com o nome Amaryllis reticulata.\n\n📚 Fontes:\nPacific Bulb Society: https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum\n📷 Pedro Alvaro Neves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-09",
+      "categoria": "habitat",
+      "curto": "No Espírito Santo, esta amarílis cresce nas muçunungas, florestas sobre solo de areia.",
+      "longo": "Nessas matas, a copa raramente passa de 15 a 20 metros, e bastante luz chega ao chão. O solo arenoso guarda pouca água e poucos nutrientes.",
+      "fontes": [
+        {
+          "titulo": "Pacific Bulb Society",
+          "url": "https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum",
+          "trecho": "The plants grow in sandy soil underneath a vegetation type known as Forest Mussununga",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto da página, que cita Linhares (ES) para a variedade striatifolium"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110691199/large.jpeg",
+          "alt": "Flor de amarílis vista de perto, aberta, com pétalas cor-de-rosa riscadas por linhas mais escuras e o centro mais claro. Os estames são rosados, com as pontas escuras. Atrás, a vegetação verde da mata.\n\nFoto: Marcos Maes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68371375"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 No Espírito Santo, esta amarílis cresce nas muçunungas, florestas sobre solo de areia.",
+          "resposta": "📚 Fonte: Pacific Bulb Society\nhttps://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Marcos Maes (CC BY)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 No Espírito Santo, esta amarílis cresce nas muçunungas, florestas sobre solo de areia.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Nessas matas, a copa raramente passa de 15 a 20 metros, e bastante luz chega ao chão. O solo arenoso guarda pouca água e poucos nutrientes.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Nessas matas, a copa raramente passa de 15 a 20 metros, e bastante luz chega ao chão. O solo arenoso guarda pouca água e poucos nutrientes.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Nessas matas, a copa raramente passa de 15 a 20 metros, e bastante luz chega ao chão. O solo arenoso guarda pouca água e poucos nutrientes.\n\n📚 Fontes:\nPacific Bulb Society: https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum\n📷 Marcos Maes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-10",
+      "categoria": "curiosidade",
+      "curto": "Cada flor desta amarílis dura cerca de uma semana, mas a floração pode se estender por um mês.",
+      "longo": "É que as flores da mesma haste se abrem em sequência. Cada haste traz de três a cinco flores.",
+      "fontes": [
+        {
+          "titulo": "Ciência Rural (Heintze et al., 2018)",
+          "url": "https://doi.org/10.1590/0103-8478cr20180205",
+          "trecho": "Flowering may last for a month due to a sequence of opening of each flower of a same scape",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução do artigo, sobre a variedade striatifolium"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484232806/large.jpeg",
+          "alt": "Amarílis florida no chão da mata, entre folhas secas. Duas hastes verdes sustentam várias flores cor-de-rosa, e as folhas compridas têm uma faixa clara no meio.\n\nFoto: Henrique Bitencourt (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269324436"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Cada flor desta amarílis dura cerca de uma semana, mas a floração pode se estender por um mês.",
+          "resposta": "📚 Fonte: Ciência Rural (Heintze et al., 2018)\nhttps://doi.org/10.1590/0103-8478cr20180205\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Henrique Bitencourt (CC BY-SA)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 Cada flor desta amarílis dura cerca de uma semana, mas a floração pode se estender por um mês.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 É que as flores da mesma haste se abrem em sequência. Cada haste traz de três a cinco flores.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 É que as flores da mesma haste se abrem em sequência. Cada haste traz de três a cinco flores.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 É que as flores da mesma haste se abrem em sequência. Cada haste traz de três a cinco flores.\n\n📚 Fontes:\nCiência Rural (Heintze et al., 2018): https://doi.org/10.1590/0103-8478cr20180205\n📷 Henrique Bitencourt (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-11",
+      "categoria": "papel-ecologico",
+      "curto": "O fruto desta amarílis é avermelhado por dentro, o que pode atrair aves que espalham as sementes.",
+      "longo": "Quando o fruto se abre, as paredes internas coloridas ficam à mostra. A atração de aves é uma hipótese, ainda não uma certeza.",
+      "fontes": [
+        {
+          "titulo": "Pacific Bulb Society",
+          "url": "https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum",
+          "trecho": "The red color of the inner walls of the capsule when it opens is suggested as an attractant to dispersal agents like birds",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Pacific Bulb Society fala em sugestão; a Flora de SP descreve a parede interna como alaranjada | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485897783/large.jpeg",
+          "alt": "Amarílis na sombra da mata, com flores cor-de-rosa em forma de funil na ponta de uma haste inclinada. As folhas são compridas, arqueadas e verde-escuras, sobre um chão coberto de folhas secas.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/270197113"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 O fruto desta amarílis é avermelhado por dentro, o que pode atrair aves que espalham as sementes.",
+          "resposta": "📚 Fonte: Pacific Bulb Society\nhttps://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 filipeprates (CC0)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 O fruto desta amarílis é avermelhado por dentro, o que pode atrair aves que espalham as sementes.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Quando o fruto se abre, as paredes internas coloridas ficam à mostra. A atração de aves é uma hipótese, ainda não uma certeza.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Quando o fruto se abre, as paredes internas coloridas ficam à mostra. A atração de aves é uma hipótese, ainda não uma certeza.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Quando o fruto se abre, as paredes internas coloridas ficam à mostra. A atração de aves é uma hipótese, ainda não uma certeza.\n\n📚 Fontes:\nPacific Bulb Society: https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-12",
+      "categoria": "conservacao",
+      "curto": "As muçunungas, florestas de areia onde esta amarílis vive, se degradam com facilidade e demoram a se recuperar.",
+      "longo": "Elas ocorrem ao longo da costa, sobretudo em áreas planas, e são ricas em bromélias, orquídeas e plantas da família do antúrio.",
+      "fontes": [
+        {
+          "titulo": "Pacific Bulb Society",
+          "url": "https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum",
+          "trecho": "It is a fragile ecosystem that is easy degraded and has a difficult recovery from disturbance",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto da página (25 bromélias, 100 orquídeas, 21 aráceas)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311316340/large.jpg",
+          "alt": "Amarílis sem flores, com três folhas largas e verde-escuras que saem do chão coberto de folhas secas. Cada folha tem uma faixa branca bem marcada no meio.\n\nFoto: Pedro Alvaro Neves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/178866030"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 As muçunungas, florestas de areia onde esta amarílis vive, se degradam com facilidade e demoram a se recuperar.",
+          "resposta": "📚 Fonte: Pacific Bulb Society\nhttps://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Pedro Alvaro Neves (CC BY)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 As muçunungas, florestas de areia onde esta amarílis vive, se degradam com facilidade e demoram a se recuperar.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Elas ocorrem ao longo da costa, sobretudo em áreas planas, e são ricas em bromélias, orquídeas e plantas da família do antúrio.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Elas ocorrem ao longo da costa, sobretudo em áreas planas, e são ricas em bromélias, orquídeas e plantas da família do antúrio.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Elas ocorrem ao longo da costa, sobretudo em áreas planas, e são ricas em bromélias, orquídeas e plantas da família do antúrio.\n\n📚 Fontes:\nPacific Bulb Society: https://pacificbulbsociety.org/pbswiki/index.php/Hippeastrum_reticulatum\n📷 Pedro Alvaro Neves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-13",
+      "categoria": "curiosidade",
+      "curto": "Esta amarílis floresce do fim do verão ao começo do outono, diferente de quase todas as parentes.",
+      "longo": "No estado de São Paulo, ela foi coletada com flores em janeiro, fevereiro e abril.",
+      "fontes": [
+        {
+          "titulo": "Herbertia 54 (Meerow, 1999)",
+          "url": "https://www.archive.org/download/herbertia00amern/herbertia00amern.pdf",
+          "trecho": "Unlike virtually all other species, the flowers appear in late summer to early fall",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Flora Fanerogâmica do Estado de São Paulo (Dutilh, 2005)",
+          "url": "https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Liliaceae_Amaryllidaceae.pdf",
+          "trecho": "Coletada com flores em janeiro, fevereiro e abril",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Meerow 1999 para a época; Flora de SP para os meses | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110691199/large.jpeg",
+          "alt": "Flor de amarílis vista de perto, aberta, com pétalas cor-de-rosa riscadas por linhas mais escuras e o centro mais claro. Os estames são rosados, com as pontas escuras. Atrás, a vegetação verde da mata.\n\nFoto: Marcos Maes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68371375"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Esta amarílis floresce do fim do verão ao começo do outono, diferente de quase todas as parentes.",
+          "resposta": "📚 Fonte: Herbertia 54 (Meerow, 1999)\nhttps://www.archive.org/download/herbertia00amern/herbertia00amern.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Marcos Maes (CC BY)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 Esta amarílis floresce do fim do verão ao começo do outono, diferente de quase todas as parentes.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 No estado de São Paulo, ela foi coletada com flores em janeiro, fevereiro e abril.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 No estado de São Paulo, ela foi coletada com flores em janeiro, fevereiro e abril.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 No estado de São Paulo, ela foi coletada com flores em janeiro, fevereiro e abril.\n\n📚 Fontes:\nHerbertia 54 (Meerow, 1999): https://www.archive.org/download/herbertia00amern/herbertia00amern.pdf\nFlora Fanerogâmica do Estado de São Paulo (Dutilh, 2005): https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Liliaceae_Amaryllidaceae.pdf\n📷 Marcos Maes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-14",
+      "categoria": "ciencia",
+      "curto": "O pólen basta para distinguir esta amarílis de outras quatro espécies das restingas do Rio de Janeiro.",
+      "longo": "Pesquisadores compararam cinco Hippeastrum e montaram uma chave de identificação só com características dos grãos de pólen, como tamanho e desenho da superfície.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (Candido et al., 2013)",
+          "url": "https://doi.org/10.1590/S0102-33062013000400003",
+          "trecho": "All of the species analyzed could therefore be categorized by their pollen characters",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo e chave do artigo de 2013"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484232806/large.jpeg",
+          "alt": "Amarílis florida no chão da mata, entre folhas secas. Duas hastes verdes sustentam várias flores cor-de-rosa, e as folhas compridas têm uma faixa clara no meio.\n\nFoto: Henrique Bitencourt (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269324436"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 O pólen basta para distinguir esta amarílis de outras quatro espécies das restingas do Rio de Janeiro.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (Candido et al., 2013)\nhttps://doi.org/10.1590/S0102-33062013000400003\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Henrique Bitencourt (CC BY-SA)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 O pólen basta para distinguir esta amarílis de outras quatro espécies das restingas do Rio de Janeiro.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Pesquisadores compararam cinco Hippeastrum e montaram uma chave de identificação só com características dos grãos de pólen, como tamanho e desenho da superfície.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Pesquisadores compararam cinco Hippeastrum e montaram uma chave de identificação só com características dos grãos de pólen, como tamanho e desenho da superfície.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Pesquisadores compararam cinco Hippeastrum e montaram uma chave de identificação só com características dos grãos de pólen, como tamanho e desenho da superfície.\n\n📚 Fontes:\nActa Botanica Brasilica (Candido et al., 2013): https://doi.org/10.1590/S0102-33062013000400003\n📷 Henrique Bitencourt (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-15",
+      "categoria": "cultura",
+      "curto": "Esta amarílis brasileira deu origem a um grupo de híbridos de jardim, os Reticulatum.",
+      "longo": "Eles eram menores que os outros híbridos, mantinham as folhas o ano todo e tinham uma listra branca ou amarelada no meio da folha.",
+      "fontes": [
+        {
+          "titulo": "Herbertia 54 (Meerow, 1999)",
+          "url": "https://www.archive.org/download/herbertia00amern/herbertia00amern.pdf",
+          "trecho": "generally smaller statured than other hybrids, evergreen, and featured a white or yellowish stripe down the midrib of the leaf",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "história do melhoramento no artigo de Meerow"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485897783/large.jpeg",
+          "alt": "Amarílis na sombra da mata, com flores cor-de-rosa em forma de funil na ponta de uma haste inclinada. As folhas são compridas, arqueadas e verde-escuras, sobre um chão coberto de folhas secas.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/270197113"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Esta amarílis brasileira deu origem a um grupo de híbridos de jardim, os Reticulatum.",
+          "resposta": "📚 Fonte: Herbertia 54 (Meerow, 1999)\nhttps://www.archive.org/download/herbertia00amern/herbertia00amern.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 filipeprates (CC0)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 Esta amarílis brasileira deu origem a um grupo de híbridos de jardim, os Reticulatum.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Eles eram menores que os outros híbridos, mantinham as folhas o ano todo e tinham uma listra branca ou amarelada no meio da folha.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Eles eram menores que os outros híbridos, mantinham as folhas o ano todo e tinham uma listra branca ou amarelada no meio da folha.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Eles eram menores que os outros híbridos, mantinham as folhas o ano todo e tinham uma listra branca ou amarelada no meio da folha.\n\n📚 Fontes:\nHerbertia 54 (Meerow, 1999): https://www.archive.org/download/herbertia00amern/herbertia00amern.pdf\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-16",
+      "categoria": "habitat",
+      "curto": "Esta amarílis é nativa da Mata Atlântica, da Bahia a Santa Catarina.",
+      "longo": "Ela cresce no chão, em restingas e em florestas que perdem parte das folhas na seca. Há registros também em Minas Gerais, Espírito Santo, Rio de Janeiro, São Paulo e Paraná.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Dutilh et al.",
+          "url": "https://floradobrasil.jbrj.gov.br/FB4367",
+          "trecho": "\"vegetationType\":[\"Floresta Estacional Semidecidual\",\"Restinga\"]",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "web service v2 do JBRJ (taxonid 4367): UFs, domínio, hábito e vegetação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311316340/large.jpg",
+          "alt": "Amarílis sem flores, com três folhas largas e verde-escuras que saem do chão coberto de folhas secas. Cada folha tem uma faixa branca bem marcada no meio.\n\nFoto: Pedro Alvaro Neves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/178866030"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Esta amarílis é nativa da Mata Atlântica, da Bahia a Santa Catarina.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Dutilh et al.\nhttps://floradobrasil.jbrj.gov.br/FB4367\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Pedro Alvaro Neves (CC BY)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 Esta amarílis é nativa da Mata Atlântica, da Bahia a Santa Catarina.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Ela cresce no chão, em restingas e em florestas que perdem parte das folhas na seca. Há registros também em Minas Gerais, Espírito Santo, Rio de Janeiro, São Paulo e Paraná.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Ela cresce no chão, em restingas e em florestas que perdem parte das folhas na seca. Há registros também em Minas Gerais, Espírito Santo, Rio de Janeiro, São Paulo e Paraná.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Ela cresce no chão, em restingas e em florestas que perdem parte das folhas na seca. Há registros também em Minas Gerais, Espírito Santo, Rio de Janeiro, São Paulo e Paraná.\n\n📚 Fontes:\nFlora e Funga do Brasil – Dutilh et al.: https://floradobrasil.jbrj.gov.br/FB4367\n📷 Pedro Alvaro Neves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-17",
+      "categoria": "ciencia",
+      "curto": "Mudas desta amarílis feitas em laboratório se adaptaram bem fora do vidro: 96% sobreviveram.",
+      "longo": "O teste, publicado em 2018 por pesquisadores brasileiros, comparou cinco substratos. A casca de pinus compostada deu mais raízes, folhas e massa.",
+      "fontes": [
+        {
+          "titulo": "Ciência Rural (Heintze et al., 2018)",
+          "url": "https://doi.org/10.1590/0103-8478cr20180205",
+          "trecho": "The mean survival rate was 96%",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo, sobre a variedade striatifolium"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110691199/large.jpeg",
+          "alt": "Flor de amarílis vista de perto, aberta, com pétalas cor-de-rosa riscadas por linhas mais escuras e o centro mais claro. Os estames são rosados, com as pontas escuras. Atrás, a vegetação verde da mata.\n\nFoto: Marcos Maes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68371375"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Mudas desta amarílis feitas em laboratório se adaptaram bem fora do vidro: 96% sobreviveram.",
+          "resposta": "📚 Fonte: Ciência Rural (Heintze et al., 2018)\nhttps://doi.org/10.1590/0103-8478cr20180205\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Marcos Maes (CC BY)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 Mudas desta amarílis feitas em laboratório se adaptaram bem fora do vidro: 96% sobreviveram.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 O teste, publicado em 2018 por pesquisadores brasileiros, comparou cinco substratos. A casca de pinus compostada deu mais raízes, folhas e massa.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 O teste, publicado em 2018 por pesquisadores brasileiros, comparou cinco substratos. A casca de pinus compostada deu mais raízes, folhas e massa.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 O teste, publicado em 2018 por pesquisadores brasileiros, comparou cinco substratos. A casca de pinus compostada deu mais raízes, folhas e massa.\n\n📚 Fontes:\nCiência Rural (Heintze et al., 2018): https://doi.org/10.1590/0103-8478cr20180205\n📷 Marcos Maes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-18",
+      "categoria": "aparencia",
+      "curto": "Por baixo, as folhas desta amarílis muitas vezes são avermelhadas ou cor de vinho.",
+      "longo": "Elas são espessas e rígidas e medem de 20 a 32 centímetros de comprimento.",
+      "fontes": [
+        {
+          "titulo": "Flora Fanerogâmica do Estado de São Paulo (Dutilh, 2005)",
+          "url": "https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Liliaceae_Amaryllidaceae.pdf",
+          "trecho": "espessas e rígidas, muitas vezes avermelhadas ou vinosas na face abaxial",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "tratamento 4.10"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484232806/large.jpeg",
+          "alt": "Amarílis florida no chão da mata, entre folhas secas. Duas hastes verdes sustentam várias flores cor-de-rosa, e as folhas compridas têm uma faixa clara no meio.\n\nFoto: Henrique Bitencourt (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/269324436"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Por baixo, as folhas desta amarílis muitas vezes são avermelhadas ou cor de vinho.",
+          "resposta": "📚 Fonte: Flora Fanerogâmica do Estado de São Paulo (Dutilh, 2005)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Henrique Bitencourt (CC BY-SA)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 Por baixo, as folhas desta amarílis muitas vezes são avermelhadas ou cor de vinho.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Elas são espessas e rígidas e medem de 20 a 32 centímetros de comprimento.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Elas são espessas e rígidas e medem de 20 a 32 centímetros de comprimento.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Elas são espessas e rígidas e medem de 20 a 32 centímetros de comprimento.\n\n📚 Fontes:\nFlora Fanerogâmica do Estado de São Paulo (Dutilh, 2005): https://www.infraestruturameioambiente.sp.gov.br/institutodebotanica/wp-content/uploads/sites/235/2016/02/Liliaceae_Amaryllidaceae.pdf\n📷 Henrique Bitencourt (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-19",
+      "categoria": "curiosidade",
+      "curto": "Nativa do Brasil, esta amarílis também é cultivada em Singapura, onde a chamam de amarílis-de-folha-listrada.",
+      "longo": "O órgão de parques de Singapura indica a variedade de folha listrada para vasos, canteiros e ambientes internos.",
+      "fontes": [
+        {
+          "titulo": "NParks (Singapura)",
+          "url": "https://www.nparks.gov.sg/florafaunaweb/flora/5/1/5114",
+          "trecho": "Common Name: Stripe-leaf Amaryllis",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "nome Stripe-leaf Amaryllis traduzido; ficha da variedade striatifolium"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485897783/large.jpeg",
+          "alt": "Amarílis na sombra da mata, com flores cor-de-rosa em forma de funil na ponta de uma haste inclinada. As folhas são compridas, arqueadas e verde-escuras, sobre um chão coberto de folhas secas.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/270197113"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Nativa do Brasil, esta amarílis também é cultivada em Singapura, onde a chamam de amarílis-de-folha-listrada.",
+          "resposta": "📚 Fonte: NParks (Singapura)\nhttps://www.nparks.gov.sg/florafaunaweb/flora/5/1/5114\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 filipeprates (CC0)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 Nativa do Brasil, esta amarílis também é cultivada em Singapura, onde a chamam de amarílis-de-folha-listrada.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 O órgão de parques de Singapura indica a variedade de folha listrada para vasos, canteiros e ambientes internos.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 O órgão de parques de Singapura indica a variedade de folha listrada para vasos, canteiros e ambientes internos.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 O órgão de parques de Singapura indica a variedade de folha listrada para vasos, canteiros e ambientes internos.\n\n📚 Fontes:\nNParks (Singapura): https://www.nparks.gov.sg/florafaunaweb/flora/5/1/5114\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "amarilis-20",
+      "categoria": "curiosidade",
+      "curto": "Apesar da beleza, esta amarílis nativa do Brasil é pouco conhecida no comércio de plantas.",
+      "longo": "Pesquisadores destacam o grande potencial ornamental da variedade de folha listrada, com folhas verde-escuras brilhantes e nervura clara.",
+      "fontes": [
+        {
+          "titulo": "Ciência Rural (Heintze et al., 2018)",
+          "url": "https://doi.org/10.1590/0103-8478cr20180205",
+          "trecho": "it presents a great ornamental potential, this species is little known by the consumer market",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução do artigo de 2018"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311316340/large.jpg",
+          "alt": "Amarílis sem flores, com três folhas largas e verde-escuras que saem do chão coberto de folhas secas. Cada folha tem uma faixa branca bem marcada no meio.\n\nFoto: Pedro Alvaro Neves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/178866030"
+        },
+        "bluesky": {
+          "principal": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Apesar da beleza, esta amarílis nativa do Brasil é pouco conhecida no comércio de plantas.",
+          "resposta": "📚 Fonte: Ciência Rural (Heintze et al., 2018)\nhttps://doi.org/10.1590/0103-8478cr20180205\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327361\n📷 Pedro Alvaro Neves (CC BY)"
+        },
+        "x": "🌺 Amarílis (Hippeastrum reticulatum)\n\n💡 Apesar da beleza, esta amarílis nativa do Brasil é pouco conhecida no comércio de plantas.",
+        "threads": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Pesquisadores destacam o grande potencial ornamental da variedade de folha listrada, com folhas verde-escuras brilhantes e nervura clara.",
+        "mastodon": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Pesquisadores destacam o grande potencial ornamental da variedade de folha listrada, com folhas verde-escuras brilhantes e nervura clara.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌺 Amarílis\n🔬 Hippeastrum reticulatum\n🌳 Mata Atlântica\n\n💡 Pesquisadores destacam o grande potencial ornamental da variedade de folha listrada, com folhas verde-escuras brilhantes e nervura clara.\n\n📚 Fontes:\nCiência Rural (Heintze et al., 2018): https://doi.org/10.1590/0103-8478cr20180205\n📷 Pedro Alvaro Neves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 327361,
+  "ids": {
+    "jbrj": "4367",
+    "inaturalist": 327361,
+    "wikidata": "Q5479778"
+  }
+}

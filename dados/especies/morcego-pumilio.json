@@ -1,0 +1,741 @@
+{
+  "id": "morcego-pumilio",
+  "nome": "morcego",
+  "artigo": "o",
+  "cientifico": "Rhinophylla pumilio",
+  "grupo": "mamifero",
+  "emoji": "🦇",
+  "tipo": "surpresa",
+  "outros_nomes": [],
+  "biomas": [
+    "Amazônia",
+    "Mata Atlântica",
+    "Cerrado",
+    "Caatinga"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "LC (2013) na cópia local da lista do ICMBio no SiBBr; não aparece na Portaria MMA 1.704/2026 (busca no texto em 23/12/2026). Nome popular: só \"morcego\", como na base; não achei nome específico em português. Biomas: lista da SBMz (v2025-1) na base local. Não endêmica."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238465887/large.jpg",
+      "autor": "Lucas Lauretto",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/139425137",
+      "largura": 996,
+      "altura": 2048,
+      "descricao": "Um morcego pequeno de pelagem marrom, visto de barriga, seguro por uma mão com luva de tricô branca. Dá para ver a folha de pele pontuda sobre o focinho."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488432831/large.jpg",
+      "autor": "Guilherme Siniciato Terra Garbino",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/271533171",
+      "largura": 1781,
+      "altura": 1528,
+      "descricao": "A cabeça de um morcego marrom-claro vista de perfil, com a pele do rosto rosada. Uma folha de pele pontuda se ergue sobre o focinho e as orelhas são arredondadas na ponta."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "morcego-pumilio-01",
+      "categoria": "comportamento",
+      "curto": "O morcego Rhinophylla pumilio dorme em tendas feitas de folhas dobradas, a poucos metros do chão.",
+      "longo": "Folhas de dez espécies de plantas já foram registradas como tenda dele. O bicho também usa prédios e bueiros como abrigo.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (2019)",
+          "url": "https://zenodo.org/records/6760068",
+          "trecho": "Leaves of ten species from eight genera and six families are known to be used as tents",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da espécie no manual (Zenodo); altura de 1,5 a 5 m em Simmons e Voss (1998) e 0,6 a 8 m em Charles-Dominique (1993). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238465887/large.jpg",
+          "alt": "Um morcego pequeno de pelagem marrom, visto de barriga, seguro por uma mão com luva de tricô branca. Dá para ver a folha de pele pontuda sobre o focinho.\n\nFoto: Lucas Lauretto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/139425137"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego Rhinophylla pumilio dorme em tendas feitas de folhas dobradas, a poucos metros do chão.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (2019)\nhttps://zenodo.org/records/6760068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Lucas Lauretto (CC BY-SA)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 O morcego Rhinophylla pumilio dorme em tendas feitas de folhas dobradas, a poucos metros do chão.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Folhas de dez espécies de plantas já foram registradas como tenda dele. O bicho também usa prédios e bueiros como abrigo.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Folhas de dez espécies de plantas já foram registradas como tenda dele. O bicho também usa prédios e bueiros como abrigo.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Folhas de dez espécies de plantas já foram registradas como tenda dele. O bicho também usa prédios e bueiros como abrigo.\n\n📚 Fontes:\nHandbook of the Mammals of the World (2019): https://zenodo.org/records/6760068\n📷 Lucas Lauretto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-02",
+      "categoria": "curiosidade",
+      "curto": "O morcego Rhinophylla pumilio talvez não faça as próprias tendas: ele usaria as de outros morcegos.",
+      "longo": "É a hipótese de um estudo na Guiana Francesa. Três deles foram achados numa tenda antes ocupada por sete morcegos de outra espécie, e os dentes da frente parecem frágeis para cortar a folha.",
+      "fontes": [
+        {
+          "titulo": "American Museum of Natural History (1998)",
+          "url": "https://zenodo.org/records/4546501",
+          "trecho": "R. pumilio is a roost parasite that uses tents made by other bats",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto da monografia de Paracou; é hipótese (\"we favor the hypothesis\"), e o fato diz isso. Outra fonte (ADW) diz que ele constrói tendas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488432831/large.jpg",
+          "alt": "A cabeça de um morcego marrom-claro vista de perfil, com a pele do rosto rosada. Uma folha de pele pontuda se ergue sobre o focinho e as orelhas são arredondadas na ponta.\n\nFoto: Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/271533171"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego Rhinophylla pumilio talvez não faça as próprias tendas: ele usaria as de outros morcegos.",
+          "resposta": "📚 Fonte: American Museum of Natural History (1998)\nhttps://zenodo.org/records/4546501\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Guilherme Siniciato Terra Garbino (CC BY)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 O morcego Rhinophylla pumilio talvez não faça as próprias tendas: ele usaria as de outros morcegos.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 É a hipótese de um estudo na Guiana Francesa. Três deles foram achados numa tenda antes ocupada por sete morcegos de outra espécie, e os dentes da frente parecem frágeis para cortar a folha.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 É a hipótese de um estudo na Guiana Francesa. Três deles foram achados numa tenda antes ocupada por sete morcegos de outra espécie, e os dentes da frente parecem frágeis para cortar a folha.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 É a hipótese de um estudo na Guiana Francesa. Três deles foram achados numa tenda antes ocupada por sete morcegos de outra espécie, e os dentes da frente parecem frágeis para cortar a folha.\n\n📚 Fontes:\nAmerican Museum of Natural History (1998): https://zenodo.org/records/4546501\n📷 Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-03",
+      "categoria": "comportamento",
+      "curto": "O morcego Rhinophylla pumilio corta os espinhos da folha de palmeira onde se pendura para dormir.",
+      "longo": "Foi o que um estudo de 1993 registrou na Guiana Francesa, em tendas nas folhas da palmeira Astrocaryum sciophilum. Ninguém o viu montar a tenda.",
+      "fontes": [
+        {
+          "titulo": "Biotropica (1993)",
+          "url": "https://zenodo.org/records/8204685",
+          "trecho": "No actual tent-making was observed but spine-cutting was achieved by R. pumilio",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo e texto do artigo no Zenodo (\"the long inferior spines were cut in the roosting area\")."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238465887/large.jpg",
+          "alt": "Um morcego pequeno de pelagem marrom, visto de barriga, seguro por uma mão com luva de tricô branca. Dá para ver a folha de pele pontuda sobre o focinho.\n\nFoto: Lucas Lauretto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/139425137"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego Rhinophylla pumilio corta os espinhos da folha de palmeira onde se pendura para dormir.",
+          "resposta": "📚 Fonte: Biotropica (1993)\nhttps://zenodo.org/records/8204685\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Lucas Lauretto (CC BY-SA)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 O morcego Rhinophylla pumilio corta os espinhos da folha de palmeira onde se pendura para dormir.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o que um estudo de 1993 registrou na Guiana Francesa, em tendas nas folhas da palmeira Astrocaryum sciophilum. Ninguém o viu montar a tenda.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o que um estudo de 1993 registrou na Guiana Francesa, em tendas nas folhas da palmeira Astrocaryum sciophilum. Ninguém o viu montar a tenda.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o que um estudo de 1993 registrou na Guiana Francesa, em tendas nas folhas da palmeira Astrocaryum sciophilum. Ninguém o viu montar a tenda.\n\n📚 Fontes:\nBiotropica (1993): https://zenodo.org/records/8204685\n📷 Lucas Lauretto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-04",
+      "categoria": "ciencia",
+      "curto": "Pesquisadores montaram 12 tendas artificiais para o morcego Rhinophylla pumilio, e uma virou abrigo de verdade.",
+      "longo": "Nela, os espinhos da folha foram cortados pelo morcego na área de dormir. O experimento foi feito na Guiana Francesa e publicado em 1993.",
+      "fontes": [
+        {
+          "titulo": "Biotropica (1993)",
+          "url": "https://zenodo.org/records/8204685",
+          "trecho": "Of 12 artificial tents made in April 1989, one was used regularly by Rhinophylla pumilio as a daytime roosting site in November 1989",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto do artigo no Zenodo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488432831/large.jpg",
+          "alt": "A cabeça de um morcego marrom-claro vista de perfil, com a pele do rosto rosada. Uma folha de pele pontuda se ergue sobre o focinho e as orelhas são arredondadas na ponta.\n\nFoto: Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/271533171"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores montaram 12 tendas artificiais para o morcego Rhinophylla pumilio, e uma virou abrigo de verdade.",
+          "resposta": "📚 Fonte: Biotropica (1993)\nhttps://zenodo.org/records/8204685\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Guilherme Siniciato Terra Garbino (CC BY)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 Pesquisadores montaram 12 tendas artificiais para o morcego Rhinophylla pumilio, e uma virou abrigo de verdade.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Nela, os espinhos da folha foram cortados pelo morcego na área de dormir. O experimento foi feito na Guiana Francesa e publicado em 1993.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Nela, os espinhos da folha foram cortados pelo morcego na área de dormir. O experimento foi feito na Guiana Francesa e publicado em 1993.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Nela, os espinhos da folha foram cortados pelo morcego na área de dormir. O experimento foi feito na Guiana Francesa e publicado em 1993.\n\n📚 Fontes:\nBiotropica (1993): https://zenodo.org/records/8204685\n📷 Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-05",
+      "categoria": "comportamento",
+      "curto": "O morcego Rhinophylla pumilio troca de abrigo, em média, a cada dois dias.",
+      "longo": "Ele raramente dorme sozinho: os grupos têm de 2 a 7 animais.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (2019)",
+          "url": "https://zenodo.org/records/6760068",
+          "trecho": "low roost fidelity, changing roost every two days on average",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da espécie no manual (Zenodo). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238465887/large.jpg",
+          "alt": "Um morcego pequeno de pelagem marrom, visto de barriga, seguro por uma mão com luva de tricô branca. Dá para ver a folha de pele pontuda sobre o focinho.\n\nFoto: Lucas Lauretto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/139425137"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego Rhinophylla pumilio troca de abrigo, em média, a cada dois dias.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (2019)\nhttps://zenodo.org/records/6760068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Lucas Lauretto (CC BY-SA)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 O morcego Rhinophylla pumilio troca de abrigo, em média, a cada dois dias.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele raramente dorme sozinho: os grupos têm de 2 a 7 animais.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele raramente dorme sozinho: os grupos têm de 2 a 7 animais.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele raramente dorme sozinho: os grupos têm de 2 a 7 animais.\n\n📚 Fontes:\nHandbook of the Mammals of the World (2019): https://zenodo.org/records/6760068\n📷 Lucas Lauretto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-06",
+      "categoria": "reproducao",
+      "curto": "À noite, a mãe do morcego Rhinophylla pumilio leva o filhote junto, em vez de deixá-lo no abrigo do dia.",
+      "longo": "Ela o deixa em poleiros temporários dentro da área onde se alimenta. Nasce um filhote por gestação.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (2019)",
+          "url": "https://zenodo.org/records/6760068",
+          "trecho": "Lactating females move their young to temporary night roosts in their foraging areas, instead of leaving them in day roosts",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da espécie no manual; o Journal of Mammalogy (2007) diz \"probably transported\". | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488432831/large.jpg",
+          "alt": "A cabeça de um morcego marrom-claro vista de perfil, com a pele do rosto rosada. Uma folha de pele pontuda se ergue sobre o focinho e as orelhas são arredondadas na ponta.\n\nFoto: Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/271533171"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 À noite, a mãe do morcego Rhinophylla pumilio leva o filhote junto, em vez de deixá-lo no abrigo do dia.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (2019)\nhttps://zenodo.org/records/6760068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Guilherme Siniciato Terra Garbino (CC BY)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 À noite, a mãe do morcego Rhinophylla pumilio leva o filhote junto, em vez de deixá-lo no abrigo do dia.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela o deixa em poleiros temporários dentro da área onde se alimenta. Nasce um filhote por gestação.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela o deixa em poleiros temporários dentro da área onde se alimenta. Nasce um filhote por gestação.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela o deixa em poleiros temporários dentro da área onde se alimenta. Nasce um filhote por gestação.\n\n📚 Fontes:\nHandbook of the Mammals of the World (2019): https://zenodo.org/records/6760068\n📷 Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-07",
+      "categoria": "papel-ecologico",
+      "curto": "O morcego Rhinophylla pumilio é considerado o principal semeador dos filodendros.",
+      "longo": "Ele também é apontado como o principal dispersor de Asplundia e Evodianthus, outras plantas das florestas tropicais.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (2019)",
+          "url": "https://zenodo.org/records/6760068",
+          "trecho": "considered the primary disperser of seeds of Philodendron (Araceae), Asplundia, and Evodianthus",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da espécie no manual (Zenodo)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238465887/large.jpg",
+          "alt": "Um morcego pequeno de pelagem marrom, visto de barriga, seguro por uma mão com luva de tricô branca. Dá para ver a folha de pele pontuda sobre o focinho.\n\nFoto: Lucas Lauretto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/139425137"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego Rhinophylla pumilio é considerado o principal semeador dos filodendros.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (2019)\nhttps://zenodo.org/records/6760068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Lucas Lauretto (CC BY-SA)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 O morcego Rhinophylla pumilio é considerado o principal semeador dos filodendros.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele também é apontado como o principal dispersor de Asplundia e Evodianthus, outras plantas das florestas tropicais.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele também é apontado como o principal dispersor de Asplundia e Evodianthus, outras plantas das florestas tropicais.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele também é apontado como o principal dispersor de Asplundia e Evodianthus, outras plantas das florestas tropicais.\n\n📚 Fontes:\nHandbook of the Mammals of the World (2019): https://zenodo.org/records/6760068\n📷 Lucas Lauretto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-08",
+      "categoria": "alimentacao",
+      "curto": "Pelo menos 34 espécies de plantas entram no cardápio do morcego Rhinophylla pumilio.",
+      "longo": "Elas pertencem a 17 gêneros e 11 famílias, segundo um manual sobre os mamíferos do mundo.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (2019)",
+          "url": "https://zenodo.org/records/6760068",
+          "trecho": "at least 34 plant species from 17 genera and eleven families",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da espécie no manual (Zenodo)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488432831/large.jpg",
+          "alt": "A cabeça de um morcego marrom-claro vista de perfil, com a pele do rosto rosada. Uma folha de pele pontuda se ergue sobre o focinho e as orelhas são arredondadas na ponta.\n\nFoto: Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/271533171"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Pelo menos 34 espécies de plantas entram no cardápio do morcego Rhinophylla pumilio.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (2019)\nhttps://zenodo.org/records/6760068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Guilherme Siniciato Terra Garbino (CC BY)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 Pelo menos 34 espécies de plantas entram no cardápio do morcego Rhinophylla pumilio.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas pertencem a 17 gêneros e 11 famílias, segundo um manual sobre os mamíferos do mundo.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas pertencem a 17 gêneros e 11 famílias, segundo um manual sobre os mamíferos do mundo.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas pertencem a 17 gêneros e 11 famílias, segundo um manual sobre os mamíferos do mundo.\n\n📚 Fontes:\nHandbook of the Mammals of the World (2019): https://zenodo.org/records/6760068\n📷 Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-09",
+      "categoria": "alimentacao",
+      "curto": "Além de frutos, o morcego Rhinophylla pumilio toma néctar de uma planta da família do maracujá.",
+      "longo": "A planta é a Tetrastylis ovalis, que é polinizada por morcegos.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (2019)",
+          "url": "https://zenodo.org/records/6760068",
+          "trecho": "also feeds on nectar of the bat-pollinated Tetrastylis ovalis (Passifloraceae)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da espécie no manual (Zenodo)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238465887/large.jpg",
+          "alt": "Um morcego pequeno de pelagem marrom, visto de barriga, seguro por uma mão com luva de tricô branca. Dá para ver a folha de pele pontuda sobre o focinho.\n\nFoto: Lucas Lauretto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/139425137"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de frutos, o morcego Rhinophylla pumilio toma néctar de uma planta da família do maracujá.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (2019)\nhttps://zenodo.org/records/6760068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Lucas Lauretto (CC BY-SA)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 Além de frutos, o morcego Rhinophylla pumilio toma néctar de uma planta da família do maracujá.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A planta é a Tetrastylis ovalis, que é polinizada por morcegos.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A planta é a Tetrastylis ovalis, que é polinizada por morcegos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A planta é a Tetrastylis ovalis, que é polinizada por morcegos.\n\n📚 Fontes:\nHandbook of the Mammals of the World (2019): https://zenodo.org/records/6760068\n📷 Lucas Lauretto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-10",
+      "categoria": "aparencia",
+      "curto": "O morcego Rhinophylla pumilio é leve: pesa de 8 a 13,5 gramas e não tem cauda.",
+      "longo": "Da cabeça ao fim do corpo, ele mede de 4 a 5,7 centímetros. Os dados são de um manual sobre os mamíferos do mundo.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (2019)",
+          "url": "https://zenodo.org/records/6760068",
+          "trecho": "Head—body 40-57 mm (tailless)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Medidas da ficha no manual (cabeça e corpo 40–57 mm, 8–13,5 g); a ausência de cauda também está no Animal Diversity Web."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488432831/large.jpg",
+          "alt": "A cabeça de um morcego marrom-claro vista de perfil, com a pele do rosto rosada. Uma folha de pele pontuda se ergue sobre o focinho e as orelhas são arredondadas na ponta.\n\nFoto: Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/271533171"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego Rhinophylla pumilio é leve: pesa de 8 a 13,5 gramas e não tem cauda.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (2019)\nhttps://zenodo.org/records/6760068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Guilherme Siniciato Terra Garbino (CC BY)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 O morcego Rhinophylla pumilio é leve: pesa de 8 a 13,5 gramas e não tem cauda.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Da cabeça ao fim do corpo, ele mede de 4 a 5,7 centímetros. Os dados são de um manual sobre os mamíferos do mundo.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Da cabeça ao fim do corpo, ele mede de 4 a 5,7 centímetros. Os dados são de um manual sobre os mamíferos do mundo.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Da cabeça ao fim do corpo, ele mede de 4 a 5,7 centímetros. Os dados são de um manual sobre os mamíferos do mundo.\n\n📚 Fontes:\nHandbook of the Mammals of the World (2019): https://zenodo.org/records/6760068\n📷 Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-11",
+      "categoria": "aparencia",
+      "curto": "No queixo, o morcego Rhinophylla pumilio tem um triângulo cercado de pequenas almofadas de carne.",
+      "longo": "São de 2 a 6 almofadas alongadas em volta da saliência central.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (2019)",
+          "url": "https://zenodo.org/records/6760068",
+          "trecho": "Chin has triangular central protuberance bordered by 2-6 longitudinal fleshy pads",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da espécie no manual (Zenodo)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238465887/large.jpg",
+          "alt": "Um morcego pequeno de pelagem marrom, visto de barriga, seguro por uma mão com luva de tricô branca. Dá para ver a folha de pele pontuda sobre o focinho.\n\nFoto: Lucas Lauretto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/139425137"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No queixo, o morcego Rhinophylla pumilio tem um triângulo cercado de pequenas almofadas de carne.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (2019)\nhttps://zenodo.org/records/6760068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Lucas Lauretto (CC BY-SA)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 No queixo, o morcego Rhinophylla pumilio tem um triângulo cercado de pequenas almofadas de carne.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 São de 2 a 6 almofadas alongadas em volta da saliência central.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 São de 2 a 6 almofadas alongadas em volta da saliência central.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 São de 2 a 6 almofadas alongadas em volta da saliência central.\n\n📚 Fontes:\nHandbook of the Mammals of the World (2019): https://zenodo.org/records/6760068\n📷 Lucas Lauretto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-12",
+      "categoria": "ciencia",
+      "curto": "O número de cromossomos do morcego Rhinophylla pumilio muda de um lugar para outro.",
+      "longo": "No Brasil foram contados 36; no Suriname, 34.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (2019)",
+          "url": "https://zenodo.org/records/6760068",
+          "trecho": "Chromosomal number varies. In Brazil, it has 2n =36",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da espécie no manual (Zenodo): Brasil 2n=36, Suriname 2n=34."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488432831/large.jpg",
+          "alt": "A cabeça de um morcego marrom-claro vista de perfil, com a pele do rosto rosada. Uma folha de pele pontuda se ergue sobre o focinho e as orelhas são arredondadas na ponta.\n\nFoto: Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/271533171"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O número de cromossomos do morcego Rhinophylla pumilio muda de um lugar para outro.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (2019)\nhttps://zenodo.org/records/6760068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Guilherme Siniciato Terra Garbino (CC BY)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 O número de cromossomos do morcego Rhinophylla pumilio muda de um lugar para outro.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil foram contados 36; no Suriname, 34.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil foram contados 36; no Suriname, 34.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil foram contados 36; no Suriname, 34.\n\n📚 Fontes:\nHandbook of the Mammals of the World (2019): https://zenodo.org/records/6760068\n📷 Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-13",
+      "categoria": "comportamento",
+      "curto": "A noite do morcego Rhinophylla pumilio alterna voos de 10 a 15 minutos com pausas de 15 a 20.",
+      "longo": "Ele foi acompanhado em Nouragues, na Guiana Francesa, onde ficava ativo das 19h30 às 6h. Fêmeas que amamentavam voavam em média 42 minutos a mais.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (2019)",
+          "url": "https://zenodo.org/records/6760068",
+          "trecho": "flying periods of 10-15 minutes, interspersed with slightly longer hanging phases of 15-20 minutes",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da espécie no manual (Zenodo). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238465887/large.jpg",
+          "alt": "Um morcego pequeno de pelagem marrom, visto de barriga, seguro por uma mão com luva de tricô branca. Dá para ver a folha de pele pontuda sobre o focinho.\n\nFoto: Lucas Lauretto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/139425137"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A noite do morcego Rhinophylla pumilio alterna voos de 10 a 15 minutos com pausas de 15 a 20.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (2019)\nhttps://zenodo.org/records/6760068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Lucas Lauretto (CC BY-SA)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 A noite do morcego Rhinophylla pumilio alterna voos de 10 a 15 minutos com pausas de 15 a 20.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele foi acompanhado em Nouragues, na Guiana Francesa, onde ficava ativo das 19h30 às 6h. Fêmeas que amamentavam voavam em média 42 minutos a mais.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele foi acompanhado em Nouragues, na Guiana Francesa, onde ficava ativo das 19h30 às 6h. Fêmeas que amamentavam voavam em média 42 minutos a mais.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele foi acompanhado em Nouragues, na Guiana Francesa, onde ficava ativo das 19h30 às 6h. Fêmeas que amamentavam voavam em média 42 minutos a mais.\n\n📚 Fontes:\nHandbook of the Mammals of the World (2019): https://zenodo.org/records/6760068\n📷 Lucas Lauretto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-14",
+      "categoria": "comportamento",
+      "curto": "A tenda de folha também protege o morcego Rhinophylla pumilio na hora de comer, à noite.",
+      "longo": "Um estudo de 1993 na Guiana Francesa interpreta o abrigo como defesa contra o mau tempo e os predadores durante a alimentação.",
+      "fontes": [
+        {
+          "titulo": "Biotropica (1993)",
+          "url": "https://zenodo.org/records/8204685",
+          "trecho": "tent-use is interpreted as a means of protection from adverse weather and predators during feeding periods",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo no Zenodo; é interpretação do autor, e o fato diz isso. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488432831/large.jpg",
+          "alt": "A cabeça de um morcego marrom-claro vista de perfil, com a pele do rosto rosada. Uma folha de pele pontuda se ergue sobre o focinho e as orelhas são arredondadas na ponta.\n\nFoto: Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/271533171"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A tenda de folha também protege o morcego Rhinophylla pumilio na hora de comer, à noite.",
+          "resposta": "📚 Fonte: Biotropica (1993)\nhttps://zenodo.org/records/8204685\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Guilherme Siniciato Terra Garbino (CC BY)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 A tenda de folha também protege o morcego Rhinophylla pumilio na hora de comer, à noite.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 1993 na Guiana Francesa interpreta o abrigo como defesa contra o mau tempo e os predadores durante a alimentação.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 1993 na Guiana Francesa interpreta o abrigo como defesa contra o mau tempo e os predadores durante a alimentação.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 1993 na Guiana Francesa interpreta o abrigo como defesa contra o mau tempo e os predadores durante a alimentação.\n\n📚 Fontes:\nBiotropica (1993): https://zenodo.org/records/8204685\n📷 Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-15",
+      "categoria": "curiosidade",
+      "curto": "O morcego Rhinophylla pumilio percebe um predador chegando pela vibração da folha onde dorme.",
+      "longo": "O Animal Diversity Web cita os macacos-de-cheiro entre os animais que o caçam.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Rhinophylla_pumilio/",
+          "trecho": "They use the vibration of the leaves to alert them of predator presence",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do Animal Diversity Web."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238465887/large.jpg",
+          "alt": "Um morcego pequeno de pelagem marrom, visto de barriga, seguro por uma mão com luva de tricô branca. Dá para ver a folha de pele pontuda sobre o focinho.\n\nFoto: Lucas Lauretto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/139425137"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego Rhinophylla pumilio percebe um predador chegando pela vibração da folha onde dorme.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Rhinophylla_pumilio/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Lucas Lauretto (CC BY-SA)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 O morcego Rhinophylla pumilio percebe um predador chegando pela vibração da folha onde dorme.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O Animal Diversity Web cita os macacos-de-cheiro entre os animais que o caçam.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O Animal Diversity Web cita os macacos-de-cheiro entre os animais que o caçam.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O Animal Diversity Web cita os macacos-de-cheiro entre os animais que o caçam.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Rhinophylla_pumilio/\n📷 Lucas Lauretto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-16",
+      "categoria": "habitat",
+      "curto": "O morcego Rhinophylla pumilio predominou nas matas em regeneração de um estudo na Amazônia Central.",
+      "longo": "Os pesquisadores capturaram 1.444 morcegos de 26 espécies, em áreas dominadas por embaúbas ou por Vismia.",
+      "fontes": [
+        {
+          "titulo": "Bobrowiec e Gribel (2010) – resumo",
+          "url": "https://agris.fao.org/search/en/records/65dea883b766d82b18fdf35b",
+          "trecho": "Rhinophylla pumilio predominated in both Vismia- and Cecropia-dominated regrowth",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo na base AGRIS."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488432831/large.jpg",
+          "alt": "A cabeça de um morcego marrom-claro vista de perfil, com a pele do rosto rosada. Uma folha de pele pontuda se ergue sobre o focinho e as orelhas são arredondadas na ponta.\n\nFoto: Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/271533171"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego Rhinophylla pumilio predominou nas matas em regeneração de um estudo na Amazônia Central.",
+          "resposta": "📚 Fonte: Bobrowiec e Gribel (2010) – resumo\nhttps://agris.fao.org/search/en/records/65dea883b766d82b18fdf35b\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Guilherme Siniciato Terra Garbino (CC BY)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 O morcego Rhinophylla pumilio predominou nas matas em regeneração de um estudo na Amazônia Central.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores capturaram 1.444 morcegos de 26 espécies, em áreas dominadas por embaúbas ou por Vismia.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores capturaram 1.444 morcegos de 26 espécies, em áreas dominadas por embaúbas ou por Vismia.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores capturaram 1.444 morcegos de 26 espécies, em áreas dominadas por embaúbas ou por Vismia.\n\n📚 Fontes:\nBobrowiec e Gribel (2010) – resumo: https://agris.fao.org/search/en/records/65dea883b766d82b18fdf35b\n📷 Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-17",
+      "categoria": "conservacao",
+      "curto": "Para o morcego Rhinophylla pumilio, matas ligadas entre si contaram mais que a oferta de comida.",
+      "longo": "Um estudo com 10 anos de capturas na Guiana Francesa comparou 18 pontos numa floresta fragmentada por uma represa. Onde havia mais conexão, havia mais morcegos.",
+      "fontes": [
+        {
+          "titulo": "Henry e colegas (2007) – resumo",
+          "url": "https://hal.inrae.fr/hal-02657070v1",
+          "trecho": "positively correlated with landscape connectivity and not correlated with local food availability",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo no HAL."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238465887/large.jpg",
+          "alt": "Um morcego pequeno de pelagem marrom, visto de barriga, seguro por uma mão com luva de tricô branca. Dá para ver a folha de pele pontuda sobre o focinho.\n\nFoto: Lucas Lauretto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/139425137"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Para o morcego Rhinophylla pumilio, matas ligadas entre si contaram mais que a oferta de comida.",
+          "resposta": "📚 Fonte: Henry e colegas (2007) – resumo\nhttps://hal.inrae.fr/hal-02657070v1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Lucas Lauretto (CC BY-SA)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 Para o morcego Rhinophylla pumilio, matas ligadas entre si contaram mais que a oferta de comida.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo com 10 anos de capturas na Guiana Francesa comparou 18 pontos numa floresta fragmentada por uma represa. Onde havia mais conexão, havia mais morcegos.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo com 10 anos de capturas na Guiana Francesa comparou 18 pontos numa floresta fragmentada por uma represa. Onde havia mais conexão, havia mais morcegos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo com 10 anos de capturas na Guiana Francesa comparou 18 pontos numa floresta fragmentada por uma represa. Onde havia mais conexão, havia mais morcegos.\n\n📚 Fontes:\nHenry e colegas (2007) – resumo: https://hal.inrae.fr/hal-02657070v1\n📷 Lucas Lauretto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-18",
+      "categoria": "conservacao",
+      "curto": "Atravessar grandes áreas abertas pode ser difícil ou impossível para mães do morcego Rhinophylla pumilio.",
+      "longo": "Elas fazem voos curtos, de 40 a 120 metros, numa área pequena. Por isso, autores de um estudo de 2007 acham que a fragmentação da mata pode reduzir a reprodução.",
+      "fontes": [
+        {
+          "titulo": "Journal of Mammalogy (2007) – resumo",
+          "url": "https://hal.inrae.fr/hal-03404573v1",
+          "trecho": "difficult or impossible, particularly for lactating females, to regularly cross broad expanses of inhospitable matrix",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo no HAL; 11 morcegos seguidos em 49 noites."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488432831/large.jpg",
+          "alt": "A cabeça de um morcego marrom-claro vista de perfil, com a pele do rosto rosada. Uma folha de pele pontuda se ergue sobre o focinho e as orelhas são arredondadas na ponta.\n\nFoto: Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/271533171"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Atravessar grandes áreas abertas pode ser difícil ou impossível para mães do morcego Rhinophylla pumilio.",
+          "resposta": "📚 Fonte: Journal of Mammalogy (2007) – resumo\nhttps://hal.inrae.fr/hal-03404573v1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Guilherme Siniciato Terra Garbino (CC BY)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 Atravessar grandes áreas abertas pode ser difícil ou impossível para mães do morcego Rhinophylla pumilio.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas fazem voos curtos, de 40 a 120 metros, numa área pequena. Por isso, autores de um estudo de 2007 acham que a fragmentação da mata pode reduzir a reprodução.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas fazem voos curtos, de 40 a 120 metros, numa área pequena. Por isso, autores de um estudo de 2007 acham que a fragmentação da mata pode reduzir a reprodução.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas fazem voos curtos, de 40 a 120 metros, numa área pequena. Por isso, autores de um estudo de 2007 acham que a fragmentação da mata pode reduzir a reprodução.\n\n📚 Fontes:\nJournal of Mammalogy (2007) – resumo: https://hal.inrae.fr/hal-03404573v1\n📷 Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-19",
+      "categoria": "conservacao",
+      "curto": "O morcego Rhinophylla pumilio está como Pouco Preocupante no Brasil e tolera áreas alteradas.",
+      "longo": "Um manual de 2019 o descreve como relativamente comum. Ele vive do nível do mar até cerca de 1.400 metros.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (2019)",
+          "url": "https://zenodo.org/records/6760068",
+          "trecho": "tolerates disturbed areas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Categoria nacional na lista do ICMBio via SiBBr (LC, 2013); ficha da espécie no manual."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238465887/large.jpg",
+          "alt": "Um morcego pequeno de pelagem marrom, visto de barriga, seguro por uma mão com luva de tricô branca. Dá para ver a folha de pele pontuda sobre o focinho.\n\nFoto: Lucas Lauretto (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/139425137"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O morcego Rhinophylla pumilio está como Pouco Preocupante no Brasil e tolera áreas alteradas.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (2019)\nhttps://zenodo.org/records/6760068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Lucas Lauretto (CC BY-SA)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 O morcego Rhinophylla pumilio está como Pouco Preocupante no Brasil e tolera áreas alteradas.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Um manual de 2019 o descreve como relativamente comum. Ele vive do nível do mar até cerca de 1.400 metros.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Um manual de 2019 o descreve como relativamente comum. Ele vive do nível do mar até cerca de 1.400 metros.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Um manual de 2019 o descreve como relativamente comum. Ele vive do nível do mar até cerca de 1.400 metros.\n\n📚 Fontes:\nHandbook of the Mammals of the World (2019): https://zenodo.org/records/6760068\n📷 Lucas Lauretto (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "morcego-pumilio-20",
+      "categoria": "habitat",
+      "curto": "O abrigo de dia do morcego Rhinophylla pumilio nunca ficou a mais de 500 metros de onde ele come.",
+      "longo": "Em Nouragues, na Guiana Francesa, 15 de 27 abrigos ficavam fora da área de alimentação, mas sempre perto. A área de vida ia de 2,5 a 16,9 hectares.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (2019)",
+          "url": "https://zenodo.org/records/6760068",
+          "trecho": "Fifteen of 27 day roosts were outside of the foraging area but never more than 500 m away",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha da espécie no manual (Zenodo)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488432831/large.jpg",
+          "alt": "A cabeça de um morcego marrom-claro vista de perfil, com a pele do rosto rosada. Uma folha de pele pontuda se ergue sobre o focinho e as orelhas são arredondadas na ponta.\n\nFoto: Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist: https://www.inaturalist.org/observations/271533171"
+        },
+        "bluesky": {
+          "principal": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O abrigo de dia do morcego Rhinophylla pumilio nunca ficou a mais de 500 metros de onde ele come.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (2019)\nhttps://zenodo.org/records/6760068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41105\n📷 Guilherme Siniciato Terra Garbino (CC BY)"
+        },
+        "x": "🦇 Morcego (Rhinophylla pumilio)\n\n💡 O abrigo de dia do morcego Rhinophylla pumilio nunca ficou a mais de 500 metros de onde ele come.",
+        "threads": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Nouragues, na Guiana Francesa, 15 de 27 abrigos ficavam fora da área de alimentação, mas sempre perto. A área de vida ia de 2,5 a 16,9 hectares.",
+        "mastodon": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Nouragues, na Guiana Francesa, 15 de 27 abrigos ficavam fora da área de alimentação, mas sempre perto. A área de vida ia de 2,5 a 16,9 hectares.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦇 Morcego\n🔬 Rhinophylla pumilio\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Nouragues, na Guiana Francesa, 15 de 27 abrigos ficavam fora da área de alimentação, mas sempre perto. A área de vida ia de 2,5 a 16,9 hectares.\n\n📚 Fontes:\nHandbook of the Mammals of the World (2019): https://zenodo.org/records/6760068\n📷 Guilherme Siniciato Terra Garbino (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 41105,
+  "ids": {
+    "jbrj": "89843",
+    "inaturalist": 41105,
+    "wikidata": "Q1832267"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 9.55,
+        "unidade": "g",
+        "fontes": [
+          {
+            "titulo": "EltonTraits 1.0",
+            "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+            "licenca": "CC0 1.0 (registro do figshare)",
+            "versao": "1.0 (2014; figshare 2016)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "frugívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

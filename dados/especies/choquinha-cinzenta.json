@@ -1,0 +1,676 @@
+{
+  "id": "choquinha-cinzenta",
+  "nome": "choquinha-cinzenta",
+  "artigo": "a",
+  "cientifico": "Myrmotherula unicolor",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [],
+  "biomas": [
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "LC (2014) na cópia local da lista do ICMBio no SiBBr; não aparece na Portaria MMA 1.704/2026 (busca no texto em 23/12/2026; outras cinco Myrmotherula aparecem). O WikiAves ainda mostra \"Quase Ameaçada\" para a IUCN, categoria global que difere da nacional. Endêmica do Brasil, conforme Whitney e Pacheco (1995)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382729326/large.jpg",
+      "autor": "Lindolfo Souto",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/216410731",
+      "largura": 1080,
+      "altura": 720,
+      "descricao": "Uma ave pequena e toda cinza, com a garganta mais escura, pousada num galho coberto de musgo. O bico é fino e o olho, escuro."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585519934/large.jpg",
+      "autor": "Adam Jackson",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/323580564",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma ave pequena de costas e asas marrons, garganta clara e peito acinzentado, pousada num galho fino. O bico é cinza e a cauda, marrom-avermelhada."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "choquinha-cinzenta-01",
+      "categoria": "habitat",
+      "curto": "A choquinha-cinzenta vive numa faixa estreita: o pé da Serra do Mar e a planície do lado do oceano.",
+      "longo": "A distribuição descrita em 1995 vai do norte do Rio de Janeiro até o extremo norte do Rio Grande do Sul, em Osório, ao menos historicamente.",
+      "fontes": [
+        {
+          "titulo": "Bird Conservation International (1995)",
+          "url": "https://doi.org/10.1017/S0959270900001131",
+          "trecho": "restricted to the lower slopes and coastal plain seaward of the Serra do Mar, from the northern end of this range in Rio de Janeiro",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo, seção \"Distribution and habitat\"."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382729326/large.jpg",
+          "alt": "Uma ave pequena e toda cinza, com a garganta mais escura, pousada num galho coberto de musgo. O bico é fino e o olho, escuro.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/216410731"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A choquinha-cinzenta vive numa faixa estreita: o pé da Serra do Mar e a planície do lado do oceano.",
+          "resposta": "📚 Fonte: Bird Conservation International (1995)\nhttps://doi.org/10.1017/S0959270900001131\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 A choquinha-cinzenta vive numa faixa estreita: o pé da Serra do Mar e a planície do lado do oceano.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A distribuição descrita em 1995 vai do norte do Rio de Janeiro até o extremo norte do Rio Grande do Sul, em Osório, ao menos historicamente.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A distribuição descrita em 1995 vai do norte do Rio de Janeiro até o extremo norte do Rio Grande do Sul, em Osório, ao menos historicamente.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A distribuição descrita em 1995 vai do norte do Rio de Janeiro até o extremo norte do Rio Grande do Sul, em Osório, ao menos historicamente.\n\n📚 Fontes:\nBird Conservation International (1995): https://doi.org/10.1017/S0959270900001131\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-02",
+      "categoria": "habitat",
+      "curto": "A maioria dos registros da choquinha-cinzenta reunidos num estudo de 1995 fica abaixo de 200 metros de altitude.",
+      "longo": "Em alguns pontos ela chega a 500 metros. O levantamento mapeou 48 localidades da espécie.",
+      "fontes": [
+        {
+          "titulo": "Bird Conservation International (1995)",
+          "url": "https://doi.org/10.1017/S0959270900001131",
+          "trecho": "Although M. unicolor reaches 500 m elevation at least locally, the great majority of our and other records are from below about 200 m",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo; número de localidades na legenda da figura 1."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585519934/large.jpg",
+          "alt": "Uma ave pequena de costas e asas marrons, garganta clara e peito acinzentado, pousada num galho fino. O bico é cinza e a cauda, marrom-avermelhada.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/323580564"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A maioria dos registros da choquinha-cinzenta reunidos num estudo de 1995 fica abaixo de 200 metros de altitude.",
+          "resposta": "📚 Fonte: Bird Conservation International (1995)\nhttps://doi.org/10.1017/S0959270900001131\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 A maioria dos registros da choquinha-cinzenta reunidos num estudo de 1995 fica abaixo de 200 metros de altitude.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em alguns pontos ela chega a 500 metros. O levantamento mapeou 48 localidades da espécie.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em alguns pontos ela chega a 500 metros. O levantamento mapeou 48 localidades da espécie.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em alguns pontos ela chega a 500 metros. O levantamento mapeou 48 localidades da espécie.\n\n📚 Fontes:\nBird Conservation International (1995): https://doi.org/10.1017/S0959270900001131\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-03",
+      "categoria": "ciencia",
+      "curto": "Há um vazio de uns 400 km no mapa da choquinha-cinzenta, entre Blumenau (SC) e Torres (RS).",
+      "longo": "Um estudo de 1995 não achou nenhum registro nesse trecho. Para os autores, o mais provável é que ninguém tenha procurado a ave ali quando ainda havia habitat.",
+      "fontes": [
+        {
+          "titulo": "Bird Conservation International (1995)",
+          "url": "https://doi.org/10.1017/S0959270900001131",
+          "trecho": "has not been recorded between Blumenau in Santa Catarina and Torres in northern Rio Grande do Sul, a gap of approximately 400 km",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo; vale para os dados até 1995, e o fato diz o ano."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382729326/large.jpg",
+          "alt": "Uma ave pequena e toda cinza, com a garganta mais escura, pousada num galho coberto de musgo. O bico é fino e o olho, escuro.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/216410731"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Há um vazio de uns 400 km no mapa da choquinha-cinzenta, entre Blumenau (SC) e Torres (RS).",
+          "resposta": "📚 Fonte: Bird Conservation International (1995)\nhttps://doi.org/10.1017/S0959270900001131\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 Há um vazio de uns 400 km no mapa da choquinha-cinzenta, entre Blumenau (SC) e Torres (RS).",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 1995 não achou nenhum registro nesse trecho. Para os autores, o mais provável é que ninguém tenha procurado a ave ali quando ainda havia habitat.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 1995 não achou nenhum registro nesse trecho. Para os autores, o mais provável é que ninguém tenha procurado a ave ali quando ainda havia habitat.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 1995 não achou nenhum registro nesse trecho. Para os autores, o mais provável é que ninguém tenha procurado a ave ali quando ainda havia habitat.\n\n📚 Fontes:\nBird Conservation International (1995): https://doi.org/10.1017/S0959270900001131\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-04",
+      "categoria": "aparencia",
+      "curto": "O cinza-chumbo sem marcas nas asas e na cauda separa a choquinha-cinzenta das choquinhas parentes.",
+      "longo": "A comparação é com as outras Myrmotherula da mesma região, como M. minor, M. urosticta e M. axillaris.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – choquinha-cinzenta",
+          "url": "https://www.wikiaves.com.br/wiki/choquinha-cinzenta",
+          "trecho": "Distingue-se das demais Myrmotherula em sua área de ocorrência pela coloração cinza-chumbo sem marcações nas asas e na cauda",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do WikiAves."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585519934/large.jpg",
+          "alt": "Uma ave pequena de costas e asas marrons, garganta clara e peito acinzentado, pousada num galho fino. O bico é cinza e a cauda, marrom-avermelhada.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/323580564"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O cinza-chumbo sem marcas nas asas e na cauda separa a choquinha-cinzenta das choquinhas parentes.",
+          "resposta": "📚 Fonte: WikiAves – choquinha-cinzenta\nhttps://www.wikiaves.com.br/wiki/choquinha-cinzenta\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 O cinza-chumbo sem marcas nas asas e na cauda separa a choquinha-cinzenta das choquinhas parentes.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação é com as outras Myrmotherula da mesma região, como M. minor, M. urosticta e M. axillaris.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação é com as outras Myrmotherula da mesma região, como M. minor, M. urosticta e M. axillaris.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação é com as outras Myrmotherula da mesma região, como M. minor, M. urosticta e M. axillaris.\n\n📚 Fontes:\nWikiAves – choquinha-cinzenta: https://www.wikiaves.com.br/wiki/choquinha-cinzenta\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-05",
+      "categoria": "cultura",
+      "curto": "O nome científico Myrmotherula unicolor quer dizer algo como \"pequeno caçador de formigas de uma cor só\".",
+      "longo": "A tradução é do WikiAves, que também sugere \"pequeno formigueiro de uma só cor\". A espécie foi descrita por Ménétries em 1835.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – choquinha-cinzenta",
+          "url": "https://www.wikiaves.com.br/wiki/choquinha-cinzenta",
+          "trecho": "Pequeno caçador de formigas com cor única ou pequeno formigueiro de uma só cor",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do WikiAves; autor e ano também em Whitney e Pacheco (1995). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382729326/large.jpg",
+          "alt": "Uma ave pequena e toda cinza, com a garganta mais escura, pousada num galho coberto de musgo. O bico é fino e o olho, escuro.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/216410731"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico Myrmotherula unicolor quer dizer algo como \"pequeno caçador de formigas de uma cor só\".",
+          "resposta": "📚 Fonte: WikiAves – choquinha-cinzenta\nhttps://www.wikiaves.com.br/wiki/choquinha-cinzenta\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 O nome científico Myrmotherula unicolor quer dizer algo como \"pequeno caçador de formigas de uma cor só\".",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A tradução é do WikiAves, que também sugere \"pequeno formigueiro de uma só cor\". A espécie foi descrita por Ménétries em 1835.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A tradução é do WikiAves, que também sugere \"pequeno formigueiro de uma só cor\". A espécie foi descrita por Ménétries em 1835.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A tradução é do WikiAves, que também sugere \"pequeno formigueiro de uma só cor\". A espécie foi descrita por Ménétries em 1835.\n\n📚 Fontes:\nWikiAves – choquinha-cinzenta: https://www.wikiaves.com.br/wiki/choquinha-cinzenta\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-06",
+      "categoria": "comportamento",
+      "curto": "A choquinha-cinzenta costuma acompanhar bandos mistos, principalmente os que têm o tiê-de-bando no centro.",
+      "longo": "Bandos mistos são grupos de aves de espécies diferentes que andam juntas. O WikiAves chama o tiê-de-bando de espécie nuclear desses grupos.",
+      "fontes": [
+        {
+          "titulo": "WikiAves – choquinha-cinzenta",
+          "url": "https://www.wikiaves.com.br/wiki/choquinha-cinzenta",
+          "trecho": "Segue bandos mistos com frequência, especialmente quando tiê-de-bando é a espécie nuclear",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do WikiAves."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585519934/large.jpg",
+          "alt": "Uma ave pequena de costas e asas marrons, garganta clara e peito acinzentado, pousada num galho fino. O bico é cinza e a cauda, marrom-avermelhada.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/323580564"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A choquinha-cinzenta costuma acompanhar bandos mistos, principalmente os que têm o tiê-de-bando no centro.",
+          "resposta": "📚 Fonte: WikiAves – choquinha-cinzenta\nhttps://www.wikiaves.com.br/wiki/choquinha-cinzenta\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 A choquinha-cinzenta costuma acompanhar bandos mistos, principalmente os que têm o tiê-de-bando no centro.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Bandos mistos são grupos de aves de espécies diferentes que andam juntas. O WikiAves chama o tiê-de-bando de espécie nuclear desses grupos.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Bandos mistos são grupos de aves de espécies diferentes que andam juntas. O WikiAves chama o tiê-de-bando de espécie nuclear desses grupos.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Bandos mistos são grupos de aves de espécies diferentes que andam juntas. O WikiAves chama o tiê-de-bando de espécie nuclear desses grupos.\n\n📚 Fontes:\nWikiAves – choquinha-cinzenta: https://www.wikiaves.com.br/wiki/choquinha-cinzenta\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-07",
+      "categoria": "comportamento",
+      "curto": "O macho da choquinha-cinzenta solta um pio agudo, curto e que vai descendo de tom.",
+      "longo": "Machos e fêmeas também emitem chamados de timbre metálico e uma pequena série de notas guturais, escritas como \"kón-kón-kón-kón\".",
+      "fontes": [
+        {
+          "titulo": "WikiAves – choquinha-cinzenta",
+          "url": "https://www.wikiaves.com.br/wiki/choquinha-cinzenta",
+          "trecho": "A vocalização do macho é um pio agudo, curto e decrescente. Ambos os sexos emitem uns chamados de timbre metálico",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do WikiAves."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382729326/large.jpg",
+          "alt": "Uma ave pequena e toda cinza, com a garganta mais escura, pousada num galho coberto de musgo. O bico é fino e o olho, escuro.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/216410731"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho da choquinha-cinzenta solta um pio agudo, curto e que vai descendo de tom.",
+          "resposta": "📚 Fonte: WikiAves – choquinha-cinzenta\nhttps://www.wikiaves.com.br/wiki/choquinha-cinzenta\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 O macho da choquinha-cinzenta solta um pio agudo, curto e que vai descendo de tom.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos e fêmeas também emitem chamados de timbre metálico e uma pequena série de notas guturais, escritas como \"kón-kón-kón-kón\".",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos e fêmeas também emitem chamados de timbre metálico e uma pequena série de notas guturais, escritas como \"kón-kón-kón-kón\".\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Machos e fêmeas também emitem chamados de timbre metálico e uma pequena série de notas guturais, escritas como \"kón-kón-kón-kón\".\n\n📚 Fontes:\nWikiAves – choquinha-cinzenta: https://www.wikiaves.com.br/wiki/choquinha-cinzenta\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-08",
+      "categoria": "reproducao",
+      "curto": "A choquinha-cinzenta faz o ninho com fibras de plantas, raízes e folhas secas.",
+      "longo": "Um artigo sobre o ninho de uma parente cita a choquinha-cinzenta entre as espécies do gênero que usam esses materiais.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Ornitologia (2019)",
+          "url": "https://link.springer.com/article/10.1007/BF03546068",
+          "trecho": "also use plant fibers, roots and dry leaves to build their nests",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Artigo sobre o ninho de M. luctuosa, que lista M. unicolor na mesma frase. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585519934/large.jpg",
+          "alt": "Uma ave pequena de costas e asas marrons, garganta clara e peito acinzentado, pousada num galho fino. O bico é cinza e a cauda, marrom-avermelhada.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/323580564"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A choquinha-cinzenta faz o ninho com fibras de plantas, raízes e folhas secas.",
+          "resposta": "📚 Fonte: Revista Brasileira de Ornitologia (2019)\nhttps://link.springer.com/article/10.1007/BF03546068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 A choquinha-cinzenta faz o ninho com fibras de plantas, raízes e folhas secas.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um artigo sobre o ninho de uma parente cita a choquinha-cinzenta entre as espécies do gênero que usam esses materiais.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um artigo sobre o ninho de uma parente cita a choquinha-cinzenta entre as espécies do gênero que usam esses materiais.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um artigo sobre o ninho de uma parente cita a choquinha-cinzenta entre as espécies do gênero que usam esses materiais.\n\n📚 Fontes:\nRevista Brasileira de Ornitologia (2019): https://link.springer.com/article/10.1007/BF03546068\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-09",
+      "categoria": "reproducao",
+      "curto": "Os ninhos conhecidos da choquinha-cinzenta ficam entre 80 centímetros e 2 metros do chão.",
+      "longo": "A medida aparece num artigo de 2019 que compara a altura dos ninhos de várias espécies do gênero Myrmotherula.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Ornitologia (2019)",
+          "url": "https://link.springer.com/article/10.1007/BF03546068",
+          "trecho": "M. unicolor (80–200 cm; Zimmer et al. 2019)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Artigo de 2019, que cita Zimmer et al.; o original não foi aberto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382729326/large.jpg",
+          "alt": "Uma ave pequena e toda cinza, com a garganta mais escura, pousada num galho coberto de musgo. O bico é fino e o olho, escuro.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/216410731"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ninhos conhecidos da choquinha-cinzenta ficam entre 80 centímetros e 2 metros do chão.",
+          "resposta": "📚 Fonte: Revista Brasileira de Ornitologia (2019)\nhttps://link.springer.com/article/10.1007/BF03546068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 Os ninhos conhecidos da choquinha-cinzenta ficam entre 80 centímetros e 2 metros do chão.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida aparece num artigo de 2019 que compara a altura dos ninhos de várias espécies do gênero Myrmotherula.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida aparece num artigo de 2019 que compara a altura dos ninhos de várias espécies do gênero Myrmotherula.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida aparece num artigo de 2019 que compara a altura dos ninhos de várias espécies do gênero Myrmotherula.\n\n📚 Fontes:\nRevista Brasileira de Ornitologia (2019): https://link.springer.com/article/10.1007/BF03546068\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-10",
+      "categoria": "ciencia",
+      "curto": "A choquinha-cinzenta está entre as 7 espécies do gênero com reprodução razoavelmente conhecida no Brasil.",
+      "longo": "O país tem 20 espécies de Myrmotherula, segundo um artigo de 2019. Para as demais, a informação sobre reprodução ainda não era suficiente.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Ornitologia (2019)",
+          "url": "https://link.springer.com/article/10.1007/BF03546068",
+          "trecho": "Of the 20 species within this genus in Brazil, there is enough information about reproduction only for seven species",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo; M. unicolor está entre as sete listadas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585519934/large.jpg",
+          "alt": "Uma ave pequena de costas e asas marrons, garganta clara e peito acinzentado, pousada num galho fino. O bico é cinza e a cauda, marrom-avermelhada.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/323580564"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A choquinha-cinzenta está entre as 7 espécies do gênero com reprodução razoavelmente conhecida no Brasil.",
+          "resposta": "📚 Fonte: Revista Brasileira de Ornitologia (2019)\nhttps://link.springer.com/article/10.1007/BF03546068\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 A choquinha-cinzenta está entre as 7 espécies do gênero com reprodução razoavelmente conhecida no Brasil.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O país tem 20 espécies de Myrmotherula, segundo um artigo de 2019. Para as demais, a informação sobre reprodução ainda não era suficiente.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O país tem 20 espécies de Myrmotherula, segundo um artigo de 2019. Para as demais, a informação sobre reprodução ainda não era suficiente.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O país tem 20 espécies de Myrmotherula, segundo um artigo de 2019. Para as demais, a informação sobre reprodução ainda não era suficiente.\n\n📚 Fontes:\nRevista Brasileira de Ornitologia (2019): https://link.springer.com/article/10.1007/BF03546068\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-11",
+      "categoria": "habitat",
+      "curto": "Entre o Vale do Ribeira (SP) e a divisa com o Paraná, a choquinha-cinzenta também vive na mata de restinga.",
+      "longo": "É uma mata sobre cordões de areia, com 8 a 12 metros de altura e um sub-bosque denso de troncos finos e cipós.",
+      "fontes": [
+        {
+          "titulo": "Bird Conservation International (1995)",
+          "url": "https://doi.org/10.1017/S0959270900001131",
+          "trecho": "also inhabits restinga woodland on sand ridges, penetrating inland a short distance in the Rio Ribeira valley",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo, seção \"Distribution and habitat\". | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382729326/large.jpg",
+          "alt": "Uma ave pequena e toda cinza, com a garganta mais escura, pousada num galho coberto de musgo. O bico é fino e o olho, escuro.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/216410731"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre o Vale do Ribeira (SP) e a divisa com o Paraná, a choquinha-cinzenta também vive na mata de restinga.",
+          "resposta": "📚 Fonte: Bird Conservation International (1995)\nhttps://doi.org/10.1017/S0959270900001131\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 Entre o Vale do Ribeira (SP) e a divisa com o Paraná, a choquinha-cinzenta também vive na mata de restinga.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma mata sobre cordões de areia, com 8 a 12 metros de altura e um sub-bosque denso de troncos finos e cipós.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma mata sobre cordões de areia, com 8 a 12 metros de altura e um sub-bosque denso de troncos finos e cipós.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma mata sobre cordões de areia, com 8 a 12 metros de altura e um sub-bosque denso de troncos finos e cipós.\n\n📚 Fontes:\nBird Conservation International (1995): https://doi.org/10.1017/S0959270900001131\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-12",
+      "categoria": "curiosidade",
+      "curto": "No Rio de Janeiro, a choquinha-cinzenta não aparece nas restingas do litoral, só em outras matas.",
+      "longo": "Autores de um estudo de 1995 suspeitam que o motivo seja outra choquinha, a Myrmotherula axillaris, que ocupa as restingas fluminenses.",
+      "fontes": [
+        {
+          "titulo": "Bird Conservation International (1995)",
+          "url": "https://doi.org/10.1017/S0959270900001131",
+          "trecho": "It is, however, absent from coastal restingas in Rio de Janeiro. We suspect that this may be explained by the presence",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo; a causa é apresentada como suspeita dos autores. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585519934/large.jpg",
+          "alt": "Uma ave pequena de costas e asas marrons, garganta clara e peito acinzentado, pousada num galho fino. O bico é cinza e a cauda, marrom-avermelhada.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/323580564"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No Rio de Janeiro, a choquinha-cinzenta não aparece nas restingas do litoral, só em outras matas.",
+          "resposta": "📚 Fonte: Bird Conservation International (1995)\nhttps://doi.org/10.1017/S0959270900001131\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 No Rio de Janeiro, a choquinha-cinzenta não aparece nas restingas do litoral, só em outras matas.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Autores de um estudo de 1995 suspeitam que o motivo seja outra choquinha, a Myrmotherula axillaris, que ocupa as restingas fluminenses.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Autores de um estudo de 1995 suspeitam que o motivo seja outra choquinha, a Myrmotherula axillaris, que ocupa as restingas fluminenses.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Autores de um estudo de 1995 suspeitam que o motivo seja outra choquinha, a Myrmotherula axillaris, que ocupa as restingas fluminenses.\n\n📚 Fontes:\nBird Conservation International (1995): https://doi.org/10.1017/S0959270900001131\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-13",
+      "categoria": "habitat",
+      "curto": "A choquinha-cinzenta usa mata em regeneração, desde que haja mata mais antiga por perto.",
+      "longo": "Num estudo de 1995, ela não parecia conseguir viver em mata secundária longe de floresta mais velha.",
+      "fontes": [
+        {
+          "titulo": "Bird Conservation International (1995)",
+          "url": "https://doi.org/10.1017/S0959270900001131",
+          "trecho": "does not seem to be able to survive in second growth that is not in close proximity to older-growth forest",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382729326/large.jpg",
+          "alt": "Uma ave pequena e toda cinza, com a garganta mais escura, pousada num galho coberto de musgo. O bico é fino e o olho, escuro.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/216410731"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A choquinha-cinzenta usa mata em regeneração, desde que haja mata mais antiga por perto.",
+          "resposta": "📚 Fonte: Bird Conservation International (1995)\nhttps://doi.org/10.1017/S0959270900001131\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 A choquinha-cinzenta usa mata em regeneração, desde que haja mata mais antiga por perto.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de 1995, ela não parecia conseguir viver em mata secundária longe de floresta mais velha.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de 1995, ela não parecia conseguir viver em mata secundária longe de floresta mais velha.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo de 1995, ela não parecia conseguir viver em mata secundária longe de floresta mais velha.\n\n📚 Fontes:\nBird Conservation International (1995): https://doi.org/10.1017/S0959270900001131\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-14",
+      "categoria": "comportamento",
+      "curto": "A choquinha-cinzenta costuma ficar no interior da mata e só de vez em quando aparece na borda.",
+      "longo": "Nas poucas vezes em que pesquisadores a viram na borda, foi principalmente ao longo de estradas que cortavam a mata.",
+      "fontes": [
+        {
+          "titulo": "Bird Conservation International (1995)",
+          "url": "https://doi.org/10.1017/S0959270900001131",
+          "trecho": "It usually keeps to the interior of all habitats, but we have noted it at the edge",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585519934/large.jpg",
+          "alt": "Uma ave pequena de costas e asas marrons, garganta clara e peito acinzentado, pousada num galho fino. O bico é cinza e a cauda, marrom-avermelhada.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/323580564"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A choquinha-cinzenta costuma ficar no interior da mata e só de vez em quando aparece na borda.",
+          "resposta": "📚 Fonte: Bird Conservation International (1995)\nhttps://doi.org/10.1017/S0959270900001131\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 A choquinha-cinzenta costuma ficar no interior da mata e só de vez em quando aparece na borda.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas poucas vezes em que pesquisadores a viram na borda, foi principalmente ao longo de estradas que cortavam a mata.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas poucas vezes em que pesquisadores a viram na borda, foi principalmente ao longo de estradas que cortavam a mata.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas poucas vezes em que pesquisadores a viram na borda, foi principalmente ao longo de estradas que cortavam a mata.\n\n📚 Fontes:\nBird Conservation International (1995): https://doi.org/10.1017/S0959270900001131\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-15",
+      "categoria": "conservacao",
+      "curto": "O Parque Estadual da Serra do Mar (SP) foi apontado como provavelmente a principal reserva da choquinha-cinzenta.",
+      "longo": "A avaliação é de um estudo de 1995, que descreve o parque com 315 mil hectares. Ela vale também para outra choquinha, a Myrmotherula minor.",
+      "fontes": [
+        {
+          "titulo": "Bird Conservation International (1995)",
+          "url": "https://doi.org/10.1017/S0959270900001131",
+          "trecho": "is probably the single most important reserve for both M. minor and M. unicolor",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo, seção \"Conservation status and comments\". | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382729326/large.jpg",
+          "alt": "Uma ave pequena e toda cinza, com a garganta mais escura, pousada num galho coberto de musgo. O bico é fino e o olho, escuro.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/216410731"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O Parque Estadual da Serra do Mar (SP) foi apontado como provavelmente a principal reserva da choquinha-cinzenta.",
+          "resposta": "📚 Fonte: Bird Conservation International (1995)\nhttps://doi.org/10.1017/S0959270900001131\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 O Parque Estadual da Serra do Mar (SP) foi apontado como provavelmente a principal reserva da choquinha-cinzenta.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação é de um estudo de 1995, que descreve o parque com 315 mil hectares. Ela vale também para outra choquinha, a Myrmotherula minor.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação é de um estudo de 1995, que descreve o parque com 315 mil hectares. Ela vale também para outra choquinha, a Myrmotherula minor.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação é de um estudo de 1995, que descreve o parque com 315 mil hectares. Ela vale também para outra choquinha, a Myrmotherula minor.\n\n📚 Fontes:\nBird Conservation International (1995): https://doi.org/10.1017/S0959270900001131\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-16",
+      "categoria": "conservacao",
+      "curto": "Em 1995, a choquinha-cinzenta era conhecida em só 6 das 27 áreas de proteção mais rigorosa analisadas.",
+      "longo": "Eram parques nacionais, reservas biológicas e estações ecológicas. Quase nenhuma tinha floresta suficiente abaixo de uns 300 metros, a altitude de que a ave precisa.",
+      "fontes": [
+        {
+          "titulo": "Bird Conservation International (1995)",
+          "url": "https://doi.org/10.1017/S0959270900001131",
+          "trecho": "almost none of the existing protection areas includes sufficient forest in the prescribed elevational range, i.e. below about 300 m",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo; \"unicolor from six\" na mesma página."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585519934/large.jpg",
+          "alt": "Uma ave pequena de costas e asas marrons, garganta clara e peito acinzentado, pousada num galho fino. O bico é cinza e a cauda, marrom-avermelhada.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/323580564"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 1995, a choquinha-cinzenta era conhecida em só 6 das 27 áreas de proteção mais rigorosa analisadas.",
+          "resposta": "📚 Fonte: Bird Conservation International (1995)\nhttps://doi.org/10.1017/S0959270900001131\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 Em 1995, a choquinha-cinzenta era conhecida em só 6 das 27 áreas de proteção mais rigorosa analisadas.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Eram parques nacionais, reservas biológicas e estações ecológicas. Quase nenhuma tinha floresta suficiente abaixo de uns 300 metros, a altitude de que a ave precisa.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Eram parques nacionais, reservas biológicas e estações ecológicas. Quase nenhuma tinha floresta suficiente abaixo de uns 300 metros, a altitude de que a ave precisa.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Eram parques nacionais, reservas biológicas e estações ecológicas. Quase nenhuma tinha floresta suficiente abaixo de uns 300 metros, a altitude de que a ave precisa.\n\n📚 Fontes:\nBird Conservation International (1995): https://doi.org/10.1017/S0959270900001131\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-17",
+      "categoria": "conservacao",
+      "curto": "A choquinha-cinzenta está como Pouco Preocupante no Brasil, mas em 1995 a perda de habitat já preocupava.",
+      "longo": "Naquele ano, pesquisadores escreveram que quase toda a população dela e de duas parentes corria sério perigo com a perda de habitat.",
+      "fontes": [
+        {
+          "titulo": "Bird Conservation International (1995)",
+          "url": "https://doi.org/10.1017/S0959270900001131",
+          "trecho": "virtually the entire populations of these species are indeed in serious danger from loss of habitat",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo; categoria nacional na lista do ICMBio via SiBBr (LC, 2014)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382729326/large.jpg",
+          "alt": "Uma ave pequena e toda cinza, com a garganta mais escura, pousada num galho coberto de musgo. O bico é fino e o olho, escuro.\n\nFoto: Lindolfo Souto (CC BY), via iNaturalist: https://www.inaturalist.org/observations/216410731"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A choquinha-cinzenta está como Pouco Preocupante no Brasil, mas em 1995 a perda de habitat já preocupava.",
+          "resposta": "📚 Fonte: Bird Conservation International (1995)\nhttps://doi.org/10.1017/S0959270900001131\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Lindolfo Souto (CC BY)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 A choquinha-cinzenta está como Pouco Preocupante no Brasil, mas em 1995 a perda de habitat já preocupava.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Naquele ano, pesquisadores escreveram que quase toda a população dela e de duas parentes corria sério perigo com a perda de habitat.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Naquele ano, pesquisadores escreveram que quase toda a população dela e de duas parentes corria sério perigo com a perda de habitat.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Naquele ano, pesquisadores escreveram que quase toda a população dela e de duas parentes corria sério perigo com a perda de habitat.\n\n📚 Fontes:\nBird Conservation International (1995): https://doi.org/10.1017/S0959270900001131\n📷 Lindolfo Souto (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    },
+    {
+      "id": "choquinha-cinzenta-18",
+      "categoria": "como-ajudar",
+      "curto": "Apoiar quem conserva mata em terra particular ajuda a manter o habitat da choquinha-cinzenta.",
+      "longo": "Um estudo de 1995 pede que governo e turismo reconheçam e incentivem quem conserva floresta em terra privada. A recomendação cita fazendas em São Paulo.",
+      "fontes": [
+        {
+          "titulo": "Bird Conservation International (1995)",
+          "url": "https://doi.org/10.1017/S0959270900001131",
+          "trecho": "private efforts to conserve forested areas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo; a frase segue com \"should be recognized and encouraged by the government and the tourism industry\". Apoiar é a leitura prática para o público."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585519934/large.jpg",
+          "alt": "Uma ave pequena de costas e asas marrons, garganta clara e peito acinzentado, pousada num galho fino. O bico é cinza e a cauda, marrom-avermelhada.\n\nFoto: Adam Jackson (CC0), via iNaturalist: https://www.inaturalist.org/observations/323580564"
+        },
+        "bluesky": {
+          "principal": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Apoiar quem conserva mata em terra particular ajuda a manter o habitat da choquinha-cinzenta.",
+          "resposta": "📚 Fonte: Bird Conservation International (1995)\nhttps://doi.org/10.1017/S0959270900001131\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/15828\n📷 Adam Jackson (CC0)"
+        },
+        "x": "🐦 Choquinha-cinzenta (Myrmotherula unicolor)\n\n💡 Apoiar quem conserva mata em terra particular ajuda a manter o habitat da choquinha-cinzenta.",
+        "threads": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 1995 pede que governo e turismo reconheçam e incentivem quem conserva floresta em terra privada. A recomendação cita fazendas em São Paulo.",
+        "mastodon": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 1995 pede que governo e turismo reconheçam e incentivem quem conserva floresta em terra privada. A recomendação cita fazendas em São Paulo.\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica",
+        "instagram": "🐦 Choquinha-cinzenta\n🔬 Myrmotherula unicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 1995 pede que governo e turismo reconheçam e incentivem quem conserva floresta em terra privada. A recomendação cita fazendas em São Paulo.\n\n📚 Fontes:\nBird Conservation International (1995): https://doi.org/10.1017/S0959270900001131\n📷 Adam Jackson (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 15828,
+  "ids": {
+    "jbrj": "228368",
+    "inaturalist": 15828,
+    "wikidata": "Q1038577"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 11.5,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Myrmotherula unicolor)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Myrmotherula unicolor)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

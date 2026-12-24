@@ -1,0 +1,845 @@
+{
+  "id": "biru",
+  "nome": "biru",
+  "artigo": "a",
+  "cientifico": "Mastigodryas boddaerti",
+  "grupo": "reptil",
+  "emoji": "🐍",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "jararaca-listada",
+    "cobra-cipó"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2013, conferida na cópia local da lista do SiBBr drt1572557301581 (item 443875). Não consta da Portaria MMA 1.704/2026 (busca pelo gênero no texto extraído, lotes/fotos-tmp/portaria-1704.txt). Biomas com fonte lida: Amazônia e Cerrado (Siqueira et al., 2013). Não é endêmica: ocorre também em outros países da América do Sul e em Trinidad. Nome: a base trazia \"surucucu-lisa\", sem fonte encontrada; \"biru\", \"jararaca-listada\" e \"cobra-cipó\" são os nomes vulgares dados por Cunha & Nascimento (Museu Goeldi, 1978) no leste do Pará."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684897373/large.jpg",
+      "autor": "Carlos Henrique Russi",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/374696870",
+      "largura": 900,
+      "altura": 1600,
+      "descricao": "Uma biru marrom com uma linha mais clara no lado do corpo, no pé de um muro verde. A parte da frente do corpo está erguida contra a parede, com a língua para fora."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283076106/large.jpeg",
+      "autor": "Renato Moraes",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/163652867",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Uma biru adulta de corpo marrom-acinzentado, dobrado em curvas, sobre um degrau de piso azulado. Uma linha clara corre pelo lado do corpo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394918557/large.jpeg",
+      "autor": "Manuel R Popp",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/222916779",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Uma biru marrom-clara, fina e comprida, entre folhas secas, junto a um muro de pedra."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "biru-01",
+      "categoria": "ciencia",
+      "curto": "A retina da biru, uma cobra diurna, não tem bastonetes típicos: o padrão é chamado de \"só de cones\".",
+      "longo": "O estudo contou os receptores de luz nos dois olhos de um animal. A média foi de 515.720 por retina, com até 96% de um mesmo grupo de cones, o LWS.",
+      "fontes": [
+        {
+          "titulo": "J. Comparative Neurology (Hauzman et al., 2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12501914/",
+          "trecho": "an “all‐cone” retinal pattern, characterized by the absence of morphologically typical rods",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "J. Comparative Neurology (Hauzman et al., 2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12501914/",
+          "trecho": "96% in the retina of Mastigodryas boddaerti",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: J. Comparative Neurology (Hauzman et al., 2025) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684897373/large.jpg",
+          "alt": "Uma biru marrom com uma linha mais clara no lado do corpo, no pé de um muro verde. A parte da frente do corpo está erguida contra a parede, com a língua para fora.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/374696870"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A retina da biru, uma cobra diurna, não tem bastonetes típicos: o padrão é chamado de \"só de cones\".",
+          "resposta": "📚 Fonte: J. Comparative Neurology (Hauzman et al., 2025)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC12501914/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 A retina da biru, uma cobra diurna, não tem bastonetes típicos: o padrão é chamado de \"só de cones\".",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo contou os receptores de luz nos dois olhos de um animal. A média foi de 515.720 por retina, com até 96% de um mesmo grupo de cones, o LWS.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo contou os receptores de luz nos dois olhos de um animal. A média foi de 515.720 por retina, com até 96% de um mesmo grupo de cones, o LWS.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo contou os receptores de luz nos dois olhos de um animal. A média foi de 515.720 por retina, com até 96% de um mesmo grupo de cones, o LWS.\n\n📚 Fontes:\nJ. Comparative Neurology (Hauzman et al., 2025): https://pmc.ncbi.nlm.nih.gov/articles/PMC12501914/\nJ. Comparative Neurology (Hauzman et al., 2025): https://pmc.ncbi.nlm.nih.gov/articles/PMC12501914/\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-02",
+      "categoria": "comportamento",
+      "curto": "Num quintal de Cuiabá, uma biru levou só dois minutos para engolir uma rã inteira.",
+      "longo": "Ela parou a 20 centímetros da presa, deu o bote e começou a engolir cerca de um minuto depois, sem apertar a rã com o corpo. A cena foi fotografada em fevereiro de 2008.",
+      "fontes": [
+        {
+          "titulo": "Herpetological Bulletin (Forti & Kawashita-Ribeiro, 2008)",
+          "url": "https://www.thebhs.org/publications/the-herpetological-bulletin/issue-number-106-winter-2008/166-10-i-mastigodryas-boddaerti-i-boddaert-s-tropical-racer-predation/file",
+          "trecho": "Two minutes from the ingestion process commencing, the snake consumed the entire captured prey",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Herpetological Bulletin (Forti & Kawashita-Ribeiro, 2008) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283076106/large.jpeg",
+          "alt": "Uma biru adulta de corpo marrom-acinzentado, dobrado em curvas, sobre um degrau de piso azulado. Uma linha clara corre pelo lado do corpo.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/163652867"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Num quintal de Cuiabá, uma biru levou só dois minutos para engolir uma rã inteira.",
+          "resposta": "📚 Fonte: Herpetological Bulletin (Forti & Kawashita-Ribeiro, 2008)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Num quintal de Cuiabá, uma biru levou só dois minutos para engolir uma rã inteira.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela parou a 20 centímetros da presa, deu o bote e começou a engolir cerca de um minuto depois, sem apertar a rã com o corpo. A cena foi fotografada em fevereiro de 2008.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela parou a 20 centímetros da presa, deu o bote e começou a engolir cerca de um minuto depois, sem apertar a rã com o corpo. A cena foi fotografada em fevereiro de 2008.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela parou a 20 centímetros da presa, deu o bote e começou a engolir cerca de um minuto depois, sem apertar a rã com o corpo. A cena foi fotografada em fevereiro de 2008.\n\n📚 Fontes:\nHerpetological Bulletin (Forti & Kawashita-Ribeiro, 2008): https://www.thebhs.org/publications/the-herpetological-bulletin/issue-number-106-winter-2008/166-10-i-mastigodryas-boddaerti-i-boddaert-s-tropical-racer-predation/file\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-03",
+      "categoria": "reproducao",
+      "curto": "Na Amazônia, a biru se reproduz o ano todo; no Cerrado, a mesma cobra tem época certa.",
+      "longo": "A conclusão é de um estudo com exemplares de coleções dos dois biomas. Na Amazônia, filhotes recém-nascidos apareceram ao longo de todo o ano.",
+      "fontes": [
+        {
+          "titulo": "Zoologia (Siqueira et al., 2013)",
+          "url": "https://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en",
+          "trecho": "females from the Amazon reproduce throughout the year, females from the Cerrado breed seasonality",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Zoologia (Siqueira et al., 2013) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394918557/large.jpeg",
+          "alt": "Uma biru marrom-clara, fina e comprida, entre folhas secas, junto a um muro de pedra.\n\nFoto: Manuel R Popp (CC BY), via iNaturalist: https://www.inaturalist.org/observations/222916779"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Amazônia, a biru se reproduz o ano todo; no Cerrado, a mesma cobra tem época certa.",
+          "resposta": "📚 Fonte: Zoologia (Siqueira et al., 2013)\nhttps://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Manuel R Popp (CC BY)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Na Amazônia, a biru se reproduz o ano todo; no Cerrado, a mesma cobra tem época certa.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um estudo com exemplares de coleções dos dois biomas. Na Amazônia, filhotes recém-nascidos apareceram ao longo de todo o ano.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um estudo com exemplares de coleções dos dois biomas. Na Amazônia, filhotes recém-nascidos apareceram ao longo de todo o ano.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um estudo com exemplares de coleções dos dois biomas. Na Amazônia, filhotes recém-nascidos apareceram ao longo de todo o ano.\n\n📚 Fontes:\nZoologia (Siqueira et al., 2013): https://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en\n📷 Manuel R Popp (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-04",
+      "categoria": "aparencia",
+      "curto": "O filhote da biru nem parece o adulto: é marrom-avermelhado, com cerca de 72 faixas brancas nas costas.",
+      "longo": "As faixas têm borda preta. Ao amadurecer, a cor muda para verde-oliva ou marrom-oliva. A descrição é de animais de Trinidad e Tobago.",
+      "fontes": [
+        {
+          "titulo": "Herpetology of Trinidad and Tobago (Murphy, 2016)",
+          "url": "https://herpetologytt.blogspot.com/2016/10/neotropical-racer-mastigodryas.html?m=1",
+          "trecho": "Juveniles are red brown with about 72 white dorsal cross bands, each bordered with black",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Herpetology of Trinidad and Tobago (Murphy, 2016) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684897373/large.jpg",
+          "alt": "Uma biru marrom com uma linha mais clara no lado do corpo, no pé de um muro verde. A parte da frente do corpo está erguida contra a parede, com a língua para fora.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/374696870"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O filhote da biru nem parece o adulto: é marrom-avermelhado, com cerca de 72 faixas brancas nas costas.",
+          "resposta": "📚 Fonte: Herpetology of Trinidad and Tobago (Murphy, 2016)\nhttps://herpetologytt.blogspot.com/2016/10/neotropical-racer-mastigodryas.html?m=1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 O filhote da biru nem parece o adulto: é marrom-avermelhado, com cerca de 72 faixas brancas nas costas.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 As faixas têm borda preta. Ao amadurecer, a cor muda para verde-oliva ou marrom-oliva. A descrição é de animais de Trinidad e Tobago.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 As faixas têm borda preta. Ao amadurecer, a cor muda para verde-oliva ou marrom-oliva. A descrição é de animais de Trinidad e Tobago.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 As faixas têm borda preta. Ao amadurecer, a cor muda para verde-oliva ou marrom-oliva. A descrição é de animais de Trinidad e Tobago.\n\n📚 Fontes:\nHerpetology of Trinidad and Tobago (Murphy, 2016): https://herpetologytt.blogspot.com/2016/10/neotropical-racer-mastigodryas.html?m=1\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-05",
+      "categoria": "comportamento",
+      "curto": "Quase uma em cada quatro birus de um estudo tinha a cauda quebrada, sinal de que ela pode servir de defesa.",
+      "longo": "Eram 23% dos exemplares, machos e fêmeas, da Amazônia e do Cerrado.",
+      "fontes": [
+        {
+          "titulo": "Zoologia (Siqueira et al., 2013)",
+          "url": "https://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en",
+          "trecho": "23% of the specimens (of both sexes) from both the Amazon (N = 51) and the Cerrado (N = 23) had broken tails",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Zoologia (Siqueira et al., 2013) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283076106/large.jpeg",
+          "alt": "Uma biru adulta de corpo marrom-acinzentado, dobrado em curvas, sobre um degrau de piso azulado. Uma linha clara corre pelo lado do corpo.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/163652867"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Quase uma em cada quatro birus de um estudo tinha a cauda quebrada, sinal de que ela pode servir de defesa.",
+          "resposta": "📚 Fonte: Zoologia (Siqueira et al., 2013)\nhttps://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Quase uma em cada quatro birus de um estudo tinha a cauda quebrada, sinal de que ela pode servir de defesa.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Eram 23% dos exemplares, machos e fêmeas, da Amazônia e do Cerrado.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Eram 23% dos exemplares, machos e fêmeas, da Amazônia e do Cerrado.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Eram 23% dos exemplares, machos e fêmeas, da Amazônia e do Cerrado.\n\n📚 Fontes:\nZoologia (Siqueira et al., 2013): https://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-06",
+      "categoria": "alimentacao",
+      "curto": "Sapos, ratos, rãs e lagartos: foi o que pesquisadores acharam no estômago de birus do leste do Pará.",
+      "longo": "O mesmo trabalho cita outro autor, que inclui gafanhotos e ovos de outros répteis na dieta.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi (Cunha & Nascimento, 1978)",
+          "url": "https://repositorio.museu-goeldi.br/bitstream/mgoeldi/904/1/P%20Avul%20n31%201978%20CUNHA%20completa.pdf",
+          "trecho": "ta-se geralmente de vertebrados (sapos, ratos, rãs e lagartos), de acordo com as observações do conteúdo estomacal",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Museu Goeldi (Cunha & Nascimento, 1978) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394918557/large.jpeg",
+          "alt": "Uma biru marrom-clara, fina e comprida, entre folhas secas, junto a um muro de pedra.\n\nFoto: Manuel R Popp (CC BY), via iNaturalist: https://www.inaturalist.org/observations/222916779"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Sapos, ratos, rãs e lagartos: foi o que pesquisadores acharam no estômago de birus do leste do Pará.",
+          "resposta": "📚 Fonte: Museu Goeldi (Cunha & Nascimento, 1978)\nhttps://repositorio.museu-goeldi.br/bitstream/mgoeldi/904/1/P%20Avul%20n31%201978%20CUNHA%20completa.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Manuel R Popp (CC BY)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Sapos, ratos, rãs e lagartos: foi o que pesquisadores acharam no estômago de birus do leste do Pará.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo trabalho cita outro autor, que inclui gafanhotos e ovos de outros répteis na dieta.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo trabalho cita outro autor, que inclui gafanhotos e ovos de outros répteis na dieta.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo trabalho cita outro autor, que inclui gafanhotos e ovos de outros répteis na dieta.\n\n📚 Fontes:\nMuseu Goeldi (Cunha & Nascimento, 1978): https://repositorio.museu-goeldi.br/bitstream/mgoeldi/904/1/P%20Avul%20n31%201978%20CUNHA%20completa.pdf\n📷 Manuel R Popp (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-07",
+      "categoria": "aparencia",
+      "curto": "Na biru, as fêmeas são maiores, mas os machos têm a cabeça mais comprida.",
+      "longo": "Os autores acham que a diferença na cabeça pode ter a ver com a dieta, já que os machos comem presas maiores. A diferença de tamanho entre os sexos é mais forte no Cerrado do que na Amazônia.",
+      "fontes": [
+        {
+          "titulo": "Zoologia (Siqueira et al., 2013)",
+          "url": "https://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en",
+          "trecho": "the heads of the males were significantly longer, which may reflect dietary differences",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Zoologia (Siqueira et al., 2013)",
+          "url": "https://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en",
+          "trecho": "females (N = 102) were significantly larger (SVL) than mature males (N = 99)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Zoologia (Siqueira et al., 2013) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684897373/large.jpg",
+          "alt": "Uma biru marrom com uma linha mais clara no lado do corpo, no pé de um muro verde. A parte da frente do corpo está erguida contra a parede, com a língua para fora.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/374696870"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na biru, as fêmeas são maiores, mas os machos têm a cabeça mais comprida.",
+          "resposta": "📚 Fonte: Zoologia (Siqueira et al., 2013)\nhttps://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Na biru, as fêmeas são maiores, mas os machos têm a cabeça mais comprida.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores acham que a diferença na cabeça pode ter a ver com a dieta, já que os machos comem presas maiores. A diferença de tamanho entre os sexos é mais forte no Cerrado do que na Amazônia.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores acham que a diferença na cabeça pode ter a ver com a dieta, já que os machos comem presas maiores. A diferença de tamanho entre os sexos é mais forte no Cerrado do que na Amazônia.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os autores acham que a diferença na cabeça pode ter a ver com a dieta, já que os machos comem presas maiores. A diferença de tamanho entre os sexos é mais forte no Cerrado do que na Amazônia.\n\n📚 Fontes:\nZoologia (Siqueira et al., 2013): https://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en\nZoologia (Siqueira et al., 2013): https://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-08",
+      "categoria": "curiosidade",
+      "curto": "Apesar de também ser chamada de jararaca-listada, a biru não é peçonhenta.",
+      "longo": "O guia da Universidade das Índias Ocidentais, de Trinidad, diz que as mordidas das cobras do gênero dela não têm veneno.",
+      "fontes": [
+        {
+          "titulo": "Univ. das Índias Ocidentais (Sahadeo, 2016)",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Mastigodryas_boddaerti%20-%20Neotropical%20Racer.pdf",
+          "trecho": "Bites from Mastigodryas species are non-venomous",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Museu Goeldi (Cunha & Nascimento, 1978)",
+          "url": "https://repositorio.museu-goeldi.br/bitstream/mgoeldi/904/1/P%20Avul%20n31%201978%20CUNHA%20completa.pdf",
+          "trecho": "Jararaca-listada, Cobra-cipó, Biru",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Univ. das Índias Ocidentais (Sahadeo, 2016); Museu Goeldi (Cunha & Nascimento, 1978) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283076106/large.jpeg",
+          "alt": "Uma biru adulta de corpo marrom-acinzentado, dobrado em curvas, sobre um degrau de piso azulado. Uma linha clara corre pelo lado do corpo.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/163652867"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar de também ser chamada de jararaca-listada, a biru não é peçonhenta.",
+          "resposta": "📚 Fonte: Univ. das Índias Ocidentais (Sahadeo, 2016)\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Mastigodryas_boddaerti%20-%20Neotropical%20Racer.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Apesar de também ser chamada de jararaca-listada, a biru não é peçonhenta.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O guia da Universidade das Índias Ocidentais, de Trinidad, diz que as mordidas das cobras do gênero dela não têm veneno.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O guia da Universidade das Índias Ocidentais, de Trinidad, diz que as mordidas das cobras do gênero dela não têm veneno.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O guia da Universidade das Índias Ocidentais, de Trinidad, diz que as mordidas das cobras do gênero dela não têm veneno.\n\n📚 Fontes:\nUniv. das Índias Ocidentais (Sahadeo, 2016): https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Mastigodryas_boddaerti%20-%20Neotropical%20Racer.pdf\nMuseu Goeldi (Cunha & Nascimento, 1978): https://repositorio.museu-goeldi.br/bitstream/mgoeldi/904/1/P%20Avul%20n31%201978%20CUNHA%20completa.pdf\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-09",
+      "categoria": "habitat",
+      "curto": "Mata, capoeira e roçado: a biru vive em todos esses ambientes no leste do Pará.",
+      "longo": "Um levantamento publicado em 1978 a descreveu como muito abundante na região e reuniu 499 exemplares dela.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi (Cunha & Nascimento, 1978)",
+          "url": "https://repositorio.museu-goeldi.br/bitstream/mgoeldi/904/1/P%20Avul%20n31%201978%20CUNHA%20completa.pdf",
+          "trecho": "Vive na mata, capoeiras antigas e recentes, e roçados",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Museu Goeldi (Cunha & Nascimento, 1978)",
+          "url": "https://repositorio.museu-goeldi.br/bitstream/mgoeldi/904/1/P%20Avul%20n31%201978%20CUNHA%20completa.pdf",
+          "trecho": "É muito abundante em toda a região leste do Pará",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Museu Goeldi (Cunha & Nascimento, 1978) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394918557/large.jpeg",
+          "alt": "Uma biru marrom-clara, fina e comprida, entre folhas secas, junto a um muro de pedra.\n\nFoto: Manuel R Popp (CC BY), via iNaturalist: https://www.inaturalist.org/observations/222916779"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Mata, capoeira e roçado: a biru vive em todos esses ambientes no leste do Pará.",
+          "resposta": "📚 Fonte: Museu Goeldi (Cunha & Nascimento, 1978)\nhttps://repositorio.museu-goeldi.br/bitstream/mgoeldi/904/1/P%20Avul%20n31%201978%20CUNHA%20completa.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Manuel R Popp (CC BY)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Mata, capoeira e roçado: a biru vive em todos esses ambientes no leste do Pará.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento publicado em 1978 a descreveu como muito abundante na região e reuniu 499 exemplares dela.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento publicado em 1978 a descreveu como muito abundante na região e reuniu 499 exemplares dela.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento publicado em 1978 a descreveu como muito abundante na região e reuniu 499 exemplares dela.\n\n📚 Fontes:\nMuseu Goeldi (Cunha & Nascimento, 1978): https://repositorio.museu-goeldi.br/bitstream/mgoeldi/904/1/P%20Avul%20n31%201978%20CUNHA%20completa.pdf\nMuseu Goeldi (Cunha & Nascimento, 1978): https://repositorio.museu-goeldi.br/bitstream/mgoeldi/904/1/P%20Avul%20n31%201978%20CUNHA%20completa.pdf\n📷 Manuel R Popp (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-10",
+      "categoria": "comportamento",
+      "curto": "Quando não consegue escapar, a biru pode se enrolar como uma bola e vibrar a cauda com força.",
+      "longo": "A primeira defesa dela é a velocidade: foge dos predadores movendo-se muito rápido. A descrição é de um guia de Trinidad e Tobago.",
+      "fontes": [
+        {
+          "titulo": "Univ. das Índias Ocidentais (Sahadeo, 2016)",
+          "url": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Mastigodryas_boddaerti%20-%20Neotropical%20Racer.pdf",
+          "trecho": "When outmatched, they may coil up into a ball and vibrate the tail vigorously",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Univ. das Índias Ocidentais (Sahadeo, 2016) (texto lido). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684897373/large.jpg",
+          "alt": "Uma biru marrom com uma linha mais clara no lado do corpo, no pé de um muro verde. A parte da frente do corpo está erguida contra a parede, com a língua para fora.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/374696870"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando não consegue escapar, a biru pode se enrolar como uma bola e vibrar a cauda com força.",
+          "resposta": "📚 Fonte: Univ. das Índias Ocidentais (Sahadeo, 2016)\nhttps://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Mastigodryas_boddaerti%20-%20Neotropical%20Racer.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Quando não consegue escapar, a biru pode se enrolar como uma bola e vibrar a cauda com força.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A primeira defesa dela é a velocidade: foge dos predadores movendo-se muito rápido. A descrição é de um guia de Trinidad e Tobago.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A primeira defesa dela é a velocidade: foge dos predadores movendo-se muito rápido. A descrição é de um guia de Trinidad e Tobago.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A primeira defesa dela é a velocidade: foge dos predadores movendo-se muito rápido. A descrição é de um guia de Trinidad e Tobago.\n\n📚 Fontes:\nUniv. das Índias Ocidentais (Sahadeo, 2016): https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Mastigodryas_boddaerti%20-%20Neotropical%20Racer.pdf\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-11",
+      "categoria": "ciencia",
+      "curto": "Os receptores de luz da retina da biru formam uma faixa horizontal, que pode dar a ela uma visão panorâmica.",
+      "longo": "Segundo os pesquisadores, esse arranjo pode permitir ver o ambiente em volta sem mexer olhos e cabeça o tempo todo, o que ajudaria na busca de comida.",
+      "fontes": [
+        {
+          "titulo": "J. Comparative Neurology (Hauzman et al., 2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12501914/",
+          "trecho": "This type of specialization may facilitate a panoramic view of the environment without the constant need for eye and head movements",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: J. Comparative Neurology (Hauzman et al., 2025) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283076106/large.jpeg",
+          "alt": "Uma biru adulta de corpo marrom-acinzentado, dobrado em curvas, sobre um degrau de piso azulado. Uma linha clara corre pelo lado do corpo.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/163652867"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Os receptores de luz da retina da biru formam uma faixa horizontal, que pode dar a ela uma visão panorâmica.",
+          "resposta": "📚 Fonte: J. Comparative Neurology (Hauzman et al., 2025)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC12501914/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Os receptores de luz da retina da biru formam uma faixa horizontal, que pode dar a ela uma visão panorâmica.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo os pesquisadores, esse arranjo pode permitir ver o ambiente em volta sem mexer olhos e cabeça o tempo todo, o que ajudaria na busca de comida.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo os pesquisadores, esse arranjo pode permitir ver o ambiente em volta sem mexer olhos e cabeça o tempo todo, o que ajudaria na busca de comida.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo os pesquisadores, esse arranjo pode permitir ver o ambiente em volta sem mexer olhos e cabeça o tempo todo, o que ajudaria na busca de comida.\n\n📚 Fontes:\nJ. Comparative Neurology (Hauzman et al., 2025): https://pmc.ncbi.nlm.nih.gov/articles/PMC12501914/\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-12",
+      "categoria": "alimentacao",
+      "curto": "Lagartos somaram 74% da dieta da biru em um estudo com uma população brasileira.",
+      "longo": "Depois vieram mamíferos e rãs. O estudo também viu que as fêmeas comem uma variedade maior de presas e se alimentam mesmo quando carregam ovos.",
+      "fontes": [
+        {
+          "titulo": "Herpetology of Trinidad and Tobago (Murphy, 2016)",
+          "url": "https://herpetologytt.blogspot.com/2016/10/neotropical-racer-mastigodryas.html?m=1",
+          "trecho": "A study on a Brazilian population found lizards made up 74% of the diet, followed by mammals and frogs",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Herpetology of Trinidad and Tobago (Murphy, 2016) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394918557/large.jpeg",
+          "alt": "Uma biru marrom-clara, fina e comprida, entre folhas secas, junto a um muro de pedra.\n\nFoto: Manuel R Popp (CC BY), via iNaturalist: https://www.inaturalist.org/observations/222916779"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Lagartos somaram 74% da dieta da biru em um estudo com uma população brasileira.",
+          "resposta": "📚 Fonte: Herpetology of Trinidad and Tobago (Murphy, 2016)\nhttps://herpetologytt.blogspot.com/2016/10/neotropical-racer-mastigodryas.html?m=1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Manuel R Popp (CC BY)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Lagartos somaram 74% da dieta da biru em um estudo com uma população brasileira.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois vieram mamíferos e rãs. O estudo também viu que as fêmeas comem uma variedade maior de presas e se alimentam mesmo quando carregam ovos.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois vieram mamíferos e rãs. O estudo também viu que as fêmeas comem uma variedade maior de presas e se alimentam mesmo quando carregam ovos.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois vieram mamíferos e rãs. O estudo também viu que as fêmeas comem uma variedade maior de presas e se alimentam mesmo quando carregam ovos.\n\n📚 Fontes:\nHerpetology of Trinidad and Tobago (Murphy, 2016): https://herpetologytt.blogspot.com/2016/10/neotropical-racer-mastigodryas.html?m=1\n📷 Manuel R Popp (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-13",
+      "categoria": "reproducao",
+      "curto": "A biru põe poucos ovos: de um a seis por vez, segundo um estudo com fêmeas da Amazônia.",
+      "longo": "A média foi de três, e fêmeas maiores não tinham mais ovos. Uma parente do mesmo gênero, Mastigodryas bifossatus, chega a 22 ovos no sul do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Zoologia (Siqueira et al., 2013)",
+          "url": "https://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en",
+          "trecho": "Breeding females from the Amazon region contained between one and six eggs (N = 12, mean = 3.0)",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Zoologia (Siqueira et al., 2013)",
+          "url": "https://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en",
+          "trecho": "which produces clutches of up to 22 eggs in the subtropical region of southern Brazil",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Zoologia (Siqueira et al., 2013) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684897373/large.jpg",
+          "alt": "Uma biru marrom com uma linha mais clara no lado do corpo, no pé de um muro verde. A parte da frente do corpo está erguida contra a parede, com a língua para fora.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/374696870"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A biru põe poucos ovos: de um a seis por vez, segundo um estudo com fêmeas da Amazônia.",
+          "resposta": "📚 Fonte: Zoologia (Siqueira et al., 2013)\nhttps://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 A biru põe poucos ovos: de um a seis por vez, segundo um estudo com fêmeas da Amazônia.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A média foi de três, e fêmeas maiores não tinham mais ovos. Uma parente do mesmo gênero, Mastigodryas bifossatus, chega a 22 ovos no sul do Brasil.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A média foi de três, e fêmeas maiores não tinham mais ovos. Uma parente do mesmo gênero, Mastigodryas bifossatus, chega a 22 ovos no sul do Brasil.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A média foi de três, e fêmeas maiores não tinham mais ovos. Uma parente do mesmo gênero, Mastigodryas bifossatus, chega a 22 ovos no sul do Brasil.\n\n📚 Fontes:\nZoologia (Siqueira et al., 2013): https://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en\nZoologia (Siqueira et al., 2013): https://www.scielo.br/j/zool/a/NrzcLTNh6mJJz8nYRN8TFXq/?lang=en\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-14",
+      "categoria": "papel-ecologico",
+      "curto": "Cobras como a biru são só carnívoras e influem na quantidade dos animais que comem.",
+      "longo": "Elas também servem de alimento para aves, mamíferos e outras cobras. O guia de cobras de Manaus diz isso das serpentes em geral.",
+      "fontes": [
+        {
+          "titulo": "Guia de Cobras da região de Manaus (INPA)",
+          "url": "https://ppbio.inpa.gov.br/sites/default/files/guia-cobras-regiaoManaus_PPBio_CENBAM.pdf",
+          "trecho": "além de servirem de alimento para outros animais como aves",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Guia de Cobras da região de Manaus (INPA) (texto lido). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283076106/large.jpeg",
+          "alt": "Uma biru adulta de corpo marrom-acinzentado, dobrado em curvas, sobre um degrau de piso azulado. Uma linha clara corre pelo lado do corpo.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/163652867"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Cobras como a biru são só carnívoras e influem na quantidade dos animais que comem.",
+          "resposta": "📚 Fonte: Guia de Cobras da região de Manaus (INPA)\nhttps://ppbio.inpa.gov.br/sites/default/files/guia-cobras-regiaoManaus_PPBio_CENBAM.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Cobras como a biru são só carnívoras e influem na quantidade dos animais que comem.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas também servem de alimento para aves, mamíferos e outras cobras. O guia de cobras de Manaus diz isso das serpentes em geral.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas também servem de alimento para aves, mamíferos e outras cobras. O guia de cobras de Manaus diz isso das serpentes em geral.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Elas também servem de alimento para aves, mamíferos e outras cobras. O guia de cobras de Manaus diz isso das serpentes em geral.\n\n📚 Fontes:\nGuia de Cobras da região de Manaus (INPA): https://ppbio.inpa.gov.br/sites/default/files/guia-cobras-regiaoManaus_PPBio_CENBAM.pdf\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-15",
+      "categoria": "aparencia",
+      "curto": "Uma linha clara de cada lado do corpo marca a biru adulta, que tem o dorso marrom.",
+      "longo": "O ventre é todo branco e a pupila é redonda. A descrição é do guia de cobras da região de Manaus, onde os machos chegam a 1,2 m e as fêmeas, a 1,5 m.",
+      "fontes": [
+        {
+          "titulo": "Guia de Cobras da região de Manaus (INPA)",
+          "url": "https://ppbio.inpa.gov.br/sites/default/files/guia-cobras-regiaoManaus_PPBio_CENBAM.pdf",
+          "trecho": "longitudinal mais clara em cada lado do dorso",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Guia de Cobras da região de Manaus (INPA) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394918557/large.jpeg",
+          "alt": "Uma biru marrom-clara, fina e comprida, entre folhas secas, junto a um muro de pedra.\n\nFoto: Manuel R Popp (CC BY), via iNaturalist: https://www.inaturalist.org/observations/222916779"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma linha clara de cada lado do corpo marca a biru adulta, que tem o dorso marrom.",
+          "resposta": "📚 Fonte: Guia de Cobras da região de Manaus (INPA)\nhttps://ppbio.inpa.gov.br/sites/default/files/guia-cobras-regiaoManaus_PPBio_CENBAM.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Manuel R Popp (CC BY)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Uma linha clara de cada lado do corpo marca a biru adulta, que tem o dorso marrom.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O ventre é todo branco e a pupila é redonda. A descrição é do guia de cobras da região de Manaus, onde os machos chegam a 1,2 m e as fêmeas, a 1,5 m.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O ventre é todo branco e a pupila é redonda. A descrição é do guia de cobras da região de Manaus, onde os machos chegam a 1,2 m e as fêmeas, a 1,5 m.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O ventre é todo branco e a pupila é redonda. A descrição é do guia de cobras da região de Manaus, onde os machos chegam a 1,2 m e as fêmeas, a 1,5 m.\n\n📚 Fontes:\nGuia de Cobras da região de Manaus (INPA): https://ppbio.inpa.gov.br/sites/default/files/guia-cobras-regiaoManaus_PPBio_CENBAM.pdf\n📷 Manuel R Popp (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-16",
+      "categoria": "comportamento",
+      "curto": "Com um lagarto na boca, uma biru sacudia a cauda sempre que alguém chegava perto para fotografar.",
+      "longo": "Foi em Trinidad, em fevereiro de 2012. Depois de uns três minutos, ela já tinha engolido o bastante para fugir para a mata, com a ponta da cauda do lagarto ainda para fora da boca.",
+      "fontes": [
+        {
+          "titulo": "Herpetology of Trinidad and Tobago (Murphy, 2012)",
+          "url": "https://herpetologytt.blogspot.com/2012/02/whip-snake-lizard.html?m=1",
+          "trecho": "any time we came too close to it to get a photo it started to wriggle its tail",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Herpetology of Trinidad and Tobago (Murphy, 2012) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684897373/large.jpg",
+          "alt": "Uma biru marrom com uma linha mais clara no lado do corpo, no pé de um muro verde. A parte da frente do corpo está erguida contra a parede, com a língua para fora.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/374696870"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Com um lagarto na boca, uma biru sacudia a cauda sempre que alguém chegava perto para fotografar.",
+          "resposta": "📚 Fonte: Herpetology of Trinidad and Tobago (Murphy, 2012)\nhttps://herpetologytt.blogspot.com/2012/02/whip-snake-lizard.html?m=1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Com um lagarto na boca, uma biru sacudia a cauda sempre que alguém chegava perto para fotografar.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em Trinidad, em fevereiro de 2012. Depois de uns três minutos, ela já tinha engolido o bastante para fugir para a mata, com a ponta da cauda do lagarto ainda para fora da boca.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em Trinidad, em fevereiro de 2012. Depois de uns três minutos, ela já tinha engolido o bastante para fugir para a mata, com a ponta da cauda do lagarto ainda para fora da boca.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em Trinidad, em fevereiro de 2012. Depois de uns três minutos, ela já tinha engolido o bastante para fugir para a mata, com a ponta da cauda do lagarto ainda para fora da boca.\n\n📚 Fontes:\nHerpetology of Trinidad and Tobago (Murphy, 2012): https://herpetologytt.blogspot.com/2012/02/whip-snake-lizard.html?m=1\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-17",
+      "categoria": "habitat",
+      "curto": "A biru caça no chão durante o dia, mas também usa a vegetação para se deslocar e descansar.",
+      "longo": "É o que mostram a tabela de hábitos do guia de cobras de Manaus e um estudo do leste do Pará, que lhe atribui hábitos terrestres e \"dendrícolas\", ou seja, de quem usa árvores.",
+      "fontes": [
+        {
+          "titulo": "Museu Goeldi (Cunha & Nascimento, 1978)",
+          "url": "https://repositorio.museu-goeldi.br/bitstream/mgoeldi/904/1/P%20Avul%20n31%201978%20CUNHA%20completa.pdf",
+          "trecho": "hábitos dendrícolas e terrestres, com atividade diurna",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Guia de Cobras da região de Manaus (INPA)",
+          "url": "https://ppbio.inpa.gov.br/sites/default/files/guia-cobras-regiaoManaus_PPBio_CENBAM.pdf",
+          "trecho": "Mastigodryas boddaerti M/F M/F/R X",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Museu Goeldi (Cunha & Nascimento, 1978); Guia de Cobras da região de Manaus (INPA) (texto lido). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283076106/large.jpeg",
+          "alt": "Uma biru adulta de corpo marrom-acinzentado, dobrado em curvas, sobre um degrau de piso azulado. Uma linha clara corre pelo lado do corpo.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/163652867"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A biru caça no chão durante o dia, mas também usa a vegetação para se deslocar e descansar.",
+          "resposta": "📚 Fonte: Museu Goeldi (Cunha & Nascimento, 1978)\nhttps://repositorio.museu-goeldi.br/bitstream/mgoeldi/904/1/P%20Avul%20n31%201978%20CUNHA%20completa.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 A biru caça no chão durante o dia, mas também usa a vegetação para se deslocar e descansar.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 É o que mostram a tabela de hábitos do guia de cobras de Manaus e um estudo do leste do Pará, que lhe atribui hábitos terrestres e \"dendrícolas\", ou seja, de quem usa árvores.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 É o que mostram a tabela de hábitos do guia de cobras de Manaus e um estudo do leste do Pará, que lhe atribui hábitos terrestres e \"dendrícolas\", ou seja, de quem usa árvores.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 É o que mostram a tabela de hábitos do guia de cobras de Manaus e um estudo do leste do Pará, que lhe atribui hábitos terrestres e \"dendrícolas\", ou seja, de quem usa árvores.\n\n📚 Fontes:\nMuseu Goeldi (Cunha & Nascimento, 1978): https://repositorio.museu-goeldi.br/bitstream/mgoeldi/904/1/P%20Avul%20n31%201978%20CUNHA%20completa.pdf\nGuia de Cobras da região de Manaus (INPA): https://ppbio.inpa.gov.br/sites/default/files/guia-cobras-regiaoManaus_PPBio_CENBAM.pdf\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-18",
+      "categoria": "cultura",
+      "curto": "Em Trinidad, a biru tem nome de ferramenta: é a \"machete couesse\".",
+      "longo": "Lá ela é vista com frequência, porque anda pelo chão, de dia e muitas vezes em áreas abertas.",
+      "fontes": [
+        {
+          "titulo": "Herpetology of Trinidad and Tobago (Murphy, 2012)",
+          "url": "https://herpetologytt.blogspot.com/2012/02/whip-snake-lizard.html?m=1",
+          "trecho": "The Machete couesse or Neotropical Whipsnake (Mastigodryas boddaerti) is an often seen Trinidad snake",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Herpetology of Trinidad and Tobago (Murphy, 2012) (texto lido). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394918557/large.jpeg",
+          "alt": "Uma biru marrom-clara, fina e comprida, entre folhas secas, junto a um muro de pedra.\n\nFoto: Manuel R Popp (CC BY), via iNaturalist: https://www.inaturalist.org/observations/222916779"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Trinidad, a biru tem nome de ferramenta: é a \"machete couesse\".",
+          "resposta": "📚 Fonte: Herpetology of Trinidad and Tobago (Murphy, 2012)\nhttps://herpetologytt.blogspot.com/2012/02/whip-snake-lizard.html?m=1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Manuel R Popp (CC BY)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Em Trinidad, a biru tem nome de ferramenta: é a \"machete couesse\".",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá ela é vista com frequência, porque anda pelo chão, de dia e muitas vezes em áreas abertas.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá ela é vista com frequência, porque anda pelo chão, de dia e muitas vezes em áreas abertas.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá ela é vista com frequência, porque anda pelo chão, de dia e muitas vezes em áreas abertas.\n\n📚 Fontes:\nHerpetology of Trinidad and Tobago (Murphy, 2012): https://herpetologytt.blogspot.com/2012/02/whip-snake-lizard.html?m=1\n📷 Manuel R Popp (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-19",
+      "categoria": "conservacao",
+      "curto": "Boa notícia: na avaliação nacional do ICMBio, a biru foi classificada como Pouco Preocupante.",
+      "longo": "A avaliação é de 2013.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Mastigodryas boddaerti (Sentzen, 1796)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: ICMBio – Livro Vermelho (via SiBBr) (texto lido). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684897373/large.jpg",
+          "alt": "Uma biru marrom com uma linha mais clara no lado do corpo, no pé de um muro verde. A parte da frente do corpo está erguida contra a parede, com a língua para fora.\n\nFoto: Carlos Henrique Russi (CC0), via iNaturalist: https://www.inaturalist.org/observations/374696870"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Boa notícia: na avaliação nacional do ICMBio, a biru foi classificada como Pouco Preocupante.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Carlos Henrique Russi (CC0)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Boa notícia: na avaliação nacional do ICMBio, a biru foi classificada como Pouco Preocupante.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação é de 2013.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação é de 2013.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação é de 2013.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Carlos Henrique Russi (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    },
+    {
+      "id": "biru-20",
+      "categoria": "como-ajudar",
+      "curto": "Encontrou uma biru ou outra serpente ao ar livre? Mantenha distância e deixe que ela siga seu caminho.",
+      "longo": "Não tente tocar, capturar nem matar o animal, e afaste pessoas e bichos de estimação. Se ela estiver dentro de casa, chame o órgão de resgate de fauna. A orientação é da UFRGS e vale para qualquer serpente.",
+      "fontes": [
+        {
+          "titulo": "UFRGS – Serpentes POA",
+          "url": "https://www.ufrgs.br/serpentespoa/encontrei-uma-serpente/",
+          "trecho": "Não tente tocar, capturar ou matar o animal.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: UFRGS – Serpentes POA (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283076106/large.jpeg",
+          "alt": "Uma biru adulta de corpo marrom-acinzentado, dobrado em curvas, sobre um degrau de piso azulado. Uma linha clara corre pelo lado do corpo.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/163652867"
+        },
+        "bluesky": {
+          "principal": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Encontrou uma biru ou outra serpente ao ar livre? Mantenha distância e deixe que ela siga seu caminho.",
+          "resposta": "📚 Fonte: UFRGS – Serpentes POA\nhttps://www.ufrgs.br/serpentespoa/encontrei-uma-serpente/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/29395\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐍 Biru (Mastigodryas boddaerti)\n\n💡 Encontrou uma biru ou outra serpente ao ar livre? Mantenha distância e deixe que ela siga seu caminho.",
+        "threads": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Não tente tocar, capturar nem matar o animal, e afaste pessoas e bichos de estimação. Se ela estiver dentro de casa, chame o órgão de resgate de fauna. A orientação é da UFRGS e vale para qualquer serpente.",
+        "mastodon": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Não tente tocar, capturar nem matar o animal, e afaste pessoas e bichos de estimação. Se ela estiver dentro de casa, chame o órgão de resgate de fauna. A orientação é da UFRGS e vale para qualquer serpente.\n\n#BiodiversidadeBrasileira #Répteis #Amazônia",
+        "instagram": "🐍 Biru\n🔬 Mastigodryas boddaerti\n🌳 Amazônia · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Não tente tocar, capturar nem matar o animal, e afaste pessoas e bichos de estimação. Se ela estiver dentro de casa, chame o órgão de resgate de fauna. A orientação é da UFRGS e vale para qualquer serpente.\n\n📚 Fontes:\nUFRGS – Serpentes POA: https://www.ufrgs.br/serpentespoa/encontrei-uma-serpente/\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 29395,
+  "ids": {
+    "jbrj": "262888",
+    "inaturalist": 29395,
+    "wikidata": "Q2708074"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 157.6,
+        "unidade": "g",
+        "nota": "estimada por equação alométrica comprimento→massa (Feldman et al. 2016, equação de Colubridae S. stricto (This work)); não é pesagem",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 150.5,
+        "unidade": "cm",
+        "nota": "convertido de mm",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento_rostro_cloaca",
+        "valor": 89.5,
+        "unidade": "cm",
+        "nota": "convertido de mm",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 3,
+        "unidade": "ovos ou filhotes por ninhada",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "carnívoro",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "terrestre",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "diurna",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "nota": "categoria única da fonte (Diurnal/Nocturnal/Cathemeral/Crepuscular): falso = não é a principal",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

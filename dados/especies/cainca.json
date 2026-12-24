@@ -1,0 +1,738 @@
+{
+  "id": "cainca",
+  "nome": "cainca",
+  "artigo": "a",
+  "cientifico": "Chiococca alba",
+  "grupo": "planta",
+  "emoji": "🌿",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "catucá",
+    "cipó-cruz",
+    "quina-preta",
+    "raiz-preta",
+    "caninana"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional de flora ameaçada (Portaria GM/MMA 1.783/2026, texto pesquisado em 23/12/2026; do gênero, só Chiococca insularis, CR). Não achei avaliação nacional publicada, por isso NE. Biomas e \"não endêmica\" da Flora e Funga do Brasil (FB13856). \"Catucá\" veio da base sem fonte conferida; \"cainca\" é o nome usado pela UFMG."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621584276/large.jpg",
+      "autor": "Denis Zabin",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/341444648",
+      "largura": 2048,
+      "altura": 2048,
+      "descricao": "Um ramo de cainca com folhas verdes e dois cachos de flores amarelo-claras em forma de sino, viradas para baixo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277261879/large.jpeg",
+      "autor": "Fabrício Mil Homens Riella",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/160453786",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Frutos brancos e arredondados da cainca pendem em cachos sob folhas verdes e lisas, com o mato desfocado ao fundo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260801869/large.jpg",
+      "autor": "Junior França",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/151176438",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Pequenas flores de cor creme, em forma de sino, agrupadas em cachos entre as folhas verdes de uma cainca."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538703910/large.jpg",
+      "autor": "JG",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/299032184",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um ramo de cainca com três frutos brancos maduros e vários ainda verdes. Muitas folhas têm as bordas roídas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "cainca-01",
+      "categoria": "ciencia",
+      "curto": "A cainca é parente do café, mas faltam no genoma dela cópias dos genes que fazem a cafeína",
+      "longo": "Cientistas compararam o genoma da cainca com o do café. A região que no café guarda os genes da cafeína existe nas duas plantas, mas na cainca não apareceram os genes equivalentes das N-metiltransferases.",
+      "fontes": [
+        {
+          "titulo": "DNA Research (2020)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7433921/",
+          "trecho": "including the chromosomal region encoding caffeine biosynthesis in coffee, albeit syntelogs of N-methyltransferase were absent in snowberry",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo lido no Europe PMC. O texto fala em syntelogs (genes equivalentes na mesma posição do genoma). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621584276/large.jpg",
+          "alt": "Um ramo de cainca com folhas verdes e dois cachos de flores amarelo-claras em forma de sino, viradas para baixo.\n\nFoto: Denis Zabin (CC BY), via iNaturalist: https://www.inaturalist.org/observations/341444648"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A cainca é parente do café, mas faltam no genoma dela cópias dos genes que fazem a cafeína",
+          "resposta": "📚 Fonte: DNA Research (2020)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC7433921/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Denis Zabin (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 A cainca é parente do café, mas faltam no genoma dela cópias dos genes que fazem a cafeína",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cientistas compararam o genoma da cainca com o do café. A região que no café guarda os genes da cafeína existe nas duas plantas, mas na cainca não apareceram os genes equivalentes das N-metiltransferases.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cientistas compararam o genoma da cainca com o do café. A região que no café guarda os genes da cafeína existe nas duas plantas, mas na cainca não apareceram os genes equivalentes das N-metiltransferases.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cientistas compararam o genoma da cainca com o do café. A região que no café guarda os genes da cafeína existe nas duas plantas, mas na cainca não apareceram os genes equivalentes das N-metiltransferases.\n\n📚 Fontes:\nDNA Research (2020): https://pmc.ncbi.nlm.nih.gov/articles/PMC7433921/\n📷 Denis Zabin (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-02",
+      "categoria": "reproducao",
+      "curto": "A flor da cainca tem uma estrutura que parece um nectário, mas os pesquisadores não acharam néctar",
+      "longo": "O estudo foi feito na Serra do Mar, em São Paulo. A estrutura fica na base do tubo da flor, mas nenhum néctar mensurável foi encontrado. A flor produz, por outro lado, muito pólen em pó.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (2008)",
+          "url": "https://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en",
+          "trecho": "No measurable nectar was found, despite the presence of a nectary-like structure at the base of the corolla tube",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo e resultados lidos na SciELO."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277261879/large.jpeg",
+          "alt": "Frutos brancos e arredondados da cainca pendem em cachos sob folhas verdes e lisas, com o mato desfocado ao fundo.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/160453786"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A flor da cainca tem uma estrutura que parece um nectário, mas os pesquisadores não acharam néctar",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (2008)\nhttps://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 A flor da cainca tem uma estrutura que parece um nectário, mas os pesquisadores não acharam néctar",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O estudo foi feito na Serra do Mar, em São Paulo. A estrutura fica na base do tubo da flor, mas nenhum néctar mensurável foi encontrado. A flor produz, por outro lado, muito pólen em pó.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O estudo foi feito na Serra do Mar, em São Paulo. A estrutura fica na base do tubo da flor, mas nenhum néctar mensurável foi encontrado. A flor produz, por outro lado, muito pólen em pó.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O estudo foi feito na Serra do Mar, em São Paulo. A estrutura fica na base do tubo da flor, mas nenhum néctar mensurável foi encontrado. A flor produz, por outro lado, muito pólen em pó.\n\n📚 Fontes:\nRevista Brasileira de Botânica (2008): https://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-03",
+      "categoria": "reproducao",
+      "curto": "A cainca solta o pólen antes mesmo de a flor abrir, e cada flor dura cerca de dois dias",
+      "longo": "As flores abrem à tarde e murcham depois de umas 48 horas. O pólen é liberado ainda na fase de botão, e a parte feminina recebe pólen durante toda a vida da flor. Os dados são de plantas da Serra do Mar paulista.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (2008)",
+          "url": "https://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en",
+          "trecho": "Flowers opened in the afternoon and wilted after approximately 48 hours",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados lidos na SciELO; o texto diz que o pólen é liberado na pré-antese."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260801869/large.jpg",
+          "alt": "Pequenas flores de cor creme, em forma de sino, agrupadas em cachos entre as folhas verdes de uma cainca.\n\nFoto: Junior França (CC BY), via iNaturalist: https://www.inaturalist.org/observations/151176438"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A cainca solta o pólen antes mesmo de a flor abrir, e cada flor dura cerca de dois dias",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (2008)\nhttps://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Junior França (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 A cainca solta o pólen antes mesmo de a flor abrir, e cada flor dura cerca de dois dias",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As flores abrem à tarde e murcham depois de umas 48 horas. O pólen é liberado ainda na fase de botão, e a parte feminina recebe pólen durante toda a vida da flor. Os dados são de plantas da Serra do Mar paulista.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As flores abrem à tarde e murcham depois de umas 48 horas. O pólen é liberado ainda na fase de botão, e a parte feminina recebe pólen durante toda a vida da flor. Os dados são de plantas da Serra do Mar paulista.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As flores abrem à tarde e murcham depois de umas 48 horas. O pólen é liberado ainda na fase de botão, e a parte feminina recebe pólen durante toda a vida da flor. Os dados são de plantas da Serra do Mar paulista.\n\n📚 Fontes:\nRevista Brasileira de Botânica (2008): https://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en\n📷 Junior França (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-04",
+      "categoria": "reproducao",
+      "curto": "Na Serra do Mar paulista, as caincas estudadas floresceram em massa, todas em fevereiro",
+      "longo": "A floração foi muito sincronizada, tanto entre plantas quanto dentro da mesma planta. Fevereiro é o meio da estação chuvosa ali. Em março os frutos já estavam maduros.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (2008)",
+          "url": "https://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en",
+          "trecho": "Flowering of Chiococca alba occurred massively in February (middle of the wet season), being highly synchronous between and within individuals",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados lidos na SciELO. Vale para a população estudada em Picinguaba (SP)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538703910/large.jpg",
+          "alt": "Um ramo de cainca com três frutos brancos maduros e vários ainda verdes. Muitas folhas têm as bordas roídas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/299032184"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Na Serra do Mar paulista, as caincas estudadas floresceram em massa, todas em fevereiro",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (2008)\nhttps://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 JG (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 Na Serra do Mar paulista, as caincas estudadas floresceram em massa, todas em fevereiro",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A floração foi muito sincronizada, tanto entre plantas quanto dentro da mesma planta. Fevereiro é o meio da estação chuvosa ali. Em março os frutos já estavam maduros.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A floração foi muito sincronizada, tanto entre plantas quanto dentro da mesma planta. Fevereiro é o meio da estação chuvosa ali. Em março os frutos já estavam maduros.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A floração foi muito sincronizada, tanto entre plantas quanto dentro da mesma planta. Fevereiro é o meio da estação chuvosa ali. Em março os frutos já estavam maduros.\n\n📚 Fontes:\nRevista Brasileira de Botânica (2008): https://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-05",
+      "categoria": "reproducao",
+      "curto": "A cainca prefere cruzar com outra planta, mas também consegue dar fruto sozinha",
+      "longo": "A espécie é preferencialmente autoincompatível, ou seja, rejeita em boa parte o próprio pólen. Mesmo assim, a autopolinização e a apomixia (semente sem fecundação) contribuem para a produção natural de frutos.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Botânica (2008)",
+          "url": "https://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en",
+          "trecho": "preferentially self-incompatible species, but self-pollination and apomixis also contribute to the natural fruit-set",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo lido na SciELO."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621584276/large.jpg",
+          "alt": "Um ramo de cainca com folhas verdes e dois cachos de flores amarelo-claras em forma de sino, viradas para baixo.\n\nFoto: Denis Zabin (CC BY), via iNaturalist: https://www.inaturalist.org/observations/341444648"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A cainca prefere cruzar com outra planta, mas também consegue dar fruto sozinha",
+          "resposta": "📚 Fonte: Revista Brasileira de Botânica (2008)\nhttps://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Denis Zabin (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 A cainca prefere cruzar com outra planta, mas também consegue dar fruto sozinha",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A espécie é preferencialmente autoincompatível, ou seja, rejeita em boa parte o próprio pólen. Mesmo assim, a autopolinização e a apomixia (semente sem fecundação) contribuem para a produção natural de frutos.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A espécie é preferencialmente autoincompatível, ou seja, rejeita em boa parte o próprio pólen. Mesmo assim, a autopolinização e a apomixia (semente sem fecundação) contribuem para a produção natural de frutos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A espécie é preferencialmente autoincompatível, ou seja, rejeita em boa parte o próprio pólen. Mesmo assim, a autopolinização e a apomixia (semente sem fecundação) contribuem para a produção natural de frutos.\n\n📚 Fontes:\nRevista Brasileira de Botânica (2008): https://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en\n📷 Denis Zabin (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-06",
+      "categoria": "aparencia",
+      "curto": "Os frutos da cainca são carnudos, achatados dos lados e passam do verde ao branco",
+      "longo": "Cada fruto mede de 5 a 7 milímetros e é quase redondo. A descrição é do Jardim Botânico de Nova York, feita para a flora das Ilhas Virgens, no Caribe, onde a espécie também ocorre.",
+      "fontes": [
+        {
+          "titulo": "New York Botanical Garden",
+          "url": "https://sweetgum.nybg.org/science/vh/monographs-details/?irn=29173",
+          "trecho": "Drupe 5-7 mm long, fleshy, nearly circular, laterally compressed, turning from green to white",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha do NYBG lida; a descrição é da flora das Ilhas Virgens."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277261879/large.jpeg",
+          "alt": "Frutos brancos e arredondados da cainca pendem em cachos sob folhas verdes e lisas, com o mato desfocado ao fundo.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/160453786"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os frutos da cainca são carnudos, achatados dos lados e passam do verde ao branco",
+          "resposta": "📚 Fonte: New York Botanical Garden\nhttps://sweetgum.nybg.org/science/vh/monographs-details/?irn=29173\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 Os frutos da cainca são carnudos, achatados dos lados e passam do verde ao branco",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cada fruto mede de 5 a 7 milímetros e é quase redondo. A descrição é do Jardim Botânico de Nova York, feita para a flora das Ilhas Virgens, no Caribe, onde a espécie também ocorre.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cada fruto mede de 5 a 7 milímetros e é quase redondo. A descrição é do Jardim Botânico de Nova York, feita para a flora das Ilhas Virgens, no Caribe, onde a espécie também ocorre.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cada fruto mede de 5 a 7 milímetros e é quase redondo. A descrição é do Jardim Botânico de Nova York, feita para a flora das Ilhas Virgens, no Caribe, onde a espécie também ocorre.\n\n📚 Fontes:\nNew York Botanical Garden: https://sweetgum.nybg.org/science/vh/monographs-details/?irn=29173\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-07",
+      "categoria": "aparencia",
+      "curto": "A cainca pode ser um arbusto que se apoia em outras plantas ou um cipó de até 10 metros",
+      "longo": "É assim que o Jardim Botânico de Nova York descreve a espécie na flora das Ilhas Virgens, no Caribe. No Brasil, a Flora e Funga a registra como arbusto.",
+      "fontes": [
+        {
+          "titulo": "New York Botanical Garden",
+          "url": "https://sweetgum.nybg.org/science/vh/monographs-details/?irn=29173",
+          "trecho": "Scandent shrub or liana to 10 m long",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil – Chiococca alba (L.) Hitchc.",
+          "url": "https://floradobrasil.jbrj.gov.br/FB13856",
+          "trecho": "Forma de vida: Arbusto. Substrato: Terrícola",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha do NYBG e resposta do web service da Flora e Funga do Brasil lidas. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260801869/large.jpg",
+          "alt": "Pequenas flores de cor creme, em forma de sino, agrupadas em cachos entre as folhas verdes de uma cainca.\n\nFoto: Junior França (CC BY), via iNaturalist: https://www.inaturalist.org/observations/151176438"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A cainca pode ser um arbusto que se apoia em outras plantas ou um cipó de até 10 metros",
+          "resposta": "📚 Fonte: New York Botanical Garden\nhttps://sweetgum.nybg.org/science/vh/monographs-details/?irn=29173\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Junior França (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 A cainca pode ser um arbusto que se apoia em outras plantas ou um cipó de até 10 metros",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É assim que o Jardim Botânico de Nova York descreve a espécie na flora das Ilhas Virgens, no Caribe. No Brasil, a Flora e Funga a registra como arbusto.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É assim que o Jardim Botânico de Nova York descreve a espécie na flora das Ilhas Virgens, no Caribe. No Brasil, a Flora e Funga a registra como arbusto.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É assim que o Jardim Botânico de Nova York descreve a espécie na flora das Ilhas Virgens, no Caribe. No Brasil, a Flora e Funga a registra como arbusto.\n\n📚 Fontes:\nNew York Botanical Garden: https://sweetgum.nybg.org/science/vh/monographs-details/?irn=29173\nFlora e Funga do Brasil – Chiococca alba (L.) Hitchc.: https://floradobrasil.jbrj.gov.br/FB13856\n📷 Junior França (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-08",
+      "categoria": "papel-ecologico",
+      "curto": "As folhas da cainca alimentam lagartas de uma borboleta e de uma mariposa na Flórida",
+      "longo": "As espécies são a borboleta Cyclargus thomasi e a mariposa Hemaris diffinis. O registro é da sociedade de plantas nativas da Flórida, nos Estados Unidos, onde a planta também é nativa.",
+      "fontes": [
+        {
+          "titulo": "Florida Native Plant Society",
+          "url": "https://www.fnps.org/plant/chiococca-alba",
+          "trecho": "Larval host for the Miami blue butterfly (Cyclargus thomasi) and Snowberry clearwing moth (Hemaris diffinis)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página da FNPS lida. Dado da Flórida; não achei equivalente para o Brasil. A fonte diz planta hospedeira das larvas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538703910/large.jpg",
+          "alt": "Um ramo de cainca com três frutos brancos maduros e vários ainda verdes. Muitas folhas têm as bordas roídas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/299032184"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As folhas da cainca alimentam lagartas de uma borboleta e de uma mariposa na Flórida",
+          "resposta": "📚 Fonte: Florida Native Plant Society\nhttps://www.fnps.org/plant/chiococca-alba\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 JG (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 As folhas da cainca alimentam lagartas de uma borboleta e de uma mariposa na Flórida",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As espécies são a borboleta Cyclargus thomasi e a mariposa Hemaris diffinis. O registro é da sociedade de plantas nativas da Flórida, nos Estados Unidos, onde a planta também é nativa.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As espécies são a borboleta Cyclargus thomasi e a mariposa Hemaris diffinis. O registro é da sociedade de plantas nativas da Flórida, nos Estados Unidos, onde a planta também é nativa.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As espécies são a borboleta Cyclargus thomasi e a mariposa Hemaris diffinis. O registro é da sociedade de plantas nativas da Flórida, nos Estados Unidos, onde a planta também é nativa.\n\n📚 Fontes:\nFlorida Native Plant Society: https://www.fnps.org/plant/chiococca-alba\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-09",
+      "categoria": "papel-ecologico",
+      "curto": "Aves e outros animais comem os frutos da cainca, segundo registros feitos na Flórida",
+      "longo": "A informação é da sociedade de plantas nativas da Flórida, nos Estados Unidos. A mesma página conta que a planta atrai vários polinizadores.",
+      "fontes": [
+        {
+          "titulo": "Florida Native Plant Society",
+          "url": "https://www.fnps.org/plant/chiococca-alba",
+          "trecho": "Birds and other wildlife consume fruit",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página da FNPS lida. Dado da Flórida; não achei estudo brasileiro sobre quem come os frutos."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621584276/large.jpg",
+          "alt": "Um ramo de cainca com folhas verdes e dois cachos de flores amarelo-claras em forma de sino, viradas para baixo.\n\nFoto: Denis Zabin (CC BY), via iNaturalist: https://www.inaturalist.org/observations/341444648"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Aves e outros animais comem os frutos da cainca, segundo registros feitos na Flórida",
+          "resposta": "📚 Fonte: Florida Native Plant Society\nhttps://www.fnps.org/plant/chiococca-alba\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Denis Zabin (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 Aves e outros animais comem os frutos da cainca, segundo registros feitos na Flórida",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A informação é da sociedade de plantas nativas da Flórida, nos Estados Unidos. A mesma página conta que a planta atrai vários polinizadores.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A informação é da sociedade de plantas nativas da Flórida, nos Estados Unidos. A mesma página conta que a planta atrai vários polinizadores.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A informação é da sociedade de plantas nativas da Flórida, nos Estados Unidos. A mesma página conta que a planta atrai vários polinizadores.\n\n📚 Fontes:\nFlorida Native Plant Society: https://www.fnps.org/plant/chiococca-alba\n📷 Denis Zabin (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-10",
+      "categoria": "habitat",
+      "curto": "A cainca é nativa dos seis biomas terrestres do Brasil, da Amazônia ao Pampa",
+      "longo": "A Flora e Funga do Brasil também registra a espécie na Caatinga, no Cerrado, na Mata Atlântica e no Pantanal. Ela não é exclusiva do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Chiococca alba (L.) Hitchc.",
+          "url": "https://floradobrasil.jbrj.gov.br/FB13856",
+          "trecho": "Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa, Pantanal; Não endemica",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resposta do web service da Flora e Funga do Brasil (FB13856) lida."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277261879/large.jpeg",
+          "alt": "Frutos brancos e arredondados da cainca pendem em cachos sob folhas verdes e lisas, com o mato desfocado ao fundo.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/160453786"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A cainca é nativa dos seis biomas terrestres do Brasil, da Amazônia ao Pampa",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Chiococca alba (L.) Hitchc.\nhttps://floradobrasil.jbrj.gov.br/FB13856\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 A cainca é nativa dos seis biomas terrestres do Brasil, da Amazônia ao Pampa",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil também registra a espécie na Caatinga, no Cerrado, na Mata Atlântica e no Pantanal. Ela não é exclusiva do Brasil.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil também registra a espécie na Caatinga, no Cerrado, na Mata Atlântica e no Pantanal. Ela não é exclusiva do Brasil.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Flora e Funga do Brasil também registra a espécie na Caatinga, no Cerrado, na Mata Atlântica e no Pantanal. Ela não é exclusiva do Brasil.\n\n📚 Fontes:\nFlora e Funga do Brasil – Chiococca alba (L.) Hitchc.: https://floradobrasil.jbrj.gov.br/FB13856\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-11",
+      "categoria": "habitat",
+      "curto": "A mesma cainca vive em restinga, campo rupestre, mata de beira de rio e floresta com araucária",
+      "longo": "A lista de ambientes da Flora e Funga do Brasil inclui ainda campo limpo, cerrado, floresta estacional, floresta ombrófila densa e afloramentos rochosos.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Chiococca alba (L.) Hitchc.",
+          "url": "https://floradobrasil.jbrj.gov.br/FB13856",
+          "trecho": "Campo Limpo, Campo rupestre, Cerrado, Floresta Ciliar, Floresta Ombrófila Mista, Restinga, Vegetação Sobre Afloramentos Rochosos",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resposta do web service da Flora e Funga lida. \"Floresta com araucária\" traduz Floresta Ombrófila Mista. Trecho resumido da lista."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260801869/large.jpg",
+          "alt": "Pequenas flores de cor creme, em forma de sino, agrupadas em cachos entre as folhas verdes de uma cainca.\n\nFoto: Junior França (CC BY), via iNaturalist: https://www.inaturalist.org/observations/151176438"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A mesma cainca vive em restinga, campo rupestre, mata de beira de rio e floresta com araucária",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Chiococca alba (L.) Hitchc.\nhttps://floradobrasil.jbrj.gov.br/FB13856\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Junior França (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 A mesma cainca vive em restinga, campo rupestre, mata de beira de rio e floresta com araucária",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A lista de ambientes da Flora e Funga do Brasil inclui ainda campo limpo, cerrado, floresta estacional, floresta ombrófila densa e afloramentos rochosos.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A lista de ambientes da Flora e Funga do Brasil inclui ainda campo limpo, cerrado, floresta estacional, floresta ombrófila densa e afloramentos rochosos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A lista de ambientes da Flora e Funga do Brasil inclui ainda campo limpo, cerrado, floresta estacional, floresta ombrófila densa e afloramentos rochosos.\n\n📚 Fontes:\nFlora e Funga do Brasil – Chiococca alba (L.) Hitchc.: https://floradobrasil.jbrj.gov.br/FB13856\n📷 Junior França (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-12",
+      "categoria": "curiosidade",
+      "curto": "A cainca já foi classificada como madressilva: seu primeiro nome científico foi Lonicera alba",
+      "longo": "O nome foi dado por Lineu, e o \"L.\" entre parênteses em Chiococca alba (L.) Hitchc. lembra isso. Lonicera é o gênero das madressilvas. Hoje a planta está em Rubiaceae, a família do café.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Chiococca alba (L.) Hitchc.",
+          "url": "https://floradobrasil.jbrj.gov.br/FB13856",
+          "trecho": "Lonicera alba L. (basiônimo); Chiococca alba (L.) Hitchc.; Rubiaceae",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "DNA Research (2020)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7433921/",
+          "trecho": "Chiococca alba (L.) Hitchc. (snowberry), a member of the Rubiaceae",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Basiônimo conferido no web service da Flora e Funga; família conferida também no artigo do genoma."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538703910/large.jpg",
+          "alt": "Um ramo de cainca com três frutos brancos maduros e vários ainda verdes. Muitas folhas têm as bordas roídas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/299032184"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A cainca já foi classificada como madressilva: seu primeiro nome científico foi Lonicera alba",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Chiococca alba (L.) Hitchc.\nhttps://floradobrasil.jbrj.gov.br/FB13856\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 JG (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 A cainca já foi classificada como madressilva: seu primeiro nome científico foi Lonicera alba",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O nome foi dado por Lineu, e o \"L.\" entre parênteses em Chiococca alba (L.) Hitchc. lembra isso. Lonicera é o gênero das madressilvas. Hoje a planta está em Rubiaceae, a família do café.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O nome foi dado por Lineu, e o \"L.\" entre parênteses em Chiococca alba (L.) Hitchc. lembra isso. Lonicera é o gênero das madressilvas. Hoje a planta está em Rubiaceae, a família do café.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O nome foi dado por Lineu, e o \"L.\" entre parênteses em Chiococca alba (L.) Hitchc. lembra isso. Lonicera é o gênero das madressilvas. Hoje a planta está em Rubiaceae, a família do café.\n\n📚 Fontes:\nFlora e Funga do Brasil – Chiococca alba (L.) Hitchc.: https://floradobrasil.jbrj.gov.br/FB13856\nDNA Research (2020): https://pmc.ncbi.nlm.nih.gov/articles/PMC7433921/\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-13",
+      "categoria": "curiosidade",
+      "curto": "As flores da cainca nascem brancas e sem cheiro, depois amarelam e ficam perfumadas",
+      "longo": "A descrição está num manual de farmácia dos Estados Unidos de 1898. Um estudo brasileiro de 2008 encontrou regiões que produzem odor na flor, sobretudo nos lobos da corola.",
+      "fontes": [
+        {
+          "titulo": "King's American Dispensatory (1898)",
+          "url": "https://www.henriettes-herb.com/eclectic/kings/chiococca.html",
+          "trecho": "The flowers are white, without odor, but subsequently become yellowish and redolent",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Revista Brasileira de Botânica (2008)",
+          "url": "https://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en",
+          "trecho": "especially by the corolla lobes",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Manual de 1898 lido no site Henriette's Herbal; produção de odor conferida nos resultados do artigo na SciELO."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621584276/large.jpg",
+          "alt": "Um ramo de cainca com folhas verdes e dois cachos de flores amarelo-claras em forma de sino, viradas para baixo.\n\nFoto: Denis Zabin (CC BY), via iNaturalist: https://www.inaturalist.org/observations/341444648"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As flores da cainca nascem brancas e sem cheiro, depois amarelam e ficam perfumadas",
+          "resposta": "📚 Fonte: King's American Dispensatory (1898)\nhttps://www.henriettes-herb.com/eclectic/kings/chiococca.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Denis Zabin (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 As flores da cainca nascem brancas e sem cheiro, depois amarelam e ficam perfumadas",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A descrição está num manual de farmácia dos Estados Unidos de 1898. Um estudo brasileiro de 2008 encontrou regiões que produzem odor na flor, sobretudo nos lobos da corola.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A descrição está num manual de farmácia dos Estados Unidos de 1898. Um estudo brasileiro de 2008 encontrou regiões que produzem odor na flor, sobretudo nos lobos da corola.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A descrição está num manual de farmácia dos Estados Unidos de 1898. Um estudo brasileiro de 2008 encontrou regiões que produzem odor na flor, sobretudo nos lobos da corola.\n\n📚 Fontes:\nKing's American Dispensatory (1898): https://www.henriettes-herb.com/eclectic/kings/chiococca.html\nRevista Brasileira de Botânica (2008): https://www.scielo.br/j/rbb/a/GZH6J9b7HmnBzbpdPWmdxxc/?lang=en\n📷 Denis Zabin (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-14",
+      "categoria": "cultura",
+      "curto": "O naturalista Langsdorff percorreu o Brasil no século 19 e ficou impressionado com a cainca",
+      "longo": "Segundo a UFMG, o Barão de Langsdorff se admirou com o uso da planta em problemas de saúde das mulheres. É um registro histórico, não uma recomendação: a própria UFMG diz que a cainca é muito pouco estudada.",
+      "fontes": [
+        {
+          "titulo": "UFMG – Planta do mês: cainca",
+          "url": "https://www.ufmg.br/mhnjb/ceplamt/plantadomes/fevereiro-de-2019-cainca/",
+          "trecho": "ficou impressionado com a eficácia da planta para a resolução de vários problemas de saúde das mulheres",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do CEPLAMT/UFMG lida. Uso só como registro histórico. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277261879/large.jpeg",
+          "alt": "Frutos brancos e arredondados da cainca pendem em cachos sob folhas verdes e lisas, com o mato desfocado ao fundo.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/160453786"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O naturalista Langsdorff percorreu o Brasil no século 19 e ficou impressionado com a cainca",
+          "resposta": "📚 Fonte: UFMG – Planta do mês: cainca\nhttps://www.ufmg.br/mhnjb/ceplamt/plantadomes/fevereiro-de-2019-cainca/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 O naturalista Langsdorff percorreu o Brasil no século 19 e ficou impressionado com a cainca",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Segundo a UFMG, o Barão de Langsdorff se admirou com o uso da planta em problemas de saúde das mulheres. É um registro histórico, não uma recomendação: a própria UFMG diz que a cainca é muito pouco estudada.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Segundo a UFMG, o Barão de Langsdorff se admirou com o uso da planta em problemas de saúde das mulheres. É um registro histórico, não uma recomendação: a própria UFMG diz que a cainca é muito pouco estudada.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Segundo a UFMG, o Barão de Langsdorff se admirou com o uso da planta em problemas de saúde das mulheres. É um registro histórico, não uma recomendação: a própria UFMG diz que a cainca é muito pouco estudada.\n\n📚 Fontes:\nUFMG – Planta do mês: cainca: https://www.ufmg.br/mhnjb/ceplamt/plantadomes/fevereiro-de-2019-cainca/\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-15",
+      "categoria": "cultura",
+      "curto": "Um manual de farmácia dos EUA de 1898 já registrava o nome brasileiro da cainca: raiz-preta",
+      "longo": "O livro escreveu \"raiz pretta\" e traduziu como \"black root\". Também contou que, no Brasil, a raiz era usada contra picada de cobra, uso tradicional sem comprovação, e avisou que doses grandes causam efeitos violentos.",
+      "fontes": [
+        {
+          "titulo": "King's American Dispensatory (1898)",
+          "url": "https://www.henriettes-herb.com/eclectic/kings/chiococca.html",
+          "trecho": "In Brazil the root is known as \"raiz pretta\" (black root)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Manual de 1898 lido no site Henriette's Herbal. \"Sem comprovação\" é ressalva minha: em caso de picada, o tratamento é o soro."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260801869/large.jpg",
+          "alt": "Pequenas flores de cor creme, em forma de sino, agrupadas em cachos entre as folhas verdes de uma cainca.\n\nFoto: Junior França (CC BY), via iNaturalist: https://www.inaturalist.org/observations/151176438"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Um manual de farmácia dos EUA de 1898 já registrava o nome brasileiro da cainca: raiz-preta",
+          "resposta": "📚 Fonte: King's American Dispensatory (1898)\nhttps://www.henriettes-herb.com/eclectic/kings/chiococca.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Junior França (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 Um manual de farmácia dos EUA de 1898 já registrava o nome brasileiro da cainca: raiz-preta",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O livro escreveu \"raiz pretta\" e traduziu como \"black root\". Também contou que, no Brasil, a raiz era usada contra picada de cobra, uso tradicional sem comprovação, e avisou que doses grandes causam efeitos violentos.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O livro escreveu \"raiz pretta\" e traduziu como \"black root\". Também contou que, no Brasil, a raiz era usada contra picada de cobra, uso tradicional sem comprovação, e avisou que doses grandes causam efeitos violentos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O livro escreveu \"raiz pretta\" e traduziu como \"black root\". Também contou que, no Brasil, a raiz era usada contra picada de cobra, uso tradicional sem comprovação, e avisou que doses grandes causam efeitos violentos.\n\n📚 Fontes:\nKing's American Dispensatory (1898): https://www.henriettes-herb.com/eclectic/kings/chiococca.html\n📷 Junior França (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-16",
+      "categoria": "cultura",
+      "curto": "Cainca, cipó-cruz, quina-preta e raiz-preta são nomes populares da mesma planta",
+      "longo": "Os nomes foram reunidos pelo centro de plantas medicinais da UFMG. A instituição conta que as raízes já tiveram grande reputação na medicina tradicional como \"depurativas do sangue\".",
+      "fontes": [
+        {
+          "titulo": "UFMG – Planta do mês: cainca",
+          "url": "https://www.ufmg.br/mhnjb/ceplamt/plantadomes/fevereiro-de-2019-cainca/",
+          "trecho": "já tiveram grande reputação na medicina tradicional como “depurativas do sangue”",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Página do CEPLAMT/UFMG lida. Uso citado só como tradicional."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538703910/large.jpg",
+          "alt": "Um ramo de cainca com três frutos brancos maduros e vários ainda verdes. Muitas folhas têm as bordas roídas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/299032184"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cainca, cipó-cruz, quina-preta e raiz-preta são nomes populares da mesma planta",
+          "resposta": "📚 Fonte: UFMG – Planta do mês: cainca\nhttps://www.ufmg.br/mhnjb/ceplamt/plantadomes/fevereiro-de-2019-cainca/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 JG (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 Cainca, cipó-cruz, quina-preta e raiz-preta são nomes populares da mesma planta",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os nomes foram reunidos pelo centro de plantas medicinais da UFMG. A instituição conta que as raízes já tiveram grande reputação na medicina tradicional como \"depurativas do sangue\".",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os nomes foram reunidos pelo centro de plantas medicinais da UFMG. A instituição conta que as raízes já tiveram grande reputação na medicina tradicional como \"depurativas do sangue\".\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os nomes foram reunidos pelo centro de plantas medicinais da UFMG. A instituição conta que as raízes já tiveram grande reputação na medicina tradicional como \"depurativas do sangue\".\n\n📚 Fontes:\nUFMG – Planta do mês: cainca: https://www.ufmg.br/mhnjb/ceplamt/plantadomes/fevereiro-de-2019-cainca/\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-17",
+      "categoria": "ciencia",
+      "curto": "Em laboratório, extratos da raiz da cainca frearam os vírus chikungunya e mayaro",
+      "longo": "Os dois extratos testados inibiram mais de 70% da atividade dos vírus em células cultivadas. É um resultado inicial, feito só em laboratório e por computador, sem teste em pessoas.",
+      "fontes": [
+        {
+          "titulo": "International Journal of Molecular Sciences (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11546558/",
+          "trecho": "both extracts inhibited over 70% of activity against CHIKV and MAYV at a concentration of 60 µg/mL",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo lido no Europe PMC; ensaio in vitro com células Vero. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621584276/large.jpg",
+          "alt": "Um ramo de cainca com folhas verdes e dois cachos de flores amarelo-claras em forma de sino, viradas para baixo.\n\nFoto: Denis Zabin (CC BY), via iNaturalist: https://www.inaturalist.org/observations/341444648"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em laboratório, extratos da raiz da cainca frearam os vírus chikungunya e mayaro",
+          "resposta": "📚 Fonte: International Journal of Molecular Sciences (2024)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11546558/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Denis Zabin (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 Em laboratório, extratos da raiz da cainca frearam os vírus chikungunya e mayaro",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os dois extratos testados inibiram mais de 70% da atividade dos vírus em células cultivadas. É um resultado inicial, feito só em laboratório e por computador, sem teste em pessoas.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os dois extratos testados inibiram mais de 70% da atividade dos vírus em células cultivadas. É um resultado inicial, feito só em laboratório e por computador, sem teste em pessoas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os dois extratos testados inibiram mais de 70% da atividade dos vírus em células cultivadas. É um resultado inicial, feito só em laboratório e por computador, sem teste em pessoas.\n\n📚 Fontes:\nInternational Journal of Molecular Sciences (2024): https://pmc.ncbi.nlm.nih.gov/articles/PMC11546558/\n📷 Denis Zabin (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-18",
+      "categoria": "ciencia",
+      "curto": "Extratos da cainca mataram larvas do mosquito da dengue e pouparam um inseto que caça essas larvas",
+      "longo": "O inseto poupado é a barata-d’água Belostoma anurum. Os extratos não mataram as ninfas dela nem atrapalharam a caça às larvas do Aedes aegypti. O teste foi feito em laboratório.",
+      "fontes": [
+        {
+          "titulo": "Plants (2022)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9735851/",
+          "trecho": "without killing or affecting the abilities of B. anurum to prey upon mosquito larvae",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo lido no Europe PMC. \"Barata-d’água\" é o nome popular do gênero Belostoma, acrescentado por mim."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277261879/large.jpeg",
+          "alt": "Frutos brancos e arredondados da cainca pendem em cachos sob folhas verdes e lisas, com o mato desfocado ao fundo.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/160453786"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Extratos da cainca mataram larvas do mosquito da dengue e pouparam um inseto que caça essas larvas",
+          "resposta": "📚 Fonte: Plants (2022)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9735851/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 Extratos da cainca mataram larvas do mosquito da dengue e pouparam um inseto que caça essas larvas",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O inseto poupado é a barata-d’água Belostoma anurum. Os extratos não mataram as ninfas dela nem atrapalharam a caça às larvas do Aedes aegypti. O teste foi feito em laboratório.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O inseto poupado é a barata-d’água Belostoma anurum. Os extratos não mataram as ninfas dela nem atrapalharam a caça às larvas do Aedes aegypti. O teste foi feito em laboratório.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O inseto poupado é a barata-d’água Belostoma anurum. Os extratos não mataram as ninfas dela nem atrapalharam a caça às larvas do Aedes aegypti. O teste foi feito em laboratório.\n\n📚 Fontes:\nPlants (2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC9735851/\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-19",
+      "categoria": "ciencia",
+      "curto": "Uma substância da cainca foi recriada do zero em laboratório para estudar vacinas",
+      "longo": "É a chiococcasaponina I, que ajuda a reforçar a resposta de uma vacina. A primeira síntese completa saiu em 2026 e, em camundongos, a versão sintética funcionou como adjuvante. O resultado ainda não vale para pessoas.",
+      "fontes": [
+        {
+          "titulo": "The Journal of Organic Chemistry (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43063321/",
+          "trecho": "The first total synthesis of chiococcasaponin I (1), a 3,28-bidesmosidic oleanane-type triterpenoid saponin from Chiococca alba, is reported",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo lido no PubMed/Europe PMC. A síntese parte do ácido oleanólico, vendido comercialmente. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260801869/large.jpg",
+          "alt": "Pequenas flores de cor creme, em forma de sino, agrupadas em cachos entre as folhas verdes de uma cainca.\n\nFoto: Junior França (CC BY), via iNaturalist: https://www.inaturalist.org/observations/151176438"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Uma substância da cainca foi recriada do zero em laboratório para estudar vacinas",
+          "resposta": "📚 Fonte: The Journal of Organic Chemistry (2026)\nhttps://pubmed.ncbi.nlm.nih.gov/43063321/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 Junior França (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 Uma substância da cainca foi recriada do zero em laboratório para estudar vacinas",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É a chiococcasaponina I, que ajuda a reforçar a resposta de uma vacina. A primeira síntese completa saiu em 2026 e, em camundongos, a versão sintética funcionou como adjuvante. O resultado ainda não vale para pessoas.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É a chiococcasaponina I, que ajuda a reforçar a resposta de uma vacina. A primeira síntese completa saiu em 2026 e, em camundongos, a versão sintética funcionou como adjuvante. O resultado ainda não vale para pessoas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 É a chiococcasaponina I, que ajuda a reforçar a resposta de uma vacina. A primeira síntese completa saiu em 2026 e, em camundongos, a versão sintética funcionou como adjuvante. O resultado ainda não vale para pessoas.\n\n📚 Fontes:\nThe Journal of Organic Chemistry (2026): https://pubmed.ncbi.nlm.nih.gov/43063321/\n📷 Junior França (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "cainca-20",
+      "categoria": "conservacao",
+      "curto": "Uma parente da cainca, a Chiococca insularis, está Criticamente em Perigo no Brasil",
+      "longo": "A Chiococca insularis aparece com a sigla CR na lista nacional de flora ameaçada de 2026. A cainca, do mesmo gênero, não está nessa lista.",
+      "fontes": [
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf",
+          "trecho": "Rubiaceae Chiococca insularis CR",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto da portaria pesquisado: o único Chiococca listado é C. insularis."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538703910/large.jpg",
+          "alt": "Um ramo de cainca com três frutos brancos maduros e vários ainda verdes. Muitas folhas têm as bordas roídas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/299032184"
+        },
+        "bluesky": {
+          "principal": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Uma parente da cainca, a Chiococca insularis, está Criticamente em Perigo no Brasil",
+          "resposta": "📚 Fonte: Portaria GM/MMA 1.783/2026\nhttps://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/127936\n📷 JG (CC BY)"
+        },
+        "x": "🌿 Cainca (Chiococca alba)\n\n💡 Uma parente da cainca, a Chiococca insularis, está Criticamente em Perigo no Brasil",
+        "threads": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Chiococca insularis aparece com a sigla CR na lista nacional de flora ameaçada de 2026. A cainca, do mesmo gênero, não está nessa lista.",
+        "mastodon": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Chiococca insularis aparece com a sigla CR na lista nacional de flora ameaçada de 2026. A cainca, do mesmo gênero, não está nessa lista.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌿 Cainca\n🔬 Chiococca alba\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Chiococca insularis aparece com a sigla CR na lista nacional de flora ameaçada de 2026. A cainca, do mesmo gênero, não está nessa lista.\n\n📚 Fontes:\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 127936,
+  "ids": {
+    "jbrj": "13856",
+    "inaturalist": 127936,
+    "wikidata": "Q5101397"
+  }
+}

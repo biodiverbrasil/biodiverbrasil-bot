@@ -1,0 +1,803 @@
+{
+  "id": "arapua-guianae",
+  "nome": "arapuá",
+  "artigo": "a",
+  "cientifico": "Trigona guianae",
+  "grupo": "inseto",
+  "emoji": "🐝",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "mel-de-cachorro",
+    "cu-de-vaca-vermelha"
+  ],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "LC no Livro Vermelho do ICMBio (cópia local da lista do SiBBr, ano 2014). O nome não aparece no texto da Portaria MMA 1.704/2026. Bioma: só Amazônia, onde estão os estudos lidos; o guia do Mamirauá lista também CE, PB, MA, MT e TO, mas o Catálogo Moure diz que parte dos registros do Nordeste é provavelmente de uma espécie nova. Por isso não usei os estudos do Maranhão. Também não usei o relato do guia sobre os Kayapó (\"pyka-kam\"), que o Catálogo Moure corrige para Trigona recursa."
+  },
+  "inaturalist_taxon_id": 1051415,
+  "nomes_indigenas": [
+    {
+      "nome": "txashkû taxipa",
+      "povo": "Kaxinawá",
+      "fontes": [
+        {
+          "titulo": "Catálogo Moure",
+          "url": "https://moure.cria.org.br/catalogue?id=118083",
+          "trecho": "Kaxinawá indians, folk name: \"txashkû taxipa\", \"cu-de-vaca-vermelha\"",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Nome lido no Catálogo Moure, que cita o trabalho original."
+      }
+    },
+    {
+      "nome": "djô",
+      "povo": "Kayapó",
+      "fontes": [
+        {
+          "titulo": "Catálogo Moure",
+          "url": "https://moure.cria.org.br/catalogue?id=118083",
+          "trecho": "Kayapó indians, nesting site: in termite hills, folk name: \"djô\"",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Nome lido no Catálogo Moure, que cita o trabalho original."
+      }
+    }
+  ],
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545888837/large.jpg",
+      "autor": "Luan Mazzeo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/302891528",
+      "largura": 2048,
+      "altura": 2048,
+      "descricao": "Uma abelha preta de asas escuras agarrada a um botão de flor verde, vista de lado. O olho é grande e avermelhado, e o fundo é verde-escuro desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451143113/large.jpeg",
+      "autor": "Carlos Alexandre Mattos Raposo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/252062326",
+      "largura": 1677,
+      "altura": 1118,
+      "descricao": "Uma abelha preta sobre um caule verde, com a cabeça junto a um botão de flor claro e arroxeado. As asas são escuras na base e mais transparentes na ponta."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60802327/large.jpg",
+      "autor": "Carlos Otávio Gussoni",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/38273104",
+      "largura": 2048,
+      "altura": 1463,
+      "descricao": "A entrada de um ninho de abelhas no chão: uma abertura larga e escura, com borda irregular de grãos avermelhados e esverdeados. Em volta há terra, folhas verdes e palha seca."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "alimentacao",
+      "curto": "Na Amazônia, esta arapuá foi vista lambendo a massa de esporos de um fungo.",
+      "longo": "O fungo era do gênero Phallus. Os pesquisadores concluíram que as abelhas usam os esporos como complemento da dieta e que talvez ajudem a espalhá-los pelas fezes, se eles saírem inteiros.",
+      "fontes": [
+        {
+          "titulo": "Rev. Brasileira de Zoologia (Oliveira & Morato, 2000)",
+          "url": "https://www.scielo.br/j/rbzool/a/LbnkpJNG7hZn8mnYSGZvJmn/?lang=en",
+          "trecho": "The workers licked the fungi gleba, a mucilaginous mass of spores covering the pileum",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "de T. guianae (identificada como T. fulviventris Guérin, 1844) pousando sobre a estrutura reprodutora do fungo Phallus sp.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O artigo usa o nome T. fulviventris; o guia do Mamirauá esclarece que era T. guianae."
+      },
+      "id": "arapua-guianae-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545888837/large.jpg",
+          "alt": "Uma abelha preta de asas escuras agarrada a um botão de flor verde, vista de lado. O olho é grande e avermelhado, e o fundo é verde-escuro desfocado.\n\nFoto: Luan Mazzeo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/302891528"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Amazônia, esta arapuá foi vista lambendo a massa de esporos de um fungo.",
+          "resposta": "📚 Fonte: Rev. Brasileira de Zoologia (Oliveira & Morato, 2000)\nhttps://www.scielo.br/j/rbzool/a/LbnkpJNG7hZn8mnYSGZvJmn/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Luan Mazzeo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Na Amazônia, esta arapuá foi vista lambendo a massa de esporos de um fungo.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O fungo era do gênero Phallus. Os pesquisadores concluíram que as abelhas usam os esporos como complemento da dieta e que talvez ajudem a espalhá-los pelas fezes, se eles saírem inteiros.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O fungo era do gênero Phallus. Os pesquisadores concluíram que as abelhas usam os esporos como complemento da dieta e que talvez ajudem a espalhá-los pelas fezes, se eles saírem inteiros.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O fungo era do gênero Phallus. Os pesquisadores concluíram que as abelhas usam os esporos como complemento da dieta e que talvez ajudem a espalhá-los pelas fezes, se eles saírem inteiros.\n\n📚 Fontes:\nRev. Brasileira de Zoologia (Oliveira & Morato, 2000): https://www.scielo.br/j/rbzool/a/LbnkpJNG7hZn8mnYSGZvJmn/?lang=en\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n📷 Luan Mazzeo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Esta arapuá solta o pólen de certas flores fazendo a flor vibrar.",
+      "longo": "No Suriname, ela foi apontada como uma das poucas espécies capazes de aproveitar flores de Solanum, o gênero da berinjela. Ela vibra as asas para soltar o pólen.",
+      "fontes": [
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "uma das poucas espécies capazes de visitar as flores do gênero Solanum sp. (Solanaceae), pois conseguem afrouxar o pólen dos seus estames através da vibração das asas",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Catálogo Moure",
+          "url": "https://moure.cria.org.br/catalogue?id=118083",
+          "trecho": "Solanum melongena (Solanaceae)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Engel & Dingemans-Bakels 1980, citado no guia do Mamirauá. | validador: conferido na fonte (atômico)"
+      },
+      "id": "arapua-guianae-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451143113/large.jpeg",
+          "alt": "Uma abelha preta sobre um caule verde, com a cabeça junto a um botão de flor claro e arroxeado. As asas são escuras na base e mais transparentes na ponta.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/252062326"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esta arapuá solta o pólen de certas flores fazendo a flor vibrar.",
+          "resposta": "📚 Fonte: Instituto Mamirauá – Guia das abelhas sem ferrão\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Esta arapuá solta o pólen de certas flores fazendo a flor vibrar.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Suriname, ela foi apontada como uma das poucas espécies capazes de aproveitar flores de Solanum, o gênero da berinjela. Ela vibra as asas para soltar o pólen.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Suriname, ela foi apontada como uma das poucas espécies capazes de aproveitar flores de Solanum, o gênero da berinjela. Ela vibra as asas para soltar o pólen.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Suriname, ela foi apontada como uma das poucas espécies capazes de aproveitar flores de Solanum, o gênero da berinjela. Ela vibra as asas para soltar o pólen.\n\n📚 Fontes:\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\nCatálogo Moure: https://moure.cria.org.br/catalogue?id=118083\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Em igapós da Amazônia, esta arapuá já foi achada em cupinzeiros a 6 ou 7 metros de altura, rente à água da cheia.",
+      "longo": "Igapó é a floresta que passa parte do ano alagada. A espécie também faz ninhos subterrâneos, sob troncos vivos ou mortos.",
+      "fontes": [
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "estudou ninhos desta espécie em termiteiros arbóreos a 6-7,0 m de altura, em igapó, junto ao nível das águas na cheia",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "Constroem ninhos subterrâneos sob troncos vivos ou mortos, termiteiros e outras cavidades",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Camargo 1994, citado no guia. | validador: conferido na fonte (atômico)"
+      },
+      "id": "arapua-guianae-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60802327/large.jpg",
+          "alt": "A entrada de um ninho de abelhas no chão: uma abertura larga e escura, com borda irregular de grãos avermelhados e esverdeados. Em volta há terra, folhas verdes e palha seca.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38273104"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em igapós da Amazônia, esta arapuá já foi achada em cupinzeiros a 6 ou 7 metros de altura, rente à água da cheia.",
+          "resposta": "📚 Fonte: Instituto Mamirauá – Guia das abelhas sem ferrão\nhttps://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Em igapós da Amazônia, esta arapuá já foi achada em cupinzeiros a 6 ou 7 metros de altura, rente à água da cheia.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Igapó é a floresta que passa parte do ano alagada. A espécie também faz ninhos subterrâneos, sob troncos vivos ou mortos.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Igapó é a floresta que passa parte do ano alagada. A espécie também faz ninhos subterrâneos, sob troncos vivos ou mortos.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Igapó é a floresta que passa parte do ano alagada. A espécie também faz ninhos subterrâneos, sob troncos vivos ou mortos.\n\n📚 Fontes:\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Esta arapuá recolhe pólen de pupunha no chão, num tapete branco de flores caídas.",
+      "longo": "O comportamento foi observado na Amazônia Central, junto com outras duas abelhas do mesmo gênero. As flores masculinas da palmeira caem e se acumulam na base da planta.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (Marques-Souza et al., 1996)",
+          "url": "https://tropicalstudies.org/rbt/attachments/volumes/vol44-2A/24_Marques_Trigona_williana.pdf",
+          "trecho": "collected pollen from a dense white carpet of male flowers fallen on the ground at the base of the plant",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "No artigo aparece como T. fulviventris guianae, nome antigo da espécie (Catálogo Moure)."
+      },
+      "id": "arapua-guianae-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545888837/large.jpg",
+          "alt": "Uma abelha preta de asas escuras agarrada a um botão de flor verde, vista de lado. O olho é grande e avermelhado, e o fundo é verde-escuro desfocado.\n\nFoto: Luan Mazzeo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/302891528"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esta arapuá recolhe pólen de pupunha no chão, num tapete branco de flores caídas.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (Marques-Souza et al., 1996)\nhttps://tropicalstudies.org/rbt/attachments/volumes/vol44-2A/24_Marques_Trigona_williana.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Luan Mazzeo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Esta arapuá recolhe pólen de pupunha no chão, num tapete branco de flores caídas.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento foi observado na Amazônia Central, junto com outras duas abelhas do mesmo gênero. As flores masculinas da palmeira caem e se acumulam na base da planta.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento foi observado na Amazônia Central, junto com outras duas abelhas do mesmo gênero. As flores masculinas da palmeira caem e se acumulam na base da planta.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento foi observado na Amazônia Central, junto com outras duas abelhas do mesmo gênero. As flores masculinas da palmeira caem e se acumulam na base da planta.\n\n📚 Fontes:\nRevista de Biología Tropical (Marques-Souza et al., 1996): https://tropicalstudies.org/rbt/attachments/volumes/vol44-2A/24_Marques_Trigona_williana.pdf\n📷 Luan Mazzeo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Num estudo com guaraná em Manaus, esta arapuá foi a abelha nativa que visitou mais espécies de plantas: 13.",
+      "longo": "Ela somou 12,5% das abelhas registradas e ficou atrás só da abelha-do-mel (Apis mellifera). Mas o pólen que carregava vinha de só cinco plantas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – pólen e abelhas do guaranazeiro (Krug)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1122720/1/Atlas-of-pollen-and-plants-used-by-bees-Krug.pdf",
+          "trecho": "Of the native bee species, Trigona guianae was the one that interacted most with different species of flowering plants (N = 13)",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Embrapa – pólen e abelhas do guaranazeiro (Krug)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1122720/1/Atlas-of-pollen-and-plants-used-by-bees-Krug.pdf",
+          "trecho": "Apis mellifera (46%), Trigona guianae (12.5%)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Embrapa; o pólen de 5 plantas também está no texto. | validador: 12,5% é a abundância das abelhas, não das interações"
+      },
+      "id": "arapua-guianae-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451143113/large.jpeg",
+          "alt": "Uma abelha preta sobre um caule verde, com a cabeça junto a um botão de flor claro e arroxeado. As asas são escuras na base e mais transparentes na ponta.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/252062326"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo com guaraná em Manaus, esta arapuá foi a abelha nativa que visitou mais espécies de plantas: 13.",
+          "resposta": "📚 Fonte: Embrapa – pólen e abelhas do guaranazeiro (Krug)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1122720/1/Atlas-of-pollen-and-plants-used-by-bees-Krug.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Num estudo com guaraná em Manaus, esta arapuá foi a abelha nativa que visitou mais espécies de plantas: 13.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela somou 12,5% das abelhas registradas e ficou atrás só da abelha-do-mel (Apis mellifera). Mas o pólen que carregava vinha de só cinco plantas.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela somou 12,5% das abelhas registradas e ficou atrás só da abelha-do-mel (Apis mellifera). Mas o pólen que carregava vinha de só cinco plantas.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela somou 12,5% das abelhas registradas e ficou atrás só da abelha-do-mel (Apis mellifera). Mas o pólen que carregava vinha de só cinco plantas.\n\n📚 Fontes:\nEmbrapa – pólen e abelhas do guaranazeiro (Krug): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1122720/1/Atlas-of-pollen-and-plants-used-by-bees-Krug.pdf\nEmbrapa – pólen e abelhas do guaranazeiro (Krug): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1122720/1/Atlas-of-pollen-and-plants-used-by-bees-Krug.pdf\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Um dos nomes populares desta arapuá é mel-de-cachorro, por causa da baixa qualidade do mel.",
+      "longo": "A explicação está num estudo de 1948 citado pelo guia de abelhas do Instituto Mamirauá.",
+      "fontes": [
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "indica que o nome mel-de-cachorro se deve à baixa qualidade do mel dessa espécie",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Schwarz 1948, citado no guia."
+      },
+      "id": "arapua-guianae-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60802327/large.jpg",
+          "alt": "A entrada de um ninho de abelhas no chão: uma abertura larga e escura, com borda irregular de grãos avermelhados e esverdeados. Em volta há terra, folhas verdes e palha seca.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38273104"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um dos nomes populares desta arapuá é mel-de-cachorro, por causa da baixa qualidade do mel.",
+          "resposta": "📚 Fonte: Instituto Mamirauá – Guia das abelhas sem ferrão\nhttps://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Um dos nomes populares desta arapuá é mel-de-cachorro, por causa da baixa qualidade do mel.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A explicação está num estudo de 1948 citado pelo guia de abelhas do Instituto Mamirauá.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A explicação está num estudo de 1948 citado pelo guia de abelhas do Instituto Mamirauá.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A explicação está num estudo de 1948 citado pelo guia de abelhas do Instituto Mamirauá.\n\n📚 Fontes:\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Entre as abelhas do gênero Trigona, só nesta foi observado o uso extenso de terra na construção do ninho.",
+      "longo": "A conclusão é de um estudo de 2008 que comparou os ninhos e o parentesco das espécies do gênero.",
+      "fontes": [
+        {
+          "titulo": "Apidologie (Rasmussen & Camargo, 2008)",
+          "url": "https://www.life.illinois.edu/scameron/publications/pdfs/m07117.pdf",
+          "trecho": "The extensive use of soil has only been observed in nests of T. guianae",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rasmussen & Camargo 2008; outras espécies têm relatos de terra só no invólucro externo."
+      },
+      "id": "arapua-guianae-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545888837/large.jpg",
+          "alt": "Uma abelha preta de asas escuras agarrada a um botão de flor verde, vista de lado. O olho é grande e avermelhado, e o fundo é verde-escuro desfocado.\n\nFoto: Luan Mazzeo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/302891528"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre as abelhas do gênero Trigona, só nesta foi observado o uso extenso de terra na construção do ninho.",
+          "resposta": "📚 Fonte: Apidologie (Rasmussen & Camargo, 2008)\nhttps://www.life.illinois.edu/scameron/publications/pdfs/m07117.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Luan Mazzeo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Entre as abelhas do gênero Trigona, só nesta foi observado o uso extenso de terra na construção do ninho.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um estudo de 2008 que comparou os ninhos e o parentesco das espécies do gênero.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um estudo de 2008 que comparou os ninhos e o parentesco das espécies do gênero.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de um estudo de 2008 que comparou os ninhos e o parentesco das espécies do gênero.\n\n📚 Fontes:\nApidologie (Rasmussen & Camargo, 2008): https://www.life.illinois.edu/scameron/publications/pdfs/m07117.pdf\n📷 Luan Mazzeo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Esta arapuá foi vista coletando barro na beira de um igarapé, numa reserva do Amazonas.",
+      "longo": "O registro foi feito na Reserva Amanã. Em outro estudo, cientistas observaram que os ninhos da espécie levam bastante terra.",
+      "fontes": [
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "A espécie também foi encontrada coletando barro na beira do Igarapé do Baré",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Apidologie (Rasmussen & Camargo, 2008)",
+          "url": "https://www.life.illinois.edu/scameron/publications/pdfs/m07117.pdf",
+          "trecho": "The extensive use of soil has only been observed in nests of T. guianae",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Guia do Mamirauá, dado próprio das autoras e autores."
+      },
+      "id": "arapua-guianae-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451143113/large.jpeg",
+          "alt": "Uma abelha preta sobre um caule verde, com a cabeça junto a um botão de flor claro e arroxeado. As asas são escuras na base e mais transparentes na ponta.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/252062326"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esta arapuá foi vista coletando barro na beira de um igarapé, numa reserva do Amazonas.",
+          "resposta": "📚 Fonte: Instituto Mamirauá – Guia das abelhas sem ferrão\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Esta arapuá foi vista coletando barro na beira de um igarapé, numa reserva do Amazonas.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro foi feito na Reserva Amanã. Em outro estudo, cientistas observaram que os ninhos da espécie levam bastante terra.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro foi feito na Reserva Amanã. Em outro estudo, cientistas observaram que os ninhos da espécie levam bastante terra.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro foi feito na Reserva Amanã. Em outro estudo, cientistas observaram que os ninhos da espécie levam bastante terra.\n\n📚 Fontes:\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\nApidologie (Rasmussen & Camargo, 2008): https://www.life.illinois.edu/scameron/publications/pdfs/m07117.pdf\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Perto de Manaus, esta arapuá foi achada na mata e em fragmentos de só 1 hectare, mas não na área desmatada.",
+      "longo": "O estudo comparou a mata contínua com fragmentos de 1, 10 e 100 hectares.",
+      "fontes": [
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "encontrada tanto na mata contínua, como em fragmentos florestais de 1 ha, 10 ha e 100 ha (apenas não foi encontrada em área desmatada)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Oliveira et al. 1995, citado no guia. LC no Livro Vermelho do ICMBio (via SiBBr)."
+      },
+      "id": "arapua-guianae-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60802327/large.jpg",
+          "alt": "A entrada de um ninho de abelhas no chão: uma abertura larga e escura, com borda irregular de grãos avermelhados e esverdeados. Em volta há terra, folhas verdes e palha seca.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38273104"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Perto de Manaus, esta arapuá foi achada na mata e em fragmentos de só 1 hectare, mas não na área desmatada.",
+          "resposta": "📚 Fonte: Instituto Mamirauá – Guia das abelhas sem ferrão\nhttps://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Perto de Manaus, esta arapuá foi achada na mata e em fragmentos de só 1 hectare, mas não na área desmatada.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou a mata contínua com fragmentos de 1, 10 e 100 hectares.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou a mata contínua com fragmentos de 1, 10 e 100 hectares.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou a mata contínua com fragmentos de 1, 10 e 100 hectares.\n\n📚 Fontes:\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Esta arapuá mede cerca de 5,6 milímetros e tem o corpo quase todo preto, com o abdome castanho.",
+      "longo": "Os dois primeiros segmentos do abdome são mais claros. As asas da frente medem quase 6 milímetros.",
+      "fontes": [
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "com comprimento total aproximado em torno de 5,65 mm",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "abdome castanho, os dois primeiro segmentos mais claros",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Descrição da operária no guia. | validador: conferido na fonte (atômico)"
+      },
+      "id": "arapua-guianae-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545888837/large.jpg",
+          "alt": "Uma abelha preta de asas escuras agarrada a um botão de flor verde, vista de lado. O olho é grande e avermelhado, e o fundo é verde-escuro desfocado.\n\nFoto: Luan Mazzeo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/302891528"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esta arapuá mede cerca de 5,6 milímetros e tem o corpo quase todo preto, com o abdome castanho.",
+          "resposta": "📚 Fonte: Instituto Mamirauá – Guia das abelhas sem ferrão\nhttps://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Luan Mazzeo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Esta arapuá mede cerca de 5,6 milímetros e tem o corpo quase todo preto, com o abdome castanho.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois primeiros segmentos do abdome são mais claros. As asas da frente medem quase 6 milímetros.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois primeiros segmentos do abdome são mais claros. As asas da frente medem quase 6 milímetros.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois primeiros segmentos do abdome são mais claros. As asas da frente medem quase 6 milímetros.\n\n📚 Fontes:\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n📷 Luan Mazzeo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Para os Kaxinawá, do alto Juruá, no Acre, esta abelha se chama txashkû taxipa.",
+      "longo": "Entre os Kayapó, o nome registrado é djô. Os dois nomes estão no Catálogo Moure, que reúne as abelhas da região neotropical.",
+      "fontes": [
+        {
+          "titulo": "Catálogo Moure",
+          "url": "https://moure.cria.org.br/catalogue?id=118083",
+          "trecho": "Kaxinawá indians, folk name: \"txashkû taxipa\", \"cu-de-vaca-vermelha\"",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Catálogo Moure",
+          "url": "https://moure.cria.org.br/catalogue?id=118083",
+          "trecho": "Kayapó indians, nesting site: in termite hills, folk name: \"djô\"",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Oliveira 2002 e Posey 1983, citados no catálogo. | validador: conferido na fonte (atômico)"
+      },
+      "id": "arapua-guianae-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451143113/large.jpeg",
+          "alt": "Uma abelha preta sobre um caule verde, com a cabeça junto a um botão de flor claro e arroxeado. As asas são escuras na base e mais transparentes na ponta.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/252062326"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os Kaxinawá, do alto Juruá, no Acre, esta abelha se chama txashkû taxipa.",
+          "resposta": "📚 Fonte: Catálogo Moure\nhttps://moure.cria.org.br/catalogue?id=118083\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Para os Kaxinawá, do alto Juruá, no Acre, esta abelha se chama txashkû taxipa.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os Kayapó, o nome registrado é djô. Os dois nomes estão no Catálogo Moure, que reúne as abelhas da região neotropical.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os Kayapó, o nome registrado é djô. Os dois nomes estão no Catálogo Moure, que reúne as abelhas da região neotropical.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os Kayapó, o nome registrado é djô. Os dois nomes estão no Catálogo Moure, que reúne as abelhas da região neotropical.\n\n📚 Fontes:\nCatálogo Moure: https://moure.cria.org.br/catalogue?id=118083\nCatálogo Moure: https://moure.cria.org.br/catalogue?id=118083\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Em Santarém, no Pará, duas colônias desta arapuá viviam no chão de um campus universitário.",
+      "longo": "O levantamento foi feito no Campus Tapajós e num bosque da cidade. Dos 12 ninhos de abelhas-sem-ferrão encontrados, só três estavam no solo.",
+      "fontes": [
+        {
+          "titulo": "Agroecossistemas/UFPA (2017)",
+          "url": "https://periodicos.ufpa.br/index.php/agroecossistemas/article/download/5096/4641",
+          "trecho": "Quanto à nidificação de abelhas no solo foram encontrados 2 ninhos da espécie Trigona guianae no Campus e 1 ninho de Trigona pallens no Bosque",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agroecossistemas v. 9, n. 2, 2017; 25% dos 12 ninhos no solo."
+      },
+      "id": "arapua-guianae-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60802327/large.jpg",
+          "alt": "A entrada de um ninho de abelhas no chão: uma abertura larga e escura, com borda irregular de grãos avermelhados e esverdeados. Em volta há terra, folhas verdes e palha seca.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38273104"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Santarém, no Pará, duas colônias desta arapuá viviam no chão de um campus universitário.",
+          "resposta": "📚 Fonte: Agroecossistemas/UFPA (2017)\nhttps://periodicos.ufpa.br/index.php/agroecossistemas/article/download/5096/4641\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Em Santarém, no Pará, duas colônias desta arapuá viviam no chão de um campus universitário.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O levantamento foi feito no Campus Tapajós e num bosque da cidade. Dos 12 ninhos de abelhas-sem-ferrão encontrados, só três estavam no solo.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O levantamento foi feito no Campus Tapajós e num bosque da cidade. Dos 12 ninhos de abelhas-sem-ferrão encontrados, só três estavam no solo.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O levantamento foi feito no Campus Tapajós e num bosque da cidade. Dos 12 ninhos de abelhas-sem-ferrão encontrados, só três estavam no solo.\n\n📚 Fontes:\nAgroecossistemas/UFPA (2017): https://periodicos.ufpa.br/index.php/agroecossistemas/article/download/5096/4641\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "Esta arapuá já foi vista furando ou cortando as anteras das flores de Tibouchina.",
+      "longo": "As anteras são as partes da flor que guardam o pólen. Nas flores de Tibouchina, elas têm forma de tubo.",
+      "fontes": [
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "perfurando ou cortando as anteras tubulares de Tibouchina spp.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Almeida & Laroca 1988, citado no guia. O guia fala em destruição das flores; deixei só a ação observada."
+      },
+      "id": "arapua-guianae-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545888837/large.jpg",
+          "alt": "Uma abelha preta de asas escuras agarrada a um botão de flor verde, vista de lado. O olho é grande e avermelhado, e o fundo é verde-escuro desfocado.\n\nFoto: Luan Mazzeo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/302891528"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esta arapuá já foi vista furando ou cortando as anteras das flores de Tibouchina.",
+          "resposta": "📚 Fonte: Instituto Mamirauá – Guia das abelhas sem ferrão\nhttps://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Luan Mazzeo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Esta arapuá já foi vista furando ou cortando as anteras das flores de Tibouchina.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As anteras são as partes da flor que guardam o pólen. Nas flores de Tibouchina, elas têm forma de tubo.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As anteras são as partes da flor que guardam o pólen. Nas flores de Tibouchina, elas têm forma de tubo.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As anteras são as partes da flor que guardam o pólen. Nas flores de Tibouchina, elas têm forma de tubo.\n\n📚 Fontes:\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n📷 Luan Mazzeo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Durante décadas, estudos trataram esta arapuá como uma forma de outra abelha, a Trigona fulviventris.",
+      "longo": "Ela foi descrita como espécie em 1910, por Cockerell. Mesmo assim, muitos trabalhos a citam como Trigona fulviventris guianae.",
+      "fontes": [
+        {
+          "titulo": "Catálogo Moure",
+          "url": "https://moure.cria.org.br/catalogue?id=118083",
+          "trecho": "Trigona guianae Cockerell, 1910",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Catálogo Moure",
+          "url": "https://moure.cria.org.br/catalogue?id=118083",
+          "trecho": "The stingless bees (Meliponidae) of British Guiana and some related forms. Bull. Am. Mus. Nat. Hist. 74: 437-508 [438, 442, 454-455] (as Trigona (Trigona) fulviventris guianae",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O catálogo lista trabalhos de 1938 a 1996 com esse nome."
+      },
+      "id": "arapua-guianae-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451143113/large.jpeg",
+          "alt": "Uma abelha preta sobre um caule verde, com a cabeça junto a um botão de flor claro e arroxeado. As asas são escuras na base e mais transparentes na ponta.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/252062326"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Durante décadas, estudos trataram esta arapuá como uma forma de outra abelha, a Trigona fulviventris.",
+          "resposta": "📚 Fonte: Catálogo Moure\nhttps://moure.cria.org.br/catalogue?id=118083\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Durante décadas, estudos trataram esta arapuá como uma forma de outra abelha, a Trigona fulviventris.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela foi descrita como espécie em 1910, por Cockerell. Mesmo assim, muitos trabalhos a citam como Trigona fulviventris guianae.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela foi descrita como espécie em 1910, por Cockerell. Mesmo assim, muitos trabalhos a citam como Trigona fulviventris guianae.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela foi descrita como espécie em 1910, por Cockerell. Mesmo assim, muitos trabalhos a citam como Trigona fulviventris guianae.\n\n📚 Fontes:\nCatálogo Moure: https://moure.cria.org.br/catalogue?id=118083\nCatálogo Moure: https://moure.cria.org.br/catalogue?id=118083\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "alimentacao",
+      "curto": "Flores de açaí e de jambo estão no cardápio desta arapuá na Reserva Amanã, no Amazonas.",
+      "longo": "As visitas foram registradas em sítios e comunidades da reserva. O açaizeiro era o Euterpe precatoria.",
+      "fontes": [
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "foi encontrada visitando as flores do açaizeiro (Euterpe precatoria Mart., Arecaceae) no sítio",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Dados do próprio guia do Mamirauá."
+      },
+      "id": "arapua-guianae-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60802327/large.jpg",
+          "alt": "A entrada de um ninho de abelhas no chão: uma abertura larga e escura, com borda irregular de grãos avermelhados e esverdeados. Em volta há terra, folhas verdes e palha seca.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38273104"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Flores de açaí e de jambo estão no cardápio desta arapuá na Reserva Amanã, no Amazonas.",
+          "resposta": "📚 Fonte: Instituto Mamirauá – Guia das abelhas sem ferrão\nhttps://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Flores de açaí e de jambo estão no cardápio desta arapuá na Reserva Amanã, no Amazonas.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As visitas foram registradas em sítios e comunidades da reserva. O açaizeiro era o Euterpe precatoria.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As visitas foram registradas em sítios e comunidades da reserva. O açaizeiro era o Euterpe precatoria.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As visitas foram registradas em sítios e comunidades da reserva. O açaizeiro era o Euterpe precatoria.\n\n📚 Fontes:\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Cientistas já atraíram esta arapuá com iscas de vanilina e eugenol, duas substâncias perfumadas.",
+      "longo": "As iscas foram usadas num estudo sobre fragmentos de floresta perto de Manaus.",
+      "fontes": [
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "espécimes desta espécie foram coletados com iscas atrativas de vanilina e eugenol",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Oliveira et al. 1995, citado no guia."
+      },
+      "id": "arapua-guianae-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545888837/large.jpg",
+          "alt": "Uma abelha preta de asas escuras agarrada a um botão de flor verde, vista de lado. O olho é grande e avermelhado, e o fundo é verde-escuro desfocado.\n\nFoto: Luan Mazzeo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/302891528"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Cientistas já atraíram esta arapuá com iscas de vanilina e eugenol, duas substâncias perfumadas.",
+          "resposta": "📚 Fonte: Instituto Mamirauá – Guia das abelhas sem ferrão\nhttps://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Luan Mazzeo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Cientistas já atraíram esta arapuá com iscas de vanilina e eugenol, duas substâncias perfumadas.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As iscas foram usadas num estudo sobre fragmentos de floresta perto de Manaus.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As iscas foram usadas num estudo sobre fragmentos de floresta perto de Manaus.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As iscas foram usadas num estudo sobre fragmentos de floresta perto de Manaus.\n\n📚 Fontes:\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n📷 Luan Mazzeo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Esta arapuá vive tanto em floresta alta quanto em roçados, onde faz ninho entre raízes de troncos queimados.",
+      "longo": "As raízes de troncos queimados deixam muitas cavidades no solo, que a abelha aproveita.",
+      "fontes": [
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "sob floresta alta e também são comuns nas áreas de roçados",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "como as raízes de troncos queimados nos roçados que propiciam muitas cavidades",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Camargo 1994, citado no guia."
+      },
+      "id": "arapua-guianae-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451143113/large.jpeg",
+          "alt": "Uma abelha preta sobre um caule verde, com a cabeça junto a um botão de flor claro e arroxeado. As asas são escuras na base e mais transparentes na ponta.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/252062326"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esta arapuá vive tanto em floresta alta quanto em roçados, onde faz ninho entre raízes de troncos queimados.",
+          "resposta": "📚 Fonte: Instituto Mamirauá – Guia das abelhas sem ferrão\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Esta arapuá vive tanto em floresta alta quanto em roçados, onde faz ninho entre raízes de troncos queimados.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As raízes de troncos queimados deixam muitas cavidades no solo, que a abelha aproveita.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As raízes de troncos queimados deixam muitas cavidades no solo, que a abelha aproveita.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As raízes de troncos queimados deixam muitas cavidades no solo, que a abelha aproveita.\n\n📚 Fontes:\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Ninho de arapuá só deve ser destruído em último caso, e com autorização do órgão ambiental.",
+      "longo": "A orientação da Embrapa vale para todo o gênero Trigona, que poliniza várias plantas. Uma alternativa é transferir o ninho para longe das plantações.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – capítulo sobre Trigona spp.",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1186590/1/TrigonaHymenopteraApidae.pdf",
+          "trecho": "deve ser considerada somente quando não houver alternativas, uma vez que as abelhas do gênero Trigona polinizam várias espécies de plantas",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Embrapa – capítulo sobre Trigona spp.",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1186590/1/TrigonaHymenopteraApidae.pdf",
+          "trecho": "ninhos pode ser realizada mediante autorização dos órgãos ambientais competentes",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Capítulo da Embrapa sobre o gênero; não cita T. guianae, e o texto diz que vale para o gênero."
+      },
+      "id": "arapua-guianae-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60802327/large.jpg",
+          "alt": "A entrada de um ninho de abelhas no chão: uma abertura larga e escura, com borda irregular de grãos avermelhados e esverdeados. Em volta há terra, folhas verdes e palha seca.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/38273104"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ninho de arapuá só deve ser destruído em último caso, e com autorização do órgão ambiental.",
+          "resposta": "📚 Fonte: Embrapa – capítulo sobre Trigona spp.\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1186590/1/TrigonaHymenopteraApidae.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Ninho de arapuá só deve ser destruído em último caso, e com autorização do órgão ambiental.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A orientação da Embrapa vale para todo o gênero Trigona, que poliniza várias plantas. Uma alternativa é transferir o ninho para longe das plantações.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A orientação da Embrapa vale para todo o gênero Trigona, que poliniza várias plantas. Uma alternativa é transferir o ninho para longe das plantações.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A orientação da Embrapa vale para todo o gênero Trigona, que poliniza várias plantas. Uma alternativa é transferir o ninho para longe das plantações.\n\n📚 Fontes:\nEmbrapa – capítulo sobre Trigona spp.: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1186590/1/TrigonaHymenopteraApidae.pdf\nEmbrapa – capítulo sobre Trigona spp.: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1186590/1/TrigonaHymenopteraApidae.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Esta arapuá ocorre no Brasil e em outros sete países da América do Sul.",
+      "longo": "A lista tem Bolívia, Colômbia, Equador, Guiana, Peru, Suriname e Venezuela. No Brasil, há registros em estados amazônicos como Acre, Amapá, Amazonas, Pará e Rondônia.",
+      "fontes": [
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "Região Neotropical: Bolívia (La Paz); Brasil (Acre, Amapá, Amazonas, Ceará, Maranhão, Mato Grosso, Paraíba, Pará, Rondônia, Tocantins); Colômbia",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Distribuição do guia. Deixei fora do texto CE, PB e MA, em que o Catálogo Moure vê provável espécie nova."
+      },
+      "id": "arapua-guianae-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545888837/large.jpg",
+          "alt": "Uma abelha preta de asas escuras agarrada a um botão de flor verde, vista de lado. O olho é grande e avermelhado, e o fundo é verde-escuro desfocado.\n\nFoto: Luan Mazzeo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/302891528"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Esta arapuá ocorre no Brasil e em outros sete países da América do Sul.",
+          "resposta": "📚 Fonte: Instituto Mamirauá – Guia das abelhas sem ferrão\nhttps://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Luan Mazzeo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 Esta arapuá ocorre no Brasil e em outros sete países da América do Sul.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista tem Bolívia, Colômbia, Equador, Guiana, Peru, Suriname e Venezuela. No Brasil, há registros em estados amazônicos como Acre, Amapá, Amazonas, Pará e Rondônia.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista tem Bolívia, Colômbia, Equador, Guiana, Peru, Suriname e Venezuela. No Brasil, há registros em estados amazônicos como Acre, Amapá, Amazonas, Pará e Rondônia.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista tem Bolívia, Colômbia, Equador, Guiana, Peru, Suriname e Venezuela. No Brasil, há registros em estados amazônicos como Acre, Amapá, Amazonas, Pará e Rondônia.\n\n📚 Fontes:\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\n📷 Luan Mazzeo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "As mandíbulas desta arapuá têm quatro dentes e contorno preto na ponta.",
+      "longo": "A cor de base é castanha. As abelhas do gênero usam as mandíbulas para raspar plantas e coletar resinas e fibras.",
+      "fontes": [
+        {
+          "titulo": "Instituto Mamirauá – Guia das abelhas sem ferrão",
+          "url": "https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf",
+          "trecho": "mandíbulas com quatro dentes",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Embrapa – capítulo sobre Trigona spp.",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1186590/1/TrigonaHymenopteraApidae.pdf",
+          "trecho": "Essas abelhas utilizam suas mandíbulas para raspar plantas, coletando resinas e fibras vegetais",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Descrição do guia; o uso das mandíbulas é do gênero (Embrapa) e está dito assim."
+      },
+      "id": "arapua-guianae-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451143113/large.jpeg",
+          "alt": "Uma abelha preta sobre um caule verde, com a cabeça junto a um botão de flor claro e arroxeado. As asas são escuras na base e mais transparentes na ponta.\n\nFoto: Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/252062326"
+        },
+        "bluesky": {
+          "principal": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As mandíbulas desta arapuá têm quatro dentes e contorno preto na ponta.",
+          "resposta": "📚 Fonte: Instituto Mamirauá – Guia das abelhas sem ferrão\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1051415\n📷 Carlos Alexandre Mattos Raposo (CC BY)"
+        },
+        "x": "🐝 Arapuá (Trigona guianae)\n\n💡 As mandíbulas desta arapuá têm quatro dentes e contorno preto na ponta.",
+        "threads": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor de base é castanha. As abelhas do gênero usam as mandíbulas para raspar plantas e coletar resinas e fibras.",
+        "mastodon": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor de base é castanha. As abelhas do gênero usam as mandíbulas para raspar plantas e coletar resinas e fibras.\n\n#BiodiversidadeBrasileira #Insetos #Amazônia",
+        "instagram": "🐝 Arapuá\n🔬 Trigona guianae\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor de base é castanha. As abelhas do gênero usam as mandíbulas para raspar plantas e coletar resinas e fibras.\n\n📚 Fontes:\nInstituto Mamirauá – Guia das abelhas sem ferrão: https://mamiraua.org.br/wp-content/uploads/2025/11/Guia-ilustrado-das-abelhas-Sem-ferrao-das-Reserva-Amana-e-Mamiraua-Amazonas-Brasil.pdf\nEmbrapa – capítulo sobre Trigona spp.: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1186590/1/TrigonaHymenopteraApidae.pdf\n📷 Carlos Alexandre Mattos Raposo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "ids": {
+    "jbrj": "34090",
+    "inaturalist": 1051415,
+    "wikidata": "Q10828031"
+  }
+}

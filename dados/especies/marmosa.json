@@ -1,0 +1,853 @@
+{
+  "id": "marmosa",
+  "nome": "marmosa",
+  "artigo": "a",
+  "cientifico": "Marmosa murina",
+  "grupo": "mamifero",
+  "emoji": "🐾",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "cuíca",
+    "linnaeus’s mouse opossum"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Mata Atlântica",
+    "Cerrado",
+    "Caatinga"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "SBMz – Lista de Mamíferos do Brasil",
+      "url": "https://doi.org/10.5281/zenodo.18378485"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional (MMA 2023, conforme a lista da SBMz, v2025-1), na de 2013 (Livro Vermelho, cópia do SiBBr) e na IUCN. Não consta da Portaria MMA 1.704/2026. Biomas conforme a SBMz."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471877214/large.jpeg",
+      "autor": "Inacio Oliveira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/262743869",
+      "largura": 2048,
+      "altura": 1535,
+      "descricao": "Uma marmosa apoiada em folhas verdes e compridas, à noite. Tem pelo castanho-alaranjado, olhos pretos e grandes com anel escuro, orelhas arredondadas, pata rosada e cauda sem pelos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603403670/large.jpg",
+      "autor": "Daniel Duarte",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/332483591",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Uma marmosa com a cabeça para fora de um saco de pano claro, no colo de uma pessoa com luva branca. Tem pelo castanho, focinho rosado, orelhas finas e manchas escuras em volta dos olhos pretos."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "marmosa-01",
+      "categoria": "cultura",
+      "curto": "A marmosa vive dentro das casas tradicionais do povo indígena Wayampi, na Guiana Francesa.",
+      "longo": "No Nordeste do Brasil, ela também é encontrada com frequência dentro de casas perto de fragmentos de mata, ou ao redor delas.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "they are found living inside traditional houses of indigenous Wayampi, and in north-eastern Brazil, they frequently are found in or near houses",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Habitat do tratamento do HMW, lida pela API do GBIF"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471877214/large.jpeg",
+          "alt": "Uma marmosa apoiada em folhas verdes e compridas, à noite. Tem pelo castanho-alaranjado, olhos pretos e grandes com anel escuro, orelhas arredondadas, pata rosada e cauda sem pelos.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262743869"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A marmosa vive dentro das casas tradicionais do povo indígena Wayampi, na Guiana Francesa.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 A marmosa vive dentro das casas tradicionais do povo indígena Wayampi, na Guiana Francesa.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No Nordeste do Brasil, ela também é encontrada com frequência dentro de casas perto de fragmentos de mata, ou ao redor delas.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No Nordeste do Brasil, ela também é encontrada com frequência dentro de casas perto de fragmentos de mata, ou ao redor delas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No Nordeste do Brasil, ela também é encontrada com frequência dentro de casas perto de fragmentos de mata, ou ao redor delas.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-02",
+      "categoria": "aparencia",
+      "curto": "A fêmea da marmosa não tem bolsa e tem número ímpar de mamas: são 11, com uma no meio.",
+      "longo": "São cinco mamas de cada lado e uma central. A marmosa é um marsupial, parente dos gambás.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "Females lack a pouch and have eleven mammae, five on each side, and a medial mamma",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Descriptive notes do HMW"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603403670/large.jpg",
+          "alt": "Uma marmosa com a cabeça para fora de um saco de pano claro, no colo de uma pessoa com luva branca. Tem pelo castanho, focinho rosado, orelhas finas e manchas escuras em volta dos olhos pretos.\n\nFoto: Daniel Duarte (CC BY), via iNaturalist: https://www.inaturalist.org/observations/332483591"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A fêmea da marmosa não tem bolsa e tem número ímpar de mamas: são 11, com uma no meio.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Daniel Duarte (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 A fêmea da marmosa não tem bolsa e tem número ímpar de mamas: são 11, com uma no meio.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 São cinco mamas de cada lado e uma central. A marmosa é um marsupial, parente dos gambás.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 São cinco mamas de cada lado e uma central. A marmosa é um marsupial, parente dos gambás.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 São cinco mamas de cada lado e uma central. A marmosa é um marsupial, parente dos gambás.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Daniel Duarte (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-03",
+      "categoria": "comportamento",
+      "curto": "Para se abrigar, a marmosa monta um casulo e fica isolada entre várias camadas de folhas.",
+      "longo": "Em ninhos artificiais instalados no Refúgio de Vida Silvestre Mata do Junco, em Sergipe, todos os abrigos dela eram desse tipo. Os autores sugerem que o formato protege contra predadores.",
+      "fontes": [
+        {
+          "titulo": "Dissertação de Amanda T. Santos (UFS)",
+          "url": "https://ri.ufs.br/bitstream/riufs/24145/2/AMANDA_TEIXEIRA_SANTOS.pdf",
+          "trecho": "Todos os abrigos construídos por M. murina foram do tipo “casulo”",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Dissertação de Amanda T. Santos (UFS)",
+          "url": "https://ri.ufs.br/bitstream/riufs/24145/2/AMANDA_TEIXEIRA_SANTOS.pdf",
+          "trecho": "o animal permanece isolado através de diferentes camadas de folhas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Discussão da dissertação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471877214/large.jpeg",
+          "alt": "Uma marmosa apoiada em folhas verdes e compridas, à noite. Tem pelo castanho-alaranjado, olhos pretos e grandes com anel escuro, orelhas arredondadas, pata rosada e cauda sem pelos.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262743869"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Para se abrigar, a marmosa monta um casulo e fica isolada entre várias camadas de folhas.",
+          "resposta": "📚 Fonte: Dissertação de Amanda T. Santos (UFS)\nhttps://ri.ufs.br/bitstream/riufs/24145/2/AMANDA_TEIXEIRA_SANTOS.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 Para se abrigar, a marmosa monta um casulo e fica isolada entre várias camadas de folhas.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em ninhos artificiais instalados no Refúgio de Vida Silvestre Mata do Junco, em Sergipe, todos os abrigos dela eram desse tipo. Os autores sugerem que o formato protege contra predadores.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em ninhos artificiais instalados no Refúgio de Vida Silvestre Mata do Junco, em Sergipe, todos os abrigos dela eram desse tipo. Os autores sugerem que o formato protege contra predadores.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em ninhos artificiais instalados no Refúgio de Vida Silvestre Mata do Junco, em Sergipe, todos os abrigos dela eram desse tipo. Os autores sugerem que o formato protege contra predadores.\n\n📚 Fontes:\nDissertação de Amanda T. Santos (UFS): https://ri.ufs.br/bitstream/riufs/24145/2/AMANDA_TEIXEIRA_SANTOS.pdf\nDissertação de Amanda T. Santos (UFS): https://ri.ufs.br/bitstream/riufs/24145/2/AMANDA_TEIXEIRA_SANTOS.pdf\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-04",
+      "categoria": "reproducao",
+      "curto": "Um filhote de marmosa nasce com cerca de 1 centímetro, em ninhadas que podem passar de dez.",
+      "longo": "O recorde citado é de 11 filhotes de uma vez.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "litters of up to eleven young have been recorded. Young are born measuring c. 10 mm",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Breeding do HMW"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603403670/large.jpg",
+          "alt": "Uma marmosa com a cabeça para fora de um saco de pano claro, no colo de uma pessoa com luva branca. Tem pelo castanho, focinho rosado, orelhas finas e manchas escuras em volta dos olhos pretos.\n\nFoto: Daniel Duarte (CC BY), via iNaturalist: https://www.inaturalist.org/observations/332483591"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Um filhote de marmosa nasce com cerca de 1 centímetro, em ninhadas que podem passar de dez.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Daniel Duarte (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 Um filhote de marmosa nasce com cerca de 1 centímetro, em ninhadas que podem passar de dez.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O recorde citado é de 11 filhotes de uma vez.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O recorde citado é de 11 filhotes de uma vez.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O recorde citado é de 11 filhotes de uma vez.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Daniel Duarte (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-05",
+      "categoria": "alimentacao",
+      "curto": "O cardápio da marmosa inclui insetos, frutos, flores, néctar e, de vez em quando, até sapos.",
+      "longo": "A lista vem de estudos na Guiana Francesa, onde ela come principalmente insetos, como besouros e formigas, além de miriápodes e anelídeos.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "It also includes flowers and nectar, and occasionally frogs, in its diet",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "mostly insectivorous, including Coleoptera, Hymenoptera (mostly ants), Myriapoda, and Annelida",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Food and Feeding do HMW; sapos traduz \"frogs\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471877214/large.jpeg",
+          "alt": "Uma marmosa apoiada em folhas verdes e compridas, à noite. Tem pelo castanho-alaranjado, olhos pretos e grandes com anel escuro, orelhas arredondadas, pata rosada e cauda sem pelos.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262743869"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio da marmosa inclui insetos, frutos, flores, néctar e, de vez em quando, até sapos.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 O cardápio da marmosa inclui insetos, frutos, flores, néctar e, de vez em quando, até sapos.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista vem de estudos na Guiana Francesa, onde ela come principalmente insetos, como besouros e formigas, além de miriápodes e anelídeos.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista vem de estudos na Guiana Francesa, onde ela come principalmente insetos, como besouros e formigas, além de miriápodes e anelídeos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista vem de estudos na Guiana Francesa, onde ela come principalmente insetos, como besouros e formigas, além de miriápodes e anelídeos.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-06",
+      "categoria": "conservacao",
+      "curto": "A marmosa tolera a presença humana e mudanças no ambiente, e vive em várias áreas protegidas.",
+      "longo": "Ela é classificada como Pouco Preocupante. Tem distribuição ampla e, provavelmente, população grande.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "it is tolerant of habitat modification and human presence and occurs in several protected areas throughout its distribution",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Status and Conservation do HMW"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603403670/large.jpg",
+          "alt": "Uma marmosa com a cabeça para fora de um saco de pano claro, no colo de uma pessoa com luva branca. Tem pelo castanho, focinho rosado, orelhas finas e manchas escuras em volta dos olhos pretos.\n\nFoto: Daniel Duarte (CC BY), via iNaturalist: https://www.inaturalist.org/observations/332483591"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A marmosa tolera a presença humana e mudanças no ambiente, e vive em várias áreas protegidas.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Daniel Duarte (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 A marmosa tolera a presença humana e mudanças no ambiente, e vive em várias áreas protegidas.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é classificada como Pouco Preocupante. Tem distribuição ampla e, provavelmente, população grande.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é classificada como Pouco Preocupante. Tem distribuição ampla e, provavelmente, população grande.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é classificada como Pouco Preocupante. Tem distribuição ampla e, provavelmente, população grande.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Daniel Duarte (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-07",
+      "categoria": "comportamento",
+      "curto": "Dois jovens de marmosa, macho e fêmea, foram achados dividindo o mesmo ninho em Sergipe.",
+      "longo": "O registro chama atenção porque os marsupiais dessa família são solitários. Os autores levantam duas hipóteses: formação precoce de pares ou construção conjunta do abrigo, para maior proteção.",
+      "fontes": [
+        {
+          "titulo": "Dissertação de Amanda T. Santos (UFS)",
+          "url": "https://ri.ufs.br/bitstream/riufs/24145/2/AMANDA_TEIXEIRA_SANTOS.pdf",
+          "trecho": "foi registrado um compartilhamento de abrigo por dois indivíduos sub-adultos de M. murina (macho e fêmea)",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Dissertação de Amanda T. Santos (UFS)",
+          "url": "https://ri.ufs.br/bitstream/riufs/24145/2/AMANDA_TEIXEIRA_SANTOS.pdf",
+          "trecho": "Os Didelphidae são animais solitários",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Discussão da dissertação; mantido como hipótese"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471877214/large.jpeg",
+          "alt": "Uma marmosa apoiada em folhas verdes e compridas, à noite. Tem pelo castanho-alaranjado, olhos pretos e grandes com anel escuro, orelhas arredondadas, pata rosada e cauda sem pelos.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262743869"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Dois jovens de marmosa, macho e fêmea, foram achados dividindo o mesmo ninho em Sergipe.",
+          "resposta": "📚 Fonte: Dissertação de Amanda T. Santos (UFS)\nhttps://ri.ufs.br/bitstream/riufs/24145/2/AMANDA_TEIXEIRA_SANTOS.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 Dois jovens de marmosa, macho e fêmea, foram achados dividindo o mesmo ninho em Sergipe.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro chama atenção porque os marsupiais dessa família são solitários. Os autores levantam duas hipóteses: formação precoce de pares ou construção conjunta do abrigo, para maior proteção.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro chama atenção porque os marsupiais dessa família são solitários. Os autores levantam duas hipóteses: formação precoce de pares ou construção conjunta do abrigo, para maior proteção.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro chama atenção porque os marsupiais dessa família são solitários. Os autores levantam duas hipóteses: formação precoce de pares ou construção conjunta do abrigo, para maior proteção.\n\n📚 Fontes:\nDissertação de Amanda T. Santos (UFS): https://ri.ufs.br/bitstream/riufs/24145/2/AMANDA_TEIXEIRA_SANTOS.pdf\nDissertação de Amanda T. Santos (UFS): https://ri.ufs.br/bitstream/riufs/24145/2/AMANDA_TEIXEIRA_SANTOS.pdf\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-08",
+      "categoria": "curiosidade",
+      "curto": "Linnaeus descreveu a marmosa em 1758 e disse que ela vivia na Ásia e na América.",
+      "longo": "Hoje se sabe que a espécie é sul-americana: ela ocorre da Venezuela e das Guianas ao Brasil.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "Asia, America",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "Venezuela, the Guianas, Trinidad and Tobago Is, and C & E Brazil",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Localidade-tipo e distribuição nos textos do GBIF"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603403670/large.jpg",
+          "alt": "Uma marmosa com a cabeça para fora de um saco de pano claro, no colo de uma pessoa com luva branca. Tem pelo castanho, focinho rosado, orelhas finas e manchas escuras em volta dos olhos pretos.\n\nFoto: Daniel Duarte (CC BY), via iNaturalist: https://www.inaturalist.org/observations/332483591"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Linnaeus descreveu a marmosa em 1758 e disse que ela vivia na Ásia e na América.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Daniel Duarte (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 Linnaeus descreveu a marmosa em 1758 e disse que ela vivia na Ásia e na América.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Hoje se sabe que a espécie é sul-americana: ela ocorre da Venezuela e das Guianas ao Brasil.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Hoje se sabe que a espécie é sul-americana: ela ocorre da Venezuela e das Guianas ao Brasil.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Hoje se sabe que a espécie é sul-americana: ela ocorre da Venezuela e das Guianas ao Brasil.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Daniel Duarte (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-09",
+      "categoria": "aparencia",
+      "curto": "A cauda da marmosa é cerca de 30% mais comprida que o corpo e a cabeça juntos.",
+      "longo": "Ela mede de 13,9 a 28 centímetros. Só o começo da cauda, uns 10%, tem pelos.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "130 % of head-body length, and tail has fur on proximal 10 %",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Descriptive notes do HMW | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471877214/large.jpeg",
+          "alt": "Uma marmosa apoiada em folhas verdes e compridas, à noite. Tem pelo castanho-alaranjado, olhos pretos e grandes com anel escuro, orelhas arredondadas, pata rosada e cauda sem pelos.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262743869"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A cauda da marmosa é cerca de 30% mais comprida que o corpo e a cabeça juntos.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 A cauda da marmosa é cerca de 30% mais comprida que o corpo e a cabeça juntos.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela mede de 13,9 a 28 centímetros. Só o começo da cauda, uns 10%, tem pelos.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela mede de 13,9 a 28 centímetros. Só o começo da cauda, uns 10%, tem pelos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela mede de 13,9 a 28 centímetros. Só o começo da cauda, uns 10%, tem pelos.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-10",
+      "categoria": "comportamento",
+      "curto": "Solta depois de ser capturada para estudo, a marmosa costuma fugir pelas árvores.",
+      "longo": "A preferência foi vista em Anchieta, no Espírito Santo, em uma área de Mata Atlântica estudada de 2000 a 2001.",
+      "fontes": [
+        {
+          "titulo": "Biotemas (Dalmaschio & Passamani, 2003)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/view/22085",
+          "trecho": "Após liberação, os indivíduos fugiram preferencialmente por árvores",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603403670/large.jpg",
+          "alt": "Uma marmosa com a cabeça para fora de um saco de pano claro, no colo de uma pessoa com luva branca. Tem pelo castanho, focinho rosado, orelhas finas e manchas escuras em volta dos olhos pretos.\n\nFoto: Daniel Duarte (CC BY), via iNaturalist: https://www.inaturalist.org/observations/332483591"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Solta depois de ser capturada para estudo, a marmosa costuma fugir pelas árvores.",
+          "resposta": "📚 Fonte: Biotemas (Dalmaschio & Passamani, 2003)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/view/22085\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Daniel Duarte (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 Solta depois de ser capturada para estudo, a marmosa costuma fugir pelas árvores.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A preferência foi vista em Anchieta, no Espírito Santo, em uma área de Mata Atlântica estudada de 2000 a 2001.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A preferência foi vista em Anchieta, no Espírito Santo, em uma área de Mata Atlântica estudada de 2000 a 2001.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A preferência foi vista em Anchieta, no Espírito Santo, em uma área de Mata Atlântica estudada de 2000 a 2001.\n\n📚 Fontes:\nBiotemas (Dalmaschio & Passamani, 2003): https://periodicos.ufsc.br/index.php/biotemas/article/view/22085\n📷 Daniel Duarte (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-11",
+      "categoria": "alimentacao",
+      "curto": "No Sudeste do Brasil, todas as fezes de marmosa analisadas em um estudo tinham restos de artrópodes.",
+      "longo": "Artrópodes são animais como insetos e aranhas. Metade das amostras também tinha sementes.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "arthropods were found in 100 %",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "seeds were found in 50 % of them",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Food and Feeding do HMW"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471877214/large.jpeg",
+          "alt": "Uma marmosa apoiada em folhas verdes e compridas, à noite. Tem pelo castanho-alaranjado, olhos pretos e grandes com anel escuro, orelhas arredondadas, pata rosada e cauda sem pelos.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262743869"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No Sudeste do Brasil, todas as fezes de marmosa analisadas em um estudo tinham restos de artrópodes.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 No Sudeste do Brasil, todas as fezes de marmosa analisadas em um estudo tinham restos de artrópodes.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Artrópodes são animais como insetos e aranhas. Metade das amostras também tinha sementes.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Artrópodes são animais como insetos e aranhas. Metade das amostras também tinha sementes.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Artrópodes são animais como insetos e aranhas. Metade das amostras também tinha sementes.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-12",
+      "categoria": "habitat",
+      "curto": "A marmosa pode viver do nível do mar a 1.350 metros de altitude, de manguezais a florestas.",
+      "longo": "Ela também ocorre em savanas e matas secas. No Brasil, em áreas abertas, só aparece nas matas de galeria e em manchas de floresta.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "Variety of habitats from sea level to 1350 m in elevation",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "in open habitats is restricted to gallery forests or forested enclaves",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Habitat do HMW"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603403670/large.jpg",
+          "alt": "Uma marmosa com a cabeça para fora de um saco de pano claro, no colo de uma pessoa com luva branca. Tem pelo castanho, focinho rosado, orelhas finas e manchas escuras em volta dos olhos pretos.\n\nFoto: Daniel Duarte (CC BY), via iNaturalist: https://www.inaturalist.org/observations/332483591"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A marmosa pode viver do nível do mar a 1.350 metros de altitude, de manguezais a florestas.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Daniel Duarte (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 A marmosa pode viver do nível do mar a 1.350 metros de altitude, de manguezais a florestas.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também ocorre em savanas e matas secas. No Brasil, em áreas abertas, só aparece nas matas de galeria e em manchas de floresta.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também ocorre em savanas e matas secas. No Brasil, em áreas abertas, só aparece nas matas de galeria e em manchas de floresta.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também ocorre em savanas e matas secas. No Brasil, em áreas abertas, só aparece nas matas de galeria e em manchas de floresta.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Daniel Duarte (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-13",
+      "categoria": "ciencia",
+      "curto": "Em dois anos, 40 marmosas renderam 100 capturas em uma área de Mata Atlântica no Espírito Santo.",
+      "longo": "Os pesquisadores marcavam e soltavam os animais. As capturas aumentaram na época de menos chuva, provavelmente porque eles andavam mais à procura de comida.",
+      "fontes": [
+        {
+          "titulo": "Biotemas (Dalmaschio & Passamani, 2003)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/view/22085",
+          "trecho": "resultou em 100 capturas de 40 indiví duos",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Biotemas (Dalmaschio & Passamani, 2003)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/view/22085",
+          "trecho": "maior número de capturas durante o período de menor pluviosidade",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471877214/large.jpeg",
+          "alt": "Uma marmosa apoiada em folhas verdes e compridas, à noite. Tem pelo castanho-alaranjado, olhos pretos e grandes com anel escuro, orelhas arredondadas, pata rosada e cauda sem pelos.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262743869"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em dois anos, 40 marmosas renderam 100 capturas em uma área de Mata Atlântica no Espírito Santo.",
+          "resposta": "📚 Fonte: Biotemas (Dalmaschio & Passamani, 2003)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/view/22085\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 Em dois anos, 40 marmosas renderam 100 capturas em uma área de Mata Atlântica no Espírito Santo.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores marcavam e soltavam os animais. As capturas aumentaram na época de menos chuva, provavelmente porque eles andavam mais à procura de comida.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores marcavam e soltavam os animais. As capturas aumentaram na época de menos chuva, provavelmente porque eles andavam mais à procura de comida.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores marcavam e soltavam os animais. As capturas aumentaram na época de menos chuva, provavelmente porque eles andavam mais à procura de comida.\n\n📚 Fontes:\nBiotemas (Dalmaschio & Passamani, 2003): https://periodicos.ufsc.br/index.php/biotemas/article/view/22085\nBiotemas (Dalmaschio & Passamani, 2003): https://periodicos.ufsc.br/index.php/biotemas/article/view/22085\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-14",
+      "categoria": "aparencia",
+      "curto": "A marmosa tem olhos pretos com um anel escuro bem marcado em volta de cada um.",
+      "longo": "O anel é marrom-escuro ou quase preto. O pelo é curto e aveludado.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "It has black eyes and dark brown or blackish-brown prominent eye-rings",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "is short and velvety",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Descriptive notes do HMW | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603403670/large.jpg",
+          "alt": "Uma marmosa com a cabeça para fora de um saco de pano claro, no colo de uma pessoa com luva branca. Tem pelo castanho, focinho rosado, orelhas finas e manchas escuras em volta dos olhos pretos.\n\nFoto: Daniel Duarte (CC BY), via iNaturalist: https://www.inaturalist.org/observations/332483591"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A marmosa tem olhos pretos com um anel escuro bem marcado em volta de cada um.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Daniel Duarte (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 A marmosa tem olhos pretos com um anel escuro bem marcado em volta de cada um.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O anel é marrom-escuro ou quase preto. O pelo é curto e aveludado.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O anel é marrom-escuro ou quase preto. O pelo é curto e aveludado.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O anel é marrom-escuro ou quase preto. O pelo é curto e aveludado.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Daniel Duarte (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-15",
+      "categoria": "comportamento",
+      "curto": "No chão, a marmosa procura insetos e outros artrópodes debaixo das folhas secas.",
+      "longo": "Ela usa tanto o chão quanto o sub-bosque, a camada baixa da vegetação.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "forage under dried leaves for arthropods",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Food and Feeding do HMW"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471877214/large.jpeg",
+          "alt": "Uma marmosa apoiada em folhas verdes e compridas, à noite. Tem pelo castanho-alaranjado, olhos pretos e grandes com anel escuro, orelhas arredondadas, pata rosada e cauda sem pelos.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262743869"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No chão, a marmosa procura insetos e outros artrópodes debaixo das folhas secas.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 No chão, a marmosa procura insetos e outros artrópodes debaixo das folhas secas.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela usa tanto o chão quanto o sub-bosque, a camada baixa da vegetação.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela usa tanto o chão quanto o sub-bosque, a camada baixa da vegetação.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela usa tanto o chão quanto o sub-bosque, a camada baixa da vegetação.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-16",
+      "categoria": "reproducao",
+      "curto": "No médio Araguaia, no Brasil central, marmosas foram vistas em reprodução durante a seca.",
+      "longo": "Em setembro de 2009, uma fêmea foi capturada com seis filhotes. Outras duas, de agosto de 2007 e setembro de 2008, tinham sinais de reprodução.",
+      "fontes": [
+        {
+          "titulo": "Pequenos mamíferos do médio Araguaia (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "One female was captured with six pouch young in September 2009",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Pequenos mamíferos do médio Araguaia (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "indicating reproductive activity during the dry season",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto do estudo do médio Araguaia no GBIF"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603403670/large.jpg",
+          "alt": "Uma marmosa com a cabeça para fora de um saco de pano claro, no colo de uma pessoa com luva branca. Tem pelo castanho, focinho rosado, orelhas finas e manchas escuras em volta dos olhos pretos.\n\nFoto: Daniel Duarte (CC BY), via iNaturalist: https://www.inaturalist.org/observations/332483591"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 No médio Araguaia, no Brasil central, marmosas foram vistas em reprodução durante a seca.",
+          "resposta": "📚 Fonte: Pequenos mamíferos do médio Araguaia (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Daniel Duarte (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 No médio Araguaia, no Brasil central, marmosas foram vistas em reprodução durante a seca.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em setembro de 2009, uma fêmea foi capturada com seis filhotes. Outras duas, de agosto de 2007 e setembro de 2008, tinham sinais de reprodução.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em setembro de 2009, uma fêmea foi capturada com seis filhotes. Outras duas, de agosto de 2007 e setembro de 2008, tinham sinais de reprodução.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em setembro de 2009, uma fêmea foi capturada com seis filhotes. Outras duas, de agosto de 2007 e setembro de 2008, tinham sinais de reprodução.\n\n📚 Fontes:\nPequenos mamíferos do médio Araguaia (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\nPequenos mamíferos do médio Araguaia (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Daniel Duarte (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-17",
+      "categoria": "habitat",
+      "curto": "A marmosa quase não sobe além de 5 metros nas árvores, segundo estudo na Guiana Francesa.",
+      "longo": "Ela usa o sub-bosque e o chão, e muito raramente a copa. Na Venezuela, 48% dos 71 animais capturados estavam no chão.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "it almost exclusively used stratum below 5 m",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "48 % of 71 individuals were caught on the ground",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Movements do HMW | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471877214/large.jpeg",
+          "alt": "Uma marmosa apoiada em folhas verdes e compridas, à noite. Tem pelo castanho-alaranjado, olhos pretos e grandes com anel escuro, orelhas arredondadas, pata rosada e cauda sem pelos.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262743869"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A marmosa quase não sobe além de 5 metros nas árvores, segundo estudo na Guiana Francesa.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 A marmosa quase não sobe além de 5 metros nas árvores, segundo estudo na Guiana Francesa.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela usa o sub-bosque e o chão, e muito raramente a copa. Na Venezuela, 48% dos 71 animais capturados estavam no chão.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela usa o sub-bosque e o chão, e muito raramente a copa. Na Venezuela, 48% dos 71 animais capturados estavam no chão.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela usa o sub-bosque e o chão, e muito raramente a copa. Na Venezuela, 48% dos 71 animais capturados estavam no chão.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-18",
+      "categoria": "ciencia",
+      "curto": "Na Guiana Francesa, há em média 55 marmosas por quilômetro quadrado.",
+      "longo": "A densidade variou de 20 a 100 animais por quilômetro quadrado.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "Densities in French Guiana are 55 ind",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Movements do HMW | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603403670/large.jpg",
+          "alt": "Uma marmosa com a cabeça para fora de um saco de pano claro, no colo de uma pessoa com luva branca. Tem pelo castanho, focinho rosado, orelhas finas e manchas escuras em volta dos olhos pretos.\n\nFoto: Daniel Duarte (CC BY), via iNaturalist: https://www.inaturalist.org/observations/332483591"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Guiana Francesa, há em média 55 marmosas por quilômetro quadrado.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Daniel Duarte (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 Na Guiana Francesa, há em média 55 marmosas por quilômetro quadrado.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A densidade variou de 20 a 100 animais por quilômetro quadrado.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A densidade variou de 20 a 100 animais por quilômetro quadrado.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A densidade variou de 20 a 100 animais por quilômetro quadrado.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Daniel Duarte (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-19",
+      "categoria": "alimentacao",
+      "curto": "A marmosa come a polpa de frutos de figueiras e embaúbas, e às vezes pega os que já caíram.",
+      "longo": "É possível que ela descarte as sementes maiores, o que dificulta medir pelas fezes quanto fruto ela come. Os registros são da Guiana Francesa.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "has been seen consuming pulp of Bellucia (Melastomataceae), Cecropia (Urticaceae), Ficus (Moraceae)",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "It is possible that it discards larger seeds when consuming pulp",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Food and Feeding do HMW; Ficus = figueiras, Cecropia = embaúbas | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471877214/large.jpeg",
+          "alt": "Uma marmosa apoiada em folhas verdes e compridas, à noite. Tem pelo castanho-alaranjado, olhos pretos e grandes com anel escuro, orelhas arredondadas, pata rosada e cauda sem pelos.\n\nFoto: Inacio Oliveira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/262743869"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A marmosa come a polpa de frutos de figueiras e embaúbas, e às vezes pega os que já caíram.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Inacio Oliveira (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 A marmosa come a polpa de frutos de figueiras e embaúbas, e às vezes pega os que já caíram.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 É possível que ela descarte as sementes maiores, o que dificulta medir pelas fezes quanto fruto ela come. Os registros são da Guiana Francesa.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 É possível que ela descarte as sementes maiores, o que dificulta medir pelas fezes quanto fruto ela come. Os registros são da Guiana Francesa.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 É possível que ela descarte as sementes maiores, o que dificulta medir pelas fezes quanto fruto ela come. Os registros são da Guiana Francesa.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Inacio Oliveira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "marmosa-20",
+      "categoria": "aparencia",
+      "curto": "As maiores marmosas chegam a 100 gramas; as menores pesam só 19.",
+      "longo": "Sem contar a cauda, o corpo mede de 9,1 a 24 centímetros.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World (via GBIF)",
+          "url": "https://api.gbif.org/v1/species/2439873/descriptions?limit=50",
+          "trecho": "Head-body 9.1 - 24 cm, tail 13.9 - 28 cm; weight 19 - 100 g",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Descriptive notes do HMW"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603403670/large.jpg",
+          "alt": "Uma marmosa com a cabeça para fora de um saco de pano claro, no colo de uma pessoa com luva branca. Tem pelo castanho, focinho rosado, orelhas finas e manchas escuras em volta dos olhos pretos.\n\nFoto: Daniel Duarte (CC BY), via iNaturalist: https://www.inaturalist.org/observations/332483591"
+        },
+        "bluesky": {
+          "principal": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 As maiores marmosas chegam a 100 gramas; as menores pesam só 19.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World (via GBIF)\nhttps://api.gbif.org/v1/species/2439873/descriptions?limit=50\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42674\n📷 Daniel Duarte (CC BY)"
+        },
+        "x": "🐾 Marmosa (Marmosa murina)\n\n💡 As maiores marmosas chegam a 100 gramas; as menores pesam só 19.",
+        "threads": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Sem contar a cauda, o corpo mede de 9,1 a 24 centímetros.",
+        "mastodon": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Sem contar a cauda, o corpo mede de 9,1 a 24 centímetros.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐾 Marmosa\n🔬 Marmosa murina\n🌳 Amazônia · Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Sem contar a cauda, o corpo mede de 9,1 a 24 centímetros.\n\n📚 Fontes:\nHandbook of the Mammals of the World (via GBIF): https://api.gbif.org/v1/species/2439873/descriptions?limit=50\n📷 Daniel Duarte (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 42674,
+  "ids": {
+    "jbrj": "181334",
+    "inaturalist": 42674,
+    "wikidata": "Q194675"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 26,
+        "unidade": "g",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 3.6,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados questionável; amostra pequena",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "gestacao",
+        "valor": 13,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 8.4,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "insetívoro, onívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

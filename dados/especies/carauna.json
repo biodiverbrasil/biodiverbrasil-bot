@@ -1,0 +1,836 @@
+{
+  "id": "carauna",
+  "nome": "caraúna",
+  "artigo": "a",
+  "cientifico": "Plegadis chihi",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "maçarico-preto",
+    "tapicuru",
+    "caraúna-de-cara-branca"
+  ],
+  "biomas": [
+    "Pampa",
+    "Pantanal",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio (2014), conferida na cópia local da lista do Livro Vermelho no SiBBr (drt1572557301581, item 'Plegadis chihi (Vieillot, 1817)') em 23/12/2026. Não aparece no texto extraído da Portaria MMA 1.704/2026. Biomas: Pampa em dissertação da Unipampa (Marques, 2024, tabela de aves dos campos do Pampa); Pantanal no WikiAves; Mata Atlântica INFERIDA dos registros em SC, PR e SP (Somenzari et al. 2018), sem fonte textual por bioma: conferir. Não é endêmica: ocorre na América do Norte e no sul da América do Sul. O nome tapicuru também é usado para Phimosus infuscatus, que tem arquivo próprio."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12180056/large.jpeg",
+      "autor": "Kahio Tiberio Mazon",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/9029405",
+      "largura": 2048,
+      "altura": 1781,
+      "descricao": "Caraúna de perfil no alto de uma árvore, com o pescoço marrom, as asas de brilho verde e cobre, o olho vermelho e o bico longo e curvo para baixo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346903985/large.jpeg",
+      "autor": "Jonathan Lorencetti Ehlert",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/197023221",
+      "largura": 2048,
+      "altura": 1364,
+      "descricao": "Caraúna andando em solo encharcado com capim novo. O corpo é castanho-avermelhado, as asas têm brilho escuro e penas brancas contornam o rosto avermelhado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397168337/large.jpeg",
+      "autor": "Lucas Mantelo Cruz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/224113468",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Caraúna andando sobre um tapete de plantas aquáticas verdes, com o bico longo e curvo voltado para baixo. A cabeça é marrom com riscos claros e as asas têm brilho esverdeado."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "carauna-01",
+      "categoria": "reproducao",
+      "curto": "Nem todo filhote do ninho é irmão: numa colônia do Sul do Brasil, o DNA mostrou pares sem parentesco.",
+      "longo": "Foram comparados 104 pares de filhotes de 80 ninhos. Entre os pares que puderam ser classificados, 37,5% não eram parentes, o que pode indicar fêmeas pondo ovos no ninho de outras.",
+      "fontes": [
+        {
+          "titulo": "J. Experimental Zoology (2013)",
+          "url": "https://doi.org/10.1002/jez.1792",
+          "trecho": "60% of the diagnosed pairs were identified as full-siblings, 2.5% as half-siblings and 37.5% as unrelated individuals",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido na base Europe PMC: parentesco definido em 38% dos pares; 60% irmãos, 2,5% meios-irmãos, 37,5% sem parentesco"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12180056/large.jpeg",
+          "alt": "Caraúna de perfil no alto de uma árvore, com o pescoço marrom, as asas de brilho verde e cobre, o olho vermelho e o bico longo e curvo para baixo.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9029405"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nem todo filhote do ninho é irmão: numa colônia do Sul do Brasil, o DNA mostrou pares sem parentesco.",
+          "resposta": "📚 Fonte: J. Experimental Zoology (2013)\nhttps://doi.org/10.1002/jez.1792\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Nem todo filhote do ninho é irmão: numa colônia do Sul do Brasil, o DNA mostrou pares sem parentesco.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram comparados 104 pares de filhotes de 80 ninhos. Entre os pares que puderam ser classificados, 37,5% não eram parentes, o que pode indicar fêmeas pondo ovos no ninho de outras.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram comparados 104 pares de filhotes de 80 ninhos. Entre os pares que puderam ser classificados, 37,5% não eram parentes, o que pode indicar fêmeas pondo ovos no ninho de outras.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram comparados 104 pares de filhotes de 80 ninhos. Entre os pares que puderam ser classificados, 37,5% não eram parentes, o que pode indicar fêmeas pondo ovos no ninho de outras.\n\n📚 Fontes:\nJ. Experimental Zoology (2013): https://doi.org/10.1002/jez.1792\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-02",
+      "categoria": "recorde",
+      "curto": "O Taim, no Rio Grande do Sul, já teve registro de 12 mil casais de caraúna.",
+      "longo": "O dado é de uma publicação de 1984. No Brasil, ela parece se reproduzir só no Rio Grande do Sul, mas também há registros em Santa Catarina, no Paraná e em São Paulo.",
+      "fontes": [
+        {
+          "titulo": "Somenzari et al., 2018 (aves migratórias do Brasil)",
+          "url": "https://doi.org/10.11606/1807-0205/2018.58.03",
+          "trecho": "In Brazil, it seems to breed only in RS and there is a record of 12,000 pairs in the Taim Ecological Station",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Somenzari et al. 2018, citando Belton 1984"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346903985/large.jpeg",
+          "alt": "Caraúna andando em solo encharcado com capim novo. O corpo é castanho-avermelhado, as asas têm brilho escuro e penas brancas contornam o rosto avermelhado.\n\nFoto: Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/197023221"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O Taim, no Rio Grande do Sul, já teve registro de 12 mil casais de caraúna.",
+          "resposta": "📚 Fonte: Somenzari et al., 2018 (aves migratórias do Brasil)\nhttps://doi.org/10.11606/1807-0205/2018.58.03\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Jonathan Lorencetti Ehlert (CC BY-SA)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 O Taim, no Rio Grande do Sul, já teve registro de 12 mil casais de caraúna.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de uma publicação de 1984. No Brasil, ela parece se reproduzir só no Rio Grande do Sul, mas também há registros em Santa Catarina, no Paraná e em São Paulo.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de uma publicação de 1984. No Brasil, ela parece se reproduzir só no Rio Grande do Sul, mas também há registros em Santa Catarina, no Paraná e em São Paulo.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de uma publicação de 1984. No Brasil, ela parece se reproduzir só no Rio Grande do Sul, mas também há registros em Santa Catarina, no Paraná e em São Paulo.\n\n📚 Fontes:\nSomenzari et al., 2018 (aves migratórias do Brasil): https://doi.org/10.11606/1807-0205/2018.58.03\n📷 Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-03",
+      "categoria": "comportamento",
+      "curto": "Anilhas presas às aves provaram que a caraúna migra entre a Argentina e o Rio Grande do Sul.",
+      "longo": "Os registros na Argentina se concentram de janeiro a abril, e os do Rio Grande do Sul, de junho a dezembro. No Taim, há registros o ano todo.",
+      "fontes": [
+        {
+          "titulo": "Somenzari et al., 2018 (aves migratórias do Brasil)",
+          "url": "https://doi.org/10.11606/1807-0205/2018.58.03",
+          "trecho": "banding and recapture data proves that this species migrates between Argentina and RS",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Somenzari et al. 2018 (anilhamento e recaptura). O Animal Diversity Web diz que as populações sul-americanas não migram; prevaleceu a revisão brasileira"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397168337/large.jpeg",
+          "alt": "Caraúna andando sobre um tapete de plantas aquáticas verdes, com o bico longo e curvo voltado para baixo. A cabeça é marrom com riscos claros e as asas têm brilho esverdeado.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/224113468"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Anilhas presas às aves provaram que a caraúna migra entre a Argentina e o Rio Grande do Sul.",
+          "resposta": "📚 Fonte: Somenzari et al., 2018 (aves migratórias do Brasil)\nhttps://doi.org/10.11606/1807-0205/2018.58.03\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Anilhas presas às aves provaram que a caraúna migra entre a Argentina e o Rio Grande do Sul.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os registros na Argentina se concentram de janeiro a abril, e os do Rio Grande do Sul, de junho a dezembro. No Taim, há registros o ano todo.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os registros na Argentina se concentram de janeiro a abril, e os do Rio Grande do Sul, de junho a dezembro. No Taim, há registros o ano todo.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os registros na Argentina se concentram de janeiro a abril, e os do Rio Grande do Sul, de junho a dezembro. No Taim, há registros o ano todo.\n\n📚 Fontes:\nSomenzari et al., 2018 (aves migratórias do Brasil): https://doi.org/10.11606/1807-0205/2018.58.03\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-04",
+      "categoria": "cultura",
+      "curto": "O nome científico descreve bico e voz: Plegadis vem de \"foice\" em grego, e chihi imita o som que ela faz.",
+      "longo": "O bico longo e curvo lembra uma foice. O nome da espécie é uma onomatopeia francesa, criada para o chamado da ave.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carauna",
+          "trecho": "ave com bico em forma de foice que emite o som “chihi”",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, seção Nome Científico"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12180056/large.jpeg",
+          "alt": "Caraúna de perfil no alto de uma árvore, com o pescoço marrom, as asas de brilho verde e cobre, o olho vermelho e o bico longo e curvo para baixo.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9029405"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico descreve bico e voz: Plegadis vem de \"foice\" em grego, e chihi imita o som que ela faz.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carauna\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 O nome científico descreve bico e voz: Plegadis vem de \"foice\" em grego, e chihi imita o som que ela faz.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O bico longo e curvo lembra uma foice. O nome da espécie é uma onomatopeia francesa, criada para o chamado da ave.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O bico longo e curvo lembra uma foice. O nome da espécie é uma onomatopeia francesa, criada para o chamado da ave.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O bico longo e curvo lembra uma foice. O nome da espécie é uma onomatopeia francesa, criada para o chamado da ave.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carauna\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-05",
+      "categoria": "alimentacao",
+      "curto": "Caracóis e lesmas podem ser de 55% a 90% do volume do que ela come.",
+      "longo": "Ela enfia o bico comprido no solo úmido ou na água rasa em busca de bichinhos. Come também insetos, crustáceos, aranhas, sanguessugas e anfíbios.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Plegadis_chihi/",
+          "trecho": "Snails and slugs are the large prey group by volume, accounting for 55 to 90% of all food eaten",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Animal Diversity Web, hábitos alimentares"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346903985/large.jpeg",
+          "alt": "Caraúna andando em solo encharcado com capim novo. O corpo é castanho-avermelhado, as asas têm brilho escuro e penas brancas contornam o rosto avermelhado.\n\nFoto: Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/197023221"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Caracóis e lesmas podem ser de 55% a 90% do volume do que ela come.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Plegadis_chihi/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Jonathan Lorencetti Ehlert (CC BY-SA)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Caracóis e lesmas podem ser de 55% a 90% do volume do que ela come.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela enfia o bico comprido no solo úmido ou na água rasa em busca de bichinhos. Come também insetos, crustáceos, aranhas, sanguessugas e anfíbios.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela enfia o bico comprido no solo úmido ou na água rasa em busca de bichinhos. Come também insetos, crustáceos, aranhas, sanguessugas e anfíbios.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela enfia o bico comprido no solo úmido ou na água rasa em busca de bichinhos. Come também insetos, crustáceos, aranhas, sanguessugas e anfíbios.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Plegadis_chihi/\n📷 Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-06",
+      "categoria": "aparencia",
+      "curto": "Na época de reprodução, ganha uma moldura de penas brancas em volta da pele avermelhada do rosto.",
+      "longo": "Nessa fase, a plumagem vai do marrom-avermelhado escuro ao marrom, com brilho metálico verde e bronze. Fora dela, some o brilho e somem as penas brancas ao redor dos olhos.",
+      "fontes": [
+        {
+          "titulo": "Wyoming Game and Fish Department",
+          "url": "https://wgfd.wyo.gov/media/1388/download",
+          "trecho": "On the head, reddish-purple bare skin around the eye is surrounded by white feathers",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Wyoming Game and Fish, descrição"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397168337/large.jpeg",
+          "alt": "Caraúna andando sobre um tapete de plantas aquáticas verdes, com o bico longo e curvo voltado para baixo. A cabeça é marrom com riscos claros e as asas têm brilho esverdeado.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/224113468"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de reprodução, ganha uma moldura de penas brancas em volta da pele avermelhada do rosto.",
+          "resposta": "📚 Fonte: Wyoming Game and Fish Department\nhttps://wgfd.wyo.gov/media/1388/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Na época de reprodução, ganha uma moldura de penas brancas em volta da pele avermelhada do rosto.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessa fase, a plumagem vai do marrom-avermelhado escuro ao marrom, com brilho metálico verde e bronze. Fora dela, some o brilho e somem as penas brancas ao redor dos olhos.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessa fase, a plumagem vai do marrom-avermelhado escuro ao marrom, com brilho metálico verde e bronze. Fora dela, some o brilho e somem as penas brancas ao redor dos olhos.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nessa fase, a plumagem vai do marrom-avermelhado escuro ao marrom, com brilho metálico verde e bronze. Fora dela, some o brilho e somem as penas brancas ao redor dos olhos.\n\n📚 Fontes:\nWyoming Game and Fish Department: https://wgfd.wyo.gov/media/1388/download\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-07",
+      "categoria": "ciencia",
+      "curto": "Ela cruza com espécies parentes: o DNA mostra mistura com duas outras do gênero Plegadis.",
+      "longo": "Uma delas é a Plegadis falcinellus, que chegou à América do Norte no início do século 19. A outra é a Plegadis ridgwayi, com sinais de mistura nas populações sul-americanas de caraúna.",
+      "fontes": [
+        {
+          "titulo": "Molecular Ecology (2019)",
+          "url": "https://doi.org/10.1111/mec.15008",
+          "trecho": "We also found signals of admixture between ridgwayi and South American populations of chihi",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido na base Europe PMC"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12180056/large.jpeg",
+          "alt": "Caraúna de perfil no alto de uma árvore, com o pescoço marrom, as asas de brilho verde e cobre, o olho vermelho e o bico longo e curvo para baixo.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9029405"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela cruza com espécies parentes: o DNA mostra mistura com duas outras do gênero Plegadis.",
+          "resposta": "📚 Fonte: Molecular Ecology (2019)\nhttps://doi.org/10.1111/mec.15008\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Ela cruza com espécies parentes: o DNA mostra mistura com duas outras do gênero Plegadis.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma delas é a Plegadis falcinellus, que chegou à América do Norte no início do século 19. A outra é a Plegadis ridgwayi, com sinais de mistura nas populações sul-americanas de caraúna.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma delas é a Plegadis falcinellus, que chegou à América do Norte no início do século 19. A outra é a Plegadis ridgwayi, com sinais de mistura nas populações sul-americanas de caraúna.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma delas é a Plegadis falcinellus, que chegou à América do Norte no início do século 19. A outra é a Plegadis ridgwayi, com sinais de mistura nas populações sul-americanas de caraúna.\n\n📚 Fontes:\nMolecular Ecology (2019): https://doi.org/10.1111/mec.15008\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-08",
+      "categoria": "comportamento",
+      "curto": "Pode se alimentar em bandos de até mil aves.",
+      "longo": "O grupo ajuda: cada ave aproveita os insetos e outros bichos espantados pelas companheiras. Viver em bando também ajuda a dar o alerta de perigo.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Plegadis_chihi/",
+          "trecho": "They feed in large groups of up to 1000 individuals",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Animal Diversity Web: até 1.000 indivíduos, presas deslocadas por outras aves, alerta do bando | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346903985/large.jpeg",
+          "alt": "Caraúna andando em solo encharcado com capim novo. O corpo é castanho-avermelhado, as asas têm brilho escuro e penas brancas contornam o rosto avermelhado.\n\nFoto: Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/197023221"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pode se alimentar em bandos de até mil aves.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Plegadis_chihi/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Jonathan Lorencetti Ehlert (CC BY-SA)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Pode se alimentar em bandos de até mil aves.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O grupo ajuda: cada ave aproveita os insetos e outros bichos espantados pelas companheiras. Viver em bando também ajuda a dar o alerta de perigo.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O grupo ajuda: cada ave aproveita os insetos e outros bichos espantados pelas companheiras. Viver em bando também ajuda a dar o alerta de perigo.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O grupo ajuda: cada ave aproveita os insetos e outros bichos espantados pelas companheiras. Viver em bando também ajuda a dar o alerta de perigo.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Plegadis_chihi/\n📷 Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-09",
+      "categoria": "reproducao",
+      "curto": "O casal divide o choco por turnos: em geral, o macho fica de dia e a fêmea, à noite.",
+      "longo": "Os ovos levam cerca de 20 dias para eclodir. Os dois também se revezam para fazer o ninho e vigiá-lo.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Plegadis_chihi/",
+          "trecho": "the parents take turns in caring for the eggs, normally the males during the day and the females at night",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Animal Diversity Web, reprodução"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397168337/large.jpeg",
+          "alt": "Caraúna andando sobre um tapete de plantas aquáticas verdes, com o bico longo e curvo voltado para baixo. A cabeça é marrom com riscos claros e as asas têm brilho esverdeado.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/224113468"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O casal divide o choco por turnos: em geral, o macho fica de dia e a fêmea, à noite.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Plegadis_chihi/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 O casal divide o choco por turnos: em geral, o macho fica de dia e a fêmea, à noite.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos levam cerca de 20 dias para eclodir. Os dois também se revezam para fazer o ninho e vigiá-lo.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos levam cerca de 20 dias para eclodir. Os dois também se revezam para fazer o ninho e vigiá-lo.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovos levam cerca de 20 dias para eclodir. Os dois também se revezam para fazer o ninho e vigiá-lo.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Plegadis_chihi/\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-10",
+      "categoria": "curiosidade",
+      "curto": "Na Patagônia argentina, centenas de caraúnas foram vistas buscando comida em restos da pecuária.",
+      "longo": "As contagens, de 2021, chegaram a 679 aves num local. Elas andavam sobre carcaças e vísceras e cutucavam os restos com o bico. Foi o primeiro registro desse hábito na espécie.",
+      "fontes": [
+        {
+          "titulo": "FAO AGRIS (Frixione et al., 2023)",
+          "url": "https://agris.fao.org/search/en/records/670508a5b1dfe472e144b4e3",
+          "trecho": "Both species were recorded walking over carcasses and viscera and probing into these remains",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no AGRIS/FAO; a fonte fala em resíduos da produção pecuária e do processamento | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12180056/large.jpeg",
+          "alt": "Caraúna de perfil no alto de uma árvore, com o pescoço marrom, as asas de brilho verde e cobre, o olho vermelho e o bico longo e curvo para baixo.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9029405"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Patagônia argentina, centenas de caraúnas foram vistas buscando comida em restos da pecuária.",
+          "resposta": "📚 Fonte: FAO AGRIS (Frixione et al., 2023)\nhttps://agris.fao.org/search/en/records/670508a5b1dfe472e144b4e3\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Na Patagônia argentina, centenas de caraúnas foram vistas buscando comida em restos da pecuária.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As contagens, de 2021, chegaram a 679 aves num local. Elas andavam sobre carcaças e vísceras e cutucavam os restos com o bico. Foi o primeiro registro desse hábito na espécie.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As contagens, de 2021, chegaram a 679 aves num local. Elas andavam sobre carcaças e vísceras e cutucavam os restos com o bico. Foi o primeiro registro desse hábito na espécie.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As contagens, de 2021, chegaram a 679 aves num local. Elas andavam sobre carcaças e vísceras e cutucavam os restos com o bico. Foi o primeiro registro desse hábito na espécie.\n\n📚 Fontes:\nFAO AGRIS (Frixione et al., 2023): https://agris.fao.org/search/en/records/670508a5b1dfe472e144b4e3\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-11",
+      "categoria": "papel-ecologico",
+      "curto": "Ao enfiar o bico no chão para procurar comida, ela ajuda a arejar o solo.",
+      "longo": "Ela também é predadora importante de vários grupos de invertebrados aquáticos e influencia as populações deles.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Plegadis_chihi/",
+          "trecho": "White-faced ibises aerate the soil with their foraging method of pushing their bill into the ground",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Animal Diversity Web, papel no ecossistema"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346903985/large.jpeg",
+          "alt": "Caraúna andando em solo encharcado com capim novo. O corpo é castanho-avermelhado, as asas têm brilho escuro e penas brancas contornam o rosto avermelhado.\n\nFoto: Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/197023221"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao enfiar o bico no chão para procurar comida, ela ajuda a arejar o solo.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Plegadis_chihi/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Jonathan Lorencetti Ehlert (CC BY-SA)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Ao enfiar o bico no chão para procurar comida, ela ajuda a arejar o solo.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também é predadora importante de vários grupos de invertebrados aquáticos e influencia as populações deles.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também é predadora importante de vários grupos de invertebrados aquáticos e influencia as populações deles.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também é predadora importante de vários grupos de invertebrados aquáticos e influencia as populações deles.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Plegadis_chihi/\n📷 Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-12",
+      "categoria": "conservacao",
+      "curto": "Na América do Norte, a caraúna voltou a crescer em número após a proibição de pesticidas nos anos 1970.",
+      "longo": "A exposição a esses venenos afina a casca dos ovos. Os números subiram 4,86% ao ano entre 1966 e 2013, segundo o levantamento de aves reprodutoras da América do Norte.",
+      "fontes": [
+        {
+          "titulo": "Wyoming Game and Fish Department",
+          "url": "https://wgfd.wyo.gov/media/1388/download",
+          "trecho": "Following pesticide bans in the 1970s, abundance of White-faced Ibis has increased across its range",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Wyoming Game and Fish: tendência do North American BBS; exposição a DDT e afinamento de cascas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397168337/large.jpeg",
+          "alt": "Caraúna andando sobre um tapete de plantas aquáticas verdes, com o bico longo e curvo voltado para baixo. A cabeça é marrom com riscos claros e as asas têm brilho esverdeado.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/224113468"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na América do Norte, a caraúna voltou a crescer em número após a proibição de pesticidas nos anos 1970.",
+          "resposta": "📚 Fonte: Wyoming Game and Fish Department\nhttps://wgfd.wyo.gov/media/1388/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Na América do Norte, a caraúna voltou a crescer em número após a proibição de pesticidas nos anos 1970.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A exposição a esses venenos afina a casca dos ovos. Os números subiram 4,86% ao ano entre 1966 e 2013, segundo o levantamento de aves reprodutoras da América do Norte.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A exposição a esses venenos afina a casca dos ovos. Os números subiram 4,86% ao ano entre 1966 e 2013, segundo o levantamento de aves reprodutoras da América do Norte.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A exposição a esses venenos afina a casca dos ovos. Os números subiram 4,86% ao ano entre 1966 e 2013, segundo o levantamento de aves reprodutoras da América do Norte.\n\n📚 Fontes:\nWyoming Game and Fish Department: https://wgfd.wyo.gov/media/1388/download\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-13",
+      "categoria": "habitat",
+      "curto": "Na América do Sul, vive do nível do mar até 4.300 metros de altitude.",
+      "longo": "Ela procura brejos de água doce ou salgada, lagoas, rios, pastos alagados e lavouras. A chuva pesa muito: sem ela, faltam lugares para comer e fazer ninho.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Plegadis_chihi/",
+          "trecho": "White-faced ibises are found from near sea level to 4300 m elevation in South America",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Animal Diversity Web, hábitat | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12180056/large.jpeg",
+          "alt": "Caraúna de perfil no alto de uma árvore, com o pescoço marrom, as asas de brilho verde e cobre, o olho vermelho e o bico longo e curvo para baixo.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9029405"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na América do Sul, vive do nível do mar até 4.300 metros de altitude.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Plegadis_chihi/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Na América do Sul, vive do nível do mar até 4.300 metros de altitude.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela procura brejos de água doce ou salgada, lagoas, rios, pastos alagados e lavouras. A chuva pesa muito: sem ela, faltam lugares para comer e fazer ninho.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela procura brejos de água doce ou salgada, lagoas, rios, pastos alagados e lavouras. A chuva pesa muito: sem ela, faltam lugares para comer e fazer ninho.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela procura brejos de água doce ou salgada, lagoas, rios, pastos alagados e lavouras. A chuva pesa muito: sem ela, faltam lugares para comer e fazer ninho.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Plegadis_chihi/\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-14",
+      "categoria": "comportamento",
+      "curto": "Voa em formação de V, a cerca de 50 km por hora.",
+      "longo": "A formação poupa esforço do bando. Quando a área de alimentação seca demais, as aves saem em busca de outro lugar.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Plegadis_chihi/",
+          "trecho": "They fly at a rate of about 48 to 53 km per hour, they fly in a V formation with other birds for efficiency",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Animal Diversity Web: 48 a 53 km/h, formação em V \"for efficiency\" | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346903985/large.jpeg",
+          "alt": "Caraúna andando em solo encharcado com capim novo. O corpo é castanho-avermelhado, as asas têm brilho escuro e penas brancas contornam o rosto avermelhado.\n\nFoto: Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/197023221"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Voa em formação de V, a cerca de 50 km por hora.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Plegadis_chihi/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Jonathan Lorencetti Ehlert (CC BY-SA)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Voa em formação de V, a cerca de 50 km por hora.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A formação poupa esforço do bando. Quando a área de alimentação seca demais, as aves saem em busca de outro lugar.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A formação poupa esforço do bando. Quando a área de alimentação seca demais, as aves saem em busca de outro lugar.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A formação poupa esforço do bando. Quando a área de alimentação seca demais, as aves saem em busca de outro lugar.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Plegadis_chihi/\n📷 Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-15",
+      "categoria": "reproducao",
+      "curto": "Nas colônias, os ninhos ficam a uns dois metros um do outro, e o casal defende só um metro ao redor.",
+      "longo": "Os ninhos são feitos em colônias densas. Fora da época de reprodução, ela convive bem com outros íbis.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Plegadis_chihi/",
+          "trecho": "they will defend an area of about one meter around their nest, the average nest is two meters away from its neighbors",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Animal Diversity Web, comportamento"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397168337/large.jpeg",
+          "alt": "Caraúna andando sobre um tapete de plantas aquáticas verdes, com o bico longo e curvo voltado para baixo. A cabeça é marrom com riscos claros e as asas têm brilho esverdeado.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/224113468"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas colônias, os ninhos ficam a uns dois metros um do outro, e o casal defende só um metro ao redor.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Plegadis_chihi/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Nas colônias, os ninhos ficam a uns dois metros um do outro, e o casal defende só um metro ao redor.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ninhos são feitos em colônias densas. Fora da época de reprodução, ela convive bem com outros íbis.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ninhos são feitos em colônias densas. Fora da época de reprodução, ela convive bem com outros íbis.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ninhos são feitos em colônias densas. Fora da época de reprodução, ela convive bem com outros íbis.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Plegadis_chihi/\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-16",
+      "categoria": "recorde",
+      "curto": "A caraúna mais velha conhecida na natureza viveu 14 anos e meio.",
+      "longo": "Chegar lá é difícil: num estudo de 1967 em Utah, nos Estados Unidos, todas as 111 aves marcadas ao nascer e recuperadas depois tinham morrido até os 9 anos.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Plegadis_chihi/",
+          "trecho": "The longest known lifespan of this species in the wild is 14 years and 6 months",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Animal Diversity Web, longevidade"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12180056/large.jpeg",
+          "alt": "Caraúna de perfil no alto de uma árvore, com o pescoço marrom, as asas de brilho verde e cobre, o olho vermelho e o bico longo e curvo para baixo.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9029405"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A caraúna mais velha conhecida na natureza viveu 14 anos e meio.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Plegadis_chihi/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 A caraúna mais velha conhecida na natureza viveu 14 anos e meio.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Chegar lá é difícil: num estudo de 1967 em Utah, nos Estados Unidos, todas as 111 aves marcadas ao nascer e recuperadas depois tinham morrido até os 9 anos.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Chegar lá é difícil: num estudo de 1967 em Utah, nos Estados Unidos, todas as 111 aves marcadas ao nascer e recuperadas depois tinham morrido até os 9 anos.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Chegar lá é difícil: num estudo de 1967 em Utah, nos Estados Unidos, todas as 111 aves marcadas ao nascer e recuperadas depois tinham morrido até os 9 anos.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Plegadis_chihi/\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-17",
+      "categoria": "alimentacao",
+      "curto": "Para achar comida, muitas viajam de 12 a 22 km a partir da colônia.",
+      "longo": "O dado é de uma colônia em Idaho, nos Estados Unidos. Na região, 76% das aves foram vistas em lavouras irrigadas, e áreas úmidas naturais eram só 3% da paisagem.",
+      "fontes": [
+        {
+          "titulo": "J. Wildlife Management (2022)",
+          "url": "https://doi.org/10.1002/jwmg.22288",
+          "trecho": "we observed over half of birds around Market Lake foraging within 12–22 km",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo lido na base Europe PMC: colônia de Market Lake; na outra colônia (Mud Lake), cerca de 80% até 12 km | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346903985/large.jpeg",
+          "alt": "Caraúna andando em solo encharcado com capim novo. O corpo é castanho-avermelhado, as asas têm brilho escuro e penas brancas contornam o rosto avermelhado.\n\nFoto: Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/197023221"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Para achar comida, muitas viajam de 12 a 22 km a partir da colônia.",
+          "resposta": "📚 Fonte: J. Wildlife Management (2022)\nhttps://doi.org/10.1002/jwmg.22288\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Jonathan Lorencetti Ehlert (CC BY-SA)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Para achar comida, muitas viajam de 12 a 22 km a partir da colônia.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de uma colônia em Idaho, nos Estados Unidos. Na região, 76% das aves foram vistas em lavouras irrigadas, e áreas úmidas naturais eram só 3% da paisagem.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de uma colônia em Idaho, nos Estados Unidos. Na região, 76% das aves foram vistas em lavouras irrigadas, e áreas úmidas naturais eram só 3% da paisagem.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado é de uma colônia em Idaho, nos Estados Unidos. Na região, 76% das aves foram vistas em lavouras irrigadas, e áreas úmidas naturais eram só 3% da paisagem.\n\n📚 Fontes:\nJ. Wildlife Management (2022): https://doi.org/10.1002/jwmg.22288\n📷 Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-18",
+      "categoria": "aparencia",
+      "curto": "Os olhos são vermelhos, e as penas castanho-escuras têm brilho metálico verde e roxo.",
+      "longo": "O brilho metálico aparece no dorso, nas asas, na cabeça e no pescoço. Macho e fêmea têm a mesma plumagem.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carauna",
+          "trecho": "Plumagem castanho-escura com lustro verde e purpúreo metálico no dorso, asas, cabeça e pescoço",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Wyoming Game and Fish Department",
+          "url": "https://wgfd.wyo.gov/media/1388/download",
+          "trecho": "Males and females are identical in appearance",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, características; sexos iguais: Wyoming Game and Fish | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397168337/large.jpeg",
+          "alt": "Caraúna andando sobre um tapete de plantas aquáticas verdes, com o bico longo e curvo voltado para baixo. A cabeça é marrom com riscos claros e as asas têm brilho esverdeado.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/224113468"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os olhos são vermelhos, e as penas castanho-escuras têm brilho metálico verde e roxo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carauna\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Os olhos são vermelhos, e as penas castanho-escuras têm brilho metálico verde e roxo.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O brilho metálico aparece no dorso, nas asas, na cabeça e no pescoço. Macho e fêmea têm a mesma plumagem.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O brilho metálico aparece no dorso, nas asas, na cabeça e no pescoço. Macho e fêmea têm a mesma plumagem.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O brilho metálico aparece no dorso, nas asas, na cabeça e no pescoço. Macho e fêmea têm a mesma plumagem.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carauna\nWyoming Game and Fish Department: https://wgfd.wyo.gov/media/1388/download\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-19",
+      "categoria": "reproducao",
+      "curto": "Nos dias quentes, os pais fazem sombra para os filhotes, que podem morrer depressa com o calor.",
+      "longo": "Os dois adultos alimentam a ninhada com comida parcialmente digerida. Os filhotes voam com cerca de cinco semanas e ficam independentes com oito.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web",
+          "url": "https://animaldiversity.org/accounts/Plegadis_chihi/",
+          "trecho": "Parents will shade their young while they are in the nest from the sun when it is hot out",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Animal Diversity Web, comportamento e reprodução"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12180056/large.jpeg",
+          "alt": "Caraúna de perfil no alto de uma árvore, com o pescoço marrom, as asas de brilho verde e cobre, o olho vermelho e o bico longo e curvo para baixo.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/9029405"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos dias quentes, os pais fazem sombra para os filhotes, que podem morrer depressa com o calor.",
+          "resposta": "📚 Fonte: Animal Diversity Web\nhttps://animaldiversity.org/accounts/Plegadis_chihi/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Nos dias quentes, os pais fazem sombra para os filhotes, que podem morrer depressa com o calor.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois adultos alimentam a ninhada com comida parcialmente digerida. Os filhotes voam com cerca de cinco semanas e ficam independentes com oito.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois adultos alimentam a ninhada com comida parcialmente digerida. Os filhotes voam com cerca de cinco semanas e ficam independentes com oito.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dois adultos alimentam a ninhada com comida parcialmente digerida. Os filhotes voam com cerca de cinco semanas e ficam independentes com oito.\n\n📚 Fontes:\nAnimal Diversity Web: https://animaldiversity.org/accounts/Plegadis_chihi/\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-20",
+      "categoria": "habitat",
+      "curto": "Campos de arroz e de alfafa alagados também servem de restaurante para a caraúna.",
+      "longo": "Além de peixes e invertebrados, ela come alguns grãos, como o arroz que sobra no chão depois da colheita.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/carauna",
+          "trecho": "Também em campos de alfafa e arroz quando inundados",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves, alimentação"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346903985/large.jpeg",
+          "alt": "Caraúna andando em solo encharcado com capim novo. O corpo é castanho-avermelhado, as asas têm brilho escuro e penas brancas contornam o rosto avermelhado.\n\nFoto: Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/197023221"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Campos de arroz e de alfafa alagados também servem de restaurante para a caraúna.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/carauna\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Jonathan Lorencetti Ehlert (CC BY-SA)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 Campos de arroz e de alfafa alagados também servem de restaurante para a caraúna.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de peixes e invertebrados, ela come alguns grãos, como o arroz que sobra no chão depois da colheita.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de peixes e invertebrados, ela come alguns grãos, como o arroz que sobra no chão depois da colheita.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Além de peixes e invertebrados, ela come alguns grãos, como o arroz que sobra no chão depois da colheita.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/carauna\n📷 Jonathan Lorencetti Ehlert (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    },
+    {
+      "id": "carauna-21",
+      "categoria": "conservacao",
+      "curto": "No estado americano de Wyoming, a maior ameaça à caraúna é a perda de brejos e outras áreas úmidas.",
+      "longo": "Lá, ela costuma fazer o ninho em ilhas com vegetação. A seca prolongada também pode reduzir as áreas úmidas, e a perturbação das colônias pode levar ao abandono dos ninhos.",
+      "fontes": [
+        {
+          "titulo": "Wyoming Game and Fish Department",
+          "url": "https://wgfd.wyo.gov/media/1388/download",
+          "trecho": "The most significant threat to the species is continued wetland loss",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Wyoming Game and Fish, fatores de estresse; avaliação estadual"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397168337/large.jpeg",
+          "alt": "Caraúna andando sobre um tapete de plantas aquáticas verdes, com o bico longo e curvo voltado para baixo. A cabeça é marrom com riscos claros e as asas têm brilho esverdeado.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/224113468"
+        },
+        "bluesky": {
+          "principal": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No estado americano de Wyoming, a maior ameaça à caraúna é a perda de brejos e outras áreas úmidas.",
+          "resposta": "📚 Fonte: Wyoming Game and Fish Department\nhttps://wgfd.wyo.gov/media/1388/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/3759\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🐦 Caraúna (Plegadis chihi)\n\n💡 No estado americano de Wyoming, a maior ameaça à caraúna é a perda de brejos e outras áreas úmidas.",
+        "threads": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá, ela costuma fazer o ninho em ilhas com vegetação. A seca prolongada também pode reduzir as áreas úmidas, e a perturbação das colônias pode levar ao abandono dos ninhos.",
+        "mastodon": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá, ela costuma fazer o ninho em ilhas com vegetação. A seca prolongada também pode reduzir as áreas úmidas, e a perturbação das colônias pode levar ao abandono dos ninhos.\n\n#BiodiversidadeBrasileira #Aves #Pampa",
+        "instagram": "🐦 Caraúna\n🔬 Plegadis chihi\n🌳 Pampa · Pantanal · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá, ela costuma fazer o ninho em ilhas com vegetação. A seca prolongada também pode reduzir as áreas úmidas, e a perturbação das colônias pode levar ao abandono dos ninhos.\n\n📚 Fontes:\nWyoming Game and Fish Department: https://wgfd.wyo.gov/media/1388/download\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Pampa"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 3759,
+  "ids": {
+    "jbrj": "229624",
+    "inaturalist": 3759,
+    "wikidata": "Q746696"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 616.89,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Plegadis chihi)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 20.4,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados aceitável; amostra média",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "incubacao",
+        "valor": 21,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 3.5,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "área úmida",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Plegadis chihi)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

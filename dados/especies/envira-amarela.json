@@ -1,0 +1,791 @@
+{
+  "id": "envira-amarela",
+  "nome": "envira-amarela",
+  "artigo": "a",
+  "cientifico": "Xylopia benthamii",
+  "grupo": "planta",
+  "emoji": "🌼",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "envira",
+    "invira-amarela",
+    "envira-imbiriba",
+    "embiriba",
+    "pacovi"
+  ],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada (Portaria GM/MMA 1.783/2026, busca no texto do PDF: há cinco outras Xylopia, não X. benthamii). Não achei avaliação do CNCFlora, por isso NE. Biomas e \"não endêmica\": web service da Flora e Funga do Brasil (FB110559)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231801023/large.jpg",
+      "autor": "Sidnei Dantas",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/135867532",
+      "largura": 1654,
+      "altura": 2048,
+      "descricao": "Tronco de uma envira-amarela com flores que saem direto da casca. Uma delas está aberta, com pétalas amarelas compridas e finas, e outra ainda está fechada, em forma de dedo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111353761/large.jpeg",
+      "autor": "Enrique Salazar",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/68724278",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Fruto da envira-amarela preso ao tronco, no meio da mata. É um cacho de partes gordinhas e lisas, verde-claras com manchas cor-de-rosa."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "envira-amarela-01",
+      "categoria": "aparencia",
+      "curto": "As flores da envira-amarela brotam direto do tronco, em cachos espalhados por ele todo.",
+      "longo": "Botânicos chamam isso de caulifloria. Na Reserva Ducke, em Manaus, ela é a única do seu gênero que floresce assim.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Maas et al., 2007)",
+          "url": "https://archive.org/download/biostor-184133/biostor-184133.pdf",
+          "trecho": "Inflorescences in many-flowered clusters all over the trunk (cauliflorous)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Rodriguésia (Maas et al., 2007) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231801023/large.jpg",
+          "alt": "Tronco de uma envira-amarela com flores que saem direto da casca. Uma delas está aberta, com pétalas amarelas compridas e finas, e outra ainda está fechada, em forma de dedo.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/135867532"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 As flores da envira-amarela brotam direto do tronco, em cachos espalhados por ele todo.",
+          "resposta": "📚 Fonte: Rodriguésia (Maas et al., 2007)\nhttps://archive.org/download/biostor-184133/biostor-184133.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 As flores da envira-amarela brotam direto do tronco, em cachos espalhados por ele todo.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Botânicos chamam isso de caulifloria. Na Reserva Ducke, em Manaus, ela é a única do seu gênero que floresce assim.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Botânicos chamam isso de caulifloria. Na Reserva Ducke, em Manaus, ela é a única do seu gênero que floresce assim.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Botânicos chamam isso de caulifloria. Na Reserva Ducke, em Manaus, ela é a única do seu gênero que floresce assim.\n\n📚 Fontes:\nRodriguésia (Maas et al., 2007): https://archive.org/download/biostor-184133/biostor-184133.pdf\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-02",
+      "categoria": "reproducao",
+      "curto": "A flor da envira-amarela se abre pouco antes do pôr do sol e produz o próprio calor.",
+      "longo": "Ela é uma de três espécies do gênero Xylopia da Amazônia Central com esse comportamento. A câmara da flor fica aberta até a flor cair.",
+      "fontes": [
+        {
+          "titulo": "Diversity (2021)",
+          "url": "https://www.mdpi.com/1424-2818/13/12/661",
+          "trecho": "initiate anthesis just before sunset, and their floral chambers remain open until they drop",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Diversity 2021: o texto cita X. benthamii, X. crinita e X. excellens, com antese noturna e termogênicas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111353761/large.jpeg",
+          "alt": "Fruto da envira-amarela preso ao tronco, no meio da mata. É um cacho de partes gordinhas e lisas, verde-claras com manchas cor-de-rosa.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68724278"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A flor da envira-amarela se abre pouco antes do pôr do sol e produz o próprio calor.",
+          "resposta": "📚 Fonte: Diversity (2021)\nhttps://www.mdpi.com/1424-2818/13/12/661\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 A flor da envira-amarela se abre pouco antes do pôr do sol e produz o próprio calor.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Ela é uma de três espécies do gênero Xylopia da Amazônia Central com esse comportamento. A câmara da flor fica aberta até a flor cair.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Ela é uma de três espécies do gênero Xylopia da Amazônia Central com esse comportamento. A câmara da flor fica aberta até a flor cair.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Ela é uma de três espécies do gênero Xylopia da Amazônia Central com esse comportamento. A câmara da flor fica aberta até a flor cair.\n\n📚 Fontes:\nDiversity (2021): https://www.mdpi.com/1424-2818/13/12/661\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-03",
+      "categoria": "ciencia",
+      "curto": "Um dos principais componentes do perfume da envira-amarela é o naftaleno, substância usada para espantar insetos.",
+      "longo": "Mesmo assim, são insetos que polinizam as flores: pequenos besouros. O naftaleno também se destaca no cheiro de Xylopia aromatica, do mesmo gênero.",
+      "fontes": [
+        {
+          "titulo": "Diversity (2021)",
+          "url": "https://www.mdpi.com/1424-2818/13/12/661",
+          "trecho": "naphthalene, a compound that is commonly used as an insect repellent, is one of the major components of the floral bouquet of X. aromatica as well as X. benthamii",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Diversity (2021) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231801023/large.jpg",
+          "alt": "Tronco de uma envira-amarela com flores que saem direto da casca. Uma delas está aberta, com pétalas amarelas compridas e finas, e outra ainda está fechada, em forma de dedo.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/135867532"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Um dos principais componentes do perfume da envira-amarela é o naftaleno, substância usada para espantar insetos.",
+          "resposta": "📚 Fonte: Diversity (2021)\nhttps://www.mdpi.com/1424-2818/13/12/661\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 Um dos principais componentes do perfume da envira-amarela é o naftaleno, substância usada para espantar insetos.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Mesmo assim, são insetos que polinizam as flores: pequenos besouros. O naftaleno também se destaca no cheiro de Xylopia aromatica, do mesmo gênero.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Mesmo assim, são insetos que polinizam as flores: pequenos besouros. O naftaleno também se destaca no cheiro de Xylopia aromatica, do mesmo gênero.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Mesmo assim, são insetos que polinizam as flores: pequenos besouros. O naftaleno também se destaca no cheiro de Xylopia aromatica, do mesmo gênero.\n\n📚 Fontes:\nDiversity (2021): https://www.mdpi.com/1424-2818/13/12/661\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-04",
+      "categoria": "papel-ecologico",
+      "curto": "Pequenos besouros chegam às flores da envira-amarela por volta das 18 horas.",
+      "longo": "Eles são de duas famílias, Nitidulidae e Staphylinidae, e polinizam a planta.",
+      "fontes": [
+        {
+          "titulo": "Diversity (2021)",
+          "url": "https://www.mdpi.com/1424-2818/13/12/661",
+          "trecho": "Nitidulidae and Staphylinidae beetles arrive at their flowers at approximately 18:00",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Diversity (2021) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111353761/large.jpeg",
+          "alt": "Fruto da envira-amarela preso ao tronco, no meio da mata. É um cacho de partes gordinhas e lisas, verde-claras com manchas cor-de-rosa.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68724278"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Pequenos besouros chegam às flores da envira-amarela por volta das 18 horas.",
+          "resposta": "📚 Fonte: Diversity (2021)\nhttps://www.mdpi.com/1424-2818/13/12/661\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 Pequenos besouros chegam às flores da envira-amarela por volta das 18 horas.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Eles são de duas famílias, Nitidulidae e Staphylinidae, e polinizam a planta.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Eles são de duas famílias, Nitidulidae e Staphylinidae, e polinizam a planta.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Eles são de duas famílias, Nitidulidae e Staphylinidae, e polinizam a planta.\n\n📚 Fontes:\nDiversity (2021): https://www.mdpi.com/1424-2818/13/12/661\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-05",
+      "categoria": "aparencia",
+      "curto": "O fruto da envira-amarela se divide em cerca de 50 partes curvas, em forma de foice.",
+      "longo": "Cada parte tem de 3 a 5,5 centímetros e se estreita entre uma semente e outra. Quando maduras, elas ficam verde-avermelhadas.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Maas et al., 2007)",
+          "url": "https://archive.org/download/biostor-184133/biostor-184133.pdf",
+          "trecho": "Monocarps ca. 50, reddish green when ripe, sickle-shaped, constricted between each seed",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Rodriguésia (Maas et al., 2007) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231801023/large.jpg",
+          "alt": "Tronco de uma envira-amarela com flores que saem direto da casca. Uma delas está aberta, com pétalas amarelas compridas e finas, e outra ainda está fechada, em forma de dedo.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/135867532"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 O fruto da envira-amarela se divide em cerca de 50 partes curvas, em forma de foice.",
+          "resposta": "📚 Fonte: Rodriguésia (Maas et al., 2007)\nhttps://archive.org/download/biostor-184133/biostor-184133.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 O fruto da envira-amarela se divide em cerca de 50 partes curvas, em forma de foice.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Cada parte tem de 3 a 5,5 centímetros e se estreita entre uma semente e outra. Quando maduras, elas ficam verde-avermelhadas.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Cada parte tem de 3 a 5,5 centímetros e se estreita entre uma semente e outra. Quando maduras, elas ficam verde-avermelhadas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Cada parte tem de 3 a 5,5 centímetros e se estreita entre uma semente e outra. Quando maduras, elas ficam verde-avermelhadas.\n\n📚 Fontes:\nRodriguésia (Maas et al., 2007): https://archive.org/download/biostor-184133/biostor-184133.pdf\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-06",
+      "categoria": "cultura",
+      "curto": "O chá da envira-amarela é usado para problemas de estômago, segundo anotação de um coletor em Manaus.",
+      "longo": "O registro está na etiqueta de uma planta coletada em 1955 no igarapé do Tarumã. É um uso tradicional, não uma recomendação médica.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Maas et al., 2007)",
+          "url": "https://archive.org/download/biostor-184133/biostor-184133.pdf",
+          "trecho": "Use: tea made of this species is used for stomach problems (Almeida s.n. (INPA 824))",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Rodriguésia (Maas et al., 2007) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111353761/large.jpeg",
+          "alt": "Fruto da envira-amarela preso ao tronco, no meio da mata. É um cacho de partes gordinhas e lisas, verde-claras com manchas cor-de-rosa.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68724278"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 O chá da envira-amarela é usado para problemas de estômago, segundo anotação de um coletor em Manaus.",
+          "resposta": "📚 Fonte: Rodriguésia (Maas et al., 2007)\nhttps://archive.org/download/biostor-184133/biostor-184133.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 O chá da envira-amarela é usado para problemas de estômago, segundo anotação de um coletor em Manaus.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 O registro está na etiqueta de uma planta coletada em 1955 no igarapé do Tarumã. É um uso tradicional, não uma recomendação médica.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 O registro está na etiqueta de uma planta coletada em 1955 no igarapé do Tarumã. É um uso tradicional, não uma recomendação médica.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 O registro está na etiqueta de uma planta coletada em 1955 no igarapé do Tarumã. É um uso tradicional, não uma recomendação médica.\n\n📚 Fontes:\nRodriguésia (Maas et al., 2007): https://archive.org/download/biostor-184133/biostor-184133.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-07",
+      "categoria": "aparencia",
+      "curto": "As pétalas da envira-amarela são tiras finas e compridas, de até 6 centímetros, do creme-amarelado ao laranja.",
+      "longo": "São seis pétalas em dois círculos: as três de fora são um pouco maiores que as de dentro.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Maas et al., 2007)",
+          "url": "https://archive.org/download/biostor-184133/biostor-184133.pdf",
+          "trecho": "Outer petals linear, 35-60 mm long, 7-8 mm wide",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rodriguésia 2007: \"Flowers creamy yellow to orange\"; pétalas internas de 30 a 50 mm; no gênero, \"Petals 6, free, unequal, the inner ones often much smaller\". | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231801023/large.jpg",
+          "alt": "Tronco de uma envira-amarela com flores que saem direto da casca. Uma delas está aberta, com pétalas amarelas compridas e finas, e outra ainda está fechada, em forma de dedo.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/135867532"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 As pétalas da envira-amarela são tiras finas e compridas, de até 6 centímetros, do creme-amarelado ao laranja.",
+          "resposta": "📚 Fonte: Rodriguésia (Maas et al., 2007)\nhttps://archive.org/download/biostor-184133/biostor-184133.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 As pétalas da envira-amarela são tiras finas e compridas, de até 6 centímetros, do creme-amarelado ao laranja.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 São seis pétalas em dois círculos: as três de fora são um pouco maiores que as de dentro.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 São seis pétalas em dois círculos: as três de fora são um pouco maiores que as de dentro.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 São seis pétalas em dois círculos: as três de fora são um pouco maiores que as de dentro.\n\n📚 Fontes:\nRodriguésia (Maas et al., 2007): https://archive.org/download/biostor-184133/biostor-184133.pdf\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-08",
+      "categoria": "habitat",
+      "curto": "A envira-amarela cresce em matas que não alagam, quase sempre em solo de areia.",
+      "longo": "A observação é da Reserva Ducke, em Manaus. A Flora e Funga do Brasil também a registra em floresta de terra firme.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Maas et al., 2007)",
+          "url": "https://archive.org/download/biostor-184133/biostor-184133.pdf",
+          "trecho": "In non-inundated forest, mostly on sandy soil",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil (Pontes Pires e Johnson)",
+          "url": "https://floradobrasil.jbrj.gov.br/FB110559",
+          "trecho": "\"vegetationType\":[\"Floresta de Terra Firme\",\"Floresta Ombrófila (= Floresta Pluvial)\"]",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Rodriguésia (Maas et al., 2007); Flora e Funga do Brasil (Pontes Pires e Johnson) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111353761/large.jpeg",
+          "alt": "Fruto da envira-amarela preso ao tronco, no meio da mata. É um cacho de partes gordinhas e lisas, verde-claras com manchas cor-de-rosa.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68724278"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A envira-amarela cresce em matas que não alagam, quase sempre em solo de areia.",
+          "resposta": "📚 Fonte: Rodriguésia (Maas et al., 2007)\nhttps://archive.org/download/biostor-184133/biostor-184133.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 A envira-amarela cresce em matas que não alagam, quase sempre em solo de areia.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A observação é da Reserva Ducke, em Manaus. A Flora e Funga do Brasil também a registra em floresta de terra firme.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A observação é da Reserva Ducke, em Manaus. A Flora e Funga do Brasil também a registra em floresta de terra firme.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A observação é da Reserva Ducke, em Manaus. A Flora e Funga do Brasil também a registra em floresta de terra firme.\n\n📚 Fontes:\nRodriguésia (Maas et al., 2007): https://archive.org/download/biostor-184133/biostor-184133.pdf\nFlora e Funga do Brasil (Pontes Pires e Johnson): https://floradobrasil.jbrj.gov.br/FB110559\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-09",
+      "categoria": "cultura",
+      "curto": "Envira, envira-imbiriba, embiriba e pacovi são outros nomes da envira-amarela.",
+      "longo": "A lista vem da flora da Reserva Ducke, em Manaus. A Flora e Funga do Brasil registra ainda invira-amarela.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Maas et al., 2007)",
+          "url": "https://archive.org/download/biostor-184133/biostor-184133.pdf",
+          "trecho": "Local names: embiriba, enbiribá, envira, envira-amarela, envira-imbiriba, pacovi",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB110559",
+          "trecho": "invira-amarela",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Rodriguésia (Maas et al., 2007) (texto lido). | validador: acrescentada a fonte de \"invira-amarela\" (conferida pelo web service do JBRJ)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231801023/large.jpg",
+          "alt": "Tronco de uma envira-amarela com flores que saem direto da casca. Uma delas está aberta, com pétalas amarelas compridas e finas, e outra ainda está fechada, em forma de dedo.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/135867532"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Envira, envira-imbiriba, embiriba e pacovi são outros nomes da envira-amarela.",
+          "resposta": "📚 Fonte: Rodriguésia (Maas et al., 2007)\nhttps://archive.org/download/biostor-184133/biostor-184133.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 Envira, envira-imbiriba, embiriba e pacovi são outros nomes da envira-amarela.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A lista vem da flora da Reserva Ducke, em Manaus. A Flora e Funga do Brasil registra ainda invira-amarela.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A lista vem da flora da Reserva Ducke, em Manaus. A Flora e Funga do Brasil registra ainda invira-amarela.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A lista vem da flora da Reserva Ducke, em Manaus. A Flora e Funga do Brasil registra ainda invira-amarela.\n\n📚 Fontes:\nRodriguésia (Maas et al., 2007): https://archive.org/download/biostor-184133/biostor-184133.pdf\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB110559\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-10",
+      "categoria": "reproducao",
+      "curto": "Na Reserva Ducke, em Manaus, a envira-amarela dá flores em agosto e setembro.",
+      "longo": "Os frutos foram registrados em fevereiro e setembro.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Maas et al., 2007)",
+          "url": "https://archive.org/download/biostor-184133/biostor-184133.pdf",
+          "trecho": "Flowering in August and September, fruiting in February and September",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Rodriguésia (Maas et al., 2007) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111353761/large.jpeg",
+          "alt": "Fruto da envira-amarela preso ao tronco, no meio da mata. É um cacho de partes gordinhas e lisas, verde-claras com manchas cor-de-rosa.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68724278"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Na Reserva Ducke, em Manaus, a envira-amarela dá flores em agosto e setembro.",
+          "resposta": "📚 Fonte: Rodriguésia (Maas et al., 2007)\nhttps://archive.org/download/biostor-184133/biostor-184133.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 Na Reserva Ducke, em Manaus, a envira-amarela dá flores em agosto e setembro.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Os frutos foram registrados em fevereiro e setembro.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Os frutos foram registrados em fevereiro e setembro.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Os frutos foram registrados em fevereiro e setembro.\n\n📚 Fontes:\nRodriguésia (Maas et al., 2007): https://archive.org/download/biostor-184133/biostor-184133.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-11",
+      "categoria": "curiosidade",
+      "curto": "O nome \"envira\" não é só dela: na mesma reserva de Manaus, várias outras plantas da família são chamadas assim.",
+      "longo": "Há envira-preta, envira-surucucu, envira-caju, envira-bobó e envira-cheirosa, entre outras. A família é a da graviola.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Maas et al., 2007)",
+          "url": "https://archive.org/download/biostor-184133/biostor-184133.pdf",
+          "trecho": "Local names: envira, envira-cheirosa, envira-preta, envira-preta-de-lasca, envira-surucucu",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Rodriguésia (Maas et al., 2007) (texto lido). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231801023/large.jpg",
+          "alt": "Tronco de uma envira-amarela com flores que saem direto da casca. Uma delas está aberta, com pétalas amarelas compridas e finas, e outra ainda está fechada, em forma de dedo.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/135867532"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 O nome \"envira\" não é só dela: na mesma reserva de Manaus, várias outras plantas da família são chamadas assim.",
+          "resposta": "📚 Fonte: Rodriguésia (Maas et al., 2007)\nhttps://archive.org/download/biostor-184133/biostor-184133.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 O nome \"envira\" não é só dela: na mesma reserva de Manaus, várias outras plantas da família são chamadas assim.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Há envira-preta, envira-surucucu, envira-caju, envira-bobó e envira-cheirosa, entre outras. A família é a da graviola.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Há envira-preta, envira-surucucu, envira-caju, envira-bobó e envira-cheirosa, entre outras. A família é a da graviola.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Há envira-preta, envira-surucucu, envira-caju, envira-bobó e envira-cheirosa, entre outras. A família é a da graviola.\n\n📚 Fontes:\nRodriguésia (Maas et al., 2007): https://archive.org/download/biostor-184133/biostor-184133.pdf\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-12",
+      "categoria": "ciencia",
+      "curto": "O gênero da envira-amarela é o único da família da graviola que existe em todos os trópicos do mundo.",
+      "longo": "Xylopia reúne de 160 a 180 espécies no mundo. É o segundo maior gênero da família.",
+      "fontes": [
+        {
+          "titulo": "PhytoKeys – revisão de Xylopia (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10865103/",
+          "trecho": "unique within the early-divergent angiosperm family Annonaceae in its pantropical distribution and, with 160–180 species worldwide, it is the second largest genus",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: PhytoKeys – revisão de Xylopia (2024) (texto lido). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111353761/large.jpeg",
+          "alt": "Fruto da envira-amarela preso ao tronco, no meio da mata. É um cacho de partes gordinhas e lisas, verde-claras com manchas cor-de-rosa.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68724278"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 O gênero da envira-amarela é o único da família da graviola que existe em todos os trópicos do mundo.",
+          "resposta": "📚 Fonte: PhytoKeys – revisão de Xylopia (2024)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10865103/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 O gênero da envira-amarela é o único da família da graviola que existe em todos os trópicos do mundo.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Xylopia reúne de 160 a 180 espécies no mundo. É o segundo maior gênero da família.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Xylopia reúne de 160 a 180 espécies no mundo. É o segundo maior gênero da família.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Xylopia reúne de 160 a 180 espécies no mundo. É o segundo maior gênero da família.\n\n📚 Fontes:\nPhytoKeys – revisão de Xylopia (2024): https://pmc.ncbi.nlm.nih.gov/articles/PMC10865103/\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-13",
+      "categoria": "aparencia",
+      "curto": "A envira-amarela é uma árvore fina: tem de 6 a 18 metros de altura e tronco de 5 a 25 centímetros.",
+      "longo": "As medidas são das árvores da Reserva Ducke, em Manaus. As folhas são estreitas, com 6 a 14 centímetros de comprimento.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Maas et al., 2007)",
+          "url": "https://archive.org/download/biostor-184133/biostor-184133.pdf",
+          "trecho": "Tree, 6-18 m tall, 5-25 cm in diam.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Rodriguésia (Maas et al., 2007) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231801023/large.jpg",
+          "alt": "Tronco de uma envira-amarela com flores que saem direto da casca. Uma delas está aberta, com pétalas amarelas compridas e finas, e outra ainda está fechada, em forma de dedo.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/135867532"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A envira-amarela é uma árvore fina: tem de 6 a 18 metros de altura e tronco de 5 a 25 centímetros.",
+          "resposta": "📚 Fonte: Rodriguésia (Maas et al., 2007)\nhttps://archive.org/download/biostor-184133/biostor-184133.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 A envira-amarela é uma árvore fina: tem de 6 a 18 metros de altura e tronco de 5 a 25 centímetros.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 As medidas são das árvores da Reserva Ducke, em Manaus. As folhas são estreitas, com 6 a 14 centímetros de comprimento.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 As medidas são das árvores da Reserva Ducke, em Manaus. As folhas são estreitas, com 6 a 14 centímetros de comprimento.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 As medidas são das árvores da Reserva Ducke, em Manaus. As folhas são estreitas, com 6 a 14 centímetros de comprimento.\n\n📚 Fontes:\nRodriguésia (Maas et al., 2007): https://archive.org/download/biostor-184133/biostor-184133.pdf\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-14",
+      "categoria": "reproducao",
+      "curto": "Cada parte do fruto da envira-amarela guarda de 4 a 8 sementes, com uma capa carnuda só na base.",
+      "longo": "Essa capa se chama arilo. Nas espécies africanas do mesmo gênero, partes carnudas assim servem de alimento para aves e macacos, que espalham as sementes.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Maas et al., 2007)",
+          "url": "https://archive.org/download/biostor-184133/biostor-184133.pdf",
+          "trecho": "Seeds 4-8, ellipsoid, aril covering the base of the seed only",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "PhytoKeys – revisão de Xylopia (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10865103/",
+          "trecho": "An aril or sarcotesta provides a food reward for dispersers",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Rodriguésia (Maas et al., 2007); PhytoKeys – revisão de Xylopia (2024) (texto lido). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111353761/large.jpeg",
+          "alt": "Fruto da envira-amarela preso ao tronco, no meio da mata. É um cacho de partes gordinhas e lisas, verde-claras com manchas cor-de-rosa.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68724278"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Cada parte do fruto da envira-amarela guarda de 4 a 8 sementes, com uma capa carnuda só na base.",
+          "resposta": "📚 Fonte: Rodriguésia (Maas et al., 2007)\nhttps://archive.org/download/biostor-184133/biostor-184133.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 Cada parte do fruto da envira-amarela guarda de 4 a 8 sementes, com uma capa carnuda só na base.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Essa capa se chama arilo. Nas espécies africanas do mesmo gênero, partes carnudas assim servem de alimento para aves e macacos, que espalham as sementes.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Essa capa se chama arilo. Nas espécies africanas do mesmo gênero, partes carnudas assim servem de alimento para aves e macacos, que espalham as sementes.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Essa capa se chama arilo. Nas espécies africanas do mesmo gênero, partes carnudas assim servem de alimento para aves e macacos, que espalham as sementes.\n\n📚 Fontes:\nRodriguésia (Maas et al., 2007): https://archive.org/download/biostor-184133/biostor-184133.pdf\nPhytoKeys – revisão de Xylopia (2024): https://pmc.ncbi.nlm.nih.gov/articles/PMC10865103/\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-15",
+      "categoria": "habitat",
+      "curto": "No Brasil, a envira-amarela ocorre em cinco estados da Amazônia: Acre, Amazonas, Pará, Rondônia e Mato Grosso.",
+      "longo": "Ela é nativa, mas não exclusiva do Brasil: também há registros na Venezuela, no Peru e nas Guianas.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil (Pontes Pires e Johnson)",
+          "url": "https://floradobrasil.jbrj.gov.br/FB110559",
+          "trecho": "\"locationid\":\"BR-AC\",\"establishmentmeans\":\"Nativa\",\"occurrenceremarks\":{\"endemism\":\"Não endemica\",\"phytogeographicDomain\":[\"Amazônia\"]}",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Rodriguésia (Maas et al., 2007)",
+          "url": "https://archive.org/download/biostor-184133/biostor-184133.pdf",
+          "trecho": "Amazonian Venezuela, Brazil, and Peru, and the three Guianas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Flora e Funga do Brasil (Pontes Pires e Johnson); Rodriguésia (Maas et al., 2007) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231801023/large.jpg",
+          "alt": "Tronco de uma envira-amarela com flores que saem direto da casca. Uma delas está aberta, com pétalas amarelas compridas e finas, e outra ainda está fechada, em forma de dedo.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/135867532"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 No Brasil, a envira-amarela ocorre em cinco estados da Amazônia: Acre, Amazonas, Pará, Rondônia e Mato Grosso.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil (Pontes Pires e Johnson)\nhttps://floradobrasil.jbrj.gov.br/FB110559\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 No Brasil, a envira-amarela ocorre em cinco estados da Amazônia: Acre, Amazonas, Pará, Rondônia e Mato Grosso.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Ela é nativa, mas não exclusiva do Brasil: também há registros na Venezuela, no Peru e nas Guianas.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Ela é nativa, mas não exclusiva do Brasil: também há registros na Venezuela, no Peru e nas Guianas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Ela é nativa, mas não exclusiva do Brasil: também há registros na Venezuela, no Peru e nas Guianas.\n\n📚 Fontes:\nFlora e Funga do Brasil (Pontes Pires e Johnson): https://floradobrasil.jbrj.gov.br/FB110559\nRodriguésia (Maas et al., 2007): https://archive.org/download/biostor-184133/biostor-184133.pdf\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-16",
+      "categoria": "cultura",
+      "curto": "No noroeste da América do Sul, um chá da envira-amarela é usado para acalmar quem levou um grande susto.",
+      "longo": "A ideia é ajudar a pessoa a relaxar e dormir. A fonte não diz qual parte da planta é usada, e isso não é uma recomendação médica.",
+      "fontes": [
+        {
+          "titulo": "Useful Tropical Plants",
+          "url": "https://tropical.theferns.info/viewtropical.php?id=Xylopia+benthamii",
+          "trecho": "used as a tranquilizer and to help people who have had a great fright to be able to relax and sleep",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Useful Tropical Plants (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111353761/large.jpeg",
+          "alt": "Fruto da envira-amarela preso ao tronco, no meio da mata. É um cacho de partes gordinhas e lisas, verde-claras com manchas cor-de-rosa.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68724278"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 No noroeste da América do Sul, um chá da envira-amarela é usado para acalmar quem levou um grande susto.",
+          "resposta": "📚 Fonte: Useful Tropical Plants\nhttps://tropical.theferns.info/viewtropical.php?id=Xylopia+benthamii\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 No noroeste da América do Sul, um chá da envira-amarela é usado para acalmar quem levou um grande susto.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A ideia é ajudar a pessoa a relaxar e dormir. A fonte não diz qual parte da planta é usada, e isso não é uma recomendação médica.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A ideia é ajudar a pessoa a relaxar e dormir. A fonte não diz qual parte da planta é usada, e isso não é uma recomendação médica.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A ideia é ajudar a pessoa a relaxar e dormir. A fonte não diz qual parte da planta é usada, e isso não é uma recomendação médica.\n\n📚 Fontes:\nUseful Tropical Plants: https://tropical.theferns.info/viewtropical.php?id=Xylopia+benthamii\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-17",
+      "categoria": "aparencia",
+      "curto": "Os ramos novos da envira-amarela são cobertos de pelos marrons, longos e em pé, que somem com a idade.",
+      "longo": "As folhas novas também têm pelos na parte de baixo. Já as flores são lisas, com pelos só na borda do cálice.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Maas et al., 2007)",
+          "url": "https://archive.org/download/biostor-184133/biostor-184133.pdf",
+          "trecho": "Young twigs and petioles rather densely covered with brown, erect, long hairs, glabrous with age",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Rodriguésia (Maas et al., 2007) (texto lido). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231801023/large.jpg",
+          "alt": "Tronco de uma envira-amarela com flores que saem direto da casca. Uma delas está aberta, com pétalas amarelas compridas e finas, e outra ainda está fechada, em forma de dedo.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/135867532"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Os ramos novos da envira-amarela são cobertos de pelos marrons, longos e em pé, que somem com a idade.",
+          "resposta": "📚 Fonte: Rodriguésia (Maas et al., 2007)\nhttps://archive.org/download/biostor-184133/biostor-184133.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 Os ramos novos da envira-amarela são cobertos de pelos marrons, longos e em pé, que somem com a idade.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 As folhas novas também têm pelos na parte de baixo. Já as flores são lisas, com pelos só na borda do cálice.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 As folhas novas também têm pelos na parte de baixo. Já as flores são lisas, com pelos só na borda do cálice.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 As folhas novas também têm pelos na parte de baixo. Já as flores são lisas, com pelos só na borda do cálice.\n\n📚 Fontes:\nRodriguésia (Maas et al., 2007): https://archive.org/download/biostor-184133/biostor-184133.pdf\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-18",
+      "categoria": "curiosidade",
+      "curto": "Cortada, a casca de dentro da envira-amarela escurece devagar, só um pouco, e não tem cheiro.",
+      "longo": "Ela é fina, dura e de cor creme com riscos marrons. A casca de fora é marrom, fina e lisa, com marcas em forma de olho.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia (Maas et al., 2007)",
+          "url": "https://archive.org/download/biostor-184133/biostor-184133.pdf",
+          "trecho": "On exposure inner bark turns slowly slighlly darker",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Rodriguésia 2007, descrições de casca por Leo Junikka: \"No scent\", \"Brown streaks on cream-coloured background\", \"Outer bark hard, thin and smooth with eye marks\"."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111353761/large.jpeg",
+          "alt": "Fruto da envira-amarela preso ao tronco, no meio da mata. É um cacho de partes gordinhas e lisas, verde-claras com manchas cor-de-rosa.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68724278"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Cortada, a casca de dentro da envira-amarela escurece devagar, só um pouco, e não tem cheiro.",
+          "resposta": "📚 Fonte: Rodriguésia (Maas et al., 2007)\nhttps://archive.org/download/biostor-184133/biostor-184133.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 Cortada, a casca de dentro da envira-amarela escurece devagar, só um pouco, e não tem cheiro.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Ela é fina, dura e de cor creme com riscos marrons. A casca de fora é marrom, fina e lisa, com marcas em forma de olho.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Ela é fina, dura e de cor creme com riscos marrons. A casca de fora é marrom, fina e lisa, com marcas em forma de olho.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Ela é fina, dura e de cor creme com riscos marrons. A casca de fora é marrom, fina e lisa, com marcas em forma de olho.\n\n📚 Fontes:\nRodriguésia (Maas et al., 2007): https://archive.org/download/biostor-184133/biostor-184133.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-19",
+      "categoria": "ciencia",
+      "curto": "A envira-amarela é conhecida pela ciência desde 1900, quando foi descrita por R. E. Fries.",
+      "longo": "Outro botânico, Diels, deu a ela um segundo nome, Xylopia ulei, que hoje é considerado sinônimo.",
+      "fontes": [
+        {
+          "titulo": "Adansonia (Molino et al., 2022)",
+          "url": "https://tb.plazi.org/GgServer/xml/6C71879EFF81FA62FC2156A9FB0DFBD6",
+          "trecho": "Xylopia ulei Diels, Verh. Bot. Vereins Prov. Brandenburg 47: 133",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Flora e Funga do Brasil (Pontes Pires e Johnson)",
+          "url": "https://floradobrasil.jbrj.gov.br/FB110559",
+          "trecho": "Kongl. Svenska Vetensk.-Akad. Handl. 34(5): 35 1900",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Adansonia (Molino et al., 2022); Flora e Funga do Brasil (Pontes Pires e Johnson) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231801023/large.jpg",
+          "alt": "Tronco de uma envira-amarela com flores que saem direto da casca. Uma delas está aberta, com pétalas amarelas compridas e finas, e outra ainda está fechada, em forma de dedo.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/135867532"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A envira-amarela é conhecida pela ciência desde 1900, quando foi descrita por R. E. Fries.",
+          "resposta": "📚 Fonte: Adansonia (Molino et al., 2022)\nhttps://tb.plazi.org/GgServer/xml/6C71879EFF81FA62FC2156A9FB0DFBD6\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 A envira-amarela é conhecida pela ciência desde 1900, quando foi descrita por R. E. Fries.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Outro botânico, Diels, deu a ela um segundo nome, Xylopia ulei, que hoje é considerado sinônimo.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Outro botânico, Diels, deu a ela um segundo nome, Xylopia ulei, que hoje é considerado sinônimo.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Outro botânico, Diels, deu a ela um segundo nome, Xylopia ulei, que hoje é considerado sinônimo.\n\n📚 Fontes:\nAdansonia (Molino et al., 2022): https://tb.plazi.org/GgServer/xml/6C71879EFF81FA62FC2156A9FB0DFBD6\nFlora e Funga do Brasil (Pontes Pires e Johnson): https://floradobrasil.jbrj.gov.br/FB110559\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-20",
+      "categoria": "ciencia",
+      "curto": "Na Guiana Francesa, a envira-amarela é rara nas coleções: só duas amostras no herbário local.",
+      "longo": "O dado é de uma lista das árvores da Guiana Francesa publicada em 2022, que consultou o herbário de Caiena.",
+      "fontes": [
+        {
+          "titulo": "Adansonia (Molino et al., 2022)",
+          "url": "https://tb.plazi.org/GgServer/xml/6C71879EFF81FA62FC2156A9FB0DFBD6",
+          "trecho": "HERBARIUM DATA ( FG ). — 2 collections at CAY",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Adansonia (Molino et al., 2022) (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111353761/large.jpeg",
+          "alt": "Fruto da envira-amarela preso ao tronco, no meio da mata. É um cacho de partes gordinhas e lisas, verde-claras com manchas cor-de-rosa.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68724278"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Na Guiana Francesa, a envira-amarela é rara nas coleções: só duas amostras no herbário local.",
+          "resposta": "📚 Fonte: Adansonia (Molino et al., 2022)\nhttps://tb.plazi.org/GgServer/xml/6C71879EFF81FA62FC2156A9FB0DFBD6\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 Na Guiana Francesa, a envira-amarela é rara nas coleções: só duas amostras no herbário local.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 O dado é de uma lista das árvores da Guiana Francesa publicada em 2022, que consultou o herbário de Caiena.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 O dado é de uma lista das árvores da Guiana Francesa publicada em 2022, que consultou o herbário de Caiena.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 O dado é de uma lista das árvores da Guiana Francesa publicada em 2022, que consultou o herbário de Caiena.\n\n📚 Fontes:\nAdansonia (Molino et al., 2022): https://tb.plazi.org/GgServer/xml/6C71879EFF81FA62FC2156A9FB0DFBD6\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-21",
+      "categoria": "conservacao",
+      "curto": "A envira-amarela não está na lista nacional de plantas ameaçadas de 2026, mas cinco parentes dela estão.",
+      "longo": "São outras espécies do gênero Xylopia: duas em perigo e três vulneráveis.",
+      "fontes": [
+        {
+          "titulo": "Portaria GM/MMA 1.783/2026",
+          "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf",
+          "trecho": "Xylopia atlantica Xylopia brasiliensis Xylopia decorticans Xylopia involucrata Xylopia trichostemon",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Busca por \"Xylopia\" no texto do PDF: X. atlantica EN, X. brasiliensis VU, X. decorticans EN, X. involucrata VU, X. trichostemon VU."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231801023/large.jpg",
+          "alt": "Tronco de uma envira-amarela com flores que saem direto da casca. Uma delas está aberta, com pétalas amarelas compridas e finas, e outra ainda está fechada, em forma de dedo.\n\nFoto: Sidnei Dantas (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/135867532"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 A envira-amarela não está na lista nacional de plantas ameaçadas de 2026, mas cinco parentes dela estão.",
+          "resposta": "📚 Fonte: Portaria GM/MMA 1.783/2026\nhttps://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Sidnei Dantas (CC BY-SA)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 A envira-amarela não está na lista nacional de plantas ameaçadas de 2026, mas cinco parentes dela estão.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 São outras espécies do gênero Xylopia: duas em perigo e três vulneráveis.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 São outras espécies do gênero Xylopia: duas em perigo e três vulneráveis.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 São outras espécies do gênero Xylopia: duas em perigo e três vulneráveis.\n\n📚 Fontes:\nPortaria GM/MMA 1.783/2026: https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf\n📷 Sidnei Dantas (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "envira-amarela-22",
+      "categoria": "como-ajudar",
+      "curto": "Encontrou uma envira-amarela? Fotografe o tronco florido e registre no iNaturalist: são 16 registros no Brasil.",
+      "longo": "Fotos de folhas, flores e frutos, com data e local, ajudam a mostrar onde ela vive. A contagem é de 24 de dezembro de 2026.",
+      "fontes": [
+        {
+          "titulo": "iNaturalist",
+          "url": "https://api.inaturalist.org/v1/observations?taxon_id=578104&place_id=6878&per_page=0&verifiable=true",
+          "trecho": "\"total_results\":16",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: iNaturalist (texto lido)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111353761/large.jpeg",
+          "alt": "Fruto da envira-amarela preso ao tronco, no meio da mata. É um cacho de partes gordinhas e lisas, verde-claras com manchas cor-de-rosa.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68724278"
+        },
+        "bluesky": {
+          "principal": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Encontrou uma envira-amarela? Fotografe o tronco florido e registre no iNaturalist: são 16 registros no Brasil.",
+          "resposta": "📚 Fonte: iNaturalist\nhttps://api.inaturalist.org/v1/observations?taxon_id=578104&place_id=6878&per_page=0&verifiable=true\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578104\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌼 Envira-amarela (Xylopia benthamii)\n\n💡 Encontrou uma envira-amarela? Fotografe o tronco florido e registre no iNaturalist: são 16 registros no Brasil.",
+        "threads": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Fotos de folhas, flores e frutos, com data e local, ajudam a mostrar onde ela vive. A contagem é de 24 de dezembro de 2026.",
+        "mastodon": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Fotos de folhas, flores e frutos, com data e local, ajudam a mostrar onde ela vive. A contagem é de 24 de dezembro de 2026.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌼 Envira-amarela\n🔬 Xylopia benthamii\n🌳 Amazônia\n\n💡 Fotos de folhas, flores e frutos, com data e local, ajudam a mostrar onde ela vive. A contagem é de 24 de dezembro de 2026.\n\n📚 Fontes:\niNaturalist: https://api.inaturalist.org/v1/observations?taxon_id=578104&place_id=6878&per_page=0&verifiable=true\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 578104,
+  "ids": {
+    "jbrj": "110559",
+    "inaturalist": 578104,
+    "wikidata": "Q15367496"
+  }
+}

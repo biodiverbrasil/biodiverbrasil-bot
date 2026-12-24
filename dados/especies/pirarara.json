@@ -1,0 +1,780 @@
+{
+  "id": "pirarara",
+  "nome": "pirarara",
+  "artigo": "a",
+  "cientifico": "Phractocephalus hemioliopterus",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "cajaro"
+  ],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – SALVE",
+      "url": "https://doi.org/10.37002/salve.ficha.27272.2"
+    },
+    "nota": "Menos Preocupante (LC) na ficha SALVE de 2024 (li o resumo oficial no registro do DOI, via OpenAlex; a página da ficha tem bloqueio anti-robô). A cópia local do SiBBr também dá LC (2014). Não aparece na Portaria MMA 1.667/2026 (peixes e invertebrados aquáticos; busca por 'Phractocephalus' na cópia local em texto). Bioma: Amazônia (SALVE: bacias do Solimões-Amazonas, Branco, Purus, Madeira, Tapajós, baixo Xingu e Tocantins-Araguaia). A espécie também ocorre em TO e GO, mas nenhuma fonte lida cita o bioma Cerrado, por isso ele ficou de fora. 'Cajaro' veio da base e aparece no Águas Amazônicas (WCS) entre os nomes usados no Brasil."
+  },
+  "inaturalist_taxon_id": 322822,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204794859/large.jpg",
+      "autor": "Whaldener Endo",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/121045733",
+      "largura": 2048,
+      "altura": 1355,
+      "descricao": "Bagre jovem na mão de uma pessoa, sobre a água de um rio. As costas são cinza-escuras com pintas pretas na cabeça, a lateral tem uma faixa amarela, e a cauda e a nadadeira de cima são alaranjadas e vermelhas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179491824/large.jpeg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/106799306",
+      "largura": 2000,
+      "altura": 1500,
+      "descricao": "Pirarara na superfície de um rio de água barrenta, abocanhando um peixe morto. Aparecem a cabeça escura, a borda amarela da boca e um bigode comprido e claro."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "alimentacao",
+      "curto": "Este bagre gigante come fruta: na cheia, a pirarara se farta de frutos carnosos na mata alagada.",
+      "longo": "Ela é onívora. Também come caranguejos e peixes, estes principalmente na época de água baixa.",
+      "fontes": [
+        {
+          "titulo": "Águas Amazônicas (WCS)",
+          "url": "https://en.aguasamazonicas.org/fish/pirarara",
+          "trecho": "feeds heavily on fleshy fruits in flooded forests but also takes crabs and fish, the last especially during the low water period",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a página da espécie no Águas Amazônicas (WCS)."
+      },
+      "id": "pirarara-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204794859/large.jpg",
+          "alt": "Bagre jovem na mão de uma pessoa, sobre a água de um rio. As costas são cinza-escuras com pintas pretas na cabeça, a lateral tem uma faixa amarela, e a cauda e a nadadeira de cima são alaranjadas e vermelhas.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121045733"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Este bagre gigante come fruta: na cheia, a pirarara se farta de frutos carnosos na mata alagada.",
+          "resposta": "📚 Fonte: Águas Amazônicas (WCS)\nhttps://en.aguasamazonicas.org/fish/pirarara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 Este bagre gigante come fruta: na cheia, a pirarara se farta de frutos carnosos na mata alagada.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é onívora. Também come caranguejos e peixes, estes principalmente na época de água baixa.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é onívora. Também come caranguejos e peixes, estes principalmente na época de água baixa.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é onívora. Também come caranguejos e peixes, estes principalmente na época de água baixa.\n\n📚 Fontes:\nÁguas Amazônicas (WCS): https://en.aguasamazonicas.org/fish/pirarara\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Em laboratório, pirararas jovens aprenderam a usar um alimentador automático, e só comiam à noite.",
+      "longo": "Quando a comida passou a ser oferecida só de dia, elas se adaptaram: a partir do 17º dia, o consumo se estabilizou em nível parecido com o da noite.",
+      "fontes": [
+        {
+          "titulo": "Journal of Fish Biology (2023)",
+          "url": "https://doi.org/10.1111/jfb.15317",
+          "trecho": "the fish adapted very well to the self-feeding system and had a strictly nocturnal feeding behaviour and locomotor rhythm",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o resumo (OpenAlex): autoalimentação, comportamento estritamente noturno, estabilização a partir do 17º dia."
+      },
+      "id": "pirarara-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179491824/large.jpeg",
+          "alt": "Pirarara na superfície de um rio de água barrenta, abocanhando um peixe morto. Aparecem a cabeça escura, a borda amarela da boca e um bigode comprido e claro.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106799306"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em laboratório, pirararas jovens aprenderam a usar um alimentador automático, e só comiam à noite.",
+          "resposta": "📚 Fonte: Journal of Fish Biology (2023)\nhttps://doi.org/10.1111/jfb.15317\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 Em laboratório, pirararas jovens aprenderam a usar um alimentador automático, e só comiam à noite.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando a comida passou a ser oferecida só de dia, elas se adaptaram: a partir do 17º dia, o consumo se estabilizou em nível parecido com o da noite.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando a comida passou a ser oferecida só de dia, elas se adaptaram: a partir do 17º dia, o consumo se estabilizou em nível parecido com o da noite.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando a comida passou a ser oferecida só de dia, elas se adaptaram: a partir do 17º dia, o consumo se estabilizou em nível parecido com o da noite.\n\n📚 Fontes:\nJournal of Fish Biology (2023): https://doi.org/10.1111/jfb.15317\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "É a única espécie viva do seu gênero: as outras duas conhecidas só existem como fósseis.",
+      "longo": "As extintas se chamam Phractocephalus nassi e Phractocephalus acreornatus.",
+      "fontes": [
+        {
+          "titulo": "Comparative Cytogenetics (2017)",
+          "url": "https://doi.org/10.3897/CompCytogen.v11i1.11152",
+          "trecho": "three species, one extant, Phractocephalus hemioliopterus (Bloch & Schneider, 1801) and two extinct species recently described, P. nassi",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o artigo de citogenética (Swarça et al. 2017), que resume a composição do gênero."
+      },
+      "id": "pirarara-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204794859/large.jpg",
+          "alt": "Bagre jovem na mão de uma pessoa, sobre a água de um rio. As costas são cinza-escuras com pintas pretas na cabeça, a lateral tem uma faixa amarela, e a cauda e a nadadeira de cima são alaranjadas e vermelhas.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121045733"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É a única espécie viva do seu gênero: as outras duas conhecidas só existem como fósseis.",
+          "resposta": "📚 Fonte: Comparative Cytogenetics (2017)\nhttps://doi.org/10.3897/CompCytogen.v11i1.11152\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 É a única espécie viva do seu gênero: as outras duas conhecidas só existem como fósseis.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As extintas se chamam Phractocephalus nassi e Phractocephalus acreornatus.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As extintas se chamam Phractocephalus nassi e Phractocephalus acreornatus.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As extintas se chamam Phractocephalus nassi e Phractocephalus acreornatus.\n\n📚 Fontes:\nComparative Cytogenetics (2017): https://doi.org/10.3897/CompCytogen.v11i1.11152\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "O nome pirarara quer dizer \"peixe-arara\", por causa da cauda vermelha ou alaranjada.",
+      "longo": "O corpo é cinza-escuro nas costas e branco embaixo.",
+      "fontes": [
+        {
+          "titulo": "Comparative Cytogenetics (2017)",
+          "url": "https://doi.org/10.3897/CompCytogen.v11i1.11152",
+          "trecho": "in Brazil as “pirarara” (parrot – fish) because of its red or orange caudal fin",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Portal Amazônia",
+          "url": "https://portalamazonia.com/amazonia-de-a-a-z/pirarara/",
+          "trecho": "Sua coloração é cinza escuro nas costas e branca na parte de baixo",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Swarça et al. traduzem pirarara por \"parrot – fish\" e ligam o nome à cauda; \"arara\" no lugar de \"parrot\" segue o próprio nome. Cores: Portal Amazônia. | validador: conferido na fonte (atômico)"
+      },
+      "id": "pirarara-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179491824/large.jpeg",
+          "alt": "Pirarara na superfície de um rio de água barrenta, abocanhando um peixe morto. Aparecem a cabeça escura, a borda amarela da boca e um bigode comprido e claro.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106799306"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome pirarara quer dizer \"peixe-arara\", por causa da cauda vermelha ou alaranjada.",
+          "resposta": "📚 Fonte: Comparative Cytogenetics (2017)\nhttps://doi.org/10.3897/CompCytogen.v11i1.11152\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 O nome pirarara quer dizer \"peixe-arara\", por causa da cauda vermelha ou alaranjada.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo é cinza-escuro nas costas e branco embaixo.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo é cinza-escuro nas costas e branco embaixo.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo é cinza-escuro nas costas e branco embaixo.\n\n📚 Fontes:\nComparative Cytogenetics (2017): https://doi.org/10.3897/CompCytogen.v11i1.11152\nPortal Amazônia: https://portalamazonia.com/amazonia-de-a-a-z/pirarara/\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "recorde",
+      "curto": "No rio Xingu, pesquisadores encontraram pirararas de até 1,25 metro e 40 quilos. As maiores eram fêmeas.",
+      "longo": "O maior macho do estudo tinha 1,19 metro. O FishBase cita máximos ainda maiores para a espécie: 1,35 metro de comprimento e 44,2 quilos.",
+      "fontes": [
+        {
+          "titulo": "Freitas & Montag, Neotropical Ichthyology (2019)",
+          "url": "https://doi.org/10.1590/1982-0224-20190015",
+          "trecho": "females was 68.0 ± 21.9 cm (range 27.3-125.4 cm)",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Phractocephalus-hemioliopterus.html",
+          "trecho": "Max length : 135 cm TL",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Freitas & Montag: fêmeas 27,3-125,4 cm e 0,6-40,0 kg; machos até 119,0 cm e 26,6 kg (comprimento total). O artigo não diz se os dois máximos são do mesmo peixe. FishBase: 135 cm TL e 44,2 kg."
+      },
+      "id": "pirarara-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204794859/large.jpg",
+          "alt": "Bagre jovem na mão de uma pessoa, sobre a água de um rio. As costas são cinza-escuras com pintas pretas na cabeça, a lateral tem uma faixa amarela, e a cauda e a nadadeira de cima são alaranjadas e vermelhas.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121045733"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio Xingu, pesquisadores encontraram pirararas de até 1,25 metro e 40 quilos. As maiores eram fêmeas.",
+          "resposta": "📚 Fonte: Freitas & Montag, Neotropical Ichthyology (2019)\nhttps://doi.org/10.1590/1982-0224-20190015\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 No rio Xingu, pesquisadores encontraram pirararas de até 1,25 metro e 40 quilos. As maiores eram fêmeas.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O maior macho do estudo tinha 1,19 metro. O FishBase cita máximos ainda maiores para a espécie: 1,35 metro de comprimento e 44,2 quilos.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O maior macho do estudo tinha 1,19 metro. O FishBase cita máximos ainda maiores para a espécie: 1,35 metro de comprimento e 44,2 quilos.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O maior macho do estudo tinha 1,19 metro. O FishBase cita máximos ainda maiores para a espécie: 1,35 metro de comprimento e 44,2 quilos.\n\n📚 Fontes:\nFreitas & Montag, Neotropical Ichthyology (2019): https://doi.org/10.1590/1982-0224-20190015\nFishBase: https://www.fishbase.se/summary/Phractocephalus-hemioliopterus.html\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "No médio Xingu, a pirarara se reproduz mais em janeiro e fevereiro, quando o rio começa a encher.",
+      "longo": "O dado vem de um estudo com 154 exemplares. Os autores dizem que o comportamento reprodutivo da espécie ainda é pouco conhecido.",
+      "fontes": [
+        {
+          "titulo": "Freitas & Montag, Neotropical Ichthyology (2019)",
+          "url": "https://doi.org/10.1590/1982-0224-20190015",
+          "trecho": "reproductive activity occurs primarily between January and February",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o artigo: pico jan-fev no começo da enchente. Dados anteriores ao represamento do Xingu."
+      },
+      "id": "pirarara-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179491824/large.jpeg",
+          "alt": "Pirarara na superfície de um rio de água barrenta, abocanhando um peixe morto. Aparecem a cabeça escura, a borda amarela da boca e um bigode comprido e claro.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106799306"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No médio Xingu, a pirarara se reproduz mais em janeiro e fevereiro, quando o rio começa a encher.",
+          "resposta": "📚 Fonte: Freitas & Montag, Neotropical Ichthyology (2019)\nhttps://doi.org/10.1590/1982-0224-20190015\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 No médio Xingu, a pirarara se reproduz mais em janeiro e fevereiro, quando o rio começa a encher.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado vem de um estudo com 154 exemplares. Os autores dizem que o comportamento reprodutivo da espécie ainda é pouco conhecido.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado vem de um estudo com 154 exemplares. Os autores dizem que o comportamento reprodutivo da espécie ainda é pouco conhecido.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado vem de um estudo com 154 exemplares. Os autores dizem que o comportamento reprodutivo da espécie ainda é pouco conhecido.\n\n📚 Fontes:\nFreitas & Montag, Neotropical Ichthyology (2019): https://doi.org/10.1590/1982-0224-20190015\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "A pirarara pode viajar de 100 a 1.000 quilômetros pelos rios, segundo pesquisadores.",
+      "longo": "Um estudo no Xingu a classifica como migradora de média distância. Mas essas viagens ainda são pouco conhecidas: para a rede Águas Amazônicas, nem está claro se a espécie migra.",
+      "fontes": [
+        {
+          "titulo": "Freitas & Montag, Neotropical Ichthyology (2019)",
+          "url": "https://doi.org/10.1590/1982-0224-20190015",
+          "trecho": "This species is a medium-distance migrator, typically traveling 100-1,000 km",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Águas Amazônicas (WCS)",
+          "url": "https://en.aguasamazonicas.org/fish/pirarara",
+          "trecho": "it is still unclear whether it migrates since young fish have never been found in blackwater and clearwater rivers",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "As duas fontes divergem e o texto mostra isso: Freitas & Montag 2019 (citando outros autores) e a página da WCS (\"still unclear whether it migrates\")."
+      },
+      "id": "pirarara-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204794859/large.jpg",
+          "alt": "Bagre jovem na mão de uma pessoa, sobre a água de um rio. As costas são cinza-escuras com pintas pretas na cabeça, a lateral tem uma faixa amarela, e a cauda e a nadadeira de cima são alaranjadas e vermelhas.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121045733"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A pirarara pode viajar de 100 a 1.000 quilômetros pelos rios, segundo pesquisadores.",
+          "resposta": "📚 Fonte: Freitas & Montag, Neotropical Ichthyology (2019)\nhttps://doi.org/10.1590/1982-0224-20190015\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 A pirarara pode viajar de 100 a 1.000 quilômetros pelos rios, segundo pesquisadores.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo no Xingu a classifica como migradora de média distância. Mas essas viagens ainda são pouco conhecidas: para a rede Águas Amazônicas, nem está claro se a espécie migra.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo no Xingu a classifica como migradora de média distância. Mas essas viagens ainda são pouco conhecidas: para a rede Águas Amazônicas, nem está claro se a espécie migra.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo no Xingu a classifica como migradora de média distância. Mas essas viagens ainda são pouco conhecidas: para a rede Águas Amazônicas, nem está claro se a espécie migra.\n\n📚 Fontes:\nFreitas & Montag, Neotropical Ichthyology (2019): https://doi.org/10.1590/1982-0224-20190015\nÁguas Amazônicas (WCS): https://en.aguasamazonicas.org/fish/pirarara\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Um fóssil de pirarara achado na Venezuela indica que rios ligavam o Orinoco à costa do Caribe.",
+      "longo": "A espécie extinta viveu no fim do Mioceno, em Urumaco. Hoje, nenhuma pirarara vive ao norte das serras do litoral venezuelano.",
+      "fontes": [
+        {
+          "titulo": "Lundberg & Aguilera (2003)",
+          "url": "https://www.scielo.br/j/ni/a/bNCfWktVwHpLZzrP9jXQ54H/?lang=en",
+          "trecho": "former biotic and riverine connections between the Orinoco watershed and the Caribbean coastal region",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o artigo: Phractocephalus nassi, Mioceno superior de Urumaco; \"Today no Phractocephalus live west or north of the Andes or Venezuelan coastal ranges\". | validador: conferido na fonte (atômico)"
+      },
+      "id": "pirarara-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179491824/large.jpeg",
+          "alt": "Pirarara na superfície de um rio de água barrenta, abocanhando um peixe morto. Aparecem a cabeça escura, a borda amarela da boca e um bigode comprido e claro.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106799306"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Um fóssil de pirarara achado na Venezuela indica que rios ligavam o Orinoco à costa do Caribe.",
+          "resposta": "📚 Fonte: Lundberg & Aguilera (2003)\nhttps://www.scielo.br/j/ni/a/bNCfWktVwHpLZzrP9jXQ54H/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 Um fóssil de pirarara achado na Venezuela indica que rios ligavam o Orinoco à costa do Caribe.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie extinta viveu no fim do Mioceno, em Urumaco. Hoje, nenhuma pirarara vive ao norte das serras do litoral venezuelano.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie extinta viveu no fim do Mioceno, em Urumaco. Hoje, nenhuma pirarara vive ao norte das serras do litoral venezuelano.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie extinta viveu no fim do Mioceno, em Urumaco. Hoje, nenhuma pirarara vive ao norte das serras do litoral venezuelano.\n\n📚 Fontes:\nLundberg & Aguilera (2003): https://www.scielo.br/j/ni/a/bNCfWktVwHpLZzrP9jXQ54H/?lang=en\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Os ossos da cabeça têm uma malha de cristas e covinhas, desenho sem igual entre os bagres conhecidos.",
+      "longo": "A comparação é de especialistas que estudaram espécies vivas e fósseis. O nome Phractocephalus vem do grego e junta as palavras cerca e cabeça.",
+      "fontes": [
+        {
+          "titulo": "Lundberg & Aguilera (2003)",
+          "url": "https://www.scielo.br/j/ni/a/bNCfWktVwHpLZzrP9jXQ54H/?lang=en",
+          "trecho": "No other siluriforms known to us have a closely similar ridged and pitted style of ornamentation",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Phractocephalus-hemioliopterus.html",
+          "trecho": "Greek, phraktos = fence + Greek, kephale = head",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lundberg & Aguilera: nenhum outro siluriforme conhecido por eles tem ornamentação parecida. Etimologia: FishBase. | validador: conferido na fonte (atômico)"
+      },
+      "id": "pirarara-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204794859/large.jpg",
+          "alt": "Bagre jovem na mão de uma pessoa, sobre a água de um rio. As costas são cinza-escuras com pintas pretas na cabeça, a lateral tem uma faixa amarela, e a cauda e a nadadeira de cima são alaranjadas e vermelhas.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121045733"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ossos da cabeça têm uma malha de cristas e covinhas, desenho sem igual entre os bagres conhecidos.",
+          "resposta": "📚 Fonte: Lundberg & Aguilera (2003)\nhttps://www.scielo.br/j/ni/a/bNCfWktVwHpLZzrP9jXQ54H/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 Os ossos da cabeça têm uma malha de cristas e covinhas, desenho sem igual entre os bagres conhecidos.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação é de especialistas que estudaram espécies vivas e fósseis. O nome Phractocephalus vem do grego e junta as palavras cerca e cabeça.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação é de especialistas que estudaram espécies vivas e fósseis. O nome Phractocephalus vem do grego e junta as palavras cerca e cabeça.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação é de especialistas que estudaram espécies vivas e fósseis. O nome Phractocephalus vem do grego e junta as palavras cerca e cabeça.\n\n📚 Fontes:\nLundberg & Aguilera (2003): https://www.scielo.br/j/ni/a/bNCfWktVwHpLZzrP9jXQ54H/?lang=en\nFishBase: https://www.fishbase.se/summary/Phractocephalus-hemioliopterus.html\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Veterinários do Irã tiraram 16 pedras e 2 conchas do estômago de uma pirarara, sem cirurgia.",
+      "longo": "O peixe estava parado no fundo, com a barriga inchada. Com ele anestesiado, as pedras saíram pela boca, com uma pinça. Depois, voltou a nadar normalmente.",
+      "fontes": [
+        {
+          "titulo": "Iranian Journal of Fisheries Sciences",
+          "url": "https://doi.org/10.22092/ijfs.2018.114810",
+          "trecho": "Totally 16 stones and 2 shells were removed from the stomach of the fish",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o resumo (OpenAlex): Universidade de Teerã; \"sem cirurgia\" = \"removed non-surgically\"."
+      },
+      "id": "pirarara-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179491824/large.jpeg",
+          "alt": "Pirarara na superfície de um rio de água barrenta, abocanhando um peixe morto. Aparecem a cabeça escura, a borda amarela da boca e um bigode comprido e claro.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106799306"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Veterinários do Irã tiraram 16 pedras e 2 conchas do estômago de uma pirarara, sem cirurgia.",
+          "resposta": "📚 Fonte: Iranian Journal of Fisheries Sciences\nhttps://doi.org/10.22092/ijfs.2018.114810\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 Veterinários do Irã tiraram 16 pedras e 2 conchas do estômago de uma pirarara, sem cirurgia.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O peixe estava parado no fundo, com a barriga inchada. Com ele anestesiado, as pedras saíram pela boca, com uma pinça. Depois, voltou a nadar normalmente.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O peixe estava parado no fundo, com a barriga inchada. Com ele anestesiado, as pedras saíram pela boca, com uma pinça. Depois, voltou a nadar normalmente.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O peixe estava parado no fundo, com a barriga inchada. Com ele anestesiado, as pedras saíram pela boca, com uma pinça. Depois, voltou a nadar normalmente.\n\n📚 Fontes:\nIranian Journal of Fisheries Sciences: https://doi.org/10.22092/ijfs.2018.114810\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "Barragens podem impedir que a pirarara chegue aos lugares onde se reproduz, alertam pesquisadores.",
+      "longo": "O alerta é de um estudo no médio Xingu, com dados de antes do represamento do rio pela usina de Belo Monte. Com o tempo, isso poderia reduzir populações locais.",
+      "fontes": [
+        {
+          "titulo": "Freitas & Montag, Neotropical Ichthyology (2019)",
+          "url": "https://doi.org/10.1590/1982-0224-20190015",
+          "trecho": "may be prevented from completing their reproductive migrations due to the obstruction of the river",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o artigo: a obstrução do rio pode impedir a migração reprodutiva e levar a declínio local. | validador: conferido na fonte (atômico)"
+      },
+      "id": "pirarara-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204794859/large.jpg",
+          "alt": "Bagre jovem na mão de uma pessoa, sobre a água de um rio. As costas são cinza-escuras com pintas pretas na cabeça, a lateral tem uma faixa amarela, e a cauda e a nadadeira de cima são alaranjadas e vermelhas.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121045733"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Barragens podem impedir que a pirarara chegue aos lugares onde se reproduz, alertam pesquisadores.",
+          "resposta": "📚 Fonte: Freitas & Montag, Neotropical Ichthyology (2019)\nhttps://doi.org/10.1590/1982-0224-20190015\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 Barragens podem impedir que a pirarara chegue aos lugares onde se reproduz, alertam pesquisadores.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta é de um estudo no médio Xingu, com dados de antes do represamento do rio pela usina de Belo Monte. Com o tempo, isso poderia reduzir populações locais.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta é de um estudo no médio Xingu, com dados de antes do represamento do rio pela usina de Belo Monte. Com o tempo, isso poderia reduzir populações locais.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta é de um estudo no médio Xingu, com dados de antes do represamento do rio pela usina de Belo Monte. Com o tempo, isso poderia reduzir populações locais.\n\n📚 Fontes:\nFreitas & Montag, Neotropical Ichthyology (2019): https://doi.org/10.1590/1982-0224-20190015\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "comportamento",
+      "curto": "De sete pirararas marcadas e recapturadas no Xingu, seis estavam a até 1 quilômetro de onde foram soltas.",
+      "longo": "Uma delas foi reencontrada quase no mesmo lugar 175 dias depois. A sétima tinha subido 5 quilômetros do rio em 15 dias.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Biology (Xingu)",
+          "url": "http://dx.doi.org/10.1590/1519-6984.02214BM",
+          "trecho": "P. hemioliopterus 2/19/13 8/13/13 175 0 RS",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a Tabela 1 do artigo: 7 recapturas de P. hemioliopterus; RS = até 1 km do ponto de soltura. Foram 121 marcadas."
+      },
+      "id": "pirarara-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179491824/large.jpeg",
+          "alt": "Pirarara na superfície de um rio de água barrenta, abocanhando um peixe morto. Aparecem a cabeça escura, a borda amarela da boca e um bigode comprido e claro.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106799306"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 De sete pirararas marcadas e recapturadas no Xingu, seis estavam a até 1 quilômetro de onde foram soltas.",
+          "resposta": "📚 Fonte: Brazilian Journal of Biology (Xingu)\nhttp://dx.doi.org/10.1590/1519-6984.02214BM\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 De sete pirararas marcadas e recapturadas no Xingu, seis estavam a até 1 quilômetro de onde foram soltas.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma delas foi reencontrada quase no mesmo lugar 175 dias depois. A sétima tinha subido 5 quilômetros do rio em 15 dias.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma delas foi reencontrada quase no mesmo lugar 175 dias depois. A sétima tinha subido 5 quilômetros do rio em 15 dias.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma delas foi reencontrada quase no mesmo lugar 175 dias depois. A sétima tinha subido 5 quilômetros do rio em 15 dias.\n\n📚 Fontes:\nBrazilian Journal of Biology (Xingu): http://dx.doi.org/10.1590/1519-6984.02214BM\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "A pele da pirarara pode virar couro: uma tese da UFAM testou a resistência do material.",
+      "longo": "A pesquisa avaliou o couro de peixe como subproduto da pesca no Amazonas. Entre 2001 e 2012, foram desembarcadas 3.378 toneladas de pirarara no estado.",
+      "fontes": [
+        {
+          "titulo": "Tese da UFAM (2013)",
+          "url": "https://tede.ufam.edu.br/bitstream/tede/7357/10/Tese_MariaRocha_PPGCIPET",
+          "trecho": "para pirarara, desembarcada em diferentes locais do Estado do Amazonas, entre 2001 e 2012, foram de 3378 t",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o resumo da tese (OpenAlex). Toneladas \"desembarcada em diferentes locais do Estado do Amazonas\"."
+      },
+      "id": "pirarara-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204794859/large.jpg",
+          "alt": "Bagre jovem na mão de uma pessoa, sobre a água de um rio. As costas são cinza-escuras com pintas pretas na cabeça, a lateral tem uma faixa amarela, e a cauda e a nadadeira de cima são alaranjadas e vermelhas.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121045733"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A pele da pirarara pode virar couro: uma tese da UFAM testou a resistência do material.",
+          "resposta": "📚 Fonte: Tese da UFAM (2013)\nhttps://tede.ufam.edu.br/bitstream/tede/7357/10/Tese_MariaRocha_PPGCIPET\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 A pele da pirarara pode virar couro: uma tese da UFAM testou a resistência do material.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesquisa avaliou o couro de peixe como subproduto da pesca no Amazonas. Entre 2001 e 2012, foram desembarcadas 3.378 toneladas de pirarara no estado.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesquisa avaliou o couro de peixe como subproduto da pesca no Amazonas. Entre 2001 e 2012, foram desembarcadas 3.378 toneladas de pirarara no estado.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A pesquisa avaliou o couro de peixe como subproduto da pesca no Amazonas. Entre 2001 e 2012, foram desembarcadas 3.378 toneladas de pirarara no estado.\n\n📚 Fontes:\nTese da UFAM (2013): https://tede.ufam.edu.br/bitstream/tede/7357/10/Tese_MariaRocha_PPGCIPET\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "As fêmeas pesam mais que os machos: em média, 8,7 contra 6,7 quilos no médio Xingu.",
+      "longo": "O comprimento dos dois é parecido. O estudo examinou 88 fêmeas e 66 machos.",
+      "fontes": [
+        {
+          "titulo": "Freitas & Montag, Neotropical Ichthyology (2019)",
+          "url": "https://doi.org/10.1590/1982-0224-20190015",
+          "trecho": "with a mean weight of 8.7 ± 8.7 kg (range 0.6-40.0 kg) compared with 6.7 ± 6.1 kg",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o artigo: médias de 8,7 e 6,7 kg; comprimento sem diferença marcada."
+      },
+      "id": "pirarara-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179491824/large.jpeg",
+          "alt": "Pirarara na superfície de um rio de água barrenta, abocanhando um peixe morto. Aparecem a cabeça escura, a borda amarela da boca e um bigode comprido e claro.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106799306"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas pesam mais que os machos: em média, 8,7 contra 6,7 quilos no médio Xingu.",
+          "resposta": "📚 Fonte: Freitas & Montag, Neotropical Ichthyology (2019)\nhttps://doi.org/10.1590/1982-0224-20190015\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 As fêmeas pesam mais que os machos: em média, 8,7 contra 6,7 quilos no médio Xingu.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O comprimento dos dois é parecido. O estudo examinou 88 fêmeas e 66 machos.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O comprimento dos dois é parecido. O estudo examinou 88 fêmeas e 66 machos.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O comprimento dos dois é parecido. O estudo examinou 88 fêmeas e 66 machos.\n\n📚 Fontes:\nFreitas & Montag, Neotropical Ichthyology (2019): https://doi.org/10.1590/1982-0224-20190015\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Ela serve de casa para outros bichos: em 12 pirararas do Pará, havia 45 crustáceos parasitas.",
+      "longo": "Eram cinco espécies, presas à pele, à boca ou às nadadeiras das costas. Os peixes vieram do baixo Amazonas.",
+      "fontes": [
+        {
+          "titulo": "Revista Mexicana de Biodiversidad (2019)",
+          "url": "https://doi.org/10.22201/ib.20078706e.2019.90.1969",
+          "trecho": "From 12 hosts examined, a total of 45 specimens of crustacean ectoparasites from 5 species were found",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o resumo (OpenAlex): 12 hospedeiros, 45 crustáceos, 5 espécies. | validador: conferido na fonte (atômico)"
+      },
+      "id": "pirarara-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204794859/large.jpg",
+          "alt": "Bagre jovem na mão de uma pessoa, sobre a água de um rio. As costas são cinza-escuras com pintas pretas na cabeça, a lateral tem uma faixa amarela, e a cauda e a nadadeira de cima são alaranjadas e vermelhas.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121045733"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela serve de casa para outros bichos: em 12 pirararas do Pará, havia 45 crustáceos parasitas.",
+          "resposta": "📚 Fonte: Revista Mexicana de Biodiversidad (2019)\nhttps://doi.org/10.22201/ib.20078706e.2019.90.1969\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 Ela serve de casa para outros bichos: em 12 pirararas do Pará, havia 45 crustáceos parasitas.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Eram cinco espécies, presas à pele, à boca ou às nadadeiras das costas. Os peixes vieram do baixo Amazonas.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Eram cinco espécies, presas à pele, à boca ou às nadadeiras das costas. Os peixes vieram do baixo Amazonas.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Eram cinco espécies, presas à pele, à boca ou às nadadeiras das costas. Os peixes vieram do baixo Amazonas.\n\n📚 Fontes:\nRevista Mexicana de Biodiversidad (2019): https://doi.org/10.22201/ib.20078706e.2019.90.1969\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "No Brasil, vive em rios como o Amazonas, o Branco, o Purus, o Madeira, o Tapajós e o Xingu.",
+      "longo": "Também ocorre na bacia do Tocantins-Araguaia. Fora do país, aparece nas bacias do Amazonas e do Orinoco, em lugares como Peru, Colômbia e Venezuela.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.27272.2",
+          "trecho": "No Brasil distribui-se nas bacias dos rios Solimões-Amazonas, Branco, Purus, Madeira, Tapajós, baixo Xingu e Tocantins-Araguaia",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o resumo oficial da ficha SALVE 2024 (registro do DOI, OpenAlex)."
+      },
+      "id": "pirarara-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179491824/large.jpeg",
+          "alt": "Pirarara na superfície de um rio de água barrenta, abocanhando um peixe morto. Aparecem a cabeça escura, a borda amarela da boca e um bigode comprido e claro.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106799306"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, vive em rios como o Amazonas, o Branco, o Purus, o Madeira, o Tapajós e o Xingu.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.27272.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 No Brasil, vive em rios como o Amazonas, o Branco, o Purus, o Madeira, o Tapajós e o Xingu.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também ocorre na bacia do Tocantins-Araguaia. Fora do país, aparece nas bacias do Amazonas e do Orinoco, em lugares como Peru, Colômbia e Venezuela.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também ocorre na bacia do Tocantins-Araguaia. Fora do país, aparece nas bacias do Amazonas e do Orinoco, em lugares como Peru, Colômbia e Venezuela.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também ocorre na bacia do Tocantins-Araguaia. Fora do país, aparece nas bacias do Amazonas e do Orinoco, em lugares como Peru, Colômbia e Venezuela.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.27272.2\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Nos países vizinhos ela tem outros nomes: guacamayo na Colômbia e pez-torre no Peru.",
+      "longo": "Na Colômbia também é chamada de músico. No Brasil, além de pirarara, há registro do nome cajaro.",
+      "fontes": [
+        {
+          "titulo": "Águas Amazônicas (WCS)",
+          "url": "https://en.aguasamazonicas.org/fish/pirarara",
+          "trecho": "Colombia ... Guacamayo ... Músico ... Peru ... Pez-torre",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li a lista de nomes por país na página do Águas Amazônicas (WCS)."
+      },
+      "id": "pirarara-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204794859/large.jpg",
+          "alt": "Bagre jovem na mão de uma pessoa, sobre a água de um rio. As costas são cinza-escuras com pintas pretas na cabeça, a lateral tem uma faixa amarela, e a cauda e a nadadeira de cima são alaranjadas e vermelhas.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121045733"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos países vizinhos ela tem outros nomes: guacamayo na Colômbia e pez-torre no Peru.",
+          "resposta": "📚 Fonte: Águas Amazônicas (WCS)\nhttps://en.aguasamazonicas.org/fish/pirarara\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 Nos países vizinhos ela tem outros nomes: guacamayo na Colômbia e pez-torre no Peru.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Colômbia também é chamada de músico. No Brasil, além de pirarara, há registro do nome cajaro.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Colômbia também é chamada de músico. No Brasil, além de pirarara, há registro do nome cajaro.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Colômbia também é chamada de músico. No Brasil, além de pirarara, há registro do nome cajaro.\n\n📚 Fontes:\nÁguas Amazônicas (WCS): https://en.aguasamazonicas.org/fish/pirarara\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "No Brasil, a pirarara está fora de perigo: a avaliação oficial a descreve como frequente e abundante.",
+      "longo": "Segundo o ICMBio, ela tem baixa importância na pesca comercial, que não ameaça a população. A categoria é Menos Preocupante.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – SALVE",
+          "url": "https://doi.org/10.37002/salve.ficha.27272.2",
+          "trecho": "A espécie é frequente, abundante e possui baixa importância na pesca comercial, que não representa uma ameaça à população",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o resumo oficial da ficha SALVE 2024 (registro do DOI, OpenAlex)."
+      },
+      "id": "pirarara-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179491824/large.jpeg",
+          "alt": "Pirarara na superfície de um rio de água barrenta, abocanhando um peixe morto. Aparecem a cabeça escura, a borda amarela da boca e um bigode comprido e claro.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106799306"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, a pirarara está fora de perigo: a avaliação oficial a descreve como frequente e abundante.",
+          "resposta": "📚 Fonte: ICMBio – SALVE\nhttps://doi.org/10.37002/salve.ficha.27272.2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 No Brasil, a pirarara está fora de perigo: a avaliação oficial a descreve como frequente e abundante.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o ICMBio, ela tem baixa importância na pesca comercial, que não ameaça a população. A categoria é Menos Preocupante.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o ICMBio, ela tem baixa importância na pesca comercial, que não ameaça a população. A categoria é Menos Preocupante.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o ICMBio, ela tem baixa importância na pesca comercial, que não ameaça a população. A categoria é Menos Preocupante.\n\n📚 Fontes:\nICMBio – SALVE: https://doi.org/10.37002/salve.ficha.27272.2\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "No Xingu, a pirarara só começa a se reproduzir com cerca de 78 centímetros de comprimento.",
+      "longo": "Na bacia do Tocantins-Araguaia, só se pode pescar a partir de 80 centímetros. No Xingu, segundo o estudo de 2019, não havia tamanho mínimo.",
+      "fontes": [
+        {
+          "titulo": "Freitas & Montag, Neotropical Ichthyology (2019)",
+          "url": "https://doi.org/10.1590/1982-0224-20190015",
+          "trecho": "which was 77.8 cm (lower limit = 76.3 cm; upper limit = 79.3 cm",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Li o artigo: primeira maturação estimada em 77,8 cm; mínimo de 80 cm no Tocantins-Araguaia e 90 cm em MT; nenhuma norma para o Xingu à época."
+      },
+      "id": "pirarara-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204794859/large.jpg",
+          "alt": "Bagre jovem na mão de uma pessoa, sobre a água de um rio. As costas são cinza-escuras com pintas pretas na cabeça, a lateral tem uma faixa amarela, e a cauda e a nadadeira de cima são alaranjadas e vermelhas.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/121045733"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Xingu, a pirarara só começa a se reproduzir com cerca de 78 centímetros de comprimento.",
+          "resposta": "📚 Fonte: Freitas & Montag, Neotropical Ichthyology (2019)\nhttps://doi.org/10.1590/1982-0224-20190015\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 No Xingu, a pirarara só começa a se reproduzir com cerca de 78 centímetros de comprimento.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na bacia do Tocantins-Araguaia, só se pode pescar a partir de 80 centímetros. No Xingu, segundo o estudo de 2019, não havia tamanho mínimo.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na bacia do Tocantins-Araguaia, só se pode pescar a partir de 80 centímetros. No Xingu, segundo o estudo de 2019, não havia tamanho mínimo.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Na bacia do Tocantins-Araguaia, só se pode pescar a partir de 80 centímetros. No Xingu, segundo o estudo de 2019, não havia tamanho mínimo.\n\n📚 Fontes:\nFreitas & Montag, Neotropical Ichthyology (2019): https://doi.org/10.1590/1982-0224-20190015\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    },
+    {
+      "categoria": "como-ajudar",
+      "curto": "Nunca solte peixe de aquário em rio ou lago: a pirarara já foi parar em águas da Flórida.",
+      "longo": "Lá, a espécie foi introduzida, mas não se estabeleceu. Ela é comum em aquários, apesar de passar de um metro de comprimento.",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://www.fishbase.se/summary/Phractocephalus-hemioliopterus.html",
+          "trecho": "The species is introduced but not established in Florida",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FishBase: introduzida e não estabelecida na Flórida (a fonte não diz como chegou lá). Swarça et al.: comum em aquário apesar do tamanho. O conselho é nosso."
+      },
+      "id": "pirarara-20",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179491824/large.jpeg",
+          "alt": "Pirarara na superfície de um rio de água barrenta, abocanhando um peixe morto. Aparecem a cabeça escura, a borda amarela da boca e um bigode comprido e claro.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/106799306"
+        },
+        "bluesky": {
+          "principal": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nunca solte peixe de aquário em rio ou lago: a pirarara já foi parar em águas da Flórida.",
+          "resposta": "📚 Fonte: FishBase\nhttps://www.fishbase.se/summary/Phractocephalus-hemioliopterus.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/322822\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pirarara (Phractocephalus hemioliopterus)\n\n💡 Nunca solte peixe de aquário em rio ou lago: a pirarara já foi parar em águas da Flórida.",
+        "threads": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá, a espécie foi introduzida, mas não se estabeleceu. Ela é comum em aquários, apesar de passar de um metro de comprimento.",
+        "mastodon": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá, a espécie foi introduzida, mas não se estabeleceu. Ela é comum em aquários, apesar de passar de um metro de comprimento.\n\n#BiodiversidadeBrasileira #Peixes #Amazônia",
+        "instagram": "🐟 Pirarara\n🔬 Phractocephalus hemioliopterus\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Lá, a espécie foi introduzida, mas não se estabeleceu. Ela é comum em aquários, apesar de passar de um metro de comprimento.\n\n📚 Fontes:\nFishBase: https://www.fishbase.se/summary/Phractocephalus-hemioliopterus.html\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "ids": {
+    "jbrj": "72724",
+    "inaturalist": 322822,
+    "wikidata": "Q1854173"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 44.2,
+        "unidade": "kg",
+        "nota": "maior peso publicado",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 134.9,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "demersal (junto ao fundo)",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

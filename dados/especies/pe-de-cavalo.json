@@ -1,0 +1,736 @@
+{
+  "id": "pe-de-cavalo",
+  "nome": "pé-de-cavalo",
+  "artigo": "o",
+  "cientifico": "Centella asiatica",
+  "grupo": "planta",
+  "emoji": "🌿",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "centela",
+    "cairuçu-asiático",
+    "centelha",
+    "corcel",
+    "dinheiro-em-penca",
+    "pata-de-mula"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Sem avaliação nacional encontrada: não consta da lista da flora ameaçada (Portaria GM/MMA 1.783/2026, busca no texto extraído em 23/12/2026). Biomas e endemismo pelo web service do JBRJ (FB15525), que a trata como nativa. Origem divergente: o Horto Didático da UFSC e a Prefeitura de São Paulo dizem que ela é da Ásia. Conferir."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/274422613/large.jpeg",
+      "autor": "Patrícia Mees",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/158819599",
+      "largura": 2048,
+      "altura": 2048,
+      "descricao": "Folhas verdes e arredondadas, com um recorte na base e bordas onduladas, crescendo rente ao chão entre pedras cinza."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477190112/large.jpeg",
+      "autor": "vinicius_s_domingues",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/265650346",
+      "largura": 2048,
+      "altura": 1539,
+      "descricao": "Uma planta pequena rente à areia, com folhas verdes e brilhantes, quase redondas e com um recorte na base. Algumas folhas e os cabos são arroxeados."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262499661/large.jpeg",
+      "autor": "fmunoz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/152086731",
+      "largura": 2048,
+      "altura": 1155,
+      "descricao": "Várias plantinhas de folhas verdes e arredondadas brotando entre pedras cinza e avermelhadas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322928714/large.jpeg",
+      "autor": "JG",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/184954599",
+      "largura": 1153,
+      "altura": 2048,
+      "descricao": "Folhas verdes, arredondadas e de borda dentada vistas de cima, sobre terra escura, ao lado de um tronco caído. Algumas têm partes comidas ou manchadas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "pe-de-cavalo-01",
+      "categoria": "ciencia",
+      "curto": "O pé-de-cavalo consegue tirar cádmio do solo, um metal tóxico.",
+      "longo": "Num estudo de Singapura com 46 plantas, ele ficou entre as 12 que mais se destacaram em acumular metais e outros elementos tóxicos.",
+      "fontes": [
+        {
+          "titulo": "Phys.org / NTU Singapura (2022)",
+          "url": "https://phys.org/news/2022-04-tropical-potential-toxic-heavy-metals.html",
+          "trecho": "could effectively absorb cadmium, a toxic metal, from affected soils",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na notícia da universidade (NTU), publicada no Phys.org."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/274422613/large.jpeg",
+          "alt": "Folhas verdes e arredondadas, com um recorte na base e bordas onduladas, crescendo rente ao chão entre pedras cinza.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/158819599"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O pé-de-cavalo consegue tirar cádmio do solo, um metal tóxico.",
+          "resposta": "📚 Fonte: Phys.org / NTU Singapura (2022)\nhttps://phys.org/news/2022-04-tropical-potential-toxic-heavy-metals.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 O pé-de-cavalo consegue tirar cádmio do solo, um metal tóxico.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Num estudo de Singapura com 46 plantas, ele ficou entre as 12 que mais se destacaram em acumular metais e outros elementos tóxicos.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Num estudo de Singapura com 46 plantas, ele ficou entre as 12 que mais se destacaram em acumular metais e outros elementos tóxicos.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Num estudo de Singapura com 46 plantas, ele ficou entre as 12 que mais se destacaram em acumular metais e outros elementos tóxicos.\n\n📚 Fontes:\nPhys.org / NTU Singapura (2022): https://phys.org/news/2022-04-tropical-potential-toxic-heavy-metals.html\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-02",
+      "categoria": "curiosidade",
+      "curto": "Para não confundir o pé-de-cavalo com a erva-capitão, olhe a folha: a dele não fecha o círculo.",
+      "longo": "As duas plantas são parecidas e muita gente troca uma pela outra. A folha da erva-capitão é bem redonda e fechada.",
+      "fontes": [
+        {
+          "titulo": "Revista Mangút (Cabral et al., 2025)",
+          "url": "https://revistas.ufrj.br/index.php/mangut/article/download/65453/45966",
+          "trecho": "diferente da Centella asiatica na qual essa circunferência não se fecha",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477190112/large.jpeg",
+          "alt": "Uma planta pequena rente à areia, com folhas verdes e brilhantes, quase redondas e com um recorte na base. Algumas folhas e os cabos são arroxeados.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/265650346"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Para não confundir o pé-de-cavalo com a erva-capitão, olhe a folha: a dele não fecha o círculo.",
+          "resposta": "📚 Fonte: Revista Mangút (Cabral et al., 2025)\nhttps://revistas.ufrj.br/index.php/mangut/article/download/65453/45966\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 Para não confundir o pé-de-cavalo com a erva-capitão, olhe a folha: a dele não fecha o círculo.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 As duas plantas são parecidas e muita gente troca uma pela outra. A folha da erva-capitão é bem redonda e fechada.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 As duas plantas são parecidas e muita gente troca uma pela outra. A folha da erva-capitão é bem redonda e fechada.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 As duas plantas são parecidas e muita gente troca uma pela outra. A folha da erva-capitão é bem redonda e fechada.\n\n📚 Fontes:\nRevista Mangút (Cabral et al., 2025): https://revistas.ufrj.br/index.php/mangut/article/download/65453/45966\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-03",
+      "categoria": "reproducao",
+      "curto": "O pé-de-cavalo se espalha por caules rasteiros e forma no chão um tapete que parece gramado.",
+      "longo": "Esses caules, os estolões, chegam a 30 centímetros. As folhas saem direto dos nós.",
+      "fontes": [
+        {
+          "titulo": "Horto Didático da UFSC",
+          "url": "https://hortodidatico.ufsc.br/centela/",
+          "trecho": "formam sobre o solo um tapete semelhante a um gramado",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na página do Horto Didático."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262499661/large.jpeg",
+          "alt": "Várias plantinhas de folhas verdes e arredondadas brotando entre pedras cinza e avermelhadas.\n\nFoto: fmunoz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/152086731"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O pé-de-cavalo se espalha por caules rasteiros e forma no chão um tapete que parece gramado.",
+          "resposta": "📚 Fonte: Horto Didático da UFSC\nhttps://hortodidatico.ufsc.br/centela/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 fmunoz (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 O pé-de-cavalo se espalha por caules rasteiros e forma no chão um tapete que parece gramado.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Esses caules, os estolões, chegam a 30 centímetros. As folhas saem direto dos nós.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Esses caules, os estolões, chegam a 30 centímetros. As folhas saem direto dos nós.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Esses caules, os estolões, chegam a 30 centímetros. As folhas saem direto dos nós.\n\n📚 Fontes:\nHorto Didático da UFSC: https://hortodidatico.ufsc.br/centela/\n📷 fmunoz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-04",
+      "categoria": "ciencia",
+      "curto": "O pé-de-cavalo guarda amido na parte subterrânea antes da inundação e gasta essa reserva depois.",
+      "longo": "A conclusão é de um estudo com plantas da restinga de Florianópolis. Nos locais alagados, havia menos amido.",
+      "fontes": [
+        {
+          "titulo": "UFSC (Baldessar, 2023)",
+          "url": "https://repositorio.ufsc.br/handle/123456789/250303",
+          "trecho": "o acúmulo de amido nos órgãos subterrâneos ocorre anteriormente à inundação sendo este utilizado posteriormente",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no resumo da dissertação, no repositório da UFSC."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322928714/large.jpeg",
+          "alt": "Folhas verdes, arredondadas e de borda dentada vistas de cima, sobre terra escura, ao lado de um tronco caído. Algumas têm partes comidas ou manchadas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/184954599"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O pé-de-cavalo guarda amido na parte subterrânea antes da inundação e gasta essa reserva depois.",
+          "resposta": "📚 Fonte: UFSC (Baldessar, 2023)\nhttps://repositorio.ufsc.br/handle/123456789/250303\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 JG (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 O pé-de-cavalo guarda amido na parte subterrânea antes da inundação e gasta essa reserva depois.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 A conclusão é de um estudo com plantas da restinga de Florianópolis. Nos locais alagados, havia menos amido.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 A conclusão é de um estudo com plantas da restinga de Florianópolis. Nos locais alagados, havia menos amido.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 A conclusão é de um estudo com plantas da restinga de Florianópolis. Nos locais alagados, havia menos amido.\n\n📚 Fontes:\nUFSC (Baldessar, 2023): https://repositorio.ufsc.br/handle/123456789/250303\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-05",
+      "categoria": "curiosidade",
+      "curto": "O gênero do pé-de-cavalo tem mais de 40 espécies, e a maioria só existe numa região da África do Sul.",
+      "longo": "Essa região se chama Fynbos. No Brasil, o pé-de-cavalo é a única espécie do gênero, segundo um estudo da UFSC.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Plant Science (2017)",
+          "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.01980/full",
+          "trecho": "endemic to the Fynbos region of South Africa",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "UFSC (Borges, 2023)",
+          "url": "https://repositorio.ufsc.br/handle/123456789/251855",
+          "trecho": "é a única espécie do gênero no Brasil",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto e no resumo da dissertação."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/274422613/large.jpeg",
+          "alt": "Folhas verdes e arredondadas, com um recorte na base e bordas onduladas, crescendo rente ao chão entre pedras cinza.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/158819599"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O gênero do pé-de-cavalo tem mais de 40 espécies, e a maioria só existe numa região da África do Sul.",
+          "resposta": "📚 Fonte: Frontiers in Plant Science (2017)\nhttps://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.01980/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 O gênero do pé-de-cavalo tem mais de 40 espécies, e a maioria só existe numa região da África do Sul.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Essa região se chama Fynbos. No Brasil, o pé-de-cavalo é a única espécie do gênero, segundo um estudo da UFSC.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Essa região se chama Fynbos. No Brasil, o pé-de-cavalo é a única espécie do gênero, segundo um estudo da UFSC.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Essa região se chama Fynbos. No Brasil, o pé-de-cavalo é a única espécie do gênero, segundo um estudo da UFSC.\n\n📚 Fontes:\nFrontiers in Plant Science (2017): https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.01980/full\nUFSC (Borges, 2023): https://repositorio.ufsc.br/handle/123456789/251855\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-06",
+      "categoria": "cultura",
+      "curto": "Fama de \"tônico do cérebro\" à parte, estudos não acharam efeito claro do pé-de-cavalo na memória.",
+      "longo": "Uma revisão de 2017 juntou testes clínicos e não viu diferença em relação ao placebo nas funções cognitivas. Houve sinais de melhora no humor, mas os autores pedem mais estudos.",
+      "fontes": [
+        {
+          "titulo": "Scientific Reports (2017)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+          "trecho": "there are no significant differences in all cognitive function domains of C. asiatica when compared to placebo",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (PMC). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477190112/large.jpeg",
+          "alt": "Uma planta pequena rente à areia, com folhas verdes e brilhantes, quase redondas e com um recorte na base. Algumas folhas e os cabos são arroxeados.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/265650346"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Fama de \"tônico do cérebro\" à parte, estudos não acharam efeito claro do pé-de-cavalo na memória.",
+          "resposta": "📚 Fonte: Scientific Reports (2017)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 Fama de \"tônico do cérebro\" à parte, estudos não acharam efeito claro do pé-de-cavalo na memória.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Uma revisão de 2017 juntou testes clínicos e não viu diferença em relação ao placebo nas funções cognitivas. Houve sinais de melhora no humor, mas os autores pedem mais estudos.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Uma revisão de 2017 juntou testes clínicos e não viu diferença em relação ao placebo nas funções cognitivas. Houve sinais de melhora no humor, mas os autores pedem mais estudos.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Uma revisão de 2017 juntou testes clínicos e não viu diferença em relação ao placebo nas funções cognitivas. Houve sinais de melhora no humor, mas os autores pedem mais estudos.\n\n📚 Fontes:\nScientific Reports (2017): https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-07",
+      "categoria": "aparencia",
+      "curto": "Na sombra, o pé-de-cavalo faz folhas maiores, segundo um estudo em Florianópolis.",
+      "longo": "O cabo comprido também ajuda a folha a captar luz. As observações vêm de plantas da restinga e de uma área alterada da cidade.",
+      "fontes": [
+        {
+          "titulo": "UFSC (Borges, 2023)",
+          "url": "https://repositorio.ufsc.br/handle/123456789/251855",
+          "trecho": "maior área foliar em ambientes mais sombreados",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no resumo da dissertação, no repositório da UFSC."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262499661/large.jpeg",
+          "alt": "Várias plantinhas de folhas verdes e arredondadas brotando entre pedras cinza e avermelhadas.\n\nFoto: fmunoz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/152086731"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Na sombra, o pé-de-cavalo faz folhas maiores, segundo um estudo em Florianópolis.",
+          "resposta": "📚 Fonte: UFSC (Borges, 2023)\nhttps://repositorio.ufsc.br/handle/123456789/251855\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 fmunoz (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 Na sombra, o pé-de-cavalo faz folhas maiores, segundo um estudo em Florianópolis.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O cabo comprido também ajuda a folha a captar luz. As observações vêm de plantas da restinga e de uma área alterada da cidade.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O cabo comprido também ajuda a folha a captar luz. As observações vêm de plantas da restinga e de uma área alterada da cidade.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O cabo comprido também ajuda a folha a captar luz. As observações vêm de plantas da restinga e de uma área alterada da cidade.\n\n📚 Fontes:\nUFSC (Borges, 2023): https://repositorio.ufsc.br/handle/123456789/251855\n📷 fmunoz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-08",
+      "categoria": "reproducao",
+      "curto": "Semente fresca de pé-de-cavalo não brota: num estudo, ela só germinou com dois a três meses de idade.",
+      "longo": "Com essa idade, 82% das sementes germinaram, num ambiente de 25 a 30 °C.",
+      "fontes": [
+        {
+          "titulo": "Brazilian Journal of Plant Physiology (2010)",
+          "url": "https://doi.org/10.1590/s1677-04202010000200008",
+          "trecho": "two-three months old seeds exhibited germination (82%)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no resumo do artigo, via OpenAlex."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322928714/large.jpeg",
+          "alt": "Folhas verdes, arredondadas e de borda dentada vistas de cima, sobre terra escura, ao lado de um tronco caído. Algumas têm partes comidas ou manchadas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/184954599"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Semente fresca de pé-de-cavalo não brota: num estudo, ela só germinou com dois a três meses de idade.",
+          "resposta": "📚 Fonte: Brazilian Journal of Plant Physiology (2010)\nhttps://doi.org/10.1590/s1677-04202010000200008\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 JG (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 Semente fresca de pé-de-cavalo não brota: num estudo, ela só germinou com dois a três meses de idade.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Com essa idade, 82% das sementes germinaram, num ambiente de 25 a 30 °C.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Com essa idade, 82% das sementes germinaram, num ambiente de 25 a 30 °C.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Com essa idade, 82% das sementes germinaram, num ambiente de 25 a 30 °C.\n\n📚 Fontes:\nBrazilian Journal of Plant Physiology (2010): https://doi.org/10.1590/s1677-04202010000200008\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-09",
+      "categoria": "habitat",
+      "curto": "Nas dunas da Lagoa da Conceição, em Florianópolis, o pé-de-cavalo cresce em baixadas secas, úmidas e até alagadas.",
+      "longo": "Um estudo da UFSC coletou a planta nesses ambientes, no sol e na sombra, e também numa área alterada perto da universidade.",
+      "fontes": [
+        {
+          "titulo": "UFSC (Borges, 2023)",
+          "url": "https://repositorio.ufsc.br/handle/123456789/251855",
+          "trecho": "As coletas do material vegetal (raiz, estolão e folha) e solo foram realizadas no Parque Natural Municipal das Dunas da Lagoa da Conceição",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no resumo da dissertação, no repositório da UFSC."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/274422613/large.jpeg",
+          "alt": "Folhas verdes e arredondadas, com um recorte na base e bordas onduladas, crescendo rente ao chão entre pedras cinza.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/158819599"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Nas dunas da Lagoa da Conceição, em Florianópolis, o pé-de-cavalo cresce em baixadas secas, úmidas e até alagadas.",
+          "resposta": "📚 Fonte: UFSC (Borges, 2023)\nhttps://repositorio.ufsc.br/handle/123456789/251855\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 Nas dunas da Lagoa da Conceição, em Florianópolis, o pé-de-cavalo cresce em baixadas secas, úmidas e até alagadas.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Um estudo da UFSC coletou a planta nesses ambientes, no sol e na sombra, e também numa área alterada perto da universidade.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Um estudo da UFSC coletou a planta nesses ambientes, no sol e na sombra, e também numa área alterada perto da universidade.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Um estudo da UFSC coletou a planta nesses ambientes, no sol e na sombra, e também numa área alterada perto da universidade.\n\n📚 Fontes:\nUFSC (Borges, 2023): https://repositorio.ufsc.br/handle/123456789/251855\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-10",
+      "categoria": "cultura",
+      "curto": "O pé-de-cavalo aparece em farmacopeias da Índia, da Europa e da China.",
+      "longo": "Farmacopeias são as listas oficiais de remédios. Uma revisão científica diz que a planta provavelmente é usada desde a pré-história.",
+      "fontes": [
+        {
+          "titulo": "Molecules (revisão)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6255425",
+          "trecho": "the Indian Herbal Pharmacopoeia, the German Homeopathic Pharmacopoeia (GHP), the European Pharmacopoeia, and the Pharmacopoeia of the People’s Republic of China",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (PMC). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477190112/large.jpeg",
+          "alt": "Uma planta pequena rente à areia, com folhas verdes e brilhantes, quase redondas e com um recorte na base. Algumas folhas e os cabos são arroxeados.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/265650346"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O pé-de-cavalo aparece em farmacopeias da Índia, da Europa e da China.",
+          "resposta": "📚 Fonte: Molecules (revisão)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6255425\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 O pé-de-cavalo aparece em farmacopeias da Índia, da Europa e da China.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Farmacopeias são as listas oficiais de remédios. Uma revisão científica diz que a planta provavelmente é usada desde a pré-história.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Farmacopeias são as listas oficiais de remédios. Uma revisão científica diz que a planta provavelmente é usada desde a pré-história.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Farmacopeias são as listas oficiais de remédios. Uma revisão científica diz que a planta provavelmente é usada desde a pré-história.\n\n📚 Fontes:\nMolecules (revisão): https://pmc.ncbi.nlm.nih.gov/articles/PMC6255425\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-11",
+      "categoria": "ciencia",
+      "curto": "O pé-de-cavalo produz substâncias que o ajudam a se defender de micróbios.",
+      "longo": "Elas são do grupo das saponinas e se chamam centeloides. São também as substâncias estudadas nos usos medicinais da planta.",
+      "fontes": [
+        {
+          "titulo": "Molecules (revisão)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6255425",
+          "trecho": "due to their antimicrobial activities and protective role against attempted pathogen infections",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (PMC)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262499661/large.jpeg",
+          "alt": "Várias plantinhas de folhas verdes e arredondadas brotando entre pedras cinza e avermelhadas.\n\nFoto: fmunoz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/152086731"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O pé-de-cavalo produz substâncias que o ajudam a se defender de micróbios.",
+          "resposta": "📚 Fonte: Molecules (revisão)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6255425\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 fmunoz (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 O pé-de-cavalo produz substâncias que o ajudam a se defender de micróbios.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Elas são do grupo das saponinas e se chamam centeloides. São também as substâncias estudadas nos usos medicinais da planta.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Elas são do grupo das saponinas e se chamam centeloides. São também as substâncias estudadas nos usos medicinais da planta.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Elas são do grupo das saponinas e se chamam centeloides. São também as substâncias estudadas nos usos medicinais da planta.\n\n📚 Fontes:\nMolecules (revisão): https://pmc.ncbi.nlm.nih.gov/articles/PMC6255425\n📷 fmunoz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-12",
+      "categoria": "curiosidade",
+      "curto": "Pé-de-cavalo, pata-de-mula, pata-de-burro e pata-de-elefante são nomes da mesma plantinha.",
+      "longo": "Ela também é chamada de corcel e de dinheiro-em-penca. Outro nome bem comum é centela.",
+      "fontes": [
+        {
+          "titulo": "Horto Didático da UFSC",
+          "url": "https://hortodidatico.ufsc.br/centela/",
+          "trecho": "pé-de-cavalo, dinheiro-em-penca, pata de elefante, pata-de-cavalo, corcel, pata-de-mula, pata-de-burro",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na página do Horto Didático."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322928714/large.jpeg",
+          "alt": "Folhas verdes, arredondadas e de borda dentada vistas de cima, sobre terra escura, ao lado de um tronco caído. Algumas têm partes comidas ou manchadas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/184954599"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Pé-de-cavalo, pata-de-mula, pata-de-burro e pata-de-elefante são nomes da mesma plantinha.",
+          "resposta": "📚 Fonte: Horto Didático da UFSC\nhttps://hortodidatico.ufsc.br/centela/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 JG (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 Pé-de-cavalo, pata-de-mula, pata-de-burro e pata-de-elefante são nomes da mesma plantinha.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Ela também é chamada de corcel e de dinheiro-em-penca. Outro nome bem comum é centela.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Ela também é chamada de corcel e de dinheiro-em-penca. Outro nome bem comum é centela.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Ela também é chamada de corcel e de dinheiro-em-penca. Outro nome bem comum é centela.\n\n📚 Fontes:\nHorto Didático da UFSC: https://hortodidatico.ufsc.br/centela/\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-13",
+      "categoria": "conservacao",
+      "curto": "A restinga, um dos lares do pé-de-cavalo no Brasil, já foi muito destruída pela expansão das cidades.",
+      "longo": "O ambiente fica nas planícies do litoral, entre o mar e a mata. Um estudo de 2023 diz que é urgente traçar estratégias para conservá-lo.",
+      "fontes": [
+        {
+          "titulo": "UFSC (Pellis, 2023)",
+          "url": "https://repositorio.ufsc.br/handle/123456789/247709",
+          "trecho": "sofreu uma considerável destruição, provocada principalmente pela expansão urbana",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "UFSC (Borges, 2023)",
+          "url": "https://repositorio.ufsc.br/handle/123456789/251855",
+          "trecho": "ocorre em diversos habitats dentre eles a restinga",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido nos resumos das duas dissertações da UFSC. A primeira fala da restinga, não da espécie. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/274422613/large.jpeg",
+          "alt": "Folhas verdes e arredondadas, com um recorte na base e bordas onduladas, crescendo rente ao chão entre pedras cinza.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/158819599"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 A restinga, um dos lares do pé-de-cavalo no Brasil, já foi muito destruída pela expansão das cidades.",
+          "resposta": "📚 Fonte: UFSC (Pellis, 2023)\nhttps://repositorio.ufsc.br/handle/123456789/247709\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 A restinga, um dos lares do pé-de-cavalo no Brasil, já foi muito destruída pela expansão das cidades.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O ambiente fica nas planícies do litoral, entre o mar e a mata. Um estudo de 2023 diz que é urgente traçar estratégias para conservá-lo.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O ambiente fica nas planícies do litoral, entre o mar e a mata. Um estudo de 2023 diz que é urgente traçar estratégias para conservá-lo.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O ambiente fica nas planícies do litoral, entre o mar e a mata. Um estudo de 2023 diz que é urgente traçar estratégias para conservá-lo.\n\n📚 Fontes:\nUFSC (Pellis, 2023): https://repositorio.ufsc.br/handle/123456789/247709\nUFSC (Borges, 2023): https://repositorio.ufsc.br/handle/123456789/251855\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-14",
+      "categoria": "aparencia",
+      "curto": "As flores do pé-de-cavalo são pequenas e esbranquiçadas e surgem na base das folhas.",
+      "longo": "Elas nascem juntas, em pequenos grupos chamados umbelas.",
+      "fontes": [
+        {
+          "titulo": "Horto Didático da UFSC",
+          "url": "https://hortodidatico.ufsc.br/centela/",
+          "trecho": "Flores pequenas, de cor esbranquiçada, reunidas em pequenas umbelas curto-pedunculadas que surgem na base da folha",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na página do Horto Didático."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477190112/large.jpeg",
+          "alt": "Uma planta pequena rente à areia, com folhas verdes e brilhantes, quase redondas e com um recorte na base. Algumas folhas e os cabos são arroxeados.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/265650346"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 As flores do pé-de-cavalo são pequenas e esbranquiçadas e surgem na base das folhas.",
+          "resposta": "📚 Fonte: Horto Didático da UFSC\nhttps://hortodidatico.ufsc.br/centela/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 As flores do pé-de-cavalo são pequenas e esbranquiçadas e surgem na base das folhas.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Elas nascem juntas, em pequenos grupos chamados umbelas.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Elas nascem juntas, em pequenos grupos chamados umbelas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Elas nascem juntas, em pequenos grupos chamados umbelas.\n\n📚 Fontes:\nHorto Didático da UFSC: https://hortodidatico.ufsc.br/centela/\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-15",
+      "categoria": "cultura",
+      "curto": "Na medicina tradicional da Índia, a aiurveda, o pé-de-cavalo é conhecido como mandukaparni.",
+      "longo": "Segundo uma revisão científica, a planta também é usada como erva, tempero, verdura e suco.",
+      "fontes": [
+        {
+          "titulo": "Scientific Reports (2017)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/",
+          "trecho": "It has been used since ancient times in Ayurvedic traditions under the name of mandukaparni",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo aberto (PMC)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262499661/large.jpeg",
+          "alt": "Várias plantinhas de folhas verdes e arredondadas brotando entre pedras cinza e avermelhadas.\n\nFoto: fmunoz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/152086731"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Na medicina tradicional da Índia, a aiurveda, o pé-de-cavalo é conhecido como mandukaparni.",
+          "resposta": "📚 Fonte: Scientific Reports (2017)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 fmunoz (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 Na medicina tradicional da Índia, a aiurveda, o pé-de-cavalo é conhecido como mandukaparni.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Segundo uma revisão científica, a planta também é usada como erva, tempero, verdura e suco.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Segundo uma revisão científica, a planta também é usada como erva, tempero, verdura e suco.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Segundo uma revisão científica, a planta também é usada como erva, tempero, verdura e suco.\n\n📚 Fontes:\nScientific Reports (2017): https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720/\n📷 fmunoz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-16",
+      "categoria": "habitat",
+      "curto": "O pé-de-cavalo tem registro em 17 estados brasileiros, do Ceará ao Rio Grande do Sul.",
+      "longo": "Ele ocorre no Cerrado, na Mata Atlântica e no Pampa. Cresce em campos, restingas, matas de beira de rio e também em áreas alteradas por pessoas.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Lucas",
+          "url": "https://floradobrasil.jbrj.gov.br/FB15525",
+          "trecho": "\"endemism\":\"Não endemica\",\"phytogeographicDomain\":[\"Cerrado\",\"Mata Atlântica\",\"Pampa\"]",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resposta do web service do JBRJ (NOME_ACEITO, 17 UFs)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322928714/large.jpeg",
+          "alt": "Folhas verdes, arredondadas e de borda dentada vistas de cima, sobre terra escura, ao lado de um tronco caído. Algumas têm partes comidas ou manchadas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/184954599"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O pé-de-cavalo tem registro em 17 estados brasileiros, do Ceará ao Rio Grande do Sul.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Lucas\nhttps://floradobrasil.jbrj.gov.br/FB15525\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 JG (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 O pé-de-cavalo tem registro em 17 estados brasileiros, do Ceará ao Rio Grande do Sul.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Ele ocorre no Cerrado, na Mata Atlântica e no Pampa. Cresce em campos, restingas, matas de beira de rio e também em áreas alteradas por pessoas.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Ele ocorre no Cerrado, na Mata Atlântica e no Pampa. Cresce em campos, restingas, matas de beira de rio e também em áreas alteradas por pessoas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Ele ocorre no Cerrado, na Mata Atlântica e no Pampa. Cresce em campos, restingas, matas de beira de rio e também em áreas alteradas por pessoas.\n\n📚 Fontes:\nFlora e Funga do Brasil – Lucas: https://floradobrasil.jbrj.gov.br/FB15525\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-17",
+      "categoria": "ciencia",
+      "curto": "O pé-de-cavalo troca gases com o ar pelos dois lados da folha.",
+      "longo": "Os estômatos, os poros que fazem essa troca, aparecem em cima e embaixo. O estudo, da UFSC, liga essa característica ao melhor aproveitamento de energia.",
+      "fontes": [
+        {
+          "titulo": "UFSC (Borges, 2023)",
+          "url": "https://repositorio.ufsc.br/handle/123456789/251855",
+          "trecho": "capazes de maximizar seu ganho energético em diferentes condições ambientais, como: folha anfiestomática",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no resumo da dissertação, no repositório da UFSC."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/274422613/large.jpeg",
+          "alt": "Folhas verdes e arredondadas, com um recorte na base e bordas onduladas, crescendo rente ao chão entre pedras cinza.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/158819599"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O pé-de-cavalo troca gases com o ar pelos dois lados da folha.",
+          "resposta": "📚 Fonte: UFSC (Borges, 2023)\nhttps://repositorio.ufsc.br/handle/123456789/251855\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 O pé-de-cavalo troca gases com o ar pelos dois lados da folha.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Os estômatos, os poros que fazem essa troca, aparecem em cima e embaixo. O estudo, da UFSC, liga essa característica ao melhor aproveitamento de energia.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Os estômatos, os poros que fazem essa troca, aparecem em cima e embaixo. O estudo, da UFSC, liga essa característica ao melhor aproveitamento de energia.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Os estômatos, os poros que fazem essa troca, aparecem em cima e embaixo. O estudo, da UFSC, liga essa característica ao melhor aproveitamento de energia.\n\n📚 Fontes:\nUFSC (Borges, 2023): https://repositorio.ufsc.br/handle/123456789/251855\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-18",
+      "categoria": "cultura",
+      "curto": "No Brasil, a Anvisa reconhece o uso do pé-de-cavalo para insuficiência venosa nas pernas.",
+      "longo": "A informação é do banco de plantas medicinais da UFMG, que cita uma norma de 2014.",
+      "fontes": [
+        {
+          "titulo": "UFMG – CEPLAMT",
+          "url": "https://www.ufmg.br/mhnjb/ceplamt/bancodeamostras/centela/",
+          "trecho": "Indicações terapêuticas aprovadas pela Anvisa (IN 02/ 2014): Insuficiência venosa dos membros inferiores",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na página do CEPLAMT/UFMG. A norma é de 2014: conferir se segue vigente. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477190112/large.jpeg",
+          "alt": "Uma planta pequena rente à areia, com folhas verdes e brilhantes, quase redondas e com um recorte na base. Algumas folhas e os cabos são arroxeados.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/265650346"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 No Brasil, a Anvisa reconhece o uso do pé-de-cavalo para insuficiência venosa nas pernas.",
+          "resposta": "📚 Fonte: UFMG – CEPLAMT\nhttps://www.ufmg.br/mhnjb/ceplamt/bancodeamostras/centela/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 No Brasil, a Anvisa reconhece o uso do pé-de-cavalo para insuficiência venosa nas pernas.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 A informação é do banco de plantas medicinais da UFMG, que cita uma norma de 2014.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 A informação é do banco de plantas medicinais da UFMG, que cita uma norma de 2014.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 A informação é do banco de plantas medicinais da UFMG, que cita uma norma de 2014.\n\n📚 Fontes:\nUFMG – CEPLAMT: https://www.ufmg.br/mhnjb/ceplamt/bancodeamostras/centela/\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-19",
+      "categoria": "curiosidade",
+      "curto": "De onde vem o pé-de-cavalo? A Flora do Brasil diz que ele é nativo daqui; outras fontes, que é da Ásia.",
+      "longo": "O Horto Didático da UFSC, por exemplo, o descreve como nativo da Ásia. O nome científico, asiatica, também aponta para lá.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil – Lucas",
+          "url": "https://floradobrasil.jbrj.gov.br/FB15525",
+          "trecho": "\"establishmentmeans\":\"Nativa\"",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Horto Didático da UFSC",
+          "url": "https://hortodidatico.ufsc.br/centela/",
+          "trecho": "Origem ou Habitat: Nativa da Ásia",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Divergência conferida nas duas fontes. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262499661/large.jpeg",
+          "alt": "Várias plantinhas de folhas verdes e arredondadas brotando entre pedras cinza e avermelhadas.\n\nFoto: fmunoz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/152086731"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 De onde vem o pé-de-cavalo? A Flora do Brasil diz que ele é nativo daqui; outras fontes, que é da Ásia.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil – Lucas\nhttps://floradobrasil.jbrj.gov.br/FB15525\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 fmunoz (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 De onde vem o pé-de-cavalo? A Flora do Brasil diz que ele é nativo daqui; outras fontes, que é da Ásia.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O Horto Didático da UFSC, por exemplo, o descreve como nativo da Ásia. O nome científico, asiatica, também aponta para lá.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O Horto Didático da UFSC, por exemplo, o descreve como nativo da Ásia. O nome científico, asiatica, também aponta para lá.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O Horto Didático da UFSC, por exemplo, o descreve como nativo da Ásia. O nome científico, asiatica, também aponta para lá.\n\n📚 Fontes:\nFlora e Funga do Brasil – Lucas: https://floradobrasil.jbrj.gov.br/FB15525\nHorto Didático da UFSC: https://hortodidatico.ufsc.br/centela/\n📷 fmunoz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "pe-de-cavalo-20",
+      "categoria": "cultura",
+      "curto": "Remédio natural também tem risco: em dose alta, o pé-de-cavalo pode causar sonolência, tontura e gastrite.",
+      "longo": "O Horto Didático da UFSC contraindica a planta para crianças, na gravidez e em casos de epilepsia. Na pele, ela pode causar dermatite.",
+      "fontes": [
+        {
+          "titulo": "Horto Didático da UFSC",
+          "url": "https://hortodidatico.ufsc.br/centela/",
+          "trecho": "Contra-indicada em crianças, em casos de epilepsia, hiperlipidemia e durante a gravidez",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na página do Horto Didático."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322928714/large.jpeg",
+          "alt": "Folhas verdes, arredondadas e de borda dentada vistas de cima, sobre terra escura, ao lado de um tronco caído. Algumas têm partes comidas ou manchadas.\n\nFoto: JG (CC BY), via iNaturalist: https://www.inaturalist.org/observations/184954599"
+        },
+        "bluesky": {
+          "principal": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Remédio natural também tem risco: em dose alta, o pé-de-cavalo pode causar sonolência, tontura e gastrite.",
+          "resposta": "📚 Fonte: Horto Didático da UFSC\nhttps://hortodidatico.ufsc.br/centela/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/160294\n📷 JG (CC BY)"
+        },
+        "x": "🌿 Pé-de-cavalo (Centella asiatica)\n\n💡 Remédio natural também tem risco: em dose alta, o pé-de-cavalo pode causar sonolência, tontura e gastrite.",
+        "threads": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O Horto Didático da UFSC contraindica a planta para crianças, na gravidez e em casos de epilepsia. Na pele, ela pode causar dermatite.",
+        "mastodon": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O Horto Didático da UFSC contraindica a planta para crianças, na gravidez e em casos de epilepsia. Na pele, ela pode causar dermatite.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Pé-de-cavalo\n🔬 Centella asiatica\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O Horto Didático da UFSC contraindica a planta para crianças, na gravidez e em casos de epilepsia. Na pele, ela pode causar dermatite.\n\n📚 Fontes:\nHorto Didático da UFSC: https://hortodidatico.ufsc.br/centela/\n📷 JG (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 160294,
+  "ids": {
+    "jbrj": "15525",
+    "inaturalist": 160294,
+    "wikidata": "Q324714"
+  }
+}

@@ -1,0 +1,760 @@
+{
+  "id": "erva-mate",
+  "nome": "erva-mate",
+  "artigo": "a",
+  "cientifico": "Ilex paraguariensis",
+  "grupo": "planta",
+  "emoji": "🌿",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "mate",
+    "chá-mate",
+    "congonha"
+  ],
+  "biomas": [
+    "Mata Atlântica",
+    "Cerrado",
+    "Caatinga",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "CNCFlora (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045"
+    },
+    "nota": "Menos Preocupante (LC, avaliação de 2014) na cópia local da lista do SiBBr. Não consta da Portaria GM/MMA 1.783/2026 (busca por Ilex no texto extraído: só outras espécies do gênero). Biomas e endemismo pela Flora e Funga do Brasil (FB4904, Groppo): nativa, não endêmica, Caatinga, Cerrado, Mata Atlântica e Pampa."
+  },
+  "inaturalist_taxon_id": 193722,
+  "nomes_indigenas": [
+    {
+      "nome": "ka'a",
+      "povo": "Guarani",
+      "fontes": [
+        {
+          "titulo": "FAO",
+          "url": "https://www.fao.org/newsroom/story/mate-the-drink-that-keeps-a-forest-alive/en"
+        },
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FAO: \"Known as ka'a by the Guarani, the native tree has long been used in ceremonies\". A Embrapa (Carvalho) registra a grafia \"caá\" para a erva moída dos guaranis em 1592."
+      }
+    }
+  ],
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474558740/large.jpeg",
+      "autor": "William G. Borges",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/264108608",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Frutos maduros de erva-mate, redondos e vermelho-arroxeados, agrupados num ramo. O fundo é verde e desfocado."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465758487/large.jpeg",
+      "autor": "Jhonatan Matheus",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/259458615",
+      "largura": 2048,
+      "altura": 2048,
+      "descricao": "Ramos de erva-mate com muitas folhas verdes de borda serrilhada e cachos de frutos redondos ainda verdes."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468422627/large.jpeg",
+      "autor": "Lucas Rodrigues",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/260801833",
+      "largura": 1542,
+      "altura": 2048,
+      "descricao": "Uma mão segura um ramo de erva-mate com folhas verde-escuras e frutos de várias cores, do verde-claro ao vermelho-escuro. Atrás, árvores e vegetação."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163778204/large.jpeg",
+      "autor": "Kahio Tiberio Mazon",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/98377711",
+      "largura": 2048,
+      "altura": 1534,
+      "descricao": "Um ramo de erva-mate com folhas verdes e pequenos grupos de bolinhas verdes junto à base delas. Atrás, um tronco acinzentado."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "erva-mate-01",
+      "categoria": "ciencia",
+      "curto": "A erva-mate tem cafeína como o café e o chá, mas chegou a ela por um caminho químico próprio.",
+      "longo": "Foi o que mostrou o genoma da planta, publicado em 2025. É um caso de evolução convergente: espécies diferentes que chegam ao mesmo resultado por rotas distintas.",
+      "fontes": [
+        {
+          "titulo": "Vignale et al. 2025, eLife",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11709435/",
+          "trecho": "this species has converged upon a different biochemical pathway compared to that of coffee and tea",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474558740/large.jpeg",
+          "alt": "Frutos maduros de erva-mate, redondos e vermelho-arroxeados, agrupados num ramo. O fundo é verde e desfocado.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/264108608"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A erva-mate tem cafeína como o café e o chá, mas chegou a ela por um caminho químico próprio.",
+          "resposta": "📚 Fonte: Vignale et al. 2025, eLife\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11709435/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 A erva-mate tem cafeína como o café e o chá, mas chegou a ela por um caminho químico próprio.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o que mostrou o genoma da planta, publicado em 2025. É um caso de evolução convergente: espécies diferentes que chegam ao mesmo resultado por rotas distintas.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o que mostrou o genoma da planta, publicado em 2025. É um caso de evolução convergente: espécies diferentes que chegam ao mesmo resultado por rotas distintas.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o que mostrou o genoma da planta, publicado em 2025. É um caso de evolução convergente: espécies diferentes que chegam ao mesmo resultado por rotas distintas.\n\n📚 Fontes:\nVignale et al. 2025, eLife: https://pmc.ncbi.nlm.nih.gov/articles/PMC11709435/\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-02",
+      "categoria": "curiosidade",
+      "curto": "No cultivo, a erva-mate fica com 3 a 5 metros. Na floresta, pode chegar a 30 metros de altura.",
+      "longo": "Na mata, o tronco adulto pode atingir 100 cm de diâmetro. A copa é baixa e densa, com folhagem verde-escura.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "quando cultivada, oscila de 3 a 5 m, mas na floresta, pode atingir até 30 m de altura",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465758487/large.jpeg",
+          "alt": "Ramos de erva-mate com muitas folhas verdes de borda serrilhada e cachos de frutos redondos ainda verdes.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/259458615"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No cultivo, a erva-mate fica com 3 a 5 metros. Na floresta, pode chegar a 30 metros de altura.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 No cultivo, a erva-mate fica com 3 a 5 metros. Na floresta, pode chegar a 30 metros de altura.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na mata, o tronco adulto pode atingir 100 cm de diâmetro. A copa é baixa e densa, com folhagem verde-escura.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na mata, o tronco adulto pode atingir 100 cm de diâmetro. A copa é baixa e densa, com folhagem verde-escura.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na mata, o tronco adulto pode atingir 100 cm de diâmetro. A copa é baixa e densa, com folhagem verde-escura.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-03",
+      "categoria": "reproducao",
+      "curto": "Existe erva-mate macho e erva-mate fêmea: cada árvore tem flores que funcionam só como um dos sexos.",
+      "longo": "Todas as flores têm estames e pistilos. Mas nas femininas os estames não funcionam, e nas masculinas o pistilo aborta.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "nas flores femininas os estames não funcionam e, nas masculinas, o pistilo aborta",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468422627/large.jpeg",
+          "alt": "Uma mão segura um ramo de erva-mate com folhas verde-escuras e frutos de várias cores, do verde-claro ao vermelho-escuro. Atrás, árvores e vegetação.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/260801833"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Existe erva-mate macho e erva-mate fêmea: cada árvore tem flores que funcionam só como um dos sexos.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 Existe erva-mate macho e erva-mate fêmea: cada árvore tem flores que funcionam só como um dos sexos.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Todas as flores têm estames e pistilos. Mas nas femininas os estames não funcionam, e nas masculinas o pistilo aborta.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Todas as flores têm estames e pistilos. Mas nas femininas os estames não funcionam, e nas masculinas o pistilo aborta.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Todas as flores têm estames e pistilos. Mas nas femininas os estames não funcionam, e nas masculinas o pistilo aborta.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-04",
+      "categoria": "papel-ecologico",
+      "curto": "Quem espalha as sementes da erva-mate são principalmente as aves, com destaque para os sabiás.",
+      "longo": "O fruto maduro fica roxo intenso e é muito consumido pelas aves do lugar.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "zoocórica, principalmente ornitocórica, notadamente pelos sabiás",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Embrapa Florestas – Comunicado Técnico 433 (2019)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1109008/1/CT4331636final13maio.pdf",
+          "trecho": "sendo intensamente consumidos pela avifauna local",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163778204/large.jpeg",
+          "alt": "Um ramo de erva-mate com folhas verdes e pequenos grupos de bolinhas verdes junto à base delas. Atrás, um tronco acinzentado.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/98377711"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem espalha as sementes da erva-mate são principalmente as aves, com destaque para os sabiás.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 Quem espalha as sementes da erva-mate são principalmente as aves, com destaque para os sabiás.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O fruto maduro fica roxo intenso e é muito consumido pelas aves do lugar.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O fruto maduro fica roxo intenso e é muito consumido pelas aves do lugar.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O fruto maduro fica roxo intenso e é muito consumido pelas aves do lugar.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\nEmbrapa Florestas – Comunicado Técnico 433 (2019): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1109008/1/CT4331636final13maio.pdf\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-05",
+      "categoria": "cultura",
+      "curto": "A palavra \"mate\" vem do quíchua \"mati\", que quer dizer cuia, cabaça.",
+      "longo": "O nome do recipiente passou para a bebida. O uso da cuia e da bomba para tomar a erva em infusão é muito difundido até hoje.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "mate vem da palavra quíchua mati, que significa cuia, cabaça",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A passagem do nome do recipiente à bebida é leitura do trecho."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474558740/large.jpeg",
+          "alt": "Frutos maduros de erva-mate, redondos e vermelho-arroxeados, agrupados num ramo. O fundo é verde e desfocado.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/264108608"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A palavra \"mate\" vem do quíchua \"mati\", que quer dizer cuia, cabaça.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 A palavra \"mate\" vem do quíchua \"mati\", que quer dizer cuia, cabaça.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome do recipiente passou para a bebida. O uso da cuia e da bomba para tomar a erva em infusão é muito difundido até hoje.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome do recipiente passou para a bebida. O uso da cuia e da bomba para tomar a erva em infusão é muito difundido até hoje.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome do recipiente passou para a bebida. O uso da cuia e da bomba para tomar a erva em infusão é muito difundido até hoje.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-06",
+      "categoria": "reproducao",
+      "curto": "A semente da erva-mate leva de 6 a 8 meses para germinar, porque o fruto amadurece antes do embrião.",
+      "longo": "Quando o fruto está maduro, o embrião ainda é rudimentar. A casca dura em volta da semente também atrasa a germinação, que é baixa e desigual.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "as sementes necessitam de um período de 6 a 8 meses para germinar",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465758487/large.jpeg",
+          "alt": "Ramos de erva-mate com muitas folhas verdes de borda serrilhada e cachos de frutos redondos ainda verdes.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/259458615"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A semente da erva-mate leva de 6 a 8 meses para germinar, porque o fruto amadurece antes do embrião.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 A semente da erva-mate leva de 6 a 8 meses para germinar, porque o fruto amadurece antes do embrião.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando o fruto está maduro, o embrião ainda é rudimentar. A casca dura em volta da semente também atrasa a germinação, que é baixa e desigual.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando o fruto está maduro, o embrião ainda é rudimentar. A casca dura em volta da semente também atrasa a germinação, que é baixa e desigual.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando o fruto está maduro, o embrião ainda é rudimentar. A casca dura em volta da semente também atrasa a germinação, que é baixa e desigual.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-07",
+      "categoria": "habitat",
+      "curto": "A erva-mate é árvore típica da mata de araucárias, onde cresce associada ao pinheiro-do-paraná.",
+      "longo": "A planta é característica da Floresta Ombrófila Mista Montana. Também aparece, de forma rara, na Floresta Atlântica.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "sempre em associações nitidamente evoluídas com o pinheiro-do-paraná (Araucaria angustifolia)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468422627/large.jpeg",
+          "alt": "Uma mão segura um ramo de erva-mate com folhas verde-escuras e frutos de várias cores, do verde-claro ao vermelho-escuro. Atrás, árvores e vegetação.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/260801833"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A erva-mate é árvore típica da mata de araucárias, onde cresce associada ao pinheiro-do-paraná.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 A erva-mate é árvore típica da mata de araucárias, onde cresce associada ao pinheiro-do-paraná.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A planta é característica da Floresta Ombrófila Mista Montana. Também aparece, de forma rara, na Floresta Atlântica.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A planta é característica da Floresta Ombrófila Mista Montana. Também aparece, de forma rara, na Floresta Atlântica.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A planta é característica da Floresta Ombrófila Mista Montana. Também aparece, de forma rara, na Floresta Atlântica.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-08",
+      "categoria": "cultura",
+      "curto": "Em 1592, colonizadores encontraram guaranis levando em sacolinhas uma erva moída que chamavam de \"caá\".",
+      "longo": "Ela era tomada como bebida ou mastigada. É desse encontro que a Embrapa data a difusão da erva-mate como bebida.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "uma erva moída que chamavam de ‘caá’ e que era consumida em forma de bebida ou mastigada",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163778204/large.jpeg",
+          "alt": "Um ramo de erva-mate com folhas verdes e pequenos grupos de bolinhas verdes junto à base delas. Atrás, um tronco acinzentado.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/98377711"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 1592, colonizadores encontraram guaranis levando em sacolinhas uma erva moída que chamavam de \"caá\".",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 Em 1592, colonizadores encontraram guaranis levando em sacolinhas uma erva moída que chamavam de \"caá\".",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela era tomada como bebida ou mastigada. É desse encontro que a Embrapa data a difusão da erva-mate como bebida.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela era tomada como bebida ou mastigada. É desse encontro que a Embrapa data a difusão da erva-mate como bebida.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela era tomada como bebida ou mastigada. É desse encontro que a Embrapa data a difusão da erva-mate como bebida.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-09",
+      "categoria": "habitat",
+      "curto": "A erva-mate aguenta frio forte: há registro de 11,6 °C negativos em Xanxerê (SC), dentro da sua área natural.",
+      "longo": "Nas regiões onde ela ocorre, a média é de 0 a 30 geadas por ano. O máximo registrado foi de 81.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "Temperatura mínima absoluta: -11,6ºC (Xanxerê, SC)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474558740/large.jpeg",
+          "alt": "Frutos maduros de erva-mate, redondos e vermelho-arroxeados, agrupados num ramo. O fundo é verde e desfocado.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/264108608"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A erva-mate aguenta frio forte: há registro de 11,6 °C negativos em Xanxerê (SC), dentro da sua área natural.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 A erva-mate aguenta frio forte: há registro de 11,6 °C negativos em Xanxerê (SC), dentro da sua área natural.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas regiões onde ela ocorre, a média é de 0 a 30 geadas por ano. O máximo registrado foi de 81.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas regiões onde ela ocorre, a média é de 0 a 30 geadas por ano. O máximo registrado foi de 81.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas regiões onde ela ocorre, a média é de 0 a 30 geadas por ano. O máximo registrado foi de 81.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-10",
+      "categoria": "ciencia",
+      "curto": "A erva-mate se chama Ilex paraguariensis, mas o exemplar que a apresentou à ciência é de Curitiba.",
+      "longo": "O botânico francês Auguste de Saint-Hilaire coletou a planta em 1820. Ela era conhecida na época como \"erva-do-paraguai\", daí o nome científico.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "coletou o exemplar tipo em Curitiba, PR, em 1820",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465758487/large.jpeg",
+          "alt": "Ramos de erva-mate com muitas folhas verdes de borda serrilhada e cachos de frutos redondos ainda verdes.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/259458615"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A erva-mate se chama Ilex paraguariensis, mas o exemplar que a apresentou à ciência é de Curitiba.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 A erva-mate se chama Ilex paraguariensis, mas o exemplar que a apresentou à ciência é de Curitiba.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O botânico francês Auguste de Saint-Hilaire coletou a planta em 1820. Ela era conhecida na época como \"erva-do-paraguai\", daí o nome científico.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O botânico francês Auguste de Saint-Hilaire coletou a planta em 1820. Ela era conhecida na época como \"erva-do-paraguai\", daí o nome científico.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O botânico francês Auguste de Saint-Hilaire coletou a planta em 1820. Ela era conhecida na época como \"erva-do-paraguai\", daí o nome científico.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-11",
+      "categoria": "ciencia",
+      "curto": "O genoma da erva-mate tem mais de 53 mil genes que codificam proteínas.",
+      "longo": "Uma das razões do tamanho é que um antepassado do gênero Ilex duplicou o genoma inteiro, no começo da evolução do grupo.",
+      "fontes": [
+        {
+          "titulo": "Vignale et al. 2025, eLife",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11709435/",
+          "trecho": "contains 53,390 protein-coding genes",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Vignale et al. 2025, eLife",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11709435/",
+          "trecho": "partly due to a whole-genome duplication (Ip-α) during the early evolutionary history of Ilex",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468422627/large.jpeg",
+          "alt": "Uma mão segura um ramo de erva-mate com folhas verde-escuras e frutos de várias cores, do verde-claro ao vermelho-escuro. Atrás, árvores e vegetação.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/260801833"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O genoma da erva-mate tem mais de 53 mil genes que codificam proteínas.",
+          "resposta": "📚 Fonte: Vignale et al. 2025, eLife\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11709435/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 O genoma da erva-mate tem mais de 53 mil genes que codificam proteínas.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma das razões do tamanho é que um antepassado do gênero Ilex duplicou o genoma inteiro, no começo da evolução do grupo.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma das razões do tamanho é que um antepassado do gênero Ilex duplicou o genoma inteiro, no começo da evolução do grupo.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma das razões do tamanho é que um antepassado do gênero Ilex duplicou o genoma inteiro, no começo da evolução do grupo.\n\n📚 Fontes:\nVignale et al. 2025, eLife: https://pmc.ncbi.nlm.nih.gov/articles/PMC11709435/\nVignale et al. 2025, eLife: https://pmc.ncbi.nlm.nih.gov/articles/PMC11709435/\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-12",
+      "categoria": "curiosidade",
+      "curto": "Um quilo de sementes de erva-mate pode ter mais de 150 mil unidades.",
+      "longo": "A contagem vai de 110 mil a 155.198 sementes por quilo. Cada fruto tem, em média, quatro sementes.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "Número de sementes por quilo: 110 mil a 155.198",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Embrapa Florestas – Comunicado Técnico 433 (2019)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1109008/1/CT4331636final13maio.pdf",
+          "trecho": "tando em média quatro sementes",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163778204/large.jpeg",
+          "alt": "Um ramo de erva-mate com folhas verdes e pequenos grupos de bolinhas verdes junto à base delas. Atrás, um tronco acinzentado.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/98377711"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Um quilo de sementes de erva-mate pode ter mais de 150 mil unidades.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 Um quilo de sementes de erva-mate pode ter mais de 150 mil unidades.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A contagem vai de 110 mil a 155.198 sementes por quilo. Cada fruto tem, em média, quatro sementes.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A contagem vai de 110 mil a 155.198 sementes por quilo. Cada fruto tem, em média, quatro sementes.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A contagem vai de 110 mil a 155.198 sementes por quilo. Cada fruto tem, em média, quatro sementes.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\nEmbrapa Florestas – Comunicado Técnico 433 (2019): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1109008/1/CT4331636final13maio.pdf\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-13",
+      "categoria": "papel-ecologico",
+      "curto": "Existe um inseto específico da erva-mate, a ampola-da-erva-mate, que deforma os brotos e as folhas dela.",
+      "longo": "O nome científico dele é Gyropsylla spegazziniana. Está entre as principais pragas da erva-mate cultivada.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "Inseto especifico da erva-mate, causando deformação nos brotos e nas folhas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474558740/large.jpeg",
+          "alt": "Frutos maduros de erva-mate, redondos e vermelho-arroxeados, agrupados num ramo. O fundo é verde e desfocado.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/264108608"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Existe um inseto específico da erva-mate, a ampola-da-erva-mate, que deforma os brotos e as folhas dela.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 Existe um inseto específico da erva-mate, a ampola-da-erva-mate, que deforma os brotos e as folhas dela.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico dele é Gyropsylla spegazziniana. Está entre as principais pragas da erva-mate cultivada.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico dele é Gyropsylla spegazziniana. Está entre as principais pragas da erva-mate cultivada.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico dele é Gyropsylla spegazziniana. Está entre as principais pragas da erva-mate cultivada.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-14",
+      "categoria": "cultura",
+      "curto": "O mate é a terceira infusão com cafeína mais consumida no mundo.",
+      "longo": "A bebida é feita com as folhas e os ramos secos da erva-mate. No Brasil, também é conhecida como chimarrão.",
+      "fontes": [
+        {
+          "titulo": "Vignale et al. 2025, eLife",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11709435/",
+          "trecho": "mate, the third-most widely consumed caffeine-containing infusion worldwide",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465758487/large.jpeg",
+          "alt": "Ramos de erva-mate com muitas folhas verdes de borda serrilhada e cachos de frutos redondos ainda verdes.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/259458615"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O mate é a terceira infusão com cafeína mais consumida no mundo.",
+          "resposta": "📚 Fonte: Vignale et al. 2025, eLife\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11709435/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 O mate é a terceira infusão com cafeína mais consumida no mundo.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A bebida é feita com as folhas e os ramos secos da erva-mate. No Brasil, também é conhecida como chimarrão.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A bebida é feita com as folhas e os ramos secos da erva-mate. No Brasil, também é conhecida como chimarrão.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A bebida é feita com as folhas e os ramos secos da erva-mate. No Brasil, também é conhecida como chimarrão.\n\n📚 Fontes:\nVignale et al. 2025, eLife: https://pmc.ncbi.nlm.nih.gov/articles/PMC11709435/\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-15",
+      "categoria": "curiosidade",
+      "curto": "Num estudo no Paraná, as árvores fêmeas de erva-mate deram 15% mais folhas que os machos.",
+      "longo": "A comparação foi feita com árvores de 5 anos e 8 meses. Nelas havia oito machos para cada cinco fêmeas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "15,1% a mais de massa foliar que as masculinas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468422627/large.jpeg",
+          "alt": "Uma mão segura um ramo de erva-mate com folhas verde-escuras e frutos de várias cores, do verde-claro ao vermelho-escuro. Atrás, árvores e vegetação.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/260801833"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Paraná, as árvores fêmeas de erva-mate deram 15% mais folhas que os machos.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 Num estudo no Paraná, as árvores fêmeas de erva-mate deram 15% mais folhas que os machos.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação foi feita com árvores de 5 anos e 8 meses. Nelas havia oito machos para cada cinco fêmeas.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação foi feita com árvores de 5 anos e 8 meses. Nelas havia oito machos para cada cinco fêmeas.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A comparação foi feita com árvores de 5 anos e 8 meses. Nelas havia oito machos para cada cinco fêmeas.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-16",
+      "categoria": "aparencia",
+      "curto": "O fruto da erva-mate muda de cor ao amadurecer: vai do verde-claro ao roxo intenso.",
+      "longo": "O roxo mais forte aparece na fase final e tem relação com a dispersão das sementes pelos animais.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Florestas – Comunicado Técnico 433 (2019)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1109008/1/CT4331636final13maio.pdf",
+          "trecho": "até a maturação completa que se caracteriza pela coloração roxa intensa",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163778204/large.jpeg",
+          "alt": "Um ramo de erva-mate com folhas verdes e pequenos grupos de bolinhas verdes junto à base delas. Atrás, um tronco acinzentado.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/98377711"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O fruto da erva-mate muda de cor ao amadurecer: vai do verde-claro ao roxo intenso.",
+          "resposta": "📚 Fonte: Embrapa Florestas – Comunicado Técnico 433 (2019)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1109008/1/CT4331636final13maio.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 O fruto da erva-mate muda de cor ao amadurecer: vai do verde-claro ao roxo intenso.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O roxo mais forte aparece na fase final e tem relação com a dispersão das sementes pelos animais.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O roxo mais forte aparece na fase final e tem relação com a dispersão das sementes pelos animais.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O roxo mais forte aparece na fase final e tem relação com a dispersão das sementes pelos animais.\n\n📚 Fontes:\nEmbrapa Florestas – Comunicado Técnico 433 (2019): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1109008/1/CT4331636final13maio.pdf\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-17",
+      "categoria": "cultura",
+      "curto": "Há ervais no Paraná e em Mato Grosso do Sul com mais de cem anos de colheita de folhas.",
+      "longo": "Depois do corte, a árvore rebrota da touça. Segundo a Embrapa, ela pode produzir folhas indefinidamente.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "Há notícias de ervais com mais de cem anos de manejo",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474558740/large.jpeg",
+          "alt": "Frutos maduros de erva-mate, redondos e vermelho-arroxeados, agrupados num ramo. O fundo é verde e desfocado.\n\nFoto: William G. Borges (CC BY), via iNaturalist: https://www.inaturalist.org/observations/264108608"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Há ervais no Paraná e em Mato Grosso do Sul com mais de cem anos de colheita de folhas.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 William G. Borges (CC BY)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 Há ervais no Paraná e em Mato Grosso do Sul com mais de cem anos de colheita de folhas.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois do corte, a árvore rebrota da touça. Segundo a Embrapa, ela pode produzir folhas indefinidamente.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois do corte, a árvore rebrota da touça. Segundo a Embrapa, ela pode produzir folhas indefinidamente.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois do corte, a árvore rebrota da touça. Segundo a Embrapa, ela pode produzir folhas indefinidamente.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n📷 William G. Borges (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-18",
+      "categoria": "ciencia",
+      "curto": "As folhas novas da erva-mate têm mais cafeína que as velhas: até 2,2%.",
+      "longo": "O teor diminui nas folhas adultas. Já o gosto adstringente da bebida vem principalmente dos taninos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas Brasileiras (Carvalho)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf",
+          "trecho": "até 2,2% nas folhas novas, diminuindo nas folhas adultas e mais velhas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465758487/large.jpeg",
+          "alt": "Ramos de erva-mate com muitas folhas verdes de borda serrilhada e cachos de frutos redondos ainda verdes.\n\nFoto: Jhonatan Matheus (CC BY), via iNaturalist: https://www.inaturalist.org/observations/259458615"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As folhas novas da erva-mate têm mais cafeína que as velhas: até 2,2%.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas Brasileiras (Carvalho)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Jhonatan Matheus (CC BY)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 As folhas novas da erva-mate têm mais cafeína que as velhas: até 2,2%.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O teor diminui nas folhas adultas. Já o gosto adstringente da bebida vem principalmente dos taninos.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O teor diminui nas folhas adultas. Já o gosto adstringente da bebida vem principalmente dos taninos.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O teor diminui nas folhas adultas. Já o gosto adstringente da bebida vem principalmente dos taninos.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas Brasileiras (Carvalho): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139739/1/Especies-Arboreas-Brasileiras-vol-1-Erva-Mate.pdf\n📷 Jhonatan Matheus (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-19",
+      "categoria": "conservacao",
+      "curto": "Da mata de araucárias original, lar da erva-mate, resta só 1% na região dos ervais sombreados do Paraná.",
+      "longo": "Ali, a erva-mate é cultivada à sombra da floresta, junto com mais de 100 espécies de plantas. Em 2025, a FAO reconheceu esse sistema como patrimônio agrícola mundial.",
+      "fontes": [
+        {
+          "titulo": "FAO – GIAHS, erva-mate no Paraná",
+          "url": "https://www.fao.org/giahs/giahs-around-the-world/brazil-erva-mate/en",
+          "trecho": "only 1% of the original Araucaria Forest remains",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "FAO – GIAHS, erva-mate no Paraná",
+          "url": "https://www.fao.org/giahs/giahs-around-the-world/brazil-erva-mate/en",
+          "trecho": "Over 100 plant species coexist with erva-mate",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468422627/large.jpeg",
+          "alt": "Uma mão segura um ramo de erva-mate com folhas verde-escuras e frutos de várias cores, do verde-claro ao vermelho-escuro. Atrás, árvores e vegetação.\n\nFoto: Lucas Rodrigues (CC0), via iNaturalist: https://www.inaturalist.org/observations/260801833"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Da mata de araucárias original, lar da erva-mate, resta só 1% na região dos ervais sombreados do Paraná.",
+          "resposta": "📚 Fonte: FAO – GIAHS, erva-mate no Paraná\nhttps://www.fao.org/giahs/giahs-around-the-world/brazil-erva-mate/en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Lucas Rodrigues (CC0)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 Da mata de araucárias original, lar da erva-mate, resta só 1% na região dos ervais sombreados do Paraná.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali, a erva-mate é cultivada à sombra da floresta, junto com mais de 100 espécies de plantas. Em 2025, a FAO reconheceu esse sistema como patrimônio agrícola mundial.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali, a erva-mate é cultivada à sombra da floresta, junto com mais de 100 espécies de plantas. Em 2025, a FAO reconheceu esse sistema como patrimônio agrícola mundial.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ali, a erva-mate é cultivada à sombra da floresta, junto com mais de 100 espécies de plantas. Em 2025, a FAO reconheceu esse sistema como patrimônio agrícola mundial.\n\n📚 Fontes:\nFAO – GIAHS, erva-mate no Paraná: https://www.fao.org/giahs/giahs-around-the-world/brazil-erva-mate/en\nFAO – GIAHS, erva-mate no Paraná: https://www.fao.org/giahs/giahs-around-the-world/brazil-erva-mate/en\n📷 Lucas Rodrigues (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "erva-mate-20",
+      "categoria": "conservacao",
+      "curto": "Desmatamento e monoculturas ameaçam as florestas do Paraná onde se cultiva erva-mate à sombra.",
+      "longo": "A prática é herança dos povos Guarani e Kaingang. Muitos pequenos produtores também enfrentam preços baixos e pouco apoio.",
+      "fontes": [
+        {
+          "titulo": "ONU Brasil (21/05/2025)",
+          "url": "https://brasil.un.org/pt-br/294746-sistema-tradicional-da-erva-mate-no-paran%C3%A1-%C3%A9-reconhecido-como-sistema-importante-do",
+          "trecho": "o desmatamento, a mudança no uso da terra e o avanço das monoculturas ameaçam as paisagens florestais",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte aberta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163778204/large.jpeg",
+          "alt": "Um ramo de erva-mate com folhas verdes e pequenos grupos de bolinhas verdes junto à base delas. Atrás, um tronco acinzentado.\n\nFoto: Kahio Tiberio Mazon (CC0), via iNaturalist: https://www.inaturalist.org/observations/98377711"
+        },
+        "bluesky": {
+          "principal": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Desmatamento e monoculturas ameaçam as florestas do Paraná onde se cultiva erva-mate à sombra.",
+          "resposta": "📚 Fonte: ONU Brasil (21/05/2025)\nhttps://brasil.un.org/pt-br/294746-sistema-tradicional-da-erva-mate-no-paran%C3%A1-%C3%A9-reconhecido-como-sistema-importante-do\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/193722\n📷 Kahio Tiberio Mazon (CC0)"
+        },
+        "x": "🌿 Erva-mate (Ilex paraguariensis)\n\n💡 Desmatamento e monoculturas ameaçam as florestas do Paraná onde se cultiva erva-mate à sombra.",
+        "threads": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A prática é herança dos povos Guarani e Kaingang. Muitos pequenos produtores também enfrentam preços baixos e pouco apoio.",
+        "mastodon": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A prática é herança dos povos Guarani e Kaingang. Muitos pequenos produtores também enfrentam preços baixos e pouco apoio.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Erva-mate\n🔬 Ilex paraguariensis\n🌳 Mata Atlântica · Cerrado · Caatinga · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A prática é herança dos povos Guarani e Kaingang. Muitos pequenos produtores também enfrentam preços baixos e pouco apoio.\n\n📚 Fontes:\nONU Brasil (21/05/2025): https://brasil.un.org/pt-br/294746-sistema-tradicional-da-erva-mate-no-paran%C3%A1-%C3%A9-reconhecido-como-sistema-importante-do\n📷 Kahio Tiberio Mazon (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "ids": {
+    "jbrj": "4904",
+    "inaturalist": 193722,
+    "wikidata": "Q117068"
+  }
+}

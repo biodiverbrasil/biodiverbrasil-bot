@@ -1,0 +1,872 @@
+{
+  "id": "salamanta-da-caatinga",
+  "nome": "salamanta-da-caatinga",
+  "artigo": "a",
+  "cientifico": "Epicrates assisi",
+  "grupo": "reptil",
+  "emoji": "🐍",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "salamanta",
+    "cobra-arco-íris",
+    "jiboia-arco-íris"
+  ],
+  "biomas": [
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "LC (avaliação de 2013) na cópia local da lista do ICMBio no SiBBr (fontes/sibbr-cache/drt1572557301581.json). Não consta da Portaria GM/MMA 1.704/2026 (fauna terrestre ameaçada): busca por 'Epicrates' no texto extraído, 0 ocorrências em 23/12/2026. Biomas e endemismo: Nogueira et al. 2019 (endêmica do Brasil, ampla na Caatinga, com registros marginais no nordeste do Cerrado e da Mata Atlântica). Não confundir com a salamanta da Amazônia (Epicrates cenchria), que já tem arquivo próprio (salamanta.json)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442604854/large.jpeg",
+      "autor": "Gustavo Sandres",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/247778550",
+      "largura": 2048,
+      "altura": 1369,
+      "descricao": "Serpente de corpo grosso e escamas marrom-alaranjadas brilhantes, com reflexos roxos no pescoço. A cabeça está de frente, apoiada no chão de terra e folhas secas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333354449/large.jpeg",
+      "autor": "Antonio Nonato",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/190198533",
+      "largura": 2048,
+      "altura": 1719,
+      "descricao": "Serpente marrom enrolada entre galhos finos e um tronco. A cabeça aparece de lado, com o olho escuro e uma linha de escamas claras na boca."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482956161/large.jpeg",
+      "autor": "Carlos Henrique",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/268665191",
+      "largura": 1152,
+      "altura": 2048,
+      "descricao": "Serpente fina, marrom-escura, com manchas claras arredondadas nas costas. Ela está sobre a terra, encostada em uma parede, perto de raízes soltas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "salamanta-da-caatinga-01",
+      "categoria": "aparencia",
+      "curto": "As escamas da salamanta-da-caatinga têm brilho de arco-íris, que aparece quando o sol bate nelas.",
+      "longo": "Um estudo sobre répteis da Caatinga diz que essa iridescência separa a espécie de todas as outras serpentes do bioma.",
+      "fontes": [
+        {
+          "titulo": "Batista et al. 2021 – Acta Veterinaria Brasilica",
+          "url": "https://periodicos.ufersa.edu.br/acta/article/download/10147/10787/66030",
+          "trecho": "it draws attention due to its iridescent-color scales when exposed to sunlight",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Alves et al. 2012 – répteis caçados na Caatinga",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3480920/",
+          "trecho": "The iridescence distinguishes this species for all others in Caatinga domain",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Batista et al. 2021 – Acta Veterinaria Brasilica; Alves et al. 2012 – répteis caçados na Caatinga."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442604854/large.jpeg",
+          "alt": "Serpente de corpo grosso e escamas marrom-alaranjadas brilhantes, com reflexos roxos no pescoço. A cabeça está de frente, apoiada no chão de terra e folhas secas.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/247778550"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As escamas da salamanta-da-caatinga têm brilho de arco-íris, que aparece quando o sol bate nelas.",
+          "resposta": "📚 Fonte: Batista et al. 2021 – Acta Veterinaria Brasilica\nhttps://periodicos.ufersa.edu.br/acta/article/download/10147/10787/66030\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 As escamas da salamanta-da-caatinga têm brilho de arco-íris, que aparece quando o sol bate nelas.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo sobre répteis da Caatinga diz que essa iridescência separa a espécie de todas as outras serpentes do bioma.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo sobre répteis da Caatinga diz que essa iridescência separa a espécie de todas as outras serpentes do bioma.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo sobre répteis da Caatinga diz que essa iridescência separa a espécie de todas as outras serpentes do bioma.\n\n📚 Fontes:\nBatista et al. 2021 – Acta Veterinaria Brasilica: https://periodicos.ufersa.edu.br/acta/article/download/10147/10787/66030\nAlves et al. 2012 – répteis caçados na Caatinga: https://pmc.ncbi.nlm.nih.gov/articles/PMC3480920/\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-02",
+      "categoria": "comportamento",
+      "curto": "Dois machos de salamanta-da-caatinga podem disputar no corpo a corpo, entrelaçados, sem dar uma única mordida.",
+      "longo": "O combate foi visto em cativeiro, na Paraíba, e durou 8 minutos. Eles ergueram a cabeça e enrolaram os corpos. O vencedor foi o maior dos dois.",
+      "fontes": [
+        {
+          "titulo": "Guedes, Guedes & Almeida-Santos 2019 – Phyllomedusa",
+          "url": "https://revistas.usp.br/phyllo/article/view/159088",
+          "trecho": "The combat ended at 23:25 h and was 8 min long",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Guedes, Guedes & Almeida-Santos 2019 – Phyllomedusa",
+          "url": "https://revistas.usp.br/phyllo/article/view/159088",
+          "trecho": "we did not record any bite during the MMF",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Guedes, Guedes & Almeida-Santos 2019 – Phyllomedusa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333354449/large.jpeg",
+          "alt": "Serpente marrom enrolada entre galhos finos e um tronco. A cabeça aparece de lado, com o olho escuro e uma linha de escamas claras na boca.\n\nFoto: Antonio Nonato (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190198533"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Dois machos de salamanta-da-caatinga podem disputar no corpo a corpo, entrelaçados, sem dar uma única mordida.",
+          "resposta": "📚 Fonte: Guedes, Guedes & Almeida-Santos 2019 – Phyllomedusa\nhttps://revistas.usp.br/phyllo/article/view/159088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Antonio Nonato (CC BY)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 Dois machos de salamanta-da-caatinga podem disputar no corpo a corpo, entrelaçados, sem dar uma única mordida.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O combate foi visto em cativeiro, na Paraíba, e durou 8 minutos. Eles ergueram a cabeça e enrolaram os corpos. O vencedor foi o maior dos dois.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O combate foi visto em cativeiro, na Paraíba, e durou 8 minutos. Eles ergueram a cabeça e enrolaram os corpos. O vencedor foi o maior dos dois.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O combate foi visto em cativeiro, na Paraíba, e durou 8 minutos. Eles ergueram a cabeça e enrolaram os corpos. O vencedor foi o maior dos dois.\n\n📚 Fontes:\nGuedes, Guedes & Almeida-Santos 2019 – Phyllomedusa: https://revistas.usp.br/phyllo/article/view/159088\nGuedes, Guedes & Almeida-Santos 2019 – Phyllomedusa: https://revistas.usp.br/phyllo/article/view/159088\n📷 Antonio Nonato (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-03",
+      "categoria": "papel-ecologico",
+      "curto": "A salamanta-da-caatinga também é presa: uma jovem foi comida por outra serpente em Cabaceiras, na Paraíba.",
+      "longo": "Quem a comeu foi uma Philodryas nattereri, em abril de 2025, começando pela cauda. O caso chegou aos cientistas pelo iNaturalist, plataforma em que qualquer pessoa registra seres vivos.",
+      "fontes": [
+        {
+          "titulo": "Braga et al. 2026 – Caldasia",
+          "url": "https://revistas.unal.edu.co/index.php/cal/article/download/106392/97122/770824",
+          "trecho": "the prey was a juvenile Caatinga Rainbow Boa, Epicrates assisi Machado, 1944 (Fig. 1c-d), which was consumed starting from the tail",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Braga et al. 2026 – Caldasia."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482956161/large.jpeg",
+          "alt": "Serpente fina, marrom-escura, com manchas claras arredondadas nas costas. Ela está sobre a terra, encostada em uma parede, perto de raízes soltas.\n\nFoto: Carlos Henrique (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/268665191"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A salamanta-da-caatinga também é presa: uma jovem foi comida por outra serpente em Cabaceiras, na Paraíba.",
+          "resposta": "📚 Fonte: Braga et al. 2026 – Caldasia\nhttps://revistas.unal.edu.co/index.php/cal/article/download/106392/97122/770824\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Carlos Henrique (CC BY-SA)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 A salamanta-da-caatinga também é presa: uma jovem foi comida por outra serpente em Cabaceiras, na Paraíba.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem a comeu foi uma Philodryas nattereri, em abril de 2025, começando pela cauda. O caso chegou aos cientistas pelo iNaturalist, plataforma em que qualquer pessoa registra seres vivos.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem a comeu foi uma Philodryas nattereri, em abril de 2025, começando pela cauda. O caso chegou aos cientistas pelo iNaturalist, plataforma em que qualquer pessoa registra seres vivos.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem a comeu foi uma Philodryas nattereri, em abril de 2025, começando pela cauda. O caso chegou aos cientistas pelo iNaturalist, plataforma em que qualquer pessoa registra seres vivos.\n\n📚 Fontes:\nBraga et al. 2026 – Caldasia: https://revistas.unal.edu.co/index.php/cal/article/download/106392/97122/770824\n📷 Carlos Henrique (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-04",
+      "categoria": "ciencia",
+      "curto": "A salamanta-da-caatinga e suas parentes da América continental são mais próximas das sucuris que das Epicrates do Caribe.",
+      "longo": "O resultado vem de uma árvore de parentesco feita com DNA. O gênero das sucuris é o Eunectes.",
+      "fontes": [
+        {
+          "titulo": "Rivera et al. 2011 – PLoS One",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3166281/",
+          "trecho": "The clade grouping the continental Epicrates is the sister taxon of the genus Eunectes and not of the Caribbean Epicrates clade",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Rivera et al. 2011 – PLoS One."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442604854/large.jpeg",
+          "alt": "Serpente de corpo grosso e escamas marrom-alaranjadas brilhantes, com reflexos roxos no pescoço. A cabeça está de frente, apoiada no chão de terra e folhas secas.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/247778550"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A salamanta-da-caatinga e suas parentes da América continental são mais próximas das sucuris que das Epicrates do Caribe.",
+          "resposta": "📚 Fonte: Rivera et al. 2011 – PLoS One\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3166281/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 A salamanta-da-caatinga e suas parentes da América continental são mais próximas das sucuris que das Epicrates do Caribe.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O resultado vem de uma árvore de parentesco feita com DNA. O gênero das sucuris é o Eunectes.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O resultado vem de uma árvore de parentesco feita com DNA. O gênero das sucuris é o Eunectes.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O resultado vem de uma árvore de parentesco feita com DNA. O gênero das sucuris é o Eunectes.\n\n📚 Fontes:\nRivera et al. 2011 – PLoS One: https://pmc.ncbi.nlm.nih.gov/articles/PMC3166281/\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-05",
+      "categoria": "conservacao",
+      "curto": "A salamanta-da-caatinga não tem peçonha, mas muitas são mortas por serem confundidas com serpentes peçonhentas.",
+      "longo": "O alerta está em um estudo sobre a relação das pessoas com os répteis da Caatinga.",
+      "fontes": [
+        {
+          "titulo": "Alves et al. 2012 – répteis caçados na Caatinga",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3480920/",
+          "trecho": "This species is often killed due to being confused with poisonous serpents",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Batista et al. 2021 – Acta Veterinaria Brasilica",
+          "url": "https://periodicos.ufersa.edu.br/acta/article/download/10147/10787/66030",
+          "trecho": "It has aglyphous dentition, thus not being a venomous species",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Alves et al. 2012 – répteis caçados na Caatinga; Batista et al. 2021 – Acta Veterinaria Brasilica. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333354449/large.jpeg",
+          "alt": "Serpente marrom enrolada entre galhos finos e um tronco. A cabeça aparece de lado, com o olho escuro e uma linha de escamas claras na boca.\n\nFoto: Antonio Nonato (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190198533"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A salamanta-da-caatinga não tem peçonha, mas muitas são mortas por serem confundidas com serpentes peçonhentas.",
+          "resposta": "📚 Fonte: Alves et al. 2012 – répteis caçados na Caatinga\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3480920/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Antonio Nonato (CC BY)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 A salamanta-da-caatinga não tem peçonha, mas muitas são mortas por serem confundidas com serpentes peçonhentas.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta está em um estudo sobre a relação das pessoas com os répteis da Caatinga.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta está em um estudo sobre a relação das pessoas com os répteis da Caatinga.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta está em um estudo sobre a relação das pessoas com os répteis da Caatinga.\n\n📚 Fontes:\nAlves et al. 2012 – répteis caçados na Caatinga: https://pmc.ncbi.nlm.nih.gov/articles/PMC3480920/\nBatista et al. 2021 – Acta Veterinaria Brasilica: https://periodicos.ufersa.edu.br/acta/article/download/10147/10787/66030\n📷 Antonio Nonato (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-06",
+      "categoria": "reproducao",
+      "curto": "Uma fêmea de salamanta-da-caatinga comeu dois dos quatro ovos que não vingaram e poupou dois recém-nascidos.",
+      "longo": "Foi o primeiro registro desse comportamento na espécie. Ela também tentou engolir as bolsas amnióticas e a gema líquida.",
+      "fontes": [
+        {
+          "titulo": "Ramos et al. 2024 – Theriogenology Wild (AGRIS)",
+          "url": "https://agris.fao.org/search/es/records/675ad40c0ce2cede71d2899f",
+          "trecho": "A female E. assisi consumed two out of the four atretic eggs",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Ramos et al. 2024 – Theriogenology Wild (AGRIS)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482956161/large.jpeg",
+          "alt": "Serpente fina, marrom-escura, com manchas claras arredondadas nas costas. Ela está sobre a terra, encostada em uma parede, perto de raízes soltas.\n\nFoto: Carlos Henrique (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/268665191"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea de salamanta-da-caatinga comeu dois dos quatro ovos que não vingaram e poupou dois recém-nascidos.",
+          "resposta": "📚 Fonte: Ramos et al. 2024 – Theriogenology Wild (AGRIS)\nhttps://agris.fao.org/search/es/records/675ad40c0ce2cede71d2899f\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Carlos Henrique (CC BY-SA)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 Uma fêmea de salamanta-da-caatinga comeu dois dos quatro ovos que não vingaram e poupou dois recém-nascidos.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o primeiro registro desse comportamento na espécie. Ela também tentou engolir as bolsas amnióticas e a gema líquida.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o primeiro registro desse comportamento na espécie. Ela também tentou engolir as bolsas amnióticas e a gema líquida.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o primeiro registro desse comportamento na espécie. Ela também tentou engolir as bolsas amnióticas e a gema líquida.\n\n📚 Fontes:\nRamos et al. 2024 – Theriogenology Wild (AGRIS): https://agris.fao.org/search/es/records/675ad40c0ce2cede71d2899f\n📷 Carlos Henrique (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-07",
+      "categoria": "curiosidade",
+      "curto": "O \"assisi\" do nome científico da salamanta-da-caatinga homenageia um médico: Arlindo Raimundo de Assis.",
+      "longo": "Brasileiro e bacteriologista, ele viveu de 1896 a 1966.",
+      "fontes": [
+        {
+          "titulo": "The Reptile Database",
+          "url": "https://reptile-database.reptarium.cz/species?genus=Epicrates&species=assisi",
+          "trecho": "Named after Arlindo Raimundo de Assis (1896-1966), Brazilian physician and bacteriologist.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: The Reptile Database. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442604854/large.jpeg",
+          "alt": "Serpente de corpo grosso e escamas marrom-alaranjadas brilhantes, com reflexos roxos no pescoço. A cabeça está de frente, apoiada no chão de terra e folhas secas.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/247778550"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O \"assisi\" do nome científico da salamanta-da-caatinga homenageia um médico: Arlindo Raimundo de Assis.",
+          "resposta": "📚 Fonte: The Reptile Database\nhttps://reptile-database.reptarium.cz/species?genus=Epicrates&species=assisi\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 O \"assisi\" do nome científico da salamanta-da-caatinga homenageia um médico: Arlindo Raimundo de Assis.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Brasileiro e bacteriologista, ele viveu de 1896 a 1966.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Brasileiro e bacteriologista, ele viveu de 1896 a 1966.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Brasileiro e bacteriologista, ele viveu de 1896 a 1966.\n\n📚 Fontes:\nThe Reptile Database: https://reptile-database.reptarium.cz/species?genus=Epicrates&species=assisi\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-08",
+      "categoria": "alimentacao",
+      "curto": "O cardápio da salamanta-da-caatinga tem mamíferos, aves e lagartos.",
+      "longo": "Um estudo mais antigo, citado por outra pesquisa, também achou ovos na dieta da espécie.",
+      "fontes": [
+        {
+          "titulo": "França et al. 2020 – ZooKeys",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7746674/",
+          "trecho": "Epicrates assisi feeds on mammals, birds, and lizards.",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Mesquita et al. 2013 – Papéis Avulsos de Zoologia",
+          "url": "https://revistas.usp.br/paz/article/view/78882",
+          "trecho": "encontraram mamíferos, ovos e lagartos na dieta de E. assisi",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: França et al. 2020 – ZooKeys; Mesquita et al. 2013 – Papéis Avulsos de Zoologia. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333354449/large.jpeg",
+          "alt": "Serpente marrom enrolada entre galhos finos e um tronco. A cabeça aparece de lado, com o olho escuro e uma linha de escamas claras na boca.\n\nFoto: Antonio Nonato (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190198533"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio da salamanta-da-caatinga tem mamíferos, aves e lagartos.",
+          "resposta": "📚 Fonte: França et al. 2020 – ZooKeys\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC7746674/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Antonio Nonato (CC BY)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 O cardápio da salamanta-da-caatinga tem mamíferos, aves e lagartos.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo mais antigo, citado por outra pesquisa, também achou ovos na dieta da espécie.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo mais antigo, citado por outra pesquisa, também achou ovos na dieta da espécie.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo mais antigo, citado por outra pesquisa, também achou ovos na dieta da espécie.\n\n📚 Fontes:\nFrança et al. 2020 – ZooKeys: https://pmc.ncbi.nlm.nih.gov/articles/PMC7746674/\nMesquita et al. 2013 – Papéis Avulsos de Zoologia: https://revistas.usp.br/paz/article/view/78882\n📷 Antonio Nonato (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-09",
+      "categoria": "habitat",
+      "curto": "A salamanta-da-caatinga só existe no Brasil e vive em todos os tipos de vegetação da Caatinga.",
+      "longo": "Há também registros marginais no nordeste do Cerrado e na Mata Atlântica do Nordeste.",
+      "fontes": [
+        {
+          "titulo": "Nogueira et al. 2019 – Atlas das serpentes do Brasil",
+          "url": "https://tb.plazi.org/GgServer/html/03E938678E46D35C4DB2FCB9FEAFFBED",
+          "trecho": "Endemic to Brazil (Plt. 43A). Widespread in the Caatinga, with marginal records in the northeastern portion of the Cerrado and the northeastern Atlantic Forest",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Guedes et al. 2014 – Zootaxa",
+          "url": "https://tb.plazi.org/GgServer/html/465F3358FFD0FFC4FF09FDA3FE331049",
+          "trecho": "inhabits all phytophisiognomies of the Caatinga",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Nogueira et al. 2019 – Atlas das serpentes do Brasil; Guedes et al. 2014 – Zootaxa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482956161/large.jpeg",
+          "alt": "Serpente fina, marrom-escura, com manchas claras arredondadas nas costas. Ela está sobre a terra, encostada em uma parede, perto de raízes soltas.\n\nFoto: Carlos Henrique (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/268665191"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A salamanta-da-caatinga só existe no Brasil e vive em todos os tipos de vegetação da Caatinga.",
+          "resposta": "📚 Fonte: Nogueira et al. 2019 – Atlas das serpentes do Brasil\nhttps://tb.plazi.org/GgServer/html/03E938678E46D35C4DB2FCB9FEAFFBED\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Carlos Henrique (CC BY-SA)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 A salamanta-da-caatinga só existe no Brasil e vive em todos os tipos de vegetação da Caatinga.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Há também registros marginais no nordeste do Cerrado e na Mata Atlântica do Nordeste.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Há também registros marginais no nordeste do Cerrado e na Mata Atlântica do Nordeste.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Há também registros marginais no nordeste do Cerrado e na Mata Atlântica do Nordeste.\n\n📚 Fontes:\nNogueira et al. 2019 – Atlas das serpentes do Brasil: https://tb.plazi.org/GgServer/html/03E938678E46D35C4DB2FCB9FEAFFBED\nGuedes et al. 2014 – Zootaxa: https://tb.plazi.org/GgServer/html/465F3358FFD0FFC4FF09FDA3FE331049\n📷 Carlos Henrique (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-10",
+      "categoria": "comportamento",
+      "curto": "Quando se sente ameaçada, a salamanta-da-caatinga arma o corpo em \"S\", dá vários botes e solta mau cheiro pela cloaca.",
+      "longo": "A descrição é de um estudo feito com indivíduos jovens.",
+      "fontes": [
+        {
+          "titulo": "Mesquita et al. 2013 – Papéis Avulsos de Zoologia",
+          "url": "https://revistas.usp.br/paz/article/view/78882",
+          "trecho": "assume a postura de “S” e desfere botes em abundância ao ser confrontada",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Mesquita et al. 2013 – Papéis Avulsos de Zoologia. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442604854/large.jpeg",
+          "alt": "Serpente de corpo grosso e escamas marrom-alaranjadas brilhantes, com reflexos roxos no pescoço. A cabeça está de frente, apoiada no chão de terra e folhas secas.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/247778550"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando se sente ameaçada, a salamanta-da-caatinga arma o corpo em \"S\", dá vários botes e solta mau cheiro pela cloaca.",
+          "resposta": "📚 Fonte: Mesquita et al. 2013 – Papéis Avulsos de Zoologia\nhttps://revistas.usp.br/paz/article/view/78882\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 Quando se sente ameaçada, a salamanta-da-caatinga arma o corpo em \"S\", dá vários botes e solta mau cheiro pela cloaca.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição é de um estudo feito com indivíduos jovens.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição é de um estudo feito com indivíduos jovens.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição é de um estudo feito com indivíduos jovens.\n\n📚 Fontes:\nMesquita et al. 2013 – Papéis Avulsos de Zoologia: https://revistas.usp.br/paz/article/view/78882\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-11",
+      "categoria": "reproducao",
+      "curto": "Uma ninhada de salamanta-da-caatinga pode ter de 7 a 14 filhotes.",
+      "longo": "Eles nascem com cerca de 28,5 centímetros de corpo, sem contar a cauda.",
+      "fontes": [
+        {
+          "titulo": "França et al. 2020 – ZooKeys",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7746674/",
+          "trecho": "Its litter can range from 7 to 14 hatchlings",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Pizzatto & Marques 2007 – reprodução de boíneos",
+          "url": "https://ecoevo.com.br/publicacoes/pesquisadores/otavio_marques/2007_pizzatto_&_marques_reproduction_boinae_2007.pdf",
+          "trecho": "Newborn SVL ranged from 285 mm in Ep c. assisi and E. c. crassus to 685 mm in Eu. murinus",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: França et al. 2020 – ZooKeys; Pizzatto & Marques 2007 – reprodução de boíneos. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333354449/large.jpeg",
+          "alt": "Serpente marrom enrolada entre galhos finos e um tronco. A cabeça aparece de lado, com o olho escuro e uma linha de escamas claras na boca.\n\nFoto: Antonio Nonato (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190198533"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma ninhada de salamanta-da-caatinga pode ter de 7 a 14 filhotes.",
+          "resposta": "📚 Fonte: França et al. 2020 – ZooKeys\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC7746674/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Antonio Nonato (CC BY)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 Uma ninhada de salamanta-da-caatinga pode ter de 7 a 14 filhotes.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles nascem com cerca de 28,5 centímetros de corpo, sem contar a cauda.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles nascem com cerca de 28,5 centímetros de corpo, sem contar a cauda.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles nascem com cerca de 28,5 centímetros de corpo, sem contar a cauda.\n\n📚 Fontes:\nFrança et al. 2020 – ZooKeys: https://pmc.ncbi.nlm.nih.gov/articles/PMC7746674/\nPizzatto & Marques 2007 – reprodução de boíneos: https://ecoevo.com.br/publicacoes/pesquisadores/otavio_marques/2007_pizzatto_&_marques_reproduction_boinae_2007.pdf\n📷 Antonio Nonato (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-12",
+      "categoria": "ciencia",
+      "curto": "A salamanta-da-caatinga tem 36 cromossomos, contados pela primeira vez em um estudo de 2016.",
+      "longo": "O mesmo trabalho achou 36 cromossomos em jiboias e sucuris, e 40 na Corallus hortulanus, outra parente.",
+      "fontes": [
+        {
+          "titulo": "Viana et al. 2016 – PLoS One",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4975421/",
+          "trecho": "The three subspecies of Boa, two species of Eunectes and three species of Epicrates exhibit 2n = 36 chromosomes.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Viana et al. 2016 – PLoS One."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482956161/large.jpeg",
+          "alt": "Serpente fina, marrom-escura, com manchas claras arredondadas nas costas. Ela está sobre a terra, encostada em uma parede, perto de raízes soltas.\n\nFoto: Carlos Henrique (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/268665191"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A salamanta-da-caatinga tem 36 cromossomos, contados pela primeira vez em um estudo de 2016.",
+          "resposta": "📚 Fonte: Viana et al. 2016 – PLoS One\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4975421/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Carlos Henrique (CC BY-SA)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 A salamanta-da-caatinga tem 36 cromossomos, contados pela primeira vez em um estudo de 2016.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo trabalho achou 36 cromossomos em jiboias e sucuris, e 40 na Corallus hortulanus, outra parente.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo trabalho achou 36 cromossomos em jiboias e sucuris, e 40 na Corallus hortulanus, outra parente.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O mesmo trabalho achou 36 cromossomos em jiboias e sucuris, e 40 na Corallus hortulanus, outra parente.\n\n📚 Fontes:\nViana et al. 2016 – PLoS One: https://pmc.ncbi.nlm.nih.gov/articles/PMC4975421/\n📷 Carlos Henrique (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-13",
+      "categoria": "papel-ecologico",
+      "curto": "A salamanta-da-caatinga pode hospedar um carrapato que quase sempre se reproduz sem macho, o Amblyomma rotundatum.",
+      "longo": "O primeiro registro dele na espécie foi em uma fêmea de 16 anos, que vivia em um parque de João Pessoa.",
+      "fontes": [
+        {
+          "titulo": "Batista et al. 2021 – Acta Veterinaria Brasilica",
+          "url": "https://periodicos.ufersa.edu.br/acta/article/download/10147/10787/66030",
+          "trecho": "reproduces predominantly by parthenogenesis",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Batista et al. 2021 – Acta Veterinaria Brasilica."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442604854/large.jpeg",
+          "alt": "Serpente de corpo grosso e escamas marrom-alaranjadas brilhantes, com reflexos roxos no pescoço. A cabeça está de frente, apoiada no chão de terra e folhas secas.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/247778550"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A salamanta-da-caatinga pode hospedar um carrapato que quase sempre se reproduz sem macho, o Amblyomma rotundatum.",
+          "resposta": "📚 Fonte: Batista et al. 2021 – Acta Veterinaria Brasilica\nhttps://periodicos.ufersa.edu.br/acta/article/download/10147/10787/66030\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 A salamanta-da-caatinga pode hospedar um carrapato que quase sempre se reproduz sem macho, o Amblyomma rotundatum.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O primeiro registro dele na espécie foi em uma fêmea de 16 anos, que vivia em um parque de João Pessoa.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O primeiro registro dele na espécie foi em uma fêmea de 16 anos, que vivia em um parque de João Pessoa.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O primeiro registro dele na espécie foi em uma fêmea de 16 anos, que vivia em um parque de João Pessoa.\n\n📚 Fontes:\nBatista et al. 2021 – Acta Veterinaria Brasilica: https://periodicos.ufersa.edu.br/acta/article/download/10147/10787/66030\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-14",
+      "categoria": "comportamento",
+      "curto": "A salamanta-da-caatinga é mais ativa à noite e no início da manhã, e anda tanto no chão quanto nos galhos.",
+      "longo": "Pesquisadores a descrevem como semiarborícola, ou seja, que usa em parte as árvores.",
+      "fontes": [
+        {
+          "titulo": "Guedes et al. 2014 – Zootaxa",
+          "url": "https://tb.plazi.org/GgServer/html/465F3358FFD0FFC4FF09FDA3FE331049",
+          "trecho": "It has semi-arboreal habits, is nocturnal, and feeds on vertebrates",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Mesquita et al. 2013 – Papéis Avulsos de Zoologia",
+          "url": "https://revistas.usp.br/paz/article/view/78882",
+          "trecho": "atividade predominantemente noturna e no início da manhã",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Guedes et al. 2014 – Zootaxa; Mesquita et al. 2013 – Papéis Avulsos de Zoologia."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333354449/large.jpeg",
+          "alt": "Serpente marrom enrolada entre galhos finos e um tronco. A cabeça aparece de lado, com o olho escuro e uma linha de escamas claras na boca.\n\nFoto: Antonio Nonato (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190198533"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A salamanta-da-caatinga é mais ativa à noite e no início da manhã, e anda tanto no chão quanto nos galhos.",
+          "resposta": "📚 Fonte: Guedes et al. 2014 – Zootaxa\nhttps://tb.plazi.org/GgServer/html/465F3358FFD0FFC4FF09FDA3FE331049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Antonio Nonato (CC BY)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 A salamanta-da-caatinga é mais ativa à noite e no início da manhã, e anda tanto no chão quanto nos galhos.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores a descrevem como semiarborícola, ou seja, que usa em parte as árvores.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores a descrevem como semiarborícola, ou seja, que usa em parte as árvores.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores a descrevem como semiarborícola, ou seja, que usa em parte as árvores.\n\n📚 Fontes:\nGuedes et al. 2014 – Zootaxa: https://tb.plazi.org/GgServer/html/465F3358FFD0FFC4FF09FDA3FE331049\nMesquita et al. 2013 – Papéis Avulsos de Zoologia: https://revistas.usp.br/paz/article/view/78882\n📷 Antonio Nonato (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-15",
+      "categoria": "habitat",
+      "curto": "A salamanta-da-caatinga vive desde o nível do mar até 983 metros de altitude.",
+      "longo": "Na Paraíba, ela já foi encontrada em mata, brejos nordestinos, tabuleiros, restingas e até em áreas urbanas.",
+      "fontes": [
+        {
+          "titulo": "Guedes et al. 2014 – Zootaxa",
+          "url": "https://tb.plazi.org/GgServer/html/465F3358FFD0FFC4FF09FDA3FE331049",
+          "trecho": "It is distributed in areas from sea level to 983 m elevation",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "França et al. 2020 – ZooKeys",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7746674/",
+          "trecho": "being found in Forest, Brejos Nordestinos, Tabuleiros, Restingas and urban areas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Guedes et al. 2014 – Zootaxa; França et al. 2020 – ZooKeys."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482956161/large.jpeg",
+          "alt": "Serpente fina, marrom-escura, com manchas claras arredondadas nas costas. Ela está sobre a terra, encostada em uma parede, perto de raízes soltas.\n\nFoto: Carlos Henrique (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/268665191"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A salamanta-da-caatinga vive desde o nível do mar até 983 metros de altitude.",
+          "resposta": "📚 Fonte: Guedes et al. 2014 – Zootaxa\nhttps://tb.plazi.org/GgServer/html/465F3358FFD0FFC4FF09FDA3FE331049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Carlos Henrique (CC BY-SA)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 A salamanta-da-caatinga vive desde o nível do mar até 983 metros de altitude.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Paraíba, ela já foi encontrada em mata, brejos nordestinos, tabuleiros, restingas e até em áreas urbanas.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Paraíba, ela já foi encontrada em mata, brejos nordestinos, tabuleiros, restingas e até em áreas urbanas.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Paraíba, ela já foi encontrada em mata, brejos nordestinos, tabuleiros, restingas e até em áreas urbanas.\n\n📚 Fontes:\nGuedes et al. 2014 – Zootaxa: https://tb.plazi.org/GgServer/html/465F3358FFD0FFC4FF09FDA3FE331049\nFrança et al. 2020 – ZooKeys: https://pmc.ncbi.nlm.nih.gov/articles/PMC7746674/\n📷 Carlos Henrique (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-16",
+      "categoria": "reproducao",
+      "curto": "Uma fêmea de salamanta-da-caatinga foi cortejada por um segundo macho depois de acasalar com o vencedor da disputa.",
+      "longo": "Isso aconteceu em cativeiro, quando o macho dominante foi retirado. Para os autores, sugere que uma fêmea pode acasalar com mais de um macho.",
+      "fontes": [
+        {
+          "titulo": "Guedes, Guedes & Almeida-Santos 2019 – Phyllomedusa",
+          "url": "https://revistas.usp.br/phyllo/article/view/159088",
+          "trecho": "Male 1 was observed copulating with the female",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Guedes, Guedes & Almeida-Santos 2019 – Phyllomedusa",
+          "url": "https://revistas.usp.br/phyllo/article/view/159088",
+          "trecho": "Male 2 was seen courting the female",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Guedes, Guedes & Almeida-Santos 2019 – Phyllomedusa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442604854/large.jpeg",
+          "alt": "Serpente de corpo grosso e escamas marrom-alaranjadas brilhantes, com reflexos roxos no pescoço. A cabeça está de frente, apoiada no chão de terra e folhas secas.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/247778550"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea de salamanta-da-caatinga foi cortejada por um segundo macho depois de acasalar com o vencedor da disputa.",
+          "resposta": "📚 Fonte: Guedes, Guedes & Almeida-Santos 2019 – Phyllomedusa\nhttps://revistas.usp.br/phyllo/article/view/159088\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 Uma fêmea de salamanta-da-caatinga foi cortejada por um segundo macho depois de acasalar com o vencedor da disputa.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso aconteceu em cativeiro, quando o macho dominante foi retirado. Para os autores, sugere que uma fêmea pode acasalar com mais de um macho.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso aconteceu em cativeiro, quando o macho dominante foi retirado. Para os autores, sugere que uma fêmea pode acasalar com mais de um macho.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso aconteceu em cativeiro, quando o macho dominante foi retirado. Para os autores, sugere que uma fêmea pode acasalar com mais de um macho.\n\n📚 Fontes:\nGuedes, Guedes & Almeida-Santos 2019 – Phyllomedusa: https://revistas.usp.br/phyllo/article/view/159088\nGuedes, Guedes & Almeida-Santos 2019 – Phyllomedusa: https://revistas.usp.br/phyllo/article/view/159088\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-17",
+      "categoria": "aparencia",
+      "curto": "A salamanta-da-caatinga tem fossetas nos lábios, e isso ajuda a diferenciá-la da jiboia.",
+      "longo": "Na chave de identificação de um estudo sobre répteis da Caatinga, a jiboia aparece sem essas fossetas.",
+      "fontes": [
+        {
+          "titulo": "Alves et al. 2012 – répteis caçados na Caatinga",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3480920/",
+          "trecho": "presence of labial pits",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Alves et al. 2012 – répteis caçados na Caatinga."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333354449/large.jpeg",
+          "alt": "Serpente marrom enrolada entre galhos finos e um tronco. A cabeça aparece de lado, com o olho escuro e uma linha de escamas claras na boca.\n\nFoto: Antonio Nonato (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190198533"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A salamanta-da-caatinga tem fossetas nos lábios, e isso ajuda a diferenciá-la da jiboia.",
+          "resposta": "📚 Fonte: Alves et al. 2012 – répteis caçados na Caatinga\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3480920/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Antonio Nonato (CC BY)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 A salamanta-da-caatinga tem fossetas nos lábios, e isso ajuda a diferenciá-la da jiboia.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na chave de identificação de um estudo sobre répteis da Caatinga, a jiboia aparece sem essas fossetas.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na chave de identificação de um estudo sobre répteis da Caatinga, a jiboia aparece sem essas fossetas.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na chave de identificação de um estudo sobre répteis da Caatinga, a jiboia aparece sem essas fossetas.\n\n📚 Fontes:\nAlves et al. 2012 – répteis caçados na Caatinga: https://pmc.ncbi.nlm.nih.gov/articles/PMC3480920/\n📷 Antonio Nonato (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-18",
+      "categoria": "conservacao",
+      "curto": "O desmatamento pode ter aberto caminho para a salamanta-da-caatinga chegar à Mata Atlântica perto do litoral.",
+      "longo": "É uma hipótese dos pesquisadores: a espécie teria se espalhado para lá depois que a floresta foi derrubada.",
+      "fontes": [
+        {
+          "titulo": "Guedes et al. 2014 – Zootaxa",
+          "url": "https://tb.plazi.org/GgServer/html/465F3358FFD0FFC4FF09FDA3FE331049",
+          "trecho": "perhaps as a result of secondary dispersion due to the deforestation of these areas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Guedes et al. 2014 – Zootaxa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482956161/large.jpeg",
+          "alt": "Serpente fina, marrom-escura, com manchas claras arredondadas nas costas. Ela está sobre a terra, encostada em uma parede, perto de raízes soltas.\n\nFoto: Carlos Henrique (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/268665191"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O desmatamento pode ter aberto caminho para a salamanta-da-caatinga chegar à Mata Atlântica perto do litoral.",
+          "resposta": "📚 Fonte: Guedes et al. 2014 – Zootaxa\nhttps://tb.plazi.org/GgServer/html/465F3358FFD0FFC4FF09FDA3FE331049\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Carlos Henrique (CC BY-SA)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 O desmatamento pode ter aberto caminho para a salamanta-da-caatinga chegar à Mata Atlântica perto do litoral.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma hipótese dos pesquisadores: a espécie teria se espalhado para lá depois que a floresta foi derrubada.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma hipótese dos pesquisadores: a espécie teria se espalhado para lá depois que a floresta foi derrubada.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma hipótese dos pesquisadores: a espécie teria se espalhado para lá depois que a floresta foi derrubada.\n\n📚 Fontes:\nGuedes et al. 2014 – Zootaxa: https://tb.plazi.org/GgServer/html/465F3358FFD0FFC4FF09FDA3FE331049\n📷 Carlos Henrique (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-19",
+      "categoria": "cultura",
+      "curto": "Na tradição popular do semiárido, a gordura da salamanta-da-caatinga é usada contra reumatismo e dor de garganta.",
+      "longo": "O estudo registra o costume, não prova que funcione, e aqui não vai nenhuma recomendação de uso. A carne e o couro também aparecem entre os usos.",
+      "fontes": [
+        {
+          "titulo": "Alves et al. 2012 – répteis caçados na Caatinga",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3480920/",
+          "trecho": "its fat is important in popular medicine to treat rheumatism, pain in articulations, self-inflicted injuries and sore throat",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Alves et al. 2012 – répteis caçados na Caatinga."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442604854/large.jpeg",
+          "alt": "Serpente de corpo grosso e escamas marrom-alaranjadas brilhantes, com reflexos roxos no pescoço. A cabeça está de frente, apoiada no chão de terra e folhas secas.\n\nFoto: Gustavo Sandres (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/247778550"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na tradição popular do semiárido, a gordura da salamanta-da-caatinga é usada contra reumatismo e dor de garganta.",
+          "resposta": "📚 Fonte: Alves et al. 2012 – répteis caçados na Caatinga\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3480920/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Gustavo Sandres (CC BY-SA)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 Na tradição popular do semiárido, a gordura da salamanta-da-caatinga é usada contra reumatismo e dor de garganta.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo registra o costume, não prova que funcione, e aqui não vai nenhuma recomendação de uso. A carne e o couro também aparecem entre os usos.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo registra o costume, não prova que funcione, e aqui não vai nenhuma recomendação de uso. A carne e o couro também aparecem entre os usos.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo registra o costume, não prova que funcione, e aqui não vai nenhuma recomendação de uso. A carne e o couro também aparecem entre os usos.\n\n📚 Fontes:\nAlves et al. 2012 – répteis caçados na Caatinga: https://pmc.ncbi.nlm.nih.gov/articles/PMC3480920/\n📷 Gustavo Sandres (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    },
+    {
+      "id": "salamanta-da-caatinga-20",
+      "categoria": "recorde",
+      "curto": "Há registro de salamanta-da-caatinga com 1,42 metro de corpo, sem contar a cauda.",
+      "longo": "Outra fonte diz que a espécie pode chegar a dois metros de comprimento.",
+      "fontes": [
+        {
+          "titulo": "Mesquita et al. 2013 – Papéis Avulsos de Zoologia",
+          "url": "https://revistas.usp.br/paz/article/view/78882",
+          "trecho": "existem registros de indivíduos com CRC de até 1.420 mm",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Batista et al. 2021 – Acta Veterinaria Brasilica",
+          "url": "https://periodicos.ufersa.edu.br/acta/article/download/10147/10787/66030",
+          "trecho": "The species can reach up to two meters in length",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no texto ou resumo da fonte em 2026-12-23: Mesquita et al. 2013 – Papéis Avulsos de Zoologia; Batista et al. 2021 – Acta Veterinaria Brasilica."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333354449/large.jpeg",
+          "alt": "Serpente marrom enrolada entre galhos finos e um tronco. A cabeça aparece de lado, com o olho escuro e uma linha de escamas claras na boca.\n\nFoto: Antonio Nonato (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190198533"
+        },
+        "bluesky": {
+          "principal": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Há registro de salamanta-da-caatinga com 1,42 metro de corpo, sem contar a cauda.",
+          "resposta": "📚 Fonte: Mesquita et al. 2013 – Papéis Avulsos de Zoologia\nhttps://revistas.usp.br/paz/article/view/78882\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/32244\n📷 Antonio Nonato (CC BY)"
+        },
+        "x": "🐍 Salamanta-da-caatinga (Epicrates assisi)\n\n💡 Há registro de salamanta-da-caatinga com 1,42 metro de corpo, sem contar a cauda.",
+        "threads": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Outra fonte diz que a espécie pode chegar a dois metros de comprimento.",
+        "mastodon": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Outra fonte diz que a espécie pode chegar a dois metros de comprimento.\n\n#BiodiversidadeBrasileira #Répteis #Caatinga",
+        "instagram": "🐍 Salamanta-da-caatinga\n🔬 Epicrates assisi\n🌳 Caatinga · Cerrado · Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Outra fonte diz que a espécie pode chegar a dois metros de comprimento.\n\n📚 Fontes:\nMesquita et al. 2013 – Papéis Avulsos de Zoologia: https://revistas.usp.br/paz/article/view/78882\nBatista et al. 2021 – Acta Veterinaria Brasilica: https://periodicos.ufersa.edu.br/acta/article/download/10147/10787/66030\n📷 Antonio Nonato (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Répteis #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "inaturalist_taxon_id": 32244,
+  "ids": {
+    "jbrj": "30269",
+    "inaturalist": 32244,
+    "wikidata": "Q3055726"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 2,
+        "unidade": "kg",
+        "nota": "estimada por equação alométrica comprimento→massa (Feldman et al. 2016, equação de Boidae); não é pesagem",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 161,
+        "unidade": "cm",
+        "nota": "convertido de mm",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento_rostro_cloaca",
+        "valor": 148,
+        "unidade": "cm",
+        "nota": "convertido de mm",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 11.15,
+        "unidade": "ovos ou filhotes por ninhada",
+        "nota": "média da faixa 9.3–13 da fonte",
+        "fontes": [
+          {
+            "titulo": "SquamBase",
+            "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+            "licenca": "CC0 1.0 (Dryad/Zenodo)",
+            "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "carnívoro",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "arborícola, terrestre",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "SquamBase",
+          "url": "https://doi.org/10.5061/dryad.76hdr7t3b",
+          "licenca": "CC0 1.0 (Dryad/Zenodo)",
+          "versao": "1.0 (Dryad, 31/01/2024; cópia no Zenodo 10602503)"
+        }
+      ],
+      "nota": "categoria única da fonte (Diurnal/Nocturnal/Cathemeral/Crepuscular): falso = não é a principal",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

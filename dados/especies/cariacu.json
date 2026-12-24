@@ -1,0 +1,839 @@
+{
+  "id": "cariacu",
+  "nome": "cariacu",
+  "artigo": "o",
+  "cientifico": "Odocoileus virginianus",
+  "grupo": "mamifero",
+  "emoji": "🦌",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "veado-galheiro",
+    "veado-da-virgínia",
+    "veado-de-rabo-branco",
+    "veado-da-cauda-branca",
+    "caricau"
+  ],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "DD",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Dados Insuficientes (DD) na avaliação nacional de 2012, conferida na cópia local (fontes/sibbr-cache/drt1572557301581.json) em 23/12/2026. Não consta da Portaria MMA 1.704/2026 (busca por \"Odocoileus\" no texto). No Brasil há registros em Roraima, Pará, Amapá e Amazonas (Perini e Mota 2020). Boa parte dos estudos citados é da América do Norte, o que está dito em cada fato; as populações sul-americanas são geneticamente distintas."
+  },
+  "inaturalist_taxon_id": 42223,
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617452044/large.jpg",
+      "autor": "NINA WENÓLI",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/339420415",
+      "largura": 1024,
+      "altura": 819,
+      "descricao": "Cariacu em pé entre capins altos, olhando para a câmera. Tem o pelo castanho-claro, as orelhas grandes, a garganta branca e não tem chifres."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631949119/large.jpg",
+      "autor": "Whaldener Endo",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/346662869",
+      "largura": 2048,
+      "altura": 1219,
+      "descricao": "Cariacu de corpo inteiro num campo de capim, com arbustos ao fundo. Está de lado e vira a cabeça para a câmera."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "cariacu-01",
+      "categoria": "comportamento",
+      "curto": "Ao se assustar, o cariacu levanta a cauda e mostra o lado de baixo, todo branco.",
+      "longo": "O sinal ajuda a manter o grupo unido na fuga. Também pode avisar ao predador que ele já foi visto.",
+      "fontes": [
+        {
+          "titulo": "Animals 2024 (visão dos cervídeos)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10854973/",
+          "trecho": "white-tailed deer can selectively expose the white underside of their tails, known as tail flagging",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617452044/large.jpg",
+          "alt": "Cariacu em pé entre capins altos, olhando para a câmera. Tem o pelo castanho-claro, as orelhas grandes, a garganta branca e não tem chifres.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/339420415"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ao se assustar, o cariacu levanta a cauda e mostra o lado de baixo, todo branco.",
+          "resposta": "📚 Fonte: Animals 2024 (visão dos cervídeos)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10854973/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 Ao se assustar, o cariacu levanta a cauda e mostra o lado de baixo, todo branco.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O sinal ajuda a manter o grupo unido na fuga. Também pode avisar ao predador que ele já foi visto.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O sinal ajuda a manter o grupo unido na fuga. Também pode avisar ao predador que ele já foi visto.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O sinal ajuda a manter o grupo unido na fuga. Também pode avisar ao predador que ele já foi visto.\n\n📚 Fontes:\nAnimals 2024 (visão dos cervídeos): https://pmc.ncbi.nlm.nih.gov/articles/PMC10854973/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-02",
+      "categoria": "habitat",
+      "curto": "No Brasil, o cariacu vive só no Norte e evita a floresta densa.",
+      "longo": "Ele aparece em campinaranas, que são áreas abertas no meio da floresta amazônica, e também em matas mais secas e capoeiras.",
+      "fontes": [
+        {
+          "titulo": "Perini e Mota 2020, Mammalogy Notes",
+          "url": "https://doi.org/10.47603/mano.v6n2.168",
+          "trecho": "but also semideciduous forests, secondary growth and ecotones, avoiding dense forest",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631949119/large.jpg",
+          "alt": "Cariacu de corpo inteiro num campo de capim, com arbustos ao fundo. Está de lado e vira a cabeça para a câmera.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/346662869"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 No Brasil, o cariacu vive só no Norte e evita a floresta densa.",
+          "resposta": "📚 Fonte: Perini e Mota 2020, Mammalogy Notes\nhttps://doi.org/10.47603/mano.v6n2.168\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 No Brasil, o cariacu vive só no Norte e evita a floresta densa.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele aparece em campinaranas, que são áreas abertas no meio da floresta amazônica, e também em matas mais secas e capoeiras.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele aparece em campinaranas, que são áreas abertas no meio da floresta amazônica, e também em matas mais secas e capoeiras.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele aparece em campinaranas, que são áreas abertas no meio da floresta amazônica, e também em matas mais secas e capoeiras.\n\n📚 Fontes:\nPerini e Mota 2020, Mammalogy Notes: https://doi.org/10.47603/mano.v6n2.168\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-03",
+      "categoria": "curiosidade",
+      "curto": "Os olhos do cariacu são sensíveis até a parte da luz ultravioleta.",
+      "longo": "A sensibilidade a ondas curtas também foi encontrada nas renas. Os cervídeos têm ainda pupilas alongadas na horizontal, típicas de herbívoros que são presas.",
+      "fontes": [
+        {
+          "titulo": "Animals 2024 (visão dos cervídeos)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10854973/",
+          "trecho": "white-tailed deer are sensitive to short wavelengths extending into ultraviolet",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617452044/large.jpg",
+          "alt": "Cariacu em pé entre capins altos, olhando para a câmera. Tem o pelo castanho-claro, as orelhas grandes, a garganta branca e não tem chifres.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/339420415"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Os olhos do cariacu são sensíveis até a parte da luz ultravioleta.",
+          "resposta": "📚 Fonte: Animals 2024 (visão dos cervídeos)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10854973/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 Os olhos do cariacu são sensíveis até a parte da luz ultravioleta.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 A sensibilidade a ondas curtas também foi encontrada nas renas. Os cervídeos têm ainda pupilas alongadas na horizontal, típicas de herbívoros que são presas.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 A sensibilidade a ondas curtas também foi encontrada nas renas. Os cervídeos têm ainda pupilas alongadas na horizontal, típicas de herbívoros que são presas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 A sensibilidade a ondas curtas também foi encontrada nas renas. Os cervídeos têm ainda pupilas alongadas na horizontal, típicas de herbívoros que são presas.\n\n📚 Fontes:\nAnimals 2024 (visão dos cervídeos): https://pmc.ncbi.nlm.nih.gov/articles/PMC10854973/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-04",
+      "categoria": "reproducao",
+      "curto": "Para despistar predadores, a mãe cariacu come as fezes e a urina do filhote escondido.",
+      "longo": "O filhote fica deitado, com o pescoço esticado no chão, e segura tudo até ela voltar. Sem esses rastros, é mais difícil achá-lo.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Odocoileus virginianus)",
+          "url": "https://animaldiversity.org/accounts/Odocoileus_virginianus/",
+          "trecho": "she ingests whatever the fawn voids to deny predators any sign of the fawn",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631949119/large.jpg",
+          "alt": "Cariacu de corpo inteiro num campo de capim, com arbustos ao fundo. Está de lado e vira a cabeça para a câmera.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/346662869"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Para despistar predadores, a mãe cariacu come as fezes e a urina do filhote escondido.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Odocoileus virginianus)\nhttps://animaldiversity.org/accounts/Odocoileus_virginianus/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 Para despistar predadores, a mãe cariacu come as fezes e a urina do filhote escondido.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O filhote fica deitado, com o pescoço esticado no chão, e segura tudo até ela voltar. Sem esses rastros, é mais difícil achá-lo.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O filhote fica deitado, com o pescoço esticado no chão, e segura tudo até ela voltar. Sem esses rastros, é mais difícil achá-lo.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O filhote fica deitado, com o pescoço esticado no chão, e segura tudo até ela voltar. Sem esses rastros, é mais difícil achá-lo.\n\n📚 Fontes:\nAnimal Diversity Web (Odocoileus virginianus): https://animaldiversity.org/accounts/Odocoileus_virginianus/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-05",
+      "categoria": "ciencia",
+      "curto": "O soro do sangue do cariacu mata, em laboratório, a bactéria que causa a doença de Lyme.",
+      "longo": "O teste foi feito nos Estados Unidos. O resultado ajuda a entender por que esse veado não funciona como reservatório da bactéria.",
+      "fontes": [
+        {
+          "titulo": "Soro de veado e Borrelia burgdorferi, 2023",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10178931/",
+          "trecho": "we demonstrated that WTD serum effectively kills B. burgdorferi",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617452044/large.jpg",
+          "alt": "Cariacu em pé entre capins altos, olhando para a câmera. Tem o pelo castanho-claro, as orelhas grandes, a garganta branca e não tem chifres.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/339420415"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O soro do sangue do cariacu mata, em laboratório, a bactéria que causa a doença de Lyme.",
+          "resposta": "📚 Fonte: Soro de veado e Borrelia burgdorferi, 2023\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10178931/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 O soro do sangue do cariacu mata, em laboratório, a bactéria que causa a doença de Lyme.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O teste foi feito nos Estados Unidos. O resultado ajuda a entender por que esse veado não funciona como reservatório da bactéria.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O teste foi feito nos Estados Unidos. O resultado ajuda a entender por que esse veado não funciona como reservatório da bactéria.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O teste foi feito nos Estados Unidos. O resultado ajuda a entender por que esse veado não funciona como reservatório da bactéria.\n\n📚 Fontes:\nSoro de veado e Borrelia burgdorferi, 2023: https://pmc.ncbi.nlm.nih.gov/articles/PMC10178931/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-06",
+      "categoria": "recorde",
+      "curto": "O Amapá tem o primeiro registro brasileiro de cariacu ao sul da linha do Equador.",
+      "longo": "O animal é de Laranjal do Jari. O mesmo estudo, de 2020, registrou a espécie pela primeira vez no Amazonas, a partir de exemplares de museu.",
+      "fontes": [
+        {
+          "titulo": "Perini e Mota 2020, Mammalogy Notes",
+          "url": "https://doi.org/10.47603/mano.v6n2.168",
+          "trecho": "is the first record of O. virginianus below the equator line for Brazil",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631949119/large.jpg",
+          "alt": "Cariacu de corpo inteiro num campo de capim, com arbustos ao fundo. Está de lado e vira a cabeça para a câmera.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/346662869"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O Amapá tem o primeiro registro brasileiro de cariacu ao sul da linha do Equador.",
+          "resposta": "📚 Fonte: Perini e Mota 2020, Mammalogy Notes\nhttps://doi.org/10.47603/mano.v6n2.168\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 O Amapá tem o primeiro registro brasileiro de cariacu ao sul da linha do Equador.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O animal é de Laranjal do Jari. O mesmo estudo, de 2020, registrou a espécie pela primeira vez no Amazonas, a partir de exemplares de museu.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O animal é de Laranjal do Jari. O mesmo estudo, de 2020, registrou a espécie pela primeira vez no Amazonas, a partir de exemplares de museu.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O animal é de Laranjal do Jari. O mesmo estudo, de 2020, registrou a espécie pela primeira vez no Amazonas, a partir de exemplares de museu.\n\n📚 Fontes:\nPerini e Mota 2020, Mammalogy Notes: https://doi.org/10.47603/mano.v6n2.168\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-07",
+      "categoria": "comportamento",
+      "curto": "Nos Estados Unidos, as fêmeas ficaram 46% mais vigilantes quando havia filhotes por perto.",
+      "longo": "O dado veio de fotos de câmeras instaladas em pontos com comida. Os jovens foram menos atentos que os adultos.",
+      "fontes": [
+        {
+          "titulo": "Estudo com armadilhas fotográficas, 2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3945222/",
+          "trecho": "Females were 46% more vigilant when fawns were present",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617452044/large.jpg",
+          "alt": "Cariacu em pé entre capins altos, olhando para a câmera. Tem o pelo castanho-claro, as orelhas grandes, a garganta branca e não tem chifres.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/339420415"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Nos Estados Unidos, as fêmeas ficaram 46% mais vigilantes quando havia filhotes por perto.",
+          "resposta": "📚 Fonte: Estudo com armadilhas fotográficas, 2014\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3945222/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 Nos Estados Unidos, as fêmeas ficaram 46% mais vigilantes quando havia filhotes por perto.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O dado veio de fotos de câmeras instaladas em pontos com comida. Os jovens foram menos atentos que os adultos.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O dado veio de fotos de câmeras instaladas em pontos com comida. Os jovens foram menos atentos que os adultos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O dado veio de fotos de câmeras instaladas em pontos com comida. Os jovens foram menos atentos que os adultos.\n\n📚 Fontes:\nEstudo com armadilhas fotográficas, 2014: https://pmc.ncbi.nlm.nih.gov/articles/PMC3945222/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-08",
+      "categoria": "habitat",
+      "curto": "O cariacu vive do nível do mar até 4.500 metros de altitude, nos Andes da Colômbia.",
+      "longo": "A espécie se espalha do sul do Canadá ao norte da América do Sul.",
+      "fontes": [
+        {
+          "titulo": "Perini e Mota 2020, Mammalogy Notes",
+          "url": "https://doi.org/10.47603/mano.v6n2.168",
+          "trecho": "occurs in open tropical plains from sea level up to 4,500 m in the Colombian Andes",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631949119/large.jpg",
+          "alt": "Cariacu de corpo inteiro num campo de capim, com arbustos ao fundo. Está de lado e vira a cabeça para a câmera.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/346662869"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O cariacu vive do nível do mar até 4.500 metros de altitude, nos Andes da Colômbia.",
+          "resposta": "📚 Fonte: Perini e Mota 2020, Mammalogy Notes\nhttps://doi.org/10.47603/mano.v6n2.168\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 O cariacu vive do nível do mar até 4.500 metros de altitude, nos Andes da Colômbia.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 A espécie se espalha do sul do Canadá ao norte da América do Sul.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 A espécie se espalha do sul do Canadá ao norte da América do Sul.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 A espécie se espalha do sul do Canadá ao norte da América do Sul.\n\n📚 Fontes:\nPerini e Mota 2020, Mammalogy Notes: https://doi.org/10.47603/mano.v6n2.168\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-09",
+      "categoria": "ciencia",
+      "curto": "O cariacu carrega o único parasita da malária conhecido como próprio de mamíferos das Américas.",
+      "longo": "O estudo, feito nos Estados Unidos, achou o parasita em até 25% dos animais do leste do país, sempre em quantidade muito baixa no sangue.",
+      "fontes": [
+        {
+          "titulo": "Martinsen et al. 2016, Science Advances",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4788485/",
+          "trecho": "commonly harbor cryptic infection with the only known New World mammalian Plasmodium",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617452044/large.jpg",
+          "alt": "Cariacu em pé entre capins altos, olhando para a câmera. Tem o pelo castanho-claro, as orelhas grandes, a garganta branca e não tem chifres.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/339420415"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O cariacu carrega o único parasita da malária conhecido como próprio de mamíferos das Américas.",
+          "resposta": "📚 Fonte: Martinsen et al. 2016, Science Advances\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4788485/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 O cariacu carrega o único parasita da malária conhecido como próprio de mamíferos das Américas.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo, feito nos Estados Unidos, achou o parasita em até 25% dos animais do leste do país, sempre em quantidade muito baixa no sangue.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo, feito nos Estados Unidos, achou o parasita em até 25% dos animais do leste do país, sempre em quantidade muito baixa no sangue.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O estudo, feito nos Estados Unidos, achou o parasita em até 25% dos animais do leste do país, sempre em quantidade muito baixa no sangue.\n\n📚 Fontes:\nMartinsen et al. 2016, Science Advances: https://pmc.ncbi.nlm.nih.gov/articles/PMC4788485/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-10",
+      "categoria": "aparencia",
+      "curto": "Os machos têm chifres ramificados, ao contrário dos veados pequenos da mata fechada.",
+      "longo": "No Brasil, a galhada com ramos aparece nas espécies maiores, ligadas a ambientes abertos, como o cariacu e o cervo-do-pantanal.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – PAN Cervídeos (sumário)",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-sumario.pdf",
+          "trecho": "as quais os machos têm chifres ramificados e habitam ambientes com vegetações mais abertas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631949119/large.jpg",
+          "alt": "Cariacu de corpo inteiro num campo de capim, com arbustos ao fundo. Está de lado e vira a cabeça para a câmera.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/346662869"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Os machos têm chifres ramificados, ao contrário dos veados pequenos da mata fechada.",
+          "resposta": "📚 Fonte: ICMBio – PAN Cervídeos (sumário)\nhttps://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-sumario.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 Os machos têm chifres ramificados, ao contrário dos veados pequenos da mata fechada.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 No Brasil, a galhada com ramos aparece nas espécies maiores, ligadas a ambientes abertos, como o cariacu e o cervo-do-pantanal.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 No Brasil, a galhada com ramos aparece nas espécies maiores, ligadas a ambientes abertos, como o cariacu e o cervo-do-pantanal.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 No Brasil, a galhada com ramos aparece nas espécies maiores, ligadas a ambientes abertos, como o cariacu e o cervo-do-pantanal.\n\n📚 Fontes:\nICMBio – PAN Cervídeos (sumário): https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cervideos/1-ciclo/pan-cervideos-sumario.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-11",
+      "categoria": "alimentacao",
+      "curto": "Em uma serra do México, a dieta anual do cariacu reuniu 42 espécies de plantas.",
+      "longo": "Eram plantas de 23 famílias, com destaque para as ervas. O estudo foi feito numa floresta temperada de Oaxaca.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical 2012 (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22458238/",
+          "trecho": "The annual diet of white-tailed deer was composed of 42 species from 23 botanical families",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617452044/large.jpg",
+          "alt": "Cariacu em pé entre capins altos, olhando para a câmera. Tem o pelo castanho-claro, as orelhas grandes, a garganta branca e não tem chifres.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/339420415"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Em uma serra do México, a dieta anual do cariacu reuniu 42 espécies de plantas.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical 2012 (PubMed)\nhttps://pubmed.ncbi.nlm.nih.gov/22458238/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 Em uma serra do México, a dieta anual do cariacu reuniu 42 espécies de plantas.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Eram plantas de 23 famílias, com destaque para as ervas. O estudo foi feito numa floresta temperada de Oaxaca.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Eram plantas de 23 famílias, com destaque para as ervas. O estudo foi feito numa floresta temperada de Oaxaca.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Eram plantas de 23 famílias, com destaque para as ervas. O estudo foi feito numa floresta temperada de Oaxaca.\n\n📚 Fontes:\nRevista de Biología Tropical 2012 (PubMed): https://pubmed.ncbi.nlm.nih.gov/22458238/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-12",
+      "categoria": "comportamento",
+      "curto": "No calor, o cariacu come menos de dia e compensa quando a temperatura cai.",
+      "longo": "Num experimento nos Estados Unidos, quando podia escolher, ele preferia os comedouros na sombra.",
+      "fontes": [
+        {
+          "titulo": "Ecology and Evolution 2020 (calor e alimentação)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7069326/",
+          "trecho": "deer fed less during the day but compensated by increasing feeding during times when temperature was lower",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631949119/large.jpg",
+          "alt": "Cariacu de corpo inteiro num campo de capim, com arbustos ao fundo. Está de lado e vira a cabeça para a câmera.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/346662869"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 No calor, o cariacu come menos de dia e compensa quando a temperatura cai.",
+          "resposta": "📚 Fonte: Ecology and Evolution 2020 (calor e alimentação)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC7069326/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 No calor, o cariacu come menos de dia e compensa quando a temperatura cai.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Num experimento nos Estados Unidos, quando podia escolher, ele preferia os comedouros na sombra.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Num experimento nos Estados Unidos, quando podia escolher, ele preferia os comedouros na sombra.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Num experimento nos Estados Unidos, quando podia escolher, ele preferia os comedouros na sombra.\n\n📚 Fontes:\nEcology and Evolution 2020 (calor e alimentação): https://pmc.ncbi.nlm.nih.gov/articles/PMC7069326/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-13",
+      "categoria": "reproducao",
+      "curto": "No Zoológico de Brasília, um casal de cariacus teve 15 nascimentos em oito anos, um deles de gêmeos.",
+      "longo": "Metade dos filhotes sobreviveu. Machos e fêmeas chegaram à puberdade com um ano e dois meses.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/Embrapa – livro do PAN Cervídeos",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/926369/1/Pagesfromcervideosweb.pdf",
+          "trecho": "Durante oito anos ocorreram quinze nascimentos, sendo um gemelar",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617452044/large.jpg",
+          "alt": "Cariacu em pé entre capins altos, olhando para a câmera. Tem o pelo castanho-claro, as orelhas grandes, a garganta branca e não tem chifres.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/339420415"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 No Zoológico de Brasília, um casal de cariacus teve 15 nascimentos em oito anos, um deles de gêmeos.",
+          "resposta": "📚 Fonte: ICMBio/Embrapa – livro do PAN Cervídeos\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/926369/1/Pagesfromcervideosweb.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 No Zoológico de Brasília, um casal de cariacus teve 15 nascimentos em oito anos, um deles de gêmeos.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Metade dos filhotes sobreviveu. Machos e fêmeas chegaram à puberdade com um ano e dois meses.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Metade dos filhotes sobreviveu. Machos e fêmeas chegaram à puberdade com um ano e dois meses.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Metade dos filhotes sobreviveu. Machos e fêmeas chegaram à puberdade com um ano e dois meses.\n\n📚 Fontes:\nICMBio/Embrapa – livro do PAN Cervídeos: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/926369/1/Pagesfromcervideosweb.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-14",
+      "categoria": "ciencia",
+      "curto": "Na Venezuela, o sangue do cariacu revelou uma espécie de parasita nova para a ciência.",
+      "longo": "O Trypanosoma trinaperronei foi descrito em 2020. Ele também estava no intestino de uma mosca que suga o sangue do veado e que pode ser a transmissora.",
+      "fontes": [
+        {
+          "titulo": "Parasites & Vectors 2020",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7291487/",
+          "trecho": "Molecular evidence that L. mazamae may transmit T. trinaperronei n. sp.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631949119/large.jpg",
+          "alt": "Cariacu de corpo inteiro num campo de capim, com arbustos ao fundo. Está de lado e vira a cabeça para a câmera.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/346662869"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Na Venezuela, o sangue do cariacu revelou uma espécie de parasita nova para a ciência.",
+          "resposta": "📚 Fonte: Parasites & Vectors 2020\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC7291487/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 Na Venezuela, o sangue do cariacu revelou uma espécie de parasita nova para a ciência.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O Trypanosoma trinaperronei foi descrito em 2020. Ele também estava no intestino de uma mosca que suga o sangue do veado e que pode ser a transmissora.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O Trypanosoma trinaperronei foi descrito em 2020. Ele também estava no intestino de uma mosca que suga o sangue do veado e que pode ser a transmissora.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O Trypanosoma trinaperronei foi descrito em 2020. Ele também estava no intestino de uma mosca que suga o sangue do veado e que pode ser a transmissora.\n\n📚 Fontes:\nParasites & Vectors 2020: https://pmc.ncbi.nlm.nih.gov/articles/PMC7291487/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-15",
+      "categoria": "comportamento",
+      "curto": "O cariacu corre e nada muito bem e marca o território esfregando o corpo nas árvores.",
+      "longo": "Ele também usa a urina como marca. É mais ativo ao amanhecer e ao entardecer.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/Embrapa – livro do PAN Cervídeos",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/926369/1/Pagesfromcervideosweb.pdf",
+          "trecho": "São excelentes corredores e nadadores, possuem hábitos crepusculares, áreas de vida pequenas",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617452044/large.jpg",
+          "alt": "Cariacu em pé entre capins altos, olhando para a câmera. Tem o pelo castanho-claro, as orelhas grandes, a garganta branca e não tem chifres.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/339420415"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O cariacu corre e nada muito bem e marca o território esfregando o corpo nas árvores.",
+          "resposta": "📚 Fonte: ICMBio/Embrapa – livro do PAN Cervídeos\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/926369/1/Pagesfromcervideosweb.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 O cariacu corre e nada muito bem e marca o território esfregando o corpo nas árvores.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele também usa a urina como marca. É mais ativo ao amanhecer e ao entardecer.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele também usa a urina como marca. É mais ativo ao amanhecer e ao entardecer.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele também usa a urina como marca. É mais ativo ao amanhecer e ao entardecer.\n\n📚 Fontes:\nICMBio/Embrapa – livro do PAN Cervídeos: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/926369/1/Pagesfromcervideosweb.pdf\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-16",
+      "categoria": "curiosidade",
+      "curto": "Cariacus guardados em museu foram coletados no Pará pelas expedições da Comissão Rondon.",
+      "longo": "Os exemplares do rio Cuminá não têm data anotada. Os autores do estudo estimam que sejam do fim dos anos 1920.",
+      "fontes": [
+        {
+          "titulo": "Perini e Mota 2020, Mammalogy Notes",
+          "url": "https://doi.org/10.47603/mano.v6n2.168",
+          "trecho": "specimens were collected during the Comissão Rondon expeditions, likely in the late 1920’s",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631949119/large.jpg",
+          "alt": "Cariacu de corpo inteiro num campo de capim, com arbustos ao fundo. Está de lado e vira a cabeça para a câmera.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/346662869"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Cariacus guardados em museu foram coletados no Pará pelas expedições da Comissão Rondon.",
+          "resposta": "📚 Fonte: Perini e Mota 2020, Mammalogy Notes\nhttps://doi.org/10.47603/mano.v6n2.168\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 Cariacus guardados em museu foram coletados no Pará pelas expedições da Comissão Rondon.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Os exemplares do rio Cuminá não têm data anotada. Os autores do estudo estimam que sejam do fim dos anos 1920.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Os exemplares do rio Cuminá não têm data anotada. Os autores do estudo estimam que sejam do fim dos anos 1920.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Os exemplares do rio Cuminá não têm data anotada. Os autores do estudo estimam que sejam do fim dos anos 1920.\n\n📚 Fontes:\nPerini e Mota 2020, Mammalogy Notes: https://doi.org/10.47603/mano.v6n2.168\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-17",
+      "categoria": "aparencia",
+      "curto": "O filhote do cariacu nasce com pintas brancas, que somem até o primeiro inverno.",
+      "longo": "Ao nascer, ele pesa entre 1,5 e 2,5 kg. A descrição se baseia em animais da América do Norte.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Odocoileus virginianus)",
+          "url": "https://animaldiversity.org/accounts/Odocoileus_virginianus/",
+          "trecho": "At birth, fawns are spotted with white in coloration and weight between 1.5 and 2.5 kg",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617452044/large.jpg",
+          "alt": "Cariacu em pé entre capins altos, olhando para a câmera. Tem o pelo castanho-claro, as orelhas grandes, a garganta branca e não tem chifres.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/339420415"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O filhote do cariacu nasce com pintas brancas, que somem até o primeiro inverno.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Odocoileus virginianus)\nhttps://animaldiversity.org/accounts/Odocoileus_virginianus/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 O filhote do cariacu nasce com pintas brancas, que somem até o primeiro inverno.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ao nascer, ele pesa entre 1,5 e 2,5 kg. A descrição se baseia em animais da América do Norte.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ao nascer, ele pesa entre 1,5 e 2,5 kg. A descrição se baseia em animais da América do Norte.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ao nascer, ele pesa entre 1,5 e 2,5 kg. A descrição se baseia em animais da América do Norte.\n\n📚 Fontes:\nAnimal Diversity Web (Odocoileus virginianus): https://animaldiversity.org/accounts/Odocoileus_virginianus/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-18",
+      "categoria": "papel-ecologico",
+      "curto": "Ao pastar, o cariacu pode mudar quais plantas crescem no lugar onde vive.",
+      "longo": "O efeito é maior onde há muitos veados. Ele também serve de alimento a grandes predadores, como a onça-pintada e a onça-parda.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Odocoileus virginianus)",
+          "url": "https://animaldiversity.org/accounts/Odocoileus_virginianus/",
+          "trecho": "can greatly influence the composition of plant communities through their grazing, especially where they are abundant",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631949119/large.jpg",
+          "alt": "Cariacu de corpo inteiro num campo de capim, com arbustos ao fundo. Está de lado e vira a cabeça para a câmera.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/346662869"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ao pastar, o cariacu pode mudar quais plantas crescem no lugar onde vive.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Odocoileus virginianus)\nhttps://animaldiversity.org/accounts/Odocoileus_virginianus/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 Ao pastar, o cariacu pode mudar quais plantas crescem no lugar onde vive.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O efeito é maior onde há muitos veados. Ele também serve de alimento a grandes predadores, como a onça-pintada e a onça-parda.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O efeito é maior onde há muitos veados. Ele também serve de alimento a grandes predadores, como a onça-pintada e a onça-parda.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O efeito é maior onde há muitos veados. Ele também serve de alimento a grandes predadores, como a onça-pintada e a onça-parda.\n\n📚 Fontes:\nAnimal Diversity Web (Odocoileus virginianus): https://animaldiversity.org/accounts/Odocoileus_virginianus/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-19",
+      "categoria": "ciencia",
+      "curto": "Os cariacus da América do Sul são bem diferentes dos parentes da América do Norte.",
+      "longo": "A diferença é tanta que pesquisadores sugerem dar a eles uma classificação própria.",
+      "fontes": [
+        {
+          "titulo": "Perini e Mota 2020, Mammalogy Notes",
+          "url": "https://doi.org/10.47603/mano.v6n2.168",
+          "trecho": "Populations in South America differ significantly from those of North America",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617452044/large.jpg",
+          "alt": "Cariacu em pé entre capins altos, olhando para a câmera. Tem o pelo castanho-claro, as orelhas grandes, a garganta branca e não tem chifres.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/339420415"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Os cariacus da América do Sul são bem diferentes dos parentes da América do Norte.",
+          "resposta": "📚 Fonte: Perini e Mota 2020, Mammalogy Notes\nhttps://doi.org/10.47603/mano.v6n2.168\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 Os cariacus da América do Sul são bem diferentes dos parentes da América do Norte.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 A diferença é tanta que pesquisadores sugerem dar a eles uma classificação própria.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 A diferença é tanta que pesquisadores sugerem dar a eles uma classificação própria.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 A diferença é tanta que pesquisadores sugerem dar a eles uma classificação própria.\n\n📚 Fontes:\nPerini e Mota 2020, Mammalogy Notes: https://doi.org/10.47603/mano.v6n2.168\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-20",
+      "categoria": "conservacao",
+      "curto": "O cariacu já esteve na lista brasileira de ameaçados e hoje é um animal com dados insuficientes.",
+      "longo": "Ele constava da lista de 1989. A mudança se deve ao pouco conhecimento sobre a espécie no país.",
+      "fontes": [
+        {
+          "titulo": "ICMBio/Embrapa – livro do PAN Cervídeos",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/926369/1/Pagesfromcervideosweb.pdf",
+          "trecho": "A espécie já fez parte da lista brasileira de espécies ameaçadas de extinção (Ibama, 1989)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631949119/large.jpg",
+          "alt": "Cariacu de corpo inteiro num campo de capim, com arbustos ao fundo. Está de lado e vira a cabeça para a câmera.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/346662869"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O cariacu já esteve na lista brasileira de ameaçados e hoje é um animal com dados insuficientes.",
+          "resposta": "📚 Fonte: ICMBio/Embrapa – livro do PAN Cervídeos\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/926369/1/Pagesfromcervideosweb.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 O cariacu já esteve na lista brasileira de ameaçados e hoje é um animal com dados insuficientes.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele constava da lista de 1989. A mudança se deve ao pouco conhecimento sobre a espécie no país.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele constava da lista de 1989. A mudança se deve ao pouco conhecimento sobre a espécie no país.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Ele constava da lista de 1989. A mudança se deve ao pouco conhecimento sobre a espécie no país.\n\n📚 Fontes:\nICMBio/Embrapa – livro do PAN Cervídeos: https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/926369/1/Pagesfromcervideosweb.pdf\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-21",
+      "categoria": "conservacao",
+      "curto": "O cariacu é alvo de caça em toda a área onde vive, para alimento ou como troféu.",
+      "longo": "Os autores do estudo de 2020 defendem acompanhar e manejar as populações para reduzir o efeito dessa pressão.",
+      "fontes": [
+        {
+          "titulo": "Perini e Mota 2020, Mammalogy Notes",
+          "url": "https://doi.org/10.47603/mano.v6n2.168",
+          "trecho": "White-tailed deer is a prime target for subsistence and trophy hunting throughout its range",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617452044/large.jpg",
+          "alt": "Cariacu em pé entre capins altos, olhando para a câmera. Tem o pelo castanho-claro, as orelhas grandes, a garganta branca e não tem chifres.\n\nFoto: NINA WENÓLI (CC0), via iNaturalist: https://www.inaturalist.org/observations/339420415"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 O cariacu é alvo de caça em toda a área onde vive, para alimento ou como troféu.",
+          "resposta": "📚 Fonte: Perini e Mota 2020, Mammalogy Notes\nhttps://doi.org/10.47603/mano.v6n2.168\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 NINA WENÓLI (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 O cariacu é alvo de caça em toda a área onde vive, para alimento ou como troféu.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Os autores do estudo de 2020 defendem acompanhar e manejar as populações para reduzir o efeito dessa pressão.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Os autores do estudo de 2020 defendem acompanhar e manejar as populações para reduzir o efeito dessa pressão.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Os autores do estudo de 2020 defendem acompanhar e manejar as populações para reduzir o efeito dessa pressão.\n\n📚 Fontes:\nPerini e Mota 2020, Mammalogy Notes: https://doi.org/10.47603/mano.v6n2.168\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "cariacu-22",
+      "categoria": "como-ajudar",
+      "curto": "Manter o cachorro preso perto de áreas naturais protege os veados brasileiros.",
+      "longo": "A perseguição por cães é uma das ameaças aos cervídeos do país. Mesmo sem ser alcançado, o veado pode morrer pelo esforço da fuga.",
+      "fontes": [
+        {
+          "titulo": "Revista Pesquisa FAPESP 2015",
+          "url": "https://revistapesquisa.fapesp.br/no-mato-com-cachorro/",
+          "trecho": "os veados podem morrer em decorrência de uma síndrome causada pela intensa atividade física durante a fuga",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Agente leu a fonte e copiou o trecho em 23/12/2026. Estudos de fora do Brasil estão identificados no texto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631949119/large.jpg",
+          "alt": "Cariacu de corpo inteiro num campo de capim, com arbustos ao fundo. Está de lado e vira a cabeça para a câmera.\n\nFoto: Whaldener Endo (CC0), via iNaturalist: https://www.inaturalist.org/observations/346662869"
+        },
+        "bluesky": {
+          "principal": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 Manter o cachorro preso perto de áreas naturais protege os veados brasileiros.",
+          "resposta": "📚 Fonte: Revista Pesquisa FAPESP 2015\nhttps://revistapesquisa.fapesp.br/no-mato-com-cachorro/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/42223\n📷 Whaldener Endo (CC0)"
+        },
+        "x": "🦌 Cariacu (Odocoileus virginianus)\n\n💡 Manter o cachorro preso perto de áreas naturais protege os veados brasileiros.",
+        "threads": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 A perseguição por cães é uma das ameaças aos cervídeos do país. Mesmo sem ser alcançado, o veado pode morrer pelo esforço da fuga.",
+        "mastodon": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 A perseguição por cães é uma das ameaças aos cervídeos do país. Mesmo sem ser alcançado, o veado pode morrer pelo esforço da fuga.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🦌 Cariacu\n🔬 Odocoileus virginianus\n🌳 Amazônia\n🛡️ Dados insuficientes no Brasil\n\n💡 A perseguição por cães é uma das ameaças aos cervídeos do país. Mesmo sem ser alcançado, o veado pode morrer pelo esforço da fuga.\n\n📚 Fontes:\nRevista Pesquisa FAPESP 2015: https://revistapesquisa.fapesp.br/no-mato-com-cachorro/\n📷 Whaldener Endo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "ids": {
+    "jbrj": "51571",
+    "inaturalist": 42223,
+    "wikidata": "Q215887"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 87,
+        "unidade": "kg",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 23,
+        "unidade": "anos",
+        "nota": "origem do registro: cativeiro; qualidade dos dados alta; amostra grande",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "gestacao",
+        "valor": 198,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "filhotes_por_ninhada",
+        "valor": 2,
+        "unidade": "filhotes ou ovos por ninhada",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "herbívoro pastador",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

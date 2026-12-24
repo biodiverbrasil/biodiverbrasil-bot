@@ -1,0 +1,736 @@
+{
+  "id": "guaraipo",
+  "nome": "guaraipo",
+  "artigo": "a",
+  "cientifico": "Melipona bicolor",
+  "grupo": "inseto",
+  "emoji": "🐝",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "abelha-guaraipo",
+    "guarubú",
+    "guarupú",
+    "pé-de-pau",
+    "fura-terra"
+  ],
+  "biomas": [
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação nacional do ICMBio de 2014, registrada no Livro Vermelho (2018), conferida na cópia local da lista do SiBBr em 23/12/2026. Não consta da Portaria MMA 1.704/2026 (conferida no PDF). Na lista, o nome aparece como Melipona (Eomelipona) bicolor. Há listas estaduais em que a espécie está ameaçada, como a de Santa Catarina."
+  },
+  "fatos": [
+    {
+      "id": "guaraipo-01",
+      "categoria": "comportamento",
+      "curto": "Na colmeia da guaraipo podem viver duas ou três rainhas ao mesmo tempo, às vezes até cinco.",
+      "longo": "Um estudo do genoma, de 2024, trata a guaraipo como a única abelha conhecida com várias rainhas de verdade na mesma colônia. O número de rainhas varia, e há colônias com uma só.",
+      "fontes": [
+        {
+          "titulo": "Pesquisa FAPESP 2001 – Convivencia entre reinas",
+          "url": "https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/",
+          "trecho": "colmenas con dos o tres reinas y a veces hasta cuatro o cinco",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "BMC Genomics 2024 – genoma da guaraipo",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863234/",
+          "trecho": "As the only known genuinely polygynous bee",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Pesquisa FAPESP 2001 – Convivencia entre reinas; BMC Genomics 2024 – genoma da guaraipo. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632173754/large.jpg",
+          "alt": "Guaraipo de perfil sobre uma folha verde, com grãos de pólen amarelo nas pernas. O tórax é escuro com pelos alaranjados e o abdome é preto.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/346780839"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na colmeia da guaraipo podem viver duas ou três rainhas ao mesmo tempo, às vezes até cinco.",
+          "resposta": "📚 Fonte: Pesquisa FAPESP 2001 – Convivencia entre reinas\nhttps://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 Na colmeia da guaraipo podem viver duas ou três rainhas ao mesmo tempo, às vezes até cinco.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo do genoma, de 2024, trata a guaraipo como a única abelha conhecida com várias rainhas de verdade na mesma colônia. O número de rainhas varia, e há colônias com uma só.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo do genoma, de 2024, trata a guaraipo como a única abelha conhecida com várias rainhas de verdade na mesma colônia. O número de rainhas varia, e há colônias com uma só.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo do genoma, de 2024, trata a guaraipo como a única abelha conhecida com várias rainhas de verdade na mesma colônia. O número de rainhas varia, e há colônias com uma só.\n\n📚 Fontes:\nPesquisa FAPESP 2001 – Convivencia entre reinas: https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/\nBMC Genomics 2024 – genoma da guaraipo: https://pmc.ncbi.nlm.nih.gov/articles/PMC10863234/\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-02",
+      "categoria": "reproducao",
+      "curto": "Operárias da guaraipo enganam a rainha: esperam ela pôr o ovo e colocam o delas na mesma célula.",
+      "longo": "Depois a operária fecha a célula. Às vezes outra percebe, come os dois ovos e põe o próprio. As cenas foram filmadas por pesquisadores da USP.",
+      "fontes": [
+        {
+          "titulo": "Pesquisa FAPESP 2001 – Convivencia entre reinas",
+          "url": "https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/",
+          "trecho": "Espera que una de las reinas ponga un huevo y después que la líder deja el local, coloca un huevo reproductor suyo",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Pesquisa FAPESP 2001 – Convivencia entre reinas. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617241425/large.jpg",
+          "alt": "Entrada de um ninho de guaraipo feita de barro, com saliências em volta do buraco como raios. Uma abelha aparece dentro, e há musgo e raízes ao redor.\n\nFoto: UNA Ecoturismo (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/339317120"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Operárias da guaraipo enganam a rainha: esperam ela pôr o ovo e colocam o delas na mesma célula.",
+          "resposta": "📚 Fonte: Pesquisa FAPESP 2001 – Convivencia entre reinas\nhttps://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 UNA Ecoturismo (CC BY-SA)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 Operárias da guaraipo enganam a rainha: esperam ela pôr o ovo e colocam o delas na mesma célula.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois a operária fecha a célula. Às vezes outra percebe, come os dois ovos e põe o próprio. As cenas foram filmadas por pesquisadores da USP.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois a operária fecha a célula. Às vezes outra percebe, come os dois ovos e põe o próprio. As cenas foram filmadas por pesquisadores da USP.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois a operária fecha a célula. Às vezes outra percebe, come os dois ovos e põe o próprio. As cenas foram filmadas por pesquisadores da USP.\n\n📚 Fontes:\nPesquisa FAPESP 2001 – Convivencia entre reinas: https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/\n📷 UNA Ecoturismo (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-03",
+      "categoria": "curiosidade",
+      "curto": "Um termômetro dentro de um ninho de guaraipo flagrou a invasão de um predador, talvez um tatu.",
+      "longo": "Foi em Cunha (SP), em 2001. O animal cavou o solo e ficou no ninho por três dias. Os autores suspeitam do tatu-peba, Euphractus sexcinctus.",
+      "fontes": [
+        {
+          "titulo": "Hilário & Imperatriz-Fonseca 2003, Braz. J. Biology",
+          "url": "https://www.scielo.br/j/bjb/a/g6DSStbHCWfqbL3NQCKBZTx/?lang=en",
+          "trecho": "probably the yellow armadillo (Euphractus sexcinctus)",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Hilário & Imperatriz-Fonseca 2003, Braz. J. Biology."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607273499/large.jpg",
+          "alt": "Guaraipo vista de cima, sobre terra clara, com asas escuras e pelos alaranjados no tórax. Uma formiga aparece logo acima.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/334408864"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um termômetro dentro de um ninho de guaraipo flagrou a invasão de um predador, talvez um tatu.",
+          "resposta": "📚 Fonte: Hilário & Imperatriz-Fonseca 2003, Braz. J. Biology\nhttps://www.scielo.br/j/bjb/a/g6DSStbHCWfqbL3NQCKBZTx/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 filipeprates (CC0)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 Um termômetro dentro de um ninho de guaraipo flagrou a invasão de um predador, talvez um tatu.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em Cunha (SP), em 2001. O animal cavou o solo e ficou no ninho por três dias. Os autores suspeitam do tatu-peba, Euphractus sexcinctus.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em Cunha (SP), em 2001. O animal cavou o solo e ficou no ninho por três dias. Os autores suspeitam do tatu-peba, Euphractus sexcinctus.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em Cunha (SP), em 2001. O animal cavou o solo e ficou no ninho por três dias. Os autores suspeitam do tatu-peba, Euphractus sexcinctus.\n\n📚 Fontes:\nHilário & Imperatriz-Fonseca 2003, Braz. J. Biology: https://www.scielo.br/j/bjb/a/g6DSStbHCWfqbL3NQCKBZTx/?lang=en\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-04",
+      "categoria": "habitat",
+      "curto": "A guaraipo costuma fazer o ninho perto do chão, no interior das árvores.",
+      "longo": "A subespécie do Sul, Melipona bicolor schencki, vive em florestas, com frequência em áreas úmidas perto de rios ou córregos. Às vezes ela ocupa ocos de árvores altas.",
+      "fontes": [
+        {
+          "titulo": "Tietz & Mouga 2021, Acta Biologica Catarinense",
+          "url": "https://periodicos.univille.br/ABC/article/download/1526/1323/3016",
+          "trecho": "em geral faz seu ninho na base de árvores. É encontrada eventualmente em troncos ocos de árvores altas",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Pesquisa FAPESP 2001 – Convivencia entre reinas",
+          "url": "https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/",
+          "trecho": "suele construir su nido cerca del suelo en el interior de los árboles",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Tietz & Mouga 2021, Acta Biologica Catarinense; Pesquisa FAPESP 2001 – Convivencia entre reinas. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632173754/large.jpg",
+          "alt": "Guaraipo de perfil sobre uma folha verde, com grãos de pólen amarelo nas pernas. O tórax é escuro com pelos alaranjados e o abdome é preto.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/346780839"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A guaraipo costuma fazer o ninho perto do chão, no interior das árvores.",
+          "resposta": "📚 Fonte: Tietz & Mouga 2021, Acta Biologica Catarinense\nhttps://periodicos.univille.br/ABC/article/download/1526/1323/3016\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 A guaraipo costuma fazer o ninho perto do chão, no interior das árvores.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie do Sul, Melipona bicolor schencki, vive em florestas, com frequência em áreas úmidas perto de rios ou córregos. Às vezes ela ocupa ocos de árvores altas.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie do Sul, Melipona bicolor schencki, vive em florestas, com frequência em áreas úmidas perto de rios ou córregos. Às vezes ela ocupa ocos de árvores altas.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A subespécie do Sul, Melipona bicolor schencki, vive em florestas, com frequência em áreas úmidas perto de rios ou córregos. Às vezes ela ocupa ocos de árvores altas.\n\n📚 Fontes:\nTietz & Mouga 2021, Acta Biologica Catarinense: https://periodicos.univille.br/ABC/article/download/1526/1323/3016\nPesquisa FAPESP 2001 – Convivencia entre reinas: https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-05",
+      "categoria": "ciencia",
+      "curto": "De 27% a 82% dos machos da guaraipo seriam filhos de operárias, não das rainhas.",
+      "longo": "A estimativa é de um estudo de 2007 com colônias de várias rainhas. As operárias também comem ovos que já estão na célula antes de pôr os seus.",
+      "fontes": [
+        {
+          "titulo": "Koedam et al. 2007, Apidologie",
+          "url": "https://ecologia.ib.usp.br/beelab/antigo/pdfs/KOEDAM%20et%20al%202007_Egg%20laying%20and%20oophagy%20by%20reproductive%20workers%20in%20the%20polygynous%20stingless%20bee%20Melipona%20bicolor.pdf",
+          "trecho": "was estimated between 27 and 82%",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Koedam et al. 2007, Apidologie."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617241425/large.jpg",
+          "alt": "Entrada de um ninho de guaraipo feita de barro, com saliências em volta do buraco como raios. Uma abelha aparece dentro, e há musgo e raízes ao redor.\n\nFoto: UNA Ecoturismo (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/339317120"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 De 27% a 82% dos machos da guaraipo seriam filhos de operárias, não das rainhas.",
+          "resposta": "📚 Fonte: Koedam et al. 2007, Apidologie\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 UNA Ecoturismo (CC BY-SA)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 De 27% a 82% dos machos da guaraipo seriam filhos de operárias, não das rainhas.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A estimativa é de um estudo de 2007 com colônias de várias rainhas. As operárias também comem ovos que já estão na célula antes de pôr os seus.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A estimativa é de um estudo de 2007 com colônias de várias rainhas. As operárias também comem ovos que já estão na célula antes de pôr os seus.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A estimativa é de um estudo de 2007 com colônias de várias rainhas. As operárias também comem ovos que já estão na célula antes de pôr os seus.\n\n📚 Fontes:\nKoedam et al. 2007, Apidologie: https://ecologia.ib.usp.br/beelab/antigo/pdfs/KOEDAM%20et%20al%202007_Egg%20laying%20and%20oophagy%20by%20reproductive%20workers%20in%20the%20polygynous%20stingless%20bee%20Melipona%20bicolor.pdf\n📷 UNA Ecoturismo (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-06",
+      "categoria": "comportamento",
+      "curto": "As rainhas da guaraipo também trabalham: de vez em quando, produzem cera.",
+      "longo": "O comportamento, fora do normal para uma rainha, foi confirmado por análises químicas na USP.",
+      "fontes": [
+        {
+          "titulo": "Pesquisa FAPESP 2001 – Convivencia entre reinas",
+          "url": "https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/",
+          "trecho": "Esporádicamente producen cera, como se probó por medio de análisis químicos.",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Pesquisa FAPESP 2001 – Convivencia entre reinas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607273499/large.jpg",
+          "alt": "Guaraipo vista de cima, sobre terra clara, com asas escuras e pelos alaranjados no tórax. Uma formiga aparece logo acima.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/334408864"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As rainhas da guaraipo também trabalham: de vez em quando, produzem cera.",
+          "resposta": "📚 Fonte: Pesquisa FAPESP 2001 – Convivencia entre reinas\nhttps://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 filipeprates (CC0)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 As rainhas da guaraipo também trabalham: de vez em quando, produzem cera.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento, fora do normal para uma rainha, foi confirmado por análises químicas na USP.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento, fora do normal para uma rainha, foi confirmado por análises químicas na USP.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O comportamento, fora do normal para uma rainha, foi confirmado por análises químicas na USP.\n\n📚 Fontes:\nPesquisa FAPESP 2001 – Convivencia entre reinas: https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-07",
+      "categoria": "conservacao",
+      "curto": "A guaraipo está na lista de espécies ameaçadas de Santa Catarina.",
+      "longo": "O registro é da subespécie Melipona bicolor schencki. Na avaliação nacional do ICMBio, de 2014, a espécie é Pouco Preocupante.",
+      "fontes": [
+        {
+          "titulo": "Tietz & Mouga 2021, Acta Biologica Catarinense",
+          "url": "https://periodicos.univille.br/ABC/article/download/1526/1323/3016",
+          "trecho": "está na lista de espécies ameaçadas de Santa Catarina",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Melipona (Eomelipona) bicolor",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Tietz & Mouga 2021, Acta Biologica Catarinense; cópia local da lista do Livro Vermelho no SiBBr. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632173754/large.jpg",
+          "alt": "Guaraipo de perfil sobre uma folha verde, com grãos de pólen amarelo nas pernas. O tórax é escuro com pelos alaranjados e o abdome é preto.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/346780839"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A guaraipo está na lista de espécies ameaçadas de Santa Catarina.",
+          "resposta": "📚 Fonte: Tietz & Mouga 2021, Acta Biologica Catarinense\nhttps://periodicos.univille.br/ABC/article/download/1526/1323/3016\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 A guaraipo está na lista de espécies ameaçadas de Santa Catarina.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro é da subespécie Melipona bicolor schencki. Na avaliação nacional do ICMBio, de 2014, a espécie é Pouco Preocupante.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro é da subespécie Melipona bicolor schencki. Na avaliação nacional do ICMBio, de 2014, a espécie é Pouco Preocupante.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O registro é da subespécie Melipona bicolor schencki. Na avaliação nacional do ICMBio, de 2014, a espécie é Pouco Preocupante.\n\n📚 Fontes:\nTietz & Mouga 2021, Acta Biologica Catarinense: https://periodicos.univille.br/ABC/article/download/1526/1323/3016\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-08",
+      "categoria": "papel-ecologico",
+      "curto": "Em Cambará do Sul (RS), a guaraipo foi a abelha mais fiel às flores de Clethra scabra.",
+      "longo": "Foi assim nos dois anos do estudo, que comparou cinco espécies de abelhas-sem-ferrão.",
+      "fontes": [
+        {
+          "titulo": "Witter et al. 2021, Biota Neotropica",
+          "url": "https://www.scielo.br/j/bn/a/hN7brn5S5B4H557zmWqbN4R/?format=html",
+          "trecho": "The bee species most faithful to Clethra scabra flowers was Melipona bicolor schencki",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Witter et al. 2021, Biota Neotropica."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617241425/large.jpg",
+          "alt": "Entrada de um ninho de guaraipo feita de barro, com saliências em volta do buraco como raios. Uma abelha aparece dentro, e há musgo e raízes ao redor.\n\nFoto: UNA Ecoturismo (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/339317120"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Cambará do Sul (RS), a guaraipo foi a abelha mais fiel às flores de Clethra scabra.",
+          "resposta": "📚 Fonte: Witter et al. 2021, Biota Neotropica\nhttps://www.scielo.br/j/bn/a/hN7brn5S5B4H557zmWqbN4R/?format=html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 UNA Ecoturismo (CC BY-SA)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 Em Cambará do Sul (RS), a guaraipo foi a abelha mais fiel às flores de Clethra scabra.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi assim nos dois anos do estudo, que comparou cinco espécies de abelhas-sem-ferrão.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi assim nos dois anos do estudo, que comparou cinco espécies de abelhas-sem-ferrão.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi assim nos dois anos do estudo, que comparou cinco espécies de abelhas-sem-ferrão.\n\n📚 Fontes:\nWitter et al. 2021, Biota Neotropica: https://www.scielo.br/j/bn/a/hN7brn5S5B4H557zmWqbN4R/?format=html\n📷 UNA Ecoturismo (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-09",
+      "categoria": "alimentacao",
+      "curto": "Parte dos ovos postos pelas operárias da guaraipo serve de comida para as rainhas.",
+      "longo": "São os chamados ovos tróficos. As operárias da abelha-do-mel, Apis mellifera, nunca põem esse tipo de ovo.",
+      "fontes": [
+        {
+          "titulo": "Pesquisa FAPESP 2001 – Convivencia entre reinas",
+          "url": "https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/",
+          "trecho": "Las siervas generan huevos tróficos, que sirven de alimento a las abejas líderes",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Pesquisa FAPESP 2001 – Convivencia entre reinas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607273499/large.jpg",
+          "alt": "Guaraipo vista de cima, sobre terra clara, com asas escuras e pelos alaranjados no tórax. Uma formiga aparece logo acima.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/334408864"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Parte dos ovos postos pelas operárias da guaraipo serve de comida para as rainhas.",
+          "resposta": "📚 Fonte: Pesquisa FAPESP 2001 – Convivencia entre reinas\nhttps://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 filipeprates (CC0)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 Parte dos ovos postos pelas operárias da guaraipo serve de comida para as rainhas.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 São os chamados ovos tróficos. As operárias da abelha-do-mel, Apis mellifera, nunca põem esse tipo de ovo.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 São os chamados ovos tróficos. As operárias da abelha-do-mel, Apis mellifera, nunca põem esse tipo de ovo.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 São os chamados ovos tróficos. As operárias da abelha-do-mel, Apis mellifera, nunca põem esse tipo de ovo.\n\n📚 Fontes:\nPesquisa FAPESP 2001 – Convivencia entre reinas: https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-10",
+      "categoria": "comportamento",
+      "curto": "A guaraipo sai para voar mesmo no frio: há registro de voo a 11 °C.",
+      "longo": "O dado vem de um estudo em Cunha (SP). A faixa ideal de temperatura ficou entre 17 e 22 °C.",
+      "fontes": [
+        {
+          "titulo": "Hilário et al. 2000, Rev. Bras. Biologia",
+          "url": "https://www.scielo.br/j/rbbio/a/rttDfyxfPFqDyJRXvT7cVbN/?lang=en",
+          "trecho": "minimum temperature observed for exit of the bees was 11ºC",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Hilário et al. 2000, Rev. Bras. Biologia."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632173754/large.jpg",
+          "alt": "Guaraipo de perfil sobre uma folha verde, com grãos de pólen amarelo nas pernas. O tórax é escuro com pelos alaranjados e o abdome é preto.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/346780839"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A guaraipo sai para voar mesmo no frio: há registro de voo a 11 °C.",
+          "resposta": "📚 Fonte: Hilário et al. 2000, Rev. Bras. Biologia\nhttps://www.scielo.br/j/rbbio/a/rttDfyxfPFqDyJRXvT7cVbN/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 A guaraipo sai para voar mesmo no frio: há registro de voo a 11 °C.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado vem de um estudo em Cunha (SP). A faixa ideal de temperatura ficou entre 17 e 22 °C.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado vem de um estudo em Cunha (SP). A faixa ideal de temperatura ficou entre 17 e 22 °C.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado vem de um estudo em Cunha (SP). A faixa ideal de temperatura ficou entre 17 e 22 °C.\n\n📚 Fontes:\nHilário et al. 2000, Rev. Bras. Biologia: https://www.scielo.br/j/rbbio/a/rttDfyxfPFqDyJRXvT7cVbN/?lang=en\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-11",
+      "categoria": "ciencia",
+      "curto": "A guaraipo e a abelha-do-mel têm os mesmos 37 genes na mitocôndria, mas em ordem diferente.",
+      "longo": "A descoberta surpreendeu a equipe da USP, que esperava a mesma ordem em espécies da mesma família.",
+      "fontes": [
+        {
+          "titulo": "Pesquisa FAPESP 2001 – Convivencia entre reinas",
+          "url": "https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/",
+          "trecho": "los genes de las dos especies están distribuidos de manera diferente",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Pesquisa FAPESP 2001 – Convivencia entre reinas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617241425/large.jpg",
+          "alt": "Entrada de um ninho de guaraipo feita de barro, com saliências em volta do buraco como raios. Uma abelha aparece dentro, e há musgo e raízes ao redor.\n\nFoto: UNA Ecoturismo (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/339317120"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A guaraipo e a abelha-do-mel têm os mesmos 37 genes na mitocôndria, mas em ordem diferente.",
+          "resposta": "📚 Fonte: Pesquisa FAPESP 2001 – Convivencia entre reinas\nhttps://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 UNA Ecoturismo (CC BY-SA)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 A guaraipo e a abelha-do-mel têm os mesmos 37 genes na mitocôndria, mas em ordem diferente.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A descoberta surpreendeu a equipe da USP, que esperava a mesma ordem em espécies da mesma família.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A descoberta surpreendeu a equipe da USP, que esperava a mesma ordem em espécies da mesma família.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A descoberta surpreendeu a equipe da USP, que esperava a mesma ordem em espécies da mesma família.\n\n📚 Fontes:\nPesquisa FAPESP 2001 – Convivencia entre reinas: https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/\n📷 UNA Ecoturismo (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-12",
+      "categoria": "aparencia",
+      "curto": "A guaraipo do Sul do Brasil tem até 9 mm de comprimento e cor de grafite a preta.",
+      "longo": "A descrição é da subespécie Melipona bicolor schencki. A guaraipo é uma abelha sem ferrão, descrita como mansa pela Revista Pesquisa FAPESP.",
+      "fontes": [
+        {
+          "titulo": "Tietz & Mouga 2021, Acta Biologica Catarinense",
+          "url": "https://periodicos.univille.br/ABC/article/download/1526/1323/3016",
+          "trecho": "atinge até 9 mm de comprimento, possui coloração de grafite à negra",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Pesquisa FAPESP 2001 – Convivencia entre reinas",
+          "url": "https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/",
+          "trecho": "es una abeja mansa, sin aguijón",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Tietz & Mouga 2021, Acta Biologica Catarinense; Pesquisa FAPESP 2001 – Convivencia entre reinas. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607273499/large.jpg",
+          "alt": "Guaraipo vista de cima, sobre terra clara, com asas escuras e pelos alaranjados no tórax. Uma formiga aparece logo acima.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/334408864"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A guaraipo do Sul do Brasil tem até 9 mm de comprimento e cor de grafite a preta.",
+          "resposta": "📚 Fonte: Tietz & Mouga 2021, Acta Biologica Catarinense\nhttps://periodicos.univille.br/ABC/article/download/1526/1323/3016\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 filipeprates (CC0)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 A guaraipo do Sul do Brasil tem até 9 mm de comprimento e cor de grafite a preta.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição é da subespécie Melipona bicolor schencki. A guaraipo é uma abelha sem ferrão, descrita como mansa pela Revista Pesquisa FAPESP.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição é da subespécie Melipona bicolor schencki. A guaraipo é uma abelha sem ferrão, descrita como mansa pela Revista Pesquisa FAPESP.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição é da subespécie Melipona bicolor schencki. A guaraipo é uma abelha sem ferrão, descrita como mansa pela Revista Pesquisa FAPESP.\n\n📚 Fontes:\nTietz & Mouga 2021, Acta Biologica Catarinense: https://periodicos.univille.br/ABC/article/download/1526/1323/3016\nPesquisa FAPESP 2001 – Convivencia entre reinas: https://revistapesquisa.fapesp.br/es/convivencia-entre-reinas/\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-13",
+      "categoria": "reproducao",
+      "curto": "Uma colônia de guaraipo pode adotar rainhas que nem são da família.",
+      "longo": "Testes genéticos indicam que as várias rainhas podem surgir da adoção de rainhas aparentadas ou não.",
+      "fontes": [
+        {
+          "titulo": "dos Reis et al. 2011 – poliginia na guaraipo",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3115332/",
+          "trecho": "may arise from the adoption of related or unrelated queens",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em dos Reis et al. 2011 – poliginia na guaraipo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632173754/large.jpg",
+          "alt": "Guaraipo de perfil sobre uma folha verde, com grãos de pólen amarelo nas pernas. O tórax é escuro com pelos alaranjados e o abdome é preto.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/346780839"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma colônia de guaraipo pode adotar rainhas que nem são da família.",
+          "resposta": "📚 Fonte: dos Reis et al. 2011 – poliginia na guaraipo\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3115332/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 Uma colônia de guaraipo pode adotar rainhas que nem são da família.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Testes genéticos indicam que as várias rainhas podem surgir da adoção de rainhas aparentadas ou não.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Testes genéticos indicam que as várias rainhas podem surgir da adoção de rainhas aparentadas ou não.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Testes genéticos indicam que as várias rainhas podem surgir da adoção de rainhas aparentadas ou não.\n\n📚 Fontes:\ndos Reis et al. 2011 – poliginia na guaraipo: https://pmc.ncbi.nlm.nih.gov/articles/PMC3115332/\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-14",
+      "categoria": "curiosidade",
+      "curto": "A guaraipo é uma das abelhas que produzem o mel branco de Cambará do Sul (RS).",
+      "longo": "Em todas as amostras, predominou o pólen da planta Clethra scabra. O mel da guaraipo foi o que teve a maior proporção dele.",
+      "fontes": [
+        {
+          "titulo": "Witter et al. 2021, Biota Neotropica",
+          "url": "https://www.scielo.br/j/bn/a/hN7brn5S5B4H557zmWqbN4R/?format=html",
+          "trecho": "highly valued for its characteristic white color, floral odor and taste",
+          "acessado_em": "2026-12-23"
+        },
+        {
+          "titulo": "Witter et al. 2021, Biota Neotropica",
+          "url": "https://www.scielo.br/j/bn/a/hN7brn5S5B4H557zmWqbN4R/?format=html",
+          "trecho": "Honey samples from Melipona bicolor schencki contained the highest proportion of C. scabra pollen",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Witter et al. 2021, Biota Neotropica."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617241425/large.jpg",
+          "alt": "Entrada de um ninho de guaraipo feita de barro, com saliências em volta do buraco como raios. Uma abelha aparece dentro, e há musgo e raízes ao redor.\n\nFoto: UNA Ecoturismo (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/339317120"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A guaraipo é uma das abelhas que produzem o mel branco de Cambará do Sul (RS).",
+          "resposta": "📚 Fonte: Witter et al. 2021, Biota Neotropica\nhttps://www.scielo.br/j/bn/a/hN7brn5S5B4H557zmWqbN4R/?format=html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 UNA Ecoturismo (CC BY-SA)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 A guaraipo é uma das abelhas que produzem o mel branco de Cambará do Sul (RS).",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em todas as amostras, predominou o pólen da planta Clethra scabra. O mel da guaraipo foi o que teve a maior proporção dele.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em todas as amostras, predominou o pólen da planta Clethra scabra. O mel da guaraipo foi o que teve a maior proporção dele.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em todas as amostras, predominou o pólen da planta Clethra scabra. O mel da guaraipo foi o que teve a maior proporção dele.\n\n📚 Fontes:\nWitter et al. 2021, Biota Neotropica: https://www.scielo.br/j/bn/a/hN7brn5S5B4H557zmWqbN4R/?format=html\nWitter et al. 2021, Biota Neotropica: https://www.scielo.br/j/bn/a/hN7brn5S5B4H557zmWqbN4R/?format=html\n📷 UNA Ecoturismo (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-15",
+      "categoria": "comportamento",
+      "curto": "Na primavera, a jornada de voo da guaraipo chega a 14 horas por dia.",
+      "longo": "No verão foram 13 horas, e no outono e no inverno, 12. As observações são da subespécie Melipona bicolor schencki em Santa Catarina, onde a saída mais cedo foi às 4h48.",
+      "fontes": [
+        {
+          "titulo": "Tietz & Mouga 2021, Acta Biologica Catarinense",
+          "url": "https://periodicos.univille.br/ABC/article/download/1526/1323/3016",
+          "trecho": "Na primavera, as abelhas voaram por 14 horas, no verão por 13 e no outono e no inverno por 12",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Tietz & Mouga 2021, Acta Biologica Catarinense."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607273499/large.jpg",
+          "alt": "Guaraipo vista de cima, sobre terra clara, com asas escuras e pelos alaranjados no tórax. Uma formiga aparece logo acima.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/334408864"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na primavera, a jornada de voo da guaraipo chega a 14 horas por dia.",
+          "resposta": "📚 Fonte: Tietz & Mouga 2021, Acta Biologica Catarinense\nhttps://periodicos.univille.br/ABC/article/download/1526/1323/3016\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 filipeprates (CC0)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 Na primavera, a jornada de voo da guaraipo chega a 14 horas por dia.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No verão foram 13 horas, e no outono e no inverno, 12. As observações são da subespécie Melipona bicolor schencki em Santa Catarina, onde a saída mais cedo foi às 4h48.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No verão foram 13 horas, e no outono e no inverno, 12. As observações são da subespécie Melipona bicolor schencki em Santa Catarina, onde a saída mais cedo foi às 4h48.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No verão foram 13 horas, e no outono e no inverno, 12. As observações são da subespécie Melipona bicolor schencki em Santa Catarina, onde a saída mais cedo foi às 4h48.\n\n📚 Fontes:\nTietz & Mouga 2021, Acta Biologica Catarinense: https://periodicos.univille.br/ABC/article/download/1526/1323/3016\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-16",
+      "categoria": "habitat",
+      "curto": "Colônias fortes de guaraipo voam mais quando o ar está bem úmido, entre 80% e 89% de umidade.",
+      "longo": "Para os autores do estudo, feito em Cunha (SP), a espécie é adaptada a ambientes de umidade alta, como a Mata Atlântica.",
+      "fontes": [
+        {
+          "titulo": "Hilário et al. 2000, Rev. Bras. Biologia",
+          "url": "https://www.scielo.br/j/rbbio/a/rttDfyxfPFqDyJRXvT7cVbN/?lang=en",
+          "trecho": "adapted to environments of high relative humidity as the Atlantic forest",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Hilário et al. 2000, Rev. Bras. Biologia."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632173754/large.jpg",
+          "alt": "Guaraipo de perfil sobre uma folha verde, com grãos de pólen amarelo nas pernas. O tórax é escuro com pelos alaranjados e o abdome é preto.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/346780839"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Colônias fortes de guaraipo voam mais quando o ar está bem úmido, entre 80% e 89% de umidade.",
+          "resposta": "📚 Fonte: Hilário et al. 2000, Rev. Bras. Biologia\nhttps://www.scielo.br/j/rbbio/a/rttDfyxfPFqDyJRXvT7cVbN/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 Colônias fortes de guaraipo voam mais quando o ar está bem úmido, entre 80% e 89% de umidade.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os autores do estudo, feito em Cunha (SP), a espécie é adaptada a ambientes de umidade alta, como a Mata Atlântica.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os autores do estudo, feito em Cunha (SP), a espécie é adaptada a ambientes de umidade alta, como a Mata Atlântica.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os autores do estudo, feito em Cunha (SP), a espécie é adaptada a ambientes de umidade alta, como a Mata Atlântica.\n\n📚 Fontes:\nHilário et al. 2000, Rev. Bras. Biologia: https://www.scielo.br/j/rbbio/a/rttDfyxfPFqDyJRXvT7cVbN/?lang=en\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-17",
+      "categoria": "ciencia",
+      "curto": "Em testes com cores, a guaraipo não mostrou preferência por nenhuma.",
+      "longo": "O estudo, de 2018, comparou as escolhas de cor de abelhas-sem-ferrão do Brasil.",
+      "fontes": [
+        {
+          "titulo": "PLoS ONE 2018 – cores e abelhas-sem-ferrão",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6162086/",
+          "trecho": "colour preferences in M. bicolor seem to be absent",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em PLoS ONE 2018 – cores e abelhas-sem-ferrão."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617241425/large.jpg",
+          "alt": "Entrada de um ninho de guaraipo feita de barro, com saliências em volta do buraco como raios. Uma abelha aparece dentro, e há musgo e raízes ao redor.\n\nFoto: UNA Ecoturismo (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/339317120"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em testes com cores, a guaraipo não mostrou preferência por nenhuma.",
+          "resposta": "📚 Fonte: PLoS ONE 2018 – cores e abelhas-sem-ferrão\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6162086/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 UNA Ecoturismo (CC BY-SA)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 Em testes com cores, a guaraipo não mostrou preferência por nenhuma.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, de 2018, comparou as escolhas de cor de abelhas-sem-ferrão do Brasil.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, de 2018, comparou as escolhas de cor de abelhas-sem-ferrão do Brasil.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo, de 2018, comparou as escolhas de cor de abelhas-sem-ferrão do Brasil.\n\n📚 Fontes:\nPLoS ONE 2018 – cores e abelhas-sem-ferrão: https://pmc.ncbi.nlm.nih.gov/articles/PMC6162086/\n📷 UNA Ecoturismo (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-18",
+      "categoria": "conservacao",
+      "curto": "Perda de habitat, manejo inadequado e espécies invasoras ameaçam abelhas-sem-ferrão como a guaraipo.",
+      "longo": "O alerta, sobre as abelhas-sem-ferrão em geral, está no estudo que sequenciou o genoma da guaraipo, publicado em 2024.",
+      "fontes": [
+        {
+          "titulo": "BMC Genomics 2024 – genoma da guaraipo",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863234/",
+          "trecho": "habitat loss, inappropriate beekeeping practices, and the introduction of invasive species",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em BMC Genomics 2024 – genoma da guaraipo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607273499/large.jpg",
+          "alt": "Guaraipo vista de cima, sobre terra clara, com asas escuras e pelos alaranjados no tórax. Uma formiga aparece logo acima.\n\nFoto: filipeprates (CC0), via iNaturalist: https://www.inaturalist.org/observations/334408864"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Perda de habitat, manejo inadequado e espécies invasoras ameaçam abelhas-sem-ferrão como a guaraipo.",
+          "resposta": "📚 Fonte: BMC Genomics 2024 – genoma da guaraipo\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10863234/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 filipeprates (CC0)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 Perda de habitat, manejo inadequado e espécies invasoras ameaçam abelhas-sem-ferrão como a guaraipo.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta, sobre as abelhas-sem-ferrão em geral, está no estudo que sequenciou o genoma da guaraipo, publicado em 2024.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta, sobre as abelhas-sem-ferrão em geral, está no estudo que sequenciou o genoma da guaraipo, publicado em 2024.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta, sobre as abelhas-sem-ferrão em geral, está no estudo que sequenciou o genoma da guaraipo, publicado em 2024.\n\n📚 Fontes:\nBMC Genomics 2024 – genoma da guaraipo: https://pmc.ncbi.nlm.nih.gov/articles/PMC10863234/\n📷 filipeprates (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-19",
+      "categoria": "alimentacao",
+      "curto": "De manhã, a guaraipo coleta mais pólen; depois, aumenta a busca por barro e resina.",
+      "longo": "O padrão foi observado em colônias estudadas em Cunha (SP).",
+      "fontes": [
+        {
+          "titulo": "Hilário et al. 2000, Rev. Bras. Biologia",
+          "url": "https://www.scielo.br/j/rbbio/a/rttDfyxfPFqDyJRXvT7cVbN/?lang=en",
+          "trecho": "Pollen collection declined gradually, while mud and resin collection rose",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Hilário et al. 2000, Rev. Bras. Biologia."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632173754/large.jpg",
+          "alt": "Guaraipo de perfil sobre uma folha verde, com grãos de pólen amarelo nas pernas. O tórax é escuro com pelos alaranjados e o abdome é preto.\n\nFoto: Reinaldo de Oliveira Elias (CC BY), via iNaturalist: https://www.inaturalist.org/observations/346780839"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 De manhã, a guaraipo coleta mais pólen; depois, aumenta a busca por barro e resina.",
+          "resposta": "📚 Fonte: Hilário et al. 2000, Rev. Bras. Biologia\nhttps://www.scielo.br/j/rbbio/a/rttDfyxfPFqDyJRXvT7cVbN/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 Reinaldo de Oliveira Elias (CC BY)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 De manhã, a guaraipo coleta mais pólen; depois, aumenta a busca por barro e resina.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O padrão foi observado em colônias estudadas em Cunha (SP).",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O padrão foi observado em colônias estudadas em Cunha (SP).\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O padrão foi observado em colônias estudadas em Cunha (SP).\n\n📚 Fontes:\nHilário et al. 2000, Rev. Bras. Biologia: https://www.scielo.br/j/rbbio/a/rttDfyxfPFqDyJRXvT7cVbN/?lang=en\n📷 Reinaldo de Oliveira Elias (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    },
+    {
+      "id": "guaraipo-20",
+      "categoria": "como-ajudar",
+      "curto": "Plantas das famílias da pitanga e das palmeiras podem ajudar as colônias de guaraipo no Sul.",
+      "longo": "Um estudo de 2026 sugere promover Myrtaceae e Arecaceae, para sustentar o desenvolvimento das colônias onde há muitas delas. Prefira espécies nativas da sua região.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Entomology 2026 – dieta no Sul",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13672380/",
+          "trecho": "Promoting key botanical resources such as Myrtaceae and Arecaceae can support sustainable colony development",
+          "acessado_em": "2026-12-23"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em Neotropical Entomology 2026 – dieta no Sul."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617241425/large.jpg",
+          "alt": "Entrada de um ninho de guaraipo feita de barro, com saliências em volta do buraco como raios. Uma abelha aparece dentro, e há musgo e raízes ao redor.\n\nFoto: UNA Ecoturismo (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/339317120"
+        },
+        "bluesky": {
+          "principal": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Plantas das famílias da pitanga e das palmeiras podem ajudar as colônias de guaraipo no Sul.",
+          "resposta": "📚 Fonte: Neotropical Entomology 2026 – dieta no Sul\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC13672380/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/578292\n📷 UNA Ecoturismo (CC BY-SA)"
+        },
+        "x": "🐝 Guaraipo (Melipona bicolor)\n\n💡 Plantas das famílias da pitanga e das palmeiras podem ajudar as colônias de guaraipo no Sul.",
+        "threads": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2026 sugere promover Myrtaceae e Arecaceae, para sustentar o desenvolvimento das colônias onde há muitas delas. Prefira espécies nativas da sua região.",
+        "mastodon": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2026 sugere promover Myrtaceae e Arecaceae, para sustentar o desenvolvimento das colônias onde há muitas delas. Prefira espécies nativas da sua região.\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica",
+        "instagram": "🐝 Guaraipo\n🔬 Melipona bicolor\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2026 sugere promover Myrtaceae e Arecaceae, para sustentar o desenvolvimento das colônias onde há muitas delas. Prefira espécies nativas da sua região.\n\n📚 Fontes:\nNeotropical Entomology 2026 – dieta no Sul: https://pmc.ncbi.nlm.nih.gov/articles/PMC13672380/\n📷 UNA Ecoturismo (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Insetos #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-23",
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632173754/large.jpg",
+      "autor": "Reinaldo de Oliveira Elias",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/346780839",
+      "largura": 2048,
+      "altura": 2048,
+      "descricao": "Guaraipo de perfil sobre uma folha verde, com grãos de pólen amarelo nas pernas. O tórax é escuro com pelos alaranjados e o abdome é preto."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617241425/large.jpg",
+      "autor": "UNA Ecoturismo",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/339317120",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Entrada de um ninho de guaraipo feita de barro, com saliências em volta do buraco como raios. Uma abelha aparece dentro, e há musgo e raízes ao redor."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607273499/large.jpg",
+      "autor": "filipeprates",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/334408864",
+      "largura": 1360,
+      "altura": 1700,
+      "descricao": "Guaraipo vista de cima, sobre terra clara, com asas escuras e pelos alaranjados no tórax. Uma formiga aparece logo acima."
+    }
+  ],
+  "inaturalist_taxon_id": 578292,
+  "ids": {
+    "jbrj": "30677",
+    "inaturalist": 578292,
+    "wikidata": "Q2449507"
+  }
+}
