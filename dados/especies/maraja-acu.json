@@ -1,0 +1,780 @@
+{
+  "id": "maraja-acu",
+  "nome": "marajá-açu",
+  "artigo": "o",
+  "cientifico": "Astrocaryum gynacanthum",
+  "grupo": "planta",
+  "emoji": "🌴",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "mumbaca",
+    "marajá",
+    "mumbaca-da-preta"
+  ],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Sem avaliação nacional encontrada: não consta da Portaria GM/MMA 1.783/2026 (só A. echinatum e A. giganteum no gênero) nem da lista do CNCFlora via SiBBr (cópia local). Bioma pela base local da Flora e Funga do Brasil; o web service do JBRJ não respondeu em 24/12/2026."
+  },
+  "inaturalist_taxon_id": 633614,
+  "nomes_indigenas": [
+    {
+      "nome": "marayua",
+      "povo": "Guajajara",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia – palmeiras Cocoseae do Maranhão",
+          "url": "https://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt",
+          "trecho": "mumbaca, marajú, marayua (Guajajara), ju and jupihu (Ka’apor), yu-’y (Guajá)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte"
+      }
+    },
+    {
+      "nome": "ju, jupihu",
+      "povo": "Ka'apor",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia – palmeiras Cocoseae do Maranhão",
+          "url": "https://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt",
+          "trecho": "ju and jupihu (Ka’apor)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte"
+      }
+    },
+    {
+      "nome": "yu-'y",
+      "povo": "Guajá",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia – palmeiras Cocoseae do Maranhão",
+          "url": "https://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt",
+          "trecho": "yu-’y (Guajá)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte"
+      }
+    },
+    {
+      "nome": "moshihawe ke si",
+      "povo": "Yanomami (sul da Venezuela)",
+      "fontes": [
+        {
+          "titulo": "Journal of Ethnobiology (Gertsch et al., 2002)",
+          "url": "https://archive.org/details/biostor-175122",
+          "trecho": "The fruits of A. gynacanthum Mart. (moshihawe ke si) are eaten roasted",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "registro feito na Venezuela"
+      }
+    }
+  ],
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740860/large.jpeg",
+      "autor": "Enrique Salazar",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/147980836",
+      "largura": 1518,
+      "altura": 2048,
+      "descricao": "Um cacho de flores cor de creme pende do tronco espinhoso do marajá-açu, dentro de uma capa escura coberta de espinhos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740815/large.jpeg",
+      "autor": "Enrique Salazar",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/147980836",
+      "largura": 1518,
+      "altura": 2048,
+      "descricao": "Um marajá-açu visto de baixo, com folhas longas e espinhosas. À esquerda, um cacho de flores claras pende de uma haste curva."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740836/large.jpeg",
+      "autor": "Enrique Salazar",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/147980836",
+      "largura": 1518,
+      "altura": 2048,
+      "descricao": "Dedos seguram um cacho de flores do marajá-açu. Os raminhos cor de creme, cheios de botões, terminam em pontas finas."
+    }
+  ],
+  "fatos": [
+    {
+      "categoria": "ciencia",
+      "curto": "As flores do marajá-açu esquentam: o cacho floral chega a ficar 6,8 °C mais quente que o ar.",
+      "longo": "O fenômeno se chama termogênese e foi medido perto de Manaus. O calor intensifica o cheiro das flores, que atrai os insetos.",
+      "fontes": [
+        {
+          "titulo": "Küchmeister et al. 1998 – Acta Amazonica",
+          "url": "https://doi.org/10.1590/1809-43921998283245",
+          "trecho": "a temperatura da inflorescência atinge até 6,8 °C acima da temperatura ambiente",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte"
+      },
+      "id": "maraja-acu-01",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740860/large.jpeg",
+          "alt": "Um cacho de flores cor de creme pende do tronco espinhoso do marajá-açu, dentro de uma capa escura coberta de espinhos.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 As flores do marajá-açu esquentam: o cacho floral chega a ficar 6,8 °C mais quente que o ar.",
+          "resposta": "📚 Fonte: Küchmeister et al. 1998 – Acta Amazonica\nhttps://doi.org/10.1590/1809-43921998283245\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 As flores do marajá-açu esquentam: o cacho floral chega a ficar 6,8 °C mais quente que o ar.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O fenômeno se chama termogênese e foi medido perto de Manaus. O calor intensifica o cheiro das flores, que atrai os insetos.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O fenômeno se chama termogênese e foi medido perto de Manaus. O calor intensifica o cheiro das flores, que atrai os insetos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O fenômeno se chama termogênese e foi medido perto de Manaus. O calor intensifica o cheiro das flores, que atrai os insetos.\n\n📚 Fontes:\nKüchmeister et al. 1998 – Acta Amazonica: https://doi.org/10.1590/1809-43921998283245\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "Maduro, o fruto do marajá-açu se abre em cerca de seis partes e fica parecendo uma flor.",
+      "longo": "A comparação é do botânico Richard Spruce, em uma etiqueta de coleta do século 19, no Pará. Quando a casca se abre, o caroço cai.",
+      "fontes": [
+        {
+          "titulo": "Etiqueta de Richard Spruce (Kew/Reflora, via GBIF)",
+          "url": "https://www.gbif.org/occurrence/2997422415",
+          "trecho": "splits up into 6 (rarely 7) sub equal pieces, resembling an expanded flower with 6 petals",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte | validador: conferido na fonte (atômico)"
+      },
+      "id": "maraja-acu-02",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740815/large.jpeg",
+          "alt": "Um marajá-açu visto de baixo, com folhas longas e espinhosas. À esquerda, um cacho de flores claras pende de uma haste curva.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Maduro, o fruto do marajá-açu se abre em cerca de seis partes e fica parecendo uma flor.",
+          "resposta": "📚 Fonte: Etiqueta de Richard Spruce (Kew/Reflora, via GBIF)\nhttps://www.gbif.org/occurrence/2997422415\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 Maduro, o fruto do marajá-açu se abre em cerca de seis partes e fica parecendo uma flor.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 A comparação é do botânico Richard Spruce, em uma etiqueta de coleta do século 19, no Pará. Quando a casca se abre, o caroço cai.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 A comparação é do botânico Richard Spruce, em uma etiqueta de coleta do século 19, no Pará. Quando a casca se abre, o caroço cai.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 A comparação é do botânico Richard Spruce, em uma etiqueta de coleta do século 19, no Pará. Quando a casca se abre, o caroço cai.\n\n📚 Fontes:\nEtiqueta de Richard Spruce (Kew/Reflora, via GBIF): https://www.gbif.org/occurrence/2997422415\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "Para os Yanomami do sul da Venezuela, o marajá-açu é comida: o fruto é assado, e o palmito, cozido.",
+      "longo": "O palmito é levemente doce e preparado como verdura, segundo um estudo de 2002. Os Yanomami chamam a palmeira de moshihawe ke si.",
+      "fontes": [
+        {
+          "titulo": "Journal of Ethnobiology (Gertsch et al., 2002)",
+          "url": "https://archive.org/details/biostor-175122",
+          "trecho": "are eaten roasted and the slightly sweet heart is eaten cooked like a vegetable",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte"
+      },
+      "id": "maraja-acu-03",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740836/large.jpeg",
+          "alt": "Dedos seguram um cacho de flores do marajá-açu. Os raminhos cor de creme, cheios de botões, terminam em pontas finas.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Para os Yanomami do sul da Venezuela, o marajá-açu é comida: o fruto é assado, e o palmito, cozido.",
+          "resposta": "📚 Fonte: Journal of Ethnobiology (Gertsch et al., 2002)\nhttps://archive.org/details/biostor-175122\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 Para os Yanomami do sul da Venezuela, o marajá-açu é comida: o fruto é assado, e o palmito, cozido.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O palmito é levemente doce e preparado como verdura, segundo um estudo de 2002. Os Yanomami chamam a palmeira de moshihawe ke si.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O palmito é levemente doce e preparado como verdura, segundo um estudo de 2002. Os Yanomami chamam a palmeira de moshihawe ke si.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O palmito é levemente doce e preparado como verdura, segundo um estudo de 2002. Os Yanomami chamam a palmeira de moshihawe ke si.\n\n📚 Fontes:\nJournal of Ethnobiology (Gertsch et al., 2002): https://archive.org/details/biostor-175122\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "O tronco do marajá-açu é coberto de espinhos pretos, longos e achatados, que apontam para baixo.",
+      "longo": "Eles formam anéis regulares, como descreveu o naturalista Alfred Russel Wallace em 1853. As bases das folhas também são cheias de espinhos.",
+      "fontes": [
+        {
+          "titulo": "Wallace 1853, Palm Trees of the Amazon",
+          "url": "https://www.gutenberg.org/cache/epub/70075/pg70075.txt",
+          "trecho": "covered with long, flat, black spines, arranged in regular rings and pointing downwards",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte"
+      },
+      "id": "maraja-acu-04",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740860/large.jpeg",
+          "alt": "Um cacho de flores cor de creme pende do tronco espinhoso do marajá-açu, dentro de uma capa escura coberta de espinhos.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O tronco do marajá-açu é coberto de espinhos pretos, longos e achatados, que apontam para baixo.",
+          "resposta": "📚 Fonte: Wallace 1853, Palm Trees of the Amazon\nhttps://www.gutenberg.org/cache/epub/70075/pg70075.txt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 O tronco do marajá-açu é coberto de espinhos pretos, longos e achatados, que apontam para baixo.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Eles formam anéis regulares, como descreveu o naturalista Alfred Russel Wallace em 1853. As bases das folhas também são cheias de espinhos.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Eles formam anéis regulares, como descreveu o naturalista Alfred Russel Wallace em 1853. As bases das folhas também são cheias de espinhos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Eles formam anéis regulares, como descreveu o naturalista Alfred Russel Wallace em 1853. As bases das folhas também são cheias de espinhos.\n\n📚 Fontes:\nWallace 1853, Palm Trees of the Amazon: https://www.gutenberg.org/cache/epub/70075/pg70075.txt\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "conservacao",
+      "curto": "No Maranhão, botânicos avaliaram o marajá-açu como Vulnerável por causa do desmatamento.",
+      "longo": "A palmeira só é conhecida em quatro localidades do estado. A avaliação é de um artigo científico e usa os critérios da IUCN, mas não faz parte de uma lista oficial.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia – palmeiras Cocoseae do Maranhão",
+          "url": "https://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt",
+          "trecho": "it is known in only four different locations in Maranhão",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte"
+      },
+      "id": "maraja-acu-05",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740815/large.jpeg",
+          "alt": "Um marajá-açu visto de baixo, com folhas longas e espinhosas. À esquerda, um cacho de flores claras pende de uma haste curva.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 No Maranhão, botânicos avaliaram o marajá-açu como Vulnerável por causa do desmatamento.",
+          "resposta": "📚 Fonte: Rodriguésia – palmeiras Cocoseae do Maranhão\nhttps://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 No Maranhão, botânicos avaliaram o marajá-açu como Vulnerável por causa do desmatamento.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 A palmeira só é conhecida em quatro localidades do estado. A avaliação é de um artigo científico e usa os critérios da IUCN, mas não faz parte de uma lista oficial.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 A palmeira só é conhecida em quatro localidades do estado. A avaliação é de um artigo científico e usa os critérios da IUCN, mas não faz parte de uma lista oficial.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 A palmeira só é conhecida em quatro localidades do estado. A avaliação é de um artigo científico e usa os critérios da IUCN, mas não faz parte de uma lista oficial.\n\n📚 Fontes:\nRodriguésia – palmeiras Cocoseae do Maranhão: https://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "No marajá-açu, as flores femininas entram em ação à tarde, a partir das 14 horas, e seguem noite adentro.",
+      "longo": "O tucumã-do-pará, do mesmo gênero, faz diferente: as flores dele se abrem de dia. Os besouros que polinizam as duas palmeiras também são outros.",
+      "fontes": [
+        {
+          "titulo": "Journal of Pollination Ecology (Henderson, 2024)",
+          "url": "https://doi.org/10.26786/1920-7603(2024)782",
+          "trecho": "contrast between nocturnal anthesis and weevil/scarab pollination in A. gynacanthum, and diurnal anthesis and nitidulid pollination in A. vulgare",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Küchmeister et al. 1998 – Acta Amazonica",
+          "url": "https://doi.org/10.1590/1809-43921998283245",
+          "trecho": "Em A. gynacanthum a fase feminina começa a partir das 14:00 h",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte"
+      },
+      "id": "maraja-acu-06",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740836/large.jpeg",
+          "alt": "Dedos seguram um cacho de flores do marajá-açu. Os raminhos cor de creme, cheios de botões, terminam em pontas finas.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 No marajá-açu, as flores femininas entram em ação à tarde, a partir das 14 horas, e seguem noite adentro.",
+          "resposta": "📚 Fonte: Journal of Pollination Ecology (Henderson, 2024)\nhttps://doi.org/10.26786/1920-7603(2024)782\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 No marajá-açu, as flores femininas entram em ação à tarde, a partir das 14 horas, e seguem noite adentro.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O tucumã-do-pará, do mesmo gênero, faz diferente: as flores dele se abrem de dia. Os besouros que polinizam as duas palmeiras também são outros.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O tucumã-do-pará, do mesmo gênero, faz diferente: as flores dele se abrem de dia. Os besouros que polinizam as duas palmeiras também são outros.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O tucumã-do-pará, do mesmo gênero, faz diferente: as flores dele se abrem de dia. Os besouros que polinizam as duas palmeiras também são outros.\n\n📚 Fontes:\nJournal of Pollination Ecology (Henderson, 2024): https://doi.org/10.26786/1920-7603(2024)782\nKüchmeister et al. 1998 – Acta Amazonica: https://doi.org/10.1590/1809-43921998283245\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "No sul da Venezuela, os Yanomami têm um rio com nome de palmeira: Pahana u, o Mavaca.",
+      "longo": "O nome se refere ao marajá-açu ou a uma parente dele, a chambira. As duas são abundantes na região, segundo um estudo de 2002.",
+      "fontes": [
+        {
+          "titulo": "Journal of Ethnobiology (Gertsch et al., 2002)",
+          "url": "https://archive.org/download/biostor-175122/biostor-175122.pdf",
+          "trecho": "call this river Pahana u, which literally means A. chambira- or A. gynacanthum-river",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte | validador: conferido na fonte (atômico); link trocado pelo do PDF, onde está o trecho"
+      },
+      "id": "maraja-acu-07",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740860/large.jpeg",
+          "alt": "Um cacho de flores cor de creme pende do tronco espinhoso do marajá-açu, dentro de uma capa escura coberta de espinhos.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 No sul da Venezuela, os Yanomami têm um rio com nome de palmeira: Pahana u, o Mavaca.",
+          "resposta": "📚 Fonte: Journal of Ethnobiology (Gertsch et al., 2002)\nhttps://archive.org/download/biostor-175122/biostor-175122.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 No sul da Venezuela, os Yanomami têm um rio com nome de palmeira: Pahana u, o Mavaca.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O nome se refere ao marajá-açu ou a uma parente dele, a chambira. As duas são abundantes na região, segundo um estudo de 2002.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O nome se refere ao marajá-açu ou a uma parente dele, a chambira. As duas são abundantes na região, segundo um estudo de 2002.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O nome se refere ao marajá-açu ou a uma parente dele, a chambira. As duas são abundantes na região, segundo um estudo de 2002.\n\n📚 Fontes:\nJournal of Ethnobiology (Gertsch et al., 2002): https://archive.org/download/biostor-175122/biostor-175122.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Besouros, abelhas sem ferrão e moscas visitam as flores do marajá-açu na Amazônia Central.",
+      "longo": "Entre os besouros há gorgulhos e escaravelhos. As moscas-das-flores rondam nos dois primeiros dias e, no terceiro, comem pólen.",
+      "fontes": [
+        {
+          "titulo": "Küchmeister et al. 1998 – Acta Amazonica",
+          "url": "https://doi.org/10.1590/1809-43921998283245",
+          "trecho": "Apenas as Syrphidae voam ao redor das flores nos primeiros dois dias e no terceiro dia comem pólen",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "visitantes na tabela 1: Staphylinidae, Scarabaeidae, Curculionidae, Trigona, Syrphidae"
+      },
+      "id": "maraja-acu-08",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740815/large.jpeg",
+          "alt": "Um marajá-açu visto de baixo, com folhas longas e espinhosas. À esquerda, um cacho de flores claras pende de uma haste curva.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Besouros, abelhas sem ferrão e moscas visitam as flores do marajá-açu na Amazônia Central.",
+          "resposta": "📚 Fonte: Küchmeister et al. 1998 – Acta Amazonica\nhttps://doi.org/10.1590/1809-43921998283245\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 Besouros, abelhas sem ferrão e moscas visitam as flores do marajá-açu na Amazônia Central.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Entre os besouros há gorgulhos e escaravelhos. As moscas-das-flores rondam nos dois primeiros dias e, no terceiro, comem pólen.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Entre os besouros há gorgulhos e escaravelhos. As moscas-das-flores rondam nos dois primeiros dias e, no terceiro, comem pólen.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Entre os besouros há gorgulhos e escaravelhos. As moscas-das-flores rondam nos dois primeiros dias e, no terceiro, comem pólen.\n\n📚 Fontes:\nKüchmeister et al. 1998 – Acta Amazonica: https://doi.org/10.1590/1809-43921998283245\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "O marajá-açu cresce no sub-bosque da floresta de terra firme, a que não alaga.",
+      "longo": "Ele é comum em boa parte da Amazônia. Ocorre no Brasil, na Bolívia, no Peru, na Colômbia, na Venezuela e nas Guianas.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia – palmeiras Cocoseae do Maranhão",
+          "url": "https://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt",
+          "trecho": "It is widespread in the Amazon, with confirmed records for Bolivia, Peru, Colombia, Venezuela, Guianas, and Brazil",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Küchmeister et al. 1998 – Acta Amazonica",
+          "url": "https://doi.org/10.1590/1809-43921998283245",
+          "trecho": "sub-bosque de terra firme sobre solo seco e arenoso a argiloso",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte"
+      },
+      "id": "maraja-acu-09",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740836/large.jpeg",
+          "alt": "Dedos seguram um cacho de flores do marajá-açu. Os raminhos cor de creme, cheios de botões, terminam em pontas finas.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O marajá-açu cresce no sub-bosque da floresta de terra firme, a que não alaga.",
+          "resposta": "📚 Fonte: Rodriguésia – palmeiras Cocoseae do Maranhão\nhttps://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 O marajá-açu cresce no sub-bosque da floresta de terra firme, a que não alaga.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Ele é comum em boa parte da Amazônia. Ocorre no Brasil, na Bolívia, no Peru, na Colômbia, na Venezuela e nas Guianas.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Ele é comum em boa parte da Amazônia. Ocorre no Brasil, na Bolívia, no Peru, na Colômbia, na Venezuela e nas Guianas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Ele é comum em boa parte da Amazônia. Ocorre no Brasil, na Bolívia, no Peru, na Colômbia, na Venezuela e nas Guianas.\n\n📚 Fontes:\nRodriguésia – palmeiras Cocoseae do Maranhão: https://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt\nKüchmeister et al. 1998 – Acta Amazonica: https://doi.org/10.1590/1809-43921998283245\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "Em cada raminho do cacho floral do marajá-açu há uma única flor feminina.",
+      "longo": "As flores masculinas ficam no mesmo raminho. O estudo que descreveu isso foi feito na Amazônia Central, em 1998.",
+      "fontes": [
+        {
+          "titulo": "Küchmeister et al. 1998 – Acta Amazonica",
+          "url": "https://doi.org/10.1590/1809-43921998283245",
+          "trecho": "em A. gynacanthum só há uma flor pistilada por ráquila",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte"
+      },
+      "id": "maraja-acu-10",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740860/large.jpeg",
+          "alt": "Um cacho de flores cor de creme pende do tronco espinhoso do marajá-açu, dentro de uma capa escura coberta de espinhos.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Em cada raminho do cacho floral do marajá-açu há uma única flor feminina.",
+          "resposta": "📚 Fonte: Küchmeister et al. 1998 – Acta Amazonica\nhttps://doi.org/10.1590/1809-43921998283245\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 Em cada raminho do cacho floral do marajá-açu há uma única flor feminina.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 As flores masculinas ficam no mesmo raminho. O estudo que descreveu isso foi feito na Amazônia Central, em 1998.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 As flores masculinas ficam no mesmo raminho. O estudo que descreveu isso foi feito na Amazônia Central, em 1998.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 As flores masculinas ficam no mesmo raminho. O estudo que descreveu isso foi feito na Amazônia Central, em 1998.\n\n📚 Fontes:\nKüchmeister et al. 1998 – Acta Amazonica: https://doi.org/10.1590/1809-43921998283245\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "curiosidade",
+      "curto": "Wallace escreveu em 1853 que o fruto do marajá-açu não era comestível, mas os Yanomami o comem assado.",
+      "longo": "O naturalista conheceu a palmeira no Alto Rio Negro. O uso como alimento foi registrado no sul da Venezuela, em um estudo de 2002.",
+      "fontes": [
+        {
+          "titulo": "Wallace 1853, Palm Trees of the Amazon",
+          "url": "https://www.gutenberg.org/cache/epub/70075/pg70075.txt",
+          "trecho": "The fruit is small, ovate, of a red colour and not eatable",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Journal of Ethnobiology (Gertsch et al., 2002)",
+          "url": "https://archive.org/download/biostor-175122/biostor-175122.pdf",
+          "trecho": "are eaten roasted",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte | validador: conferido na fonte (atômico); link trocado pelo do PDF, onde está o trecho"
+      },
+      "id": "maraja-acu-11",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740815/large.jpeg",
+          "alt": "Um marajá-açu visto de baixo, com folhas longas e espinhosas. À esquerda, um cacho de flores claras pende de uma haste curva.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Wallace escreveu em 1853 que o fruto do marajá-açu não era comestível, mas os Yanomami o comem assado.",
+          "resposta": "📚 Fonte: Wallace 1853, Palm Trees of the Amazon\nhttps://www.gutenberg.org/cache/epub/70075/pg70075.txt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 Wallace escreveu em 1853 que o fruto do marajá-açu não era comestível, mas os Yanomami o comem assado.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O naturalista conheceu a palmeira no Alto Rio Negro. O uso como alimento foi registrado no sul da Venezuela, em um estudo de 2002.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O naturalista conheceu a palmeira no Alto Rio Negro. O uso como alimento foi registrado no sul da Venezuela, em um estudo de 2002.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O naturalista conheceu a palmeira no Alto Rio Negro. O uso como alimento foi registrado no sul da Venezuela, em um estudo de 2002.\n\n📚 Fontes:\nWallace 1853, Palm Trees of the Amazon: https://www.gutenberg.org/cache/epub/70075/pg70075.txt\nJournal of Ethnobiology (Gertsch et al., 2002): https://archive.org/download/biostor-175122/biostor-175122.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "O cacho de flores do marajá-açu pende da palmeira, a uma altura de 5 a 8 metros do chão.",
+      "longo": "Depois, os frutos crescem bem apertados na ponta de uma haste longa e cheia de espinhos.",
+      "fontes": [
+        {
+          "titulo": "Küchmeister et al. 1998 – Acta Amazonica",
+          "url": "https://www.scielo.br/j/aa/a/6M9g4Lkw3RwWdSz7wBzFZSS/?lang=pt&format=pdf",
+          "trecho": "pendente a uma altura de 5 - 8 m",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Wallace 1853, Palm Trees of the Amazon",
+          "url": "https://www.gutenberg.org/cache/epub/70075/pg70075.txt",
+          "trecho": "grows in a dense cluster at the end of the long stalk which is very spiny",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Wallace (1853) diz que o cacho fica ereto na flor; Küchmeister et al. (1998) e as fotos de Novo Airão mostram o cacho pendente, por isso foi usado o dado mais recente | validador: conferido na fonte (atômico); link trocado pelo do PDF, onde está o trecho"
+      },
+      "id": "maraja-acu-12",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740836/large.jpeg",
+          "alt": "Dedos seguram um cacho de flores do marajá-açu. Os raminhos cor de creme, cheios de botões, terminam em pontas finas.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O cacho de flores do marajá-açu pende da palmeira, a uma altura de 5 a 8 metros do chão.",
+          "resposta": "📚 Fonte: Küchmeister et al. 1998 – Acta Amazonica\nhttps://www.scielo.br/j/aa/a/6M9g4Lkw3RwWdSz7wBzFZSS/?lang=pt&format=pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 O cacho de flores do marajá-açu pende da palmeira, a uma altura de 5 a 8 metros do chão.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Depois, os frutos crescem bem apertados na ponta de uma haste longa e cheia de espinhos.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Depois, os frutos crescem bem apertados na ponta de uma haste longa e cheia de espinhos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Depois, os frutos crescem bem apertados na ponta de uma haste longa e cheia de espinhos.\n\n📚 Fontes:\nKüchmeister et al. 1998 – Acta Amazonica: https://www.scielo.br/j/aa/a/6M9g4Lkw3RwWdSz7wBzFZSS/?lang=pt&format=pdf\nWallace 1853, Palm Trees of the Amazon: https://www.gutenberg.org/cache/epub/70075/pg70075.txt\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "O marajá-açu é muito abundante entre as plantas finas das matas em regeneração de Santarém, no Pará.",
+      "longo": "O dado vem de um estudo de 2025 sobre florestas secundárias da Amazônia, ainda na versão anterior à revisão por outros cientistas.",
+      "fontes": [
+        {
+          "titulo": "bioRxiv (Elias et al., 2025)",
+          "url": "https://doi.org/10.1101/2025.11.25.690408",
+          "trecho": "A. gynacanthum was highly abundant among smaller stems in Santarém",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "preprint"
+      },
+      "id": "maraja-acu-13",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740860/large.jpeg",
+          "alt": "Um cacho de flores cor de creme pende do tronco espinhoso do marajá-açu, dentro de uma capa escura coberta de espinhos.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O marajá-açu é muito abundante entre as plantas finas das matas em regeneração de Santarém, no Pará.",
+          "resposta": "📚 Fonte: bioRxiv (Elias et al., 2025)\nhttps://doi.org/10.1101/2025.11.25.690408\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 O marajá-açu é muito abundante entre as plantas finas das matas em regeneração de Santarém, no Pará.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O dado vem de um estudo de 2025 sobre florestas secundárias da Amazônia, ainda na versão anterior à revisão por outros cientistas.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O dado vem de um estudo de 2025 sobre florestas secundárias da Amazônia, ainda na versão anterior à revisão por outros cientistas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O dado vem de um estudo de 2025 sobre florestas secundárias da Amazônia, ainda na versão anterior à revisão por outros cientistas.\n\n📚 Fontes:\nbioRxiv (Elias et al., 2025): https://doi.org/10.1101/2025.11.25.690408\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "reproducao",
+      "curto": "O cheiro das flores do marajá-açu é forte e costuma ser desagradável para nós.",
+      "longo": "Outras palmeiras da Amazônia têm flores com cheiro de legume cru ralado. As diferenças foram anotadas em um estudo com várias espécies.",
+      "fontes": [
+        {
+          "titulo": "Küchmeister et al. 1998 – Acta Amazonica",
+          "url": "https://doi.org/10.1590/1809-43921998283245",
+          "trecho": "Odores mais fortes e pungitivos, muitas vezes desagradáveis ao olfato humano",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte"
+      },
+      "id": "maraja-acu-14",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740815/large.jpeg",
+          "alt": "Um marajá-açu visto de baixo, com folhas longas e espinhosas. À esquerda, um cacho de flores claras pende de uma haste curva.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O cheiro das flores do marajá-açu é forte e costuma ser desagradável para nós.",
+          "resposta": "📚 Fonte: Küchmeister et al. 1998 – Acta Amazonica\nhttps://doi.org/10.1590/1809-43921998283245\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 O cheiro das flores do marajá-açu é forte e costuma ser desagradável para nós.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Outras palmeiras da Amazônia têm flores com cheiro de legume cru ralado. As diferenças foram anotadas em um estudo com várias espécies.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Outras palmeiras da Amazônia têm flores com cheiro de legume cru ralado. As diferenças foram anotadas em um estudo com várias espécies.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Outras palmeiras da Amazônia têm flores com cheiro de legume cru ralado. As diferenças foram anotadas em um estudo com várias espécies.\n\n📚 Fontes:\nKüchmeister et al. 1998 – Acta Amazonica: https://doi.org/10.1590/1809-43921998283245\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "aparencia",
+      "curto": "O marajá-açu tem de 3,5 a 9 metros e pode crescer sozinho ou em touceira.",
+      "longo": "As flores femininas são cobertas de espinhos pretos, o que ajuda a reconhecer a espécie. Os frutos maduros são vermelhos ou alaranjados.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia – palmeiras Cocoseae do Maranhão",
+          "url": "https://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt",
+          "trecho": "distinguished by its pistillate flowers covered with black spines and fruits with epicarp that splits at maturity",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Etiqueta de Richard Spruce (Kew/Reflora, via GBIF)",
+          "url": "https://www.gbif.org/occurrence/2997422415",
+          "trecho": "vermilion colour when ripe",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Herbário Leopoldo Krieger (UFJF), via GBIF",
+          "url": "https://www.gbif.org/occurrence/4955368107",
+          "trecho": "uns cocos achatados contra os outros, alaranjados",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte"
+      },
+      "id": "maraja-acu-15",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740836/large.jpeg",
+          "alt": "Dedos seguram um cacho de flores do marajá-açu. Os raminhos cor de creme, cheios de botões, terminam em pontas finas.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O marajá-açu tem de 3,5 a 9 metros e pode crescer sozinho ou em touceira.",
+          "resposta": "📚 Fonte: Rodriguésia – palmeiras Cocoseae do Maranhão\nhttps://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 O marajá-açu tem de 3,5 a 9 metros e pode crescer sozinho ou em touceira.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 As flores femininas são cobertas de espinhos pretos, o que ajuda a reconhecer a espécie. Os frutos maduros são vermelhos ou alaranjados.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 As flores femininas são cobertas de espinhos pretos, o que ajuda a reconhecer a espécie. Os frutos maduros são vermelhos ou alaranjados.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 As flores femininas são cobertas de espinhos pretos, o que ajuda a reconhecer a espécie. Os frutos maduros são vermelhos ou alaranjados.\n\n📚 Fontes:\nRodriguésia – palmeiras Cocoseae do Maranhão: https://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt\nEtiqueta de Richard Spruce (Kew/Reflora, via GBIF): https://www.gbif.org/occurrence/2997422415\nHerbário Leopoldo Krieger (UFJF), via GBIF: https://www.gbif.org/occurrence/4955368107\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "papel-ecologico",
+      "curto": "Em Belém, um azulão-da-amazônia foi achado chocando dois ovos em um ninho sobre uma folha de mumbaca.",
+      "longo": "Mumbaca é outro nome do marajá-açu. O ninho foi achado em 1928, na mata do Utinga, e entrou na coleção de Carlos Estêvão, descrita em um artigo de 1953.",
+      "fontes": [
+        {
+          "titulo": "Papéis Avulsos de Zoologia (Pinto, 1953)",
+          "url": "https://revistas.usp.br/paz/article/download/208752/193018/618399",
+          "trecho": "Ninho sobre uma folha de \"mumbaca\", com 2 ovos, a 7 palmos acima do solo",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "a fonte usa o nome popular mumbaca, sem o científico; a ave está como Cyanocompsa cyanoides rothschildii"
+      },
+      "id": "maraja-acu-16",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740860/large.jpeg",
+          "alt": "Um cacho de flores cor de creme pende do tronco espinhoso do marajá-açu, dentro de uma capa escura coberta de espinhos.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Em Belém, um azulão-da-amazônia foi achado chocando dois ovos em um ninho sobre uma folha de mumbaca.",
+          "resposta": "📚 Fonte: Papéis Avulsos de Zoologia (Pinto, 1953)\nhttps://revistas.usp.br/paz/article/download/208752/193018/618399\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 Em Belém, um azulão-da-amazônia foi achado chocando dois ovos em um ninho sobre uma folha de mumbaca.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Mumbaca é outro nome do marajá-açu. O ninho foi achado em 1928, na mata do Utinga, e entrou na coleção de Carlos Estêvão, descrita em um artigo de 1953.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Mumbaca é outro nome do marajá-açu. O ninho foi achado em 1928, na mata do Utinga, e entrou na coleção de Carlos Estêvão, descrita em um artigo de 1953.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Mumbaca é outro nome do marajá-açu. O ninho foi achado em 1928, na mata do Utinga, e entrou na coleção de Carlos Estêvão, descrita em um artigo de 1953.\n\n📚 Fontes:\nPapéis Avulsos de Zoologia (Pinto, 1953): https://revistas.usp.br/paz/article/download/208752/193018/618399\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "cultura",
+      "curto": "O povo Guajajara chama o marajá-açu de marayua; os Ka’apor, de ju ou jupihu.",
+      "longo": "Entre os Guajá, o nome é yu-’y. Os nomes estão em um estudo sobre as palmeiras do Maranhão, que também registra mumbaca e marajú.",
+      "fontes": [
+        {
+          "titulo": "Rodriguésia – palmeiras Cocoseae do Maranhão",
+          "url": "https://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt",
+          "trecho": "mumbaca, marajú, marayua (Guajajara), ju and jupihu (Ka’apor), yu-’y (Guajá)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "trecho lido na fonte"
+      },
+      "id": "maraja-acu-17",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740815/large.jpeg",
+          "alt": "Um marajá-açu visto de baixo, com folhas longas e espinhosas. À esquerda, um cacho de flores claras pende de uma haste curva.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O povo Guajajara chama o marajá-açu de marayua; os Ka’apor, de ju ou jupihu.",
+          "resposta": "📚 Fonte: Rodriguésia – palmeiras Cocoseae do Maranhão\nhttps://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 O povo Guajajara chama o marajá-açu de marayua; os Ka’apor, de ju ou jupihu.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Entre os Guajá, o nome é yu-’y. Os nomes estão em um estudo sobre as palmeiras do Maranhão, que também registra mumbaca e marajú.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Entre os Guajá, o nome é yu-’y. Os nomes estão em um estudo sobre as palmeiras do Maranhão, que também registra mumbaca e marajú.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Entre os Guajá, o nome é yu-’y. Os nomes estão em um estudo sobre as palmeiras do Maranhão, que também registra mumbaca e marajú.\n\n📚 Fontes:\nRodriguésia – palmeiras Cocoseae do Maranhão: https://www.scielo.br/j/rod/a/dhwGS4f6K6x5QW5NNDjWkbf/?format=html&lang=pt\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "habitat",
+      "curto": "Na Guiana, o marajá-açu está entre as plantas dominantes da mata, mas não apareceu nas roças.",
+      "longo": "O estudo, no norte do Rupununi, comparou quatro tipos de floresta e áreas de cultivo. A palmeira foi mais numerosa na mata dominada por palmeiras.",
+      "fontes": [
+        {
+          "titulo": "PLoS One (2014) – Rupununi, Guiana",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4113306/",
+          "trecho": "Astrocaryum gynacanthum Mart 6–13 0–5 0–5 0–11 0",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tabela 2; última coluna = farm plots"
+      },
+      "id": "maraja-acu-18",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740836/large.jpeg",
+          "alt": "Dedos seguram um cacho de flores do marajá-açu. Os raminhos cor de creme, cheios de botões, terminam em pontas finas.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Na Guiana, o marajá-açu está entre as plantas dominantes da mata, mas não apareceu nas roças.",
+          "resposta": "📚 Fonte: PLoS One (2014) – Rupununi, Guiana\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4113306/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 Na Guiana, o marajá-açu está entre as plantas dominantes da mata, mas não apareceu nas roças.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O estudo, no norte do Rupununi, comparou quatro tipos de floresta e áreas de cultivo. A palmeira foi mais numerosa na mata dominada por palmeiras.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O estudo, no norte do Rupununi, comparou quatro tipos de floresta e áreas de cultivo. A palmeira foi mais numerosa na mata dominada por palmeiras.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 O estudo, no norte do Rupununi, comparou quatro tipos de floresta e áreas de cultivo. A palmeira foi mais numerosa na mata dominada por palmeiras.\n\n📚 Fontes:\nPLoS One (2014) – Rupununi, Guiana: https://pmc.ncbi.nlm.nih.gov/articles/PMC4113306/\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "categoria": "ciencia",
+      "curto": "Em 2024, botânicos do Maranhão propuseram uma medida formal para proteger o nome científico do marajá-açu.",
+      "longo": "A proposta, publicada na revista Taxon, pede que o nome Astrocaryum gynacanthum seja conservado diante de Astrocaryum aculeatum, hoje usado para um tucumã.",
+      "fontes": [
+        {
+          "titulo": "Taxon (Lima e Almeida Jr., 2024)",
+          "url": "https://doi.org/10.1002/tax.13190",
+          "trecho": "Proposal to conserve the name Astrocaryum gynacanthum against A. aculeatum (Arecaceae)",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Flores et al. 2018 – recursos da Amazônia",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6171085/",
+          "trecho": "Astrocaryum aculeatum G. F. W. Meyer. Tucumã",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "só o título e os autores foram lidos (Crossref) | validador: conferido na fonte (atômico)"
+      },
+      "id": "maraja-acu-19",
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254740860/large.jpeg",
+          "alt": "Um cacho de flores cor de creme pende do tronco espinhoso do marajá-açu, dentro de uma capa escura coberta de espinhos.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/147980836"
+        },
+        "bluesky": {
+          "principal": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 Em 2024, botânicos do Maranhão propuseram uma medida formal para proteger o nome científico do marajá-açu.",
+          "resposta": "📚 Fonte: Taxon (Lima e Almeida Jr., 2024)\nhttps://doi.org/10.1002/tax.13190\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/633614\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌴 Marajá-açu (Astrocaryum gynacanthum)\n\n💡 Em 2024, botânicos do Maranhão propuseram uma medida formal para proteger o nome científico do marajá-açu.",
+        "threads": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 A proposta, publicada na revista Taxon, pede que o nome Astrocaryum gynacanthum seja conservado diante de Astrocaryum aculeatum, hoje usado para um tucumã.",
+        "mastodon": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 A proposta, publicada na revista Taxon, pede que o nome Astrocaryum gynacanthum seja conservado diante de Astrocaryum aculeatum, hoje usado para um tucumã.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌴 Marajá-açu\n🔬 Astrocaryum gynacanthum\n🌳 Amazônia\n\n💡 A proposta, publicada na revista Taxon, pede que o nome Astrocaryum gynacanthum seja conservado diante de Astrocaryum aculeatum, hoje usado para um tucumã.\n\n📚 Fontes:\nTaxon (Lima e Almeida Jr., 2024): https://doi.org/10.1002/tax.13190\nFlores et al. 2018 – recursos da Amazônia: https://pmc.ncbi.nlm.nih.gov/articles/PMC6171085/\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "ids": {
+    "jbrj": "15673",
+    "inaturalist": 633614,
+    "wikidata": "Q5709988"
+  }
+}

@@ -1,0 +1,813 @@
+{
+  "id": "piaba-do-mar",
+  "nome": "piaba-do-mar",
+  "artigo": "a",
+  "cientifico": "Pempheris schomburgkii",
+  "grupo": "peixe",
+  "emoji": "🐠",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "olhudo",
+    "papudinha",
+    "manteiga",
+    "sardinha-ouro",
+    "salivão"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Menos Preocupante (LC) na avaliação do ICMBio de 2013, publicada no Livro Vermelho (cópia da lista do SiBBr). Não consta na Portaria MMA 1.667/2026, que lista só a parente Pempheris gasparinii (VU). Não endêmica: vai das Bermudas a Santa Catarina."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378274006/large.jpg",
+      "autor": "Paulo Mascaretti",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/214032610",
+      "largura": 1250,
+      "altura": 1250,
+      "descricao": "Cardume de piabas-do-mar junto a uma rocha coberta de algas e esponjas. Os peixes têm dorso acobreado, laterais claras e amareladas e olhos grandes."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110230200/large.jpg",
+      "autor": "João D'Andretta",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/68123532",
+      "largura": 2048,
+      "altura": 1151,
+      "descricao": "Dezenas de piabas-do-mar amareladas na entrada escura de uma fenda na rocha, com organismos vermelhos e alaranjados no teto."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "piaba-do-mar-01",
+      "categoria": "aparencia",
+      "curto": "A piaba-do-mar jovem é tão transparente que dá para ver a coluna dentro do peixe vivo.",
+      "longo": "O FishBase descreve os jovens como quase transparentes, com brilho prateado no abdome. Vem provavelmente daí o nome em inglês \"glassy sweeper\", que fala em vidro.",
+      "fontes": [
+        {
+          "titulo": "FishBase – Pempheris schomburgkii",
+          "url": "https://www.fishbase.se/summary/Pempheris-schomburgkii.html",
+          "trecho": "the juveniles, which are so transparent that the backbone can be seen in the living fish",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378274006/large.jpg",
+          "alt": "Cardume de piabas-do-mar junto a uma rocha coberta de algas e esponjas. Os peixes têm dorso acobreado, laterais claras e amareladas e olhos grandes.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/214032610"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A piaba-do-mar jovem é tão transparente que dá para ver a coluna dentro do peixe vivo.",
+          "resposta": "📚 Fonte: FishBase – Pempheris schomburgkii\nhttps://www.fishbase.se/summary/Pempheris-schomburgkii.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 A piaba-do-mar jovem é tão transparente que dá para ver a coluna dentro do peixe vivo.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O FishBase descreve os jovens como quase transparentes, com brilho prateado no abdome. Vem provavelmente daí o nome em inglês \"glassy sweeper\", que fala em vidro.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O FishBase descreve os jovens como quase transparentes, com brilho prateado no abdome. Vem provavelmente daí o nome em inglês \"glassy sweeper\", que fala em vidro.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O FishBase descreve os jovens como quase transparentes, com brilho prateado no abdome. Vem provavelmente daí o nome em inglês \"glassy sweeper\", que fala em vidro.\n\n📚 Fontes:\nFishBase – Pempheris schomburgkii: https://www.fishbase.se/summary/Pempheris-schomburgkii.html\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-02",
+      "categoria": "comportamento",
+      "curto": "Depois do pôr do sol, a piaba-do-mar faz um coro de estalos que pode durar até 3 horas.",
+      "longo": "Pesquisadores gravaram o som em recifes de Guadalupe, no Caribe. São séries de estalos com frequência dominante de 360 Hz, produzidas em coro.",
+      "fontes": [
+        {
+          "titulo": "Bertucci et al. 2021 – resumo no AGRIS",
+          "url": "https://agris.fao.org/search/en/records/65dffcc54c5aef494fe75e25",
+          "trecho": "they were produced in chorus, starting after sunset and lasting up to 3 h",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110230200/large.jpg",
+          "alt": "Dezenas de piabas-do-mar amareladas na entrada escura de uma fenda na rocha, com organismos vermelhos e alaranjados no teto.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68123532"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois do pôr do sol, a piaba-do-mar faz um coro de estalos que pode durar até 3 horas.",
+          "resposta": "📚 Fonte: Bertucci et al. 2021 – resumo no AGRIS\nhttps://agris.fao.org/search/en/records/65dffcc54c5aef494fe75e25\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 Depois do pôr do sol, a piaba-do-mar faz um coro de estalos que pode durar até 3 horas.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores gravaram o som em recifes de Guadalupe, no Caribe. São séries de estalos com frequência dominante de 360 Hz, produzidas em coro.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores gravaram o som em recifes de Guadalupe, no Caribe. São séries de estalos com frequência dominante de 360 Hz, produzidas em coro.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores gravaram o som em recifes de Guadalupe, no Caribe. São séries de estalos com frequência dominante de 360 Hz, produzidas em coro.\n\n📚 Fontes:\nBertucci et al. 2021 – resumo no AGRIS: https://agris.fao.org/search/en/records/65dffcc54c5aef494fe75e25\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-03",
+      "categoria": "comportamento",
+      "curto": "Em Fernando de Noronha, a piaba-do-mar sai do esconderijo em pleno dia para ser limpa por outro peixe.",
+      "longo": "O limpador é o budião-de-noronha (Thalassoma noronhanum). Em 22 registros num naufrágio, pequenos grupos deixaram o abrigo e nadaram em direção a ele.",
+      "fontes": [
+        {
+          "titulo": "Sazima et al. 2005 – Neotropical Ichthyology",
+          "url": "https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en",
+          "trecho": "In all instances the sweepers moved out from their hiding places in small groups and streamed towards the wrasses",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378274006/large.jpg",
+          "alt": "Cardume de piabas-do-mar junto a uma rocha coberta de algas e esponjas. Os peixes têm dorso acobreado, laterais claras e amareladas e olhos grandes.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/214032610"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Fernando de Noronha, a piaba-do-mar sai do esconderijo em pleno dia para ser limpa por outro peixe.",
+          "resposta": "📚 Fonte: Sazima et al. 2005 – Neotropical Ichthyology\nhttps://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 Em Fernando de Noronha, a piaba-do-mar sai do esconderijo em pleno dia para ser limpa por outro peixe.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O limpador é o budião-de-noronha (Thalassoma noronhanum). Em 22 registros num naufrágio, pequenos grupos deixaram o abrigo e nadaram em direção a ele.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O limpador é o budião-de-noronha (Thalassoma noronhanum). Em 22 registros num naufrágio, pequenos grupos deixaram o abrigo e nadaram em direção a ele.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O limpador é o budião-de-noronha (Thalassoma noronhanum). Em 22 registros num naufrágio, pequenos grupos deixaram o abrigo e nadaram em direção a ele.\n\n📚 Fontes:\nSazima et al. 2005 – Neotropical Ichthyology: https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-04",
+      "categoria": "ciencia",
+      "curto": "A piaba-do-mar faz som com um par de músculos grandes presos à bexiga natatória.",
+      "longo": "Os músculos esticam a parte da frente da bexiga natatória. Uma camada interna de tecido elástico funciona como mola e ajuda o órgão a voltar à posição inicial.",
+      "fontes": [
+        {
+          "titulo": "Bertucci et al. 2021 – resumo no AGRIS",
+          "url": "https://agris.fao.org/search/en/records/65dffcc54c5aef494fe75e25",
+          "trecho": "a pair of large sonic muscles which inserted dorsally on a contractible anterior part of the swim bladder",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110230200/large.jpg",
+          "alt": "Dezenas de piabas-do-mar amareladas na entrada escura de uma fenda na rocha, com organismos vermelhos e alaranjados no teto.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68123532"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A piaba-do-mar faz som com um par de músculos grandes presos à bexiga natatória.",
+          "resposta": "📚 Fonte: Bertucci et al. 2021 – resumo no AGRIS\nhttps://agris.fao.org/search/en/records/65dffcc54c5aef494fe75e25\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 A piaba-do-mar faz som com um par de músculos grandes presos à bexiga natatória.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os músculos esticam a parte da frente da bexiga natatória. Uma camada interna de tecido elástico funciona como mola e ajuda o órgão a voltar à posição inicial.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os músculos esticam a parte da frente da bexiga natatória. Uma camada interna de tecido elástico funciona como mola e ajuda o órgão a voltar à posição inicial.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os músculos esticam a parte da frente da bexiga natatória. Uma camada interna de tecido elástico funciona como mola e ajuda o órgão a voltar à posição inicial.\n\n📚 Fontes:\nBertucci et al. 2021 – resumo no AGRIS: https://agris.fao.org/search/en/records/65dffcc54c5aef494fe75e25\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-05",
+      "categoria": "habitat",
+      "curto": "De dia, a piaba-do-mar se esconde em grandes grupos dentro de buracos, fendas e grutas.",
+      "longo": "Pesquisadores descrevem a espécie como ativa à noite. O FishBase também registra agregações em fendas escuras e cavernas.",
+      "fontes": [
+        {
+          "titulo": "Sazima et al. 2005 – Neotropical Ichthyology",
+          "url": "https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en",
+          "trecho": "hides at daytime in large aggregations and shelters in holes, crevices and grottos",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "FishBase – Pempheris schomburgkii",
+          "url": "https://www.fishbase.se/summary/Pempheris-schomburgkii.html",
+          "trecho": "Form aggregations in dark crevices and caves",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378274006/large.jpg",
+          "alt": "Cardume de piabas-do-mar junto a uma rocha coberta de algas e esponjas. Os peixes têm dorso acobreado, laterais claras e amareladas e olhos grandes.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/214032610"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 De dia, a piaba-do-mar se esconde em grandes grupos dentro de buracos, fendas e grutas.",
+          "resposta": "📚 Fonte: Sazima et al. 2005 – Neotropical Ichthyology\nhttps://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 De dia, a piaba-do-mar se esconde em grandes grupos dentro de buracos, fendas e grutas.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores descrevem a espécie como ativa à noite. O FishBase também registra agregações em fendas escuras e cavernas.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores descrevem a espécie como ativa à noite. O FishBase também registra agregações em fendas escuras e cavernas.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores descrevem a espécie como ativa à noite. O FishBase também registra agregações em fendas escuras e cavernas.\n\n📚 Fontes:\nSazima et al. 2005 – Neotropical Ichthyology: https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en\nFishBase – Pempheris schomburgkii: https://www.fishbase.se/summary/Pempheris-schomburgkii.html\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-06",
+      "categoria": "conservacao",
+      "curto": "A piaba-do-mar é classificada como Menos Preocupante (LC) no Livro Vermelho do ICMBio.",
+      "longo": "A avaliação nacional é de 2013 e saiu no Livro Vermelho da fauna brasileira. A IUCN também classifica a espécie como Menos Preocupante no mundo.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Pempheris schomburgkii – LC – 2013",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "FishBase – Pempheris schomburgkii",
+          "url": "https://www.fishbase.se/summary/Pempheris-schomburgkii.html",
+          "trecho": "Least Concern (LC); Date assessed: 29 January 2013",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110230200/large.jpg",
+          "alt": "Dezenas de piabas-do-mar amareladas na entrada escura de uma fenda na rocha, com organismos vermelhos e alaranjados no teto.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68123532"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A piaba-do-mar é classificada como Menos Preocupante (LC) no Livro Vermelho do ICMBio.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 A piaba-do-mar é classificada como Menos Preocupante (LC) no Livro Vermelho do ICMBio.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional é de 2013 e saiu no Livro Vermelho da fauna brasileira. A IUCN também classifica a espécie como Menos Preocupante no mundo.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional é de 2013 e saiu no Livro Vermelho da fauna brasileira. A IUCN também classifica a espécie como Menos Preocupante no mundo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação nacional é de 2013 e saiu no Livro Vermelho da fauna brasileira. A IUCN também classifica a espécie como Menos Preocupante no mundo.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nFishBase – Pempheris schomburgkii: https://www.fishbase.se/summary/Pempheris-schomburgkii.html\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-07",
+      "categoria": "alimentacao",
+      "curto": "A piaba-do-mar come zooplâncton, principalmente larvas de invertebrados.",
+      "longo": "O zooplâncton é formado por animais que vivem à deriva na água. A espécie procura esse alimento à noite, na coluna d'água.",
+      "fontes": [
+        {
+          "titulo": "FishBase – Pempheris schomburgkii",
+          "url": "https://www.fishbase.se/summary/Pempheris-schomburgkii.html",
+          "trecho": "Feeds on zooplankton, particularly the larval stages of invertebrates",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Sazima et al. 2005 – Neotropical Ichthyology",
+          "url": "https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en",
+          "trecho": "forage for plankton in the water column at night",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378274006/large.jpg",
+          "alt": "Cardume de piabas-do-mar junto a uma rocha coberta de algas e esponjas. Os peixes têm dorso acobreado, laterais claras e amareladas e olhos grandes.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/214032610"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A piaba-do-mar come zooplâncton, principalmente larvas de invertebrados.",
+          "resposta": "📚 Fonte: FishBase – Pempheris schomburgkii\nhttps://www.fishbase.se/summary/Pempheris-schomburgkii.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 A piaba-do-mar come zooplâncton, principalmente larvas de invertebrados.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O zooplâncton é formado por animais que vivem à deriva na água. A espécie procura esse alimento à noite, na coluna d'água.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O zooplâncton é formado por animais que vivem à deriva na água. A espécie procura esse alimento à noite, na coluna d'água.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O zooplâncton é formado por animais que vivem à deriva na água. A espécie procura esse alimento à noite, na coluna d'água.\n\n📚 Fontes:\nFishBase – Pempheris schomburgkii: https://www.fishbase.se/summary/Pempheris-schomburgkii.html\nSazima et al. 2005 – Neotropical Ichthyology: https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-08",
+      "categoria": "comportamento",
+      "curto": "Ao anoitecer, as piabas-do-mar deixam o abrigo juntas, em uma coluna densa de peixes.",
+      "longo": "Depois elas se espalham para comer plâncton em grupos pequenos, em pares ou sozinhas.",
+      "fontes": [
+        {
+          "titulo": "Sazima et al. 2005 – Neotropical Ichthyology",
+          "url": "https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en",
+          "trecho": "leaves its shelters in a dense column at dusk, and forage for plankton in the water column at night, in small groups, pairs or even alone",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110230200/large.jpg",
+          "alt": "Dezenas de piabas-do-mar amareladas na entrada escura de uma fenda na rocha, com organismos vermelhos e alaranjados no teto.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68123532"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao anoitecer, as piabas-do-mar deixam o abrigo juntas, em uma coluna densa de peixes.",
+          "resposta": "📚 Fonte: Sazima et al. 2005 – Neotropical Ichthyology\nhttps://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 Ao anoitecer, as piabas-do-mar deixam o abrigo juntas, em uma coluna densa de peixes.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois elas se espalham para comer plâncton em grupos pequenos, em pares ou sozinhas.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois elas se espalham para comer plâncton em grupos pequenos, em pares ou sozinhas.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois elas se espalham para comer plâncton em grupos pequenos, em pares ou sozinhas.\n\n📚 Fontes:\nSazima et al. 2005 – Neotropical Ichthyology: https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-09",
+      "categoria": "curiosidade",
+      "curto": "Cada limpeza de uma piaba-do-mar dura até 3 segundos, e logo o limpador passa para a próxima.",
+      "longo": "Em Fernando de Noronha, grupos de 5 a 35 piabas se juntavam perto do budião-de-noronha. O peixe limpador inspecionava uma de cada vez, a até um metro do fundo.",
+      "fontes": [
+        {
+          "titulo": "Sazima et al. 2005 – Neotropical Ichthyology",
+          "url": "https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en",
+          "trecho": "cleaning interaction with a given individual lasted up to 3 sec",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378274006/large.jpg",
+          "alt": "Cardume de piabas-do-mar junto a uma rocha coberta de algas e esponjas. Os peixes têm dorso acobreado, laterais claras e amareladas e olhos grandes.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/214032610"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Cada limpeza de uma piaba-do-mar dura até 3 segundos, e logo o limpador passa para a próxima.",
+          "resposta": "📚 Fonte: Sazima et al. 2005 – Neotropical Ichthyology\nhttps://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 Cada limpeza de uma piaba-do-mar dura até 3 segundos, e logo o limpador passa para a próxima.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Fernando de Noronha, grupos de 5 a 35 piabas se juntavam perto do budião-de-noronha. O peixe limpador inspecionava uma de cada vez, a até um metro do fundo.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Fernando de Noronha, grupos de 5 a 35 piabas se juntavam perto do budião-de-noronha. O peixe limpador inspecionava uma de cada vez, a até um metro do fundo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Fernando de Noronha, grupos de 5 a 35 piabas se juntavam perto do budião-de-noronha. O peixe limpador inspecionava uma de cada vez, a até um metro do fundo.\n\n📚 Fontes:\nSazima et al. 2005 – Neotropical Ichthyology: https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-10",
+      "categoria": "aparencia",
+      "curto": "A piaba-do-mar adulta é cor de cobre e tem uma faixa escura na base da nadadeira anal.",
+      "longo": "A cor também aparece em um dos nomes em inglês, \"copper sweeper\", que fala em cobre. O corpo é curto e alto.",
+      "fontes": [
+        {
+          "titulo": "FishBase – Pempheris schomburgkii",
+          "url": "https://www.fishbase.se/summary/Pempheris-schomburgkii.html",
+          "trecho": "coppery with a dark band at base of anal fin",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "FishBase – nomes comuns",
+          "url": "https://www.fishbase.se/ComNames/CommonNamesList.php?ID=3593",
+          "trecho": "Copper sweeper",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110230200/large.jpg",
+          "alt": "Dezenas de piabas-do-mar amareladas na entrada escura de uma fenda na rocha, com organismos vermelhos e alaranjados no teto.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68123532"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A piaba-do-mar adulta é cor de cobre e tem uma faixa escura na base da nadadeira anal.",
+          "resposta": "📚 Fonte: FishBase – Pempheris schomburgkii\nhttps://www.fishbase.se/summary/Pempheris-schomburgkii.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 A piaba-do-mar adulta é cor de cobre e tem uma faixa escura na base da nadadeira anal.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor também aparece em um dos nomes em inglês, \"copper sweeper\", que fala em cobre. O corpo é curto e alto.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor também aparece em um dos nomes em inglês, \"copper sweeper\", que fala em cobre. O corpo é curto e alto.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor também aparece em um dos nomes em inglês, \"copper sweeper\", que fala em cobre. O corpo é curto e alto.\n\n📚 Fontes:\nFishBase – Pempheris schomburgkii: https://www.fishbase.se/summary/Pempheris-schomburgkii.html\nFishBase – nomes comuns: https://www.fishbase.se/ComNames/CommonNamesList.php?ID=3593\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-11",
+      "categoria": "papel-ecologico",
+      "curto": "Em recifes do Caribe mexicano, a piaba-do-mar ficou entre os peixes no topo de um estudo de cadeia alimentar.",
+      "longo": "Pesquisadores mediram isótopos de nitrogênio em 48 espécies de invertebrados e peixes, um sinal da posição na cadeia alimentar. Os valores mais altos foram de quatro peixes carnívoros, entre eles a piaba-do-mar.",
+      "fontes": [
+        {
+          "titulo": "Morillo-Velarde et al. 2018 – Scientific Reports",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5841442/",
+          "trecho": "the highest δ15N values were obtained for four carnivorous fishes",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378274006/large.jpg",
+          "alt": "Cardume de piabas-do-mar junto a uma rocha coberta de algas e esponjas. Os peixes têm dorso acobreado, laterais claras e amareladas e olhos grandes.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/214032610"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em recifes do Caribe mexicano, a piaba-do-mar ficou entre os peixes no topo de um estudo de cadeia alimentar.",
+          "resposta": "📚 Fonte: Morillo-Velarde et al. 2018 – Scientific Reports\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5841442/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 Em recifes do Caribe mexicano, a piaba-do-mar ficou entre os peixes no topo de um estudo de cadeia alimentar.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores mediram isótopos de nitrogênio em 48 espécies de invertebrados e peixes, um sinal da posição na cadeia alimentar. Os valores mais altos foram de quatro peixes carnívoros, entre eles a piaba-do-mar.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores mediram isótopos de nitrogênio em 48 espécies de invertebrados e peixes, um sinal da posição na cadeia alimentar. Os valores mais altos foram de quatro peixes carnívoros, entre eles a piaba-do-mar.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores mediram isótopos de nitrogênio em 48 espécies de invertebrados e peixes, um sinal da posição na cadeia alimentar. Os valores mais altos foram de quatro peixes carnívoros, entre eles a piaba-do-mar.\n\n📚 Fontes:\nMorillo-Velarde et al. 2018 – Scientific Reports: https://pmc.ncbi.nlm.nih.gov/articles/PMC5841442/\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-12",
+      "categoria": "comportamento",
+      "curto": "Quando um peixe caçador passa perto, a piaba-do-mar interrompe a limpeza e volta na hora para o abrigo.",
+      "longo": "A reação foi vista em Fernando de Noronha com a passagem de peixes das famílias dos xaréus (Carangidae) e dos vermelhos (Lutjanidae).",
+      "fontes": [
+        {
+          "titulo": "Sazima et al. 2005 – Neotropical Ichthyology",
+          "url": "https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en",
+          "trecho": "caused the glassy sweepers to immediately retreat back to their shelters",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110230200/large.jpg",
+          "alt": "Dezenas de piabas-do-mar amareladas na entrada escura de uma fenda na rocha, com organismos vermelhos e alaranjados no teto.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68123532"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando um peixe caçador passa perto, a piaba-do-mar interrompe a limpeza e volta na hora para o abrigo.",
+          "resposta": "📚 Fonte: Sazima et al. 2005 – Neotropical Ichthyology\nhttps://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 Quando um peixe caçador passa perto, a piaba-do-mar interrompe a limpeza e volta na hora para o abrigo.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A reação foi vista em Fernando de Noronha com a passagem de peixes das famílias dos xaréus (Carangidae) e dos vermelhos (Lutjanidae).",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A reação foi vista em Fernando de Noronha com a passagem de peixes das famílias dos xaréus (Carangidae) e dos vermelhos (Lutjanidae).\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A reação foi vista em Fernando de Noronha com a passagem de peixes das famílias dos xaréus (Carangidae) e dos vermelhos (Lutjanidae).\n\n📚 Fontes:\nSazima et al. 2005 – Neotropical Ichthyology: https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-13",
+      "categoria": "habitat",
+      "curto": "A piaba-do-mar vive no Atlântico ocidental, das Bermudas até Santa Catarina.",
+      "longo": "É uma faixa que vai de cerca de 32 graus de latitude norte a 29 graus sul. A espécie é associada a recifes, entre 3 e 30 metros de profundidade.",
+      "fontes": [
+        {
+          "titulo": "Pinheiro et al. 2016 – ZooKeys",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4768368/",
+          "trecho": "widely distributed in the western Atlantic, from Bermuda (32°N) to Santa Catarina, Brazil (29°S)",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "FishBase – Pempheris schomburgkii",
+          "url": "https://www.fishbase.se/summary/Pempheris-schomburgkii.html",
+          "trecho": "reef-associated; depth range 3 - 30 m",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378274006/large.jpg",
+          "alt": "Cardume de piabas-do-mar junto a uma rocha coberta de algas e esponjas. Os peixes têm dorso acobreado, laterais claras e amareladas e olhos grandes.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/214032610"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A piaba-do-mar vive no Atlântico ocidental, das Bermudas até Santa Catarina.",
+          "resposta": "📚 Fonte: Pinheiro et al. 2016 – ZooKeys\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4768368/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 A piaba-do-mar vive no Atlântico ocidental, das Bermudas até Santa Catarina.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma faixa que vai de cerca de 32 graus de latitude norte a 29 graus sul. A espécie é associada a recifes, entre 3 e 30 metros de profundidade.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma faixa que vai de cerca de 32 graus de latitude norte a 29 graus sul. A espécie é associada a recifes, entre 3 e 30 metros de profundidade.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma faixa que vai de cerca de 32 graus de latitude norte a 29 graus sul. A espécie é associada a recifes, entre 3 e 30 metros de profundidade.\n\n📚 Fontes:\nPinheiro et al. 2016 – ZooKeys: https://pmc.ncbi.nlm.nih.gov/articles/PMC4768368/\nFishBase – Pempheris schomburgkii: https://www.fishbase.se/summary/Pempheris-schomburgkii.html\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-14",
+      "categoria": "ciencia",
+      "curto": "O genoma da piaba-do-mar já foi montado: 24 pares de cromossomos e cerca de 746 milhões de letras.",
+      "longo": "O trabalho faz parte do Projeto Genomas de Vertebrados. O relatório, de novembro de 2025, é do centro francês Genoscope.",
+      "fontes": [
+        {
+          "titulo": "Genoscope – relatório do genoma (2025)",
+          "url": "https://www.genoscope.cns.fr/externe/lbgb/bge/fPemSco2_hap1.pdf",
+          "trecho": "was generated as part of the Vertebrate Genomes Project",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O relatório dá número haploide 24 e ploidia 2 (origem: \"ancestor\") e 746.079.414 pares de bases no conjunto haploide."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110230200/large.jpg",
+          "alt": "Dezenas de piabas-do-mar amareladas na entrada escura de uma fenda na rocha, com organismos vermelhos e alaranjados no teto.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68123532"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O genoma da piaba-do-mar já foi montado: 24 pares de cromossomos e cerca de 746 milhões de letras.",
+          "resposta": "📚 Fonte: Genoscope – relatório do genoma (2025)\nhttps://www.genoscope.cns.fr/externe/lbgb/bge/fPemSco2_hap1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 O genoma da piaba-do-mar já foi montado: 24 pares de cromossomos e cerca de 746 milhões de letras.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O trabalho faz parte do Projeto Genomas de Vertebrados. O relatório, de novembro de 2025, é do centro francês Genoscope.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O trabalho faz parte do Projeto Genomas de Vertebrados. O relatório, de novembro de 2025, é do centro francês Genoscope.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O trabalho faz parte do Projeto Genomas de Vertebrados. O relatório, de novembro de 2025, é do centro francês Genoscope.\n\n📚 Fontes:\nGenoscope – relatório do genoma (2025): https://www.genoscope.cns.fr/externe/lbgb/bge/fPemSco2_hap1.pdf\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-15",
+      "categoria": "curiosidade",
+      "curto": "Um peixinho limpador a um metro do abrigo não bastou: a piaba-do-mar só foi limpa pelo budião-de-noronha.",
+      "longo": "No naufrágio estudado em Fernando de Noronha, góbios limpadores mantinham cerca de 20 estações. Algumas piabas até posaram para eles, mas nenhuma limpeza foi registrada.",
+      "fontes": [
+        {
+          "titulo": "Sazima et al. 2005 – Neotropical Ichthyology",
+          "url": "https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en",
+          "trecho": "occasionally posed to the gobies but we recorded no cleaning interactions",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378274006/large.jpg",
+          "alt": "Cardume de piabas-do-mar junto a uma rocha coberta de algas e esponjas. Os peixes têm dorso acobreado, laterais claras e amareladas e olhos grandes.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/214032610"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um peixinho limpador a um metro do abrigo não bastou: a piaba-do-mar só foi limpa pelo budião-de-noronha.",
+          "resposta": "📚 Fonte: Sazima et al. 2005 – Neotropical Ichthyology\nhttps://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 Um peixinho limpador a um metro do abrigo não bastou: a piaba-do-mar só foi limpa pelo budião-de-noronha.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No naufrágio estudado em Fernando de Noronha, góbios limpadores mantinham cerca de 20 estações. Algumas piabas até posaram para eles, mas nenhuma limpeza foi registrada.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No naufrágio estudado em Fernando de Noronha, góbios limpadores mantinham cerca de 20 estações. Algumas piabas até posaram para eles, mas nenhuma limpeza foi registrada.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No naufrágio estudado em Fernando de Noronha, góbios limpadores mantinham cerca de 20 estações. Algumas piabas até posaram para eles, mas nenhuma limpeza foi registrada.\n\n📚 Fontes:\nSazima et al. 2005 – Neotropical Ichthyology: https://www.scielo.br/j/ni/a/cb5gLSr8zTGVNDwdJ7cJwLy/?lang=en\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-16",
+      "categoria": "habitat",
+      "curto": "Na Baía da Ilha Grande (RJ), a piaba-do-mar foi mais comum longe da foz do rio.",
+      "longo": "O estudo contou peixes em recifes rochosos de ilhas, entre 2 e 8 metros de profundidade. A distância da foz foi o fator que melhor explicou a distribuição dos peixes.",
+      "fontes": [
+        {
+          "titulo": "Neves et al. 2016 – PLoS ONE",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5131968/",
+          "trecho": "the reverse trend was exhibited by Sparisoma frondosum, Pempheris schomburgkii",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110230200/large.jpg",
+          "alt": "Dezenas de piabas-do-mar amareladas na entrada escura de uma fenda na rocha, com organismos vermelhos e alaranjados no teto.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68123532"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Baía da Ilha Grande (RJ), a piaba-do-mar foi mais comum longe da foz do rio.",
+          "resposta": "📚 Fonte: Neves et al. 2016 – PLoS ONE\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5131968/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 Na Baía da Ilha Grande (RJ), a piaba-do-mar foi mais comum longe da foz do rio.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo contou peixes em recifes rochosos de ilhas, entre 2 e 8 metros de profundidade. A distância da foz foi o fator que melhor explicou a distribuição dos peixes.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo contou peixes em recifes rochosos de ilhas, entre 2 e 8 metros de profundidade. A distância da foz foi o fator que melhor explicou a distribuição dos peixes.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo contou peixes em recifes rochosos de ilhas, entre 2 e 8 metros de profundidade. A distância da foz foi o fator que melhor explicou a distribuição dos peixes.\n\n📚 Fontes:\nNeves et al. 2016 – PLoS ONE: https://pmc.ncbi.nlm.nih.gov/articles/PMC5131968/\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-17",
+      "categoria": "aparencia",
+      "curto": "A piaba-do-mar tem a boca muito inclinada e o ventre em curva funda, que afina até a cauda.",
+      "longo": "Ela chega a 15 centímetros de comprimento. O perfil do ventre é curvo antes da nadadeira anal e sobe em direção à cauda, que é fina.",
+      "fontes": [
+        {
+          "titulo": "FishBase – Pempheris schomburgkii",
+          "url": "https://www.fishbase.se/summary/Pempheris-schomburgkii.html",
+          "trecho": "Ventral profile deeply curved in front of anal fin, tapering upward to slender caudal peduncle. Mouth very oblique",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378274006/large.jpg",
+          "alt": "Cardume de piabas-do-mar junto a uma rocha coberta de algas e esponjas. Os peixes têm dorso acobreado, laterais claras e amareladas e olhos grandes.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/214032610"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A piaba-do-mar tem a boca muito inclinada e o ventre em curva funda, que afina até a cauda.",
+          "resposta": "📚 Fonte: FishBase – Pempheris schomburgkii\nhttps://www.fishbase.se/summary/Pempheris-schomburgkii.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 A piaba-do-mar tem a boca muito inclinada e o ventre em curva funda, que afina até a cauda.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela chega a 15 centímetros de comprimento. O perfil do ventre é curvo antes da nadadeira anal e sobe em direção à cauda, que é fina.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela chega a 15 centímetros de comprimento. O perfil do ventre é curvo antes da nadadeira anal e sobe em direção à cauda, que é fina.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela chega a 15 centímetros de comprimento. O perfil do ventre é curvo antes da nadadeira anal e sobe em direção à cauda, que é fina.\n\n📚 Fontes:\nFishBase – Pempheris schomburgkii: https://www.fishbase.se/summary/Pempheris-schomburgkii.html\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-18",
+      "categoria": "ciencia",
+      "curto": "Os sons da piaba-do-mar parecem ter dois usos: dar alarme e manter o grupo unido.",
+      "longo": "Os sons gravados no recife eram mais longos que os de peixes segurados na mão. Por isso os autores sugerem dois tipos: sinais de alarme e sinais ligados à coesão do grupo e à reprodução.",
+      "fontes": [
+        {
+          "titulo": "Bertucci et al. 2021 – resumo no AGRIS",
+          "url": "https://agris.fao.org/search/en/records/65dffcc54c5aef494fe75e25",
+          "trecho": "acoustic signals that act as distress calls and those that might be involved in group-level activities such as group cohesion and reproduction",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110230200/large.jpg",
+          "alt": "Dezenas de piabas-do-mar amareladas na entrada escura de uma fenda na rocha, com organismos vermelhos e alaranjados no teto.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68123532"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os sons da piaba-do-mar parecem ter dois usos: dar alarme e manter o grupo unido.",
+          "resposta": "📚 Fonte: Bertucci et al. 2021 – resumo no AGRIS\nhttps://agris.fao.org/search/en/records/65dffcc54c5aef494fe75e25\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 Os sons da piaba-do-mar parecem ter dois usos: dar alarme e manter o grupo unido.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os sons gravados no recife eram mais longos que os de peixes segurados na mão. Por isso os autores sugerem dois tipos: sinais de alarme e sinais ligados à coesão do grupo e à reprodução.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os sons gravados no recife eram mais longos que os de peixes segurados na mão. Por isso os autores sugerem dois tipos: sinais de alarme e sinais ligados à coesão do grupo e à reprodução.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os sons gravados no recife eram mais longos que os de peixes segurados na mão. Por isso os autores sugerem dois tipos: sinais de alarme e sinais ligados à coesão do grupo e à reprodução.\n\n📚 Fontes:\nBertucci et al. 2021 – resumo no AGRIS: https://agris.fao.org/search/en/records/65dffcc54c5aef494fe75e25\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-19",
+      "categoria": "cultura",
+      "curto": "Piaba-do-mar, salivão, \"pez vidrio\": o mesmo peixe tem mais de uma dezena de nomes.",
+      "longo": "O FishBase reúne nomes em vários idiomas. Em espanhol, \"pez vidrio\" quer dizer peixe-vidro, e \"barrendero transparente\", varredor transparente.",
+      "fontes": [
+        {
+          "titulo": "FishBase – nomes comuns",
+          "url": "https://www.fishbase.se/ComNames/CommonNamesList.php?ID=3593",
+          "trecho": "Barrendero transparente; Pez vidrio; Piaba do mar; Salivão",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026. | validador: tirados os países (Venezuela e México), que a página citada não liga aos nomes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378274006/large.jpg",
+          "alt": "Cardume de piabas-do-mar junto a uma rocha coberta de algas e esponjas. Os peixes têm dorso acobreado, laterais claras e amareladas e olhos grandes.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/214032610"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Piaba-do-mar, salivão, \"pez vidrio\": o mesmo peixe tem mais de uma dezena de nomes.",
+          "resposta": "📚 Fonte: FishBase – nomes comuns\nhttps://www.fishbase.se/ComNames/CommonNamesList.php?ID=3593\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 Piaba-do-mar, salivão, \"pez vidrio\": o mesmo peixe tem mais de uma dezena de nomes.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O FishBase reúne nomes em vários idiomas. Em espanhol, \"pez vidrio\" quer dizer peixe-vidro, e \"barrendero transparente\", varredor transparente.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O FishBase reúne nomes em vários idiomas. Em espanhol, \"pez vidrio\" quer dizer peixe-vidro, e \"barrendero transparente\", varredor transparente.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O FishBase reúne nomes em vários idiomas. Em espanhol, \"pez vidrio\" quer dizer peixe-vidro, e \"barrendero transparente\", varredor transparente.\n\n📚 Fontes:\nFishBase – nomes comuns: https://www.fishbase.se/ComNames/CommonNamesList.php?ID=3593\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-20",
+      "categoria": "conservacao",
+      "curto": "Uma prima da piaba-do-mar, exclusiva da Ilha da Trindade (ES), está ameaçada de extinção.",
+      "longo": "Pempheris gasparinii foi descrita em 2016 e só é conhecida nos recifes rasos da ilha, a 1.200 km da costa. Ela está na categoria Vulnerável da lista nacional de 2026.",
+      "fontes": [
+        {
+          "titulo": "Pinheiro et al. 2016 – ZooKeys",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4768368/",
+          "trecho": "It is only known to occur in the shallow reefs of Trindade Island, 1200 km east of the Brazilian coast",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Portaria GM/MMA 1.667/2026",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/9-portaria-gm_mma-no-1-667-de-27-de-abril-de-2026.pdf",
+          "trecho": "Pempheris gasparinii – VU",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido na fonte em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110230200/large.jpg",
+          "alt": "Dezenas de piabas-do-mar amareladas na entrada escura de uma fenda na rocha, com organismos vermelhos e alaranjados no teto.\n\nFoto: João D'Andretta (CC BY), via iNaturalist: https://www.inaturalist.org/observations/68123532"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma prima da piaba-do-mar, exclusiva da Ilha da Trindade (ES), está ameaçada de extinção.",
+          "resposta": "📚 Fonte: Pinheiro et al. 2016 – ZooKeys\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4768368/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 João D'Andretta (CC BY)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 Uma prima da piaba-do-mar, exclusiva da Ilha da Trindade (ES), está ameaçada de extinção.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pempheris gasparinii foi descrita em 2016 e só é conhecida nos recifes rasos da ilha, a 1.200 km da costa. Ela está na categoria Vulnerável da lista nacional de 2026.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pempheris gasparinii foi descrita em 2016 e só é conhecida nos recifes rasos da ilha, a 1.200 km da costa. Ela está na categoria Vulnerável da lista nacional de 2026.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pempheris gasparinii foi descrita em 2016 e só é conhecida nos recifes rasos da ilha, a 1.200 km da costa. Ela está na categoria Vulnerável da lista nacional de 2026.\n\n📚 Fontes:\nPinheiro et al. 2016 – ZooKeys: https://pmc.ncbi.nlm.nih.gov/articles/PMC4768368/\nPortaria GM/MMA 1.667/2026: https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/saiba-mais/documentos-e-downloads/9-portaria-gm_mma-no-1-667-de-27-de-abril-de-2026.pdf\n📷 João D'Andretta (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "piaba-do-mar-21",
+      "categoria": "conservacao",
+      "curto": "Em São Paulo, a piaba-do-mar está na lista de 2018 como espécie com Dados Insuficientes.",
+      "longo": "Ela aparece no Anexo III do decreto estadual, que reúne espécies sem informação suficiente para avaliar o risco de extinção no estado.",
+      "fontes": [
+        {
+          "titulo": "Decreto SP 63.853/2018",
+          "url": "https://isigam.ambiente.sp.gov.br/sigam3/repositorio/573/documentos/Decreto_Estadual_63853_2018.pdf",
+          "trecho": "Pempheriformes Pempheridae Pempheris schomburgkii Müller & Troschel, 1848",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fato extra de status regional (SP, DD, 2018), conferido no cabeçalho do Anexo III."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378274006/large.jpg",
+          "alt": "Cardume de piabas-do-mar junto a uma rocha coberta de algas e esponjas. Os peixes têm dorso acobreado, laterais claras e amareladas e olhos grandes.\n\nFoto: Paulo Mascaretti (CC0), via iNaturalist: https://www.inaturalist.org/observations/214032610"
+        },
+        "bluesky": {
+          "principal": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em São Paulo, a piaba-do-mar está na lista de 2018 como espécie com Dados Insuficientes.",
+          "resposta": "📚 Fonte: Decreto SP 63.853/2018\nhttps://isigam.ambiente.sp.gov.br/sigam3/repositorio/573/documentos/Decreto_Estadual_63853_2018.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/49300\n📷 Paulo Mascaretti (CC0)"
+        },
+        "x": "🐠 Piaba-do-mar (Pempheris schomburgkii)\n\n💡 Em São Paulo, a piaba-do-mar está na lista de 2018 como espécie com Dados Insuficientes.",
+        "threads": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela aparece no Anexo III do decreto estadual, que reúne espécies sem informação suficiente para avaliar o risco de extinção no estado.",
+        "mastodon": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela aparece no Anexo III do decreto estadual, que reúne espécies sem informação suficiente para avaliar o risco de extinção no estado.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐠 Piaba-do-mar\n🔬 Pempheris schomburgkii\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela aparece no Anexo III do decreto estadual, que reúne espécies sem informação suficiente para avaliar o risco de extinção no estado.\n\n📚 Fontes:\nDecreto SP 63.853/2018: https://isigam.ambiente.sp.gov.br/sigam3/repositorio/573/documentos/Decreto_Estadual_63853_2018.pdf\n📷 Paulo Mascaretti (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 49300,
+  "ids": {
+    "jbrj": "73815",
+    "inaturalist": 49300,
+    "wikidata": "Q2239685"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "comprimento",
+        "valor": 15,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "associado a recifes",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

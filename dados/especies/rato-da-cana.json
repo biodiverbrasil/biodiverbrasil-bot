@@ -1,0 +1,746 @@
+{
+  "id": "rato-da-cana",
+  "nome": "rato-da-cana",
+  "artigo": "o",
+  "cientifico": "Zygodontomys brevicauda",
+  "grupo": "mamifero",
+  "emoji": "🐀",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "rato-do-mato"
+  ],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC, 2014) na cópia local da lista do Livro Vermelho no SiBBr (item 451753); não aparece na Portaria MMA 1.704/2026 (busca por \"Zygodontomys\" no texto do PDF). Bioma, estados (AP, AM, PA, RR) e o nome \"rato-do-mato\" vêm da Lista de Mamíferos do Brasil (SBMz, v2025-1)."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882090/large.jpg",
+      "autor": "Artur Alves",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/404532514",
+      "largura": 1153,
+      "altura": 2048,
+      "descricao": "Rato-da-cana visto de cima, à noite, no chão de terra ao lado de um tufo de capim. O pelo é marrom-acinzentado e as orelhas são arredondadas; há folhas secas em volta."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882084/large.jpg",
+      "autor": "Artur Alves",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/404532514",
+      "largura": 2048,
+      "altura": 1153,
+      "descricao": "Rato-da-cana de lado, à noite, iluminado por lanterna entre folhas de capim. Ele tem pelo marrom-acinzentado e patas rosadas, e está junto de uma folha seca grande."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "rato-da-cana-01",
+      "categoria": "comportamento",
+      "curto": "Abre trilhas no meio do capim para ligar a toca aos lugares onde há comida.",
+      "longo": "Ele prefere áreas com cobertura densa no chão. As tocas ficam em buracos ou sob as raízes de capins e de outras plantas.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "They prefer areas of dense ground cover, where they make runways leading from burrows to areas with resources",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Behavior: trilhas, cobertura densa e tocas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882090/large.jpg",
+          "alt": "Rato-da-cana visto de cima, à noite, no chão de terra ao lado de um tufo de capim. O pelo é marrom-acinzentado e as orelhas são arredondadas; há folhas secas em volta.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Abre trilhas no meio do capim para ligar a toca aos lugares onde há comida.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 Abre trilhas no meio do capim para ligar a toca aos lugares onde há comida.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele prefere áreas com cobertura densa no chão. As tocas ficam em buracos ou sob as raízes de capins e de outras plantas.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele prefere áreas com cobertura densa no chão. As tocas ficam em buracos ou sob as raízes de capins e de outras plantas.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele prefere áreas com cobertura densa no chão. As tocas ficam em buracos ou sob as raízes de capins e de outras plantas.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-02",
+      "categoria": "reproducao",
+      "curto": "As fêmeas amadurecem antes de completar um mês de vida: em média, aos 25,6 dias.",
+      "longo": "Os machos demoram mais, cerca de 42 dias. A presença de machos adultos acelera o crescimento do útero das fêmeas jovens.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "Females become mature by 25.6 days after birth, and males become mature by 42.3 days",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Reproduction"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882084/large.jpg",
+          "alt": "Rato-da-cana de lado, à noite, iluminado por lanterna entre folhas de capim. Ele tem pelo marrom-acinzentado e patas rosadas, e está junto de uma folha seca grande.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas amadurecem antes de completar um mês de vida: em média, aos 25,6 dias.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 As fêmeas amadurecem antes de completar um mês de vida: em média, aos 25,6 dias.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos demoram mais, cerca de 42 dias. A presença de machos adultos acelera o crescimento do útero das fêmeas jovens.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos demoram mais, cerca de 42 dias. A presença de machos adultos acelera o crescimento do útero das fêmeas jovens.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos demoram mais, cerca de 42 dias. A presença de machos adultos acelera o crescimento do útero das fêmeas jovens.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-03",
+      "categoria": "ciencia",
+      "curto": "No Brasil, os ratos deste gênero podem ser três espécies, e duas delas ainda não foram descritas.",
+      "longo": "Análises moleculares separaram três linhagens, que coincidem com os cariótipos (o conjunto de cromossomos) conhecidos. Uma revisão mais ampla do gênero ainda está pendente.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Moreira et al., 2020)",
+          "url": "https://zenodo.org/record/4566886",
+          "trecho": "recovered three major clades congruent with known karyotypes",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "tratamento de Moreira et al. 2020, que cita Bonvicino et al. 2009"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882090/large.jpg",
+          "alt": "Rato-da-cana visto de cima, à noite, no chão de terra ao lado de um tufo de capim. O pelo é marrom-acinzentado e as orelhas são arredondadas; há folhas secas em volta.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, os ratos deste gênero podem ser três espécies, e duas delas ainda não foram descritas.",
+          "resposta": "📚 Fonte: Zootaxa (Moreira et al., 2020)\nhttps://zenodo.org/record/4566886\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 No Brasil, os ratos deste gênero podem ser três espécies, e duas delas ainda não foram descritas.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Análises moleculares separaram três linhagens, que coincidem com os cariótipos (o conjunto de cromossomos) conhecidos. Uma revisão mais ampla do gênero ainda está pendente.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Análises moleculares separaram três linhagens, que coincidem com os cariótipos (o conjunto de cromossomos) conhecidos. Uma revisão mais ampla do gênero ainda está pendente.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Análises moleculares separaram três linhagens, que coincidem com os cariótipos (o conjunto de cromossomos) conhecidos. Uma revisão mais ampla do gênero ainda está pendente.\n\n📚 Fontes:\nZootaxa (Moreira et al., 2020): https://zenodo.org/record/4566886\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-04",
+      "categoria": "habitat",
+      "curto": "Nas savanas de Roraima, ele está associado sobretudo às bordas das matas de galeria.",
+      "longo": "Segundo os pesquisadores, essas bordas podem funcionar como fonte de indivíduos para as savanas abertas. A espécie parece ser colonizadora desses ambientes.",
+      "fontes": [
+        {
+          "titulo": "Arquivos do Museu Nacional (Cordeiro e Oliveira, 2005)",
+          "url": "https://revistas.ufrj.br/index.php/amn/article/download/48768/26421/136674",
+          "trecho": "was shown to be associated particularly with the edges of the gallery forests. This habitat type may act as source habitats for open savannas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo e discussão do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882084/large.jpg",
+          "alt": "Rato-da-cana de lado, à noite, iluminado por lanterna entre folhas de capim. Ele tem pelo marrom-acinzentado e patas rosadas, e está junto de uma folha seca grande.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas savanas de Roraima, ele está associado sobretudo às bordas das matas de galeria.",
+          "resposta": "📚 Fonte: Arquivos do Museu Nacional (Cordeiro e Oliveira, 2005)\nhttps://revistas.ufrj.br/index.php/amn/article/download/48768/26421/136674\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 Nas savanas de Roraima, ele está associado sobretudo às bordas das matas de galeria.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo os pesquisadores, essas bordas podem funcionar como fonte de indivíduos para as savanas abertas. A espécie parece ser colonizadora desses ambientes.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo os pesquisadores, essas bordas podem funcionar como fonte de indivíduos para as savanas abertas. A espécie parece ser colonizadora desses ambientes.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo os pesquisadores, essas bordas podem funcionar como fonte de indivíduos para as savanas abertas. A espécie parece ser colonizadora desses ambientes.\n\n📚 Fontes:\nArquivos do Museu Nacional (Cordeiro e Oliveira, 2005): https://revistas.ufrj.br/index.php/amn/article/download/48768/26421/136674\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-05",
+      "categoria": "reproducao",
+      "curto": "Procria o ano todo, sem estação certa, e não responde a mudanças na duração dos dias.",
+      "longo": "Nesta espécie, o acasalamento está ligado à oferta de recursos ou a sinais sociais.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "Short-tailed cane mice do not respond to changes in photoperiod; instead, mating habits are related to resource availability or social cues",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Reproduction"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882090/large.jpg",
+          "alt": "Rato-da-cana visto de cima, à noite, no chão de terra ao lado de um tufo de capim. O pelo é marrom-acinzentado e as orelhas são arredondadas; há folhas secas em volta.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Procria o ano todo, sem estação certa, e não responde a mudanças na duração dos dias.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 Procria o ano todo, sem estação certa, e não responde a mudanças na duração dos dias.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nesta espécie, o acasalamento está ligado à oferta de recursos ou a sinais sociais.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nesta espécie, o acasalamento está ligado à oferta de recursos ou a sinais sociais.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Nesta espécie, o acasalamento está ligado à oferta de recursos ou a sinais sociais.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-06",
+      "categoria": "alimentacao",
+      "curto": "O cardápio tem sementes, grãos, insetos e frutas, e também fungos, larvas e capim.",
+      "longo": "A dieta é tão variada que a espécie é usada em estudos sobre qualidade da alimentação e funcionamento do sistema digestivo.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "omnivorous, feeding mostly on seeds, grains, insects and fruit. They are also known to eat fungi, insect larvae and grass",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Food Habits"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882084/large.jpg",
+          "alt": "Rato-da-cana de lado, à noite, iluminado por lanterna entre folhas de capim. Ele tem pelo marrom-acinzentado e patas rosadas, e está junto de uma folha seca grande.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O cardápio tem sementes, grãos, insetos e frutas, e também fungos, larvas e capim.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 O cardápio tem sementes, grãos, insetos e frutas, e também fungos, larvas e capim.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é tão variada que a espécie é usada em estudos sobre qualidade da alimentação e funcionamento do sistema digestivo.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é tão variada que a espécie é usada em estudos sobre qualidade da alimentação e funcionamento do sistema digestivo.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A dieta é tão variada que a espécie é usada em estudos sobre qualidade da alimentação e funcionamento do sistema digestivo.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-07",
+      "categoria": "reproducao",
+      "curto": "O filhote nasce sem pelos e sem dentes e só abre os olhos no sexto ou sétimo dia.",
+      "longo": "Em cativeiro, os recém-nascidos pesam de 3 a 4 gramas. A pelagem juvenil aparece por volta do quinto dia, e a mãe amamenta por até 11 dias.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "Neonates are born altricial, without hair and teeth (...) open their eyes on the 6th or 7th day following birth",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seções Physical Description e Reproduction | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882090/large.jpg",
+          "alt": "Rato-da-cana visto de cima, à noite, no chão de terra ao lado de um tufo de capim. O pelo é marrom-acinzentado e as orelhas são arredondadas; há folhas secas em volta.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O filhote nasce sem pelos e sem dentes e só abre os olhos no sexto ou sétimo dia.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 O filhote nasce sem pelos e sem dentes e só abre os olhos no sexto ou sétimo dia.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em cativeiro, os recém-nascidos pesam de 3 a 4 gramas. A pelagem juvenil aparece por volta do quinto dia, e a mãe amamenta por até 11 dias.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em cativeiro, os recém-nascidos pesam de 3 a 4 gramas. A pelagem juvenil aparece por volta do quinto dia, e a mãe amamenta por até 11 dias.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em cativeiro, os recém-nascidos pesam de 3 a 4 gramas. A pelagem juvenil aparece por volta do quinto dia, e a mãe amamenta por até 11 dias.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-08",
+      "categoria": "papel-ecologico",
+      "curto": "Corujas, gaviões, o cachorro-do-mato e o jaguarundi estão entre os predadores deste roedor.",
+      "longo": "Entre as aves estão a suindara, a coruja-orelhuda e o gavião-peneira. Ele é uma presa importante para uma grande variedade de carnívoros.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "They are an important prey item for a wide variety of carnivorous animals",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seções Predation e Ecosystem Roles; nomes em português dados a partir dos nomes científicos da página (Tyto alba, Asio clamator, Elanus leucurus, Cerdocyon thous)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882084/large.jpg",
+          "alt": "Rato-da-cana de lado, à noite, iluminado por lanterna entre folhas de capim. Ele tem pelo marrom-acinzentado e patas rosadas, e está junto de uma folha seca grande.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Corujas, gaviões, o cachorro-do-mato e o jaguarundi estão entre os predadores deste roedor.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 Corujas, gaviões, o cachorro-do-mato e o jaguarundi estão entre os predadores deste roedor.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre as aves estão a suindara, a coruja-orelhuda e o gavião-peneira. Ele é uma presa importante para uma grande variedade de carnívoros.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre as aves estão a suindara, a coruja-orelhuda e o gavião-peneira. Ele é uma presa importante para uma grande variedade de carnívoros.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre as aves estão a suindara, a coruja-orelhuda e o gavião-peneira. Ele é uma presa importante para uma grande variedade de carnívoros.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-09",
+      "categoria": "comportamento",
+      "curto": "A população muda com a comida: até 15 ratos por hectare na fartura e menos de 1 na escassez.",
+      "longo": "A densidade varia conforme a estação e os recursos. Os números mais baixos podem ocorrer em épocas de clima severo e pouco alimento.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "When resources are abundant, densities can be up to 15 mice per ha",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Behavior"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882090/large.jpg",
+          "alt": "Rato-da-cana visto de cima, à noite, no chão de terra ao lado de um tufo de capim. O pelo é marrom-acinzentado e as orelhas são arredondadas; há folhas secas em volta.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A população muda com a comida: até 15 ratos por hectare na fartura e menos de 1 na escassez.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 A população muda com a comida: até 15 ratos por hectare na fartura e menos de 1 na escassez.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A densidade varia conforme a estação e os recursos. Os números mais baixos podem ocorrer em épocas de clima severo e pouco alimento.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A densidade varia conforme a estação e os recursos. Os números mais baixos podem ocorrer em épocas de clima severo e pouco alimento.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A densidade varia conforme a estação e os recursos. Os números mais baixos podem ocorrer em épocas de clima severo e pouco alimento.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-10",
+      "categoria": "aparencia",
+      "curto": "A cauda costuma medir só três quartos do comprimento da cabeça e do corpo juntos.",
+      "longo": "A cabeça e o corpo somam de 95 a 155 milímetros. A cauda mais curta e os pés traseiros curtos ajudam a distinguir o gênero da maioria dos roedores da mesma subfamília.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "Tail length is typically three-quarters the length of an individual's head-body length",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Physical Description | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882084/large.jpg",
+          "alt": "Rato-da-cana de lado, à noite, iluminado por lanterna entre folhas de capim. Ele tem pelo marrom-acinzentado e patas rosadas, e está junto de uma folha seca grande.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cauda costuma medir só três quartos do comprimento da cabeça e do corpo juntos.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 A cauda costuma medir só três quartos do comprimento da cabeça e do corpo juntos.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cabeça e o corpo somam de 95 a 155 milímetros. A cauda mais curta e os pés traseiros curtos ajudam a distinguir o gênero da maioria dos roedores da mesma subfamília.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cabeça e o corpo somam de 95 a 155 milímetros. A cauda mais curta e os pés traseiros curtos ajudam a distinguir o gênero da maioria dos roedores da mesma subfamília.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cabeça e o corpo somam de 95 a 155 milímetros. A cauda mais curta e os pés traseiros curtos ajudam a distinguir o gênero da maioria dos roedores da mesma subfamília.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-11",
+      "categoria": "ciencia",
+      "curto": "Num estudo em Roraima, a taxa de captura da espécie foi de só 0,57%.",
+      "longo": "O esforço somou 9.479 armadilhas-dia na região do rio Surumu. Com esses dados e uma imagem de satélite, os pesquisadores mapearam a distribuição potencial da espécie.",
+      "fontes": [
+        {
+          "titulo": "Arquivos do Museu Nacional (Cordeiro e Oliveira, 2005)",
+          "url": "https://revistas.ufrj.br/index.php/amn/article/download/48768/26421/136674",
+          "trecho": "In a total effort of 9479 trap days, the trap success for Z. brevicauda was 0.57%",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882090/large.jpg",
+          "alt": "Rato-da-cana visto de cima, à noite, no chão de terra ao lado de um tufo de capim. O pelo é marrom-acinzentado e as orelhas são arredondadas; há folhas secas em volta.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Roraima, a taxa de captura da espécie foi de só 0,57%.",
+          "resposta": "📚 Fonte: Arquivos do Museu Nacional (Cordeiro e Oliveira, 2005)\nhttps://revistas.ufrj.br/index.php/amn/article/download/48768/26421/136674\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 Num estudo em Roraima, a taxa de captura da espécie foi de só 0,57%.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O esforço somou 9.479 armadilhas-dia na região do rio Surumu. Com esses dados e uma imagem de satélite, os pesquisadores mapearam a distribuição potencial da espécie.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O esforço somou 9.479 armadilhas-dia na região do rio Surumu. Com esses dados e uma imagem de satélite, os pesquisadores mapearam a distribuição potencial da espécie.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O esforço somou 9.479 armadilhas-dia na região do rio Surumu. Com esses dados e uma imagem de satélite, os pesquisadores mapearam a distribuição potencial da espécie.\n\n📚 Fontes:\nArquivos do Museu Nacional (Cordeiro e Oliveira, 2005): https://revistas.ufrj.br/index.php/amn/article/download/48768/26421/136674\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-12",
+      "categoria": "habitat",
+      "curto": "Vive em campos, brejos, florestas, beiras de estrada e plantações, em geral até 600 metros de altitude.",
+      "longo": "Como ocupa ambientes tão diferentes, ele se adapta melhor do que a maioria dos roedores da mesma subfamília a áreas próximas de ocupação humana.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "grasslands, marshes, roadsides, forests and agricultural lands, and is typically found at lower elevations (0 to 600 m)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Habitat"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882084/large.jpg",
+          "alt": "Rato-da-cana de lado, à noite, iluminado por lanterna entre folhas de capim. Ele tem pelo marrom-acinzentado e patas rosadas, e está junto de uma folha seca grande.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Vive em campos, brejos, florestas, beiras de estrada e plantações, em geral até 600 metros de altitude.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 Vive em campos, brejos, florestas, beiras de estrada e plantações, em geral até 600 metros de altitude.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Como ocupa ambientes tão diferentes, ele se adapta melhor do que a maioria dos roedores da mesma subfamília a áreas próximas de ocupação humana.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Como ocupa ambientes tão diferentes, ele se adapta melhor do que a maioria dos roedores da mesma subfamília a áreas próximas de ocupação humana.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Como ocupa ambientes tão diferentes, ele se adapta melhor do que a maioria dos roedores da mesma subfamília a áreas próximas de ocupação humana.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-13",
+      "categoria": "conservacao",
+      "curto": "Os mosaicos de mata e savana onde ele vive em Roraima vêm sendo alterados pelo gado e pela agricultura.",
+      "longo": "O alerta é de um estudo de 2005. Segundo os autores, essas mudanças podem afetar a viabilidade de parte da fauna de uma região ainda pouco conhecida.",
+      "fontes": [
+        {
+          "titulo": "Arquivos do Museu Nacional (Cordeiro e Oliveira, 2005)",
+          "url": "https://revistas.ufrj.br/index.php/amn/article/download/48768/26421/136674",
+          "trecho": "forest-savanna complexes are being altered by cattle grazing and agriculture",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "fim da discussão do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882090/large.jpg",
+          "alt": "Rato-da-cana visto de cima, à noite, no chão de terra ao lado de um tufo de capim. O pelo é marrom-acinzentado e as orelhas são arredondadas; há folhas secas em volta.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Os mosaicos de mata e savana onde ele vive em Roraima vêm sendo alterados pelo gado e pela agricultura.",
+          "resposta": "📚 Fonte: Arquivos do Museu Nacional (Cordeiro e Oliveira, 2005)\nhttps://revistas.ufrj.br/index.php/amn/article/download/48768/26421/136674\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 Os mosaicos de mata e savana onde ele vive em Roraima vêm sendo alterados pelo gado e pela agricultura.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta é de um estudo de 2005. Segundo os autores, essas mudanças podem afetar a viabilidade de parte da fauna de uma região ainda pouco conhecida.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta é de um estudo de 2005. Segundo os autores, essas mudanças podem afetar a viabilidade de parte da fauna de uma região ainda pouco conhecida.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta é de um estudo de 2005. Segundo os autores, essas mudanças podem afetar a viabilidade de parte da fauna de uma região ainda pouco conhecida.\n\n📚 Fontes:\nArquivos do Museu Nacional (Cordeiro e Oliveira, 2005): https://revistas.ufrj.br/index.php/amn/article/download/48768/26421/136674\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-14",
+      "categoria": "curiosidade",
+      "curto": "Em inglês ele é o “cane mouse”, o rato da cana, e é encontrado nas bordas de canaviais.",
+      "longo": "Também aparece nas bordas de lavouras de sorgo e milho, onde pode causar estragos.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "it can be found on the borders of sugar cane fields and fields containing sorghum and corn",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "título da página e seção Economic Importance"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882084/large.jpg",
+          "alt": "Rato-da-cana de lado, à noite, iluminado por lanterna entre folhas de capim. Ele tem pelo marrom-acinzentado e patas rosadas, e está junto de uma folha seca grande.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Em inglês ele é o “cane mouse”, o rato da cana, e é encontrado nas bordas de canaviais.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 Em inglês ele é o “cane mouse”, o rato da cana, e é encontrado nas bordas de canaviais.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também aparece nas bordas de lavouras de sorgo e milho, onde pode causar estragos.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também aparece nas bordas de lavouras de sorgo e milho, onde pode causar estragos.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Também aparece nas bordas de lavouras de sorgo e milho, onde pode causar estragos.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-15",
+      "categoria": "aparencia",
+      "curto": "A cor muda com o lugar: ratos de ilhas são mais pigmentados que os de regiões áridas do continente.",
+      "longo": "O pelo é castanho-grisalho com tons de amarelo e vermelho. A barriga vai do branco-acinzentado a tons mais escuros de cinza.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "Island residents are more richly pigmented than those found in arid, mainland regions",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Physical Description"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882090/large.jpg",
+          "alt": "Rato-da-cana visto de cima, à noite, no chão de terra ao lado de um tufo de capim. O pelo é marrom-acinzentado e as orelhas são arredondadas; há folhas secas em volta.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A cor muda com o lugar: ratos de ilhas são mais pigmentados que os de regiões áridas do continente.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 A cor muda com o lugar: ratos de ilhas são mais pigmentados que os de regiões áridas do continente.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O pelo é castanho-grisalho com tons de amarelo e vermelho. A barriga vai do branco-acinzentado a tons mais escuros de cinza.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O pelo é castanho-grisalho com tons de amarelo e vermelho. A barriga vai do branco-acinzentado a tons mais escuros de cinza.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O pelo é castanho-grisalho com tons de amarelo e vermelho. A barriga vai do branco-acinzentado a tons mais escuros de cinza.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-16",
+      "categoria": "comportamento",
+      "curto": "É noturno e anda pelo chão: raramente é encontrado em árvores.",
+      "longo": "O ninho é feito de capim e restos de plantas, sob raízes de árvores, em buracos ou direto no chão.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "nocturnal and terrestrial. They are seldom found in or captured in trees",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seções Behavior e Reproduction (ninho)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882084/large.jpg",
+          "alt": "Rato-da-cana de lado, à noite, iluminado por lanterna entre folhas de capim. Ele tem pelo marrom-acinzentado e patas rosadas, e está junto de uma folha seca grande.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 É noturno e anda pelo chão: raramente é encontrado em árvores.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 É noturno e anda pelo chão: raramente é encontrado em árvores.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é feito de capim e restos de plantas, sob raízes de árvores, em buracos ou direto no chão.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é feito de capim e restos de plantas, sob raízes de árvores, em buracos ou direto no chão.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho é feito de capim e restos de plantas, sob raízes de árvores, em buracos ou direto no chão.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-17",
+      "categoria": "habitat",
+      "curto": "Ao norte do rio Amazonas, os ratos deste gênero formam populações separadas, em manchas isoladas de savana.",
+      "longo": "A distribuição geral do rato-da-cana vai do leste da Costa Rica ao oeste do Equador e à Guiana Francesa, com registros em Trinidad e Tobago e no norte do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Arquivos do Museu Nacional (Cordeiro e Oliveira, 2005)",
+          "url": "https://revistas.ufrj.br/index.php/amn/article/download/48768/26421/136674",
+          "trecho": "several populations show disjunct distribution in isolated savannas north of the Amazon River",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "from eastern Costa Rica, south to western Ecuador, east to French Guiana, and on the islands of Trinidad and Tobago",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução do artigo e seção Geographic Range. O artigo fala das populações do gênero, citando Voss 1991 | validador: o artigo fala das populações do gênero (duas espécies), não só desta"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882090/large.jpg",
+          "alt": "Rato-da-cana visto de cima, à noite, no chão de terra ao lado de um tufo de capim. O pelo é marrom-acinzentado e as orelhas são arredondadas; há folhas secas em volta.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao norte do rio Amazonas, os ratos deste gênero formam populações separadas, em manchas isoladas de savana.",
+          "resposta": "📚 Fonte: Arquivos do Museu Nacional (Cordeiro e Oliveira, 2005)\nhttps://revistas.ufrj.br/index.php/amn/article/download/48768/26421/136674\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 Ao norte do rio Amazonas, os ratos deste gênero formam populações separadas, em manchas isoladas de savana.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A distribuição geral do rato-da-cana vai do leste da Costa Rica ao oeste do Equador e à Guiana Francesa, com registros em Trinidad e Tobago e no norte do Brasil.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A distribuição geral do rato-da-cana vai do leste da Costa Rica ao oeste do Equador e à Guiana Francesa, com registros em Trinidad e Tobago e no norte do Brasil.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A distribuição geral do rato-da-cana vai do leste da Costa Rica ao oeste do Equador e à Guiana Francesa, com registros em Trinidad e Tobago e no norte do Brasil.\n\n📚 Fontes:\nArquivos do Museu Nacional (Cordeiro e Oliveira, 2005): https://revistas.ufrj.br/index.php/amn/article/download/48768/26421/136674\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-18",
+      "categoria": "reproducao",
+      "curto": "A gestação dura cerca de 25 dias, e cada ninhada tem de 1 a 11 filhotes.",
+      "longo": "A média é de quase cinco filhotes. A fêmea volta a ficar fértil logo depois do parto.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "gestation typically lasts for 25 days. Litter size ranges from 1 to 11 pups, but generally consists of about 5 pups",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Reproduction: média de 4,6; estro pós-parto"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882084/large.jpg",
+          "alt": "Rato-da-cana de lado, à noite, iluminado por lanterna entre folhas de capim. Ele tem pelo marrom-acinzentado e patas rosadas, e está junto de uma folha seca grande.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A gestação dura cerca de 25 dias, e cada ninhada tem de 1 a 11 filhotes.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 A gestação dura cerca de 25 dias, e cada ninhada tem de 1 a 11 filhotes.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A média é de quase cinco filhotes. A fêmea volta a ficar fértil logo depois do parto.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A média é de quase cinco filhotes. A fêmea volta a ficar fértil logo depois do parto.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 A média é de quase cinco filhotes. A fêmea volta a ficar fértil logo depois do parto.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-19",
+      "categoria": "papel-ecologico",
+      "curto": "Ele provavelmente espalha sementes de várias plantas pelos lugares onde vive.",
+      "longo": "Por comer insetos e ser abundante em alguns locais, também pode influenciar as populações de insetos que atacam plantações.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "they likely disperse the seeds of various plants throughout their geographic range",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Ecosystem Roles; a página trata como provável | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882090/large.jpg",
+          "alt": "Rato-da-cana visto de cima, à noite, no chão de terra ao lado de um tufo de capim. O pelo é marrom-acinzentado e as orelhas são arredondadas; há folhas secas em volta.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele provavelmente espalha sementes de várias plantas pelos lugares onde vive.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 Ele provavelmente espalha sementes de várias plantas pelos lugares onde vive.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Por comer insetos e ser abundante em alguns locais, também pode influenciar as populações de insetos que atacam plantações.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Por comer insetos e ser abundante em alguns locais, também pode influenciar as populações de insetos que atacam plantações.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Por comer insetos e ser abundante em alguns locais, também pode influenciar as populações de insetos que atacam plantações.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    },
+    {
+      "id": "rato-da-cana-20",
+      "categoria": "conservacao",
+      "curto": "No mundo, é considerado pouco preocupante: tem distribuição ampla e é abundante.",
+      "longo": "Não parece haver grandes ameaças à espécie como um todo, segundo a classificação da IUCN.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web (Univ. de Michigan)",
+          "url": "https://animaldiversity.org/accounts/Zygodontomys_brevicauda/",
+          "trecho": "It is widely distributed and abundant throughout its geographic range. There do not appear to be any major threats to this species",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Conservation Status, que cita a IUCN | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882084/large.jpg",
+          "alt": "Rato-da-cana de lado, à noite, iluminado por lanterna entre folhas de capim. Ele tem pelo marrom-acinzentado e patas rosadas, e está junto de uma folha seca grande.\n\nFoto: Artur Alves (CC BY), via iNaturalist: https://www.inaturalist.org/observations/404532514"
+        },
+        "bluesky": {
+          "principal": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 No mundo, é considerado pouco preocupante: tem distribuição ampla e é abundante.",
+          "resposta": "📚 Fonte: Animal Diversity Web (Univ. de Michigan)\nhttps://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/44879\n📷 Artur Alves (CC BY)"
+        },
+        "x": "🐀 Rato-da-cana (Zygodontomys brevicauda)\n\n💡 No mundo, é considerado pouco preocupante: tem distribuição ampla e é abundante.",
+        "threads": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Não parece haver grandes ameaças à espécie como um todo, segundo a classificação da IUCN.",
+        "mastodon": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Não parece haver grandes ameaças à espécie como um todo, segundo a classificação da IUCN.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐀 Rato-da-cana\n🔬 Zygodontomys brevicauda\n🌳 Amazônia\n🛡️ Pouco preocupante no Brasil\n\n💡 Não parece haver grandes ameaças à espécie como um todo, segundo a classificação da IUCN.\n\n📚 Fontes:\nAnimal Diversity Web (Univ. de Michigan): https://animaldiversity.org/accounts/Zygodontomys_brevicauda/\n📷 Artur Alves (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 44879,
+  "ids": {
+    "jbrj": "30312",
+    "inaturalist": 44879,
+    "wikidata": "Q1187468"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 52.23,
+        "unidade": "g",
+        "fontes": [
+          {
+            "titulo": "EltonTraits 1.0",
+            "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+            "licenca": "CC0 1.0 (registro do figshare)",
+            "versao": "1.0 (2014; figshare 2016)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "frugívoro, granívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "noturna",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

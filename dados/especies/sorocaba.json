@@ -1,0 +1,760 @@
+{
+  "id": "sorocaba",
+  "nome": "sorocaba",
+  "artigo": "a",
+  "cientifico": "Sorocea bonplandii",
+  "grupo": "planta",
+  "emoji": "🌿",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "soroco",
+    "cincho"
+  ],
+  "biomas": [
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da Portaria GM/MMA 1.783/2026, conferida em 24/12/2026 (do gênero, estão S. carautana e S. longipedicellata), e não achei avaliação nacional de risco; por isso NE. Não procurei avaliação própria do CNCFlora. Biomas e 'não endêmica' vêm da base local derivada da Flora e Funga (FB31440), porque o web service do JBRJ não respondeu."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/273282113/large.jpeg",
+      "autor": "Patrícia Mees",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/158104485",
+      "largura": 2048,
+      "altura": 2048,
+      "descricao": "Ramo de sorocaba com folhas verde-escuras e brilhantes, de bordas espinhosas, sobre o chão da mata coberto de folhas secas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268483694/large.jpeg",
+      "autor": "Fabrício Mil Homens Riella",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/155329501",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Folhas de sorocaba vistas contra a luz, com as nervuras e os pequenos espinhos das bordas bem visíveis."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167985954/large.jpeg",
+      "autor": "Bruno Henrique Aranda",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/100632634",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Sorocaba carregada de frutos pretos e vermelhos, presos em cachos avermelhados entre folhas verdes e compridas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "sorocaba-01",
+      "categoria": "cultura",
+      "curto": "Entre os guaranis de Misiones, na Argentina, ramos de sorocaba cercam o acampamento para afastar a onça.",
+      "longo": "Eles afirmam que a onça teme a planta e evita chegar perto. Uma lenda conta que o herói solar criou essa árvore a partir do pau que usava para bater na onça.",
+      "fontes": [
+        {
+          "titulo": "Bonplandia (Keller, 2008)",
+          "url": "https://revistas.unne.edu.ar/index.php/bon/article/download/1362/1134/3820",
+          "trecho": "al cual aseguran que el jaguar siente temor y evita aproximarse",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Bonplandia (Keller, 2008)",
+          "url": "https://revistas.unne.edu.ar/index.php/bon/article/download/1362/1134/3820",
+          "trecho": "el héroe solar transformó en esta planta a un palo que utilizaba para golpear al jaguar",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF. É crença e mito guarani, contados como tal; não há prova de que a planta afaste onças. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/273282113/large.jpeg",
+          "alt": "Ramo de sorocaba com folhas verde-escuras e brilhantes, de bordas espinhosas, sobre o chão da mata coberto de folhas secas.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/158104485"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Entre os guaranis de Misiones, na Argentina, ramos de sorocaba cercam o acampamento para afastar a onça.",
+          "resposta": "📚 Fonte: Bonplandia (Keller, 2008)\nhttps://revistas.unne.edu.ar/index.php/bon/article/download/1362/1134/3820\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 Entre os guaranis de Misiones, na Argentina, ramos de sorocaba cercam o acampamento para afastar a onça.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Eles afirmam que a onça teme a planta e evita chegar perto. Uma lenda conta que o herói solar criou essa árvore a partir do pau que usava para bater na onça.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Eles afirmam que a onça teme a planta e evita chegar perto. Uma lenda conta que o herói solar criou essa árvore a partir do pau que usava para bater na onça.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Eles afirmam que a onça teme a planta e evita chegar perto. Uma lenda conta que o herói solar criou essa árvore a partir do pau que usava para bater na onça.\n\n📚 Fontes:\nBonplandia (Keller, 2008): https://revistas.unne.edu.ar/index.php/bon/article/download/1362/1134/3820\nBonplandia (Keller, 2008): https://revistas.unne.edu.ar/index.php/bon/article/download/1362/1134/3820\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-02",
+      "categoria": "curiosidade",
+      "curto": "As folhas da sorocaba têm bordas com espinhos e são confundidas com as da espinheira-santa.",
+      "longo": "Ela é chamada de falsa-espinheira-santa. Num estudo de 2001 com remédios vendidos como espinheira-santa, só 37,5% das amostras tinham a planta verdadeira.",
+      "fontes": [
+        {
+          "titulo": "MMA – Plantas para o Futuro (Sul)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "são serrilhadas e acabam com espinhos. Esta característica contribui para que sejam facilmente confundidas",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "MMA – Plantas para o Futuro (Sul)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "em apenas um terço (37,5%) das amostras analisadas foi detectada a presença de Maytenus ilicifolia",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no texto do PDF, que cita Alberton (2001). Os adulterantes procurados foram a sorocaba e Zollernia ilicifolia."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268483694/large.jpeg",
+          "alt": "Folhas de sorocaba vistas contra a luz, com as nervuras e os pequenos espinhos das bordas bem visíveis.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/155329501"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As folhas da sorocaba têm bordas com espinhos e são confundidas com as da espinheira-santa.",
+          "resposta": "📚 Fonte: MMA – Plantas para o Futuro (Sul)\nhttps://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 As folhas da sorocaba têm bordas com espinhos e são confundidas com as da espinheira-santa.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela é chamada de falsa-espinheira-santa. Num estudo de 2001 com remédios vendidos como espinheira-santa, só 37,5% das amostras tinham a planta verdadeira.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela é chamada de falsa-espinheira-santa. Num estudo de 2001 com remédios vendidos como espinheira-santa, só 37,5% das amostras tinham a planta verdadeira.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela é chamada de falsa-espinheira-santa. Num estudo de 2001 com remédios vendidos como espinheira-santa, só 37,5% das amostras tinham a planta verdadeira.\n\n📚 Fontes:\nMMA – Plantas para o Futuro (Sul): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\nMMA – Plantas para o Futuro (Sul): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-03",
+      "categoria": "papel-ecologico",
+      "curto": "A sorocaba solta sementes em quase todos os meses do ano e alimenta jacus e bugios.",
+      "longo": "Só em abril um estudo no Sul do Brasil não registrou queda de sementes. Com fruto por tanto tempo, ela é uma fonte importante de comida para os animais.",
+      "fontes": [
+        {
+          "titulo": "Scientia Forestalis (Ruschel et al., 2009)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/658356/4/Id42672.pdf",
+          "trecho": "shedding in all months of the year except April",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Scientia Forestalis (Ruschel et al., 2009)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/658356/4/Id42672.pdf",
+          "trecho": "important food source for animals such as Cracidae (MIKICH, 2002) and Alouatta guariba",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF. Cracidae é a família dos jacus; Alouatta guariba é o bugio-ruivo. O artigo cita outros estudos para esses dados. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167985954/large.jpeg",
+          "alt": "Sorocaba carregada de frutos pretos e vermelhos, presos em cachos avermelhados entre folhas verdes e compridas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/100632634"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A sorocaba solta sementes em quase todos os meses do ano e alimenta jacus e bugios.",
+          "resposta": "📚 Fonte: Scientia Forestalis (Ruschel et al., 2009)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/658356/4/Id42672.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 A sorocaba solta sementes em quase todos os meses do ano e alimenta jacus e bugios.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Só em abril um estudo no Sul do Brasil não registrou queda de sementes. Com fruto por tanto tempo, ela é uma fonte importante de comida para os animais.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Só em abril um estudo no Sul do Brasil não registrou queda de sementes. Com fruto por tanto tempo, ela é uma fonte importante de comida para os animais.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Só em abril um estudo no Sul do Brasil não registrou queda de sementes. Com fruto por tanto tempo, ela é uma fonte importante de comida para os animais.\n\n📚 Fontes:\nScientia Forestalis (Ruschel et al., 2009): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/658356/4/Id42672.pdf\nScientia Forestalis (Ruschel et al., 2009): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/658356/4/Id42672.pdf\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-04",
+      "categoria": "aparencia",
+      "curto": "Quando é cortada, a casca da sorocaba solta um leite amarelo-avermelhado.",
+      "longo": "Esse látex é considerado tóxico. Por fora, a casca é lisa e cinza-clara.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "a casca interna exsuda um látex amarelo-avermelhado, tido como tóxico",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF, que chama a espécie de cincho."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/273282113/large.jpeg",
+          "alt": "Ramo de sorocaba com folhas verde-escuras e brilhantes, de bordas espinhosas, sobre o chão da mata coberto de folhas secas.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/158104485"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Quando é cortada, a casca da sorocaba solta um leite amarelo-avermelhado.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 3)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 Quando é cortada, a casca da sorocaba solta um leite amarelo-avermelhado.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Esse látex é considerado tóxico. Por fora, a casca é lisa e cinza-clara.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Esse látex é considerado tóxico. Por fora, a casca é lisa e cinza-clara.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Esse látex é considerado tóxico. Por fora, a casca é lisa e cinza-clara.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-05",
+      "categoria": "ciencia",
+      "curto": "Mesmo em matas picotadas do Sul do Brasil, a sorocaba manteve uma diversidade genética alta.",
+      "longo": "Pesquisadores analisaram 420 plantas de sete populações. O tamanho do pedaço de mata não pareceu prejudicar a genética da espécie.",
+      "fontes": [
+        {
+          "titulo": "Scientia Forestalis (Ruschel et al., 2009)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/658356/4/Id42672.pdf",
+          "trecho": "its genetic structure and diversity do not appear to suffer with forest fragmentation",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF: uma população grande e seis pequenas, 420 plantas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268483694/large.jpeg",
+          "alt": "Folhas de sorocaba vistas contra a luz, com as nervuras e os pequenos espinhos das bordas bem visíveis.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/155329501"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Mesmo em matas picotadas do Sul do Brasil, a sorocaba manteve uma diversidade genética alta.",
+          "resposta": "📚 Fonte: Scientia Forestalis (Ruschel et al., 2009)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/658356/4/Id42672.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 Mesmo em matas picotadas do Sul do Brasil, a sorocaba manteve uma diversidade genética alta.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Pesquisadores analisaram 420 plantas de sete populações. O tamanho do pedaço de mata não pareceu prejudicar a genética da espécie.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Pesquisadores analisaram 420 plantas de sete populações. O tamanho do pedaço de mata não pareceu prejudicar a genética da espécie.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Pesquisadores analisaram 420 plantas de sete populações. O tamanho do pedaço de mata não pareceu prejudicar a genética da espécie.\n\n📚 Fontes:\nScientia Forestalis (Ruschel et al., 2009): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/658356/4/Id42672.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-06",
+      "categoria": "cultura",
+      "curto": "Para fazer cestos, artesãos separam dois tipos de sorocaba pela cor da madeira: a branca serve, a amarela não.",
+      "longo": "A distinção é feita por indígenas e colonizadores, embora a espécie seja uma só. A madeira é leve e muito flexível.",
+      "fontes": [
+        {
+          "titulo": "MMA – Plantas para o Futuro (Sul)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "a branca, de qualidade para o artesanato, e a amarela, imprestável para tal uso",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "MMA – Plantas para o Futuro (Sul)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "foi muito usada para confecção de cestos",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no texto do PDF, que cita Keller (2001). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167985954/large.jpeg",
+          "alt": "Sorocaba carregada de frutos pretos e vermelhos, presos em cachos avermelhados entre folhas verdes e compridas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/100632634"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Para fazer cestos, artesãos separam dois tipos de sorocaba pela cor da madeira: a branca serve, a amarela não.",
+          "resposta": "📚 Fonte: MMA – Plantas para o Futuro (Sul)\nhttps://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 Para fazer cestos, artesãos separam dois tipos de sorocaba pela cor da madeira: a branca serve, a amarela não.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A distinção é feita por indígenas e colonizadores, embora a espécie seja uma só. A madeira é leve e muito flexível.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A distinção é feita por indígenas e colonizadores, embora a espécie seja uma só. A madeira é leve e muito flexível.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A distinção é feita por indígenas e colonizadores, embora a espécie seja uma só. A madeira é leve e muito flexível.\n\n📚 Fontes:\nMMA – Plantas para o Futuro (Sul): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\nMMA – Plantas para o Futuro (Sul): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-07",
+      "categoria": "conservacao",
+      "curto": "Num antigo cafezal de Minas Gerais que voltou a ser mata, a população de sorocaba cresceu ao longo de 40 anos.",
+      "longo": "O café foi cultivado ali, à sombra da floresta, até 1926. O estudo acompanhou a mata, em Viçosa, de 1984 a 2024.",
+      "fontes": [
+        {
+          "titulo": "Universidade Federal de Viçosa",
+          "url": "https://locus.ufv.br/bitstreams/35d1f919-bd26-4550-b569-d2a8f18209ef/download",
+          "trecho": "com o passar dos anos a população de S. bonplandii aumentou e está estabelecida nas parcelas N e S1",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Universidade Federal de Viçosa",
+          "url": "https://locus.ufv.br/bitstreams/35d1f919-bd26-4550-b569-d2a8f18209ef/download",
+          "trecho": "café à sombra sob cobertura de floresta natural até 1926",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Monografia da UFV lida no PDF; vale para as duas parcelas estudadas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/273282113/large.jpeg",
+          "alt": "Ramo de sorocaba com folhas verde-escuras e brilhantes, de bordas espinhosas, sobre o chão da mata coberto de folhas secas.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/158104485"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Num antigo cafezal de Minas Gerais que voltou a ser mata, a população de sorocaba cresceu ao longo de 40 anos.",
+          "resposta": "📚 Fonte: Universidade Federal de Viçosa\nhttps://locus.ufv.br/bitstreams/35d1f919-bd26-4550-b569-d2a8f18209ef/download\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 Num antigo cafezal de Minas Gerais que voltou a ser mata, a população de sorocaba cresceu ao longo de 40 anos.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O café foi cultivado ali, à sombra da floresta, até 1926. O estudo acompanhou a mata, em Viçosa, de 1984 a 2024.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O café foi cultivado ali, à sombra da floresta, até 1926. O estudo acompanhou a mata, em Viçosa, de 1984 a 2024.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O café foi cultivado ali, à sombra da floresta, até 1926. O estudo acompanhou a mata, em Viçosa, de 1984 a 2024.\n\n📚 Fontes:\nUniversidade Federal de Viçosa: https://locus.ufv.br/bitstreams/35d1f919-bd26-4550-b569-d2a8f18209ef/download\nUniversidade Federal de Viçosa: https://locus.ufv.br/bitstreams/35d1f919-bd26-4550-b569-d2a8f18209ef/download\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-08",
+      "categoria": "reproducao",
+      "curto": "Existem sorocabas machos e sorocabas fêmeas: cada planta tem flores de um sexo só.",
+      "longo": "Os botânicos chamam isso de espécie dioica. As flores ficam em cachos de até 5 centímetros.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "Sorocea bonplandii é uma espécie dióica",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF; a dioicia também está no artigo de Ruschel et al. (2009)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268483694/large.jpeg",
+          "alt": "Folhas de sorocaba vistas contra a luz, com as nervuras e os pequenos espinhos das bordas bem visíveis.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/155329501"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Existem sorocabas machos e sorocabas fêmeas: cada planta tem flores de um sexo só.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 3)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 Existem sorocabas machos e sorocabas fêmeas: cada planta tem flores de um sexo só.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os botânicos chamam isso de espécie dioica. As flores ficam em cachos de até 5 centímetros.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os botânicos chamam isso de espécie dioica. As flores ficam em cachos de até 5 centímetros.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os botânicos chamam isso de espécie dioica. As flores ficam em cachos de até 5 centímetros.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-09",
+      "categoria": "curiosidade",
+      "curto": "O nome científico da sorocaba, Sorocea, vem do tupi soróka, que fala de terra que se desfaz.",
+      "longo": "A palavra significa \"desagregação de terras\" causada pela água que entra no subsolo.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "vem do tupi soróka, que significa “desagregação de terras”, por infiltração de água no subsolo",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF, que cita o dicionário Michaelis (1998)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167985954/large.jpeg",
+          "alt": "Sorocaba carregada de frutos pretos e vermelhos, presos em cachos avermelhados entre folhas verdes e compridas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/100632634"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O nome científico da sorocaba, Sorocea, vem do tupi soróka, que fala de terra que se desfaz.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 3)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 O nome científico da sorocaba, Sorocea, vem do tupi soróka, que fala de terra que se desfaz.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A palavra significa \"desagregação de terras\" causada pela água que entra no subsolo.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A palavra significa \"desagregação de terras\" causada pela água que entra no subsolo.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A palavra significa \"desagregação de terras\" causada pela água que entra no subsolo.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-10",
+      "categoria": "aparencia",
+      "curto": "O fruto da sorocaba passa de vermelho-vivo a preto quando amadurece.",
+      "longo": "Ele mede de 1 a 1,5 centímetro e guarda uma única semente.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "colhidos quando passam da cor vermelho-vivo para preto",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "New York Botanical Garden",
+          "url": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=18488",
+          "trecho": "red, finally black",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Cores conferidas nas duas fontes; medidas no PDF da Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/273282113/large.jpeg",
+          "alt": "Ramo de sorocaba com folhas verde-escuras e brilhantes, de bordas espinhosas, sobre o chão da mata coberto de folhas secas.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/158104485"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O fruto da sorocaba passa de vermelho-vivo a preto quando amadurece.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 3)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 O fruto da sorocaba passa de vermelho-vivo a preto quando amadurece.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ele mede de 1 a 1,5 centímetro e guarda uma única semente.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ele mede de 1 a 1,5 centímetro e guarda uma única semente.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ele mede de 1 a 1,5 centímetro e guarda uma única semente.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\nNew York Botanical Garden: https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=18488\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-11",
+      "categoria": "reproducao",
+      "curto": "Semente de sorocaba não dá para guardar: em 20 a 30 dias, ela perde muito da capacidade de germinar.",
+      "longo": "Sementes assim são chamadas de recalcitrantes. Depois de semeada, a planta leva de 30 a 40 dias para começar a despontar.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "baixando muito a faculdade germinativa cerca de 20 a 30 dias após a colheita",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF; emergência de 30 a 40 dias após a semeadura."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268483694/large.jpeg",
+          "alt": "Folhas de sorocaba vistas contra a luz, com as nervuras e os pequenos espinhos das bordas bem visíveis.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/155329501"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Semente de sorocaba não dá para guardar: em 20 a 30 dias, ela perde muito da capacidade de germinar.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 3)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 Semente de sorocaba não dá para guardar: em 20 a 30 dias, ela perde muito da capacidade de germinar.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Sementes assim são chamadas de recalcitrantes. Depois de semeada, a planta leva de 30 a 40 dias para começar a despontar.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Sementes assim são chamadas de recalcitrantes. Depois de semeada, a planta leva de 30 a 40 dias para começar a despontar.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Sementes assim são chamadas de recalcitrantes. Depois de semeada, a planta leva de 30 a 40 dias para começar a despontar.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-12",
+      "categoria": "habitat",
+      "curto": "À sombra da mata, a sorocaba guarda um estoque de plantas jovens: são até 6 mil pés por hectare, somando os adultos.",
+      "longo": "Um estudo contou de 1.834 a 6.074 plantas por hectare, a maioria jovem. É o que se chama de banco de plântulas.",
+      "fontes": [
+        {
+          "titulo": "MMA – Plantas para o Futuro (Sul)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "foram encontradas 1834 a 6074 plantas ha-1",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "MMA – Plantas para o Futuro (Sul)",
+          "url": "https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf",
+          "trecho": "uma maior concentração de plantas jovens caracteriza o comportamento típico de banco de plântulas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no texto do PDF, que cita Ruschel et al. (2006)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167985954/large.jpeg",
+          "alt": "Sorocaba carregada de frutos pretos e vermelhos, presos em cachos avermelhados entre folhas verdes e compridas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/100632634"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 À sombra da mata, a sorocaba guarda um estoque de plantas jovens: são até 6 mil pés por hectare, somando os adultos.",
+          "resposta": "📚 Fonte: MMA – Plantas para o Futuro (Sul)\nhttps://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 À sombra da mata, a sorocaba guarda um estoque de plantas jovens: são até 6 mil pés por hectare, somando os adultos.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Um estudo contou de 1.834 a 6.074 plantas por hectare, a maioria jovem. É o que se chama de banco de plântulas.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Um estudo contou de 1.834 a 6.074 plantas por hectare, a maioria jovem. É o que se chama de banco de plântulas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Um estudo contou de 1.834 a 6.074 plantas por hectare, a maioria jovem. É o que se chama de banco de plântulas.\n\n📚 Fontes:\nMMA – Plantas para o Futuro (Sul): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\nMMA – Plantas para o Futuro (Sul): https://fitoterapiabrasil.com.br/sites/default/files/documentos-oficiais/regiao_sul.pdf\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-13",
+      "categoria": "papel-ecologico",
+      "curto": "Sabiás e araçaris espalham as sementes da sorocaba pela mata.",
+      "longo": "Outros animais silvestres também ajudam, e parte das sementes simplesmente cai no chão, perto da planta-mãe.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "pela avifauna, destacando-se sabiás (Turdus spp.) e araçaris (Pteroglossus spp.)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF, que cita também a dispersão por gravidade."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/273282113/large.jpeg",
+          "alt": "Ramo de sorocaba com folhas verde-escuras e brilhantes, de bordas espinhosas, sobre o chão da mata coberto de folhas secas.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/158104485"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Sabiás e araçaris espalham as sementes da sorocaba pela mata.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 3)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 Sabiás e araçaris espalham as sementes da sorocaba pela mata.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Outros animais silvestres também ajudam, e parte das sementes simplesmente cai no chão, perto da planta-mãe.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Outros animais silvestres também ajudam, e parte das sementes simplesmente cai no chão, perto da planta-mãe.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Outros animais silvestres também ajudam, e parte das sementes simplesmente cai no chão, perto da planta-mãe.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-14",
+      "categoria": "curiosidade",
+      "curto": "O \"bonplandii\" da sorocaba homenageia Aimé Bonpland, botânico francês nascido em 1773.",
+      "longo": "Bonpland morreu em 1858. O nome atual da planta, Sorocea bonplandii, foi publicado mais de cem anos depois, em 1962.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "o epíteto específico bonplandii é em respeito ao botânico francês Aimée Bonpland – 1773–1858",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF, que grafa 'Aimée' e dá a publicação do nome em 1962. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268483694/large.jpeg",
+          "alt": "Folhas de sorocaba vistas contra a luz, com as nervuras e os pequenos espinhos das bordas bem visíveis.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/155329501"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O \"bonplandii\" da sorocaba homenageia Aimé Bonpland, botânico francês nascido em 1773.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 3)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 O \"bonplandii\" da sorocaba homenageia Aimé Bonpland, botânico francês nascido em 1773.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Bonpland morreu em 1858. O nome atual da planta, Sorocea bonplandii, foi publicado mais de cem anos depois, em 1962.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Bonpland morreu em 1858. O nome atual da planta, Sorocea bonplandii, foi publicado mais de cem anos depois, em 1962.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Bonpland morreu em 1858. O nome atual da planta, Sorocea bonplandii, foi publicado mais de cem anos depois, em 1962.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-15",
+      "categoria": "habitat",
+      "curto": "A sorocaba aguenta frio: ela ocorre em Campos do Jordão, onde já fez 7,7 graus abaixo de zero.",
+      "longo": "Ela vai de áreas a 15 metros de altitude, na Paraíba, até 1.650 metros, em São Paulo.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "O cincho é uma espécie esciófila, que tolera baixas temperaturas",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "Temperatura mínima absoluta: -7,7 ºC (Campos do Jordão, SP)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF; a temperatura é a mínima absoluta do local, não um limite testado na planta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167985954/large.jpeg",
+          "alt": "Sorocaba carregada de frutos pretos e vermelhos, presos em cachos avermelhados entre folhas verdes e compridas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/100632634"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A sorocaba aguenta frio: ela ocorre em Campos do Jordão, onde já fez 7,7 graus abaixo de zero.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 3)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 A sorocaba aguenta frio: ela ocorre em Campos do Jordão, onde já fez 7,7 graus abaixo de zero.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela vai de áreas a 15 metros de altitude, na Paraíba, até 1.650 metros, em São Paulo.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela vai de áreas a 15 metros de altitude, na Paraíba, até 1.650 metros, em São Paulo.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela vai de áreas a 15 metros de altitude, na Paraíba, até 1.650 metros, em São Paulo.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-16",
+      "categoria": "aparencia",
+      "curto": "As flores da sorocaba são verdes e minúsculas: medem de 2 a 5 milímetros.",
+      "longo": "Elas são numerosas e ficam reunidas em cachos que nascem junto às folhas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "são numerosas, diminutas, verdes, medindo de 2 mm a 5 mm de comprimento",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF: cachos axilares."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/273282113/large.jpeg",
+          "alt": "Ramo de sorocaba com folhas verde-escuras e brilhantes, de bordas espinhosas, sobre o chão da mata coberto de folhas secas.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/158104485"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As flores da sorocaba são verdes e minúsculas: medem de 2 a 5 milímetros.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 3)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 As flores da sorocaba são verdes e minúsculas: medem de 2 a 5 milímetros.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Elas são numerosas e ficam reunidas em cachos que nascem junto às folhas.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Elas são numerosas e ficam reunidas em cachos que nascem junto às folhas.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Elas são numerosas e ficam reunidas em cachos que nascem junto às folhas.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-17",
+      "categoria": "conservacao",
+      "curto": "Cientistas sugerem usar a sorocaba como sinal de quais restos de mata precisam de proteção.",
+      "longo": "A proposta é de um estudo sobre a genética da espécie em pedaços de Mata Atlântica do Sul do Brasil.",
+      "fontes": [
+        {
+          "titulo": "Scientia Forestalis (Ruschel et al., 2009)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/658356/4/Id42672.pdf",
+          "trecho": "should be considered another indicator for the maintenance and protection of threatened forest remnants",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na conclusão do PDF."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268483694/large.jpeg",
+          "alt": "Folhas de sorocaba vistas contra a luz, com as nervuras e os pequenos espinhos das bordas bem visíveis.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/155329501"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cientistas sugerem usar a sorocaba como sinal de quais restos de mata precisam de proteção.",
+          "resposta": "📚 Fonte: Scientia Forestalis (Ruschel et al., 2009)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/658356/4/Id42672.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 Cientistas sugerem usar a sorocaba como sinal de quais restos de mata precisam de proteção.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A proposta é de um estudo sobre a genética da espécie em pedaços de Mata Atlântica do Sul do Brasil.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A proposta é de um estudo sobre a genética da espécie em pedaços de Mata Atlântica do Sul do Brasil.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A proposta é de um estudo sobre a genética da espécie em pedaços de Mata Atlântica do Sul do Brasil.\n\n📚 Fontes:\nScientia Forestalis (Ruschel et al., 2009): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/658356/4/Id42672.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-18",
+      "categoria": "curiosidade",
+      "curto": "A sorocaba não tem pressa: em plantios no Paraná, chegou aos 7 anos com menos de 3 metros.",
+      "longo": "A altura média foi de 2,72 metros. As maiores árvores da espécie chegam perto de 15 metros.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "Há poucos dados de crescimento sobre o cincho em plantios (Tabela 16). Contudo, seu crescimento é lento",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tabela 16 do PDF: 2,72 m aos 7 anos, plantio misto em Rolândia (PR)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167985954/large.jpeg",
+          "alt": "Sorocaba carregada de frutos pretos e vermelhos, presos em cachos avermelhados entre folhas verdes e compridas.\n\nFoto: Bruno Henrique Aranda (CC BY), via iNaturalist: https://www.inaturalist.org/observations/100632634"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A sorocaba não tem pressa: em plantios no Paraná, chegou aos 7 anos com menos de 3 metros.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 3)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Bruno Henrique Aranda (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 A sorocaba não tem pressa: em plantios no Paraná, chegou aos 7 anos com menos de 3 metros.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A altura média foi de 2,72 metros. As maiores árvores da espécie chegam perto de 15 metros.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A altura média foi de 2,72 metros. As maiores árvores da espécie chegam perto de 15 metros.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A altura média foi de 2,72 metros. As maiores árvores da espécie chegam perto de 15 metros.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n📷 Bruno Henrique Aranda (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-19",
+      "categoria": "cultura",
+      "curto": "De tão flexível, a madeira da sorocaba vira arco de peneira e cabo de ferramenta.",
+      "longo": "Ela é macia e fácil de trabalhar, mas apodrece com facilidade se ficar exposta ao tempo.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "o lenho é usado para confecção de cabos de ferramentas, arcos de peneira e artefatos curvos",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF: 'muito suscetível ao apodrecimento'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/273282113/large.jpeg",
+          "alt": "Ramo de sorocaba com folhas verde-escuras e brilhantes, de bordas espinhosas, sobre o chão da mata coberto de folhas secas.\n\nFoto: Patrícia Mees (CC BY), via iNaturalist: https://www.inaturalist.org/observations/158104485"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 De tão flexível, a madeira da sorocaba vira arco de peneira e cabo de ferramenta.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 3)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Patrícia Mees (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 De tão flexível, a madeira da sorocaba vira arco de peneira e cabo de ferramenta.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela é macia e fácil de trabalhar, mas apodrece com facilidade se ficar exposta ao tempo.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela é macia e fácil de trabalhar, mas apodrece com facilidade se ficar exposta ao tempo.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela é macia e fácil de trabalhar, mas apodrece com facilidade se ficar exposta ao tempo.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n📷 Patrícia Mees (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "sorocaba-20",
+      "categoria": "como-ajudar",
+      "curto": "Vai recuperar uma mata de beira de rio? A sorocaba é uma boa escolha: ela suporta até inundação.",
+      "longo": "A Embrapa a considera muito importante para restaurar essas áreas. O ideal é plantá-la misturada a outras espécies, porque ela gosta de sombra.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "incluindo-se ambientes fluviais ou ripários, onde suporta encharcamento e inundação",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 3)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf",
+          "trecho": "o cincho deve ser plantado em plantio misto",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF: 'muito importante para restauração em área de preservação permanente'. Vale onde a espécie é nativa. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268483694/large.jpeg",
+          "alt": "Folhas de sorocaba vistas contra a luz, com as nervuras e os pequenos espinhos das bordas bem visíveis.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/155329501"
+        },
+        "bluesky": {
+          "principal": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Vai recuperar uma mata de beira de rio? A sorocaba é uma boa escolha: ela suporta até inundação.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 3)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/182051\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌿 Sorocaba (Sorocea bonplandii)\n\n💡 Vai recuperar uma mata de beira de rio? A sorocaba é uma boa escolha: ela suporta até inundação.",
+        "threads": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa a considera muito importante para restaurar essas áreas. O ideal é plantá-la misturada a outras espécies, porque ela gosta de sombra.",
+        "mastodon": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa a considera muito importante para restaurar essas áreas. O ideal é plantá-la misturada a outras espécies, porque ela gosta de sombra.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌿 Sorocaba\n🔬 Sorocea bonplandii\n🌳 Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa a considera muito importante para restaurar essas áreas. O ideal é plantá-la misturada a outras espécies, porque ela gosta de sombra.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\nEmbrapa – Espécies Arbóreas (vol. 3): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1136624/1/Especies-Arboreas-Brasileiras-vol-3-Cincho.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 182051,
+  "ids": {
+    "jbrj": "31440",
+    "inaturalist": 182051,
+    "wikidata": "Q15268547"
+  }
+}

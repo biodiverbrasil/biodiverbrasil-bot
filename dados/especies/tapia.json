@@ -1,0 +1,793 @@
+{
+  "id": "tapia",
+  "nome": "tapiá",
+  "artigo": "o",
+  "cientifico": "Alchornea triplinervia",
+  "grupo": "arvore",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "tapiá-guaçu",
+    "tapiá-mirim",
+    "tanheiro",
+    "tinteiro",
+    "amorão",
+    "boleiro",
+    "caixeta",
+    "tamanqueiro",
+    "pau-de-tamanco",
+    "pau-de-tanho",
+    "folha-de-bolo",
+    "lava-pratos"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada (Portaria GM/MMA 1.783/2026; busca por \"Alchornea\" no texto extraído do PDF) nem da Lista Vermelha do CNCFlora de 2014 (cópia local do SiBBr, drt1565629935045), por isso NE. Biomas, endemismo e nome aceito pela Flora e Funga do Brasil (FB17458), lidos na cópia local da base (fontes/base/jbrj.jsonl): o web service do JBRJ não respondeu em 24/12/2026, conferir."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775223758/large.jpg",
+      "autor": "Thomaz Ricardo Favreto Sinani",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/411873676",
+      "largura": 576,
+      "altura": 576,
+      "descricao": "Frutos de tapiá em dois estágios: à esquerda, verdes e ainda fechados; à direita, sementes vermelhas à mostra, presas ao cabinho."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606704755/large.jpg",
+      "autor": "Marcelo Venturi",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/334127725",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Ramo de tapiá seguro por uma mão, com folhas de borda serrilhada, sementes vermelhas à mostra e frutos ainda verdes."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342612405/large.jpeg",
+      "autor": "UNA Ecoturismo",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/194846088",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Ramo de tapiá visto de cima, seguro por uma mão. As folhas têm nervuras que saem juntas da base, e há frutos verdes e um par de sementes vermelhas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762742018/large.jpg",
+      "autor": "Fabrício Mil Homens Riella",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/414339882",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Copa de tapiá vista de baixo, contra o céu azul, com folhas verdes iluminadas pelo sol."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "tapia-01",
+      "categoria": "papel-ecologico",
+      "curto": "Em parques de Maringá (PR), 20 espécies de aves foram vistas comendo as sementes do tapiá.",
+      "longo": "Sabiás, bem-te-vi e sanhaço estavam entre elas. A maioria engole a semente inteira e pode espalhar a árvore. Num só momento, havia cerca de 30 aves se alimentando.",
+      "fontes": [
+        {
+          "titulo": "Biotemas (Krügel e Behr, 1999)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/view/21909",
+          "trecho": "foram registradas 20 espécies consumindo as sementes de Alchornea triplinervia",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Biotemas (Krügel e Behr, 1999)",
+          "url": "https://periodicos.ufsc.br/index.php/biotemas/article/view/21909",
+          "trecho": "verificou-se aproximadamente 30 indivíduos alimentando-se em um determinado momento",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. Lista de aves e trecho dos 30 indivíduos lidos no PDF do artigo (páginas digitalizadas)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775223758/large.jpg",
+          "alt": "Frutos de tapiá em dois estágios: à esquerda, verdes e ainda fechados; à direita, sementes vermelhas à mostra, presas ao cabinho.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411873676"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em parques de Maringá (PR), 20 espécies de aves foram vistas comendo as sementes do tapiá.",
+          "resposta": "📚 Fonte: Biotemas (Krügel e Behr, 1999)\nhttps://periodicos.ufsc.br/index.php/biotemas/article/view/21909\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 Em parques de Maringá (PR), 20 espécies de aves foram vistas comendo as sementes do tapiá.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Sabiás, bem-te-vi e sanhaço estavam entre elas. A maioria engole a semente inteira e pode espalhar a árvore. Num só momento, havia cerca de 30 aves se alimentando.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Sabiás, bem-te-vi e sanhaço estavam entre elas. A maioria engole a semente inteira e pode espalhar a árvore. Num só momento, havia cerca de 30 aves se alimentando.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Sabiás, bem-te-vi e sanhaço estavam entre elas. A maioria engole a semente inteira e pode espalhar a árvore. Num só momento, havia cerca de 30 aves se alimentando.\n\n📚 Fontes:\nBiotemas (Krügel e Behr, 1999): https://periodicos.ufsc.br/index.php/biotemas/article/view/21909\nBiotemas (Krügel e Behr, 1999): https://periodicos.ufsc.br/index.php/biotemas/article/view/21909\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-02",
+      "categoria": "ciencia",
+      "curto": "Os anéis no tronco do tapiá contam sua idade: um deles, em Santa Catarina, tinha 125 anos.",
+      "longo": "Cientistas estudaram 34 árvores de Blumenau e Brusque e reconstruíram o crescimento delas de 1889 a 2013. A idade média era de 73 anos, e verões quentes reduziram o crescimento.",
+      "fontes": [
+        {
+          "titulo": "Austral Ecology (2018)",
+          "url": "https://doi.org/10.1111/aec.12576",
+          "trecho": "the age of the trees ranged from 32 to 125 years",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Austral Ecology (2018)",
+          "url": "https://doi.org/10.1111/aec.12576",
+          "trecho": "The local chronology spanned from 1889 to 2013",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo do artigo, lido em 24/12/2026; o texto completo não foi aberto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606704755/large.jpg",
+          "alt": "Ramo de tapiá seguro por uma mão, com folhas de borda serrilhada, sementes vermelhas à mostra e frutos ainda verdes.\n\nFoto: Marcelo Venturi (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/334127725"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os anéis no tronco do tapiá contam sua idade: um deles, em Santa Catarina, tinha 125 anos.",
+          "resposta": "📚 Fonte: Austral Ecology (2018)\nhttps://doi.org/10.1111/aec.12576\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Marcelo Venturi (CC BY-SA)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 Os anéis no tronco do tapiá contam sua idade: um deles, em Santa Catarina, tinha 125 anos.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cientistas estudaram 34 árvores de Blumenau e Brusque e reconstruíram o crescimento delas de 1889 a 2013. A idade média era de 73 anos, e verões quentes reduziram o crescimento.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cientistas estudaram 34 árvores de Blumenau e Brusque e reconstruíram o crescimento delas de 1889 a 2013. A idade média era de 73 anos, e verões quentes reduziram o crescimento.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Cientistas estudaram 34 árvores de Blumenau e Brusque e reconstruíram o crescimento delas de 1889 a 2013. A idade média era de 73 anos, e verões quentes reduziram o crescimento.\n\n📚 Fontes:\nAustral Ecology (2018): https://doi.org/10.1111/aec.12576\nAustral Ecology (2018): https://doi.org/10.1111/aec.12576\n📷 Marcelo Venturi (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-03",
+      "categoria": "aparencia",
+      "curto": "Quando o fruto do tapiá se abre, as sementes ficam à mostra, com uma capa vermelho-coral.",
+      "longo": "Essa capa se chama arilo. Depois que o fruto se abre em duas partes, as sementes continuam presas por algum tempo.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "portadora de arilo de cor vermelha-coral. Após a deiscência, as sementes ariladas ficam expostas por algum tempo",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342612405/large.jpeg",
+          "alt": "Ramo de tapiá visto de cima, seguro por uma mão. As folhas têm nervuras que saem juntas da base, e há frutos verdes e um par de sementes vermelhas.\n\nFoto: UNA Ecoturismo (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/194846088"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Quando o fruto do tapiá se abre, as sementes ficam à mostra, com uma capa vermelho-coral.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, Espécies Arbóreas Brasileiras)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 UNA Ecoturismo (CC BY-SA)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 Quando o fruto do tapiá se abre, as sementes ficam à mostra, com uma capa vermelho-coral.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Essa capa se chama arilo. Depois que o fruto se abre em duas partes, as sementes continuam presas por algum tempo.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Essa capa se chama arilo. Depois que o fruto se abre em duas partes, as sementes continuam presas por algum tempo.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Essa capa se chama arilo. Depois que o fruto se abre em duas partes, as sementes continuam presas por algum tempo.\n\n📚 Fontes:\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n📷 UNA Ecoturismo (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-04",
+      "categoria": "cultura",
+      "curto": "Leve, a madeira do tapiá é indicada para fazer muletas, tamancos, brinquedos e até palitos de fósforo.",
+      "longo": "Ela não tem grande valor comercial e apodrece com facilidade, por isso não serve para obras externas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "Essa madeira é indicada também para fabricação de muletas",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "palitos de dentes e de fósforos, ceparia (tamancos e sapatos)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762742018/large.jpg",
+          "alt": "Copa de tapiá vista de baixo, contra o céu azul, com folhas verdes iluminadas pelo sol.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/414339882"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Leve, a madeira do tapiá é indicada para fazer muletas, tamancos, brinquedos e até palitos de fósforo.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, Espécies Arbóreas Brasileiras)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 Leve, a madeira do tapiá é indicada para fazer muletas, tamancos, brinquedos e até palitos de fósforo.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela não tem grande valor comercial e apodrece com facilidade, por isso não serve para obras externas.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela não tem grande valor comercial e apodrece com facilidade, por isso não serve para obras externas.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ela não tem grande valor comercial e apodrece com facilidade, por isso não serve para obras externas.\n\n📚 Fontes:\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-05",
+      "categoria": "reproducao",
+      "curto": "O fogo ou uma limpeza do terreno pode despertar as sementes de tapiá guardadas no solo.",
+      "longo": "A Embrapa Florestas aproveita isso: colhe as mudinhas que nascem perto das árvores adultas e as leva para o viveiro.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "Essas plântulas surgem após limpeza ou passagem eventual do fogo, acionando o banco de sementes do solo",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775223758/large.jpg",
+          "alt": "Frutos de tapiá em dois estágios: à esquerda, verdes e ainda fechados; à direita, sementes vermelhas à mostra, presas ao cabinho.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411873676"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O fogo ou uma limpeza do terreno pode despertar as sementes de tapiá guardadas no solo.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, Espécies Arbóreas Brasileiras)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 O fogo ou uma limpeza do terreno pode despertar as sementes de tapiá guardadas no solo.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa Florestas aproveita isso: colhe as mudinhas que nascem perto das árvores adultas e as leva para o viveiro.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa Florestas aproveita isso: colhe as mudinhas que nascem perto das árvores adultas e as leva para o viveiro.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A Embrapa Florestas aproveita isso: colhe as mudinhas que nascem perto das árvores adultas e as leva para o viveiro.\n\n📚 Fontes:\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-06",
+      "categoria": "papel-ecologico",
+      "curto": "O bugio come as folhas do tapiá, e o muriqui procura os frutos.",
+      "longo": "As duas informações estão na ficha da espécie feita pela Embrapa. As aves também procuram os frutos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "as folhas dessa espécie servem de alimento ao macaco-bugio ou guariba-ruivo",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "seus frutos são procurados por aves e pelo mono-carvoeiro",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. Mono-carvoeiro é outro nome do muriqui. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606704755/large.jpg",
+          "alt": "Ramo de tapiá seguro por uma mão, com folhas de borda serrilhada, sementes vermelhas à mostra e frutos ainda verdes.\n\nFoto: Marcelo Venturi (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/334127725"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O bugio come as folhas do tapiá, e o muriqui procura os frutos.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, Espécies Arbóreas Brasileiras)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Marcelo Venturi (CC BY-SA)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 O bugio come as folhas do tapiá, e o muriqui procura os frutos.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As duas informações estão na ficha da espécie feita pela Embrapa. As aves também procuram os frutos.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As duas informações estão na ficha da espécie feita pela Embrapa. As aves também procuram os frutos.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 As duas informações estão na ficha da espécie feita pela Embrapa. As aves também procuram os frutos.\n\n📚 Fontes:\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n📷 Marcelo Venturi (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-07",
+      "categoria": "habitat",
+      "curto": "O tapiá ocorre em todos os seis biomas terrestres do Brasil, da Amazônia ao Pampa.",
+      "longo": "Ele cresce em ambientes tão diferentes quanto restinga, floresta de terra firme, várzea e campo rupestre.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil",
+          "url": "https://floradobrasil.jbrj.gov.br/FB17458",
+          "trecho": "Amazônia, Caatinga, Cerrado, Mata Atlântica, Pampa, Pantanal",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. Lido na cópia local dos dados do JBRJ; o web service não respondeu em 24/12/2026. | validador: conferido na cópia local do JBRJ (atômico; site fora do ar)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342612405/large.jpeg",
+          "alt": "Ramo de tapiá visto de cima, seguro por uma mão. As folhas têm nervuras que saem juntas da base, e há frutos verdes e um par de sementes vermelhas.\n\nFoto: UNA Ecoturismo (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/194846088"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O tapiá ocorre em todos os seis biomas terrestres do Brasil, da Amazônia ao Pampa.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil\nhttps://floradobrasil.jbrj.gov.br/FB17458\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 UNA Ecoturismo (CC BY-SA)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 O tapiá ocorre em todos os seis biomas terrestres do Brasil, da Amazônia ao Pampa.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ele cresce em ambientes tão diferentes quanto restinga, floresta de terra firme, várzea e campo rupestre.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ele cresce em ambientes tão diferentes quanto restinga, floresta de terra firme, várzea e campo rupestre.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ele cresce em ambientes tão diferentes quanto restinga, floresta de terra firme, várzea e campo rupestre.\n\n📚 Fontes:\nFlora e Funga do Brasil: https://floradobrasil.jbrj.gov.br/FB17458\n📷 UNA Ecoturismo (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-08",
+      "categoria": "cultura",
+      "curto": "Lava-pratos, tira-teima, folha-de-bolo e canela-raposa são alguns dos nomes do tapiá pelo Brasil.",
+      "longo": "Lava-pratos aparece na Bahia e no Rio de Janeiro; folha-de-bolo, em Minas Gerais e São Paulo; canela-raposa, em Santa Catarina.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "lava-pratos, na Bahia e no Estado do Rio de Janeiro",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "folha-de-bolo em Minas Gerais e no Estado de São Paulo",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762742018/large.jpg",
+          "alt": "Copa de tapiá vista de baixo, contra o céu azul, com folhas verdes iluminadas pelo sol.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/414339882"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Lava-pratos, tira-teima, folha-de-bolo e canela-raposa são alguns dos nomes do tapiá pelo Brasil.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, Espécies Arbóreas Brasileiras)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 Lava-pratos, tira-teima, folha-de-bolo e canela-raposa são alguns dos nomes do tapiá pelo Brasil.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Lava-pratos aparece na Bahia e no Rio de Janeiro; folha-de-bolo, em Minas Gerais e São Paulo; canela-raposa, em Santa Catarina.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Lava-pratos aparece na Bahia e no Rio de Janeiro; folha-de-bolo, em Minas Gerais e São Paulo; canela-raposa, em Santa Catarina.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Lava-pratos aparece na Bahia e no Rio de Janeiro; folha-de-bolo, em Minas Gerais e São Paulo; canela-raposa, em Santa Catarina.\n\n📚 Fontes:\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-09",
+      "categoria": "ciencia",
+      "curto": "Debaixo de sol forte, a folha do tapiá esquenta menos que a de uma árvore vizinha, porque transpira mais.",
+      "longo": "A comparação foi feita na Mata Atlântica com Miconia cabussu, que tem folhas mais largas. Em troca do frescor, o tapiá gasta mais água quando o ar está seco.",
+      "fontes": [
+        {
+          "titulo": "Plant, Cell & Environment (2018)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6032932/",
+          "trecho": "Miconia leaves get hotter than Alchornea leaves",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Plant, Cell & Environment (2018)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6032932/",
+          "trecho": "Miconia cabussu has more conservative water use compared with Alchornea triplinervia due to lower transpiration",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. O estudo atribui a diferença à largura da folha e à abertura dos estômatos. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775223758/large.jpg",
+          "alt": "Frutos de tapiá em dois estágios: à esquerda, verdes e ainda fechados; à direita, sementes vermelhas à mostra, presas ao cabinho.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411873676"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Debaixo de sol forte, a folha do tapiá esquenta menos que a de uma árvore vizinha, porque transpira mais.",
+          "resposta": "📚 Fonte: Plant, Cell & Environment (2018)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6032932/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 Debaixo de sol forte, a folha do tapiá esquenta menos que a de uma árvore vizinha, porque transpira mais.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A comparação foi feita na Mata Atlântica com Miconia cabussu, que tem folhas mais largas. Em troca do frescor, o tapiá gasta mais água quando o ar está seco.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A comparação foi feita na Mata Atlântica com Miconia cabussu, que tem folhas mais largas. Em troca do frescor, o tapiá gasta mais água quando o ar está seco.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A comparação foi feita na Mata Atlântica com Miconia cabussu, que tem folhas mais largas. Em troca do frescor, o tapiá gasta mais água quando o ar está seco.\n\n📚 Fontes:\nPlant, Cell & Environment (2018): https://pmc.ncbi.nlm.nih.gov/articles/PMC6032932/\nPlant, Cell & Environment (2018): https://pmc.ncbi.nlm.nih.gov/articles/PMC6032932/\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-10",
+      "categoria": "como-ajudar",
+      "curto": "Vai recuperar a mata na beira de um rio? O tapiá é recomendado até para terrenos que alagam.",
+      "longo": "A indicação está na ficha da Embrapa. A árvore também atrai aves, que comem seus frutos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "Essa espécie é recomendada para restauração de mata ciliar em terrenos com ou sem inundação",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606704755/large.jpg",
+          "alt": "Ramo de tapiá seguro por uma mão, com folhas de borda serrilhada, sementes vermelhas à mostra e frutos ainda verdes.\n\nFoto: Marcelo Venturi (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/334127725"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Vai recuperar a mata na beira de um rio? O tapiá é recomendado até para terrenos que alagam.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, Espécies Arbóreas Brasileiras)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Marcelo Venturi (CC BY-SA)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 Vai recuperar a mata na beira de um rio? O tapiá é recomendado até para terrenos que alagam.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A indicação está na ficha da Embrapa. A árvore também atrai aves, que comem seus frutos.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A indicação está na ficha da Embrapa. A árvore também atrai aves, que comem seus frutos.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A indicação está na ficha da Embrapa. A árvore também atrai aves, que comem seus frutos.\n\n📚 Fontes:\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n📷 Marcelo Venturi (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-11",
+      "categoria": "curiosidade",
+      "curto": "O nome científico do tapiá, Alchornea, homenageia um boticário inglês, Stanesby Alchorne.",
+      "longo": "Já triplinervia se refere às três nervuras que saem da base da folha.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "Alchornea é em honra a Stanesby Alchorne, boticário inglês",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "triplinervia provém das três nervuras basais da folha",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342612405/large.jpeg",
+          "alt": "Ramo de tapiá visto de cima, seguro por uma mão. As folhas têm nervuras que saem juntas da base, e há frutos verdes e um par de sementes vermelhas.\n\nFoto: UNA Ecoturismo (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/194846088"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O nome científico do tapiá, Alchornea, homenageia um boticário inglês, Stanesby Alchorne.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, Espécies Arbóreas Brasileiras)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 UNA Ecoturismo (CC BY-SA)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 O nome científico do tapiá, Alchornea, homenageia um boticário inglês, Stanesby Alchorne.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Já triplinervia se refere às três nervuras que saem da base da folha.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Já triplinervia se refere às três nervuras que saem da base da folha.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Já triplinervia se refere às três nervuras que saem da base da folha.\n\n📚 Fontes:\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n📷 UNA Ecoturismo (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-12",
+      "categoria": "ciencia",
+      "curto": "Um extrato das folhas do tapiá acelerou a cicatrização de úlceras no estômago de ratos.",
+      "longo": "O estudo, da UNESP, partiu do uso popular da planta no Cerrado. O teste foi só em animais e não vale como indicação de tratamento.",
+      "fontes": [
+        {
+          "titulo": "Pharmaceuticals (Lima et al., 2011)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4060132/",
+          "trecho": "accelerated the healing of gastric ulcers in rats by promoting epithelial cell proliferation",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Pharmaceuticals (Lima et al., 2011)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4060132/",
+          "trecho": "a medicinal plant commonly used by people living in the Cerrado region of Brazil to treat gastrointestinal ulcers",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. O alerta de que não é indicação de tratamento é do redator."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762742018/large.jpg",
+          "alt": "Copa de tapiá vista de baixo, contra o céu azul, com folhas verdes iluminadas pelo sol.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/414339882"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Um extrato das folhas do tapiá acelerou a cicatrização de úlceras no estômago de ratos.",
+          "resposta": "📚 Fonte: Pharmaceuticals (Lima et al., 2011)\nhttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC4060132/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 Um extrato das folhas do tapiá acelerou a cicatrização de úlceras no estômago de ratos.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O estudo, da UNESP, partiu do uso popular da planta no Cerrado. O teste foi só em animais e não vale como indicação de tratamento.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O estudo, da UNESP, partiu do uso popular da planta no Cerrado. O teste foi só em animais e não vale como indicação de tratamento.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O estudo, da UNESP, partiu do uso popular da planta no Cerrado. O teste foi só em animais e não vale como indicação de tratamento.\n\n📚 Fontes:\nPharmaceuticals (Lima et al., 2011): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4060132/\nPharmaceuticals (Lima et al., 2011): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4060132/\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-13",
+      "categoria": "reproducao",
+      "curto": "Em geral, há tapiás com flores masculinas e tapiás com flores femininas, em árvores separadas.",
+      "longo": "Plantas assim são chamadas de dioicas. As flores são polinizadas principalmente por pequenos insetos e por abelhas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "planta dióica, raramente monóica",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "principalmente por diversos insetos pequenos (Kuhlmann & Kuhn, 1947) e abelhas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775223758/large.jpg",
+          "alt": "Frutos de tapiá em dois estágios: à esquerda, verdes e ainda fechados; à direita, sementes vermelhas à mostra, presas ao cabinho.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411873676"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em geral, há tapiás com flores masculinas e tapiás com flores femininas, em árvores separadas.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, Espécies Arbóreas Brasileiras)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 Em geral, há tapiás com flores masculinas e tapiás com flores femininas, em árvores separadas.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Plantas assim são chamadas de dioicas. As flores são polinizadas principalmente por pequenos insetos e por abelhas.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Plantas assim são chamadas de dioicas. As flores são polinizadas principalmente por pequenos insetos e por abelhas.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Plantas assim são chamadas de dioicas. As flores são polinizadas principalmente por pequenos insetos e por abelhas.\n\n📚 Fontes:\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-14",
+      "categoria": "habitat",
+      "curto": "O tapiá gosta de luz: prefere florestas mais abertas e é comum em clareiras e bordas.",
+      "longo": "Nas matas primárias do litoral de Santa Catarina, quase só se encontram árvores adultas ou velhas. É sinal de que ele está dando lugar a espécies que toleram mais a sombra.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "Prefere as florestas mais abertas, onde comumente é encontrado em clareiras e bordas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606704755/large.jpg",
+          "alt": "Ramo de tapiá seguro por uma mão, com folhas de borda serrilhada, sementes vermelhas à mostra e frutos ainda verdes.\n\nFoto: Marcelo Venturi (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/334127725"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O tapiá gosta de luz: prefere florestas mais abertas e é comum em clareiras e bordas.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, Espécies Arbóreas Brasileiras)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Marcelo Venturi (CC BY-SA)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 O tapiá gosta de luz: prefere florestas mais abertas e é comum em clareiras e bordas.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Nas matas primárias do litoral de Santa Catarina, quase só se encontram árvores adultas ou velhas. É sinal de que ele está dando lugar a espécies que toleram mais a sombra.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Nas matas primárias do litoral de Santa Catarina, quase só se encontram árvores adultas ou velhas. É sinal de que ele está dando lugar a espécies que toleram mais a sombra.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Nas matas primárias do litoral de Santa Catarina, quase só se encontram árvores adultas ou velhas. É sinal de que ele está dando lugar a espécies que toleram mais a sombra.\n\n📚 Fontes:\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n📷 Marcelo Venturi (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-15",
+      "categoria": "conservacao",
+      "curto": "O tapiá pode ajudar a recuperar restingas, um dos ecossistemas mais ameaçados pela ocupação do litoral.",
+      "longo": "Uma tese da UNESP estudou frutos, sementes e mudas da árvore em duas áreas do litoral paulista e destacou seu potencial para restaurar trechos degradados.",
+      "fontes": [
+        {
+          "titulo": "UNESP (Rodrigues, 2012)",
+          "url": "https://repositorio.unesp.br/server/api/core/bitstreams/c46eb3d3-7d7c-4942-b70c-95f272935fee/content",
+          "trecho": "As restingas são um dos ecossistemas mais ameaçados atualmente, principalmente pelas atividades de especulação imobiliária e mineração",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "UNESP (Rodrigues, 2012)",
+          "url": "https://repositorio.unesp.br/server/api/core/bitstreams/c46eb3d3-7d7c-4942-b70c-95f272935fee/content",
+          "trecho": "potencial elevado de utilização em projetos de restauração de áreas degradadas de restinga",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342612405/large.jpeg",
+          "alt": "Ramo de tapiá visto de cima, seguro por uma mão. As folhas têm nervuras que saem juntas da base, e há frutos verdes e um par de sementes vermelhas.\n\nFoto: UNA Ecoturismo (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/194846088"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O tapiá pode ajudar a recuperar restingas, um dos ecossistemas mais ameaçados pela ocupação do litoral.",
+          "resposta": "📚 Fonte: UNESP (Rodrigues, 2012)\nhttps://repositorio.unesp.br/server/api/core/bitstreams/c46eb3d3-7d7c-4942-b70c-95f272935fee/content\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 UNA Ecoturismo (CC BY-SA)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 O tapiá pode ajudar a recuperar restingas, um dos ecossistemas mais ameaçados pela ocupação do litoral.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Uma tese da UNESP estudou frutos, sementes e mudas da árvore em duas áreas do litoral paulista e destacou seu potencial para restaurar trechos degradados.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Uma tese da UNESP estudou frutos, sementes e mudas da árvore em duas áreas do litoral paulista e destacou seu potencial para restaurar trechos degradados.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Uma tese da UNESP estudou frutos, sementes e mudas da árvore em duas áreas do litoral paulista e destacou seu potencial para restaurar trechos degradados.\n\n📚 Fontes:\nUNESP (Rodrigues, 2012): https://repositorio.unesp.br/server/api/core/bitstreams/c46eb3d3-7d7c-4942-b70c-95f272935fee/content\nUNESP (Rodrigues, 2012): https://repositorio.unesp.br/server/api/core/bitstreams/c46eb3d3-7d7c-4942-b70c-95f272935fee/content\n📷 UNA Ecoturismo (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-16",
+      "categoria": "ciencia",
+      "curto": "Em áreas alagadas, os tecidos internos da folha do tapiá ficam 1,4 vez mais finos.",
+      "longo": "A comparação foi feita entre plantas de solo alagado e de solo não alagado, crescendo na natureza.",
+      "fontes": [
+        {
+          "titulo": "Frontiers in Plant Science (2013)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3640197/",
+          "trecho": "palisade and spongy parenchymata of flooded plants growing in the field were 1.4 times as thin as those in unflooded plants",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. O artigo cita o estudo original (Roças e Scarano, 2001)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762742018/large.jpg",
+          "alt": "Copa de tapiá vista de baixo, contra o céu azul, com folhas verdes iluminadas pelo sol.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/414339882"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Em áreas alagadas, os tecidos internos da folha do tapiá ficam 1,4 vez mais finos.",
+          "resposta": "📚 Fonte: Frontiers in Plant Science (2013)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3640197/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 Em áreas alagadas, os tecidos internos da folha do tapiá ficam 1,4 vez mais finos.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A comparação foi feita entre plantas de solo alagado e de solo não alagado, crescendo na natureza.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A comparação foi feita entre plantas de solo alagado e de solo não alagado, crescendo na natureza.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 A comparação foi feita entre plantas de solo alagado e de solo não alagado, crescendo na natureza.\n\n📚 Fontes:\nFrontiers in Plant Science (2013): https://pmc.ncbi.nlm.nih.gov/articles/PMC3640197/\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-17",
+      "categoria": "papel-ecologico",
+      "curto": "O pólen do tapiá aparece em amostras de mel colhidas em dois municípios do Paraná.",
+      "longo": "O estudo analisou amostras de mel de Ubiratã e Nova Aurora. Mais da metade dos tipos de pólen vinha de plantas nativas, como o tapiá, o que mostra o valor dessa vegetação para as colmeias.",
+      "fontes": [
+        {
+          "titulo": "Anais da Acad. Bras. de Ciências (2013)",
+          "url": "https://doi.org/10.1590/s0001-37652013005000017",
+          "trecho": "over than 50% of the pollen types belong to native species of the region, such as Schinus terebinthifolius, Baccharis spp. Alchornea triplinervia",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo do artigo, lido em 24/12/2026; o texto completo não foi aberto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775223758/large.jpg",
+          "alt": "Frutos de tapiá em dois estágios: à esquerda, verdes e ainda fechados; à direita, sementes vermelhas à mostra, presas ao cabinho.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/411873676"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O pólen do tapiá aparece em amostras de mel colhidas em dois municípios do Paraná.",
+          "resposta": "📚 Fonte: Anais da Acad. Bras. de Ciências (2013)\nhttps://doi.org/10.1590/s0001-37652013005000017\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 O pólen do tapiá aparece em amostras de mel colhidas em dois municípios do Paraná.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O estudo analisou amostras de mel de Ubiratã e Nova Aurora. Mais da metade dos tipos de pólen vinha de plantas nativas, como o tapiá, o que mostra o valor dessa vegetação para as colmeias.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O estudo analisou amostras de mel de Ubiratã e Nova Aurora. Mais da metade dos tipos de pólen vinha de plantas nativas, como o tapiá, o que mostra o valor dessa vegetação para as colmeias.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O estudo analisou amostras de mel de Ubiratã e Nova Aurora. Mais da metade dos tipos de pólen vinha de plantas nativas, como o tapiá, o que mostra o valor dessa vegetação para as colmeias.\n\n📚 Fontes:\nAnais da Acad. Bras. de Ciências (2013): https://doi.org/10.1590/s0001-37652013005000017\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-18",
+      "categoria": "conservacao",
+      "curto": "Folhas de tapiá em rios de Florianópolis mostraram: na cidade e no campo, elas se decompõem mais devagar que na mata.",
+      "longo": "Os pesquisadores puseram saquinhos com folhas nos riachos. Nas áreas rurais e urbanas havia menos invertebrados que trituram folhas, sinal do impacto do uso da terra.",
+      "fontes": [
+        {
+          "titulo": "Austral Ecology (2020)",
+          "url": "https://doi.org/10.1111/aec.12879",
+          "trecho": "Leaf‐litter breakdown rates decreased from forest to rural and finally to urban areas",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Austral Ecology (2020)",
+          "url": "https://doi.org/10.1111/aec.12879",
+          "trecho": "shredder richness and abundance were lower in rural and urban than in forest streams",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo do artigo, lido em 24/12/2026; o texto completo não foi aberto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606704755/large.jpg",
+          "alt": "Ramo de tapiá seguro por uma mão, com folhas de borda serrilhada, sementes vermelhas à mostra e frutos ainda verdes.\n\nFoto: Marcelo Venturi (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/334127725"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Folhas de tapiá em rios de Florianópolis mostraram: na cidade e no campo, elas se decompõem mais devagar que na mata.",
+          "resposta": "📚 Fonte: Austral Ecology (2020)\nhttps://doi.org/10.1111/aec.12879\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Marcelo Venturi (CC BY-SA)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 Folhas de tapiá em rios de Florianópolis mostraram: na cidade e no campo, elas se decompõem mais devagar que na mata.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os pesquisadores puseram saquinhos com folhas nos riachos. Nas áreas rurais e urbanas havia menos invertebrados que trituram folhas, sinal do impacto do uso da terra.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os pesquisadores puseram saquinhos com folhas nos riachos. Nas áreas rurais e urbanas havia menos invertebrados que trituram folhas, sinal do impacto do uso da terra.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Os pesquisadores puseram saquinhos com folhas nos riachos. Nas áreas rurais e urbanas havia menos invertebrados que trituram folhas, sinal do impacto do uso da terra.\n\n📚 Fontes:\nAustral Ecology (2020): https://doi.org/10.1111/aec.12879\nAustral Ecology (2020): https://doi.org/10.1111/aec.12879\n📷 Marcelo Venturi (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-19",
+      "categoria": "recorde",
+      "curto": "O tapiá é a espécie de Alchornea com a distribuição mais ampla; o gênero tem cerca de 50 espécies.",
+      "longo": "Ele vai do Panamá e de Trinidad e Tobago ao nordeste da Argentina. As folhas variam muito em forma e tamanho.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "Alchornea triplinervia é a espécie de mais ampla distribuição geográfica do gênero",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342612405/large.jpeg",
+          "alt": "Ramo de tapiá visto de cima, seguro por uma mão. As folhas têm nervuras que saem juntas da base, e há frutos verdes e um par de sementes vermelhas.\n\nFoto: UNA Ecoturismo (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/194846088"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O tapiá é a espécie de Alchornea com a distribuição mais ampla; o gênero tem cerca de 50 espécies.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, Espécies Arbóreas Brasileiras)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 UNA Ecoturismo (CC BY-SA)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 O tapiá é a espécie de Alchornea com a distribuição mais ampla; o gênero tem cerca de 50 espécies.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ele vai do Panamá e de Trinidad e Tobago ao nordeste da Argentina. As folhas variam muito em forma e tamanho.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ele vai do Panamá e de Trinidad e Tobago ao nordeste da Argentina. As folhas variam muito em forma e tamanho.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 Ele vai do Panamá e de Trinidad e Tobago ao nordeste da Argentina. As folhas variam muito em forma e tamanho.\n\n📚 Fontes:\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n📷 UNA Ecoturismo (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "tapia-20",
+      "categoria": "aparencia",
+      "curto": "O tapiá costuma ter de 2 a 20 metros de altura, mas as maiores árvores chegam perto dos 35.",
+      "longo": "O tronco normalmente é tortuoso, com casca cinzenta a cinza-rosada. Nos maiores exemplares, o diâmetro chega a cerca de 1,10 m.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, Espécies Arbóreas Brasileiras)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf",
+          "trecho": "As árvores maiores atingem dimensões próximas de 35 m de altura e 110 cm de DAP",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762742018/large.jpg",
+          "alt": "Copa de tapiá vista de baixo, contra o céu azul, com folhas verdes iluminadas pelo sol.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/414339882"
+        },
+        "bluesky": {
+          "principal": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O tapiá costuma ter de 2 a 20 metros de altura, mas as maiores árvores chegam perto dos 35.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, Espécies Arbóreas Brasileiras)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/706954\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Tapiá (Alchornea triplinervia)\n\n💡 O tapiá costuma ter de 2 a 20 metros de altura, mas as maiores árvores chegam perto dos 35.",
+        "threads": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O tronco normalmente é tortuoso, com casca cinzenta a cinza-rosada. Nos maiores exemplares, o diâmetro chega a cerca de 1,10 m.",
+        "mastodon": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O tronco normalmente é tortuoso, com casca cinzenta a cinza-rosada. Nos maiores exemplares, o diâmetro chega a cerca de 1,10 m.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Tapiá\n🔬 Alchornea triplinervia\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n\n💡 O tronco normalmente é tortuoso, com casca cinzenta a cinza-rosada. Nos maiores exemplares, o diâmetro chega a cerca de 1,10 m.\n\n📚 Fontes:\nEmbrapa (Carvalho, Espécies Arbóreas Brasileiras): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140120/1/Especies-Arboreas-Brasileiras-vol-1-Tapia.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 706954,
+  "ids": {
+    "jbrj": "17458",
+    "inaturalist": 706954,
+    "wikidata": "Q4713072"
+  }
+}

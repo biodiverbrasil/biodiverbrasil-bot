@@ -1,0 +1,720 @@
+{
+  "id": "boleira",
+  "nome": "boleira",
+  "artigo": "a",
+  "cientifico": "Joannesia princeps",
+  "grupo": "arvore",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "cutieira",
+    "cotieira",
+    "andá-açu",
+    "fruta-de-cutia",
+    "fruta-de-arara"
+  ],
+  "biomas": [
+    "Mata Atlântica",
+    "Cerrado",
+    "Caatinga"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "CNCFlora – Lista Vermelha 2014 (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045"
+    },
+    "nota": "Menos Preocupante (LC) na lista de 2014 (item 408841 da cópia local). Nenhuma Joannesia consta da Portaria GM/MMA 1.783/2026. Endemismo, biomas e estados (BA, CE, DF, ES, MG, PB, RJ, SP) pelo recorte local da Flora e Funga do Brasil (FB17586); o site do JBRJ não respondeu em 24/12/2026. A Embrapa (2003) cita também Sergipe."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481321226/large.jpeg",
+      "autor": "Fabrício Mil Homens Riella",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/267813523",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Fruto da boleira aberto sobre a palma de uma mão. A casca verde-escura e enrugada, com pontinhos claros, se abre em gomos e mostra a parte lenhosa de dentro."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629604399/large.jpg",
+      "autor": "Pablo Cauã da Silva Toledo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/345476874",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Fruto da boleira ainda fechado, do tamanho da palma da mão que o segura. A casca é grossa, enrugada e esverdeada."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145455378/large.jpeg",
+      "autor": "Victor Farjalla Pontes",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/88179152",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Caroço da boleira, redondo, marrom e com uma ponta, numa mão aberta. Ao fundo, o chão da mata coberto de folhas secas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "boleira-01",
+      "categoria": "papel-ecologico",
+      "curto": "Num parque de Minas Gerais, só as cutias foram vistas tirando as sementes da boleira.",
+      "longo": "O fruto tem uma caixa dura que não se abre sozinha. Nas filmagens, as árvores pareceram depender só das cutias para que as sementes saíssem de lá.",
+      "fontes": [
+        {
+          "titulo": "UFMG – dissertação de Fernanda Souza, 2017",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf",
+          "trecho": "Apenas cutias foram vistas removendo e predando as sementes em 12 das 15 árvores",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Journal of Tropical Ecology, 2023",
+          "url": "https://www.cambridge.org/core/product/46FA763F6F29C2332EA90DB79F442A3E/core-reader",
+          "trecho": "Agouti was the only species removing J. princeps seeds",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Parque Estadual do Rio Doce. A dissertação diz \"parecem depender exclusivamente das cutias\". | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481321226/large.jpeg",
+          "alt": "Fruto da boleira aberto sobre a palma de uma mão. A casca verde-escura e enrugada, com pontinhos claros, se abre em gomos e mostra a parte lenhosa de dentro.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/267813523"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Num parque de Minas Gerais, só as cutias foram vistas tirando as sementes da boleira.",
+          "resposta": "📚 Fonte: UFMG – dissertação de Fernanda Souza, 2017\nhttps://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 Num parque de Minas Gerais, só as cutias foram vistas tirando as sementes da boleira.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O fruto tem uma caixa dura que não se abre sozinha. Nas filmagens, as árvores pareceram depender só das cutias para que as sementes saíssem de lá.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O fruto tem uma caixa dura que não se abre sozinha. Nas filmagens, as árvores pareceram depender só das cutias para que as sementes saíssem de lá.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O fruto tem uma caixa dura que não se abre sozinha. Nas filmagens, as árvores pareceram depender só das cutias para que as sementes saíssem de lá.\n\n📚 Fontes:\nUFMG – dissertação de Fernanda Souza, 2017: https://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf\nJournal of Tropical Ecology, 2023: https://www.cambridge.org/core/product/46FA763F6F29C2332EA90DB79F442A3E/core-reader\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-02",
+      "categoria": "cultura",
+      "curto": "A madeira da boleira já foi elogiada para um uso miúdo: palito de fósforo.",
+      "longo": "Leve, ela também serve para tamancos, brinquedos, canoas e jangadas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Carvalho, 2003 (Boleira)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf",
+          "trecho": "O palito para fósforos, obtido com a madeira dessa espécie, é de excelente qualidade",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Densidade de 0,40 a 0,55 g/cm³ na mesma ficha."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629604399/large.jpg",
+          "alt": "Fruto da boleira ainda fechado, do tamanho da palma da mão que o segura. A casca é grossa, enrugada e esverdeada.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/345476874"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A madeira da boleira já foi elogiada para um uso miúdo: palito de fósforo.",
+          "resposta": "📚 Fonte: Embrapa – Carvalho, 2003 (Boleira)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 A madeira da boleira já foi elogiada para um uso miúdo: palito de fósforo.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Leve, ela também serve para tamancos, brinquedos, canoas e jangadas.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Leve, ela também serve para tamancos, brinquedos, canoas e jangadas.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Leve, ela também serve para tamancos, brinquedos, canoas e jangadas.\n\n📚 Fontes:\nEmbrapa – Carvalho, 2003 (Boleira): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-03",
+      "categoria": "curiosidade",
+      "curto": "O nome Joannesia, o gênero da boleira, provavelmente homenageia uma rainha de Portugal, Joanna.",
+      "longo": "O segundo nome, princeps, seria uma alusão à nobreza da rainha, segundo a ficha da Embrapa.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Carvalho, 2003 (Boleira)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf",
+          "trecho": "Joannesia provavelmente é em homenagem à rainha Joanna, de Portugal, no século 16",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A ficha trata a origem como provável."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145455378/large.jpeg",
+          "alt": "Caroço da boleira, redondo, marrom e com uma ponta, numa mão aberta. Ao fundo, o chão da mata coberto de folhas secas.\n\nFoto: Victor Farjalla Pontes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/88179152"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome Joannesia, o gênero da boleira, provavelmente homenageia uma rainha de Portugal, Joanna.",
+          "resposta": "📚 Fonte: Embrapa – Carvalho, 2003 (Boleira)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Victor Farjalla Pontes (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 O nome Joannesia, o gênero da boleira, provavelmente homenageia uma rainha de Portugal, Joanna.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O segundo nome, princeps, seria uma alusão à nobreza da rainha, segundo a ficha da Embrapa.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O segundo nome, princeps, seria uma alusão à nobreza da rainha, segundo a ficha da Embrapa.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O segundo nome, princeps, seria uma alusão à nobreza da rainha, segundo a ficha da Embrapa.\n\n📚 Fontes:\nEmbrapa – Carvalho, 2003 (Boleira): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n📷 Victor Farjalla Pontes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-04",
+      "categoria": "ciencia",
+      "curto": "Para seguir as sementes da boleira, uma equipe enrolou 25 mil metros de linha em carretéis.",
+      "longo": "O experimento, no Parque Estadual do Rio Doce (MG), usou 493 sementes. Puxadas pelas cutias, elas deixavam o rastro da linha pelo caminho.",
+      "fontes": [
+        {
+          "titulo": "UFMG – dissertação de Fernanda Souza, 2017",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf",
+          "trecho": "enrolar os 25.000 metros de linha e confeccionar todos os carretéis",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O número de sementes está no texto: \"Das 493 sementes utilizadas no experimento\"."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481321226/large.jpeg",
+          "alt": "Fruto da boleira aberto sobre a palma de uma mão. A casca verde-escura e enrugada, com pontinhos claros, se abre em gomos e mostra a parte lenhosa de dentro.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/267813523"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Para seguir as sementes da boleira, uma equipe enrolou 25 mil metros de linha em carretéis.",
+          "resposta": "📚 Fonte: UFMG – dissertação de Fernanda Souza, 2017\nhttps://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 Para seguir as sementes da boleira, uma equipe enrolou 25 mil metros de linha em carretéis.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O experimento, no Parque Estadual do Rio Doce (MG), usou 493 sementes. Puxadas pelas cutias, elas deixavam o rastro da linha pelo caminho.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O experimento, no Parque Estadual do Rio Doce (MG), usou 493 sementes. Puxadas pelas cutias, elas deixavam o rastro da linha pelo caminho.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O experimento, no Parque Estadual do Rio Doce (MG), usou 493 sementes. Puxadas pelas cutias, elas deixavam o rastro da linha pelo caminho.\n\n📚 Fontes:\nUFMG – dissertação de Fernanda Souza, 2017: https://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-05",
+      "categoria": "aparencia",
+      "curto": "O fruto da boleira é um dos maiores da família: chega a 10 cm e pesa cerca de 340 gramas.",
+      "longo": "Por fora, ele é verde-escuro com pontinhos cinza. Dentro, uma caixa lenhosa que não se abre guarda as sementes.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Carvalho, 2003 (Boleira)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf",
+          "trecho": "com 8,55 a 10,4 cm de comprimento, por 7,5 a 10,5 cm de diâmetro, com 338 g",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A ficha diz \"um dos maiores na família\" (Euphorbiaceae)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629604399/large.jpg",
+          "alt": "Fruto da boleira ainda fechado, do tamanho da palma da mão que o segura. A casca é grossa, enrugada e esverdeada.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/345476874"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O fruto da boleira é um dos maiores da família: chega a 10 cm e pesa cerca de 340 gramas.",
+          "resposta": "📚 Fonte: Embrapa – Carvalho, 2003 (Boleira)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 O fruto da boleira é um dos maiores da família: chega a 10 cm e pesa cerca de 340 gramas.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Por fora, ele é verde-escuro com pontinhos cinza. Dentro, uma caixa lenhosa que não se abre guarda as sementes.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Por fora, ele é verde-escuro com pontinhos cinza. Dentro, uma caixa lenhosa que não se abre guarda as sementes.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Por fora, ele é verde-escuro com pontinhos cinza. Dentro, uma caixa lenhosa que não se abre guarda as sementes.\n\n📚 Fontes:\nEmbrapa – Carvalho, 2003 (Boleira): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-06",
+      "categoria": "conservacao",
+      "curto": "Em Viçosa (MG), a boleira recuperou o solo melhor do que o capim-gordura.",
+      "longo": "As folhas dela se decompõem com facilidade. A Embrapa considera a árvore indispensável para recompor áreas degradadas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Carvalho, 2003 (Boleira)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf",
+          "trecho": "a boleira é indispensável na recomposição de áreas degradadas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A ficha cita Barros e Brandi (1975). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145455378/large.jpeg",
+          "alt": "Caroço da boleira, redondo, marrom e com uma ponta, numa mão aberta. Ao fundo, o chão da mata coberto de folhas secas.\n\nFoto: Victor Farjalla Pontes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/88179152"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Viçosa (MG), a boleira recuperou o solo melhor do que o capim-gordura.",
+          "resposta": "📚 Fonte: Embrapa – Carvalho, 2003 (Boleira)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Victor Farjalla Pontes (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 Em Viçosa (MG), a boleira recuperou o solo melhor do que o capim-gordura.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 As folhas dela se decompõem com facilidade. A Embrapa considera a árvore indispensável para recompor áreas degradadas.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 As folhas dela se decompõem com facilidade. A Embrapa considera a árvore indispensável para recompor áreas degradadas.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 As folhas dela se decompõem com facilidade. A Embrapa considera a árvore indispensável para recompor áreas degradadas.\n\n📚 Fontes:\nEmbrapa – Carvalho, 2003 (Boleira): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n📷 Victor Farjalla Pontes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-07",
+      "categoria": "papel-ecologico",
+      "curto": "A cutia come sementes da boleira, mas também planta: a cada duas comidas, uma foi dispersada.",
+      "longo": "O dado vem de sementes acompanhadas no Parque Estadual do Rio Doce (MG). Parte das dispersadas foi enterrada, e parte ficou sobre o chão.",
+      "fontes": [
+        {
+          "titulo": "UFMG – dissertação de Fernanda Souza, 2017",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf",
+          "trecho": "a cada duas sementes predadas uma semente foi dispersa",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "\"Planta\" no sentido de enterrar; 28 enterradas e 14 na superfície."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481321226/large.jpeg",
+          "alt": "Fruto da boleira aberto sobre a palma de uma mão. A casca verde-escura e enrugada, com pontinhos claros, se abre em gomos e mostra a parte lenhosa de dentro.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/267813523"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A cutia come sementes da boleira, mas também planta: a cada duas comidas, uma foi dispersada.",
+          "resposta": "📚 Fonte: UFMG – dissertação de Fernanda Souza, 2017\nhttps://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 A cutia come sementes da boleira, mas também planta: a cada duas comidas, uma foi dispersada.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado vem de sementes acompanhadas no Parque Estadual do Rio Doce (MG). Parte das dispersadas foi enterrada, e parte ficou sobre o chão.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado vem de sementes acompanhadas no Parque Estadual do Rio Doce (MG). Parte das dispersadas foi enterrada, e parte ficou sobre o chão.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O dado vem de sementes acompanhadas no Parque Estadual do Rio Doce (MG). Parte das dispersadas foi enterrada, e parte ficou sobre o chão.\n\n📚 Fontes:\nUFMG – dissertação de Fernanda Souza, 2017: https://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-08",
+      "categoria": "curiosidade",
+      "curto": "As sementes da boleira são tóxicas: comê-las causa intoxicação e até desmaio.",
+      "longo": "Por causa delas e do peso dos frutos, a árvore é pouco indicada para ruas e praças, embora já tenha sido plantada em Fortaleza.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Carvalho, 2003 (Boleira)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf",
+          "trecho": "A ingestão das sementes causa intoxicação, acompanhada de desmaio",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A ficha traz foto de arborização em Fortaleza e diz que, sem o inconveniente dos frutos grandes, \"seria ótima espécie para arborizar ruas\"."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629604399/large.jpg",
+          "alt": "Fruto da boleira ainda fechado, do tamanho da palma da mão que o segura. A casca é grossa, enrugada e esverdeada.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/345476874"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 As sementes da boleira são tóxicas: comê-las causa intoxicação e até desmaio.",
+          "resposta": "📚 Fonte: Embrapa – Carvalho, 2003 (Boleira)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 As sementes da boleira são tóxicas: comê-las causa intoxicação e até desmaio.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Por causa delas e do peso dos frutos, a árvore é pouco indicada para ruas e praças, embora já tenha sido plantada em Fortaleza.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Por causa delas e do peso dos frutos, a árvore é pouco indicada para ruas e praças, embora já tenha sido plantada em Fortaleza.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Por causa delas e do peso dos frutos, a árvore é pouco indicada para ruas e praças, embora já tenha sido plantada em Fortaleza.\n\n📚 Fontes:\nEmbrapa – Carvalho, 2003 (Boleira): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-09",
+      "categoria": "ciencia",
+      "curto": "Câmeras junto às boleiras registraram 334 visitas de mamíferos, mas só as cutias levaram sementes.",
+      "longo": "Passaram por ali até tatu-canastra, onça-parda e jaguatirica. As câmeras ficaram 31 dias no Parque Estadual do Rio Doce (MG).",
+      "fontes": [
+        {
+          "titulo": "UFMG – dissertação de Fernanda Souza, 2017",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf",
+          "trecho": "As câmeras trap registraram um total de 334 visitas de mamíferos",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tabela 1 da dissertação lista as espécies visitantes."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145455378/large.jpeg",
+          "alt": "Caroço da boleira, redondo, marrom e com uma ponta, numa mão aberta. Ao fundo, o chão da mata coberto de folhas secas.\n\nFoto: Victor Farjalla Pontes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/88179152"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Câmeras junto às boleiras registraram 334 visitas de mamíferos, mas só as cutias levaram sementes.",
+          "resposta": "📚 Fonte: UFMG – dissertação de Fernanda Souza, 2017\nhttps://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Victor Farjalla Pontes (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 Câmeras junto às boleiras registraram 334 visitas de mamíferos, mas só as cutias levaram sementes.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Passaram por ali até tatu-canastra, onça-parda e jaguatirica. As câmeras ficaram 31 dias no Parque Estadual do Rio Doce (MG).",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Passaram por ali até tatu-canastra, onça-parda e jaguatirica. As câmeras ficaram 31 dias no Parque Estadual do Rio Doce (MG).\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Passaram por ali até tatu-canastra, onça-parda e jaguatirica. As câmeras ficaram 31 dias no Parque Estadual do Rio Doce (MG).\n\n📚 Fontes:\nUFMG – dissertação de Fernanda Souza, 2017: https://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf\n📷 Victor Farjalla Pontes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-10",
+      "categoria": "reproducao",
+      "curto": "Na boleira, flores masculinas e femininas ficam em árvores diferentes.",
+      "longo": "Quem leva o pólen de uma para a outra são principalmente as abelhas, além de vários insetos pequenos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Carvalho, 2003 (Boleira)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf",
+          "trecho": "Vetor de polinização: principalmente as abelhas e diversos insetos pequenos",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A ficha diz \"planta dióica\"."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481321226/large.jpeg",
+          "alt": "Fruto da boleira aberto sobre a palma de uma mão. A casca verde-escura e enrugada, com pontinhos claros, se abre em gomos e mostra a parte lenhosa de dentro.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/267813523"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Na boleira, flores masculinas e femininas ficam em árvores diferentes.",
+          "resposta": "📚 Fonte: Embrapa – Carvalho, 2003 (Boleira)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 Na boleira, flores masculinas e femininas ficam em árvores diferentes.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem leva o pólen de uma para a outra são principalmente as abelhas, além de vários insetos pequenos.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem leva o pólen de uma para a outra são principalmente as abelhas, além de vários insetos pequenos.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem leva o pólen de uma para a outra são principalmente as abelhas, além de vários insetos pequenos.\n\n📚 Fontes:\nEmbrapa – Carvalho, 2003 (Boleira): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-11",
+      "categoria": "cultura",
+      "curto": "Fruta-de-cutia, arrebenta-cavalo e purga-dos-paulistas são alguns nomes populares da boleira.",
+      "longo": "O nome cutieira é usado no Espírito Santo, em Minas Gerais e em São Paulo. Na Bahia, ela também é chamada de dandá.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Carvalho, 2003 (Boleira)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf",
+          "trecho": "cutieira, no Espírito Santo, em Minas Gerais e no Estado de São Paulo; cutieiro; dandá, na Bahia; fruta-de-cutia",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": ""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629604399/large.jpg",
+          "alt": "Fruto da boleira ainda fechado, do tamanho da palma da mão que o segura. A casca é grossa, enrugada e esverdeada.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/345476874"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Fruta-de-cutia, arrebenta-cavalo e purga-dos-paulistas são alguns nomes populares da boleira.",
+          "resposta": "📚 Fonte: Embrapa – Carvalho, 2003 (Boleira)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 Fruta-de-cutia, arrebenta-cavalo e purga-dos-paulistas são alguns nomes populares da boleira.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome cutieira é usado no Espírito Santo, em Minas Gerais e em São Paulo. Na Bahia, ela também é chamada de dandá.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome cutieira é usado no Espírito Santo, em Minas Gerais e em São Paulo. Na Bahia, ela também é chamada de dandá.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome cutieira é usado no Espírito Santo, em Minas Gerais e em São Paulo. Na Bahia, ela também é chamada de dandá.\n\n📚 Fontes:\nEmbrapa – Carvalho, 2003 (Boleira): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-12",
+      "categoria": "habitat",
+      "curto": "A boleira só existe no Brasil e cresce em três biomas: Mata Atlântica, Cerrado e Caatinga.",
+      "longo": "A Flora e Funga do Brasil registra a árvore em estados do Sudeste e do Nordeste e no Distrito Federal.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil (JBRJ) – Joannesia princeps",
+          "url": "https://floradobrasil.jbrj.gov.br/FB17586",
+          "trecho": "Joannesia princeps; Endemismo: endêmica do Brasil; Caatinga, Cerrado, Mata Atlântica",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Campos do recorte local da Flora e Funga do Brasil; o site do JBRJ não respondeu em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145455378/large.jpeg",
+          "alt": "Caroço da boleira, redondo, marrom e com uma ponta, numa mão aberta. Ao fundo, o chão da mata coberto de folhas secas.\n\nFoto: Victor Farjalla Pontes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/88179152"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A boleira só existe no Brasil e cresce em três biomas: Mata Atlântica, Cerrado e Caatinga.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil (JBRJ) – Joannesia princeps\nhttps://floradobrasil.jbrj.gov.br/FB17586\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Victor Farjalla Pontes (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 A boleira só existe no Brasil e cresce em três biomas: Mata Atlântica, Cerrado e Caatinga.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A Flora e Funga do Brasil registra a árvore em estados do Sudeste e do Nordeste e no Distrito Federal.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A Flora e Funga do Brasil registra a árvore em estados do Sudeste e do Nordeste e no Distrito Federal.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A Flora e Funga do Brasil registra a árvore em estados do Sudeste e do Nordeste e no Distrito Federal.\n\n📚 Fontes:\nFlora e Funga do Brasil (JBRJ) – Joannesia princeps: https://floradobrasil.jbrj.gov.br/FB17586\n📷 Victor Farjalla Pontes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-13",
+      "categoria": "cultura",
+      "curto": "O óleo da semente da boleira já serviu para iluminar, lubrificar carros e fazer tintas.",
+      "longo": "Ele corresponde a algo entre 37% e 55% da semente e pode substituir o óleo de linhaça.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Carvalho, 2003 (Boleira)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf",
+          "trecho": "óleo lubrificante para automóveis e para iluminação, no fabrico de tintas e vernizes",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481321226/large.jpeg",
+          "alt": "Fruto da boleira aberto sobre a palma de uma mão. A casca verde-escura e enrugada, com pontinhos claros, se abre em gomos e mostra a parte lenhosa de dentro.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/267813523"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O óleo da semente da boleira já serviu para iluminar, lubrificar carros e fazer tintas.",
+          "resposta": "📚 Fonte: Embrapa – Carvalho, 2003 (Boleira)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 O óleo da semente da boleira já serviu para iluminar, lubrificar carros e fazer tintas.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele corresponde a algo entre 37% e 55% da semente e pode substituir o óleo de linhaça.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele corresponde a algo entre 37% e 55% da semente e pode substituir o óleo de linhaça.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele corresponde a algo entre 37% e 55% da semente e pode substituir o óleo de linhaça.\n\n📚 Fontes:\nEmbrapa – Carvalho, 2003 (Boleira): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-14",
+      "categoria": "reproducao",
+      "curto": "Uma boleira adulta, isolada e de copa grande produz de 50 a 80 quilos de frutos.",
+      "longo": "Em plantios, a árvore começa a se reproduzir a partir dos 5 anos de idade.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Carvalho, 2003 (Boleira)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf",
+          "trecho": "Uma árvore adulta, isolada e de copa grande, produz cerca de 50 a 80 kg de frutos",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A ficha não diz por qual período; o texto também não. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629604399/large.jpg",
+          "alt": "Fruto da boleira ainda fechado, do tamanho da palma da mão que o segura. A casca é grossa, enrugada e esverdeada.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/345476874"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma boleira adulta, isolada e de copa grande produz de 50 a 80 quilos de frutos.",
+          "resposta": "📚 Fonte: Embrapa – Carvalho, 2003 (Boleira)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 Uma boleira adulta, isolada e de copa grande produz de 50 a 80 quilos de frutos.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em plantios, a árvore começa a se reproduzir a partir dos 5 anos de idade.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em plantios, a árvore começa a se reproduzir a partir dos 5 anos de idade.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em plantios, a árvore começa a se reproduzir a partir dos 5 anos de idade.\n\n📚 Fontes:\nEmbrapa – Carvalho, 2003 (Boleira): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-15",
+      "categoria": "aparencia",
+      "curto": "Parecida com a seringueira, a boleira costuma ter de 10 a 15 metros, mas pode chegar a 30.",
+      "longo": "O tronco é reto e cilíndrico, e a copa é estreita. Parte das folhas cai em certa época do ano.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Carvalho, 2003 (Boleira)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf",
+          "trecho": "árvore semicaducifólia, semelhante à seringueira (Hevea brasiliensis), com 10 a 15 m de altura",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Semicaducifólia = perde parte das folhas."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145455378/large.jpeg",
+          "alt": "Caroço da boleira, redondo, marrom e com uma ponta, numa mão aberta. Ao fundo, o chão da mata coberto de folhas secas.\n\nFoto: Victor Farjalla Pontes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/88179152"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Parecida com a seringueira, a boleira costuma ter de 10 a 15 metros, mas pode chegar a 30.",
+          "resposta": "📚 Fonte: Embrapa – Carvalho, 2003 (Boleira)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Victor Farjalla Pontes (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 Parecida com a seringueira, a boleira costuma ter de 10 a 15 metros, mas pode chegar a 30.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O tronco é reto e cilíndrico, e a copa é estreita. Parte das folhas cai em certa época do ano.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O tronco é reto e cilíndrico, e a copa é estreita. Parte das folhas cai em certa época do ano.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 O tronco é reto e cilíndrico, e a copa é estreita. Parte das folhas cai em certa época do ano.\n\n📚 Fontes:\nEmbrapa – Carvalho, 2003 (Boleira): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n📷 Victor Farjalla Pontes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-16",
+      "categoria": "ciencia",
+      "curto": "A semente de boleira que foi mais longe num estudo parou a 47 metros da árvore-mãe.",
+      "longo": "A média foi bem menor: quase 8 metros. A pesquisa foi feita no Parque Estadual do Rio Doce, em Minas Gerais.",
+      "fontes": [
+        {
+          "titulo": "UFMG – dissertação de Fernanda Souza, 2017",
+          "url": "https://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf",
+          "trecho": "variou de 0,54 m a 47,26 m, com distância média de 7,76 m",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481321226/large.jpeg",
+          "alt": "Fruto da boleira aberto sobre a palma de uma mão. A casca verde-escura e enrugada, com pontinhos claros, se abre em gomos e mostra a parte lenhosa de dentro.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/267813523"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A semente de boleira que foi mais longe num estudo parou a 47 metros da árvore-mãe.",
+          "resposta": "📚 Fonte: UFMG – dissertação de Fernanda Souza, 2017\nhttps://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 A semente de boleira que foi mais longe num estudo parou a 47 metros da árvore-mãe.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A média foi bem menor: quase 8 metros. A pesquisa foi feita no Parque Estadual do Rio Doce, em Minas Gerais.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A média foi bem menor: quase 8 metros. A pesquisa foi feita no Parque Estadual do Rio Doce, em Minas Gerais.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A média foi bem menor: quase 8 metros. A pesquisa foi feita no Parque Estadual do Rio Doce, em Minas Gerais.\n\n📚 Fontes:\nUFMG – dissertação de Fernanda Souza, 2017: https://repositorio.ufmg.br/bitstream/1843/33136/2/Disserta%c3%a7%c3%a3o_Fernanda_Souza_Vers%c3%a3o_final_p%c3%b3s.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-17",
+      "categoria": "habitat",
+      "curto": "Da beira do mar aos mil metros de altitude: a boleira cresce em restinga, mata e capoeira.",
+      "longo": "Ela é comum na Floresta de Tabuleiro do norte do Espírito Santo e também em matas que estão voltando a crescer.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Carvalho, 2003 (Boleira)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf",
+          "trecho": "a boleira é comum na vegetação secundária, em capoeira, capoeirões e em floresta secundária",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Altitude de 10 m (litoral do RJ) a 1.000 m na mesma ficha."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629604399/large.jpg",
+          "alt": "Fruto da boleira ainda fechado, do tamanho da palma da mão que o segura. A casca é grossa, enrugada e esverdeada.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/345476874"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Da beira do mar aos mil metros de altitude: a boleira cresce em restinga, mata e capoeira.",
+          "resposta": "📚 Fonte: Embrapa – Carvalho, 2003 (Boleira)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 Da beira do mar aos mil metros de altitude: a boleira cresce em restinga, mata e capoeira.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é comum na Floresta de Tabuleiro do norte do Espírito Santo e também em matas que estão voltando a crescer.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é comum na Floresta de Tabuleiro do norte do Espírito Santo e também em matas que estão voltando a crescer.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é comum na Floresta de Tabuleiro do norte do Espírito Santo e também em matas que estão voltando a crescer.\n\n📚 Fontes:\nEmbrapa – Carvalho, 2003 (Boleira): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-18",
+      "categoria": "ciencia",
+      "curto": "Em camundongos, o óleo da semente da boleira ajudou feridas na pele a cicatrizar.",
+      "longo": "Os testes tiveram a participação da Universidade Federal Rural do Rio de Janeiro. São estudos com animais, não um remédio pronto para pessoas.",
+      "fontes": [
+        {
+          "titulo": "UFRRJ – histórico de estudos da cotieira",
+          "url": "https://portal.ufrrj.br/wp-content/uploads/2022/04/HISTORICO-DE-TRABALHOS-SOBRE-A-COTIEIRA-.pdf",
+          "trecho": "Forte caráter cicatrizante observada na aplicação tópica do óleo diretamente em feridas provocadas na pele dos camundongos experimentais",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A segunda frase do fim é um aviso de contexto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145455378/large.jpeg",
+          "alt": "Caroço da boleira, redondo, marrom e com uma ponta, numa mão aberta. Ao fundo, o chão da mata coberto de folhas secas.\n\nFoto: Victor Farjalla Pontes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/88179152"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em camundongos, o óleo da semente da boleira ajudou feridas na pele a cicatrizar.",
+          "resposta": "📚 Fonte: UFRRJ – histórico de estudos da cotieira\nhttps://portal.ufrrj.br/wp-content/uploads/2022/04/HISTORICO-DE-TRABALHOS-SOBRE-A-COTIEIRA-.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Victor Farjalla Pontes (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 Em camundongos, o óleo da semente da boleira ajudou feridas na pele a cicatrizar.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os testes tiveram a participação da Universidade Federal Rural do Rio de Janeiro. São estudos com animais, não um remédio pronto para pessoas.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os testes tiveram a participação da Universidade Federal Rural do Rio de Janeiro. São estudos com animais, não um remédio pronto para pessoas.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Os testes tiveram a participação da Universidade Federal Rural do Rio de Janeiro. São estudos com animais, não um remédio pronto para pessoas.\n\n📚 Fontes:\nUFRRJ – histórico de estudos da cotieira: https://portal.ufrrj.br/wp-content/uploads/2022/04/HISTORICO-DE-TRABALHOS-SOBRE-A-COTIEIRA-.pdf\n📷 Victor Farjalla Pontes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-19",
+      "categoria": "conservacao",
+      "curto": "A boleira é classificada como Menos Preocupante na lista vermelha nacional de 2014.",
+      "longo": "Em Minas Gerais a situação já foi outra: em 2003, a Embrapa registrou que ela estava na lista de espécies ameaçadas do estado.",
+      "fontes": [
+        {
+          "titulo": "CNCFlora – Lista Vermelha 2014 (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045",
+          "trecho": "Joannesia princeps; LC",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa – Carvalho, 2003 (Boleira)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf",
+          "trecho": "Joannesia princeps está na lista das espécies ameaçadas de extinção, em Minas Gerais",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho 1 = campos da lista no SiBBr. A lista atual de MG não foi conferida."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481321226/large.jpeg",
+          "alt": "Fruto da boleira aberto sobre a palma de uma mão. A casca verde-escura e enrugada, com pontinhos claros, se abre em gomos e mostra a parte lenhosa de dentro.\n\nFoto: Fabrício Mil Homens Riella (CC BY), via iNaturalist: https://www.inaturalist.org/observations/267813523"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 A boleira é classificada como Menos Preocupante na lista vermelha nacional de 2014.",
+          "resposta": "📚 Fonte: CNCFlora – Lista Vermelha 2014 (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Fabrício Mil Homens Riella (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 A boleira é classificada como Menos Preocupante na lista vermelha nacional de 2014.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Minas Gerais a situação já foi outra: em 2003, a Embrapa registrou que ela estava na lista de espécies ameaçadas do estado.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Minas Gerais a situação já foi outra: em 2003, a Embrapa registrou que ela estava na lista de espécies ameaçadas do estado.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Minas Gerais a situação já foi outra: em 2003, a Embrapa registrou que ela estava na lista de espécies ameaçadas do estado.\n\n📚 Fontes:\nCNCFlora – Lista Vermelha 2014 (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045\nEmbrapa – Carvalho, 2003 (Boleira): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n📷 Fabrício Mil Homens Riella (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    },
+    {
+      "id": "boleira-20",
+      "categoria": "como-ajudar",
+      "curto": "Vai replantar a mata na beira de um rio? A boleira é recomendada onde o terreno não alaga.",
+      "longo": "Ela é uma das primeiras árvores a ocupar uma área aberta. Só evite plantar em calçadas, porque os frutos são pesados e as sementes, tóxicas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Carvalho, 2003 (Boleira)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf",
+          "trecho": "também recomendada para reposição de mata ciliar em locais com ausência de inundação",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A ficha a classifica como pioneira a secundária inicial."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629604399/large.jpg",
+          "alt": "Fruto da boleira ainda fechado, do tamanho da palma da mão que o segura. A casca é grossa, enrugada e esverdeada.\n\nFoto: Pablo Cauã da Silva Toledo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/345476874"
+        },
+        "bluesky": {
+          "principal": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Vai replantar a mata na beira de um rio? A boleira é recomendada onde o terreno não alaga.",
+          "resposta": "📚 Fonte: Embrapa – Carvalho, 2003 (Boleira)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/439240\n📷 Pablo Cauã da Silva Toledo (CC BY)"
+        },
+        "x": "🌳 Boleira (Joannesia princeps)\n\n💡 Vai replantar a mata na beira de um rio? A boleira é recomendada onde o terreno não alaga.",
+        "threads": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é uma das primeiras árvores a ocupar uma área aberta. Só evite plantar em calçadas, porque os frutos são pesados e as sementes, tóxicas.",
+        "mastodon": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é uma das primeiras árvores a ocupar uma área aberta. Só evite plantar em calçadas, porque os frutos são pesados e as sementes, tóxicas.\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica",
+        "instagram": "🌳 Boleira\n🔬 Joannesia princeps\n🌳 Mata Atlântica · Cerrado · Caatinga\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é uma das primeiras árvores a ocupar uma área aberta. Só evite plantar em calçadas, porque os frutos são pesados e as sementes, tóxicas.\n\n📚 Fontes:\nEmbrapa – Carvalho, 2003 (Boleira): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139711/1/Especies-Arboreas-Brasileiras-vol-1-Boleira.pdf\n📷 Pablo Cauã da Silva Toledo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 439240,
+  "ids": {
+    "jbrj": "17586",
+    "inaturalist": 439240,
+    "wikidata": "Q5456993"
+  }
+}

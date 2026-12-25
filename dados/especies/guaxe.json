@@ -1,0 +1,832 @@
+{
+  "id": "guaxe",
+  "nome": "guaxe",
+  "artigo": "o",
+  "cientifico": "Cacicus haemorrhous",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "guaxo",
+    "japiim-de-costas-vermelhas",
+    "japiim-do-mato",
+    "japim-guaxe",
+    "japira",
+    "xexéu-baeta",
+    "cacique-d'uropígio-vermelho"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Mata Atlântica",
+    "Cerrado"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "LC (2014) na cópia local da lista do ICMBio no SiBBr; não consta da Portaria MMA 1.704/2026. Biomas pela distribuição do WikiAves (toda a Amazônia; de Pernambuco ao Rio Grande do Sul, com o interior de Goiás e Mato Grosso do Sul; matas de galeria): o Cerrado é inferência dessa descrição. Não endêmica: também nos países amazônicos, no Paraguai e na Argentina."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20752440/large.jpeg",
+      "autor": "Pedro Henrique Maloso Ramos",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/14026082",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Dois guaxes pretos, de bico claro, pousados em galhos finos com folhas novas. Abaixo deles pendem ninhos compridos em forma de bolsa, tecidos com fibras secas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328981965/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/49143837",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Um guaxe visto de lado, agarrado a uma folha seca de palmeira. O corpo é preto, o olho é azul, o bico é amarelo-claro e uma mancha vermelha aparece perto da cauda."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768863067/large.jpg",
+      "autor": "André Ferrari",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/417398968",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um guaxe pousado em um galho baixo, entre troncos com liquens e samambaias. O corpo é preto, o olho é azul e o bico, longo e claro."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "guaxe-01",
+      "categoria": "papel-ecologico",
+      "curto": "O guaxe faz \"explodir\" as flores de uma trepadeira da Mata Atlântica e sai com pólen na cabeça.",
+      "longo": "As flores da Mucuna japira só abrem sob pressão. O guaxe enfia o bico, abre a flor e toca suas partes reprodutivas. O estudo, em Ubatuba (SP), o descreve como polinizador eficaz.",
+      "fontes": [
+        {
+          "titulo": "Biotropica (2006)",
+          "url": "https://www.seabean.com/Mucuna/literature/Agostini%20&%20Sazima.%202006.%20Bird%20pollination%20of%20Explosive%20Flowers%20While%20Foraging%20for%20Nectar%20and%20Caterpillars.pdf",
+          "trecho": "the bird received pollen on its head and touched the stigma due to the explosive mechanism of pollen delivery",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Biotropica (2006)",
+          "url": "https://www.seabean.com/Mucuna/literature/Agostini%20&%20Sazima.%202006.%20Bird%20pollination%20of%20Explosive%20Flowers%20While%20Foraging%20for%20Nectar%20and%20Caterpillars.pdf",
+          "trecho": "renders the Red-Rumped cacique an effective pollinator",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto completo do artigo | validador: \"cheia de pólen\" era exagero; a fonte só diz que a ave recebe pólen na cabeça"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20752440/large.jpeg",
+          "alt": "Dois guaxes pretos, de bico claro, pousados em galhos finos com folhas novas. Abaixo deles pendem ninhos compridos em forma de bolsa, tecidos com fibras secas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14026082"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O guaxe faz \"explodir\" as flores de uma trepadeira da Mata Atlântica e sai com pólen na cabeça.",
+          "resposta": "📚 Fonte: Biotropica (2006)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 O guaxe faz \"explodir\" as flores de uma trepadeira da Mata Atlântica e sai com pólen na cabeça.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 As flores da Mucuna japira só abrem sob pressão. O guaxe enfia o bico, abre a flor e toca suas partes reprodutivas. O estudo, em Ubatuba (SP), o descreve como polinizador eficaz.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 As flores da Mucuna japira só abrem sob pressão. O guaxe enfia o bico, abre a flor e toca suas partes reprodutivas. O estudo, em Ubatuba (SP), o descreve como polinizador eficaz.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 As flores da Mucuna japira só abrem sob pressão. O guaxe enfia o bico, abre a flor e toca suas partes reprodutivas. O estudo, em Ubatuba (SP), o descreve como polinizador eficaz.\n\n📚 Fontes:\nBiotropica (2006): https://www.seabean.com/Mucuna/literature/Agostini%20&%20Sazima.%202006.%20Bird%20pollination%20of%20Explosive%20Flowers%20While%20Foraging%20for%20Nectar%20and%20Caterpillars.pdf\nBiotropica (2006): https://www.seabean.com/Mucuna/literature/Agostini%20&%20Sazima.%202006.%20Bird%20pollination%20of%20Explosive%20Flowers%20While%20Foraging%20for%20Nectar%20and%20Caterpillars.pdf\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-02",
+      "categoria": "reproducao",
+      "curto": "Fêmeas de guaxe roubam material dos ninhos das vizinhas para construir o próprio.",
+      "longo": "O hábito foi visto com frequência no Parque Estadual do Rio Doce (MG). Ninhos com ovos ou filhotes chegaram a ter a estrutura danificada pelo furto.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (2008)",
+          "url": "https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en",
+          "trecho": "frequent behavior of females that steal material of other nests to use in the building of their own nest",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Revista Brasileira de Zoologia (2008)",
+          "url": "https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en",
+          "trecho": "nests with eggs or nestlings having their structure damaged due to theft of material by other females",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Discussão do artigo | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328981965/large.jpg",
+          "alt": "Um guaxe visto de lado, agarrado a uma folha seca de palmeira. O corpo é preto, o olho é azul, o bico é amarelo-claro e uma mancha vermelha aparece perto da cauda.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/49143837"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Fêmeas de guaxe roubam material dos ninhos das vizinhas para construir o próprio.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (2008)\nhttps://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 Fêmeas de guaxe roubam material dos ninhos das vizinhas para construir o próprio.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O hábito foi visto com frequência no Parque Estadual do Rio Doce (MG). Ninhos com ovos ou filhotes chegaram a ter a estrutura danificada pelo furto.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O hábito foi visto com frequência no Parque Estadual do Rio Doce (MG). Ninhos com ovos ou filhotes chegaram a ter a estrutura danificada pelo furto.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O hábito foi visto com frequência no Parque Estadual do Rio Doce (MG). Ninhos com ovos ou filhotes chegaram a ter a estrutura danificada pelo furto.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (2008): https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\nRevista Brasileira de Zoologia (2008): https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-03",
+      "categoria": "ciencia",
+      "curto": "Um parasita microscópico achado em guaxes no Parque Nacional do Itatiaia ganhou o nome de Isospora guaxi.",
+      "longo": "Ele foi descrito como espécie nova em 2017. No mesmo estudo, os guaxes também tinham outro parasita, conhecido antes em uma ave do outro lado dos Andes.",
+      "fontes": [
+        {
+          "titulo": "Systematic Parasitology (2017)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28062994/",
+          "trecho": "Isospora guaxi n. sp.",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Systematic Parasitology (2017)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28062994/",
+          "trecho": "red-rumped caciques Cacicus haemorrhous (L.) in the Parque Nacional do Itatiaia",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo no PubMed; que o nome venha de \"guaxe\" é evidente pela grafia, mas o resumo não explica a etimologia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768863067/large.jpg",
+          "alt": "Um guaxe pousado em um galho baixo, entre troncos com liquens e samambaias. O corpo é preto, o olho é azul e o bico, longo e claro.\n\nFoto: André Ferrari (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417398968"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Um parasita microscópico achado em guaxes no Parque Nacional do Itatiaia ganhou o nome de Isospora guaxi.",
+          "resposta": "📚 Fonte: Systematic Parasitology (2017)\nhttps://pubmed.ncbi.nlm.nih.gov/28062994/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 André Ferrari (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 Um parasita microscópico achado em guaxes no Parque Nacional do Itatiaia ganhou o nome de Isospora guaxi.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele foi descrito como espécie nova em 2017. No mesmo estudo, os guaxes também tinham outro parasita, conhecido antes em uma ave do outro lado dos Andes.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele foi descrito como espécie nova em 2017. No mesmo estudo, os guaxes também tinham outro parasita, conhecido antes em uma ave do outro lado dos Andes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele foi descrito como espécie nova em 2017. No mesmo estudo, os guaxes também tinham outro parasita, conhecido antes em uma ave do outro lado dos Andes.\n\n📚 Fontes:\nSystematic Parasitology (2017): https://pubmed.ncbi.nlm.nih.gov/28062994/\nSystematic Parasitology (2017): https://pubmed.ncbi.nlm.nih.gov/28062994/\n📷 André Ferrari (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-04",
+      "categoria": "aparencia",
+      "curto": "Pousado, o guaxe parece quase todo preto; em voo, aparece o vermelho da parte de trás das costas.",
+      "longo": "O vermelho cobre a parte posterior das costas e o uropígio, a região logo acima da cauda. O bico é longo, reto e amarelo.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guaxe",
+          "trecho": "A parte posterior das costas e o uropígio são de cor vermelha. Esta parte é especialmente visível em voo",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Características"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20752440/large.jpeg",
+          "alt": "Dois guaxes pretos, de bico claro, pousados em galhos finos com folhas novas. Abaixo deles pendem ninhos compridos em forma de bolsa, tecidos com fibras secas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14026082"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Pousado, o guaxe parece quase todo preto; em voo, aparece o vermelho da parte de trás das costas.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/guaxe\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 Pousado, o guaxe parece quase todo preto; em voo, aparece o vermelho da parte de trás das costas.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O vermelho cobre a parte posterior das costas e o uropígio, a região logo acima da cauda. O bico é longo, reto e amarelo.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O vermelho cobre a parte posterior das costas e o uropígio, a região logo acima da cauda. O bico é longo, reto e amarelo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O vermelho cobre a parte posterior das costas e o uropígio, a região logo acima da cauda. O bico é longo, reto e amarelo.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/guaxe\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-05",
+      "categoria": "alimentacao",
+      "curto": "O guaxe tira lagartas de borboleta que se escondem dentro de flores para virar pupa.",
+      "longo": "Em Ubatuba (SP), isso ocorreu em 5 das 32 flores de Mucuna japira que ele visitou. Nas outras 27, o guaxe tomou o néctar.",
+      "fontes": [
+        {
+          "titulo": "Biotropica (2006)",
+          "url": "https://www.seabean.com/Mucuna/literature/Agostini%20&%20Sazima.%202006.%20Bird%20pollination%20of%20Explosive%20Flowers%20While%20Foraging%20for%20Nectar%20and%20Caterpillars.pdf",
+          "trecho": "the bird extracted pupating caterpillars of the butterfly Astraptes talus",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Biotropica (2006)",
+          "url": "https://www.seabean.com/Mucuna/literature/Agostini%20&%20Sazima.%202006.%20Bird%20pollination%20of%20Explosive%20Flowers%20While%20Foraging%20for%20Nectar%20and%20Caterpillars.pdf",
+          "trecho": "27 (84.4%) 5 (15.6%) 0 32 (16.5%)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto e tabela 1 do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328981965/large.jpg",
+          "alt": "Um guaxe visto de lado, agarrado a uma folha seca de palmeira. O corpo é preto, o olho é azul, o bico é amarelo-claro e uma mancha vermelha aparece perto da cauda.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/49143837"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O guaxe tira lagartas de borboleta que se escondem dentro de flores para virar pupa.",
+          "resposta": "📚 Fonte: Biotropica (2006)\nhttps://www.seabean.com/Mucuna/literature/Agostini%20&%20Sazima.%202006.%20Bird%20pollination%20of%20Explosive%20Flowers%20While%20Foraging%20for%20Nectar%20and%20Caterpillars.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 O guaxe tira lagartas de borboleta que se escondem dentro de flores para virar pupa.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Ubatuba (SP), isso ocorreu em 5 das 32 flores de Mucuna japira que ele visitou. Nas outras 27, o guaxe tomou o néctar.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Ubatuba (SP), isso ocorreu em 5 das 32 flores de Mucuna japira que ele visitou. Nas outras 27, o guaxe tomou o néctar.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Ubatuba (SP), isso ocorreu em 5 das 32 flores de Mucuna japira que ele visitou. Nas outras 27, o guaxe tomou o néctar.\n\n📚 Fontes:\nBiotropica (2006): https://www.seabean.com/Mucuna/literature/Agostini%20&%20Sazima.%202006.%20Bird%20pollination%20of%20Explosive%20Flowers%20While%20Foraging%20for%20Nectar%20and%20Caterpillars.pdf\nBiotropica (2006): https://www.seabean.com/Mucuna/literature/Agostini%20&%20Sazima.%202006.%20Bird%20pollination%20of%20Explosive%20Flowers%20While%20Foraging%20for%20Nectar%20and%20Caterpillars.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-06",
+      "categoria": "cultura",
+      "curto": "Segundo o WikiAves, o guaxe foi imortalizado na canção \"Japiim\", de Waldemar Henrique: \"não mate mais Japiim\".",
+      "longo": "Na letra, o japiim foi a flauta de Tupã e cantava de manhã para o sol se levantar. Japiim também é nome do xexéu, ave que outra página do site liga à mesma canção.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guaxe",
+          "trecho": "Imortalizado na canção Japiim de Waldemar Henrique",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guaxe",
+          "trecho": "Não mate mais Japiim",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/xexeu",
+          "trecho": "Não mate mais Japiim / Anhangá que zela por ele / Persegue a quem lhe der fim.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "WikiAves associa a canção ao guaxe; \"japiim\" também é nome de Cacicus cela | validador: fora da amostra, canção atribuída ao WikiAves; a mesma música aparece na ficha do xexéu (xexeu-13)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768863067/large.jpg",
+          "alt": "Um guaxe pousado em um galho baixo, entre troncos com liquens e samambaias. O corpo é preto, o olho é azul e o bico, longo e claro.\n\nFoto: André Ferrari (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417398968"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o WikiAves, o guaxe foi imortalizado na canção \"Japiim\", de Waldemar Henrique: \"não mate mais Japiim\".",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/guaxe\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 André Ferrari (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 Segundo o WikiAves, o guaxe foi imortalizado na canção \"Japiim\", de Waldemar Henrique: \"não mate mais Japiim\".",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na letra, o japiim foi a flauta de Tupã e cantava de manhã para o sol se levantar. Japiim também é nome do xexéu, ave que outra página do site liga à mesma canção.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na letra, o japiim foi a flauta de Tupã e cantava de manhã para o sol se levantar. Japiim também é nome do xexéu, ave que outra página do site liga à mesma canção.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Na letra, o japiim foi a flauta de Tupã e cantava de manhã para o sol se levantar. Japiim também é nome do xexéu, ave que outra página do site liga à mesma canção.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/guaxe\nWikiAves: https://www.wikiaves.com.br/wiki/guaxe\nWikiAves: https://www.wikiaves.com.br/wiki/xexeu\n📷 André Ferrari (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-07",
+      "categoria": "reproducao",
+      "curto": "O ninho do guaxe é uma bolsa pendurada de 40 a 70 centímetros, feita só pela fêmea.",
+      "longo": "Ela usa material de vários vegetais. O ninho pode ficar a pouca altura sobre a água, no alto de árvores ou em palmeiras na borda da floresta.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guaxe",
+          "trecho": "Somente a fêmea constrói o ninho em forma de bolsa com 40 a 70 centímetros de comprimento, em colônias",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Reprodução; \"suspended\" em Duca e Marini 2008"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20752440/large.jpeg",
+          "alt": "Dois guaxes pretos, de bico claro, pousados em galhos finos com folhas novas. Abaixo deles pendem ninhos compridos em forma de bolsa, tecidos com fibras secas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14026082"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho do guaxe é uma bolsa pendurada de 40 a 70 centímetros, feita só pela fêmea.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/guaxe\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 O ninho do guaxe é uma bolsa pendurada de 40 a 70 centímetros, feita só pela fêmea.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela usa material de vários vegetais. O ninho pode ficar a pouca altura sobre a água, no alto de árvores ou em palmeiras na borda da floresta.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela usa material de vários vegetais. O ninho pode ficar a pouca altura sobre a água, no alto de árvores ou em palmeiras na borda da floresta.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela usa material de vários vegetais. O ninho pode ficar a pouca altura sobre a água, no alto de árvores ou em palmeiras na borda da floresta.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/guaxe\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-08",
+      "categoria": "curiosidade",
+      "curto": "Quase um em cada quatro ninhos de guaxe acompanhados em Minas Gerais foi abandonado antes de receber ovos.",
+      "longo": "Foram 23% de 296 ninhos, na temporada de 2001. Algumas fêmeas praticamente terminaram a construção e depois foram embora sem botar.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (2008)",
+          "url": "https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en",
+          "trecho": "Out of 296 nests registered, 23% were abandoned before eggs were laid",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Revista Brasileira de Zoologia (2008)",
+          "url": "https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en",
+          "trecho": "Some females practically finished nest building and later abandoned them without laying eggs",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328981965/large.jpg",
+          "alt": "Um guaxe visto de lado, agarrado a uma folha seca de palmeira. O corpo é preto, o olho é azul, o bico é amarelo-claro e uma mancha vermelha aparece perto da cauda.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/49143837"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Quase um em cada quatro ninhos de guaxe acompanhados em Minas Gerais foi abandonado antes de receber ovos.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (2008)\nhttps://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 Quase um em cada quatro ninhos de guaxe acompanhados em Minas Gerais foi abandonado antes de receber ovos.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 23% de 296 ninhos, na temporada de 2001. Algumas fêmeas praticamente terminaram a construção e depois foram embora sem botar.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 23% de 296 ninhos, na temporada de 2001. Algumas fêmeas praticamente terminaram a construção e depois foram embora sem botar.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 23% de 296 ninhos, na temporada de 2001. Algumas fêmeas praticamente terminaram a construção e depois foram embora sem botar.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (2008): https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\nRevista Brasileira de Zoologia (2008): https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-09",
+      "categoria": "comportamento",
+      "curto": "Para achar comida, o guaxe enfia o bico fechado em uma fresta e o abre lá dentro.",
+      "longo": "O truque alarga a abertura inicial de frutos, folhas enroladas e flores e dá acesso ao alimento escondido. Várias aves da família do guaxe fazem o mesmo.",
+      "fontes": [
+        {
+          "titulo": "Biotropica (2006)",
+          "url": "https://www.seabean.com/Mucuna/literature/Agostini%20&%20Sazima.%202006.%20Bird%20pollination%20of%20Explosive%20Flowers%20While%20Foraging%20for%20Nectar%20and%20Caterpillars.pdf",
+          "trecho": "access otherwise hidden food by spreading apart their mandibles and widening the initial gap",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução: descrição para vários icteríneos, com o guaxe entre as aves tratadas | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768863067/large.jpg",
+          "alt": "Um guaxe pousado em um galho baixo, entre troncos com liquens e samambaias. O corpo é preto, o olho é azul e o bico, longo e claro.\n\nFoto: André Ferrari (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417398968"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Para achar comida, o guaxe enfia o bico fechado em uma fresta e o abre lá dentro.",
+          "resposta": "📚 Fonte: Biotropica (2006)\nhttps://www.seabean.com/Mucuna/literature/Agostini%20&%20Sazima.%202006.%20Bird%20pollination%20of%20Explosive%20Flowers%20While%20Foraging%20for%20Nectar%20and%20Caterpillars.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 André Ferrari (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 Para achar comida, o guaxe enfia o bico fechado em uma fresta e o abre lá dentro.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O truque alarga a abertura inicial de frutos, folhas enroladas e flores e dá acesso ao alimento escondido. Várias aves da família do guaxe fazem o mesmo.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O truque alarga a abertura inicial de frutos, folhas enroladas e flores e dá acesso ao alimento escondido. Várias aves da família do guaxe fazem o mesmo.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O truque alarga a abertura inicial de frutos, folhas enroladas e flores e dá acesso ao alimento escondido. Várias aves da família do guaxe fazem o mesmo.\n\n📚 Fontes:\nBiotropica (2006): https://www.seabean.com/Mucuna/literature/Agostini%20&%20Sazima.%202006.%20Bird%20pollination%20of%20Explosive%20Flowers%20While%20Foraging%20for%20Nectar%20and%20Caterpillars.pdf\n📷 André Ferrari (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-10",
+      "categoria": "habitat",
+      "curto": "O guaxe pendura os ninhos na ponta dos galhos de árvores altas e de tronco liso, ou sobre a água.",
+      "longo": "As árvores podem estar no meio da floresta ou na borda. A espécie vive em florestas tropicais úmidas, inclusive nas matas de galeria.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (2008)",
+          "url": "https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en",
+          "trecho": "suspended from the extremity of branches from tall and smooth trunk trees",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20752440/large.jpeg",
+          "alt": "Dois guaxes pretos, de bico claro, pousados em galhos finos com folhas novas. Abaixo deles pendem ninhos compridos em forma de bolsa, tecidos com fibras secas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14026082"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O guaxe pendura os ninhos na ponta dos galhos de árvores altas e de tronco liso, ou sobre a água.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (2008)\nhttps://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 O guaxe pendura os ninhos na ponta dos galhos de árvores altas e de tronco liso, ou sobre a água.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 As árvores podem estar no meio da floresta ou na borda. A espécie vive em florestas tropicais úmidas, inclusive nas matas de galeria.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 As árvores podem estar no meio da floresta ou na borda. A espécie vive em florestas tropicais úmidas, inclusive nas matas de galeria.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 As árvores podem estar no meio da floresta ou na borda. A espécie vive em florestas tropicais úmidas, inclusive nas matas de galeria.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (2008): https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-11",
+      "categoria": "reproducao",
+      "curto": "Uma colônia de guaxes pode reunir de poucos ninhos a dezenas: em Minas Gerais, foram de 9 a 85.",
+      "longo": "A média das sete colônias acompanhadas em 2001, no Parque Estadual do Rio Doce, foi de 42 ninhos. Na comparação entre elas, as maiores tiveram mais ninhos sobreviventes.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (2008)",
+          "url": "https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en",
+          "trecho": "the colonies varied from 9 to 85 nests, with mean of 42.3",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Revista Brasileira de Zoologia (2008)",
+          "url": "https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en",
+          "trecho": "significant positive relationship between number of nests and nest survival",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resultados; a relação vale para a janela de 9,4 semanas em que todas estavam ativas"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328981965/large.jpg",
+          "alt": "Um guaxe visto de lado, agarrado a uma folha seca de palmeira. O corpo é preto, o olho é azul, o bico é amarelo-claro e uma mancha vermelha aparece perto da cauda.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/49143837"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma colônia de guaxes pode reunir de poucos ninhos a dezenas: em Minas Gerais, foram de 9 a 85.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (2008)\nhttps://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 Uma colônia de guaxes pode reunir de poucos ninhos a dezenas: em Minas Gerais, foram de 9 a 85.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A média das sete colônias acompanhadas em 2001, no Parque Estadual do Rio Doce, foi de 42 ninhos. Na comparação entre elas, as maiores tiveram mais ninhos sobreviventes.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A média das sete colônias acompanhadas em 2001, no Parque Estadual do Rio Doce, foi de 42 ninhos. Na comparação entre elas, as maiores tiveram mais ninhos sobreviventes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A média das sete colônias acompanhadas em 2001, no Parque Estadual do Rio Doce, foi de 42 ninhos. Na comparação entre elas, as maiores tiveram mais ninhos sobreviventes.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (2008): https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\nRevista Brasileira de Zoologia (2008): https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-12",
+      "categoria": "ciencia",
+      "curto": "Para espiar ninhos de guaxe em lugares difíceis, pesquisadores usaram uma vara com um espelhinho na ponta.",
+      "longo": "Com binóculo, eles liam no espelho o que havia dentro da bolsa. Em outros casos, deduziam pelo comportamento: fêmea levando comida era sinal de filhotes.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (2008)",
+          "url": "https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en",
+          "trecho": "we used a stick with a small mirror fixed at the end and looked at the contents reflected in the mirror with aid of binoculars",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Métodos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768863067/large.jpg",
+          "alt": "Um guaxe pousado em um galho baixo, entre troncos com liquens e samambaias. O corpo é preto, o olho é azul e o bico, longo e claro.\n\nFoto: André Ferrari (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417398968"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Para espiar ninhos de guaxe em lugares difíceis, pesquisadores usaram uma vara com um espelhinho na ponta.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (2008)\nhttps://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 André Ferrari (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 Para espiar ninhos de guaxe em lugares difíceis, pesquisadores usaram uma vara com um espelhinho na ponta.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Com binóculo, eles liam no espelho o que havia dentro da bolsa. Em outros casos, deduziam pelo comportamento: fêmea levando comida era sinal de filhotes.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Com binóculo, eles liam no espelho o que havia dentro da bolsa. Em outros casos, deduziam pelo comportamento: fêmea levando comida era sinal de filhotes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Com binóculo, eles liam no espelho o que havia dentro da bolsa. Em outros casos, deduziam pelo comportamento: fêmea levando comida era sinal de filhotes.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (2008): https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n📷 André Ferrari (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-13",
+      "categoria": "comportamento",
+      "curto": "O guaxe pode dividir a colônia com outras aves da família, como o japu e o xexéu.",
+      "longo": "O japu é o Psarocolius decumanus e o xexéu, o Cacicus cela. Nas colônias, os ninhos do guaxe são bolsas tecidas e penduradas em galhos.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (2008)",
+          "url": "https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en",
+          "trecho": "It can occur in mixed colonies, associated with Crested oropendola",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução, citando Sick 1997; japu = Psarocolius decumanus, xexéu = Cacicus cela"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20752440/large.jpeg",
+          "alt": "Dois guaxes pretos, de bico claro, pousados em galhos finos com folhas novas. Abaixo deles pendem ninhos compridos em forma de bolsa, tecidos com fibras secas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14026082"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O guaxe pode dividir a colônia com outras aves da família, como o japu e o xexéu.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (2008)\nhttps://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 O guaxe pode dividir a colônia com outras aves da família, como o japu e o xexéu.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O japu é o Psarocolius decumanus e o xexéu, o Cacicus cela. Nas colônias, os ninhos do guaxe são bolsas tecidas e penduradas em galhos.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O japu é o Psarocolius decumanus e o xexéu, o Cacicus cela. Nas colônias, os ninhos do guaxe são bolsas tecidas e penduradas em galhos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O japu é o Psarocolius decumanus e o xexéu, o Cacicus cela. Nas colônias, os ninhos do guaxe são bolsas tecidas e penduradas em galhos.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (2008): https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-14",
+      "categoria": "aparencia",
+      "curto": "O guaxe adulto tem olhos azuis; o jovem tem a íris marrom e a plumagem cor de fuligem.",
+      "longo": "Macho e fêmea têm a mesma plumagem. O macho é um pouco maior: mede de 27 a 29,5 centímetros, contra 21,5 a 24 da fêmea.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guaxe",
+          "trecho": "A plumagem juvenil é fuligem, apresentando a íris na cor marrom",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guaxe",
+          "trecho": "A íris é azul",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Características"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328981965/large.jpg",
+          "alt": "Um guaxe visto de lado, agarrado a uma folha seca de palmeira. O corpo é preto, o olho é azul, o bico é amarelo-claro e uma mancha vermelha aparece perto da cauda.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/49143837"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O guaxe adulto tem olhos azuis; o jovem tem a íris marrom e a plumagem cor de fuligem.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/guaxe\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 O guaxe adulto tem olhos azuis; o jovem tem a íris marrom e a plumagem cor de fuligem.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Macho e fêmea têm a mesma plumagem. O macho é um pouco maior: mede de 27 a 29,5 centímetros, contra 21,5 a 24 da fêmea.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Macho e fêmea têm a mesma plumagem. O macho é um pouco maior: mede de 27 a 29,5 centímetros, contra 21,5 a 24 da fêmea.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Macho e fêmea têm a mesma plumagem. O macho é um pouco maior: mede de 27 a 29,5 centímetros, contra 21,5 a 24 da fêmea.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/guaxe\nWikiAves: https://www.wikiaves.com.br/wiki/guaxe\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-15",
+      "categoria": "papel-ecologico",
+      "curto": "Duas espécies de caneleiro já foram registradas fazendo ninho junto aos do guaxe.",
+      "longo": "São o caneleiro (Pachyramphus castaneus) e o caneleiro-de-chapéu-preto (P. validus). O registro é de um estudo de 2009, citado por pesquisadores que trabalharam na Argentina.",
+      "fontes": [
+        {
+          "titulo": "Ornitología Neotropical (2017)",
+          "url": "https://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/download/253/ON%2028%20(2017)%20201-207.pdf",
+          "trecho": "have been reported nesting in association with Red-rumped Caciques",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Citação de Pizo 2009 em Bodrati e Cockle 2017; o original não abriu"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768863067/large.jpg",
+          "alt": "Um guaxe pousado em um galho baixo, entre troncos com liquens e samambaias. O corpo é preto, o olho é azul e o bico, longo e claro.\n\nFoto: André Ferrari (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417398968"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Duas espécies de caneleiro já foram registradas fazendo ninho junto aos do guaxe.",
+          "resposta": "📚 Fonte: Ornitología Neotropical (2017)\nhttps://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/download/253/ON%2028%20(2017)%20201-207.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 André Ferrari (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 Duas espécies de caneleiro já foram registradas fazendo ninho junto aos do guaxe.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 São o caneleiro (Pachyramphus castaneus) e o caneleiro-de-chapéu-preto (P. validus). O registro é de um estudo de 2009, citado por pesquisadores que trabalharam na Argentina.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 São o caneleiro (Pachyramphus castaneus) e o caneleiro-de-chapéu-preto (P. validus). O registro é de um estudo de 2009, citado por pesquisadores que trabalharam na Argentina.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 São o caneleiro (Pachyramphus castaneus) e o caneleiro-de-chapéu-preto (P. validus). O registro é de um estudo de 2009, citado por pesquisadores que trabalharam na Argentina.\n\n📚 Fontes:\nOrnitología Neotropical (2017): https://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/download/253/ON%2028%20(2017)%20201-207.pdf\n📷 André Ferrari (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-16",
+      "categoria": "reproducao",
+      "curto": "O macho do guaxe não participa do cuidado com os filhotes.",
+      "longo": "A observação é de uma pesquisa sobre a reprodução da espécie em Minas Gerais. Lá, as fêmeas que se reproduziram no começo da temporada tiveram mais sucesso que as atrasadas.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (2005)",
+          "url": "https://www.scielo.br/j/rbzool/a/dTdkYDxrS6pcmS5Qmkh68Cx/?lang=en",
+          "trecho": "males do not provide parental care",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Revista Brasileira de Zoologia (2005)",
+          "url": "https://www.scielo.br/j/rbzool/a/dTdkYDxrS6pcmS5Qmkh68Cx/?lang=en",
+          "trecho": "females that reproduced at the beginning of the reproductive period had higher reproductive success than those that reproduced later",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto do artigo | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20752440/large.jpeg",
+          "alt": "Dois guaxes pretos, de bico claro, pousados em galhos finos com folhas novas. Abaixo deles pendem ninhos compridos em forma de bolsa, tecidos com fibras secas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14026082"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho do guaxe não participa do cuidado com os filhotes.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (2005)\nhttps://www.scielo.br/j/rbzool/a/dTdkYDxrS6pcmS5Qmkh68Cx/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 O macho do guaxe não participa do cuidado com os filhotes.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A observação é de uma pesquisa sobre a reprodução da espécie em Minas Gerais. Lá, as fêmeas que se reproduziram no começo da temporada tiveram mais sucesso que as atrasadas.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A observação é de uma pesquisa sobre a reprodução da espécie em Minas Gerais. Lá, as fêmeas que se reproduziram no começo da temporada tiveram mais sucesso que as atrasadas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 A observação é de uma pesquisa sobre a reprodução da espécie em Minas Gerais. Lá, as fêmeas que se reproduziram no começo da temporada tiveram mais sucesso que as atrasadas.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (2005): https://www.scielo.br/j/rbzool/a/dTdkYDxrS6pcmS5Qmkh68Cx/?lang=en\nRevista Brasileira de Zoologia (2005): https://www.scielo.br/j/rbzool/a/dTdkYDxrS6pcmS5Qmkh68Cx/?lang=en\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-17",
+      "categoria": "curiosidade",
+      "curto": "O nome científico do guaxe quer dizer \"cacique com uropígio cor de sangue\".",
+      "longo": "Haemorrhous junta duas palavras gregas: haima, sangue, e orrhos, a parte traseira do corpo. O uropígio é a região logo acima da cauda.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guaxe",
+          "trecho": "Cacique com uropígio cor de sangue",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Nome científico"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328981965/large.jpg",
+          "alt": "Um guaxe visto de lado, agarrado a uma folha seca de palmeira. O corpo é preto, o olho é azul, o bico é amarelo-claro e uma mancha vermelha aparece perto da cauda.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/49143837"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico do guaxe quer dizer \"cacique com uropígio cor de sangue\".",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/guaxe\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 O nome científico do guaxe quer dizer \"cacique com uropígio cor de sangue\".",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Haemorrhous junta duas palavras gregas: haima, sangue, e orrhos, a parte traseira do corpo. O uropígio é a região logo acima da cauda.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Haemorrhous junta duas palavras gregas: haima, sangue, e orrhos, a parte traseira do corpo. O uropígio é a região logo acima da cauda.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Haemorrhous junta duas palavras gregas: haima, sangue, e orrhos, a parte traseira do corpo. O uropígio é a região logo acima da cauda.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/guaxe\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-18",
+      "categoria": "conservacao",
+      "curto": "Em Minas Gerais, os ninhos de guaxe do brejo sobreviveram mais que os da beira do lago.",
+      "longo": "O estudo é de 2001, no Parque Estadual do Rio Doce, uma área protegida. A predação foi a maior causa de perda de ninhos: 46,5% do total. No país, a espécie foi avaliada em 2014 como Pouco Preocupante.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (2008)",
+          "url": "https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en",
+          "trecho": "colonies established in the swamp presented higher nest survival than the others and the ones in the lake edge had lower survival",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Revista Brasileira de Zoologia (2008)",
+          "url": "https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en",
+          "trecho": "Nest predation was the most important cause of nest failure, representing 46.5% of all nest losses",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo; status na cópia local da lista do ICMBio (SiBBr) | validador: fora da amostra, nome oficial da categoria"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768863067/large.jpg",
+          "alt": "Um guaxe pousado em um galho baixo, entre troncos com liquens e samambaias. O corpo é preto, o olho é azul e o bico, longo e claro.\n\nFoto: André Ferrari (CC BY), via iNaturalist: https://www.inaturalist.org/observations/417398968"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Minas Gerais, os ninhos de guaxe do brejo sobreviveram mais que os da beira do lago.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (2008)\nhttps://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 André Ferrari (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 Em Minas Gerais, os ninhos de guaxe do brejo sobreviveram mais que os da beira do lago.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo é de 2001, no Parque Estadual do Rio Doce, uma área protegida. A predação foi a maior causa de perda de ninhos: 46,5% do total. No país, a espécie foi avaliada em 2014 como Pouco Preocupante.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo é de 2001, no Parque Estadual do Rio Doce, uma área protegida. A predação foi a maior causa de perda de ninhos: 46,5% do total. No país, a espécie foi avaliada em 2014 como Pouco Preocupante.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo é de 2001, no Parque Estadual do Rio Doce, uma área protegida. A predação foi a maior causa de perda de ninhos: 46,5% do total. No país, a espécie foi avaliada em 2014 como Pouco Preocupante.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (2008): https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\nRevista Brasileira de Zoologia (2008): https://www.scielo.br/j/rbzool/a/hVwRRBGSwWFq9SfjQyVhwrS/?lang=en\n📷 André Ferrari (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-19",
+      "categoria": "habitat",
+      "curto": "O guaxe vive no Brasil em duas regiões separadas: na Amazônia e em uma faixa de Pernambuco ao Rio Grande do Sul.",
+      "longo": "Essa segunda faixa entra pelo interior até Goiás e Mato Grosso do Sul. Fora do Brasil, ele também aparece nos outros países amazônicos, no Paraguai e na Argentina.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guaxe",
+          "trecho": "Presente em quase todo o Brasil em duas regiões separadas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção Distribuição Geográfica"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20752440/large.jpeg",
+          "alt": "Dois guaxes pretos, de bico claro, pousados em galhos finos com folhas novas. Abaixo deles pendem ninhos compridos em forma de bolsa, tecidos com fibras secas.\n\nFoto: Pedro Henrique Maloso Ramos (CC BY), via iNaturalist: https://www.inaturalist.org/observations/14026082"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O guaxe vive no Brasil em duas regiões separadas: na Amazônia e em uma faixa de Pernambuco ao Rio Grande do Sul.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/guaxe\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Pedro Henrique Maloso Ramos (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 O guaxe vive no Brasil em duas regiões separadas: na Amazônia e em uma faixa de Pernambuco ao Rio Grande do Sul.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa segunda faixa entra pelo interior até Goiás e Mato Grosso do Sul. Fora do Brasil, ele também aparece nos outros países amazônicos, no Paraguai e na Argentina.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa segunda faixa entra pelo interior até Goiás e Mato Grosso do Sul. Fora do Brasil, ele também aparece nos outros países amazônicos, no Paraguai e na Argentina.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa segunda faixa entra pelo interior até Goiás e Mato Grosso do Sul. Fora do Brasil, ele também aparece nos outros países amazônicos, no Paraguai e na Argentina.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/guaxe\n📷 Pedro Henrique Maloso Ramos (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "guaxe-20",
+      "categoria": "comportamento",
+      "curto": "O canto do guaxe é barulhento: uma voz rouca misturada com assovios.",
+      "longo": "Ele vive em grupos, vistos com regularidade nas bordas de vários tipos de floresta.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guaxe",
+          "trecho": "A vocalização é rouca, misturada com assovios; canto barulhento",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/guaxe",
+          "trecho": "Vive em grupos, sendo visto regularmente nas bordas de diversos hábitats florestais",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seções Características e Hábitos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328981965/large.jpg",
+          "alt": "Um guaxe visto de lado, agarrado a uma folha seca de palmeira. O corpo é preto, o olho é azul, o bico é amarelo-claro e uma mancha vermelha aparece perto da cauda.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/49143837"
+        },
+        "bluesky": {
+          "principal": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 O canto do guaxe é barulhento: uma voz rouca misturada com assovios.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/guaxe\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/10357\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Guaxe (Cacicus haemorrhous)\n\n💡 O canto do guaxe é barulhento: uma voz rouca misturada com assovios.",
+        "threads": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele vive em grupos, vistos com regularidade nas bordas de vários tipos de floresta.",
+        "mastodon": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele vive em grupos, vistos com regularidade nas bordas de vários tipos de floresta.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Guaxe\n🔬 Cacicus haemorrhous\n🌳 Amazônia · Mata Atlântica · Cerrado\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele vive em grupos, vistos com regularidade nas bordas de vários tipos de floresta.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/guaxe\nWikiAves: https://www.wikiaves.com.br/wiki/guaxe\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 10357,
+  "ids": {
+    "jbrj": "227432",
+    "inaturalist": 10357,
+    "wikidata": "Q278983"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 83.71,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Cacicus haemorrhous)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertívoro",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Cacicus haemorrhous)",
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Cacicus haemorrhous)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

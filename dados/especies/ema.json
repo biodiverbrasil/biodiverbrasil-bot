@@ -1,0 +1,910 @@
+{
+  "id": "ema",
+  "nome": "ema",
+  "artigo": "a",
+  "cientifico": "Rhea americana",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "nhandu",
+    "nandu",
+    "nandu-grande",
+    "guaripé",
+    "xuri"
+  ],
+  "biomas": [
+    "Caatinga",
+    "Cerrado",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "LC na lista do ICMBio publicada pelo SiBBr (avaliação de 2014). Não consta do Anexo I da Portaria GM/MMA 1.704/2026, conferida em 24/12/2026. Listas estaduais têm outra situação (CE: RE em 2022; SP: CR em 2018; PR: EN em 2025; MA: VU em 2025; RN: VU em 2026). Biomas pelo WikiAves (Cerrado, Pampa, Caatinga) e pela Embrapa Pantanal; ocorre também na Argentina, na Bolívia, no Paraguai e no Uruguai."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687019469/large.jpg",
+      "autor": "Donald Davesne",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/375784667",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Uma ema de frente, de pé na grama, com as duas asas abertas e caídas para os lados. As penas são longas, cinza-escuras, e há penas brancas na parte de baixo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67921206/large.jpeg",
+      "autor": "Fernando Sessegolo",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/42772166",
+      "largura": 2048,
+      "altura": 1719,
+      "descricao": "Uma ema caminha de perfil por um campo de capim seco, ao lado de um curso de água. O pescoço é claro em cima e preto na base, o dorso é cinza e as penas de baixo são brancas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456235858/large.jpeg",
+      "autor": "Renato Moraes",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/254681511",
+      "largura": 720,
+      "altura": 1280,
+      "descricao": "Uma ema parada de perfil sobre uma estrada asfaltada, com capim alto ao fundo. A base do pescoço é preta, o dorso é cinza-escuro e as pernas são compridas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "ema-01",
+      "categoria": "reproducao",
+      "curto": "Na ema, quem choca os ovos e cria os filhotes é o pai: as fêmeas põem no ninho dele e vão embora.",
+      "longo": "Várias fêmeas põem no mesmo ninho, feito pelo macho. Depois que os filhotes nascem, ele cuida deles por cerca de seis meses.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Birds (Cornell) – Greater Rhea",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior",
+          "trecho": "is one of the few species with exclusive paternal care",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Animal Diversity Web – Rhea americana",
+          "url": "https://animaldiversity.org/accounts/Rhea_americana/",
+          "trecho": "the males look after the chicks for about six months",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na Neotropical Birds e no Animal Diversity Web. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687019469/large.jpg",
+          "alt": "Uma ema de frente, de pé na grama, com as duas asas abertas e caídas para os lados. As penas são longas, cinza-escuras, e há penas brancas na parte de baixo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/375784667"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na ema, quem choca os ovos e cria os filhotes é o pai: as fêmeas põem no ninho dele e vão embora.",
+          "resposta": "📚 Fonte: Neotropical Birds (Cornell) – Greater Rhea\nhttps://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 Na ema, quem choca os ovos e cria os filhotes é o pai: as fêmeas põem no ninho dele e vão embora.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Várias fêmeas põem no mesmo ninho, feito pelo macho. Depois que os filhotes nascem, ele cuida deles por cerca de seis meses.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Várias fêmeas põem no mesmo ninho, feito pelo macho. Depois que os filhotes nascem, ele cuida deles por cerca de seis meses.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Várias fêmeas põem no mesmo ninho, feito pelo macho. Depois que os filhotes nascem, ele cuida deles por cerca de seis meses.\n\n📚 Fontes:\nNeotropical Birds (Cornell) – Greater Rhea: https://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior\nAnimal Diversity Web – Rhea americana: https://animaldiversity.org/accounts/Rhea_americana/\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-02",
+      "categoria": "papel-ecologico",
+      "curto": "Uma semente engolida pela ema pode sair até cinco dias depois, talvez bem longe da planta de origem.",
+      "longo": "Em emas de um zoológico de São Carlos (SP), as sementes de 11 plantas levaram em média 61,6 horas para atravessar o corpo da ave. Algumas germinaram depois; outras não.",
+      "fontes": [
+        {
+          "titulo": "Jacques (2024), dissertação, UFSCar",
+          "url": "https://repositorio.ufscar.br/server/api/core/bitstreams/188a8775-1efd-4fcb-99da-d0831ead0742/content",
+          "trecho": "Seeds from these five species were defecated everyday up to five days after ingestion",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no capítulo 2 da dissertação: média de 61,6 ± 13,5 h em 11 plantas; animais de cativeiro; a distância é inferida pelos autores. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67921206/large.jpeg",
+          "alt": "Uma ema caminha de perfil por um campo de capim seco, ao lado de um curso de água. O pescoço é claro em cima e preto na base, o dorso é cinza e as penas de baixo são brancas.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/42772166"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma semente engolida pela ema pode sair até cinco dias depois, talvez bem longe da planta de origem.",
+          "resposta": "📚 Fonte: Jacques (2024), dissertação, UFSCar\nhttps://repositorio.ufscar.br/server/api/core/bitstreams/188a8775-1efd-4fcb-99da-d0831ead0742/content\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 Uma semente engolida pela ema pode sair até cinco dias depois, talvez bem longe da planta de origem.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em emas de um zoológico de São Carlos (SP), as sementes de 11 plantas levaram em média 61,6 horas para atravessar o corpo da ave. Algumas germinaram depois; outras não.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em emas de um zoológico de São Carlos (SP), as sementes de 11 plantas levaram em média 61,6 horas para atravessar o corpo da ave. Algumas germinaram depois; outras não.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em emas de um zoológico de São Carlos (SP), as sementes de 11 plantas levaram em média 61,6 horas para atravessar o corpo da ave. Algumas germinaram depois; outras não.\n\n📚 Fontes:\nJacques (2024), dissertação, UFSCar: https://repositorio.ufscar.br/server/api/core/bitstreams/188a8775-1efd-4fcb-99da-d0831ead0742/content\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-03",
+      "categoria": "cultura",
+      "curto": "Os Guarani veem uma ema no céu, com a cabeça segura pelo Cruzeiro do Sul.",
+      "longo": "Conta o mito que, se a ema se soltar, morreremos de seca e sede. As estrelas Alfa e Beta Centauro, no pescoço dela, são dois ovos que acabou de engolir.",
+      "fontes": [
+        {
+          "titulo": "RELEA (2024) – constelações indígenas",
+          "url": "https://relea.ufscar.br/index.php/relea/article/download/751/606",
+          "trecho": "a constelação do Cruzeiro do Sul segura a cabeça da Ema, caso ela se solte, morreremos de seca e sede",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo da RELEA, que cita Afonso (2006). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456235858/large.jpeg",
+          "alt": "Uma ema parada de perfil sobre uma estrada asfaltada, com capim alto ao fundo. A base do pescoço é preta, o dorso é cinza-escuro e as pernas são compridas.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254681511"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os Guarani veem uma ema no céu, com a cabeça segura pelo Cruzeiro do Sul.",
+          "resposta": "📚 Fonte: RELEA (2024) – constelações indígenas\nhttps://relea.ufscar.br/index.php/relea/article/download/751/606\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 Os Guarani veem uma ema no céu, com a cabeça segura pelo Cruzeiro do Sul.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Conta o mito que, se a ema se soltar, morreremos de seca e sede. As estrelas Alfa e Beta Centauro, no pescoço dela, são dois ovos que acabou de engolir.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Conta o mito que, se a ema se soltar, morreremos de seca e sede. As estrelas Alfa e Beta Centauro, no pescoço dela, são dois ovos que acabou de engolir.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Conta o mito que, se a ema se soltar, morreremos de seca e sede. As estrelas Alfa e Beta Centauro, no pescoço dela, são dois ovos que acabou de engolir.\n\n📚 Fontes:\nRELEA (2024) – constelações indígenas: https://relea.ufscar.br/index.php/relea/article/download/751/606\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-04",
+      "categoria": "recorde",
+      "curto": "A ema é a maior e mais pesada ave do Brasil: um macho pode passar de 34 quilos.",
+      "longo": "Segundo a Embrapa Pantanal, que cita o ornitólogo Helmut Sick, o macho chega a 34,4 kg e a fêmea, a 32 kg.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal (2004) – emas no Pantanal Sul",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/811105/1/BP55.pdf",
+          "trecho": "é a maior e mais pesada ave brasileira",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no Boletim 55 da Embrapa Pantanal (introdução), com os pesos de Sick (1986)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687019469/large.jpg",
+          "alt": "Uma ema de frente, de pé na grama, com as duas asas abertas e caídas para os lados. As penas são longas, cinza-escuras, e há penas brancas na parte de baixo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/375784667"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ema é a maior e mais pesada ave do Brasil: um macho pode passar de 34 quilos.",
+          "resposta": "📚 Fonte: Embrapa Pantanal (2004) – emas no Pantanal Sul\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/811105/1/BP55.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 A ema é a maior e mais pesada ave do Brasil: um macho pode passar de 34 quilos.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a Embrapa Pantanal, que cita o ornitólogo Helmut Sick, o macho chega a 34,4 kg e a fêmea, a 32 kg.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a Embrapa Pantanal, que cita o ornitólogo Helmut Sick, o macho chega a 34,4 kg e a fêmea, a 32 kg.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo a Embrapa Pantanal, que cita o ornitólogo Helmut Sick, o macho chega a 34,4 kg e a fêmea, a 32 kg.\n\n📚 Fontes:\nEmbrapa Pantanal (2004) – emas no Pantanal Sul: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/811105/1/BP55.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-05",
+      "categoria": "comportamento",
+      "curto": "Na época de reprodução, o som grave da ema macho é ouvido a até um quilômetro de distância.",
+      "longo": "O chamado serve para atrair fêmeas e disputar com outros machos. Para o WikiAves, lembra quase o mugido de um grande mamífero.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web – Rhea americana",
+          "url": "https://animaldiversity.org/accounts/Rhea_americana/",
+          "trecho": "This sound can be heard as far as one kilometer away",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "WikiAves – ema",
+          "url": "https://www.wikiaves.com.br/wiki/ema",
+          "trecho": "quase como o mugido de um grande mamífero",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no Animal Diversity Web e no WikiAves. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67921206/large.jpeg",
+          "alt": "Uma ema caminha de perfil por um campo de capim seco, ao lado de um curso de água. O pescoço é claro em cima e preto na base, o dorso é cinza e as penas de baixo são brancas.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/42772166"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época de reprodução, o som grave da ema macho é ouvido a até um quilômetro de distância.",
+          "resposta": "📚 Fonte: Animal Diversity Web – Rhea americana\nhttps://animaldiversity.org/accounts/Rhea_americana/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 Na época de reprodução, o som grave da ema macho é ouvido a até um quilômetro de distância.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O chamado serve para atrair fêmeas e disputar com outros machos. Para o WikiAves, lembra quase o mugido de um grande mamífero.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O chamado serve para atrair fêmeas e disputar com outros machos. Para o WikiAves, lembra quase o mugido de um grande mamífero.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O chamado serve para atrair fêmeas e disputar com outros machos. Para o WikiAves, lembra quase o mugido de um grande mamífero.\n\n📚 Fontes:\nAnimal Diversity Web – Rhea americana: https://animaldiversity.org/accounts/Rhea_americana/\nWikiAves – ema: https://www.wikiaves.com.br/wiki/ema\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-06",
+      "categoria": "aparencia",
+      "curto": "A ema não voa, mas usa as asas como velas: elas ajudam na arrancada e nas curvas da corrida.",
+      "longo": "Os músculos das asas somam só 0,89% do peso do corpo, segundo um estudo de anatomia de 2022.",
+      "fontes": [
+        {
+          "titulo": "Animal Diversity Web – Rhea americana",
+          "url": "https://animaldiversity.org/accounts/Rhea_americana/",
+          "trecho": "use their wings like sails for bursts of speed during running and assistance in turning",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Journal of Morphology (2022) – asa da ema (resumo)",
+          "url": "https://europepmc.org/article/MED/35673834",
+          "trecho": "The wing muscle mass is markedly reduced, reaching only 0.89% of total body mass",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no Animal Diversity Web e no resumo do Journal of Morphology (2022)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456235858/large.jpeg",
+          "alt": "Uma ema parada de perfil sobre uma estrada asfaltada, com capim alto ao fundo. A base do pescoço é preta, o dorso é cinza-escuro e as pernas são compridas.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254681511"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ema não voa, mas usa as asas como velas: elas ajudam na arrancada e nas curvas da corrida.",
+          "resposta": "📚 Fonte: Animal Diversity Web – Rhea americana\nhttps://animaldiversity.org/accounts/Rhea_americana/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 A ema não voa, mas usa as asas como velas: elas ajudam na arrancada e nas curvas da corrida.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os músculos das asas somam só 0,89% do peso do corpo, segundo um estudo de anatomia de 2022.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os músculos das asas somam só 0,89% do peso do corpo, segundo um estudo de anatomia de 2022.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os músculos das asas somam só 0,89% do peso do corpo, segundo um estudo de anatomia de 2022.\n\n📚 Fontes:\nAnimal Diversity Web – Rhea americana: https://animaldiversity.org/accounts/Rhea_americana/\nJournal of Morphology (2022) – asa da ema (resumo): https://europepmc.org/article/MED/35673834\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-07",
+      "categoria": "reproducao",
+      "curto": "Dois machos de ema já foram vistos chocando a menos de um metro, levando ovos um do ninho do outro sem brigar.",
+      "longo": "Depois que os filhotes nasceram, os dois machos dividiram os cuidados. O registro é da Argentina.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Birds (Cornell) – Greater Rhea",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior",
+          "trecho": "two males nest less than a meter apart and peacefully steal each others’ eggs, sharing the duties of parental care upon hatching",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na Neotropical Birds, que cita Fernández e Reboreda (1995)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687019469/large.jpg",
+          "alt": "Uma ema de frente, de pé na grama, com as duas asas abertas e caídas para os lados. As penas são longas, cinza-escuras, e há penas brancas na parte de baixo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/375784667"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Dois machos de ema já foram vistos chocando a menos de um metro, levando ovos um do ninho do outro sem brigar.",
+          "resposta": "📚 Fonte: Neotropical Birds (Cornell) – Greater Rhea\nhttps://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 Dois machos de ema já foram vistos chocando a menos de um metro, levando ovos um do ninho do outro sem brigar.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois que os filhotes nasceram, os dois machos dividiram os cuidados. O registro é da Argentina.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois que os filhotes nasceram, os dois machos dividiram os cuidados. O registro é da Argentina.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Depois que os filhotes nasceram, os dois machos dividiram os cuidados. O registro é da Argentina.\n\n📚 Fontes:\nNeotropical Birds (Cornell) – Greater Rhea: https://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-08",
+      "categoria": "alimentacao",
+      "curto": "No Pantanal, pesquisadores acharam sementes de 32 tipos de planta nas fezes de emas.",
+      "longo": "Foram 61 amostras, colhidas na época seca. As folhas apareceram em todas, e havia até sementes grandes de palmeiras, como acuri e bocaiuva.",
+      "fontes": [
+        {
+          "titulo": "Jacques (2024), dissertação, UFSCar",
+          "url": "https://repositorio.ufscar.br/server/api/core/bitstreams/188a8775-1efd-4fcb-99da-d0831ead0742/content",
+          "trecho": "We recorded fruits/seeds from 32 species/morphospecies of plants",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no capítulo 1 da dissertação; Attalea phalerata e Acrocomia aculeata = acuri e bocaiuva (nomes usados pela Embrapa Pantanal)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67921206/large.jpeg",
+          "alt": "Uma ema caminha de perfil por um campo de capim seco, ao lado de um curso de água. O pescoço é claro em cima e preto na base, o dorso é cinza e as penas de baixo são brancas.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/42772166"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, pesquisadores acharam sementes de 32 tipos de planta nas fezes de emas.",
+          "resposta": "📚 Fonte: Jacques (2024), dissertação, UFSCar\nhttps://repositorio.ufscar.br/server/api/core/bitstreams/188a8775-1efd-4fcb-99da-d0831ead0742/content\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 No Pantanal, pesquisadores acharam sementes de 32 tipos de planta nas fezes de emas.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 61 amostras, colhidas na época seca. As folhas apareceram em todas, e havia até sementes grandes de palmeiras, como acuri e bocaiuva.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 61 amostras, colhidas na época seca. As folhas apareceram em todas, e havia até sementes grandes de palmeiras, como acuri e bocaiuva.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Foram 61 amostras, colhidas na época seca. As folhas apareceram em todas, e havia até sementes grandes de palmeiras, como acuri e bocaiuva.\n\n📚 Fontes:\nJacques (2024), dissertação, UFSCar: https://repositorio.ufscar.br/server/api/core/bitstreams/188a8775-1efd-4fcb-99da-d0831ead0742/content\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-09",
+      "categoria": "comportamento",
+      "curto": "O macho da ema limpa o chão em volta do ninho e forma um pequeno aceiro contra o fogo.",
+      "longo": "No Pantanal, pesquisadores viram que a faixa limpa nem sempre bastou: dependia do vento e da altura do capim por perto.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal (2004) – emas no Pantanal Sul",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/811105/1/BP55.pdf",
+          "trecho": "nem sempre essa área limpa funcionou como eficiente proteção ao fogo",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "WikiAves – ema",
+          "url": "https://www.wikiaves.com.br/wiki/ema",
+          "trecho": "uma área perfeitamente limpa de dois a três metros de raio",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no Boletim 55 da Embrapa Pantanal (mortalidade dos ovos) e no WikiAves."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456235858/large.jpeg",
+          "alt": "Uma ema parada de perfil sobre uma estrada asfaltada, com capim alto ao fundo. A base do pescoço é preta, o dorso é cinza-escuro e as pernas são compridas.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254681511"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O macho da ema limpa o chão em volta do ninho e forma um pequeno aceiro contra o fogo.",
+          "resposta": "📚 Fonte: Embrapa Pantanal (2004) – emas no Pantanal Sul\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/811105/1/BP55.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 O macho da ema limpa o chão em volta do ninho e forma um pequeno aceiro contra o fogo.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, pesquisadores viram que a faixa limpa nem sempre bastou: dependia do vento e da altura do capim por perto.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, pesquisadores viram que a faixa limpa nem sempre bastou: dependia do vento e da altura do capim por perto.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Pantanal, pesquisadores viram que a faixa limpa nem sempre bastou: dependia do vento e da altura do capim por perto.\n\n📚 Fontes:\nEmbrapa Pantanal (2004) – emas no Pantanal Sul: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/811105/1/BP55.pdf\nWikiAves – ema: https://www.wikiaves.com.br/wiki/ema\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-10",
+      "categoria": "conservacao",
+      "curto": "Na Estação Ecológica de Itirapina (SP), um estudo de 13 meses só achou sinais fortes de uma única ema.",
+      "longo": "Pequenos bandos viviam ali nos anos 1980. A pesquisa, de 2018, percorreu mais de mil quilômetros. No país, a espécie está como menos preocupante (LC).",
+      "fontes": [
+        {
+          "titulo": "Bergel (2018), dissertação, UFSCar",
+          "url": "https://repositorio.ufscar.br/handle/20.500.14289/13572",
+          "trecho": "with strong evidence that there is only one individual using this conservation unit",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "[campos da lista] Rhea americana: LC",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no resumo da dissertação da UFSCar e na cópia da lista do ICMBio no SiBBr; ausência conferida na Portaria 1.704/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687019469/large.jpg",
+          "alt": "Uma ema de frente, de pé na grama, com as duas asas abertas e caídas para os lados. As penas são longas, cinza-escuras, e há penas brancas na parte de baixo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/375784667"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Estação Ecológica de Itirapina (SP), um estudo de 13 meses só achou sinais fortes de uma única ema.",
+          "resposta": "📚 Fonte: Bergel (2018), dissertação, UFSCar\nhttps://repositorio.ufscar.br/handle/20.500.14289/13572\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 Na Estação Ecológica de Itirapina (SP), um estudo de 13 meses só achou sinais fortes de uma única ema.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pequenos bandos viviam ali nos anos 1980. A pesquisa, de 2018, percorreu mais de mil quilômetros. No país, a espécie está como menos preocupante (LC).",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pequenos bandos viviam ali nos anos 1980. A pesquisa, de 2018, percorreu mais de mil quilômetros. No país, a espécie está como menos preocupante (LC).\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Pequenos bandos viviam ali nos anos 1980. A pesquisa, de 2018, percorreu mais de mil quilômetros. No país, a espécie está como menos preocupante (LC).\n\n📚 Fontes:\nBergel (2018), dissertação, UFSCar: https://repositorio.ufscar.br/handle/20.500.14289/13572\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-11",
+      "categoria": "reproducao",
+      "curto": "No Brasil, há machos de ema que dividem o trabalho: o mais novo choca a primeira ninhada do dominante.",
+      "longo": "Assim, o dominante fica livre para fazer outro ninho com as mesmas fêmeas. Isso apareceu em 8 de 35 grupos observados.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Birds (Cornell) – Greater Rhea",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior",
+          "trecho": "Of 35 observed harems, 8 contained a dominant male as well as a younger subordinate",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na Neotropical Birds, que cita Codenotti e Alvarez (1997), estudo no Brasil."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67921206/large.jpeg",
+          "alt": "Uma ema caminha de perfil por um campo de capim seco, ao lado de um curso de água. O pescoço é claro em cima e preto na base, o dorso é cinza e as penas de baixo são brancas.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/42772166"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 No Brasil, há machos de ema que dividem o trabalho: o mais novo choca a primeira ninhada do dominante.",
+          "resposta": "📚 Fonte: Neotropical Birds (Cornell) – Greater Rhea\nhttps://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 No Brasil, há machos de ema que dividem o trabalho: o mais novo choca a primeira ninhada do dominante.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Assim, o dominante fica livre para fazer outro ninho com as mesmas fêmeas. Isso apareceu em 8 de 35 grupos observados.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Assim, o dominante fica livre para fazer outro ninho com as mesmas fêmeas. Isso apareceu em 8 de 35 grupos observados.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Assim, o dominante fica livre para fazer outro ninho com as mesmas fêmeas. Isso apareceu em 8 de 35 grupos observados.\n\n📚 Fontes:\nNeotropical Birds (Cornell) – Greater Rhea: https://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-12",
+      "categoria": "alimentacao",
+      "curto": "Os filhotes de ema comem insetos; ao crescer, a ave passa a se alimentar principalmente de plantas.",
+      "longo": "Um estudo de 2025 mediu os músculos do bico em 19 emas de várias idades. A força aumenta com o crescimento, o que permite arrancar plantas.",
+      "fontes": [
+        {
+          "titulo": "Zoology (2025) – músculos do bico da ema (resumo)",
+          "url": "https://europepmc.org/article/MED/40554094",
+          "trecho": "an herbivorous bird whose chicks are insectivorous during early stages",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no resumo do artigo da Zoology (2025). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456235858/large.jpeg",
+          "alt": "Uma ema parada de perfil sobre uma estrada asfaltada, com capim alto ao fundo. A base do pescoço é preta, o dorso é cinza-escuro e as pernas são compridas.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254681511"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes de ema comem insetos; ao crescer, a ave passa a se alimentar principalmente de plantas.",
+          "resposta": "📚 Fonte: Zoology (2025) – músculos do bico da ema (resumo)\nhttps://europepmc.org/article/MED/40554094\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 Os filhotes de ema comem insetos; ao crescer, a ave passa a se alimentar principalmente de plantas.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2025 mediu os músculos do bico em 19 emas de várias idades. A força aumenta com o crescimento, o que permite arrancar plantas.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2025 mediu os músculos do bico em 19 emas de várias idades. A força aumenta com o crescimento, o que permite arrancar plantas.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo de 2025 mediu os músculos do bico em 19 emas de várias idades. A força aumenta com o crescimento, o que permite arrancar plantas.\n\n📚 Fontes:\nZoology (2025) – músculos do bico da ema (resumo): https://europepmc.org/article/MED/40554094\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-13",
+      "categoria": "papel-ecologico",
+      "curto": "O tatu-peba chega aos ovos da ema por baixo: cava um túnel sob o ninho até eles caírem.",
+      "longo": "Na Embrapa Pantanal, pesquisadores acompanharam 26 ninhos e 20 foram atacados por predadores. O tatu-peba destruiu 8 deles.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal (2004) – emas no Pantanal Sul",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/811105/1/BP55.pdf",
+          "trecho": "inicialmente ele cava um túnel por debaixo e ao lado do ninho",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no Boletim 55 da Embrapa Pantanal (mortalidade dos ovos), fazenda Nhumirim e arredores."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687019469/large.jpg",
+          "alt": "Uma ema de frente, de pé na grama, com as duas asas abertas e caídas para os lados. As penas são longas, cinza-escuras, e há penas brancas na parte de baixo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/375784667"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O tatu-peba chega aos ovos da ema por baixo: cava um túnel sob o ninho até eles caírem.",
+          "resposta": "📚 Fonte: Embrapa Pantanal (2004) – emas no Pantanal Sul\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/811105/1/BP55.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 O tatu-peba chega aos ovos da ema por baixo: cava um túnel sob o ninho até eles caírem.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Embrapa Pantanal, pesquisadores acompanharam 26 ninhos e 20 foram atacados por predadores. O tatu-peba destruiu 8 deles.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Embrapa Pantanal, pesquisadores acompanharam 26 ninhos e 20 foram atacados por predadores. O tatu-peba destruiu 8 deles.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Embrapa Pantanal, pesquisadores acompanharam 26 ninhos e 20 foram atacados por predadores. O tatu-peba destruiu 8 deles.\n\n📚 Fontes:\nEmbrapa Pantanal (2004) – emas no Pantanal Sul: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/811105/1/BP55.pdf\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-14",
+      "categoria": "ciencia",
+      "curto": "Os machos de ema mantêm a testosterona alta mesmo enquanto chocam e cuidam dos filhotes.",
+      "longo": "Isso não atrapalhou o cuidado com a cria, segundo estudo com emas de cativeiro na Argentina.",
+      "fontes": [
+        {
+          "titulo": "PLoS One (2014) – hormônios da ema",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4023989/",
+          "trecho": "The high testosterone levels during incubation and chick rearing did not inhibit parental behavior in males",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo da PLoS One (2014); animais de cativeiro."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67921206/large.jpeg",
+          "alt": "Uma ema caminha de perfil por um campo de capim seco, ao lado de um curso de água. O pescoço é claro em cima e preto na base, o dorso é cinza e as penas de baixo são brancas.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/42772166"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os machos de ema mantêm a testosterona alta mesmo enquanto chocam e cuidam dos filhotes.",
+          "resposta": "📚 Fonte: PLoS One (2014) – hormônios da ema\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4023989/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 Os machos de ema mantêm a testosterona alta mesmo enquanto chocam e cuidam dos filhotes.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso não atrapalhou o cuidado com a cria, segundo estudo com emas de cativeiro na Argentina.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso não atrapalhou o cuidado com a cria, segundo estudo com emas de cativeiro na Argentina.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso não atrapalhou o cuidado com a cria, segundo estudo com emas de cativeiro na Argentina.\n\n📚 Fontes:\nPLoS One (2014) – hormônios da ema: https://pmc.ncbi.nlm.nih.gov/articles/PMC4023989/\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-15",
+      "categoria": "comportamento",
+      "curto": "Quanto maior o grupo de emas, menos tempo cada uma passa vigiando e mais tempo sobra para comer.",
+      "longo": "Quem se alimenta sozinha precisa erguer a cabeça e olhar em volta por mais tempo. As emas também vigiam mais quando a vegetação é alta.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Birds (Cornell) – Greater Rhea",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior",
+          "trecho": "As group size increases, birds spend less time being vigilant and more time feeding",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na Neotropical Birds, seção de vigilância."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456235858/large.jpeg",
+          "alt": "Uma ema parada de perfil sobre uma estrada asfaltada, com capim alto ao fundo. A base do pescoço é preta, o dorso é cinza-escuro e as pernas são compridas.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254681511"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quanto maior o grupo de emas, menos tempo cada uma passa vigiando e mais tempo sobra para comer.",
+          "resposta": "📚 Fonte: Neotropical Birds (Cornell) – Greater Rhea\nhttps://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 Quanto maior o grupo de emas, menos tempo cada uma passa vigiando e mais tempo sobra para comer.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem se alimenta sozinha precisa erguer a cabeça e olhar em volta por mais tempo. As emas também vigiam mais quando a vegetação é alta.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem se alimenta sozinha precisa erguer a cabeça e olhar em volta por mais tempo. As emas também vigiam mais quando a vegetação é alta.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem se alimenta sozinha precisa erguer a cabeça e olhar em volta por mais tempo. As emas também vigiam mais quando a vegetação é alta.\n\n📚 Fontes:\nNeotropical Birds (Cornell) – Greater Rhea: https://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-16",
+      "categoria": "curiosidade",
+      "curto": "A ema come com um arremesso: joga o alimento para o alto e o apanha no fundo da boca.",
+      "longo": "Ela pega o alimento com a ponta do bico e puxa a cabeça para trás. O gesto é o mesmo para qualquer tamanho de comida.",
+      "fontes": [
+        {
+          "titulo": "Neotropical Birds (Cornell) – Greater Rhea",
+          "url": "https://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior",
+          "trecho": "throw the food up into the air and catch it in the back of its mouth",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido na Neotropical Birds, seção de alimentação."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687019469/large.jpg",
+          "alt": "Uma ema de frente, de pé na grama, com as duas asas abertas e caídas para os lados. As penas são longas, cinza-escuras, e há penas brancas na parte de baixo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/375784667"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ema come com um arremesso: joga o alimento para o alto e o apanha no fundo da boca.",
+          "resposta": "📚 Fonte: Neotropical Birds (Cornell) – Greater Rhea\nhttps://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 A ema come com um arremesso: joga o alimento para o alto e o apanha no fundo da boca.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela pega o alimento com a ponta do bico e puxa a cabeça para trás. O gesto é o mesmo para qualquer tamanho de comida.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela pega o alimento com a ponta do bico e puxa a cabeça para trás. O gesto é o mesmo para qualquer tamanho de comida.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela pega o alimento com a ponta do bico e puxa a cabeça para trás. O gesto é o mesmo para qualquer tamanho de comida.\n\n📚 Fontes:\nNeotropical Birds (Cornell) – Greater Rhea: https://birdsoftheworld.org/bow/historic/nb/grerhe1/1.0/behavior\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-17",
+      "categoria": "ciencia",
+      "curto": "Emas nascidas em zoológico podem aprender a reconhecer predadores antes de serem soltas na natureza.",
+      "longo": "Em Belo Horizonte, aves treinadas com modelos de onça e cachorro ficaram mais atentas. Solturas anteriores tinham falhado, porque predadores mataram as emas.",
+      "fontes": [
+        {
+          "titulo": "Rev. Bras. Zool. (2006) – treino antipredação",
+          "url": "https://scielo.br/j/rbzool/a/nGGsGXGW574Q8Wzr3mxLppr/?lang=en",
+          "trecho": "the trained rheas responded appropriately to the predators, becoming more vigilant",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no artigo da Revista Brasileira de Zoologia: 15 emas de zoológico, modelos de onça e cão."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67921206/large.jpeg",
+          "alt": "Uma ema caminha de perfil por um campo de capim seco, ao lado de um curso de água. O pescoço é claro em cima e preto na base, o dorso é cinza e as penas de baixo são brancas.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/42772166"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Emas nascidas em zoológico podem aprender a reconhecer predadores antes de serem soltas na natureza.",
+          "resposta": "📚 Fonte: Rev. Bras. Zool. (2006) – treino antipredação\nhttps://scielo.br/j/rbzool/a/nGGsGXGW574Q8Wzr3mxLppr/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 Emas nascidas em zoológico podem aprender a reconhecer predadores antes de serem soltas na natureza.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Belo Horizonte, aves treinadas com modelos de onça e cachorro ficaram mais atentas. Solturas anteriores tinham falhado, porque predadores mataram as emas.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Belo Horizonte, aves treinadas com modelos de onça e cachorro ficaram mais atentas. Solturas anteriores tinham falhado, porque predadores mataram as emas.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Belo Horizonte, aves treinadas com modelos de onça e cachorro ficaram mais atentas. Solturas anteriores tinham falhado, porque predadores mataram as emas.\n\n📚 Fontes:\nRev. Bras. Zool. (2006) – treino antipredação: https://scielo.br/j/rbzool/a/nGGsGXGW574Q8Wzr3mxLppr/?lang=en\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-18",
+      "categoria": "habitat",
+      "curto": "Um levantamento aéreo de 2001 estimou que havia 6.500 emas adultas no Pantanal.",
+      "longo": "Os pesquisadores da Embrapa sobrevoaram a planície a cerca de 60 metros de altura e contaram os grupos de emas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Pantanal (2004) – emas no Pantanal Sul",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/811105/1/BP55.pdf",
+          "trecho": "A população estimada, através de um levantamento aéreo, foi de 6.500 emas adultas, em todo o Pantanal",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no Boletim 55 da Embrapa Pantanal: sobrevoos de 6 a 14/09/2001."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456235858/large.jpeg",
+          "alt": "Uma ema parada de perfil sobre uma estrada asfaltada, com capim alto ao fundo. A base do pescoço é preta, o dorso é cinza-escuro e as pernas são compridas.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254681511"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um levantamento aéreo de 2001 estimou que havia 6.500 emas adultas no Pantanal.",
+          "resposta": "📚 Fonte: Embrapa Pantanal (2004) – emas no Pantanal Sul\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/811105/1/BP55.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 Um levantamento aéreo de 2001 estimou que havia 6.500 emas adultas no Pantanal.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores da Embrapa sobrevoaram a planície a cerca de 60 metros de altura e contaram os grupos de emas.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores da Embrapa sobrevoaram a planície a cerca de 60 metros de altura e contaram os grupos de emas.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores da Embrapa sobrevoaram a planície a cerca de 60 metros de altura e contaram os grupos de emas.\n\n📚 Fontes:\nEmbrapa Pantanal (2004) – emas no Pantanal Sul: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/811105/1/BP55.pdf\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-19",
+      "categoria": "ciencia",
+      "curto": "As penas da ema guardam sinais de poluição: na Argentina, elas tinham restos de DDT e de outros poluentes.",
+      "longo": "O total foi maior nas aves que viviam em áreas de agricultura intensiva do que nas de áreas de criação de gado.",
+      "fontes": [
+        {
+          "titulo": "Environ. Sci. Pollut. Res. (2021) – poluentes em penas (resumo)",
+          "url": "https://europepmc.org/article/MED/33515150",
+          "trecho": "The total concentration of POPs was higher in populations living in an intensive crop production area",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no resumo do artigo (2021): 18 amostras de penas, quatro locais no centro da Argentina."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687019469/large.jpg",
+          "alt": "Uma ema de frente, de pé na grama, com as duas asas abertas e caídas para os lados. As penas são longas, cinza-escuras, e há penas brancas na parte de baixo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/375784667"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As penas da ema guardam sinais de poluição: na Argentina, elas tinham restos de DDT e de outros poluentes.",
+          "resposta": "📚 Fonte: Environ. Sci. Pollut. Res. (2021) – poluentes em penas (resumo)\nhttps://europepmc.org/article/MED/33515150\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 As penas da ema guardam sinais de poluição: na Argentina, elas tinham restos de DDT e de outros poluentes.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O total foi maior nas aves que viviam em áreas de agricultura intensiva do que nas de áreas de criação de gado.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O total foi maior nas aves que viviam em áreas de agricultura intensiva do que nas de áreas de criação de gado.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O total foi maior nas aves que viviam em áreas de agricultura intensiva do que nas de áreas de criação de gado.\n\n📚 Fontes:\nEnviron. Sci. Pollut. Res. (2021) – poluentes em penas (resumo): https://europepmc.org/article/MED/33515150\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-20",
+      "categoria": "cultura",
+      "curto": "Para povos indígenas, a constelação da Ema aparece ao anoitecer no início de junho e marca a estação seca.",
+      "longo": "O material da Fiocruz se refere ao céu da região Sudeste. Em guarani, o nome é Guyra Nhandu.",
+      "fontes": [
+        {
+          "titulo": "Fiocruz – Culturas Estelares, v. 3 (2021)",
+          "url": "https://www.museudavida.fiocruz.br/images/Publicacoes_Educacao/PDFs/CulturasEstelares2021vol3.pdf",
+          "trecho": "a constelação da Ema (Guyra Nhandu) surge ao anoitecer no início de junho, na região sudeste, indicando o período da estação seca",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no volume 3 de Culturas Estelares, do Museu da Vida/Fiocruz."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67921206/large.jpeg",
+          "alt": "Uma ema caminha de perfil por um campo de capim seco, ao lado de um curso de água. O pescoço é claro em cima e preto na base, o dorso é cinza e as penas de baixo são brancas.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/42772166"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para povos indígenas, a constelação da Ema aparece ao anoitecer no início de junho e marca a estação seca.",
+          "resposta": "📚 Fonte: Fiocruz – Culturas Estelares, v. 3 (2021)\nhttps://www.museudavida.fiocruz.br/images/Publicacoes_Educacao/PDFs/CulturasEstelares2021vol3.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 Para povos indígenas, a constelação da Ema aparece ao anoitecer no início de junho e marca a estação seca.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O material da Fiocruz se refere ao céu da região Sudeste. Em guarani, o nome é Guyra Nhandu.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O material da Fiocruz se refere ao céu da região Sudeste. Em guarani, o nome é Guyra Nhandu.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O material da Fiocruz se refere ao céu da região Sudeste. Em guarani, o nome é Guyra Nhandu.\n\n📚 Fontes:\nFiocruz – Culturas Estelares, v. 3 (2021): https://www.museudavida.fiocruz.br/images/Publicacoes_Educacao/PDFs/CulturasEstelares2021vol3.pdf\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-21",
+      "categoria": "conservacao",
+      "curto": "A ema consta como regionalmente extinta na lista de animais ameaçados do Ceará de 2022.",
+      "longo": "A lista foi publicada pela Secretaria do Meio Ambiente do estado. Ela vale só para o Ceará: em outros estados, a ema ainda vive solta.",
+      "fontes": [
+        {
+          "titulo": "Lista do Ceará, Portaria Sema 145/2022 (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1695046227631",
+          "trecho": "[campos da lista] Rhea americana, ema: RE, Regionalmente Extinto",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fato regional extra. Conferido na cópia da lista estadual no SiBBr; o site da Sema-CE não abriu."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456235858/large.jpeg",
+          "alt": "Uma ema parada de perfil sobre uma estrada asfaltada, com capim alto ao fundo. A base do pescoço é preta, o dorso é cinza-escuro e as pernas são compridas.\n\nFoto: Renato Moraes (CC BY), via iNaturalist: https://www.inaturalist.org/observations/254681511"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ema consta como regionalmente extinta na lista de animais ameaçados do Ceará de 2022.",
+          "resposta": "📚 Fonte: Lista do Ceará, Portaria Sema 145/2022 (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1695046227631\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Renato Moraes (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 A ema consta como regionalmente extinta na lista de animais ameaçados do Ceará de 2022.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista foi publicada pela Secretaria do Meio Ambiente do estado. Ela vale só para o Ceará: em outros estados, a ema ainda vive solta.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista foi publicada pela Secretaria do Meio Ambiente do estado. Ela vale só para o Ceará: em outros estados, a ema ainda vive solta.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista foi publicada pela Secretaria do Meio Ambiente do estado. Ela vale só para o Ceará: em outros estados, a ema ainda vive solta.\n\n📚 Fontes:\nLista do Ceará, Portaria Sema 145/2022 (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1695046227631\n📷 Renato Moraes (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-22",
+      "categoria": "conservacao",
+      "curto": "A ema está criticamente em perigo na lista paulista de 2018 e em perigo na lista do Paraná de 2025.",
+      "longo": "As listas estaduais medem o risco dentro de cada estado. Na avaliação nacional do ICMBio, a espécie aparece como menos preocupante.",
+      "fontes": [
+        {
+          "titulo": "Decreto estadual 63.853/2018 (SP)",
+          "url": "https://isigam.ambiente.sp.gov.br/sigam3/repositorio/573/documentos/Decreto_Estadual_63853_2018.pdf",
+          "trecho": "Rhea americana americana (Linnaeus, 1758) ema CR",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Lista do Paraná, avaliação 2025 (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1781792743629",
+          "trecho": "[campos da lista] Rhea americana, ema: EN",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fato regional extra. SP conferido no decreto; PR conferido na cópia da lista no SiBBr (o PDF do IAT deu 404)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687019469/large.jpg",
+          "alt": "Uma ema de frente, de pé na grama, com as duas asas abertas e caídas para os lados. As penas são longas, cinza-escuras, e há penas brancas na parte de baixo.\n\nFoto: Donald Davesne (CC BY), via iNaturalist: https://www.inaturalist.org/observations/375784667"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ema está criticamente em perigo na lista paulista de 2018 e em perigo na lista do Paraná de 2025.",
+          "resposta": "📚 Fonte: Decreto estadual 63.853/2018 (SP)\nhttps://isigam.ambiente.sp.gov.br/sigam3/repositorio/573/documentos/Decreto_Estadual_63853_2018.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Donald Davesne (CC BY)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 A ema está criticamente em perigo na lista paulista de 2018 e em perigo na lista do Paraná de 2025.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As listas estaduais medem o risco dentro de cada estado. Na avaliação nacional do ICMBio, a espécie aparece como menos preocupante.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As listas estaduais medem o risco dentro de cada estado. Na avaliação nacional do ICMBio, a espécie aparece como menos preocupante.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As listas estaduais medem o risco dentro de cada estado. Na avaliação nacional do ICMBio, a espécie aparece como menos preocupante.\n\n📚 Fontes:\nDecreto estadual 63.853/2018 (SP): https://isigam.ambiente.sp.gov.br/sigam3/repositorio/573/documentos/Decreto_Estadual_63853_2018.pdf\nLista do Paraná, avaliação 2025 (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1781792743629\n📷 Donald Davesne (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    },
+    {
+      "id": "ema-23",
+      "categoria": "conservacao",
+      "curto": "A ema é considerada vulnerável nas listas do Maranhão, de 2025, e do Rio Grande do Norte, de 2026.",
+      "longo": "Vulnerável é uma das categorias de ameaça. As duas listas são estaduais e valem só dentro de cada estado.",
+      "fontes": [
+        {
+          "titulo": "Lista do Maranhão, 2025 (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1777484687207",
+          "trecho": "[campos da lista] Rhea americana, Ema: VU, Vulnerável",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Portaria Idema 52/2026 (Diário Oficial do RN)",
+          "url": "https://webdisk.diariooficial.rn.gov.br/Jornal/12026-01-28.pdf",
+          "trecho": "Rheidae Rhea americana VU",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fato regional extra. RN conferido no Diário Oficial de 28/01/2026; MA conferido na cópia da lista no SiBBr (o PDF oficial é imagem, sem texto)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67921206/large.jpeg",
+          "alt": "Uma ema caminha de perfil por um campo de capim seco, ao lado de um curso de água. O pescoço é claro em cima e preto na base, o dorso é cinza e as penas de baixo são brancas.\n\nFoto: Fernando Sessegolo (CC0), via iNaturalist: https://www.inaturalist.org/observations/42772166"
+        },
+        "bluesky": {
+          "principal": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ema é considerada vulnerável nas listas do Maranhão, de 2025, e do Rio Grande do Norte, de 2026.",
+          "resposta": "📚 Fonte: Lista do Maranhão, 2025 (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1777484687207\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/20512\n📷 Fernando Sessegolo (CC0)"
+        },
+        "x": "🐦 Ema (Rhea americana)\n\n💡 A ema é considerada vulnerável nas listas do Maranhão, de 2025, e do Rio Grande do Norte, de 2026.",
+        "threads": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vulnerável é uma das categorias de ameaça. As duas listas são estaduais e valem só dentro de cada estado.",
+        "mastodon": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vulnerável é uma das categorias de ameaça. As duas listas são estaduais e valem só dentro de cada estado.\n\n#BiodiversidadeBrasileira #Aves #Caatinga",
+        "instagram": "🐦 Ema\n🔬 Rhea americana\n🌳 Caatinga · Cerrado · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Vulnerável é uma das categorias de ameaça. As duas listas são estaduais e valem só dentro de cada estado.\n\n📚 Fontes:\nLista do Maranhão, 2025 (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1777484687207\nPortaria Idema 52/2026 (Diário Oficial do RN): https://webdisk.diariooficial.rn.gov.br/Jornal/12026-01-28.pdf\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Caatinga"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 20512,
+  "ids": {
+    "jbrj": "230139",
+    "inaturalist": 20512,
+    "wikidata": "Q192044"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 23,
+        "unidade": "kg",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Rhea americana)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "incubacao",
+        "valor": 36,
+        "unidade": "dias",
+        "fontes": [
+          {
+            "titulo": "AnAge",
+            "url": "https://genomics.senescence.info/species/dataset.zip",
+            "licenca": "CC BY 3.0 (termos do HAGR: livre para qualquer fim, citando o HAGR)",
+            "versao": "Build 15 (03/07/2023)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "onívoro",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "campo",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Rhea americana)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

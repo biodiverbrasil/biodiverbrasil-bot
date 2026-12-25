@@ -1,0 +1,822 @@
+{
+  "id": "alma-de-gato",
+  "nome": "alma-de-gato",
+  "artigo": "a",
+  "cientifico": "Piaya cayana",
+  "grupo": "ave",
+  "emoji": "🐦",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "chincoã",
+    "tincoã",
+    "rabilonga",
+    "rabo-de-escrivão",
+    "rabo-de-palha",
+    "alma-de-caboclo",
+    "alma-perdida",
+    "meia-pataca",
+    "atingaçu",
+    "atingaú",
+    "atinguaçu",
+    "atiuaçu",
+    "tinguaçu"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado",
+    "Mata Atlântica",
+    "Pampa",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Pouco Preocupante (LC) na avaliação de 2014 do Livro Vermelho do ICMBio, lida na cópia local da lista do SiBBr. Não aparece na Portaria MMA 1.704/2026 (busca no texto extraído). Biomas: o WikiAves diz que ocorre em todo o Brasil, por isso os seis biomas terrestres. Não endêmica: vive também em outros países da América Latina."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405214478/large.jpg",
+      "autor": "Eduardo Simioni",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/228354532",
+      "largura": 1365,
+      "altura": 2048,
+      "descricao": "Alma-de-gato pousada num galho seco, de perfil, com o bico apontado para cima. Aparecem as costas cor de ferrugem, o peito acinzentado e a cauda longa e escura, com manchas brancas por baixo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552914159/large.jpg",
+      "autor": "Davidson Moreira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/306591855",
+      "largura": 2048,
+      "altura": 1429,
+      "descricao": "Alma-de-gato vista de costas num galho, com a cabeça virada para a direita. A plumagem é cor de ferrugem, a íris é vermelha e as penas da cauda têm a ponta branca."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396670186/large.jpeg",
+      "autor": "Lucas Mantelo Cruz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/223851253",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Alma-de-gato vista de baixo, agarrada a um galho entre folhas verdes. A cabeça é ferrugem, o bico é claro, o olho é vermelho e a barriga é cinza-escura."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "alma-de-gato-01",
+      "categoria": "alimentacao",
+      "curto": "Em Belize, a alma-de-gato foi vista batendo lagartas venenosas num galho até sair o veneno do intestino, para só então comê-las.",
+      "longo": "A presa é a lagarta da mariposa Pseudosphinx tetrio, que tem poucos predadores por ser venenosa. A ave bate a lagarta no galho até eliminar o conteúdo do intestino e engole o que sobra.",
+      "fontes": [
+        {
+          "titulo": "Plants (2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921458/",
+          "trecho": "beating them against a branch until the poisonous gut contents are gone, and then swallowing the remains",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. O artigo cita observação de outro autor."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405214478/large.jpg",
+          "alt": "Alma-de-gato pousada num galho seco, de perfil, com o bico apontado para cima. Aparecem as costas cor de ferrugem, o peito acinzentado e a cauda longa e escura, com manchas brancas por baixo.\n\nFoto: Eduardo Simioni (CC0), via iNaturalist: https://www.inaturalist.org/observations/228354532"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Belize, a alma-de-gato foi vista batendo lagartas venenosas num galho até sair o veneno do intestino, para só então comê-las.",
+          "resposta": "📚 Fonte: Plants (2023)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC9921458/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Eduardo Simioni (CC0)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 Em Belize, a alma-de-gato foi vista batendo lagartas venenosas num galho até sair o veneno do intestino, para só então comê-las.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A presa é a lagarta da mariposa Pseudosphinx tetrio, que tem poucos predadores por ser venenosa. A ave bate a lagarta no galho até eliminar o conteúdo do intestino e engole o que sobra.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A presa é a lagarta da mariposa Pseudosphinx tetrio, que tem poucos predadores por ser venenosa. A ave bate a lagarta no galho até eliminar o conteúdo do intestino e engole o que sobra.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A presa é a lagarta da mariposa Pseudosphinx tetrio, que tem poucos predadores por ser venenosa. A ave bate a lagarta no galho até eliminar o conteúdo do intestino e engole o que sobra.\n\n📚 Fontes:\nPlants (2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC9921458/\n📷 Eduardo Simioni (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-02",
+      "categoria": "comportamento",
+      "curto": "Imita outras aves, como o bem-te-vi, e por isso também é conhecida como “gozador”.",
+      "longo": "O apelido está na ficha de fauna da Prefeitura de São Paulo, cidade onde a espécie aparece em vários parques.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – Fauna",
+          "url": "https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11297",
+          "trecho": "Imita outras aves, por exemplo: bentevís, por isso é conhecido como “gozador”",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552914159/large.jpg",
+          "alt": "Alma-de-gato vista de costas num galho, com a cabeça virada para a direita. A plumagem é cor de ferrugem, a íris é vermelha e as penas da cauda têm a ponta branca.\n\nFoto: Davidson Moreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306591855"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Imita outras aves, como o bem-te-vi, e por isso também é conhecida como “gozador”.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – Fauna\nhttps://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11297\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Davidson Moreira (CC BY)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 Imita outras aves, como o bem-te-vi, e por isso também é conhecida como “gozador”.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O apelido está na ficha de fauna da Prefeitura de São Paulo, cidade onde a espécie aparece em vários parques.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O apelido está na ficha de fauna da Prefeitura de São Paulo, cidade onde a espécie aparece em vários parques.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O apelido está na ficha de fauna da Prefeitura de São Paulo, cidade onde a espécie aparece em vários parques.\n\n📚 Fontes:\nPrefeitura de São Paulo – Fauna: https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11297\n📷 Davidson Moreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-03",
+      "categoria": "reproducao",
+      "curto": "Os filhotes de alma-de-gato saem do ninho antes de saber voar.",
+      "longo": "A observação vem de um estudo que descreveu 16 ninhos em duas áreas de Mata Atlântica, em Minas Gerais e em Alagoas.",
+      "fontes": [
+        {
+          "titulo": "Bull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018)",
+          "url": "https://doi.org/10.25226/bboc.v138i3.2018.a4",
+          "trecho": "Chicks had white mouth markings, described herein for the first time, and fledged before being able to fly",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo do artigo, lido em 24/12/2026; o texto completo não foi aberto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396670186/large.jpeg",
+          "alt": "Alma-de-gato vista de baixo, agarrada a um galho entre folhas verdes. A cabeça é ferrugem, o bico é claro, o olho é vermelho e a barriga é cinza-escura.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/223851253"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os filhotes de alma-de-gato saem do ninho antes de saber voar.",
+          "resposta": "📚 Fonte: Bull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018)\nhttps://doi.org/10.25226/bboc.v138i3.2018.a4\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 Os filhotes de alma-de-gato saem do ninho antes de saber voar.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A observação vem de um estudo que descreveu 16 ninhos em duas áreas de Mata Atlântica, em Minas Gerais e em Alagoas.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A observação vem de um estudo que descreveu 16 ninhos em duas áreas de Mata Atlântica, em Minas Gerais e em Alagoas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A observação vem de um estudo que descreveu 16 ninhos em duas áreas de Mata Atlântica, em Minas Gerais e em Alagoas.\n\n📚 Fontes:\nBull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018): https://doi.org/10.25226/bboc.v138i3.2018.a4\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-04",
+      "categoria": "ciencia",
+      "curto": "A alma-de-gato tem 90 cromossomos, bem mais do que os 76 contados em estudos antigos.",
+      "longo": "O número alto vem principalmente de quebras de cromossomos ao longo da evolução. No mesmo estudo, o anu-branco, da mesma família, ficou com 76.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (2020)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7259548/",
+          "trecho": "P. cayana presented only fissions, which were responsible for the high diploid number of 2n = 90",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "PLOS ONE (2020)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7259548/",
+          "trecho": "while for P. cayana, it was reported to be 2n = 76",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405214478/large.jpg",
+          "alt": "Alma-de-gato pousada num galho seco, de perfil, com o bico apontado para cima. Aparecem as costas cor de ferrugem, o peito acinzentado e a cauda longa e escura, com manchas brancas por baixo.\n\nFoto: Eduardo Simioni (CC0), via iNaturalist: https://www.inaturalist.org/observations/228354532"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A alma-de-gato tem 90 cromossomos, bem mais do que os 76 contados em estudos antigos.",
+          "resposta": "📚 Fonte: PLOS ONE (2020)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC7259548/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Eduardo Simioni (CC0)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 A alma-de-gato tem 90 cromossomos, bem mais do que os 76 contados em estudos antigos.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O número alto vem principalmente de quebras de cromossomos ao longo da evolução. No mesmo estudo, o anu-branco, da mesma família, ficou com 76.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O número alto vem principalmente de quebras de cromossomos ao longo da evolução. No mesmo estudo, o anu-branco, da mesma família, ficou com 76.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O número alto vem principalmente de quebras de cromossomos ao longo da evolução. No mesmo estudo, o anu-branco, da mesma família, ficou com 76.\n\n📚 Fontes:\nPLOS ONE (2020): https://pmc.ncbi.nlm.nih.gov/articles/PMC7259548/\nPLOS ONE (2020): https://pmc.ncbi.nlm.nih.gov/articles/PMC7259548/\n📷 Eduardo Simioni (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-05",
+      "categoria": "papel-ecologico",
+      "curto": "O maior morcego das Américas come alma-de-gato: o DNA da ave apareceu nas fezes dele, na Nicarágua.",
+      "longo": "O DNA nas fezes do morcego Vampyrum spectrum revelou 27 espécies de vertebrados, entre aves, roedores e outros morcegos. A alma-de-gato estava na lista.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (2022)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8982828/",
+          "trecho": "We identified 27 species of vertebrate prey which included birds, rodents, and other bat species",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "PLOS ONE (2022)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8982828/",
+          "trecho": "The spectral bat (Vampyrum spectrum), the largest bat species in the Americas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. Piaya cayana consta da Tabela 2 do artigo (amostras fecais)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552914159/large.jpg",
+          "alt": "Alma-de-gato vista de costas num galho, com a cabeça virada para a direita. A plumagem é cor de ferrugem, a íris é vermelha e as penas da cauda têm a ponta branca.\n\nFoto: Davidson Moreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306591855"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O maior morcego das Américas come alma-de-gato: o DNA da ave apareceu nas fezes dele, na Nicarágua.",
+          "resposta": "📚 Fonte: PLOS ONE (2022)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8982828/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Davidson Moreira (CC BY)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 O maior morcego das Américas come alma-de-gato: o DNA da ave apareceu nas fezes dele, na Nicarágua.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O DNA nas fezes do morcego Vampyrum spectrum revelou 27 espécies de vertebrados, entre aves, roedores e outros morcegos. A alma-de-gato estava na lista.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O DNA nas fezes do morcego Vampyrum spectrum revelou 27 espécies de vertebrados, entre aves, roedores e outros morcegos. A alma-de-gato estava na lista.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O DNA nas fezes do morcego Vampyrum spectrum revelou 27 espécies de vertebrados, entre aves, roedores e outros morcegos. A alma-de-gato estava na lista.\n\n📚 Fontes:\nPLOS ONE (2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC8982828/\nPLOS ONE (2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC8982828/\n📷 Davidson Moreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-06",
+      "categoria": "comportamento",
+      "curto": "A alma-de-gato segue formigas de correição, aquelas que avançam pela mata em grandes grupos.",
+      "longo": "Para pesquisadores do Rio Grande do Sul, isso combina com o jeito oportunista da ave: quando acha insetos que vivem em grupo, ela come o máximo que consegue.",
+      "fontes": [
+        {
+          "titulo": "Zoologia (Repenning et al., 2009)",
+          "url": "https://www.scielo.br/j/zool/a/WJ7jGvjkNTtTnQW5XNZMCxm/?format=pdf",
+          "trecho": "no fato desta espécie seguir formigas de correição (WILLIS 1983)",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Zoologia (Repenning et al., 2009)",
+          "url": "https://www.scielo.br/j/zool/a/WJ7jGvjkNTtTnQW5XNZMCxm/?format=pdf",
+          "trecho": "seja capaz de ingerir de forma oportunista o máximo de presas possível",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396670186/large.jpeg",
+          "alt": "Alma-de-gato vista de baixo, agarrada a um galho entre folhas verdes. A cabeça é ferrugem, o bico é claro, o olho é vermelho e a barriga é cinza-escura.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/223851253"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A alma-de-gato segue formigas de correição, aquelas que avançam pela mata em grandes grupos.",
+          "resposta": "📚 Fonte: Zoologia (Repenning et al., 2009)\nhttps://www.scielo.br/j/zool/a/WJ7jGvjkNTtTnQW5XNZMCxm/?format=pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 A alma-de-gato segue formigas de correição, aquelas que avançam pela mata em grandes grupos.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para pesquisadores do Rio Grande do Sul, isso combina com o jeito oportunista da ave: quando acha insetos que vivem em grupo, ela come o máximo que consegue.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para pesquisadores do Rio Grande do Sul, isso combina com o jeito oportunista da ave: quando acha insetos que vivem em grupo, ela come o máximo que consegue.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para pesquisadores do Rio Grande do Sul, isso combina com o jeito oportunista da ave: quando acha insetos que vivem em grupo, ela come o máximo que consegue.\n\n📚 Fontes:\nZoologia (Repenning et al., 2009): https://www.scielo.br/j/zool/a/WJ7jGvjkNTtTnQW5XNZMCxm/?format=pdf\nZoologia (Repenning et al., 2009): https://www.scielo.br/j/zool/a/WJ7jGvjkNTtTnQW5XNZMCxm/?format=pdf\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-07",
+      "categoria": "cultura",
+      "curto": "Rabilonga, chincoã, rabo-de-escrivão, alma-perdida, meia-pataca: a alma-de-gato tem mais de 20 nomes populares.",
+      "longo": "Segundo o WikiAves, “chincoã” se refere à voz da ave, e “alma-de-gato”, ao seu modo sorrateiro.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/alma-de-gato",
+          "trecho": "referem-se respectivamente à sua vocalização e ao seu modo sorrateiro, até mesmo um tanto misterioso",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405214478/large.jpg",
+          "alt": "Alma-de-gato pousada num galho seco, de perfil, com o bico apontado para cima. Aparecem as costas cor de ferrugem, o peito acinzentado e a cauda longa e escura, com manchas brancas por baixo.\n\nFoto: Eduardo Simioni (CC0), via iNaturalist: https://www.inaturalist.org/observations/228354532"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Rabilonga, chincoã, rabo-de-escrivão, alma-perdida, meia-pataca: a alma-de-gato tem mais de 20 nomes populares.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/alma-de-gato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Eduardo Simioni (CC0)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 Rabilonga, chincoã, rabo-de-escrivão, alma-perdida, meia-pataca: a alma-de-gato tem mais de 20 nomes populares.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o WikiAves, “chincoã” se refere à voz da ave, e “alma-de-gato”, ao seu modo sorrateiro.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o WikiAves, “chincoã” se refere à voz da ave, e “alma-de-gato”, ao seu modo sorrateiro.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o WikiAves, “chincoã” se refere à voz da ave, e “alma-de-gato”, ao seu modo sorrateiro.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/alma-de-gato\n📷 Eduardo Simioni (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-08",
+      "categoria": "aparencia",
+      "curto": "Contando a cauda, a alma-de-gato mede cerca de 50 centímetros.",
+      "longo": "As costas são cor de ferrugem, o peito é acinzentado, o bico é amarelo e a íris é vermelha. A cauda é longa e escura, com as pontas das penas claras.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/alma-de-gato",
+          "trecho": "Mede cerca de 50 centímetros (contando a cauda)",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/alma-de-gato",
+          "trecho": "Apresenta plumagem ferrugínea nas partes superiores, peito acinzentado, ventre escuro, cauda longa, escura e com as pontas das retrizes claras",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552914159/large.jpg",
+          "alt": "Alma-de-gato vista de costas num galho, com a cabeça virada para a direita. A plumagem é cor de ferrugem, a íris é vermelha e as penas da cauda têm a ponta branca.\n\nFoto: Davidson Moreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306591855"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Contando a cauda, a alma-de-gato mede cerca de 50 centímetros.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/alma-de-gato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Davidson Moreira (CC BY)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 Contando a cauda, a alma-de-gato mede cerca de 50 centímetros.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As costas são cor de ferrugem, o peito é acinzentado, o bico é amarelo e a íris é vermelha. A cauda é longa e escura, com as pontas das penas claras.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As costas são cor de ferrugem, o peito é acinzentado, o bico é amarelo e a íris é vermelha. A cauda é longa e escura, com as pontas das penas claras.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As costas são cor de ferrugem, o peito é acinzentado, o bico é amarelo e a íris é vermelha. A cauda é longa e escura, com as pontas das penas claras.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/alma-de-gato\nWikiAves: https://www.wikiaves.com.br/wiki/alma-de-gato\n📷 Davidson Moreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-09",
+      "categoria": "curiosidade",
+      "curto": "Em inglês ela se chama “cuco-esquilo”, porque pula pelos galhos com a cauda longa como um esquilo.",
+      "longo": "O nome em inglês é squirrel cuckoo. No Brasil, a ficha da Prefeitura de São Paulo faz comparação parecida: ao deslizar pela ramagem, ela pode lembrar um caxinguelê.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/alma-de-gato",
+          "trecho": "lembra muito os esquilos pelo modo como pula entre as ramagens com sua longa cauda",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Prefeitura de São Paulo – Fauna",
+          "url": "https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11297",
+          "trecho": "pode lembrar um caxinguelê quando desliza pela ramagem",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396670186/large.jpeg",
+          "alt": "Alma-de-gato vista de baixo, agarrada a um galho entre folhas verdes. A cabeça é ferrugem, o bico é claro, o olho é vermelho e a barriga é cinza-escura.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/223851253"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em inglês ela se chama “cuco-esquilo”, porque pula pelos galhos com a cauda longa como um esquilo.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/alma-de-gato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 Em inglês ela se chama “cuco-esquilo”, porque pula pelos galhos com a cauda longa como um esquilo.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome em inglês é squirrel cuckoo. No Brasil, a ficha da Prefeitura de São Paulo faz comparação parecida: ao deslizar pela ramagem, ela pode lembrar um caxinguelê.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome em inglês é squirrel cuckoo. No Brasil, a ficha da Prefeitura de São Paulo faz comparação parecida: ao deslizar pela ramagem, ela pode lembrar um caxinguelê.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome em inglês é squirrel cuckoo. No Brasil, a ficha da Prefeitura de São Paulo faz comparação parecida: ao deslizar pela ramagem, ela pode lembrar um caxinguelê.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/alma-de-gato\nPrefeitura de São Paulo – Fauna: https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11297\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-10",
+      "categoria": "reproducao",
+      "curto": "O ninho da alma-de-gato fica camuflado por cipós ou galhos secos, em arbustos ou árvores do sub-bosque.",
+      "longo": "Nos 16 ninhos estudados em Minas Gerais e Alagoas, entre 1987 e 2017, havia de um a três ovos.",
+      "fontes": [
+        {
+          "titulo": "Bull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018)",
+          "url": "https://doi.org/10.25226/bboc.v138i3.2018.a4",
+          "trecho": "Nests were placed in the forest understorey in bushes or trees, and were camouflaged by lianas or dry branches",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Bull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018)",
+          "url": "https://doi.org/10.25226/bboc.v138i3.2018.a4",
+          "trecho": "Clutch size varied from one to three eggs",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo do artigo, lido em 24/12/2026; o texto completo não foi aberto. Fontes populares falam em 6 ovos ou mais; ficou o valor do estudo com ninhos. | validador: conferido na fonte (atômico, só pelo resumo)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405214478/large.jpg",
+          "alt": "Alma-de-gato pousada num galho seco, de perfil, com o bico apontado para cima. Aparecem as costas cor de ferrugem, o peito acinzentado e a cauda longa e escura, com manchas brancas por baixo.\n\nFoto: Eduardo Simioni (CC0), via iNaturalist: https://www.inaturalist.org/observations/228354532"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O ninho da alma-de-gato fica camuflado por cipós ou galhos secos, em arbustos ou árvores do sub-bosque.",
+          "resposta": "📚 Fonte: Bull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018)\nhttps://doi.org/10.25226/bboc.v138i3.2018.a4\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Eduardo Simioni (CC0)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 O ninho da alma-de-gato fica camuflado por cipós ou galhos secos, em arbustos ou árvores do sub-bosque.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos 16 ninhos estudados em Minas Gerais e Alagoas, entre 1987 e 2017, havia de um a três ovos.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos 16 ninhos estudados em Minas Gerais e Alagoas, entre 1987 e 2017, havia de um a três ovos.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos 16 ninhos estudados em Minas Gerais e Alagoas, entre 1987 e 2017, havia de um a três ovos.\n\n📚 Fontes:\nBull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018): https://doi.org/10.25226/bboc.v138i3.2018.a4\nBull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018): https://doi.org/10.25226/bboc.v138i3.2018.a4\n📷 Eduardo Simioni (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-11",
+      "categoria": "habitat",
+      "curto": "A alma-de-gato vive também na cidade: em São Paulo, aparece em parques como Ibirapuera, Carmo e Burle Marx.",
+      "longo": "Os ambientes dela são matas e suas bordas, cerrado, cerradão e áreas urbanas arborizadas.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – Fauna",
+          "url": "https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11297",
+          "trecho": "Parques Alfredo Volpi, Anhanguera, Carmo, Burle Marx, Toronto, Ibirapuera",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Prefeitura de São Paulo – Fauna",
+          "url": "https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11297",
+          "trecho": "Matas, beira de matas, cerrado, cerradão, áreas urbanas arborizadas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552914159/large.jpg",
+          "alt": "Alma-de-gato vista de costas num galho, com a cabeça virada para a direita. A plumagem é cor de ferrugem, a íris é vermelha e as penas da cauda têm a ponta branca.\n\nFoto: Davidson Moreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306591855"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A alma-de-gato vive também na cidade: em São Paulo, aparece em parques como Ibirapuera, Carmo e Burle Marx.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – Fauna\nhttps://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11297\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Davidson Moreira (CC BY)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 A alma-de-gato vive também na cidade: em São Paulo, aparece em parques como Ibirapuera, Carmo e Burle Marx.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ambientes dela são matas e suas bordas, cerrado, cerradão e áreas urbanas arborizadas.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ambientes dela são matas e suas bordas, cerrado, cerradão e áreas urbanas arborizadas.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ambientes dela são matas e suas bordas, cerrado, cerradão e áreas urbanas arborizadas.\n\n📚 Fontes:\nPrefeitura de São Paulo – Fauna: https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11297\nPrefeitura de São Paulo – Fauna: https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11297\n📷 Davidson Moreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-12",
+      "categoria": "alimentacao",
+      "curto": "Cigarras, percevejos, formigas e gafanhotos estavam no estômago de almas-de-gato do sul do Brasil.",
+      "longo": "O estudo examinou aves guardadas em coleção científica e só achou artrópodes no estômago delas. O grupo mais comum foi o dos hemípteros, que inclui percevejos e cigarras.",
+      "fontes": [
+        {
+          "titulo": "Zoologia (Repenning et al., 2009)",
+          "url": "https://www.scielo.br/j/zool/a/WJ7jGvjkNTtTnQW5XNZMCxm/?format=pdf",
+          "trecho": "A espécie P. cayana ingeriu exclusivamente artrópodes",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Zoologia (Repenning et al., 2009)",
+          "url": "https://www.scielo.br/j/zool/a/WJ7jGvjkNTtTnQW5XNZMCxm/?format=pdf",
+          "trecho": "Piaya cayana ate mostly Hemiptera",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. Tabela I: Cicadidae (Dorisiana e Zamara), Hemiptera, Hymenoptera e Orthoptera; 9 estômagos com conteúdo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396670186/large.jpeg",
+          "alt": "Alma-de-gato vista de baixo, agarrada a um galho entre folhas verdes. A cabeça é ferrugem, o bico é claro, o olho é vermelho e a barriga é cinza-escura.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/223851253"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Cigarras, percevejos, formigas e gafanhotos estavam no estômago de almas-de-gato do sul do Brasil.",
+          "resposta": "📚 Fonte: Zoologia (Repenning et al., 2009)\nhttps://www.scielo.br/j/zool/a/WJ7jGvjkNTtTnQW5XNZMCxm/?format=pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 Cigarras, percevejos, formigas e gafanhotos estavam no estômago de almas-de-gato do sul do Brasil.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo examinou aves guardadas em coleção científica e só achou artrópodes no estômago delas. O grupo mais comum foi o dos hemípteros, que inclui percevejos e cigarras.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo examinou aves guardadas em coleção científica e só achou artrópodes no estômago delas. O grupo mais comum foi o dos hemípteros, que inclui percevejos e cigarras.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo examinou aves guardadas em coleção científica e só achou artrópodes no estômago delas. O grupo mais comum foi o dos hemípteros, que inclui percevejos e cigarras.\n\n📚 Fontes:\nZoologia (Repenning et al., 2009): https://www.scielo.br/j/zool/a/WJ7jGvjkNTtTnQW5XNZMCxm/?format=pdf\nZoologia (Repenning et al., 2009): https://www.scielo.br/j/zool/a/WJ7jGvjkNTtTnQW5XNZMCxm/?format=pdf\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-13",
+      "categoria": "como-ajudar",
+      "curto": "Plantar árvores nativas e preservar as grandes nas ruas ajuda aves como a alma-de-gato a viver na cidade.",
+      "longo": "Um estudo em Belo Horizonte registrou 73 espécies de aves usando as ruas, e a alma-de-gato era uma delas. Os autores recomendam mais variedade de árvores, mais nativas e a preservação das árvores grandes.",
+      "fontes": [
+        {
+          "titulo": "PLOS ONE (2017)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5363989/",
+          "trecho": "increasing tree species richness, preserving large trees and planting more native trees species in the streets are management practices that will increase bird species richness",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. Piaya cayana consta da tabela de espécies do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405214478/large.jpg",
+          "alt": "Alma-de-gato pousada num galho seco, de perfil, com o bico apontado para cima. Aparecem as costas cor de ferrugem, o peito acinzentado e a cauda longa e escura, com manchas brancas por baixo.\n\nFoto: Eduardo Simioni (CC0), via iNaturalist: https://www.inaturalist.org/observations/228354532"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Plantar árvores nativas e preservar as grandes nas ruas ajuda aves como a alma-de-gato a viver na cidade.",
+          "resposta": "📚 Fonte: PLOS ONE (2017)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5363989/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Eduardo Simioni (CC0)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 Plantar árvores nativas e preservar as grandes nas ruas ajuda aves como a alma-de-gato a viver na cidade.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo em Belo Horizonte registrou 73 espécies de aves usando as ruas, e a alma-de-gato era uma delas. Os autores recomendam mais variedade de árvores, mais nativas e a preservação das árvores grandes.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo em Belo Horizonte registrou 73 espécies de aves usando as ruas, e a alma-de-gato era uma delas. Os autores recomendam mais variedade de árvores, mais nativas e a preservação das árvores grandes.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo em Belo Horizonte registrou 73 espécies de aves usando as ruas, e a alma-de-gato era uma delas. Os autores recomendam mais variedade de árvores, mais nativas e a preservação das árvores grandes.\n\n📚 Fontes:\nPLOS ONE (2017): https://pmc.ncbi.nlm.nih.gov/articles/PMC5363989/\n📷 Eduardo Simioni (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-14",
+      "categoria": "comportamento",
+      "curto": "Para sair da copa das árvores, a alma-de-gato desce planando.",
+      "longo": "A ficha de fauna da Prefeitura de São Paulo destaca essa habilidade e diz que a espécie vive em casais.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de São Paulo – Fauna",
+          "url": "https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11297",
+          "trecho": "Vive em casais, grande habilidade em descer das copas planando",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552914159/large.jpg",
+          "alt": "Alma-de-gato vista de costas num galho, com a cabeça virada para a direita. A plumagem é cor de ferrugem, a íris é vermelha e as penas da cauda têm a ponta branca.\n\nFoto: Davidson Moreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306591855"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para sair da copa das árvores, a alma-de-gato desce planando.",
+          "resposta": "📚 Fonte: Prefeitura de São Paulo – Fauna\nhttps://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11297\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Davidson Moreira (CC BY)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 Para sair da copa das árvores, a alma-de-gato desce planando.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ficha de fauna da Prefeitura de São Paulo destaca essa habilidade e diz que a espécie vive em casais.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ficha de fauna da Prefeitura de São Paulo destaca essa habilidade e diz que a espécie vive em casais.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A ficha de fauna da Prefeitura de São Paulo destaca essa habilidade e diz que a espécie vive em casais.\n\n📚 Fontes:\nPrefeitura de São Paulo – Fauna: https://prefeitura.sp.gov.br/meio_ambiente/w/servicos/fauna/especies_da_cidade/11297\n📷 Davidson Moreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-15",
+      "categoria": "cultura",
+      "curto": "Para os cuicatecos, povo indígena do México, a alma-de-gato é um animal de presságio.",
+      "longo": "A informação é de um estudo sobre como zapotecas e cuicatecos, no estado de Oaxaca, classificam as aves. Outra ave do grupo dos presságios é uma corruíra, Campylorhynchus zonatus.",
+      "fontes": [
+        {
+          "titulo": "J. of Ethnobiology and Ethnomedicine (2013)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4120933/",
+          "trecho": "the Squirrel Cuckoo (Piaya cayana -4-2a) and Boucard’s Wren (Campylorhynchus zonatus -4-2b) as Cuicatec omen animals",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396670186/large.jpeg",
+          "alt": "Alma-de-gato vista de baixo, agarrada a um galho entre folhas verdes. A cabeça é ferrugem, o bico é claro, o olho é vermelho e a barriga é cinza-escura.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/223851253"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Para os cuicatecos, povo indígena do México, a alma-de-gato é um animal de presságio.",
+          "resposta": "📚 Fonte: J. of Ethnobiology and Ethnomedicine (2013)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4120933/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 Para os cuicatecos, povo indígena do México, a alma-de-gato é um animal de presságio.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação é de um estudo sobre como zapotecas e cuicatecos, no estado de Oaxaca, classificam as aves. Outra ave do grupo dos presságios é uma corruíra, Campylorhynchus zonatus.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação é de um estudo sobre como zapotecas e cuicatecos, no estado de Oaxaca, classificam as aves. Outra ave do grupo dos presságios é uma corruíra, Campylorhynchus zonatus.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação é de um estudo sobre como zapotecas e cuicatecos, no estado de Oaxaca, classificam as aves. Outra ave do grupo dos presságios é uma corruíra, Campylorhynchus zonatus.\n\n📚 Fontes:\nJ. of Ethnobiology and Ethnomedicine (2013): https://pmc.ncbi.nlm.nih.gov/articles/PMC4120933/\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-16",
+      "categoria": "reproducao",
+      "curto": "Em Minas Gerais a alma-de-gato parece se reproduzir na época das chuvas; em Alagoas, talvez o ano todo.",
+      "longo": "A diferença apareceu num estudo com ninhos encontrados entre 1987 e 2017 em duas áreas de Mata Atlântica.",
+      "fontes": [
+        {
+          "titulo": "Bull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018)",
+          "url": "https://doi.org/10.25226/bboc.v138i3.2018.a4",
+          "trecho": "In Minas Gerais, Squirrel Cuckoo appears to breed during the rainy season, while in Alagoas it may nest year-round",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo do artigo, lido em 24/12/2026; o texto completo não foi aberto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405214478/large.jpg",
+          "alt": "Alma-de-gato pousada num galho seco, de perfil, com o bico apontado para cima. Aparecem as costas cor de ferrugem, o peito acinzentado e a cauda longa e escura, com manchas brancas por baixo.\n\nFoto: Eduardo Simioni (CC0), via iNaturalist: https://www.inaturalist.org/observations/228354532"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Em Minas Gerais a alma-de-gato parece se reproduzir na época das chuvas; em Alagoas, talvez o ano todo.",
+          "resposta": "📚 Fonte: Bull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018)\nhttps://doi.org/10.25226/bboc.v138i3.2018.a4\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Eduardo Simioni (CC0)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 Em Minas Gerais a alma-de-gato parece se reproduzir na época das chuvas; em Alagoas, talvez o ano todo.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A diferença apareceu num estudo com ninhos encontrados entre 1987 e 2017 em duas áreas de Mata Atlântica.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A diferença apareceu num estudo com ninhos encontrados entre 1987 e 2017 em duas áreas de Mata Atlântica.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A diferença apareceu num estudo com ninhos encontrados entre 1987 e 2017 em duas áreas de Mata Atlântica.\n\n📚 Fontes:\nBull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018): https://doi.org/10.25226/bboc.v138i3.2018.a4\n📷 Eduardo Simioni (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-17",
+      "categoria": "conservacao",
+      "curto": "A alma-de-gato não está ameaçada no Brasil: a avaliação nacional é “pouco preocupante”.",
+      "longo": "A avaliação do ICMBio é de 2014. Segundo o WikiAves, a ave ocorre em todo o Brasil e em boa parte da América Latina.",
+      "fontes": [
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Piaya cayana (Linnaeus, 1766) [...] LC [...] Pouco Preocupante [...] 2014",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/alma-de-gato",
+          "trecho": "Ocorre em todo o Brasil e tem uma vasta distribuição na América Latina",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. LC lido na cópia local da lista; ausência na Portaria 1.704/2026 conferida."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552914159/large.jpg",
+          "alt": "Alma-de-gato vista de costas num galho, com a cabeça virada para a direita. A plumagem é cor de ferrugem, a íris é vermelha e as penas da cauda têm a ponta branca.\n\nFoto: Davidson Moreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306591855"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A alma-de-gato não está ameaçada no Brasil: a avaliação nacional é “pouco preocupante”.",
+          "resposta": "📚 Fonte: ICMBio – Livro Vermelho (via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Davidson Moreira (CC BY)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 A alma-de-gato não está ameaçada no Brasil: a avaliação nacional é “pouco preocupante”.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação do ICMBio é de 2014. Segundo o WikiAves, a ave ocorre em todo o Brasil e em boa parte da América Latina.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação do ICMBio é de 2014. Segundo o WikiAves, a ave ocorre em todo o Brasil e em boa parte da América Latina.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A avaliação do ICMBio é de 2014. Segundo o WikiAves, a ave ocorre em todo o Brasil e em boa parte da América Latina.\n\n📚 Fontes:\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\nWikiAves: https://www.wikiaves.com.br/wiki/alma-de-gato\n📷 Davidson Moreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-18",
+      "categoria": "ciencia",
+      "curto": "As marcas brancas na boca dos filhotes de alma-de-gato só foram descritas pela ciência em 2018.",
+      "longo": "A descrição saiu num estudo com ninhos de Minas Gerais e Alagoas, que trouxe informações novas sobre a reprodução e a alimentação da espécie.",
+      "fontes": [
+        {
+          "titulo": "Bull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018)",
+          "url": "https://doi.org/10.25226/bboc.v138i3.2018.a4",
+          "trecho": "Chicks had white mouth markings, described herein for the first time",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo do artigo, lido em 24/12/2026; o texto completo não foi aberto."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396670186/large.jpeg",
+          "alt": "Alma-de-gato vista de baixo, agarrada a um galho entre folhas verdes. A cabeça é ferrugem, o bico é claro, o olho é vermelho e a barriga é cinza-escura.\n\nFoto: Lucas Mantelo Cruz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/223851253"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 As marcas brancas na boca dos filhotes de alma-de-gato só foram descritas pela ciência em 2018.",
+          "resposta": "📚 Fonte: Bull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018)\nhttps://doi.org/10.25226/bboc.v138i3.2018.a4\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Lucas Mantelo Cruz (CC BY)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 As marcas brancas na boca dos filhotes de alma-de-gato só foram descritas pela ciência em 2018.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição saiu num estudo com ninhos de Minas Gerais e Alagoas, que trouxe informações novas sobre a reprodução e a alimentação da espécie.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição saiu num estudo com ninhos de Minas Gerais e Alagoas, que trouxe informações novas sobre a reprodução e a alimentação da espécie.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 A descrição saiu num estudo com ninhos de Minas Gerais e Alagoas, que trouxe informações novas sobre a reprodução e a alimentação da espécie.\n\n📚 Fontes:\nBull. British Ornithologists’ Club (Studer e Barcena-Goyena, 2018): https://doi.org/10.25226/bboc.v138i3.2018.a4\n📷 Lucas Mantelo Cruz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-19",
+      "categoria": "curiosidade",
+      "curto": "O nome científico da alma-de-gato, Piaya cayana, quer dizer algo como “cuco da Guiana Francesa”.",
+      "longo": "Segundo o WikiAves, Piaya vem de um nome crioulo da ave, e cayana se refere a Caiena, na Guiana Francesa.",
+      "fontes": [
+        {
+          "titulo": "WikiAves",
+          "url": "https://www.wikiaves.com.br/wiki/alma-de-gato",
+          "trecho": "Pássaro cuco originário da Guiana Francesa",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405214478/large.jpg",
+          "alt": "Alma-de-gato pousada num galho seco, de perfil, com o bico apontado para cima. Aparecem as costas cor de ferrugem, o peito acinzentado e a cauda longa e escura, com manchas brancas por baixo.\n\nFoto: Eduardo Simioni (CC0), via iNaturalist: https://www.inaturalist.org/observations/228354532"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico da alma-de-gato, Piaya cayana, quer dizer algo como “cuco da Guiana Francesa”.",
+          "resposta": "📚 Fonte: WikiAves\nhttps://www.wikiaves.com.br/wiki/alma-de-gato\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Eduardo Simioni (CC0)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 O nome científico da alma-de-gato, Piaya cayana, quer dizer algo como “cuco da Guiana Francesa”.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o WikiAves, Piaya vem de um nome crioulo da ave, e cayana se refere a Caiena, na Guiana Francesa.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o WikiAves, Piaya vem de um nome crioulo da ave, e cayana se refere a Caiena, na Guiana Francesa.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Segundo o WikiAves, Piaya vem de um nome crioulo da ave, e cayana se refere a Caiena, na Guiana Francesa.\n\n📚 Fontes:\nWikiAves: https://www.wikiaves.com.br/wiki/alma-de-gato\n📷 Eduardo Simioni (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    },
+    {
+      "id": "alma-de-gato-20",
+      "categoria": "aparencia",
+      "curto": "Apesar do tamanho, a alma-de-gato pesa pouco: em média 119 gramas, em aves medidas no sul do Brasil.",
+      "longo": "O peso das oito aves medidas foi de cerca de 102 a 138 gramas. Elas fazem parte da coleção de um museu de Porto Alegre.",
+      "fontes": [
+        {
+          "titulo": "Zoologia (Repenning et al., 2009)",
+          "url": "https://www.scielo.br/j/zool/a/WJ7jGvjkNTtTnQW5XNZMCxm/?format=pdf",
+          "trecho": "Massa n = 8; 101,6 g < 118,7 g > 138,2 g",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. Medidas do Apêndice I (Museu de Ciências e Tecnologia da PUCRS)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552914159/large.jpg",
+          "alt": "Alma-de-gato vista de costas num galho, com a cabeça virada para a direita. A plumagem é cor de ferrugem, a íris é vermelha e as penas da cauda têm a ponta branca.\n\nFoto: Davidson Moreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/306591855"
+        },
+        "bluesky": {
+          "principal": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 Apesar do tamanho, a alma-de-gato pesa pouco: em média 119 gramas, em aves medidas no sul do Brasil.",
+          "resposta": "📚 Fonte: Zoologia (Repenning et al., 2009)\nhttps://www.scielo.br/j/zool/a/WJ7jGvjkNTtTnQW5XNZMCxm/?format=pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/1758\n📷 Davidson Moreira (CC BY)"
+        },
+        "x": "🐦 Alma-de-gato (Piaya cayana)\n\n💡 Apesar do tamanho, a alma-de-gato pesa pouco: em média 119 gramas, em aves medidas no sul do Brasil.",
+        "threads": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O peso das oito aves medidas foi de cerca de 102 a 138 gramas. Elas fazem parte da coleção de um museu de Porto Alegre.",
+        "mastodon": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O peso das oito aves medidas foi de cerca de 102 a 138 gramas. Elas fazem parte da coleção de um museu de Porto Alegre.\n\n#BiodiversidadeBrasileira #Aves #Amazônia",
+        "instagram": "🐦 Alma-de-gato\n🔬 Piaya cayana\n🌳 Amazônia · Caatinga · Cerrado · Mata Atlântica · Pampa · Pantanal\n🛡️ Pouco preocupante no Brasil\n\n💡 O peso das oito aves medidas foi de cerca de 102 a 138 gramas. Elas fazem parte da coleção de um museu de Porto Alegre.\n\n📚 Fontes:\nZoologia (Repenning et al., 2009): https://www.scielo.br/j/zool/a/WJ7jGvjkNTtTnQW5XNZMCxm/?format=pdf\n📷 Davidson Moreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Aves #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 1758,
+  "ids": {
+    "jbrj": "226332",
+    "inaturalist": 1758,
+    "wikidata": "Q1270495"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 101.98,
+        "unidade": "g",
+        "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Piaya cayana)",
+        "fontes": [
+          {
+            "titulo": "AVONET",
+            "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+            "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+            "versao": "figshare v7 (05/12/2022)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "invertebrados",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "floresta",
+      "fontes": [
+        {
+          "titulo": "AVONET",
+          "url": "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "licenca": "CC BY 4.0 (declarada pelos autores; o registro do figshare não preenche o campo de licença)",
+          "versao": "figshare v7 (05/12/2022)"
+        }
+      ],
+      "nota": "casado pelo cientifico (BirdLife v5 2020) (nome na fonte: Piaya cayana)",
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

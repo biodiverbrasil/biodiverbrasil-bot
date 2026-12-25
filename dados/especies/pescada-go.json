@@ -1,0 +1,831 @@
+{
+  "id": "pescada-go",
+  "nome": "pescada-gó",
+  "artigo": "a",
+  "cientifico": "Macrodon ancylodon",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "pescada-foguete",
+    "pescadinha-gó",
+    "pescadinha-real",
+    "cambucu"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "LC na avaliação nacional de 2012 (cópia do Livro Vermelho no SiBBr). Não consta da Portaria GM/MMA 1.667/2026. Desde 2010, os peixes do Espírito Santo para o sul são outra espécie, Macrodon atricauda; os fatos usam só estudos do Norte e do Nordeste ou que separam as duas."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/41840207",
+      "largura": 1046,
+      "altura": 1600,
+      "descricao": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "pescada-go-01",
+      "categoria": "aparencia",
+      "curto": "Mesmo de boca fechada, a pescada-gó deixa à mostra os dentes caninos.",
+      "longo": "A boca é grande e inclinada, e a mandíbula avança à frente da parte de cima. O corpo é alongado, de tom amarelado ou acinzentado.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6597147.pdf",
+          "trecho": "large canine-like teeth that are exposed even when the mouth is closed",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo de boca fechada, a pescada-gó deixa à mostra os dentes caninos.",
+          "resposta": "📚 Fonte: Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)\nhttps://dialnet.unirioja.es/descarga/articulo/6597147.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 Mesmo de boca fechada, a pescada-gó deixa à mostra os dentes caninos.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A boca é grande e inclinada, e a mandíbula avança à frente da parte de cima. O corpo é alongado, de tom amarelado ou acinzentado.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A boca é grande e inclinada, e a mandíbula avança à frente da parte de cima. O corpo é alongado, de tom amarelado ou acinzentado.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A boca é grande e inclinada, e a mandíbula avança à frente da parte de cima. O corpo é alongado, de tom amarelado ou acinzentado.\n\n📚 Fontes:\nRevista de Biología Marina y Oceanografía (Cardoso et al., 2018): https://dialnet.unirioja.es/descarga/articulo/6597147.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-02",
+      "categoria": "alimentacao",
+      "curto": "A pescada-gó come filhotes da própria espécie, segundo estudos feitos no Maranhão e no Pará.",
+      "longo": "No rio Cocal (MA), jovens da espécie estavam entre as presas dos 51 peixes examinados. No estuário do Caeté (PA), o canibalismo também foi registrado.",
+      "fontes": [
+        {
+          "titulo": "Bol. do Laboratório de Hidrobiologia (Piorski et al., 2004)",
+          "url": "https://periodicoseletronicos.ufma.br/index.php/blabohidro/article/download/2139/7920/44765",
+          "trecho": "evidências de canibalismo",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Revista Brasileira de Zoologia (Camargo e Isaac, 2004)",
+          "url": "https://www.repositorio.ufpa.br/bitstream/2011/6196/1/Artigo_FoodCategoriesReconstruction.pdf",
+          "trecho": "hence demonstrating a cannibalism behavior",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A pescada-gó come filhotes da própria espécie, segundo estudos feitos no Maranhão e no Pará.",
+          "resposta": "📚 Fonte: Bol. do Laboratório de Hidrobiologia (Piorski et al., 2004)\nhttps://periodicoseletronicos.ufma.br/index.php/blabohidro/article/download/2139/7920/44765\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 A pescada-gó come filhotes da própria espécie, segundo estudos feitos no Maranhão e no Pará.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio Cocal (MA), jovens da espécie estavam entre as presas dos 51 peixes examinados. No estuário do Caeté (PA), o canibalismo também foi registrado.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio Cocal (MA), jovens da espécie estavam entre as presas dos 51 peixes examinados. No estuário do Caeté (PA), o canibalismo também foi registrado.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No rio Cocal (MA), jovens da espécie estavam entre as presas dos 51 peixes examinados. No estuário do Caeté (PA), o canibalismo também foi registrado.\n\n📚 Fontes:\nBol. do Laboratório de Hidrobiologia (Piorski et al., 2004): https://periodicoseletronicos.ufma.br/index.php/blabohidro/article/download/2139/7920/44765\nRevista Brasileira de Zoologia (Camargo e Isaac, 2004): https://www.repositorio.ufpa.br/bitstream/2011/6196/1/Artigo_FoodCategoriesReconstruction.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-03",
+      "categoria": "ciencia",
+      "curto": "Até 2010, dois peixes levavam o mesmo nome: o que vive do Espírito Santo à Argentina é outra espécie, e não a pescada-gó.",
+      "longo": "A espécie do sul se chama Macrodon atricauda. Segundo os autores, foi a primeira vez que dados genéticos levaram à revalidação de um peixe dessa família nativo de águas brasileiras.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Carvalho-Filho et al., 2010)",
+          "url": "https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf",
+          "trecho": "This is the first time that the analysis of genetic data has lead to the revalidation of the taxonomic status of a sciaenid species native to Brazilian waters",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Zootaxa (Carvalho-Filho et al., 2010)",
+          "url": "https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf",
+          "trecho": "M. atricauda occurs between the Brazilian state of Espírito Santo and northern Argentina",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Até 2010, dois peixes levavam o mesmo nome: o que vive do Espírito Santo à Argentina é outra espécie, e não a pescada-gó.",
+          "resposta": "📚 Fonte: Zootaxa (Carvalho-Filho et al., 2010)\nhttps://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 Até 2010, dois peixes levavam o mesmo nome: o que vive do Espírito Santo à Argentina é outra espécie, e não a pescada-gó.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie do sul se chama Macrodon atricauda. Segundo os autores, foi a primeira vez que dados genéticos levaram à revalidação de um peixe dessa família nativo de águas brasileiras.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie do sul se chama Macrodon atricauda. Segundo os autores, foi a primeira vez que dados genéticos levaram à revalidação de um peixe dessa família nativo de águas brasileiras.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A espécie do sul se chama Macrodon atricauda. Segundo os autores, foi a primeira vez que dados genéticos levaram à revalidação de um peixe dessa família nativo de águas brasileiras.\n\n📚 Fontes:\nZootaxa (Carvalho-Filho et al., 2010): https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf\nZootaxa (Carvalho-Filho et al., 2010): https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-04",
+      "categoria": "reproducao",
+      "curto": "Uma fêmea de pescada-gó pode soltar, em média, 116 mil óvulos em uma desova.",
+      "longo": "O número variou de 27 mil a 246 mil entre as fêmeas estudadas no Maranhão. Em cada período reprodutivo, a desova é dividida em lotes.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6597147.pdf",
+          "trecho": "Mean absolute fecundity was 116,129 oocytes per spawning",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6597147.pdf",
+          "trecho": "ranged from 27,310 to 246,287 oocytes",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea de pescada-gó pode soltar, em média, 116 mil óvulos em uma desova.",
+          "resposta": "📚 Fonte: Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)\nhttps://dialnet.unirioja.es/descarga/articulo/6597147.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 Uma fêmea de pescada-gó pode soltar, em média, 116 mil óvulos em uma desova.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O número variou de 27 mil a 246 mil entre as fêmeas estudadas no Maranhão. Em cada período reprodutivo, a desova é dividida em lotes.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O número variou de 27 mil a 246 mil entre as fêmeas estudadas no Maranhão. Em cada período reprodutivo, a desova é dividida em lotes.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O número variou de 27 mil a 246 mil entre as fêmeas estudadas no Maranhão. Em cada período reprodutivo, a desova é dividida em lotes.\n\n📚 Fontes:\nRevista de Biología Marina y Oceanografía (Cardoso et al., 2018): https://dialnet.unirioja.es/descarga/articulo/6597147.pdf\nRevista de Biología Marina y Oceanografía (Cardoso et al., 2018): https://dialnet.unirioja.es/descarga/articulo/6597147.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-05",
+      "categoria": "cultura",
+      "curto": "Em currais de pesca do Pará, a pescada-gó foi 51% de todos os peixes capturados num estudo.",
+      "longo": "O estudo contou 2.195 exemplares da espécie, entre 43 espécies de peixes. Currais são armadilhas fixas montadas na costa.",
+      "fontes": [
+        {
+          "titulo": "Bol. do Museu Goeldi (2016)",
+          "url": "https://boletimcn.museu-goeldi.br/bcnaturais/article/download/424/172",
+          "trecho": "Macrodon ancylodon (51%), Sciades couma (9%), Cynoscion virescens (9%), and Mugil incilis (4%) were the most abundant species",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em currais de pesca do Pará, a pescada-gó foi 51% de todos os peixes capturados num estudo.",
+          "resposta": "📚 Fonte: Bol. do Museu Goeldi (2016)\nhttps://boletimcn.museu-goeldi.br/bcnaturais/article/download/424/172\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 Em currais de pesca do Pará, a pescada-gó foi 51% de todos os peixes capturados num estudo.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo contou 2.195 exemplares da espécie, entre 43 espécies de peixes. Currais são armadilhas fixas montadas na costa.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo contou 2.195 exemplares da espécie, entre 43 espécies de peixes. Currais são armadilhas fixas montadas na costa.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo contou 2.195 exemplares da espécie, entre 43 espécies de peixes. Currais são armadilhas fixas montadas na costa.\n\n📚 Fontes:\nBol. do Museu Goeldi (2016): https://boletimcn.museu-goeldi.br/bcnaturais/article/download/424/172\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-06",
+      "categoria": "aparencia",
+      "curto": "O maior dente canino da pescada-gó mede cerca de metade da largura do olho.",
+      "longo": "Ele é proporcionalmente maior que o de Macrodon atricauda, a parente do sul do Brasil. Os autores consideram essa a diferença mais visível entre as duas.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Carvalho-Filho et al., 2010)",
+          "url": "https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf",
+          "trecho": "The most obvious difference between M. ancylodon and M. atricauda is the upper jaw canine size, which is larger in M. ancylodon",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O maior canino cabe de 1,8 a 2,2 vezes no diâmetro horizontal do olho (modal 1,8 a 2,0)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O maior dente canino da pescada-gó mede cerca de metade da largura do olho.",
+          "resposta": "📚 Fonte: Zootaxa (Carvalho-Filho et al., 2010)\nhttps://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 O maior dente canino da pescada-gó mede cerca de metade da largura do olho.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele é proporcionalmente maior que o de Macrodon atricauda, a parente do sul do Brasil. Os autores consideram essa a diferença mais visível entre as duas.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele é proporcionalmente maior que o de Macrodon atricauda, a parente do sul do Brasil. Os autores consideram essa a diferença mais visível entre as duas.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele é proporcionalmente maior que o de Macrodon atricauda, a parente do sul do Brasil. Os autores consideram essa a diferença mais visível entre as duas.\n\n📚 Fontes:\nZootaxa (Carvalho-Filho et al., 2010): https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-07",
+      "categoria": "ciencia",
+      "curto": "Para saber o que a pescada-gó comeu, cientistas mediram restos que a digestão não desfaz: olhos, carapaças e otólitos.",
+      "longo": "Com essas medidas, eles calcularam o peso das presas inteiras. Foram abertos 469 estômagos da espécie, de peixes do estuário do rio Caeté, no Pará.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Camargo e Isaac, 2004)",
+          "url": "https://www.repositorio.ufpa.br/bitstream/2011/6196/1/Artigo_FoodCategoriesReconstruction.pdf",
+          "trecho": "body parts such as exoskeletons, otoliths and eyes, were picked up and identified to the highest taxonomic level possible",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Para saber o que a pescada-gó comeu, cientistas mediram restos que a digestão não desfaz: olhos, carapaças e otólitos.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Camargo e Isaac, 2004)\nhttps://www.repositorio.ufpa.br/bitstream/2011/6196/1/Artigo_FoodCategoriesReconstruction.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 Para saber o que a pescada-gó comeu, cientistas mediram restos que a digestão não desfaz: olhos, carapaças e otólitos.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Com essas medidas, eles calcularam o peso das presas inteiras. Foram abertos 469 estômagos da espécie, de peixes do estuário do rio Caeté, no Pará.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Com essas medidas, eles calcularam o peso das presas inteiras. Foram abertos 469 estômagos da espécie, de peixes do estuário do rio Caeté, no Pará.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Com essas medidas, eles calcularam o peso das presas inteiras. Foram abertos 469 estômagos da espécie, de peixes do estuário do rio Caeté, no Pará.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Camargo e Isaac, 2004): https://www.repositorio.ufpa.br/bitstream/2011/6196/1/Artigo_FoodCategoriesReconstruction.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-08",
+      "categoria": "reproducao",
+      "curto": "No Maranhão, a pescada-gó pode se reproduzir o ano inteiro, com dois picos: novembro e dezembro, e agosto e setembro.",
+      "longo": "O estudo analisou 240 peixes comprados em mercados de Raposa, cidade da ilha de São Luís, e concluiu que a espécie se reproduz no estuário da região.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6597147.pdf",
+          "trecho": "capable of reproducing throughout the year, despite the fact that spawning peaks were observed during November-December and August-September",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Maranhão, a pescada-gó pode se reproduzir o ano inteiro, com dois picos: novembro e dezembro, e agosto e setembro.",
+          "resposta": "📚 Fonte: Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)\nhttps://dialnet.unirioja.es/descarga/articulo/6597147.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 No Maranhão, a pescada-gó pode se reproduzir o ano inteiro, com dois picos: novembro e dezembro, e agosto e setembro.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou 240 peixes comprados em mercados de Raposa, cidade da ilha de São Luís, e concluiu que a espécie se reproduz no estuário da região.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou 240 peixes comprados em mercados de Raposa, cidade da ilha de São Luís, e concluiu que a espécie se reproduz no estuário da região.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo analisou 240 peixes comprados em mercados de Raposa, cidade da ilha de São Luís, e concluiu que a espécie se reproduz no estuário da região.\n\n📚 Fontes:\nRevista de Biología Marina y Oceanografía (Cardoso et al., 2018): https://dialnet.unirioja.es/descarga/articulo/6597147.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-09",
+      "categoria": "habitat",
+      "curto": "Estuários, baías e manguezais são ambientes da pescada-gó no litoral do Pará.",
+      "longo": "Ela também vive no mar, perto do fundo, em profundidades de até 60 m.",
+      "fontes": [
+        {
+          "titulo": "CEPNOR/ICMBio (Lelis et al., resumo)",
+          "url": "https://static.even3.com/anais/1027639.pdf",
+          "trecho": "encontrada em estuários, baías e manguezais",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6597147.pdf",
+          "trecho": "demersal species found in estuarine and marine habitats of tropical and subtropical regions at depths of up to 60 m",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Estuários, baías e manguezais são ambientes da pescada-gó no litoral do Pará.",
+          "resposta": "📚 Fonte: CEPNOR/ICMBio (Lelis et al., resumo)\nhttps://static.even3.com/anais/1027639.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 Estuários, baías e manguezais são ambientes da pescada-gó no litoral do Pará.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também vive no mar, perto do fundo, em profundidades de até 60 m.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também vive no mar, perto do fundo, em profundidades de até 60 m.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela também vive no mar, perto do fundo, em profundidades de até 60 m.\n\n📚 Fontes:\nCEPNOR/ICMBio (Lelis et al., resumo): https://static.even3.com/anais/1027639.pdf\nRevista de Biología Marina y Oceanografía (Cardoso et al., 2018): https://dialnet.unirioja.es/descarga/articulo/6597147.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-10",
+      "categoria": "conservacao",
+      "curto": "A pescada-gó não está ameaçada no Brasil, mas pesquisadores alertam que a pesca intensa pode reduzir suas populações.",
+      "longo": "O alerta é de um estudo do centro de pesquisa do ICMBio no Norte, que acompanhou desembarques em seis municípios do Pará entre 2014 e 2019 e pede monitoramento contínuo. A avaliação nacional, de 2012, é \"pouco preocupante\".",
+      "fontes": [
+        {
+          "titulo": "CEPNOR/ICMBio (Lelis et al., resumo)",
+          "url": "https://static.even3.com/anais/1027639.pdf",
+          "trecho": "Embora não esteja ameaçada, sua exploração intensa e a utilização variada de apetrechos de pesca podem impactar significativamente suas populações",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Macrodon ancylodon [...] LC",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "LC lido na cópia local da lista do SiBBr; ausência na Portaria 1.667/2026 conferida."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A pescada-gó não está ameaçada no Brasil, mas pesquisadores alertam que a pesca intensa pode reduzir suas populações.",
+          "resposta": "📚 Fonte: CEPNOR/ICMBio (Lelis et al., resumo)\nhttps://static.even3.com/anais/1027639.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 A pescada-gó não está ameaçada no Brasil, mas pesquisadores alertam que a pesca intensa pode reduzir suas populações.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta é de um estudo do centro de pesquisa do ICMBio no Norte, que acompanhou desembarques em seis municípios do Pará entre 2014 e 2019 e pede monitoramento contínuo. A avaliação nacional, de 2012, é \"pouco preocupante\".",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta é de um estudo do centro de pesquisa do ICMBio no Norte, que acompanhou desembarques em seis municípios do Pará entre 2014 e 2019 e pede monitoramento contínuo. A avaliação nacional, de 2012, é \"pouco preocupante\".\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O alerta é de um estudo do centro de pesquisa do ICMBio no Norte, que acompanhou desembarques em seis municípios do Pará entre 2014 e 2019 e pede monitoramento contínuo. A avaliação nacional, de 2012, é \"pouco preocupante\".\n\n📚 Fontes:\nCEPNOR/ICMBio (Lelis et al., resumo): https://static.even3.com/anais/1027639.pdf\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-11",
+      "categoria": "ciencia",
+      "curto": "Em 2003, o DNA de peixes da Venezuela à Argentina já indicava que havia duas espécies sob o nome da pescada-gó.",
+      "longo": "O estudo comparou dois genes e achou dois grupos bem separados. A confirmação, com medidas do corpo, saiu em 2010.",
+      "fontes": [
+        {
+          "titulo": "Genetics and Molecular Biology (Santos et al., 2003)",
+          "url": "https://www.repositorio.ufpa.br/bitstream/2011/2231/1/Artigo_GeneticDifferentiationMacrodon.pdf",
+          "trecho": "Our results clearly distinguished two genetically different groups which show nucleotide divergence and genetic structuring patterns that strongly suggest they may be different species",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em 2003, o DNA de peixes da Venezuela à Argentina já indicava que havia duas espécies sob o nome da pescada-gó.",
+          "resposta": "📚 Fonte: Genetics and Molecular Biology (Santos et al., 2003)\nhttps://www.repositorio.ufpa.br/bitstream/2011/2231/1/Artigo_GeneticDifferentiationMacrodon.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 Em 2003, o DNA de peixes da Venezuela à Argentina já indicava que havia duas espécies sob o nome da pescada-gó.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou dois genes e achou dois grupos bem separados. A confirmação, com medidas do corpo, saiu em 2010.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou dois genes e achou dois grupos bem separados. A confirmação, com medidas do corpo, saiu em 2010.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo comparou dois genes e achou dois grupos bem separados. A confirmação, com medidas do corpo, saiu em 2010.\n\n📚 Fontes:\nGenetics and Molecular Biology (Santos et al., 2003): https://www.repositorio.ufpa.br/bitstream/2011/2231/1/Artigo_GeneticDifferentiationMacrodon.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-12",
+      "categoria": "alimentacao",
+      "curto": "Com 4 a 6 cm, a pescada-gó come principalmente camarões jovens; acima de 6 cm, inclui filhotes de peixe.",
+      "longo": "Os dados são do estuário do rio Caeté, no Pará. Entre os peixes comidos estavam a espécie Stellifer rastrifer e jovens da própria espécie.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Zoologia (Camargo e Isaac, 2004)",
+          "url": "https://www.repositorio.ufpa.br/bitstream/2011/6196/1/Artigo_FoodCategoriesReconstruction.pdf",
+          "trecho": "fed preferentially on juvenile decapods of Sergestidae (Acetes americanus) and Penaeidae (Xiphopenaeus kroyeri)",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Revista Brasileira de Zoologia (Camargo e Isaac, 2004)",
+          "url": "https://www.repositorio.ufpa.br/bitstream/2011/6196/1/Artigo_FoodCategoriesReconstruction.pdf",
+          "trecho": "Above 6 cm standard length, diet of the younger specimens was complemented by fish juveniles",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Com 4 a 6 cm, a pescada-gó come principalmente camarões jovens; acima de 6 cm, inclui filhotes de peixe.",
+          "resposta": "📚 Fonte: Revista Brasileira de Zoologia (Camargo e Isaac, 2004)\nhttps://www.repositorio.ufpa.br/bitstream/2011/6196/1/Artigo_FoodCategoriesReconstruction.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 Com 4 a 6 cm, a pescada-gó come principalmente camarões jovens; acima de 6 cm, inclui filhotes de peixe.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dados são do estuário do rio Caeté, no Pará. Entre os peixes comidos estavam a espécie Stellifer rastrifer e jovens da própria espécie.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dados são do estuário do rio Caeté, no Pará. Entre os peixes comidos estavam a espécie Stellifer rastrifer e jovens da própria espécie.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os dados são do estuário do rio Caeté, no Pará. Entre os peixes comidos estavam a espécie Stellifer rastrifer e jovens da própria espécie.\n\n📚 Fontes:\nRevista Brasileira de Zoologia (Camargo e Isaac, 2004): https://www.repositorio.ufpa.br/bitstream/2011/6196/1/Artigo_FoodCategoriesReconstruction.pdf\nRevista Brasileira de Zoologia (Camargo e Isaac, 2004): https://www.repositorio.ufpa.br/bitstream/2011/6196/1/Artigo_FoodCategoriesReconstruction.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-13",
+      "categoria": "cultura",
+      "curto": "A pescada-gó foi o peixe mais desembarcado no Posto Fiscal de Bragança, no Pará, em 2008: 26% do volume.",
+      "longo": "Ela somou o dobro da segunda espécie mais vendida. A produção aumentou no período chuvoso.",
+      "fontes": [
+        {
+          "titulo": "Arquivos de Ciências do Mar (2012)",
+          "url": "https://labomar.ufc.br/wp-content/uploads/2017/02/acm-2012-45-1-10.pdf",
+          "trecho": "A pescada-gó foi a principal espécie descarregada no Posto Fiscal, sendo sua produção o dobro em relação à segunda mais comercializada",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A pescada-gó foi o peixe mais desembarcado no Posto Fiscal de Bragança, no Pará, em 2008: 26% do volume.",
+          "resposta": "📚 Fonte: Arquivos de Ciências do Mar (2012)\nhttps://labomar.ufc.br/wp-content/uploads/2017/02/acm-2012-45-1-10.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 A pescada-gó foi o peixe mais desembarcado no Posto Fiscal de Bragança, no Pará, em 2008: 26% do volume.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela somou o dobro da segunda espécie mais vendida. A produção aumentou no período chuvoso.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela somou o dobro da segunda espécie mais vendida. A produção aumentou no período chuvoso.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela somou o dobro da segunda espécie mais vendida. A produção aumentou no período chuvoso.\n\n📚 Fontes:\nArquivos de Ciências do Mar (2012): https://labomar.ufc.br/wp-content/uploads/2017/02/acm-2012-45-1-10.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-14",
+      "categoria": "habitat",
+      "curto": "A pescada-gó vive na costa atlântica da Venezuela até a Bahia.",
+      "longo": "Do Espírito Santo para o sul, o peixe parecido que aparece na pesca é Macrodon atricauda. Uma terceira espécie do gênero, M. mordax, vive no Pacífico.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Carvalho-Filho et al., 2010)",
+          "url": "https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf",
+          "trecho": "M. ancylodon occurs between Venezuela and the Brazilian state of Bahia",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Zootaxa (Carvalho-Filho et al., 2010)",
+          "url": "https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf",
+          "trecho": "the Pacific Macrodon mordax",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A pescada-gó vive na costa atlântica da Venezuela até a Bahia.",
+          "resposta": "📚 Fonte: Zootaxa (Carvalho-Filho et al., 2010)\nhttps://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 A pescada-gó vive na costa atlântica da Venezuela até a Bahia.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Do Espírito Santo para o sul, o peixe parecido que aparece na pesca é Macrodon atricauda. Uma terceira espécie do gênero, M. mordax, vive no Pacífico.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Do Espírito Santo para o sul, o peixe parecido que aparece na pesca é Macrodon atricauda. Uma terceira espécie do gênero, M. mordax, vive no Pacífico.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Do Espírito Santo para o sul, o peixe parecido que aparece na pesca é Macrodon atricauda. Uma terceira espécie do gênero, M. mordax, vive no Pacífico.\n\n📚 Fontes:\nZootaxa (Carvalho-Filho et al., 2010): https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf\nZootaxa (Carvalho-Filho et al., 2010): https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-15",
+      "categoria": "reproducao",
+      "curto": "Os ovários da pescada-gó mudam de cor: vão do rosa-claro, em repouso, ao amarelo vivo, quando estão maduros.",
+      "longo": "O amarelo vem dos óvulos cheios de vitelo, a reserva de alimento do embrião.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6597147.pdf",
+          "trecho": "with tones ranging from light-rose color",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6597147.pdf",
+          "trecho": "(resting period) to bright yellow (final maturity), due to the color of the yolk-filled oocytes",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os ovários da pescada-gó mudam de cor: vão do rosa-claro, em repouso, ao amarelo vivo, quando estão maduros.",
+          "resposta": "📚 Fonte: Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)\nhttps://dialnet.unirioja.es/descarga/articulo/6597147.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 Os ovários da pescada-gó mudam de cor: vão do rosa-claro, em repouso, ao amarelo vivo, quando estão maduros.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O amarelo vem dos óvulos cheios de vitelo, a reserva de alimento do embrião.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O amarelo vem dos óvulos cheios de vitelo, a reserva de alimento do embrião.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O amarelo vem dos óvulos cheios de vitelo, a reserva de alimento do embrião.\n\n📚 Fontes:\nRevista de Biología Marina y Oceanografía (Cardoso et al., 2018): https://dialnet.unirioja.es/descarga/articulo/6597147.pdf\nRevista de Biología Marina y Oceanografía (Cardoso et al., 2018): https://dialnet.unirioja.es/descarga/articulo/6597147.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-16",
+      "categoria": "conservacao",
+      "curto": "Ainda não existe plano de gestão publicado para a pesca da pescada-gó, segundo auditoria da Oceana.",
+      "longo": "A Auditoria da Pesca 2024 também não encontrou, em avaliações recentes, um limite de captura calculado para a espécie.",
+      "fontes": [
+        {
+          "titulo": "Oceana – Auditoria da Pesca 2024",
+          "url": "https://brasil.oceana.org/wp-content/uploads/sites/23/2025/08/Auditoria-da-Pesca-2024-Apendice2-Final.pdf",
+          "trecho": "Não existem Planos de Gestão publicados para o estoque de Macrodon ancylodon",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Oceana – Auditoria da Pesca 2024",
+          "url": "https://brasil.oceana.org/wp-content/uploads/sites/23/2025/08/Auditoria-da-Pesca-2024-Apendice2-Final.pdf",
+          "trecho": "que tenham calculado pontos de referência e um limite de captura",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ainda não existe plano de gestão publicado para a pesca da pescada-gó, segundo auditoria da Oceana.",
+          "resposta": "📚 Fonte: Oceana – Auditoria da Pesca 2024\nhttps://brasil.oceana.org/wp-content/uploads/sites/23/2025/08/Auditoria-da-Pesca-2024-Apendice2-Final.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 Ainda não existe plano de gestão publicado para a pesca da pescada-gó, segundo auditoria da Oceana.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A Auditoria da Pesca 2024 também não encontrou, em avaliações recentes, um limite de captura calculado para a espécie.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A Auditoria da Pesca 2024 também não encontrou, em avaliações recentes, um limite de captura calculado para a espécie.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A Auditoria da Pesca 2024 também não encontrou, em avaliações recentes, um limite de captura calculado para a espécie.\n\n📚 Fontes:\nOceana – Auditoria da Pesca 2024: https://brasil.oceana.org/wp-content/uploads/sites/23/2025/08/Auditoria-da-Pesca-2024-Apendice2-Final.pdf\nOceana – Auditoria da Pesca 2024: https://brasil.oceana.org/wp-content/uploads/sites/23/2025/08/Auditoria-da-Pesca-2024-Apendice2-Final.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-17",
+      "categoria": "aparencia",
+      "curto": "Contar escamas ajuda a reconhecer a pescada-gó: a linha lateral dela tem de 66 a 78 escamas com poros.",
+      "longo": "Na parente do sul, Macrodon atricauda, são de 49 a 63. A linha lateral é a fileira de escamas perfuradas que percorre o lado do corpo.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Carvalho-Filho et al., 2010)",
+          "url": "https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf",
+          "trecho": "lateral line pored scales 49 to 63 (compared to 66–78 in M. ancylodon)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Contar escamas ajuda a reconhecer a pescada-gó: a linha lateral dela tem de 66 a 78 escamas com poros.",
+          "resposta": "📚 Fonte: Zootaxa (Carvalho-Filho et al., 2010)\nhttps://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 Contar escamas ajuda a reconhecer a pescada-gó: a linha lateral dela tem de 66 a 78 escamas com poros.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na parente do sul, Macrodon atricauda, são de 49 a 63. A linha lateral é a fileira de escamas perfuradas que percorre o lado do corpo.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na parente do sul, Macrodon atricauda, são de 49 a 63. A linha lateral é a fileira de escamas perfuradas que percorre o lado do corpo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na parente do sul, Macrodon atricauda, são de 49 a 63. A linha lateral é a fileira de escamas perfuradas que percorre o lado do corpo.\n\n📚 Fontes:\nZootaxa (Carvalho-Filho et al., 2010): https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-18",
+      "categoria": "reproducao",
+      "curto": "No Maranhão, os machos de pescada-gó amadurecem com cerca de 20 cm, e as fêmeas, com cerca de 22 cm.",
+      "longo": "A medida indica o tamanho em que metade dos peixes já pode se reproduzir. O estudo foi feito em Raposa, com 240 exemplares.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6597147.pdf",
+          "trecho": "20.30 cm for males, 22.14 cm for females",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6597147.pdf",
+          "trecho": "The size of M. ancylodon at which 50% of the population reached sexual maturity",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Maranhão, os machos de pescada-gó amadurecem com cerca de 20 cm, e as fêmeas, com cerca de 22 cm.",
+          "resposta": "📚 Fonte: Revista de Biología Marina y Oceanografía (Cardoso et al., 2018)\nhttps://dialnet.unirioja.es/descarga/articulo/6597147.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 No Maranhão, os machos de pescada-gó amadurecem com cerca de 20 cm, e as fêmeas, com cerca de 22 cm.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida indica o tamanho em que metade dos peixes já pode se reproduzir. O estudo foi feito em Raposa, com 240 exemplares.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida indica o tamanho em que metade dos peixes já pode se reproduzir. O estudo foi feito em Raposa, com 240 exemplares.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida indica o tamanho em que metade dos peixes já pode se reproduzir. O estudo foi feito em Raposa, com 240 exemplares.\n\n📚 Fontes:\nRevista de Biología Marina y Oceanografía (Cardoso et al., 2018): https://dialnet.unirioja.es/descarga/articulo/6597147.pdf\nRevista de Biología Marina y Oceanografía (Cardoso et al., 2018): https://dialnet.unirioja.es/descarga/articulo/6597147.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-19",
+      "categoria": "cultura",
+      "curto": "No arrasto industrial perto da foz do Amazonas, a pescada-gó foi o peixe mais abundante em todas as estações.",
+      "longo": "Ela representou 79,7% das capturas acompanhadas por observadores a bordo em 2013 e 2014. No total, foram 115 toneladas de peixe, de 22 espécies.",
+      "fontes": [
+        {
+          "titulo": "Ocean and Coastal Research (Lima et al., 2021)",
+          "url": "https://revistas.usp.br/ocr/article/view/199405",
+          "trecho": "Kingfish (Macrodon ancylodon) was the most abundant fish in all seasons (79.7%)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No arrasto industrial perto da foz do Amazonas, a pescada-gó foi o peixe mais abundante em todas as estações.",
+          "resposta": "📚 Fonte: Ocean and Coastal Research (Lima et al., 2021)\nhttps://revistas.usp.br/ocr/article/view/199405\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 No arrasto industrial perto da foz do Amazonas, a pescada-gó foi o peixe mais abundante em todas as estações.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela representou 79,7% das capturas acompanhadas por observadores a bordo em 2013 e 2014. No total, foram 115 toneladas de peixe, de 22 espécies.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela representou 79,7% das capturas acompanhadas por observadores a bordo em 2013 e 2014. No total, foram 115 toneladas de peixe, de 22 espécies.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela representou 79,7% das capturas acompanhadas por observadores a bordo em 2013 e 2014. No total, foram 115 toneladas de peixe, de 22 espécies.\n\n📚 Fontes:\nOcean and Coastal Research (Lima et al., 2021): https://revistas.usp.br/ocr/article/view/199405\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "pescada-go-20",
+      "categoria": "conservacao",
+      "curto": "Entre 1997 e 2000, a pesca da pescada-gó no Pará e no Maranhão já estava no limite ou acima dele.",
+      "longo": "A conclusão é de avaliações citadas no estudo de 2010 que separou as duas espécies do gênero no Atlântico. Os autores defendem que cada uma tenha seu próprio manejo.",
+      "fontes": [
+        {
+          "titulo": "Zootaxa (Carvalho-Filho et al., 2010)",
+          "url": "https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf",
+          "trecho": "in Pará and Maranhão, Brazil's north coast, indicate that the species is overexploited or in the maximum limit of exploitation",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Zootaxa (Carvalho-Filho et al., 2010)",
+          "url": "https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf",
+          "trecho": "should be managed as distinct units",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho conferido no texto da fonte aberta em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66391226/large.jpeg",
+          "alt": "Vários peixes prateados sobre gelo picado. O do centro, de corpo alongado, está com a boca entreaberta, e outro, à direita, tem a cauda amarelada.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/41840207"
+        },
+        "bluesky": {
+          "principal": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre 1997 e 2000, a pesca da pescada-gó no Pará e no Maranhão já estava no limite ou acima dele.",
+          "resposta": "📚 Fonte: Zootaxa (Carvalho-Filho et al., 2010)\nhttps://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/620343\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Pescada-gó (Macrodon ancylodon)\n\n💡 Entre 1997 e 2000, a pesca da pescada-gó no Pará e no Maranhão já estava no limite ou acima dele.",
+        "threads": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de avaliações citadas no estudo de 2010 que separou as duas espécies do gênero no Atlântico. Os autores defendem que cada uma tenha seu próprio manejo.",
+        "mastodon": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de avaliações citadas no estudo de 2010 que separou as duas espécies do gênero no Atlântico. Os autores defendem que cada uma tenha seu próprio manejo.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Pescada-gó\n🔬 Macrodon ancylodon\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A conclusão é de avaliações citadas no estudo de 2010 que separou as duas espécies do gênero no Atlântico. Os autores defendem que cada uma tenha seu próprio manejo.\n\n📚 Fontes:\nZootaxa (Carvalho-Filho et al., 2010): https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf\nZootaxa (Carvalho-Filho et al., 2010): https://www.mapress.com/zootaxa/2010/f/zt02519p058.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 620343,
+  "ids": {
+    "jbrj": "47677",
+    "inaturalist": 620343,
+    "wikidata": "Q1424611"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 109.6,
+        "unidade": "g",
+        "nota": "maior peso publicado",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 53,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 7,
+        "unidade": "anos",
+        "nota": "idade máxima observada numa população (tabela popchar; southern coast)",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "demersal (junto ao fundo)",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

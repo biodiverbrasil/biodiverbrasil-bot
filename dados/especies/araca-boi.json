@@ -1,0 +1,705 @@
+{
+  "id": "araca-boi",
+  "nome": "araçá-boi",
+  "artigo": "o",
+  "cientifico": "Eugenia stipitata",
+  "grupo": "arvore",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "arazá"
+  ],
+  "biomas": [
+    "Amazônia"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA nº 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional da flora ameaçada (Portaria GM/MMA 1.783/2026, conferida no texto extraído; outras Eugenia aparecem) e não achei avaliação do CNCFlora: por isso NE. Bioma e endemismo pelo web service do JBRJ (FB24015, nome aceito, nativa, não endêmica; RO, PA, AM, AC e MT; terra firme e várzea). 'Arazá' é o nome em espanhol (Colômbia e países vizinhos). Pode ser arbusto ou árvore."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511179328/large.jpg",
+      "autor": "Enrique Salazar",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/284436795",
+      "largura": 2048,
+      "altura": 1152,
+      "descricao": "Mão segurando um araçá-boi maduro, redondo e amarelo, com folhas verdes ao fundo."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600139347/large.jpg",
+      "autor": "Marcio Santos Ferreira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/330895752",
+      "largura": 923,
+      "altura": 2048,
+      "descricao": "Ramo de araçá-boi com folhas verdes de nervuras marcadas, folhas novas alaranjadas e pequenas flores brancas."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "araca-boi-01",
+      "categoria": "reproducao",
+      "curto": "Uma única semente de araçá-boi pode ser cortada em vários pedaços, e cada um pode virar uma muda.",
+      "longo": "Pesquisadores consideram isso incomum. Por causa dessa capacidade, eles indicam a semente como modelo para estudar como sementes reagem ao estresse.",
+      "fontes": [
+        {
+          "titulo": "Plant Biology (Calvi et al., 2017)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27094237/",
+          "trecho": "one seed can be cut into several parts, each of which can germinate and develop into seedlings",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511179328/large.jpg",
+          "alt": "Mão segurando um araçá-boi maduro, redondo e amarelo, com folhas verdes ao fundo.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284436795"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Uma única semente de araçá-boi pode ser cortada em vários pedaços, e cada um pode virar uma muda.",
+          "resposta": "📚 Fonte: Plant Biology (Calvi et al., 2017)\nhttps://pubmed.ncbi.nlm.nih.gov/27094237/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 Uma única semente de araçá-boi pode ser cortada em vários pedaços, e cada um pode virar uma muda.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Pesquisadores consideram isso incomum. Por causa dessa capacidade, eles indicam a semente como modelo para estudar como sementes reagem ao estresse.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Pesquisadores consideram isso incomum. Por causa dessa capacidade, eles indicam a semente como modelo para estudar como sementes reagem ao estresse.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Pesquisadores consideram isso incomum. Por causa dessa capacidade, eles indicam a semente como modelo para estudar como sementes reagem ao estresse.\n\n📚 Fontes:\nPlant Biology (Calvi et al., 2017): https://pubmed.ncbi.nlm.nih.gov/27094237/\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-02",
+      "categoria": "ciencia",
+      "curto": "Sementes de araçá-boi passaram um ano debaixo d’água, e 96% delas germinaram.",
+      "longo": "Isso ocorreu sob 26 centímetros de água. Sob 6 centímetros, foram 87%. As mudas cresciam diferentes submersas, mas voltavam ao normal quando iam para o viveiro.",
+      "fontes": [
+        {
+          "titulo": "Seed Science Research (Cambridge)",
+          "url": "https://www.cambridge.org/core/journals/seed-science-research/article/exceptional-flooding-tolerance-in-the-totipotent-recalcitrant-seeds-of-eugenia-stipitata/BF0E93FE340A3F6181B9437EBE751D81",
+          "trecho": "After 1 year, 87 and 96% total germination was reached when seeds were submerged under a water column of 6 cm [...] and 26 cm",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600139347/large.jpg",
+          "alt": "Ramo de araçá-boi com folhas verdes de nervuras marcadas, folhas novas alaranjadas e pequenas flores brancas.\n\nFoto: Marcio Santos Ferreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330895752"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Sementes de araçá-boi passaram um ano debaixo d’água, e 96% delas germinaram.",
+          "resposta": "📚 Fonte: Seed Science Research (Cambridge)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Marcio Santos Ferreira (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 Sementes de araçá-boi passaram um ano debaixo d’água, e 96% delas germinaram.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Isso ocorreu sob 26 centímetros de água. Sob 6 centímetros, foram 87%. As mudas cresciam diferentes submersas, mas voltavam ao normal quando iam para o viveiro.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Isso ocorreu sob 26 centímetros de água. Sob 6 centímetros, foram 87%. As mudas cresciam diferentes submersas, mas voltavam ao normal quando iam para o viveiro.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Isso ocorreu sob 26 centímetros de água. Sob 6 centímetros, foram 87%. As mudas cresciam diferentes submersas, mas voltavam ao normal quando iam para o viveiro.\n\n📚 Fontes:\nSeed Science Research (Cambridge): https://www.cambridge.org/core/journals/seed-science-research/article/exceptional-flooding-tolerance-in-the-totipotent-recalcitrant-seeds-of-eugenia-stipitata/BF0E93FE340A3F6181B9437EBE751D81\n📷 Marcio Santos Ferreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-03",
+      "categoria": "cultura",
+      "curto": "O araçá-boi é tão ácido que quase ninguém come a fruta pura: ela vai para o suco.",
+      "longo": "Também se faz geleia. Só que cozinhar demais destrói o aroma e o sabor.",
+      "fontes": [
+        {
+          "titulo": "World Agroforestry (ICRAF)",
+          "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF",
+          "trecho": "because of its strong acidity it is not eaten directly but is popular as a strong or weak juice",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha do ICRAF lida inteira. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511179328/large.jpg",
+          "alt": "Mão segurando um araçá-boi maduro, redondo e amarelo, com folhas verdes ao fundo.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284436795"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O araçá-boi é tão ácido que quase ninguém come a fruta pura: ela vai para o suco.",
+          "resposta": "📚 Fonte: World Agroforestry (ICRAF)\nhttps://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 O araçá-boi é tão ácido que quase ninguém come a fruta pura: ela vai para o suco.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Também se faz geleia. Só que cozinhar demais destrói o aroma e o sabor.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Também se faz geleia. Só que cozinhar demais destrói o aroma e o sabor.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Também se faz geleia. Só que cozinhar demais destrói o aroma e o sabor.\n\n📚 Fontes:\nWorld Agroforestry (ICRAF): https://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-04",
+      "categoria": "curiosidade",
+      "curto": "As flores do araçá-boi se abrem às 4 da manhã e duram cerca de um dia.",
+      "longo": "Ao abrir, elas soltam um aroma doce. O botão leva até 15 dias para virar flor.",
+      "fontes": [
+        {
+          "titulo": "Plants (revisão do INPA, 2026)",
+          "url": "https://bionorte.org.br/uploads/2026/p41/F470072554910.pdf",
+          "trecho": "Flowers emit sweet aromas at opening (attributed to aromatic terpenes), commencing at 4 A.M.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção de fenologia da revisão lida."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600139347/large.jpg",
+          "alt": "Ramo de araçá-boi com folhas verdes de nervuras marcadas, folhas novas alaranjadas e pequenas flores brancas.\n\nFoto: Marcio Santos Ferreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330895752"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 As flores do araçá-boi se abrem às 4 da manhã e duram cerca de um dia.",
+          "resposta": "📚 Fonte: Plants (revisão do INPA, 2026)\nhttps://bionorte.org.br/uploads/2026/p41/F470072554910.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Marcio Santos Ferreira (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 As flores do araçá-boi se abrem às 4 da manhã e duram cerca de um dia.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Ao abrir, elas soltam um aroma doce. O botão leva até 15 dias para virar flor.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Ao abrir, elas soltam um aroma doce. O botão leva até 15 dias para virar flor.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Ao abrir, elas soltam um aroma doce. O botão leva até 15 dias para virar flor.\n\n📚 Fontes:\nPlants (revisão do INPA, 2026): https://bionorte.org.br/uploads/2026/p41/F470072554910.pdf\n📷 Marcio Santos Ferreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-05",
+      "categoria": "reproducao",
+      "curto": "Depois que a primeira muda é retirada, a semente do araçá-boi pode dar outra.",
+      "longo": "Num experimento, sementes replantadas produziram uma segunda muda normal em até nove meses.",
+      "fontes": [
+        {
+          "titulo": "Seed Science Research (Cambridge)",
+          "url": "https://www.cambridge.org/core/journals/seed-science-research/article/exceptional-flooding-tolerance-in-the-totipotent-recalcitrant-seeds-of-eugenia-stipitata/BF0E93FE340A3F6181B9437EBE751D81",
+          "trecho": "when seedlings were detached from the seeds, the ‘resown’ seeds produced a second, normal seedling within 9 months",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511179328/large.jpg",
+          "alt": "Mão segurando um araçá-boi maduro, redondo e amarelo, com folhas verdes ao fundo.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284436795"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Depois que a primeira muda é retirada, a semente do araçá-boi pode dar outra.",
+          "resposta": "📚 Fonte: Seed Science Research (Cambridge)\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 Depois que a primeira muda é retirada, a semente do araçá-boi pode dar outra.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Num experimento, sementes replantadas produziram uma segunda muda normal em até nove meses.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Num experimento, sementes replantadas produziram uma segunda muda normal em até nove meses.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Num experimento, sementes replantadas produziram uma segunda muda normal em até nove meses.\n\n📚 Fontes:\nSeed Science Research (Cambridge): https://www.cambridge.org/core/journals/seed-science-research/article/exceptional-flooding-tolerance-in-the-totipotent-recalcitrant-seeds-of-eugenia-stipitata/BF0E93FE340A3F6181B9437EBE751D81\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-06",
+      "categoria": "papel-ecologico",
+      "curto": "As abelhas são as principais polinizadoras do araçá-boi.",
+      "longo": "Entre as visitantes registradas estão a abelha-de-mel, abelhas-das-orquídeas do gênero Eulaema e abelhas sem ferrão do gênero Melipona.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (1988)",
+          "url": "https://www.scielo.br/j/aa/a/4zqW4hbJB734sWRGxbDx4CL/?lang=pt",
+          "trecho": "Os polinizadores principais são as abelhas.",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Plants (revisão do INPA, 2026)",
+          "url": "https://bionorte.org.br/uploads/2026/p41/F470072554910.pdf",
+          "trecho": "E. stipitata has been recorded in Apis mellifera, Eulaema mocsaryi, E. bombiformis, Melipona lateralis, Megalopta sp., and Melipona pseudocentris",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo da Acta Amazonica e trecho da revisão lidos. A ficha do ICRAF cita morcegos; preferi os estudos da Amazônia. | validador: conferido na fonte (atômico); só pelo resumo do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600139347/large.jpg",
+          "alt": "Ramo de araçá-boi com folhas verdes de nervuras marcadas, folhas novas alaranjadas e pequenas flores brancas.\n\nFoto: Marcio Santos Ferreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330895752"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 As abelhas são as principais polinizadoras do araçá-boi.",
+          "resposta": "📚 Fonte: Acta Amazonica (1988)\nhttps://www.scielo.br/j/aa/a/4zqW4hbJB734sWRGxbDx4CL/?lang=pt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Marcio Santos Ferreira (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 As abelhas são as principais polinizadoras do araçá-boi.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Entre as visitantes registradas estão a abelha-de-mel, abelhas-das-orquídeas do gênero Eulaema e abelhas sem ferrão do gênero Melipona.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Entre as visitantes registradas estão a abelha-de-mel, abelhas-das-orquídeas do gênero Eulaema e abelhas sem ferrão do gênero Melipona.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Entre as visitantes registradas estão a abelha-de-mel, abelhas-das-orquídeas do gênero Eulaema e abelhas sem ferrão do gênero Melipona.\n\n📚 Fontes:\nActa Amazonica (1988): https://www.scielo.br/j/aa/a/4zqW4hbJB734sWRGxbDx4CL/?lang=pt\nPlants (revisão do INPA, 2026): https://bionorte.org.br/uploads/2026/p41/F470072554910.pdf\n📷 Marcio Santos Ferreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-07",
+      "categoria": "conservacao",
+      "curto": "O araçá-boi é bem conhecido na Amazônia, mas não tem banco para guardar sua diversidade genética.",
+      "longo": "O alerta é de uma revisão de 2026, que comparou oito espécies do gênero. O araçá-boi era a que tinha menos registros.",
+      "fontes": [
+        {
+          "titulo": "Plants (revisão do INPA, 2026)",
+          "url": "https://bionorte.org.br/uploads/2026/p41/F470072554910.pdf",
+          "trecho": "E. stipitata is one of the best-known species among Amazonian populations, yet it has the fewest records [...] No germplasm banks for these species exist in the Amazon",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Trecho sem o número da referência [20]. A revisão diz 'Amazon or South America'."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511179328/large.jpg",
+          "alt": "Mão segurando um araçá-boi maduro, redondo e amarelo, com folhas verdes ao fundo.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284436795"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O araçá-boi é bem conhecido na Amazônia, mas não tem banco para guardar sua diversidade genética.",
+          "resposta": "📚 Fonte: Plants (revisão do INPA, 2026)\nhttps://bionorte.org.br/uploads/2026/p41/F470072554910.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 O araçá-boi é bem conhecido na Amazônia, mas não tem banco para guardar sua diversidade genética.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O alerta é de uma revisão de 2026, que comparou oito espécies do gênero. O araçá-boi era a que tinha menos registros.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O alerta é de uma revisão de 2026, que comparou oito espécies do gênero. O araçá-boi era a que tinha menos registros.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O alerta é de uma revisão de 2026, que comparou oito espécies do gênero. O araçá-boi era a que tinha menos registros.\n\n📚 Fontes:\nPlants (revisão do INPA, 2026): https://bionorte.org.br/uploads/2026/p41/F470072554910.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-08",
+      "categoria": "aparencia",
+      "curto": "O araçá-boi maduro é amarelo, tem casca fina e aveludada e pode pesar até 750 gramas.",
+      "longo": "Antes, a fruta é verde-clara. A polpa suculenta chega a 60% do peso, e há cerca de 12 sementes em cada uma.",
+      "fontes": [
+        {
+          "titulo": "World Agroforestry (ICRAF)",
+          "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF",
+          "trecho": "weighing 50-750 g, light green at first, turning pale or orange yellow when ripe, soft, with a thin, velvety skin",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha do ICRAF lida inteira."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600139347/large.jpg",
+          "alt": "Ramo de araçá-boi com folhas verdes de nervuras marcadas, folhas novas alaranjadas e pequenas flores brancas.\n\nFoto: Marcio Santos Ferreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330895752"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O araçá-boi maduro é amarelo, tem casca fina e aveludada e pode pesar até 750 gramas.",
+          "resposta": "📚 Fonte: World Agroforestry (ICRAF)\nhttps://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Marcio Santos Ferreira (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 O araçá-boi maduro é amarelo, tem casca fina e aveludada e pode pesar até 750 gramas.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Antes, a fruta é verde-clara. A polpa suculenta chega a 60% do peso, e há cerca de 12 sementes em cada uma.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Antes, a fruta é verde-clara. A polpa suculenta chega a 60% do peso, e há cerca de 12 sementes em cada uma.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Antes, a fruta é verde-clara. A polpa suculenta chega a 60% do peso, e há cerca de 12 sementes em cada uma.\n\n📚 Fontes:\nWorld Agroforestry (ICRAF): https://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF\n📷 Marcio Santos Ferreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-09",
+      "categoria": "habitat",
+      "curto": "O araçá-boi vive na Amazônia, tanto na terra firme quanto na várzea, que alaga.",
+      "longo": "No Brasil, há registros no Acre, no Amazonas, em Mato Grosso, no Pará e em Rondônia. Ele também existe em outros países.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil (Mazine et al.)",
+          "url": "https://floradobrasil.jbrj.gov.br/FB24015",
+          "trecho": "\"endemism\":\"Não endemica\"",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "World Agroforestry (ICRAF)",
+          "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF",
+          "trecho": "Native range [...] Bolivia, Brazil, Colombia, Peru",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resposta do web service do JBRJ (FB24015): Amazônia; terra firme e várzea; RO, PA, AM, AC, MT. | validador: conferido na fonte (atômico); JBRJ fora do ar, conferido no cache local"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511179328/large.jpg",
+          "alt": "Mão segurando um araçá-boi maduro, redondo e amarelo, com folhas verdes ao fundo.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284436795"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O araçá-boi vive na Amazônia, tanto na terra firme quanto na várzea, que alaga.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil (Mazine et al.)\nhttps://floradobrasil.jbrj.gov.br/FB24015\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 O araçá-boi vive na Amazônia, tanto na terra firme quanto na várzea, que alaga.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 No Brasil, há registros no Acre, no Amazonas, em Mato Grosso, no Pará e em Rondônia. Ele também existe em outros países.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 No Brasil, há registros no Acre, no Amazonas, em Mato Grosso, no Pará e em Rondônia. Ele também existe em outros países.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 No Brasil, há registros no Acre, no Amazonas, em Mato Grosso, no Pará e em Rondônia. Ele também existe em outros países.\n\n📚 Fontes:\nFlora e Funga do Brasil (Mazine et al.): https://floradobrasil.jbrj.gov.br/FB24015\nWorld Agroforestry (ICRAF): https://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-10",
+      "categoria": "ciencia",
+      "curto": "A casca do araçá-boi tem cerca de três vezes mais carotenoides que a polpa.",
+      "longo": "Carotenoides são pigmentos. O resultado é de frutas da Colômbia, onde a espécie se chama arazá.",
+      "fontes": [
+        {
+          "titulo": "J. Agric. Food Chem. (Garzón et al., 2012)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22519635/",
+          "trecho": "The total carotenoid content was significantly higher in the peel (2484 ± 421 μg/100 g FW) than in the pulp (806 ± 348 μg/100 g FW)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600139347/large.jpg",
+          "alt": "Ramo de araçá-boi com folhas verdes de nervuras marcadas, folhas novas alaranjadas e pequenas flores brancas.\n\nFoto: Marcio Santos Ferreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330895752"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 A casca do araçá-boi tem cerca de três vezes mais carotenoides que a polpa.",
+          "resposta": "📚 Fonte: J. Agric. Food Chem. (Garzón et al., 2012)\nhttps://pubmed.ncbi.nlm.nih.gov/22519635/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Marcio Santos Ferreira (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 A casca do araçá-boi tem cerca de três vezes mais carotenoides que a polpa.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Carotenoides são pigmentos. O resultado é de frutas da Colômbia, onde a espécie se chama arazá.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Carotenoides são pigmentos. O resultado é de frutas da Colômbia, onde a espécie se chama arazá.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Carotenoides são pigmentos. O resultado é de frutas da Colômbia, onde a espécie se chama arazá.\n\n📚 Fontes:\nJ. Agric. Food Chem. (Garzón et al., 2012): https://pubmed.ncbi.nlm.nih.gov/22519635/\n📷 Marcio Santos Ferreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-11",
+      "categoria": "reproducao",
+      "curto": "A semente do araçá-boi não pode esperar: depois de seca, perde rápido a capacidade de germinar.",
+      "longo": "Num teste, 98% das sementes plantadas um dia após secar germinaram. Das guardadas por 16 dias sem refrigeração, nenhuma vingou.",
+      "fontes": [
+        {
+          "titulo": "Embrapa Amapá (2000)",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/346661/1/AP2000Efeitossemeiometodosconservacaogerminacaosementesaracaboi.pdf",
+          "trecho": "A semente do araçá-boi é do tipo recalcitrante [...] ou seja, diminui rapidamente sua viabilidade e germinação",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tabela aos oito meses: 98,33% e 0%. Experimento da Embrapa Amapá com o CATIE (Costa Rica)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511179328/large.jpg",
+          "alt": "Mão segurando um araçá-boi maduro, redondo e amarelo, com folhas verdes ao fundo.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284436795"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 A semente do araçá-boi não pode esperar: depois de seca, perde rápido a capacidade de germinar.",
+          "resposta": "📚 Fonte: Embrapa Amapá (2000)\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/346661/1/AP2000Efeitossemeiometodosconservacaogerminacaosementesaracaboi.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 A semente do araçá-boi não pode esperar: depois de seca, perde rápido a capacidade de germinar.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Num teste, 98% das sementes plantadas um dia após secar germinaram. Das guardadas por 16 dias sem refrigeração, nenhuma vingou.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Num teste, 98% das sementes plantadas um dia após secar germinaram. Das guardadas por 16 dias sem refrigeração, nenhuma vingou.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Num teste, 98% das sementes plantadas um dia após secar germinaram. Das guardadas por 16 dias sem refrigeração, nenhuma vingou.\n\n📚 Fontes:\nEmbrapa Amapá (2000): https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/346661/1/AP2000Efeitossemeiometodosconservacaogerminacaosementesaracaboi.pdf\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-12",
+      "categoria": "cultura",
+      "curto": "O araçá-boi dos quintais pode ser resultado de domesticação, sugerem pesquisadores.",
+      "longo": "Há pelo menos duas subespécies na Amazônia ocidental. A cultivada nos quintais tem muitas sementes, de 6 a 15 por fruta.",
+      "fontes": [
+        {
+          "titulo": "Plants (revisão do INPA, 2026)",
+          "url": "https://bionorte.org.br/uploads/2026/p41/F470072554910.pdf",
+          "trecho": "this subspecies is the type cultivated in home gardens [...] suggesting that the possible origin of this subspecies is domestication",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Seção de domesticação da revisão lida."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600139347/large.jpg",
+          "alt": "Ramo de araçá-boi com folhas verdes de nervuras marcadas, folhas novas alaranjadas e pequenas flores brancas.\n\nFoto: Marcio Santos Ferreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330895752"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O araçá-boi dos quintais pode ser resultado de domesticação, sugerem pesquisadores.",
+          "resposta": "📚 Fonte: Plants (revisão do INPA, 2026)\nhttps://bionorte.org.br/uploads/2026/p41/F470072554910.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Marcio Santos Ferreira (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 O araçá-boi dos quintais pode ser resultado de domesticação, sugerem pesquisadores.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Há pelo menos duas subespécies na Amazônia ocidental. A cultivada nos quintais tem muitas sementes, de 6 a 15 por fruta.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Há pelo menos duas subespécies na Amazônia ocidental. A cultivada nos quintais tem muitas sementes, de 6 a 15 por fruta.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Há pelo menos duas subespécies na Amazônia ocidental. A cultivada nos quintais tem muitas sementes, de 6 a 15 por fruta.\n\n📚 Fontes:\nPlants (revisão do INPA, 2026): https://bionorte.org.br/uploads/2026/p41/F470072554910.pdf\n📷 Marcio Santos Ferreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-13",
+      "categoria": "aparencia",
+      "curto": "Cada flor do araçá-boi tem cerca de 70 estames e só cinco pétalas brancas.",
+      "longo": "As pétalas medem de 7 a 10 milímetros. Os estames são as partes da flor que produzem o pólen.",
+      "fontes": [
+        {
+          "titulo": "World Agroforestry (ICRAF)",
+          "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF",
+          "trecho": "petals 5, white, obovate, 7-10 mm long, 4 mm wide, ciliate; stamens about 70",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha do ICRAF lida inteira."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511179328/large.jpg",
+          "alt": "Mão segurando um araçá-boi maduro, redondo e amarelo, com folhas verdes ao fundo.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284436795"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Cada flor do araçá-boi tem cerca de 70 estames e só cinco pétalas brancas.",
+          "resposta": "📚 Fonte: World Agroforestry (ICRAF)\nhttps://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 Cada flor do araçá-boi tem cerca de 70 estames e só cinco pétalas brancas.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 As pétalas medem de 7 a 10 milímetros. Os estames são as partes da flor que produzem o pólen.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 As pétalas medem de 7 a 10 milímetros. Os estames são as partes da flor que produzem o pólen.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 As pétalas medem de 7 a 10 milímetros. Os estames são as partes da flor que produzem o pólen.\n\n📚 Fontes:\nWorld Agroforestry (ICRAF): https://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-14",
+      "categoria": "ciencia",
+      "curto": "Em laboratório, o óleo das folhas do araçá-boi matou todas as larvas do mosquito da dengue em 24 horas.",
+      "longo": "O estudo é da Universidade Federal de Pernambuco. Para os autores, o óleo pode ser uma alternativa natural no controle do Aedes aegypti.",
+      "fontes": [
+        {
+          "titulo": "Parasitology International (2024)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37884077/",
+          "trecho": "exhibited larvicidal action, resulting in 100% larval mortality after 24 h",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600139347/large.jpg",
+          "alt": "Ramo de araçá-boi com folhas verdes de nervuras marcadas, folhas novas alaranjadas e pequenas flores brancas.\n\nFoto: Marcio Santos Ferreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330895752"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Em laboratório, o óleo das folhas do araçá-boi matou todas as larvas do mosquito da dengue em 24 horas.",
+          "resposta": "📚 Fonte: Parasitology International (2024)\nhttps://pubmed.ncbi.nlm.nih.gov/37884077/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Marcio Santos Ferreira (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 Em laboratório, o óleo das folhas do araçá-boi matou todas as larvas do mosquito da dengue em 24 horas.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O estudo é da Universidade Federal de Pernambuco. Para os autores, o óleo pode ser uma alternativa natural no controle do Aedes aegypti.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O estudo é da Universidade Federal de Pernambuco. Para os autores, o óleo pode ser uma alternativa natural no controle do Aedes aegypti.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O estudo é da Universidade Federal de Pernambuco. Para os autores, o óleo pode ser uma alternativa natural no controle do Aedes aegypti.\n\n📚 Fontes:\nParasitology International (2024): https://pubmed.ncbi.nlm.nih.gov/37884077/\n📷 Marcio Santos Ferreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-15",
+      "categoria": "curiosidade",
+      "curto": "O nome Eugenia, do gênero do araçá-boi, homenageia um príncipe: Eugênio de Saboia.",
+      "longo": "Ele viveu de 1663 a 1736, foi general austríaco e apoiava a arte, a ciência e a literatura.",
+      "fontes": [
+        {
+          "titulo": "World Agroforestry (ICRAF)",
+          "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF",
+          "trecho": "The genus was named after Francois Eugene, Prince of Savoy (1663-1736), an Austrian general",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Ficha do ICRAF lida inteira."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511179328/large.jpg",
+          "alt": "Mão segurando um araçá-boi maduro, redondo e amarelo, com folhas verdes ao fundo.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284436795"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O nome Eugenia, do gênero do araçá-boi, homenageia um príncipe: Eugênio de Saboia.",
+          "resposta": "📚 Fonte: World Agroforestry (ICRAF)\nhttps://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 O nome Eugenia, do gênero do araçá-boi, homenageia um príncipe: Eugênio de Saboia.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Ele viveu de 1663 a 1736, foi general austríaco e apoiava a arte, a ciência e a literatura.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Ele viveu de 1663 a 1736, foi general austríaco e apoiava a arte, a ciência e a literatura.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Ele viveu de 1663 a 1736, foi general austríaco e apoiava a arte, a ciência e a literatura.\n\n📚 Fontes:\nWorld Agroforestry (ICRAF): https://apps.worldagroforestry.org/treedb/AFTPDFS/Eugenia_stipitata.PDF\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-16",
+      "categoria": "papel-ecologico",
+      "curto": "A fruta do araçá-boi também alimenta larvas de moscas-das-frutas.",
+      "longo": "Na Bahia, um estudo achou três espécies dessas moscas no araçá-boi. Foi o primeiro registro delas nessa planta no Brasil.",
+      "fontes": [
+        {
+          "titulo": "Environmental Entomology (2010)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22546440/",
+          "trecho": "A. fraterculus, A. sororcula, and A. zenildae infesting araza Eugenia stipitata McVaugh for the first time in Brazil",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600139347/large.jpg",
+          "alt": "Ramo de araçá-boi com folhas verdes de nervuras marcadas, folhas novas alaranjadas e pequenas flores brancas.\n\nFoto: Marcio Santos Ferreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330895752"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 A fruta do araçá-boi também alimenta larvas de moscas-das-frutas.",
+          "resposta": "📚 Fonte: Environmental Entomology (2010)\nhttps://pubmed.ncbi.nlm.nih.gov/22546440/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Marcio Santos Ferreira (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 A fruta do araçá-boi também alimenta larvas de moscas-das-frutas.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Na Bahia, um estudo achou três espécies dessas moscas no araçá-boi. Foi o primeiro registro delas nessa planta no Brasil.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Na Bahia, um estudo achou três espécies dessas moscas no araçá-boi. Foi o primeiro registro delas nessa planta no Brasil.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Na Bahia, um estudo achou três espécies dessas moscas no araçá-boi. Foi o primeiro registro delas nessa planta no Brasil.\n\n📚 Fontes:\nEnvironmental Entomology (2010): https://pubmed.ncbi.nlm.nih.gov/22546440/\n📷 Marcio Santos Ferreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-17",
+      "categoria": "reproducao",
+      "curto": "O araçá-boi leva só cerca de 34 dias para ir da flor à fruta madura.",
+      "longo": "O dado é de plantas jovens na Amazônia Central. Elas floresciam o ano todo, com quatro períodos mais fortes, mas a minoria das flores virava fruta.",
+      "fontes": [
+        {
+          "titulo": "Acta Amazonica (1988)",
+          "url": "https://www.scielo.br/j/aa/a/4zqW4hbJB734sWRGxbDx4CL/?lang=pt",
+          "trecho": "O tempo entre floração e maturação dos frutos e de aproximadamente 34 dias.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumos em português (15% das flores) e inglês (25%) divergem; por isso só “a minoria”."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511179328/large.jpg",
+          "alt": "Mão segurando um araçá-boi maduro, redondo e amarelo, com folhas verdes ao fundo.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284436795"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O araçá-boi leva só cerca de 34 dias para ir da flor à fruta madura.",
+          "resposta": "📚 Fonte: Acta Amazonica (1988)\nhttps://www.scielo.br/j/aa/a/4zqW4hbJB734sWRGxbDx4CL/?lang=pt\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 O araçá-boi leva só cerca de 34 dias para ir da flor à fruta madura.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O dado é de plantas jovens na Amazônia Central. Elas floresciam o ano todo, com quatro períodos mais fortes, mas a minoria das flores virava fruta.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O dado é de plantas jovens na Amazônia Central. Elas floresciam o ano todo, com quatro períodos mais fortes, mas a minoria das flores virava fruta.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 O dado é de plantas jovens na Amazônia Central. Elas floresciam o ano todo, com quatro períodos mais fortes, mas a minoria das flores virava fruta.\n\n📚 Fontes:\nActa Amazonica (1988): https://www.scielo.br/j/aa/a/4zqW4hbJB734sWRGxbDx4CL/?lang=pt\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-18",
+      "categoria": "cultura",
+      "curto": "Pesquisadores do Amazonas fizeram uma bebida fermentada de araçá-boi com quase 14% de álcool.",
+      "longo": "Eles testaram cinco leveduras. A bebida sem filtrar chegou a 13,9 graus; a filtrada, a 12,7.",
+      "fontes": [
+        {
+          "titulo": "J. Food Science and Technology (UFAM, 2020)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33087984/",
+          "trecho": "Alcoholic content (unfiltered: 13.9°GL and filtered: 12.7°GL)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo. | validador: conferido na fonte (atômico); só pelo resumo do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600139347/large.jpg",
+          "alt": "Ramo de araçá-boi com folhas verdes de nervuras marcadas, folhas novas alaranjadas e pequenas flores brancas.\n\nFoto: Marcio Santos Ferreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330895752"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Pesquisadores do Amazonas fizeram uma bebida fermentada de araçá-boi com quase 14% de álcool.",
+          "resposta": "📚 Fonte: J. Food Science and Technology (UFAM, 2020)\nhttps://pubmed.ncbi.nlm.nih.gov/33087984/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Marcio Santos Ferreira (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 Pesquisadores do Amazonas fizeram uma bebida fermentada de araçá-boi com quase 14% de álcool.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Eles testaram cinco leveduras. A bebida sem filtrar chegou a 13,9 graus; a filtrada, a 12,7.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Eles testaram cinco leveduras. A bebida sem filtrar chegou a 13,9 graus; a filtrada, a 12,7.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Eles testaram cinco leveduras. A bebida sem filtrar chegou a 13,9 graus; a filtrada, a 12,7.\n\n📚 Fontes:\nJ. Food Science and Technology (UFAM, 2020): https://pubmed.ncbi.nlm.nih.gov/33087984/\n📷 Marcio Santos Ferreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-19",
+      "categoria": "curiosidade",
+      "curto": "Entre 12 plantas de araçá-boi em Roraima, o peso médio da fruta foi de 29 a 113 gramas.",
+      "longo": "Para os pesquisadores, essa variedade genética ajuda a escolher plantas para o melhoramento da espécie.",
+      "fontes": [
+        {
+          "titulo": "Revista Brasileira de Fruticultura (2024)",
+          "url": "https://www.scielo.br/j/rbf/a/cH6zKVT5yPgKbYmsmZ3zpsL/?lang=en",
+          "trecho": "The fruit mass (FM) ranged from 28.92 g (A12) to 112.96 g (A9), with an average of 66.07 g.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo e resultados lidos. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511179328/large.jpg",
+          "alt": "Mão segurando um araçá-boi maduro, redondo e amarelo, com folhas verdes ao fundo.\n\nFoto: Enrique Salazar (CC BY), via iNaturalist: https://www.inaturalist.org/observations/284436795"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Entre 12 plantas de araçá-boi em Roraima, o peso médio da fruta foi de 29 a 113 gramas.",
+          "resposta": "📚 Fonte: Revista Brasileira de Fruticultura (2024)\nhttps://www.scielo.br/j/rbf/a/cH6zKVT5yPgKbYmsmZ3zpsL/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Enrique Salazar (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 Entre 12 plantas de araçá-boi em Roraima, o peso médio da fruta foi de 29 a 113 gramas.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Para os pesquisadores, essa variedade genética ajuda a escolher plantas para o melhoramento da espécie.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Para os pesquisadores, essa variedade genética ajuda a escolher plantas para o melhoramento da espécie.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Para os pesquisadores, essa variedade genética ajuda a escolher plantas para o melhoramento da espécie.\n\n📚 Fontes:\nRevista Brasileira de Fruticultura (2024): https://www.scielo.br/j/rbf/a/cH6zKVT5yPgKbYmsmZ3zpsL/?lang=en\n📷 Enrique Salazar (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "araca-boi-20",
+      "categoria": "conservacao",
+      "curto": "Plantar araçá-boi e parentes pode ajudar a recuperar áreas degradadas da Amazônia.",
+      "longo": "Uma revisão de 2026 sugere incluir espécies amazônicas do gênero Eugenia em reflorestamentos e agroflorestas. Isso também poderia gerar renda.",
+      "fontes": [
+        {
+          "titulo": "Plants (revisão do INPA, 2026)",
+          "url": "https://bionorte.org.br/uploads/2026/p41/F470072554910.pdf",
+          "trecho": "Incorporating resilient Eugenia species into reforestation and agroforestry systems could strengthen ecological recovery while generating socioeconomic benefits.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conclusão da revisão lida; a frase vale para as espécies de Eugenia estudadas, inclusive esta."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600139347/large.jpg",
+          "alt": "Ramo de araçá-boi com folhas verdes de nervuras marcadas, folhas novas alaranjadas e pequenas flores brancas.\n\nFoto: Marcio Santos Ferreira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/330895752"
+        },
+        "bluesky": {
+          "principal": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Plantar araçá-boi e parentes pode ajudar a recuperar áreas degradadas da Amazônia.",
+          "resposta": "📚 Fonte: Plants (revisão do INPA, 2026)\nhttps://bionorte.org.br/uploads/2026/p41/F470072554910.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/327819\n📷 Marcio Santos Ferreira (CC BY)"
+        },
+        "x": "🌳 Araçá-boi (Eugenia stipitata)\n\n💡 Plantar araçá-boi e parentes pode ajudar a recuperar áreas degradadas da Amazônia.",
+        "threads": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Uma revisão de 2026 sugere incluir espécies amazônicas do gênero Eugenia em reflorestamentos e agroflorestas. Isso também poderia gerar renda.",
+        "mastodon": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Uma revisão de 2026 sugere incluir espécies amazônicas do gênero Eugenia em reflorestamentos e agroflorestas. Isso também poderia gerar renda.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Araçá-boi\n🔬 Eugenia stipitata\n🌳 Amazônia\n\n💡 Uma revisão de 2026 sugere incluir espécies amazônicas do gênero Eugenia em reflorestamentos e agroflorestas. Isso também poderia gerar renda.\n\n📚 Fontes:\nPlants (revisão do INPA, 2026): https://bionorte.org.br/uploads/2026/p41/F470072554910.pdf\n📷 Marcio Santos Ferreira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 327819,
+  "ids": {
+    "jbrj": "24015",
+    "inaturalist": 327819,
+    "wikidata": "Q2347464"
+  }
+}

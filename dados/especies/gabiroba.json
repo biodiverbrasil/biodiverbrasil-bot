@@ -1,0 +1,748 @@
+{
+  "id": "gabiroba",
+  "nome": "gabiroba",
+  "artigo": "a",
+  "cientifico": "Campomanesia xanthocarpa",
+  "grupo": "planta",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "guabiroba",
+    "gabirobeira",
+    "guabirobeira",
+    "guaviroveira",
+    "guavirova",
+    "guabiroba-miúda"
+  ],
+  "biomas": [
+    "Mata Atlântica",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "CNCFlora (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1565629935045"
+    },
+    "nota": "Pouco Preocupante (LC, 2014) na cópia local da lista do CNCFlora no SiBBr (drt1565629935045, item 409944). Não consta da Portaria GM/MMA 1.783/2026 (busca por \"Campomanesia\" no texto do PDF). Nome aceito, biomas e endemismo pelo web service da Flora e Funga (FB10335). A Embrapa também cita ocorrência no Cerrado, que a Flora e Funga não lista."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599621427/large.jpg",
+      "autor": "Edson Luis Fabro Gasperin",
+      "licenca": "cc-by-sa",
+      "link": "https://www.inaturalist.org/observations/330643579",
+      "largura": 921,
+      "altura": 2048,
+      "descricao": "Seis gabirobas maduras na palma de uma mão. Os frutos são redondos, amarelo-alaranjados, com a casca pontilhada e uma coroa verde na ponta."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567707965/large.jpg",
+      "autor": "rafa perazzolo",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/314315565",
+      "largura": 921,
+      "altura": 2048,
+      "descricao": "Ramo de gabiroba com flores brancas abertas, cheias de estames claros, e vários botões verdes redondos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332960144/large.jpeg",
+      "autor": "Rony Ristow",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/189992150",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Gabiroba madura caída na terra vermelha, entre capim seco. O fruto é alaranjado e tem uma coroa amarelada na ponta."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332960189/large.jpeg",
+      "autor": "Rony Ristow",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/189992150",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Tronco de uma gabirobeira adulta, com a casca marrom-acinzentada soltando em tiras finas e manchas de musgo e líquen."
+    }
+  ],
+  "nomes_indigenas": [
+    {
+      "nome": "guabira-roba",
+      "lingua": "tupi-guarani",
+      "significado": "fruto-picante",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "Em tupi-guarani, é conhecida como guabira-roba, que significa “fruto-picante”",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Etimologia da Embrapa, que cita Longhi (1995)"
+      }
+    }
+  ],
+  "fatos": [
+    {
+      "id": "gabiroba-01",
+      "categoria": "papel-ecologico",
+      "curto": "O teiú, o muriqui e o mico-leão-dourado estão entre os animais que espalham as sementes.",
+      "longo": "O muriqui citado é o mono-carvoeiro, Brachyteles arachnoides. A dispersão da gabiroba é feita por animais, entre eles várias espécies de aves.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "podem ser citados o lagarto-teiú (Tupinamba sp.), o mono-carvoeiro (Brachyteles arachnoides) (MORAES, 1992) e o mico-leão-dourado",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Governo da Argentina, ficha da guaviroba",
+          "url": "https://www.argentina.gob.ar/sites/default/files/ficha-guaviroba-72-f.pdf",
+          "trecho": "sus frutos son consumidos por varias especies de aves, pequeños mamíferos y reptiles que dispersan sus semillas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Dispersão de frutos e sementes da Embrapa; aves na ficha da Argentina | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599621427/large.jpg",
+          "alt": "Seis gabirobas maduras na palma de uma mão. Os frutos são redondos, amarelo-alaranjados, com a casca pontilhada e uma coroa verde na ponta.\n\nFoto: Edson Luis Fabro Gasperin (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330643579"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O teiú, o muriqui e o mico-leão-dourado estão entre os animais que espalham as sementes.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Edson Luis Fabro Gasperin (CC BY-SA)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 O teiú, o muriqui e o mico-leão-dourado estão entre os animais que espalham as sementes.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O muriqui citado é o mono-carvoeiro, Brachyteles arachnoides. A dispersão da gabiroba é feita por animais, entre eles várias espécies de aves.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O muriqui citado é o mono-carvoeiro, Brachyteles arachnoides. A dispersão da gabiroba é feita por animais, entre eles várias espécies de aves.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O muriqui citado é o mono-carvoeiro, Brachyteles arachnoides. A dispersão da gabiroba é feita por animais, entre eles várias espécies de aves.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\nGoverno da Argentina, ficha da guaviroba: https://www.argentina.gob.ar/sites/default/files/ficha-guaviroba-72-f.pdf\n📷 Edson Luis Fabro Gasperin (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-02",
+      "categoria": "ciencia",
+      "curto": "A gabirobeira aguenta terrenos alagados por até 60 dias.",
+      "longo": "Ela tem adaptações na estrutura que favorecem a passagem de oxigênio da parte aérea para as raízes.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "favorecendo a difusão de oxigênio da parte aérea para as raízes",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Plantios em recuperação e restauração ambiental"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567707965/large.jpg",
+          "alt": "Ramo de gabiroba com flores brancas abertas, cheias de estames claros, e vários botões verdes redondos.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314315565"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A gabirobeira aguenta terrenos alagados por até 60 dias.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 A gabirobeira aguenta terrenos alagados por até 60 dias.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela tem adaptações na estrutura que favorecem a passagem de oxigênio da parte aérea para as raízes.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela tem adaptações na estrutura que favorecem a passagem de oxigênio da parte aérea para as raízes.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela tem adaptações na estrutura que favorecem a passagem de oxigênio da parte aérea para as raízes.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-03",
+      "categoria": "cultura",
+      "curto": "Em tupi-guarani, é conhecida como guabira-roba, que significa “fruto-picante”.",
+      "longo": "Gabiroba, guabiroba, guavirova e guabirobeira são alguns dos nomes populares da espécie, que mudam conforme o estado.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "Em tupi-guarani, é conhecida como guabira-roba, que significa “fruto-picante”",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seções Etimologia e Nomes vulgares"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332960144/large.jpeg",
+          "alt": "Gabiroba madura caída na terra vermelha, entre capim seco. O fruto é alaranjado e tem uma coroa amarelada na ponta.\n\nFoto: Rony Ristow (CC BY), via iNaturalist: https://www.inaturalist.org/observations/189992150"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Em tupi-guarani, é conhecida como guabira-roba, que significa “fruto-picante”.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Rony Ristow (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 Em tupi-guarani, é conhecida como guabira-roba, que significa “fruto-picante”.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Gabiroba, guabiroba, guavirova e guabirobeira são alguns dos nomes populares da espécie, que mudam conforme o estado.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Gabiroba, guabiroba, guavirova e guabirobeira são alguns dos nomes populares da espécie, que mudam conforme o estado.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Gabiroba, guabiroba, guavirova e guabirobeira são alguns dos nomes populares da espécie, que mudam conforme o estado.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 Rony Ristow (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-04",
+      "categoria": "papel-ecologico",
+      "curto": "Na margem dos rios, os frutos da gabiroba também alimentam peixes.",
+      "longo": "São os peixes frugívoros, que comem frutos. A árvore cresce bem em margens bem drenadas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "Aprecia margens bem drenadas de rios, onde se constitui excelente alimento para peixes frugívoros",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Plantios em recuperação e restauração ambiental"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332960189/large.jpeg",
+          "alt": "Tronco de uma gabirobeira adulta, com a casca marrom-acinzentada soltando em tiras finas e manchas de musgo e líquen.\n\nFoto: Rony Ristow (CC BY), via iNaturalist: https://www.inaturalist.org/observations/189992150"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na margem dos rios, os frutos da gabiroba também alimentam peixes.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Rony Ristow (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 Na margem dos rios, os frutos da gabiroba também alimentam peixes.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 São os peixes frugívoros, que comem frutos. A árvore cresce bem em margens bem drenadas.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 São os peixes frugívoros, que comem frutos. A árvore cresce bem em margens bem drenadas.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 São os peixes frugívoros, que comem frutos. A árvore cresce bem em margens bem drenadas.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 Rony Ristow (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-05",
+      "categoria": "aparencia",
+      "curto": "O peso médio dos frutos foi de 1,7 a 11,4 gramas, conforme a árvore, num estudo em Santa Catarina.",
+      "longo": "Os pesquisadores mediram 410 frutos em Porto União. As árvores com frutos menores estavam em locais como clareiras, áreas alagáveis e agrícolas.",
+      "fontes": [
+        {
+          "titulo": "Estudos de Biologia (Luz e Krupek, 2014)",
+          "url": "https://periodicos.pucpr.br/estudosdebiologia/article/download/22977/22072/40511",
+          "trecho": "Todas as variáveis biométricas variaram amplamente dentro da população",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "tabela 1 (médias por indivíduo: 1,67 a 11,4 g) e discussão"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599621427/large.jpg",
+          "alt": "Seis gabirobas maduras na palma de uma mão. Os frutos são redondos, amarelo-alaranjados, com a casca pontilhada e uma coroa verde na ponta.\n\nFoto: Edson Luis Fabro Gasperin (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330643579"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O peso médio dos frutos foi de 1,7 a 11,4 gramas, conforme a árvore, num estudo em Santa Catarina.",
+          "resposta": "📚 Fonte: Estudos de Biologia (Luz e Krupek, 2014)\nhttps://periodicos.pucpr.br/estudosdebiologia/article/download/22977/22072/40511\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Edson Luis Fabro Gasperin (CC BY-SA)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 O peso médio dos frutos foi de 1,7 a 11,4 gramas, conforme a árvore, num estudo em Santa Catarina.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores mediram 410 frutos em Porto União. As árvores com frutos menores estavam em locais como clareiras, áreas alagáveis e agrícolas.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores mediram 410 frutos em Porto União. As árvores com frutos menores estavam em locais como clareiras, áreas alagáveis e agrícolas.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Os pesquisadores mediram 410 frutos em Porto União. As árvores com frutos menores estavam em locais como clareiras, áreas alagáveis e agrícolas.\n\n📚 Fontes:\nEstudos de Biologia (Luz e Krupek, 2014): https://periodicos.pucpr.br/estudosdebiologia/article/download/22977/22072/40511\n📷 Edson Luis Fabro Gasperin (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-06",
+      "categoria": "curiosidade",
+      "curto": "Mesmo depois de virar doce, a gabiroba manteve cerca de 100 miligramas de vitamina C por 100 gramas.",
+      "longo": "Nas quatro receitas testadas, o teor foi de 97 a 123 miligramas. O doce também conservou bem o betacaroteno.",
+      "fontes": [
+        {
+          "titulo": "Acta Scientiarum. Agronomy (Santos et al.)",
+          "url": "https://scielo.br/j/asagr/a/dkr9bkphc5B7HFp7ZnVd8RP/?lang=en",
+          "trecho": "The variation of vitamin C content was 97.39 to 123.39 mg 100 g-1. The samples also showed good retention of beta carotene",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567707965/large.jpg",
+          "alt": "Ramo de gabiroba com flores brancas abertas, cheias de estames claros, e vários botões verdes redondos.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314315565"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Mesmo depois de virar doce, a gabiroba manteve cerca de 100 miligramas de vitamina C por 100 gramas.",
+          "resposta": "📚 Fonte: Acta Scientiarum. Agronomy (Santos et al.)\nhttps://scielo.br/j/asagr/a/dkr9bkphc5B7HFp7ZnVd8RP/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 Mesmo depois de virar doce, a gabiroba manteve cerca de 100 miligramas de vitamina C por 100 gramas.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas quatro receitas testadas, o teor foi de 97 a 123 miligramas. O doce também conservou bem o betacaroteno.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas quatro receitas testadas, o teor foi de 97 a 123 miligramas. O doce também conservou bem o betacaroteno.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Nas quatro receitas testadas, o teor foi de 97 a 123 miligramas. O doce também conservou bem o betacaroteno.\n\n📚 Fontes:\nActa Scientiarum. Agronomy (Santos et al.): https://scielo.br/j/asagr/a/dkr9bkphc5B7HFp7ZnVd8RP/?lang=en\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-07",
+      "categoria": "cultura",
+      "curto": "Há séculos, o fruto da gabiroba é um alimento importante para comunidades Mbya-Guarani.",
+      "longo": "A informação é de uma ficha do governo da Argentina, país onde a espécie também ocorre.",
+      "fontes": [
+        {
+          "titulo": "Governo da Argentina, ficha da guaviroba",
+          "url": "https://www.argentina.gob.ar/sites/default/files/ficha-guaviroba-72-f.pdf",
+          "trecho": "como un importante producto forestal no maderero de uso alimenticio para grupos de las comunidades Mbya - Guaraní",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção sobre uso ancestral e atual"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332960144/large.jpeg",
+          "alt": "Gabiroba madura caída na terra vermelha, entre capim seco. O fruto é alaranjado e tem uma coroa amarelada na ponta.\n\nFoto: Rony Ristow (CC BY), via iNaturalist: https://www.inaturalist.org/observations/189992150"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Há séculos, o fruto da gabiroba é um alimento importante para comunidades Mbya-Guarani.",
+          "resposta": "📚 Fonte: Governo da Argentina, ficha da guaviroba\nhttps://www.argentina.gob.ar/sites/default/files/ficha-guaviroba-72-f.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Rony Ristow (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 Há séculos, o fruto da gabiroba é um alimento importante para comunidades Mbya-Guarani.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação é de uma ficha do governo da Argentina, país onde a espécie também ocorre.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação é de uma ficha do governo da Argentina, país onde a espécie também ocorre.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A informação é de uma ficha do governo da Argentina, país onde a espécie também ocorre.\n\n📚 Fontes:\nGoverno da Argentina, ficha da guaviroba: https://www.argentina.gob.ar/sites/default/files/ficha-guaviroba-72-f.pdf\n📷 Rony Ristow (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-08",
+      "categoria": "reproducao",
+      "curto": "Em outubro, todas as gabirobeiras de um estudo em Santa Catarina floresceram ao mesmo tempo.",
+      "longo": "As flores apareceram de setembro a novembro. Os frutos vieram de outubro a janeiro, com o auge em novembro e dezembro.",
+      "fontes": [
+        {
+          "titulo": "Estudos de Biologia (Luz e Krupek, 2014)",
+          "url": "https://periodicos.pucpr.br/estudosdebiologia/article/download/22977/22072/40511",
+          "trecho": "atingiram 100% no mês de outubro",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resultados: índice de atividade de botões e flores em 2012, Porto União (SC)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332960189/large.jpeg",
+          "alt": "Tronco de uma gabirobeira adulta, com a casca marrom-acinzentada soltando em tiras finas e manchas de musgo e líquen.\n\nFoto: Rony Ristow (CC BY), via iNaturalist: https://www.inaturalist.org/observations/189992150"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Em outubro, todas as gabirobeiras de um estudo em Santa Catarina floresceram ao mesmo tempo.",
+          "resposta": "📚 Fonte: Estudos de Biologia (Luz e Krupek, 2014)\nhttps://periodicos.pucpr.br/estudosdebiologia/article/download/22977/22072/40511\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Rony Ristow (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 Em outubro, todas as gabirobeiras de um estudo em Santa Catarina floresceram ao mesmo tempo.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As flores apareceram de setembro a novembro. Os frutos vieram de outubro a janeiro, com o auge em novembro e dezembro.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As flores apareceram de setembro a novembro. Os frutos vieram de outubro a janeiro, com o auge em novembro e dezembro.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As flores apareceram de setembro a novembro. Os frutos vieram de outubro a janeiro, com o auge em novembro e dezembro.\n\n📚 Fontes:\nEstudos de Biologia (Luz e Krupek, 2014): https://periodicos.pucpr.br/estudosdebiologia/article/download/22977/22072/40511\n📷 Rony Ristow (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-09",
+      "categoria": "ciencia",
+      "curto": "A semente dura pouco: num teste, um lote inteiro deixou de germinar em 30 dias.",
+      "longo": "No começo, 88% das sementes germinavam. Depois de 15 dias guardadas, a taxa caiu para 33%.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "depois de 30 dias, as sementes do lote se tornaram totalmente inviáveis",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Longevidade e armazenamento"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599621427/large.jpg",
+          "alt": "Seis gabirobas maduras na palma de uma mão. Os frutos são redondos, amarelo-alaranjados, com a casca pontilhada e uma coroa verde na ponta.\n\nFoto: Edson Luis Fabro Gasperin (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330643579"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A semente dura pouco: num teste, um lote inteiro deixou de germinar em 30 dias.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Edson Luis Fabro Gasperin (CC BY-SA)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 A semente dura pouco: num teste, um lote inteiro deixou de germinar em 30 dias.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No começo, 88% das sementes germinavam. Depois de 15 dias guardadas, a taxa caiu para 33%.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No começo, 88% das sementes germinavam. Depois de 15 dias guardadas, a taxa caiu para 33%.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 No começo, 88% das sementes germinavam. Depois de 15 dias guardadas, a taxa caiu para 33%.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 Edson Luis Fabro Gasperin (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-10",
+      "categoria": "aparencia",
+      "curto": "A casca se solta em tiras finas e deixa à mostra manchas mais claras no tronco.",
+      "longo": "O tronco costuma ser curto, tortuoso e cheio de sulcos. As árvores maiores chegam a perto de 25 metros de altura.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "desprendendo-se em muitas tiras ou em ripas fibrosas e finas, revelando a casca nova e deixando manchas mais claras",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seções Tronco e Casca"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567707965/large.jpg",
+          "alt": "Ramo de gabiroba com flores brancas abertas, cheias de estames claros, e vários botões verdes redondos.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314315565"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A casca se solta em tiras finas e deixa à mostra manchas mais claras no tronco.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 A casca se solta em tiras finas e deixa à mostra manchas mais claras no tronco.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O tronco costuma ser curto, tortuoso e cheio de sulcos. As árvores maiores chegam a perto de 25 metros de altura.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O tronco costuma ser curto, tortuoso e cheio de sulcos. As árvores maiores chegam a perto de 25 metros de altura.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O tronco costuma ser curto, tortuoso e cheio de sulcos. As árvores maiores chegam a perto de 25 metros de altura.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-11",
+      "categoria": "habitat",
+      "curto": "É frequente nas matas com araucária, onde ajuda a formar o andar intermediário da floresta.",
+      "longo": "Torna-se abundante nos solos úmidos e compactos. Pode crescer isolada ou em formações quase puras.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "forma uma parte do estrato intermediário no interior dos pinhais",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Importância sociológica | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332960144/large.jpeg",
+          "alt": "Gabiroba madura caída na terra vermelha, entre capim seco. O fruto é alaranjado e tem uma coroa amarelada na ponta.\n\nFoto: Rony Ristow (CC BY), via iNaturalist: https://www.inaturalist.org/observations/189992150"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É frequente nas matas com araucária, onde ajuda a formar o andar intermediário da floresta.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Rony Ristow (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 É frequente nas matas com araucária, onde ajuda a formar o andar intermediário da floresta.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Torna-se abundante nos solos úmidos e compactos. Pode crescer isolada ou em formações quase puras.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Torna-se abundante nos solos úmidos e compactos. Pode crescer isolada ou em formações quase puras.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Torna-se abundante nos solos úmidos e compactos. Pode crescer isolada ou em formações quase puras.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 Rony Ristow (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-12",
+      "categoria": "papel-ecologico",
+      "curto": "A gabiroba é o alimento favorito dos papagaios, segundo a Embrapa.",
+      "longo": "A árvore dá frutos com grande intensidade, e várias espécies de pássaros e outros animais silvestres os consomem.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "constituindo o alimento favorito dos papagaios (família Psittacidae) e de outros animais silvestres",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Plantios em recuperação e restauração ambiental | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332960189/large.jpeg",
+          "alt": "Tronco de uma gabirobeira adulta, com a casca marrom-acinzentada soltando em tiras finas e manchas de musgo e líquen.\n\nFoto: Rony Ristow (CC BY), via iNaturalist: https://www.inaturalist.org/observations/189992150"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A gabiroba é o alimento favorito dos papagaios, segundo a Embrapa.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Rony Ristow (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 A gabiroba é o alimento favorito dos papagaios, segundo a Embrapa.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A árvore dá frutos com grande intensidade, e várias espécies de pássaros e outros animais silvestres os consomem.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A árvore dá frutos com grande intensidade, e várias espécies de pássaros e outros animais silvestres os consomem.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A árvore dá frutos com grande intensidade, e várias espécies de pássaros e outros animais silvestres os consomem.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 Rony Ristow (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-13",
+      "categoria": "ciencia",
+      "curto": "O nome científico xanthocarpa vem do grego e quer dizer “fruto amarelo”.",
+      "longo": "Já Campomanesia homenageia o naturalista espanhol Rodrigues de Campomanes.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "vem do grego xanthos (amarelo) e karpos (fruto), ou seja, “fruto amarelo”",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Etimologia"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599621427/large.jpg",
+          "alt": "Seis gabirobas maduras na palma de uma mão. Os frutos são redondos, amarelo-alaranjados, com a casca pontilhada e uma coroa verde na ponta.\n\nFoto: Edson Luis Fabro Gasperin (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330643579"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O nome científico xanthocarpa vem do grego e quer dizer “fruto amarelo”.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Edson Luis Fabro Gasperin (CC BY-SA)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 O nome científico xanthocarpa vem do grego e quer dizer “fruto amarelo”.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Já Campomanesia homenageia o naturalista espanhol Rodrigues de Campomanes.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Já Campomanesia homenageia o naturalista espanhol Rodrigues de Campomanes.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Já Campomanesia homenageia o naturalista espanhol Rodrigues de Campomanes.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 Edson Luis Fabro Gasperin (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-14",
+      "categoria": "reproducao",
+      "curto": "As flores são brancas e vistosas, mas duram pouco.",
+      "longo": "As abelhas e vários insetos pequenos fazem a polinização. As flores são muito apreciadas pelas abelhas, que produzem um mel excelente com elas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "são isoladas, brancas, muito vistosas, mas pouco duradouras",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seções Flores, Vetor de polinização e Apícola"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567707965/large.jpg",
+          "alt": "Ramo de gabiroba com flores brancas abertas, cheias de estames claros, e vários botões verdes redondos.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314315565"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As flores são brancas e vistosas, mas duram pouco.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 As flores são brancas e vistosas, mas duram pouco.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As abelhas e vários insetos pequenos fazem a polinização. As flores são muito apreciadas pelas abelhas, que produzem um mel excelente com elas.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As abelhas e vários insetos pequenos fazem a polinização. As flores são muito apreciadas pelas abelhas, que produzem um mel excelente com elas.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 As abelhas e vários insetos pequenos fazem a polinização. As flores são muito apreciadas pelas abelhas, que produzem um mel excelente com elas.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-15",
+      "categoria": "cultura",
+      "curto": "A lenha da gabirobeira costuma ser a preferida para o sapeco da erva-mate.",
+      "longo": "A lenha e o carvão são de boa qualidade. A madeira também é usada em instrumentos musicais e cabos de ferramentas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "geralmente são preferidos para o sapeco da erva-mate",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seções Energia e Madeira serrada e roliça"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332960144/large.jpeg",
+          "alt": "Gabiroba madura caída na terra vermelha, entre capim seco. O fruto é alaranjado e tem uma coroa amarelada na ponta.\n\nFoto: Rony Ristow (CC BY), via iNaturalist: https://www.inaturalist.org/observations/189992150"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A lenha da gabirobeira costuma ser a preferida para o sapeco da erva-mate.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Rony Ristow (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 A lenha da gabirobeira costuma ser a preferida para o sapeco da erva-mate.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A lenha e o carvão são de boa qualidade. A madeira também é usada em instrumentos musicais e cabos de ferramentas.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A lenha e o carvão são de boa qualidade. A madeira também é usada em instrumentos musicais e cabos de ferramentas.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A lenha e o carvão são de boa qualidade. A madeira também é usada em instrumentos musicais e cabos de ferramentas.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 Rony Ristow (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-16",
+      "categoria": "conservacao",
+      "curto": "Por alimentar tantos animais, é indicada para recompor áreas degradadas e matas de beira de rio.",
+      "longo": "A Embrapa recomenda usá-la em plantios com várias espécies, inclusive em áreas de preservação permanente.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "é indicada para plantios heterogêneos destinados à recomposição de áreas degradadas de preservação permanente",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Plantios em recuperação e restauração ambiental | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332960189/large.jpeg",
+          "alt": "Tronco de uma gabirobeira adulta, com a casca marrom-acinzentada soltando em tiras finas e manchas de musgo e líquen.\n\nFoto: Rony Ristow (CC BY), via iNaturalist: https://www.inaturalist.org/observations/189992150"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Por alimentar tantos animais, é indicada para recompor áreas degradadas e matas de beira de rio.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Rony Ristow (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 Por alimentar tantos animais, é indicada para recompor áreas degradadas e matas de beira de rio.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A Embrapa recomenda usá-la em plantios com várias espécies, inclusive em áreas de preservação permanente.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A Embrapa recomenda usá-la em plantios com várias espécies, inclusive em áreas de preservação permanente.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A Embrapa recomenda usá-la em plantios com várias espécies, inclusive em áreas de preservação permanente.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 Rony Ristow (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-17",
+      "categoria": "habitat",
+      "curto": "Tolera o frio: ocorre em regiões do Sul que já tiveram 57 geadas num só ano.",
+      "longo": "Na área onde a espécie vive também pode nevar, como em São Joaquim, em Santa Catarina.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "máximo absoluto de 57 geadas, na Região Sul",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seções Clima e Características Silviculturais"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599621427/large.jpg",
+          "alt": "Seis gabirobas maduras na palma de uma mão. Os frutos são redondos, amarelo-alaranjados, com a casca pontilhada e uma coroa verde na ponta.\n\nFoto: Edson Luis Fabro Gasperin (CC BY-SA), via iNaturalist: https://www.inaturalist.org/observations/330643579"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Tolera o frio: ocorre em regiões do Sul que já tiveram 57 geadas num só ano.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Edson Luis Fabro Gasperin (CC BY-SA)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 Tolera o frio: ocorre em regiões do Sul que já tiveram 57 geadas num só ano.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na área onde a espécie vive também pode nevar, como em São Joaquim, em Santa Catarina.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na área onde a espécie vive também pode nevar, como em São Joaquim, em Santa Catarina.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Na área onde a espécie vive também pode nevar, como em São Joaquim, em Santa Catarina.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 Edson Luis Fabro Gasperin (CC BY-SA), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-18",
+      "categoria": "papel-ecologico",
+      "curto": "É uma das árvores que mais devolvem folhas e nutrientes ao solo na floresta com araucária.",
+      "longo": "Esse material que cai e cobre o chão se chama serapilheira. A gabirobeira perde as folhas, e isso lhe dá grande importância na floresta.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "uma das espécies da Floresta de Araucária que apresenta a maior deposição de serapilheira e macronutrientes",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Plantios em recuperação e restauração ambiental"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567707965/large.jpg",
+          "alt": "Ramo de gabiroba com flores brancas abertas, cheias de estames claros, e vários botões verdes redondos.\n\nFoto: rafa perazzolo (CC BY), via iNaturalist: https://www.inaturalist.org/observations/314315565"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 É uma das árvores que mais devolvem folhas e nutrientes ao solo na floresta com araucária.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 rafa perazzolo (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 É uma das árvores que mais devolvem folhas e nutrientes ao solo na floresta com araucária.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse material que cai e cobre o chão se chama serapilheira. A gabirobeira perde as folhas, e isso lhe dá grande importância na floresta.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse material que cai e cobre o chão se chama serapilheira. A gabirobeira perde as folhas, e isso lhe dá grande importância na floresta.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse material que cai e cobre o chão se chama serapilheira. A gabirobeira perde as folhas, e isso lhe dá grande importância na floresta.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 rafa perazzolo (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-19",
+      "categoria": "aparencia",
+      "curto": "O fruto é uma baga redonda de até 2 centímetros, que passa do verde ao amarelo ou alaranjado.",
+      "longo": "Ele é doce e comestível e tem de 1 a 6 sementes achatadas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "É verde, quando imaturo, e amarelo ou alaranjado, quando maduro. É comestível, de sabor doce",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Fruto: 15 a 20 mm de diâmetro"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332960144/large.jpeg",
+          "alt": "Gabiroba madura caída na terra vermelha, entre capim seco. O fruto é alaranjado e tem uma coroa amarelada na ponta.\n\nFoto: Rony Ristow (CC BY), via iNaturalist: https://www.inaturalist.org/observations/189992150"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 O fruto é uma baga redonda de até 2 centímetros, que passa do verde ao amarelo ou alaranjado.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Rony Ristow (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 O fruto é uma baga redonda de até 2 centímetros, que passa do verde ao amarelo ou alaranjado.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele é doce e comestível e tem de 1 a 6 sementes achatadas.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele é doce e comestível e tem de 1 a 6 sementes achatadas.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele é doce e comestível e tem de 1 a 6 sementes achatadas.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n📷 Rony Ristow (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "gabiroba-20",
+      "categoria": "como-ajudar",
+      "curto": "Quem planta uma gabirobeira ganha sombra e oferece frutos para a fauna.",
+      "longo": "A copa densa e arredondada serve bem para praças, avenidas e casas de fazenda. A planta nasce de semente ou de estaca.",
+      "fontes": [
+        {
+          "titulo": "Embrapa (Carvalho, 2006)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf",
+          "trecho": "Serve muito bem para ornamentação de praças, avenidas e casas de fazenda, por proporcionar boa sombra",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Governo da Argentina, ficha da guaviroba",
+          "url": "https://www.argentina.gob.ar/sites/default/files/ficha-guaviroba-72-f.pdf",
+          "trecho": "Puede propagarse por semilla o por estaca",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "seção Paisagístico da Embrapa e ficha da Argentina | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332960189/large.jpeg",
+          "alt": "Tronco de uma gabirobeira adulta, com a casca marrom-acinzentada soltando em tiras finas e manchas de musgo e líquen.\n\nFoto: Rony Ristow (CC BY), via iNaturalist: https://www.inaturalist.org/observations/189992150"
+        },
+        "bluesky": {
+          "principal": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 Quem planta uma gabirobeira ganha sombra e oferece frutos para a fauna.",
+          "resposta": "📚 Fonte: Embrapa (Carvalho, 2006)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/560913\n📷 Rony Ristow (CC BY)"
+        },
+        "x": "🌳 Gabiroba (Campomanesia xanthocarpa)\n\n💡 Quem planta uma gabirobeira ganha sombra e oferece frutos para a fauna.",
+        "threads": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A copa densa e arredondada serve bem para praças, avenidas e casas de fazenda. A planta nasce de semente ou de estaca.",
+        "mastodon": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A copa densa e arredondada serve bem para praças, avenidas e casas de fazenda. A planta nasce de semente ou de estaca.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌳 Gabiroba\n🔬 Campomanesia xanthocarpa\n🌳 Mata Atlântica · Pampa\n🛡️ Pouco preocupante no Brasil\n\n💡 A copa densa e arredondada serve bem para praças, avenidas e casas de fazenda. A planta nasce de semente ou de estaca.\n\n📚 Fontes:\nEmbrapa (Carvalho, 2006): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140787/1/Especies-Arboreas-Brasileiras-vol-2-Guaviroveira.pdf\nGoverno da Argentina, ficha da guaviroba: https://www.argentina.gob.ar/sites/default/files/ficha-guaviroba-72-f.pdf\n📷 Rony Ristow (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 560913,
+  "ids": {
+    "jbrj": "10335",
+    "inaturalist": 560913,
+    "wikidata": "Q10989015"
+  }
+}

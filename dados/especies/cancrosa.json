@@ -1,0 +1,701 @@
+{
+  "id": "cancrosa",
+  "nome": "cancrosa",
+  "artigo": "a",
+  "cientifico": "Jodina rhombifolia",
+  "grupo": "planta",
+  "emoji": "🌿",
+  "tipo": "surpresa",
+  "outros_nomes": [
+    "cancrosa-de-três-pontas",
+    "iodina"
+  ],
+  "biomas": [
+    "Mata Atlântica",
+    "Pampa"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da lista nacional de ameaçadas (Portaria GM/MMA 1.783/2026, busca por 'Jodina' no texto extraído, lotes/fotos-tmp/p1783.txt, em 24/12/2026; da família Santalaceae só aparecem duas outras espécies) nem da lista do CNCFlora 2014 (cópia local do SiBBr drt1565629935045). Sem avaliação nacional conhecida, por isso NE. Uma tese da UNLP de 2015 (https://sedici.unlp.edu.ar/handle/10915/50293) diz que a espécie está em perigo de extinção no Brasil, sem que eu tenha achado a lista de origem; pode ser a lista do Rio Grande do Sul (Decreto 52.109/2014), cujo anexo não consegui abrir. Conferir na revisão. Biomas, estados (RS e SC), nomes e não endemismo: Flora e Funga do Brasil FB14412, pela cópia local (fontes/base/jbrj.jsonl), porque o serviço do JBRJ não respondeu."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360614202/large.jpeg",
+      "autor": "Frank Thomas Sautter",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/204052900",
+      "largura": 2048,
+      "altura": 1365,
+      "descricao": "Close de um ramo de cancrosa contra um fundo escuro. As folhas verdes e brilhantes têm forma de losango, com pontas finas como espinhos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247688763/large.jpeg",
+      "autor": "vinicius_s_domingues",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/144329480",
+      "largura": 1743,
+      "altura": 1745,
+      "descricao": "Ramos de cancrosa ao sol, cheios de folhas verdes em forma de losango, com um muro desfocado atrás."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "cancrosa-01",
+      "categoria": "curiosidade",
+      "curto": "A cancrosa é hemiparasita: conecta-se por baixo da terra às raízes de outras árvores.",
+      "longo": "Na Argentina, essas conexões, chamadas haustórios, foram encontradas em raízes de Celtis tala e de Scutia buxifolia. Segundo o Jardim Botânico de Buenos Aires, ela é hemiparasita quando jovem e depois se torna independente.",
+      "fontes": [
+        {
+          "titulo": "Anales del Jardín Botánico de Madrid (2017)",
+          "url": "https://doi.org/10.3989/ajbm.2444",
+          "trecho": "haustorial connections with roots of Celtis tala Gillies ex Planch. and Scutia buxifolia Reissek",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Jardim Botânico de Buenos Aires",
+          "url": "https://www.buenosaires.gob.ar/noticias/jodina-rhombifolia",
+          "trecho": "Cuando joven, es hemiparásita de raíces de plantas leñosas o semileñosas, luego se independiza",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução do artigo (cita Luna & Giudice 2005) e página do Jardim Botânico"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360614202/large.jpeg",
+          "alt": "Close de um ramo de cancrosa contra um fundo escuro. As folhas verdes e brilhantes têm forma de losango, com pontas finas como espinhos.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/204052900"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 A cancrosa é hemiparasita: conecta-se por baixo da terra às raízes de outras árvores.",
+          "resposta": "📚 Fonte: Anales del Jardín Botánico de Madrid (2017)\nhttps://doi.org/10.3989/ajbm.2444\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 A cancrosa é hemiparasita: conecta-se por baixo da terra às raízes de outras árvores.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Na Argentina, essas conexões, chamadas haustórios, foram encontradas em raízes de Celtis tala e de Scutia buxifolia. Segundo o Jardim Botânico de Buenos Aires, ela é hemiparasita quando jovem e depois se torna independente.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Na Argentina, essas conexões, chamadas haustórios, foram encontradas em raízes de Celtis tala e de Scutia buxifolia. Segundo o Jardim Botânico de Buenos Aires, ela é hemiparasita quando jovem e depois se torna independente.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Na Argentina, essas conexões, chamadas haustórios, foram encontradas em raízes de Celtis tala e de Scutia buxifolia. Segundo o Jardim Botânico de Buenos Aires, ela é hemiparasita quando jovem e depois se torna independente.\n\n📚 Fontes:\nAnales del Jardín Botánico de Madrid (2017): https://doi.org/10.3989/ajbm.2444\nJardim Botânico de Buenos Aires: https://www.buenosaires.gob.ar/noticias/jodina-rhombifolia\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-02",
+      "categoria": "papel-ecologico",
+      "curto": "Numa mata do Uruguai, o alfeneiro, árvore invasora, sobrevive menos onde a cancrosa domina.",
+      "longo": "O alfeneiro (Ligustrum lucidum) veio da Ásia. A sobrevivência de suas plantas jovens foi de 75% nas manchas de cancrosa e de 86% a 98% em outros trechos. Os autores propõem como causas a competição com o capim e o parasitismo das raízes.",
+      "fontes": [
+        {
+          "titulo": "Plants (2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11946171/",
+          "trecho": "survival in Jodina stands (75%) was lower than that estimated in Scutia and Ligustrum stands (86–98%)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "texto integral, seção 3.3"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247688763/large.jpeg",
+          "alt": "Ramos de cancrosa ao sol, cheios de folhas verdes em forma de losango, com um muro desfocado atrás.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/144329480"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Numa mata do Uruguai, o alfeneiro, árvore invasora, sobrevive menos onde a cancrosa domina.",
+          "resposta": "📚 Fonte: Plants (2025)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC11946171/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 Numa mata do Uruguai, o alfeneiro, árvore invasora, sobrevive menos onde a cancrosa domina.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O alfeneiro (Ligustrum lucidum) veio da Ásia. A sobrevivência de suas plantas jovens foi de 75% nas manchas de cancrosa e de 86% a 98% em outros trechos. Os autores propõem como causas a competição com o capim e o parasitismo das raízes.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O alfeneiro (Ligustrum lucidum) veio da Ásia. A sobrevivência de suas plantas jovens foi de 75% nas manchas de cancrosa e de 86% a 98% em outros trechos. Os autores propõem como causas a competição com o capim e o parasitismo das raízes.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O alfeneiro (Ligustrum lucidum) veio da Ásia. A sobrevivência de suas plantas jovens foi de 75% nas manchas de cancrosa e de 86% a 98% em outros trechos. Os autores propõem como causas a competição com o capim e o parasitismo das raízes.\n\n📚 Fontes:\nPlants (2025): https://pmc.ncbi.nlm.nih.gov/articles/PMC11946171/\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-03",
+      "categoria": "aparencia",
+      "curto": "A folha da cancrosa tem forma de losango, com um espinho em cada ponta livre.",
+      "longo": "As folhas são duras, lisas e de um verde-escuro brilhante. A planta não perde a folhagem.",
+      "fontes": [
+        {
+          "titulo": "Plantas para o Futuro – Região Sul (MMA, via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1573761007410",
+          "trecho": "rômbicas, com um espinho em cada vértice livre",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "descrição taxonômica: perenifólia, folhas coriáceas glabras, verde-escuras brilhantes"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360614202/large.jpeg",
+          "alt": "Close de um ramo de cancrosa contra um fundo escuro. As folhas verdes e brilhantes têm forma de losango, com pontas finas como espinhos.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/204052900"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 A folha da cancrosa tem forma de losango, com um espinho em cada ponta livre.",
+          "resposta": "📚 Fonte: Plantas para o Futuro – Região Sul (MMA, via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1573761007410\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 A folha da cancrosa tem forma de losango, com um espinho em cada ponta livre.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 As folhas são duras, lisas e de um verde-escuro brilhante. A planta não perde a folhagem.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 As folhas são duras, lisas e de um verde-escuro brilhante. A planta não perde a folhagem.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 As folhas são duras, lisas e de um verde-escuro brilhante. A planta não perde a folhagem.\n\n📚 Fontes:\nPlantas para o Futuro – Região Sul (MMA, via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1573761007410\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-04",
+      "categoria": "cultura",
+      "curto": "Na Argentina, a cancrosa é chamada de \"sombra de toro\", sombra de touro.",
+      "longo": "O nome lembra a folhagem, que protege o gado quando outras árvores já perderam todas as folhas. A explicação é do Jardim Botânico de Buenos Aires.",
+      "fontes": [
+        {
+          "titulo": "Jardim Botânico de Buenos Aires",
+          "url": "https://www.buenosaires.gob.ar/noticias/jodina-rhombifolia",
+          "trecho": "su follaje que brinda protección al ganado cuando otros árboles ya han perdido totalmente sus hojas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página \"La Planta del Mes\", abril de 2014"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247688763/large.jpeg",
+          "alt": "Ramos de cancrosa ao sol, cheios de folhas verdes em forma de losango, com um muro desfocado atrás.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/144329480"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Na Argentina, a cancrosa é chamada de \"sombra de toro\", sombra de touro.",
+          "resposta": "📚 Fonte: Jardim Botânico de Buenos Aires\nhttps://www.buenosaires.gob.ar/noticias/jodina-rhombifolia\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 Na Argentina, a cancrosa é chamada de \"sombra de toro\", sombra de touro.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O nome lembra a folhagem, que protege o gado quando outras árvores já perderam todas as folhas. A explicação é do Jardim Botânico de Buenos Aires.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O nome lembra a folhagem, que protege o gado quando outras árvores já perderam todas as folhas. A explicação é do Jardim Botânico de Buenos Aires.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O nome lembra a folhagem, que protege o gado quando outras árvores já perderam todas as folhas. A explicação é do Jardim Botânico de Buenos Aires.\n\n📚 Fontes:\nJardim Botânico de Buenos Aires: https://www.buenosaires.gob.ar/noticias/jodina-rhombifolia\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-05",
+      "categoria": "reproducao",
+      "curto": "A semente da cancrosa fica \"nua\": um tecido dela consome a própria casca durante o desenvolvimento.",
+      "longo": "O endosperma, tecido que guarda as reservas, consome a placenta e o tegumento, que seria a casca da semente. Por volta de 70 dias após a abertura da flor, os dois já desapareceram.",
+      "fontes": [
+        {
+          "titulo": "Anales del Jardín Botánico de Madrid (2017)",
+          "url": "https://doi.org/10.3989/ajbm.2444",
+          "trecho": "both the placenta and the integument of the ovule were completely consumed by the haustorial portion of the endosperm",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resultados; estudo com árvores de Magdalena, Argentina | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360614202/large.jpeg",
+          "alt": "Close de um ramo de cancrosa contra um fundo escuro. As folhas verdes e brilhantes têm forma de losango, com pontas finas como espinhos.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/204052900"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 A semente da cancrosa fica \"nua\": um tecido dela consome a própria casca durante o desenvolvimento.",
+          "resposta": "📚 Fonte: Anales del Jardín Botánico de Madrid (2017)\nhttps://doi.org/10.3989/ajbm.2444\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 A semente da cancrosa fica \"nua\": um tecido dela consome a própria casca durante o desenvolvimento.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O endosperma, tecido que guarda as reservas, consome a placenta e o tegumento, que seria a casca da semente. Por volta de 70 dias após a abertura da flor, os dois já desapareceram.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O endosperma, tecido que guarda as reservas, consome a placenta e o tegumento, que seria a casca da semente. Por volta de 70 dias após a abertura da flor, os dois já desapareceram.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O endosperma, tecido que guarda as reservas, consome a placenta e o tegumento, que seria a casca da semente. Por volta de 70 dias após a abertura da flor, os dois já desapareceram.\n\n📚 Fontes:\nAnales del Jardín Botánico de Madrid (2017): https://doi.org/10.3989/ajbm.2444\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-06",
+      "categoria": "papel-ecologico",
+      "curto": "A cancrosa floresce no inverno, quando há menos polinizadores.",
+      "longo": "Em matas costeiras de Buenos Aires, na Argentina, ela foi a única das quatro árvores estudadas com pólen nas armadilhas de insetos em agosto e setembro. Em agosto, somou 31,4% dos grãos.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (2009)",
+          "url": "https://www.redalyc.org/pdf/449/44918836025.pdf",
+          "trecho": "En agosto y septiembre, J. rhombifolia fue la única especie focal representada en la muestra polínica de las trampas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resultados e discussão (florece durante el invierno, un período... en el cual disminuye la abundancia de polinizadores)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247688763/large.jpeg",
+          "alt": "Ramos de cancrosa ao sol, cheios de folhas verdes em forma de losango, com um muro desfocado atrás.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/144329480"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 A cancrosa floresce no inverno, quando há menos polinizadores.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (2009)\nhttps://www.redalyc.org/pdf/449/44918836025.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 A cancrosa floresce no inverno, quando há menos polinizadores.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Em matas costeiras de Buenos Aires, na Argentina, ela foi a única das quatro árvores estudadas com pólen nas armadilhas de insetos em agosto e setembro. Em agosto, somou 31,4% dos grãos.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Em matas costeiras de Buenos Aires, na Argentina, ela foi a única das quatro árvores estudadas com pólen nas armadilhas de insetos em agosto e setembro. Em agosto, somou 31,4% dos grãos.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Em matas costeiras de Buenos Aires, na Argentina, ela foi a única das quatro árvores estudadas com pólen nas armadilhas de insetos em agosto e setembro. Em agosto, somou 31,4% dos grãos.\n\n📚 Fontes:\nRevista de Biología Tropical (2009): https://www.redalyc.org/pdf/449/44918836025.pdf\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-07",
+      "categoria": "cultura",
+      "curto": "No campo argentino, há quem acredite que a cancrosa prevê chuva e não é danificada por raios.",
+      "longo": "Pela crença, as folhas se fecham quando vem chuva. As folhas de quatro pontas, em forma de cruz, renderam à planta a fama de \"árvore bendita\".",
+      "fontes": [
+        {
+          "titulo": "Jardim Botânico de Buenos Aires",
+          "url": "https://www.buenosaires.gob.ar/noticias/jodina-rhombifolia",
+          "trecho": "cuando sus hojas se cierran, anuncian lluvias",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "crença registrada pelo Jardim Botânico de Buenos Aires; apresentada como crença | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360614202/large.jpeg",
+          "alt": "Close de um ramo de cancrosa contra um fundo escuro. As folhas verdes e brilhantes têm forma de losango, com pontas finas como espinhos.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/204052900"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 No campo argentino, há quem acredite que a cancrosa prevê chuva e não é danificada por raios.",
+          "resposta": "📚 Fonte: Jardim Botânico de Buenos Aires\nhttps://www.buenosaires.gob.ar/noticias/jodina-rhombifolia\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 No campo argentino, há quem acredite que a cancrosa prevê chuva e não é danificada por raios.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Pela crença, as folhas se fecham quando vem chuva. As folhas de quatro pontas, em forma de cruz, renderam à planta a fama de \"árvore bendita\".",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Pela crença, as folhas se fecham quando vem chuva. As folhas de quatro pontas, em forma de cruz, renderam à planta a fama de \"árvore bendita\".\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Pela crença, as folhas se fecham quando vem chuva. As folhas de quatro pontas, em forma de cruz, renderam à planta a fama de \"árvore bendita\".\n\n📚 Fontes:\nJardim Botânico de Buenos Aires: https://www.buenosaires.gob.ar/noticias/jodina-rhombifolia\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-08",
+      "categoria": "ciencia",
+      "curto": "A camada branca e doce do fruto da cancrosa vem do disco que produzia néctar na flor.",
+      "longo": "Depois da floração, o disco nectarífero cresce e envolve quase todo o fruto. Em 2017, pesquisadores argentinos apontaram que essa participação ainda não tinha sido mencionada.",
+      "fontes": [
+        {
+          "titulo": "Anales del Jardín Botánico de Madrid (2017)",
+          "url": "https://doi.org/10.3989/ajbm.2444",
+          "trecho": "the nectary disk underwent changes forming a whitish, fleshy, and sweet taste covering",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resultados e resumo ('has not been mentioned previously')"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247688763/large.jpeg",
+          "alt": "Ramos de cancrosa ao sol, cheios de folhas verdes em forma de losango, com um muro desfocado atrás.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/144329480"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 A camada branca e doce do fruto da cancrosa vem do disco que produzia néctar na flor.",
+          "resposta": "📚 Fonte: Anales del Jardín Botánico de Madrid (2017)\nhttps://doi.org/10.3989/ajbm.2444\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 A camada branca e doce do fruto da cancrosa vem do disco que produzia néctar na flor.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Depois da floração, o disco nectarífero cresce e envolve quase todo o fruto. Em 2017, pesquisadores argentinos apontaram que essa participação ainda não tinha sido mencionada.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Depois da floração, o disco nectarífero cresce e envolve quase todo o fruto. Em 2017, pesquisadores argentinos apontaram que essa participação ainda não tinha sido mencionada.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Depois da floração, o disco nectarífero cresce e envolve quase todo o fruto. Em 2017, pesquisadores argentinos apontaram que essa participação ainda não tinha sido mencionada.\n\n📚 Fontes:\nAnales del Jardín Botánico de Madrid (2017): https://doi.org/10.3989/ajbm.2444\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-09",
+      "categoria": "curiosidade",
+      "curto": "A cancrosa é a única espécie do gênero Jodina, exclusivo da América do Sul.",
+      "longo": "Ele vai da Bolívia ao centro da Argentina, passando pelo extremo sul do Brasil e pelo Uruguai.",
+      "fontes": [
+        {
+          "titulo": "Anales del Jardín Botánico de Madrid (2017)",
+          "url": "https://doi.org/10.3989/ajbm.2444",
+          "trecho": "This is a monotypic genus with the species J. rhombifolia",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "introdução; limite sul no norte do rio Colorado (Buenos Aires e La Pampa) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360614202/large.jpeg",
+          "alt": "Close de um ramo de cancrosa contra um fundo escuro. As folhas verdes e brilhantes têm forma de losango, com pontas finas como espinhos.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/204052900"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 A cancrosa é a única espécie do gênero Jodina, exclusivo da América do Sul.",
+          "resposta": "📚 Fonte: Anales del Jardín Botánico de Madrid (2017)\nhttps://doi.org/10.3989/ajbm.2444\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 A cancrosa é a única espécie do gênero Jodina, exclusivo da América do Sul.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Ele vai da Bolívia ao centro da Argentina, passando pelo extremo sul do Brasil e pelo Uruguai.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Ele vai da Bolívia ao centro da Argentina, passando pelo extremo sul do Brasil e pelo Uruguai.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Ele vai da Bolívia ao centro da Argentina, passando pelo extremo sul do Brasil e pelo Uruguai.\n\n📚 Fontes:\nAnales del Jardín Botánico de Madrid (2017): https://doi.org/10.3989/ajbm.2444\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-10",
+      "categoria": "como-ajudar",
+      "curto": "Vai comprar espinheira-santa? Confira a procedência: a cancrosa é uma das plantas confundidas com ela.",
+      "longo": "As folhas parecidas causam a confusão. Um estudo sobre a erva brasileira mostrou que muitos produtos vendidos como espinheira-santa (Monteverdia ilicifolia) eram adulterados e de qualidade inferior.",
+      "fontes": [
+        {
+          "titulo": "Microscopy and Microanalysis (2023)",
+          "url": "https://doi.org/10.1093/micmic/ozad098",
+          "trecho": "many commercial espinheira-santa materials were adulterated and of inferior quality",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no Europe PMC (MED/37639710), que lista Jodina rhombifolia entre as espécies confundidas | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247688763/large.jpeg",
+          "alt": "Ramos de cancrosa ao sol, cheios de folhas verdes em forma de losango, com um muro desfocado atrás.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/144329480"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Vai comprar espinheira-santa? Confira a procedência: a cancrosa é uma das plantas confundidas com ela.",
+          "resposta": "📚 Fonte: Microscopy and Microanalysis (2023)\nhttps://doi.org/10.1093/micmic/ozad098\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 Vai comprar espinheira-santa? Confira a procedência: a cancrosa é uma das plantas confundidas com ela.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 As folhas parecidas causam a confusão. Um estudo sobre a erva brasileira mostrou que muitos produtos vendidos como espinheira-santa (Monteverdia ilicifolia) eram adulterados e de qualidade inferior.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 As folhas parecidas causam a confusão. Um estudo sobre a erva brasileira mostrou que muitos produtos vendidos como espinheira-santa (Monteverdia ilicifolia) eram adulterados e de qualidade inferior.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 As folhas parecidas causam a confusão. Um estudo sobre a erva brasileira mostrou que muitos produtos vendidos como espinheira-santa (Monteverdia ilicifolia) eram adulterados e de qualidade inferior.\n\n📚 Fontes:\nMicroscopy and Microanalysis (2023): https://doi.org/10.1093/micmic/ozad098\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-11",
+      "categoria": "aparencia",
+      "curto": "As pétalas da cancrosa não caem com a flor: crescem, ficam avermelhadas e cobrem o fruto.",
+      "longo": "Elas só se soltam cerca de 180 dias após a abertura da flor. Aí aparece a camada branca do fruto maduro, de uns 7 por 9 milímetros.",
+      "fontes": [
+        {
+          "titulo": "Anales del Jardín Botánico de Madrid (2017)",
+          "url": "https://doi.org/10.3989/ajbm.2444",
+          "trecho": "petals were persistent and increased in size, becoming reddish as the fruit was ripening",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resultados; tabela 2"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360614202/large.jpeg",
+          "alt": "Close de um ramo de cancrosa contra um fundo escuro. As folhas verdes e brilhantes têm forma de losango, com pontas finas como espinhos.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/204052900"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 As pétalas da cancrosa não caem com a flor: crescem, ficam avermelhadas e cobrem o fruto.",
+          "resposta": "📚 Fonte: Anales del Jardín Botánico de Madrid (2017)\nhttps://doi.org/10.3989/ajbm.2444\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 As pétalas da cancrosa não caem com a flor: crescem, ficam avermelhadas e cobrem o fruto.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Elas só se soltam cerca de 180 dias após a abertura da flor. Aí aparece a camada branca do fruto maduro, de uns 7 por 9 milímetros.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Elas só se soltam cerca de 180 dias após a abertura da flor. Aí aparece a camada branca do fruto maduro, de uns 7 por 9 milímetros.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Elas só se soltam cerca de 180 dias após a abertura da flor. Aí aparece a camada branca do fruto maduro, de uns 7 por 9 milímetros.\n\n📚 Fontes:\nAnales del Jardín Botánico de Madrid (2017): https://doi.org/10.3989/ajbm.2444\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-12",
+      "categoria": "cultura",
+      "curto": "Carvões de cancrosa foram achados num sítio de caçadores-coletores de mais de mil anos, na Argentina.",
+      "longo": "O sítio Zoko Andi 1 fica perto do rio Colorado, na província de Buenos Aires. A camada com os carvões foi datada em cerca de 1.500 a 1.300 anos antes do presente.",
+      "fontes": [
+        {
+          "titulo": "Journal of Arid Environments (2021)",
+          "url": "https://doi.org/10.1016/j.jaridenv.2020.104405",
+          "trecho": "The charcoals were assigned to Prosopis caldenia, Prosopis sp., Senna sp. (Fabaceae), Jodina rhombifolia (Santalaceae)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no Europe PMC (AGR/IND607238702); datas em anos 14C AP"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247688763/large.jpeg",
+          "alt": "Ramos de cancrosa ao sol, cheios de folhas verdes em forma de losango, com um muro desfocado atrás.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/144329480"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Carvões de cancrosa foram achados num sítio de caçadores-coletores de mais de mil anos, na Argentina.",
+          "resposta": "📚 Fonte: Journal of Arid Environments (2021)\nhttps://doi.org/10.1016/j.jaridenv.2020.104405\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 Carvões de cancrosa foram achados num sítio de caçadores-coletores de mais de mil anos, na Argentina.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O sítio Zoko Andi 1 fica perto do rio Colorado, na província de Buenos Aires. A camada com os carvões foi datada em cerca de 1.500 a 1.300 anos antes do presente.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O sítio Zoko Andi 1 fica perto do rio Colorado, na província de Buenos Aires. A camada com os carvões foi datada em cerca de 1.500 a 1.300 anos antes do presente.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O sítio Zoko Andi 1 fica perto do rio Colorado, na província de Buenos Aires. A camada com os carvões foi datada em cerca de 1.500 a 1.300 anos antes do presente.\n\n📚 Fontes:\nJournal of Arid Environments (2021): https://doi.org/10.1016/j.jaridenv.2020.104405\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-13",
+      "categoria": "conservacao",
+      "curto": "As sementes da cancrosa têm dormência, e um estudo argentino não conseguiu fazê-las germinar.",
+      "longo": "Os pesquisadores testaram frio úmido e calor seco com sementes de uma mata ameaçada dos Pampas. Saber quebrar a dormência ajuda a planejar a restauração com espécies nativas.",
+      "fontes": [
+        {
+          "titulo": "Artigo de 2023 sobre germinação nos Pampas (via Europe PMC)",
+          "url": "https://europepmc.org/article/AGR/IND608050532",
+          "trecho": "environmental conditions for J. rhombifolia germination were not attained",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no Europe PMC (AGR/IND608050532, 2023) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360614202/large.jpeg",
+          "alt": "Close de um ramo de cancrosa contra um fundo escuro. As folhas verdes e brilhantes têm forma de losango, com pontas finas como espinhos.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/204052900"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 As sementes da cancrosa têm dormência, e um estudo argentino não conseguiu fazê-las germinar.",
+          "resposta": "📚 Fonte: Artigo de 2023 sobre germinação nos Pampas (via Europe PMC)\nhttps://europepmc.org/article/AGR/IND608050532\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 As sementes da cancrosa têm dormência, e um estudo argentino não conseguiu fazê-las germinar.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Os pesquisadores testaram frio úmido e calor seco com sementes de uma mata ameaçada dos Pampas. Saber quebrar a dormência ajuda a planejar a restauração com espécies nativas.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Os pesquisadores testaram frio úmido e calor seco com sementes de uma mata ameaçada dos Pampas. Saber quebrar a dormência ajuda a planejar a restauração com espécies nativas.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Os pesquisadores testaram frio úmido e calor seco com sementes de uma mata ameaçada dos Pampas. Saber quebrar a dormência ajuda a planejar a restauração com espécies nativas.\n\n📚 Fontes:\nArtigo de 2023 sobre germinação nos Pampas (via Europe PMC): https://europepmc.org/article/AGR/IND608050532\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-14",
+      "categoria": "aparencia",
+      "curto": "As flores da cancrosa têm só meio centímetro, mas o perfume é sentido à distância.",
+      "longo": "Branco-esverdeadas e pequenas, elas chamam pouca atenção de quem olha. A descrição é do Jardim Botânico de Buenos Aires.",
+      "fontes": [
+        {
+          "titulo": "Jardim Botânico de Buenos Aires",
+          "url": "https://www.buenosaires.gob.ar/noticias/jodina-rhombifolia",
+          "trecho": "poco llamativas visualmente pero con un aroma muy fragante que se percibe a la distancia",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "página \"La Planta del Mes\""
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247688763/large.jpeg",
+          "alt": "Ramos de cancrosa ao sol, cheios de folhas verdes em forma de losango, com um muro desfocado atrás.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/144329480"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 As flores da cancrosa têm só meio centímetro, mas o perfume é sentido à distância.",
+          "resposta": "📚 Fonte: Jardim Botânico de Buenos Aires\nhttps://www.buenosaires.gob.ar/noticias/jodina-rhombifolia\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 As flores da cancrosa têm só meio centímetro, mas o perfume é sentido à distância.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Branco-esverdeadas e pequenas, elas chamam pouca atenção de quem olha. A descrição é do Jardim Botânico de Buenos Aires.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Branco-esverdeadas e pequenas, elas chamam pouca atenção de quem olha. A descrição é do Jardim Botânico de Buenos Aires.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Branco-esverdeadas e pequenas, elas chamam pouca atenção de quem olha. A descrição é do Jardim Botânico de Buenos Aires.\n\n📚 Fontes:\nJardim Botânico de Buenos Aires: https://www.buenosaires.gob.ar/noticias/jodina-rhombifolia\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-15",
+      "categoria": "ciencia",
+      "curto": "Em ratos de laboratório, um extrato das folhas de cancrosa reduziu o consumo de álcool em até 68%.",
+      "longo": "O teste, de 2015, partiu do uso da planta contra o alcoolismo na medicina popular argentina. A redução foi de 29%, 44% e 68%, conforme a dose. O resultado vale para ratos.",
+      "fontes": [
+        {
+          "titulo": "Journal of Ethnopharmacology (2015)",
+          "url": "https://doi.org/10.1016/j.jep.2015.07.046",
+          "trecho": "The magnitude in reduction of daily ethanol intake was approximately 29%, 44% and 68%",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no Europe PMC (MED/26253580)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360614202/large.jpeg",
+          "alt": "Close de um ramo de cancrosa contra um fundo escuro. As folhas verdes e brilhantes têm forma de losango, com pontas finas como espinhos.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/204052900"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Em ratos de laboratório, um extrato das folhas de cancrosa reduziu o consumo de álcool em até 68%.",
+          "resposta": "📚 Fonte: Journal of Ethnopharmacology (2015)\nhttps://doi.org/10.1016/j.jep.2015.07.046\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 Em ratos de laboratório, um extrato das folhas de cancrosa reduziu o consumo de álcool em até 68%.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O teste, de 2015, partiu do uso da planta contra o alcoolismo na medicina popular argentina. A redução foi de 29%, 44% e 68%, conforme a dose. O resultado vale para ratos.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O teste, de 2015, partiu do uso da planta contra o alcoolismo na medicina popular argentina. A redução foi de 29%, 44% e 68%, conforme a dose. O resultado vale para ratos.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 O teste, de 2015, partiu do uso da planta contra o alcoolismo na medicina popular argentina. A redução foi de 29%, 44% e 68%, conforme a dose. O resultado vale para ratos.\n\n📚 Fontes:\nJournal of Ethnopharmacology (2015): https://doi.org/10.1016/j.jep.2015.07.046\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-16",
+      "categoria": "habitat",
+      "curto": "No Brasil, a cancrosa é nativa só do Rio Grande do Sul e de Santa Catarina.",
+      "longo": "Ela cresce no Pampa e na Mata Atlântica, em campos, matas de beira de rio, matas com araucária e restingas.",
+      "fontes": [
+        {
+          "titulo": "Flora e Funga do Brasil (JBRJ)",
+          "url": "https://floradobrasil.jbrj.gov.br/FB14412",
+          "trecho": "Campo Limpo, Floresta Ciliar ou Galeria, Floresta Ombrófila Mista, Restinga",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "FB14412, pela cópia local da Flora e Funga (site fora do ar em 24/12/2026)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247688763/large.jpeg",
+          "alt": "Ramos de cancrosa ao sol, cheios de folhas verdes em forma de losango, com um muro desfocado atrás.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/144329480"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 No Brasil, a cancrosa é nativa só do Rio Grande do Sul e de Santa Catarina.",
+          "resposta": "📚 Fonte: Flora e Funga do Brasil (JBRJ)\nhttps://floradobrasil.jbrj.gov.br/FB14412\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 No Brasil, a cancrosa é nativa só do Rio Grande do Sul e de Santa Catarina.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Ela cresce no Pampa e na Mata Atlântica, em campos, matas de beira de rio, matas com araucária e restingas.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Ela cresce no Pampa e na Mata Atlântica, em campos, matas de beira de rio, matas com araucária e restingas.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Ela cresce no Pampa e na Mata Atlântica, em campos, matas de beira de rio, matas com araucária e restingas.\n\n📚 Fontes:\nFlora e Funga do Brasil (JBRJ): https://floradobrasil.jbrj.gov.br/FB14412\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-17",
+      "categoria": "conservacao",
+      "curto": "Grupos de cancrosa podem ajudar a preservar a mata nativa onde o alfeneiro invade.",
+      "longo": "Na Argentina, a densidade dessa árvore invasora aumentou cerca de dez vezes entre 0 e 10 metros de distância dos troncos de cancrosa. A causa ainda não é conhecida.",
+      "fontes": [
+        {
+          "titulo": "Artigo de 2026 sobre alfeneiro e Jodina (via Europe PMC)",
+          "url": "https://europepmc.org/article/AGR/IND609499252",
+          "trecho": "Clumps of J. rhombifolia could help to preserve the structure of native forest at small spatial scale in the invaded forest",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo no Europe PMC (AGR/IND609499252)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360614202/large.jpeg",
+          "alt": "Close de um ramo de cancrosa contra um fundo escuro. As folhas verdes e brilhantes têm forma de losango, com pontas finas como espinhos.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/204052900"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Grupos de cancrosa podem ajudar a preservar a mata nativa onde o alfeneiro invade.",
+          "resposta": "📚 Fonte: Artigo de 2026 sobre alfeneiro e Jodina (via Europe PMC)\nhttps://europepmc.org/article/AGR/IND609499252\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 Grupos de cancrosa podem ajudar a preservar a mata nativa onde o alfeneiro invade.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Na Argentina, a densidade dessa árvore invasora aumentou cerca de dez vezes entre 0 e 10 metros de distância dos troncos de cancrosa. A causa ainda não é conhecida.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Na Argentina, a densidade dessa árvore invasora aumentou cerca de dez vezes entre 0 e 10 metros de distância dos troncos de cancrosa. A causa ainda não é conhecida.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Na Argentina, a densidade dessa árvore invasora aumentou cerca de dez vezes entre 0 e 10 metros de distância dos troncos de cancrosa. A causa ainda não é conhecida.\n\n📚 Fontes:\nArtigo de 2026 sobre alfeneiro e Jodina (via Europe PMC): https://europepmc.org/article/AGR/IND609499252\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-18",
+      "categoria": "reproducao",
+      "curto": "Se faltam insetos, a cancrosa pode formar frutos com o próprio pólen.",
+      "longo": "Suas flores têm os dois sexos e são visitadas por insetos. Um estudo em Buenos Aires indica que a autopolinização pode garantir a reprodução quando faltam polinizadores.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (2009)",
+          "url": "https://www.redalyc.org/pdf/449/44918836025.pdf",
+          "trecho": "el aseguramiento reproductivo a través de la autopolinización espontánea permitiría la reproducción de esta especie en condiciones de falta polinizadores",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "discussão"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247688763/large.jpeg",
+          "alt": "Ramos de cancrosa ao sol, cheios de folhas verdes em forma de losango, com um muro desfocado atrás.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/144329480"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Se faltam insetos, a cancrosa pode formar frutos com o próprio pólen.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (2009)\nhttps://www.redalyc.org/pdf/449/44918836025.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 Se faltam insetos, a cancrosa pode formar frutos com o próprio pólen.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Suas flores têm os dois sexos e são visitadas por insetos. Um estudo em Buenos Aires indica que a autopolinização pode garantir a reprodução quando faltam polinizadores.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Suas flores têm os dois sexos e são visitadas por insetos. Um estudo em Buenos Aires indica que a autopolinização pode garantir a reprodução quando faltam polinizadores.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Suas flores têm os dois sexos e são visitadas por insetos. Um estudo em Buenos Aires indica que a autopolinização pode garantir a reprodução quando faltam polinizadores.\n\n📚 Fontes:\nRevista de Biología Tropical (2009): https://www.redalyc.org/pdf/449/44918836025.pdf\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-19",
+      "categoria": "cultura",
+      "curto": "Uma revisão reuniu 265 registros de uso popular da cancrosa na Argentina, alguns do século 19.",
+      "longo": "As folhas são a parte mais usada, em geral em infusões, e o destaque são os problemas digestivos. São usos tradicionais, reunidos em 62 fontes.",
+      "fontes": [
+        {
+          "titulo": "Revista del Museo de La Plata (2025)",
+          "url": "https://publicaciones.fcnym.unlp.edu.ar/rmlp/article/download/2610/2339/9253",
+          "trecho": "Se recopilaron 265 referencias de uso popular de J. rhombifolia como planta única",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "resumo e introdução (Espejo 1871; Hieronymus 1882)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360614202/large.jpeg",
+          "alt": "Close de um ramo de cancrosa contra um fundo escuro. As folhas verdes e brilhantes têm forma de losango, com pontas finas como espinhos.\n\nFoto: Frank Thomas Sautter (CC0), via iNaturalist: https://www.inaturalist.org/observations/204052900"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Uma revisão reuniu 265 registros de uso popular da cancrosa na Argentina, alguns do século 19.",
+          "resposta": "📚 Fonte: Revista del Museo de La Plata (2025)\nhttps://publicaciones.fcnym.unlp.edu.ar/rmlp/article/download/2610/2339/9253\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 Frank Thomas Sautter (CC0)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 Uma revisão reuniu 265 registros de uso popular da cancrosa na Argentina, alguns do século 19.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 As folhas são a parte mais usada, em geral em infusões, e o destaque são os problemas digestivos. São usos tradicionais, reunidos em 62 fontes.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 As folhas são a parte mais usada, em geral em infusões, e o destaque são os problemas digestivos. São usos tradicionais, reunidos em 62 fontes.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 As folhas são a parte mais usada, em geral em infusões, e o destaque são os problemas digestivos. São usos tradicionais, reunidos em 62 fontes.\n\n📚 Fontes:\nRevista del Museo de La Plata (2025): https://publicaciones.fcnym.unlp.edu.ar/rmlp/article/download/2610/2339/9253\n📷 Frank Thomas Sautter (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    },
+    {
+      "id": "cancrosa-20",
+      "categoria": "habitat",
+      "curto": "A cancrosa aparece sempre em grupo com outras espécies, em baixa densidade.",
+      "longo": "Por isso, há o conhecimento popular de que ela não sobrevive sozinha. O registro está num livro do Ministério do Meio Ambiente sobre plantas do Sul.",
+      "fontes": [
+        {
+          "titulo": "Plantas para o Futuro – Região Sul (MMA, via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1573761007410",
+          "trecho": "popularmente é reconhecido que a espécie não sobrevive de forma solitária",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "importância ecológica"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247688763/large.jpeg",
+          "alt": "Ramos de cancrosa ao sol, cheios de folhas verdes em forma de losango, com um muro desfocado atrás.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/144329480"
+        },
+        "bluesky": {
+          "principal": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 A cancrosa aparece sempre em grupo com outras espécies, em baixa densidade.",
+          "resposta": "📚 Fonte: Plantas para o Futuro – Região Sul (MMA, via SiBBr)\nhttps://specieslist.sibbr.gov.br/speciesListItem/list/drt1573761007410\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/371182\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🌿 Cancrosa (Jodina rhombifolia)\n\n💡 A cancrosa aparece sempre em grupo com outras espécies, em baixa densidade.",
+        "threads": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Por isso, há o conhecimento popular de que ela não sobrevive sozinha. O registro está num livro do Ministério do Meio Ambiente sobre plantas do Sul.",
+        "mastodon": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Por isso, há o conhecimento popular de que ela não sobrevive sozinha. O registro está num livro do Ministério do Meio Ambiente sobre plantas do Sul.\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica",
+        "instagram": "🌿 Cancrosa\n🔬 Jodina rhombifolia\n🌳 Mata Atlântica · Pampa\n\n💡 Por isso, há o conhecimento popular de que ela não sobrevive sozinha. O registro está num livro do Ministério do Meio Ambiente sobre plantas do Sul.\n\n📚 Fontes:\nPlantas para o Futuro – Região Sul (MMA, via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1573761007410\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 371182,
+  "ids": {
+    "jbrj": "14412",
+    "inaturalist": 371182,
+    "wikidata": "Q149871"
+  }
+}

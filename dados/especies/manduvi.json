@@ -1,0 +1,718 @@
+{
+  "id": "manduvi",
+  "nome": "manduvi",
+  "artigo": "o",
+  "cientifico": "Sterculia apetala",
+  "grupo": "arvore",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "mandovi",
+    "amendoim-de-bugre",
+    "amendoim-de-arara"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Cerrado",
+    "Pantanal"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta na Portaria GM/MMA 1.783/2026 (busca por 'Sterculia' na cópia local do texto) nem foi achada avaliação do CNCFlora; por isso, NE. Endemismo pela Flora e Funga do Brasil (FB23607: https://floradobrasil.jbrj.gov.br/FB23607), lida na cópia local da base, porque o web service do JBRJ estava fora do ar em 24/12/2026. Divergência: a Flora cita só Amazônia e Cerrado (AC, AM, GO, PA); o Pantanal foi incluído por Pizo et al. (2008) e pela tese de Santos Júnior (UnB, 2010), feitas com populações do Pantanal de MS."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350083989/large.jpg",
+      "autor": "Thomaz Ricardo Favreto Sinani",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/198606518",
+      "largura": 2048,
+      "altura": 1152,
+      "descricao": "Três partes arredondadas de um fruto bege do manduvi, ainda fechadas, em um galho. Em volta há folhas recortadas e já gastas, contra o céu azul."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217954203/large.jpeg",
+      "autor": "Carlos Otávio Gussoni",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/128321908",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Um manduvi isolado na beira de uma lagoa, com tronco claro e copa inclinada para um lado. Há um ninho de gravetos em um dos galhos."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540930339/large.jpg",
+      "autor": "Geetha Ramaswami",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/300227711",
+      "largura": 2048,
+      "altura": 1542,
+      "descricao": "Um fruto marrom do manduvi, já aberto, formado por várias partes em estrela. Ele está entre galhos quase sem folhas, sob céu azul."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "manduvi-01",
+      "categoria": "papel-ecologico",
+      "curto": "O tucano-toco come ovos de arara-azul, mas também planta o manduvi, a árvore onde ela faz ninho.",
+      "longo": "No Pantanal, ele responde por 83,3% da dispersão das sementes da árvore e por cerca de 53% dos ovos de arara-azul predados. Assim, a arara depende indiretamente dele.",
+      "fontes": [
+        {
+          "titulo": "Pizo et al. 2008 – Biological Conservation",
+          "url": "https://repositorio.unesp.br/items/a9e282f5-6830-4693-a533-c68693324391/full",
+          "trecho": "responsible for 83.3% of the seed dispersal",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Pizo et al. 2008 – Biological Conservation",
+          "url": "https://repositorio.unesp.br/items/a9e282f5-6830-4693-a533-c68693324391/full",
+          "trecho": "the reproduction of the hyacinth macaw is indirectly dependent on the seed dispersal services of its nest predator",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo do artigo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350083989/large.jpg",
+          "alt": "Três partes arredondadas de um fruto bege do manduvi, ainda fechadas, em um galho. Em volta há folhas recortadas e já gastas, contra o céu azul.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198606518"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 O tucano-toco come ovos de arara-azul, mas também planta o manduvi, a árvore onde ela faz ninho.",
+          "resposta": "📚 Fonte: Pizo et al. 2008 – Biological Conservation\nhttps://repositorio.unesp.br/items/a9e282f5-6830-4693-a533-c68693324391/full\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 O tucano-toco come ovos de arara-azul, mas também planta o manduvi, a árvore onde ela faz ninho.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 No Pantanal, ele responde por 83,3% da dispersão das sementes da árvore e por cerca de 53% dos ovos de arara-azul predados. Assim, a arara depende indiretamente dele.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 No Pantanal, ele responde por 83,3% da dispersão das sementes da árvore e por cerca de 53% dos ovos de arara-azul predados. Assim, a arara depende indiretamente dele.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 No Pantanal, ele responde por 83,3% da dispersão das sementes da árvore e por cerca de 53% dos ovos de arara-azul predados. Assim, a arara depende indiretamente dele.\n\n📚 Fontes:\nPizo et al. 2008 – Biological Conservation: https://repositorio.unesp.br/items/a9e282f5-6830-4693-a533-c68693324391/full\nPizo et al. 2008 – Biological Conservation: https://repositorio.unesp.br/items/a9e282f5-6830-4693-a533-c68693324391/full\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-02",
+      "categoria": "reproducao",
+      "curto": "No Pantanal, o manduvi leva cerca de 30 anos para começar a se reproduzir.",
+      "longo": "Em plantios adubados e espaçados na América Central, já houve árvores se reproduzindo com cinco anos.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "é necessário cerca de 30 anos (DAP≥25cm) para que as árvores de S. apetala cresçam até o",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "observadas árvores reproduzindo com cinco anos de idade",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Capítulo I"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217954203/large.jpeg",
+          "alt": "Um manduvi isolado na beira de uma lagoa, com tronco claro e copa inclinada para um lado. Há um ninho de gravetos em um dos galhos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/128321908"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 No Pantanal, o manduvi leva cerca de 30 anos para começar a se reproduzir.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 No Pantanal, o manduvi leva cerca de 30 anos para começar a se reproduzir.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Em plantios adubados e espaçados na América Central, já houve árvores se reproduzindo com cinco anos.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Em plantios adubados e espaçados na América Central, já houve árvores se reproduzindo com cinco anos.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Em plantios adubados e espaçados na América Central, já houve árvores se reproduzindo com cinco anos.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-03",
+      "categoria": "aparencia",
+      "curto": "As flores do manduvi não têm pétalas: o que se vê é um cálice carnoso, branco-amarelado com roxo.",
+      "longo": "É isso que indica o \"apetala\" do nome científico, Sterculia apetala.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "exibindo exclusivamente um cálice carnoso, de cor branca-amarelada com detalhes em roxo",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução geral"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540930339/large.jpg",
+          "alt": "Um fruto marrom do manduvi, já aberto, formado por várias partes em estrela. Ele está entre galhos quase sem folhas, sob céu azul.\n\nFoto: Geetha Ramaswami (CC BY), via iNaturalist: https://www.inaturalist.org/observations/300227711"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 As flores do manduvi não têm pétalas: o que se vê é um cálice carnoso, branco-amarelado com roxo.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Geetha Ramaswami (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 As flores do manduvi não têm pétalas: o que se vê é um cálice carnoso, branco-amarelado com roxo.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 É isso que indica o \"apetala\" do nome científico, Sterculia apetala.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 É isso que indica o \"apetala\" do nome científico, Sterculia apetala.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 É isso que indica o \"apetala\" do nome científico, Sterculia apetala.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Geetha Ramaswami (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-04",
+      "categoria": "papel-ecologico",
+      "curto": "No Pantanal, 95% dos ninhos de arara-azul ficam em troncos de manduvi.",
+      "longo": "As árvores usadas são grandes, com pelo menos 50 centímetros de diâmetro e cerca de 60 anos ou mais.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "nidificando em 95% dos casos nos troncos de Sterculia apetala",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo e Introdução geral ('≥50cm (≥60 anos)'); a Agência FAPESP cita 90% | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350083989/large.jpg",
+          "alt": "Três partes arredondadas de um fruto bege do manduvi, ainda fechadas, em um galho. Em volta há folhas recortadas e já gastas, contra o céu azul.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198606518"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 No Pantanal, 95% dos ninhos de arara-azul ficam em troncos de manduvi.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 No Pantanal, 95% dos ninhos de arara-azul ficam em troncos de manduvi.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 As árvores usadas são grandes, com pelo menos 50 centímetros de diâmetro e cerca de 60 anos ou mais.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 As árvores usadas são grandes, com pelo menos 50 centímetros de diâmetro e cerca de 60 anos ou mais.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 As árvores usadas são grandes, com pelo menos 50 centímetros de diâmetro e cerca de 60 anos ou mais.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-05",
+      "categoria": "cultura",
+      "curto": "O manduvi é considerado a árvore símbolo do Panamá, país da América Central.",
+      "longo": "A espécie vai do sudeste do México à América do Sul e recebe mais de 35 nomes comuns nessa área.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "recebe mais de 35 nomes comuns e é considerada a árvore símbolo do Panamá",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução geral"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217954203/large.jpeg",
+          "alt": "Um manduvi isolado na beira de uma lagoa, com tronco claro e copa inclinada para um lado. Há um ninho de gravetos em um dos galhos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/128321908"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 O manduvi é considerado a árvore símbolo do Panamá, país da América Central.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 O manduvi é considerado a árvore símbolo do Panamá, país da América Central.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 A espécie vai do sudeste do México à América do Sul e recebe mais de 35 nomes comuns nessa área.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 A espécie vai do sudeste do México à América do Sul e recebe mais de 35 nomes comuns nessa área.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 A espécie vai do sudeste do México à América do Sul e recebe mais de 35 nomes comuns nessa área.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-06",
+      "categoria": "curiosidade",
+      "curto": "Pica-paus parecem abrir os primeiros buracos do manduvi, que depois servem de ninho a aves maiores.",
+      "longo": "A madeira macia facilita o trabalho. A arara-vermelha consegue alargar o buraco com o bico; o pato-do-mato não, e depende de outras aves.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "Estas aves podem ser consideradas pioneiras e são representadas principalmente pelos pica-paus",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Capítulo III, Discussão; sucessão proposta pelo autor | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540930339/large.jpg",
+          "alt": "Um fruto marrom do manduvi, já aberto, formado por várias partes em estrela. Ele está entre galhos quase sem folhas, sob céu azul.\n\nFoto: Geetha Ramaswami (CC BY), via iNaturalist: https://www.inaturalist.org/observations/300227711"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Pica-paus parecem abrir os primeiros buracos do manduvi, que depois servem de ninho a aves maiores.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Geetha Ramaswami (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 Pica-paus parecem abrir os primeiros buracos do manduvi, que depois servem de ninho a aves maiores.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 A madeira macia facilita o trabalho. A arara-vermelha consegue alargar o buraco com o bico; o pato-do-mato não, e depende de outras aves.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 A madeira macia facilita o trabalho. A arara-vermelha consegue alargar o buraco com o bico; o pato-do-mato não, e depende de outras aves.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 A madeira macia facilita o trabalho. A arara-vermelha consegue alargar o buraco com o bico; o pato-do-mato não, e depende de outras aves.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Geetha Ramaswami (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-07",
+      "categoria": "reproducao",
+      "curto": "As flores do manduvi têm cheiro desagradável, que pode atrair besouros ou moscas para a polinização.",
+      "longo": "O nome do gênero, Sterculia, vem do cheiro de esterco. Os polinizadores da espécie ainda não tinham sido identificados na época do estudo, em 2010.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "esta espécie é potencialmente polinizada por insetos como besouros ou moscas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução geral; hipótese pela síndrome floral"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350083989/large.jpg",
+          "alt": "Três partes arredondadas de um fruto bege do manduvi, ainda fechadas, em um galho. Em volta há folhas recortadas e já gastas, contra o céu azul.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198606518"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 As flores do manduvi têm cheiro desagradável, que pode atrair besouros ou moscas para a polinização.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 As flores do manduvi têm cheiro desagradável, que pode atrair besouros ou moscas para a polinização.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 O nome do gênero, Sterculia, vem do cheiro de esterco. Os polinizadores da espécie ainda não tinham sido identificados na época do estudo, em 2010.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 O nome do gênero, Sterculia, vem do cheiro de esterco. Os polinizadores da espécie ainda não tinham sido identificados na época do estudo, em 2010.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 O nome do gênero, Sterculia, vem do cheiro de esterco. Os polinizadores da espécie ainda não tinham sido identificados na época do estudo, em 2010.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-08",
+      "categoria": "papel-ecologico",
+      "curto": "Pelo menos 29 espécies de aves usam o manduvi no Pantanal, a maioria para fazer ninho.",
+      "longo": "Dessas, 19 se reproduzem em buracos do tronco, como o falcão-relógio. Outras fazem ninho nos galhos ou comem as sementes.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "Foram listadas 29 espécies de aves utilizando recursos disponibilizados por árvores de S. apetala no Pantanal",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Capítulo III"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217954203/large.jpeg",
+          "alt": "Um manduvi isolado na beira de uma lagoa, com tronco claro e copa inclinada para um lado. Há um ninho de gravetos em um dos galhos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/128321908"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Pelo menos 29 espécies de aves usam o manduvi no Pantanal, a maioria para fazer ninho.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 Pelo menos 29 espécies de aves usam o manduvi no Pantanal, a maioria para fazer ninho.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Dessas, 19 se reproduzem em buracos do tronco, como o falcão-relógio. Outras fazem ninho nos galhos ou comem as sementes.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Dessas, 19 se reproduzem em buracos do tronco, como o falcão-relógio. Outras fazem ninho nos galhos ou comem as sementes.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Dessas, 19 se reproduzem em buracos do tronco, como o falcão-relógio. Outras fazem ninho nos galhos ou comem as sementes.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-09",
+      "categoria": "aparencia",
+      "curto": "O fruto do manduvi é lenhoso por fora, vermelho por dentro e tem em média sete sementes.",
+      "longo": "Ele mede cerca de 11,5 por 8,5 centímetros e é um fruto seco, que se abre sozinho para expor as sementes.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "com pericarpo lenhoso e pubescente, vermelho internamente",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução geral; N=100 frutos"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540930339/large.jpg",
+          "alt": "Um fruto marrom do manduvi, já aberto, formado por várias partes em estrela. Ele está entre galhos quase sem folhas, sob céu azul.\n\nFoto: Geetha Ramaswami (CC BY), via iNaturalist: https://www.inaturalist.org/observations/300227711"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 O fruto do manduvi é lenhoso por fora, vermelho por dentro e tem em média sete sementes.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Geetha Ramaswami (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 O fruto do manduvi é lenhoso por fora, vermelho por dentro e tem em média sete sementes.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Ele mede cerca de 11,5 por 8,5 centímetros e é um fruto seco, que se abre sozinho para expor as sementes.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Ele mede cerca de 11,5 por 8,5 centímetros e é um fruto seco, que se abre sozinho para expor as sementes.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Ele mede cerca de 11,5 por 8,5 centímetros e é um fruto seco, que se abre sozinho para expor as sementes.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Geetha Ramaswami (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-10",
+      "categoria": "ciencia",
+      "curto": "Sementes de manduvis isolados no pasto germinam menos que as de manduvis da floresta.",
+      "longo": "Em um teste com sementes do Pantanal, germinaram 68% das que vieram do pasto e 82% das que vieram da mata. As mudas do pasto também saíram menores.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "Germinaram, em média, 82% das sementes coletadas em árvores na floresta",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Capítulo I, Resultados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350083989/large.jpg",
+          "alt": "Três partes arredondadas de um fruto bege do manduvi, ainda fechadas, em um galho. Em volta há folhas recortadas e já gastas, contra o céu azul.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198606518"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Sementes de manduvis isolados no pasto germinam menos que as de manduvis da floresta.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 Sementes de manduvis isolados no pasto germinam menos que as de manduvis da floresta.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Em um teste com sementes do Pantanal, germinaram 68% das que vieram do pasto e 82% das que vieram da mata. As mudas do pasto também saíram menores.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Em um teste com sementes do Pantanal, germinaram 68% das que vieram do pasto e 82% das que vieram da mata. As mudas do pasto também saíram menores.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Em um teste com sementes do Pantanal, germinaram 68% das que vieram do pasto e 82% das que vieram da mata. As mudas do pasto também saíram menores.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-11",
+      "categoria": "habitat",
+      "curto": "O manduvi cresce em matas que ocupam menos de 6% da área do Pantanal.",
+      "longo": "São as florestas semidecíduas, que perdem parte das folhas na seca, e as matas ciliares, na beira dos rios.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/dependente-do-inimigo/8831",
+          "trecho": "O manduvi ocorre apenas nas florestas semidecíduas e matas ciliares, que formam menos de 6% da área do Pantanal",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fala de Mauro Galetti, 14/05/2008 | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217954203/large.jpeg",
+          "alt": "Um manduvi isolado na beira de uma lagoa, com tronco claro e copa inclinada para um lado. Há um ninho de gravetos em um dos galhos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/128321908"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 O manduvi cresce em matas que ocupam menos de 6% da área do Pantanal.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/dependente-do-inimigo/8831\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 O manduvi cresce em matas que ocupam menos de 6% da área do Pantanal.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 São as florestas semidecíduas, que perdem parte das folhas na seca, e as matas ciliares, na beira dos rios.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 São as florestas semidecíduas, que perdem parte das folhas na seca, e as matas ciliares, na beira dos rios.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 São as florestas semidecíduas, que perdem parte das folhas na seca, e as matas ciliares, na beira dos rios.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/dependente-do-inimigo/8831\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-12",
+      "categoria": "cultura",
+      "curto": "As sementes do manduvi são comidas cruas ou torradas em partes do Brasil, do Caribe e da América Central.",
+      "longo": "Elas são ricas em gorduras e proteínas. No Pantanal, a árvore também é chamada de amendoim-de-bugre.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "As sementes são consumidas cruas ou torradas em alguns locais do Caribe, América Central e Brasil",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução geral"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540930339/large.jpg",
+          "alt": "Um fruto marrom do manduvi, já aberto, formado por várias partes em estrela. Ele está entre galhos quase sem folhas, sob céu azul.\n\nFoto: Geetha Ramaswami (CC BY), via iNaturalist: https://www.inaturalist.org/observations/300227711"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 As sementes do manduvi são comidas cruas ou torradas em partes do Brasil, do Caribe e da América Central.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Geetha Ramaswami (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 As sementes do manduvi são comidas cruas ou torradas em partes do Brasil, do Caribe e da América Central.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Elas são ricas em gorduras e proteínas. No Pantanal, a árvore também é chamada de amendoim-de-bugre.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Elas são ricas em gorduras e proteínas. No Pantanal, a árvore também é chamada de amendoim-de-bugre.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Elas são ricas em gorduras e proteínas. No Pantanal, a árvore também é chamada de amendoim-de-bugre.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Geetha Ramaswami (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-13",
+      "categoria": "papel-ecologico",
+      "curto": "A copa do manduvi também abriga ninhos: o tuiuiú constrói o dele sobre os galhos da árvore.",
+      "longo": "Cerca de um quarto das aves registradas na árvore, no Pantanal, faz ninho em forma de plataforma na copa. A caturrita é outra delas.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "encontram um local seguro para construir seus ninhos do tipo plataforma nos galhos da copa de S. apetala, por exemplo, Jabiru mycteria (Tuiuiú)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Capítulo III, Resultados"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350083989/large.jpg",
+          "alt": "Três partes arredondadas de um fruto bege do manduvi, ainda fechadas, em um galho. Em volta há folhas recortadas e já gastas, contra o céu azul.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198606518"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 A copa do manduvi também abriga ninhos: o tuiuiú constrói o dele sobre os galhos da árvore.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 A copa do manduvi também abriga ninhos: o tuiuiú constrói o dele sobre os galhos da árvore.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Cerca de um quarto das aves registradas na árvore, no Pantanal, faz ninho em forma de plataforma na copa. A caturrita é outra delas.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Cerca de um quarto das aves registradas na árvore, no Pantanal, faz ninho em forma de plataforma na copa. A caturrita é outra delas.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Cerca de um quarto das aves registradas na árvore, no Pantanal, faz ninho em forma de plataforma na copa. A caturrita é outra delas.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-14",
+      "categoria": "conservacao",
+      "curto": "Desmatar e pôr gado na área altera a população de manduvis e pode ameaçar o futuro da árvore.",
+      "longo": "O gado come e pisoteia as mudas, e as árvores adultas que sobram ficam mais expostas às ventanias. O estudo foi feito na Nhecolândia, no Pantanal.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "o desflorestamento somado à presença do gado bovino, como acontece no cenário Braquiária, altera a dinâmica populacional desta árvore",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Resumo"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217954203/large.jpeg",
+          "alt": "Um manduvi isolado na beira de uma lagoa, com tronco claro e copa inclinada para um lado. Há um ninho de gravetos em um dos galhos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/128321908"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Desmatar e pôr gado na área altera a população de manduvis e pode ameaçar o futuro da árvore.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 Desmatar e pôr gado na área altera a população de manduvis e pode ameaçar o futuro da árvore.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 O gado come e pisoteia as mudas, e as árvores adultas que sobram ficam mais expostas às ventanias. O estudo foi feito na Nhecolândia, no Pantanal.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 O gado come e pisoteia as mudas, e as árvores adultas que sobram ficam mais expostas às ventanias. O estudo foi feito na Nhecolândia, no Pantanal.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 O gado come e pisoteia as mudas, e as árvores adultas que sobram ficam mais expostas às ventanias. O estudo foi feito na Nhecolândia, no Pantanal.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-15",
+      "categoria": "aparencia",
+      "curto": "O manduvi costuma ter de 24 a 30 metros de altura, mas há relatos de árvores de até 50 metros.",
+      "longo": "Os gigantes foram registrados na Venezuela, em solos férteis, com até 2 metros de diâmetro no tronco.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "há relatos de indivíduos de até 50m de altura e 2m de DAP em solos férteis de florestas maduras sempre-verdes no Oeste da Venezuela Central",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução geral; dado de outro país dito no texto"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540930339/large.jpg",
+          "alt": "Um fruto marrom do manduvi, já aberto, formado por várias partes em estrela. Ele está entre galhos quase sem folhas, sob céu azul.\n\nFoto: Geetha Ramaswami (CC BY), via iNaturalist: https://www.inaturalist.org/observations/300227711"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 O manduvi costuma ter de 24 a 30 metros de altura, mas há relatos de árvores de até 50 metros.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Geetha Ramaswami (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 O manduvi costuma ter de 24 a 30 metros de altura, mas há relatos de árvores de até 50 metros.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Os gigantes foram registrados na Venezuela, em solos férteis, com até 2 metros de diâmetro no tronco.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Os gigantes foram registrados na Venezuela, em solos férteis, com até 2 metros de diâmetro no tronco.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Os gigantes foram registrados na Venezuela, em solos férteis, com até 2 metros de diâmetro no tronco.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Geetha Ramaswami (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-16",
+      "categoria": "ciencia",
+      "curto": "O tronco do manduvi guarda camadas anuais de crescimento, que permitem estimar a idade da árvore.",
+      "longo": "Na Nhecolândia, no Pantanal, o tronco engrossa em média só 6 milímetros por ano.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "apresentaram distintas camadas anuais de crescimento",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Capítulo I, Discussão, citando Santos Jr et al. (2006) | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350083989/large.jpg",
+          "alt": "Três partes arredondadas de um fruto bege do manduvi, ainda fechadas, em um galho. Em volta há folhas recortadas e já gastas, contra o céu azul.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198606518"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 O tronco do manduvi guarda camadas anuais de crescimento, que permitem estimar a idade da árvore.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 O tronco do manduvi guarda camadas anuais de crescimento, que permitem estimar a idade da árvore.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Na Nhecolândia, no Pantanal, o tronco engrossa em média só 6 milímetros por ano.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Na Nhecolândia, no Pantanal, o tronco engrossa em média só 6 milímetros por ano.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Na Nhecolândia, no Pantanal, o tronco engrossa em média só 6 milímetros por ano.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-17",
+      "categoria": "cultura",
+      "curto": "Leve e esponjosa, a madeira do manduvi já foi usada em canoas, portas e caixotes.",
+      "longo": "Ela não é muito durável e, por isso, não desperta interesse comercial.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "é esponjosa e leve, de cor amarelo-marrom e não muito durável, sendo utilizada para caixotaria, canoas, portas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução geral"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217954203/large.jpeg",
+          "alt": "Um manduvi isolado na beira de uma lagoa, com tronco claro e copa inclinada para um lado. Há um ninho de gravetos em um dos galhos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/128321908"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Leve e esponjosa, a madeira do manduvi já foi usada em canoas, portas e caixotes.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 Leve e esponjosa, a madeira do manduvi já foi usada em canoas, portas e caixotes.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Ela não é muito durável e, por isso, não desperta interesse comercial.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Ela não é muito durável e, por isso, não desperta interesse comercial.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Ela não é muito durável e, por isso, não desperta interesse comercial.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-18",
+      "categoria": "habitat",
+      "curto": "Manduvis adultos são raros: em locais estudados no Brasil, havia menos de uma árvore por hectare.",
+      "longo": "As estimativas foram de 0,67, 0,65 e 0,28 árvore por hectare. Um hectare tem 10 mil metros quadrados.",
+      "fontes": [
+        {
+          "titulo": "Santos Júnior 2010 – tese, UnB",
+          "url": "https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf",
+          "trecho": "com densidade estimada em diferentes sítios no Brasil de 0,67, 0,65 e 0,28 indivíduo por hectare",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Introdução geral | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540930339/large.jpg",
+          "alt": "Um fruto marrom do manduvi, já aberto, formado por várias partes em estrela. Ele está entre galhos quase sem folhas, sob céu azul.\n\nFoto: Geetha Ramaswami (CC BY), via iNaturalist: https://www.inaturalist.org/observations/300227711"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Manduvis adultos são raros: em locais estudados no Brasil, havia menos de uma árvore por hectare.",
+          "resposta": "📚 Fonte: Santos Júnior 2010 – tese, UnB\nhttps://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Geetha Ramaswami (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 Manduvis adultos são raros: em locais estudados no Brasil, havia menos de uma árvore por hectare.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 As estimativas foram de 0,67, 0,65 e 0,28 árvore por hectare. Um hectare tem 10 mil metros quadrados.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 As estimativas foram de 0,67, 0,65 e 0,28 árvore por hectare. Um hectare tem 10 mil metros quadrados.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 As estimativas foram de 0,67, 0,65 e 0,28 árvore por hectare. Um hectare tem 10 mil metros quadrados.\n\n📚 Fontes:\nSantos Júnior 2010 – tese, UnB: https://repositorio.unb.br/bitstream/10482/8429/1/2010_AntoniodosSantosJunior.pdf\n📷 Geetha Ramaswami (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-19",
+      "categoria": "conservacao",
+      "curto": "Um plantio de 50 mudas marcado para 2026 no Pantanal previa o manduvi para ajudar a arara-azul.",
+      "longo": "A ação do Instituto Arara Azul foi marcada para agosto, na Fazenda Caiman, em Mato Grosso do Sul. Segundo os organizadores, as queimadas vêm reduzindo o número de manduvis.",
+      "fontes": [
+        {
+          "titulo": "A Crítica de Campo Grande",
+          "url": "https://acritica.net/meio-ambiente/pantanal-plantio-arvores-conservacao-arara-azul/",
+          "trecho": "Uma das principais é o manduvi, também conhecido como amendoim-de-bugre ou amendoim-de-arara",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Notícia de 24/08/2026, anterior ao plantio (previsto para 26/08) | validador: fora da amostra, a notícia é anterior ao plantio; o texto o dava como feito"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350083989/large.jpg",
+          "alt": "Três partes arredondadas de um fruto bege do manduvi, ainda fechadas, em um galho. Em volta há folhas recortadas e já gastas, contra o céu azul.\n\nFoto: Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist: https://www.inaturalist.org/observations/198606518"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Um plantio de 50 mudas marcado para 2026 no Pantanal previa o manduvi para ajudar a arara-azul.",
+          "resposta": "📚 Fonte: A Crítica de Campo Grande\nhttps://acritica.net/meio-ambiente/pantanal-plantio-arvores-conservacao-arara-azul/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Thomaz Ricardo Favreto Sinani (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 Um plantio de 50 mudas marcado para 2026 no Pantanal previa o manduvi para ajudar a arara-azul.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 A ação do Instituto Arara Azul foi marcada para agosto, na Fazenda Caiman, em Mato Grosso do Sul. Segundo os organizadores, as queimadas vêm reduzindo o número de manduvis.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 A ação do Instituto Arara Azul foi marcada para agosto, na Fazenda Caiman, em Mato Grosso do Sul. Segundo os organizadores, as queimadas vêm reduzindo o número de manduvis.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 A ação do Instituto Arara Azul foi marcada para agosto, na Fazenda Caiman, em Mato Grosso do Sul. Segundo os organizadores, as queimadas vêm reduzindo o número de manduvis.\n\n📚 Fontes:\nA Crítica de Campo Grande: https://acritica.net/meio-ambiente/pantanal-plantio-arvores-conservacao-arara-azul/\n📷 Thomaz Ricardo Favreto Sinani (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "manduvi-20",
+      "categoria": "como-ajudar",
+      "curto": "Tem terra no Pantanal? Manter a mata em pé protege o manduvi e os ninhos da arara-azul.",
+      "longo": "Para um dos autores do estudo sobre tucanos e araras, impedir que florestas virem pasto ou lavoura é a melhor forma de proteger a ave. O manduvi precisa de cerca de 60 anos para abrigar os ninhos dela.",
+      "fontes": [
+        {
+          "titulo": "Agência FAPESP",
+          "url": "https://agencia.fapesp.br/dependente-do-inimigo/8831",
+          "trecho": "a melhor forma de proteger a arara-azul é impedir o desmatamento e a conversão das florestas no Pantanal em pastos ou atividades agrícolas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Mauro Galetti, 14/05/2008; idade: Santos Júnior 2010"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217954203/large.jpeg",
+          "alt": "Um manduvi isolado na beira de uma lagoa, com tronco claro e copa inclinada para um lado. Há um ninho de gravetos em um dos galhos.\n\nFoto: Carlos Otávio Gussoni (CC BY), via iNaturalist: https://www.inaturalist.org/observations/128321908"
+        },
+        "bluesky": {
+          "principal": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Tem terra no Pantanal? Manter a mata em pé protege o manduvi e os ninhos da arara-azul.",
+          "resposta": "📚 Fonte: Agência FAPESP\nhttps://agencia.fapesp.br/dependente-do-inimigo/8831\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/210054\n📷 Carlos Otávio Gussoni (CC BY)"
+        },
+        "x": "🌳 Manduvi (Sterculia apetala)\n\n💡 Tem terra no Pantanal? Manter a mata em pé protege o manduvi e os ninhos da arara-azul.",
+        "threads": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Para um dos autores do estudo sobre tucanos e araras, impedir que florestas virem pasto ou lavoura é a melhor forma de proteger a ave. O manduvi precisa de cerca de 60 anos para abrigar os ninhos dela.",
+        "mastodon": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Para um dos autores do estudo sobre tucanos e araras, impedir que florestas virem pasto ou lavoura é a melhor forma de proteger a ave. O manduvi precisa de cerca de 60 anos para abrigar os ninhos dela.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Manduvi\n🔬 Sterculia apetala\n🌳 Amazônia · Cerrado · Pantanal\n\n💡 Para um dos autores do estudo sobre tucanos e araras, impedir que florestas virem pasto ou lavoura é a melhor forma de proteger a ave. O manduvi precisa de cerca de 60 anos para abrigar os ninhos dela.\n\n📚 Fontes:\nAgência FAPESP: https://agencia.fapesp.br/dependente-do-inimigo/8831\n📷 Carlos Otávio Gussoni (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 210054,
+  "ids": {
+    "jbrj": "23607",
+    "inaturalist": 210054,
+    "wikidata": "Q5436961"
+  }
+}

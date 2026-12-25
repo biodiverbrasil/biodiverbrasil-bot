@@ -1,0 +1,822 @@
+{
+  "id": "mure-banana",
+  "nome": "muré-banana",
+  "artigo": "o",
+  "cientifico": "Gobionellus oceanicus",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "taissaca",
+    "moré-boca-de-ouro",
+    "miroró",
+    "maria-da-toca"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Menos Preocupante (LC) no Livro Vermelho do ICMBio (avaliação de 2013, cópia local da lista do SiBBr, item 448704). Não achei ficha do SALVE com DOI. Busca por \"oceanicus\" no texto extraído da Portaria GM/MMA 1.667/2026: não consta. Nome: \"muré-banana\" vem do Catálogo Taxonômico da Fauna do Brasil, visto nos nomes populares do GBIF. Bioma: vive em estuários e águas costeiras."
+  },
+  "fatos": [
+    {
+      "id": "mure-banana-01",
+      "categoria": "ciencia",
+      "curto": "O muré-banana pode respirar ar pelo céu da boca.",
+      "longo": "Ele vive em lugares onde falta oxigênio na água. Ao medir as brânquias e a pele, pesquisadores viram que o palato tem uma barreira fina e boa capacidade de absorver oxigênio, o que sugere que ele seja o órgão de respiração aérea do peixe.",
+      "fontes": [
+        {
+          "titulo": "Tegumento de G. oceanicus, Journal of Morphology 2018",
+          "url": "https://doi.org/10.1002/jmor.20848",
+          "trecho": "has a short diffusion barrier thickness and a large calculated O2 -diffusion capacity suggesting that it functions as the ABO",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A função é sugerida pelas medidas, não observada diretamente. Lido o resumo do artigo (o texto completo não foi aberto); trecho conferido no resumo em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458559464/large.jpeg",
+          "alt": "Peixe de corpo comprido, com reflexos dourados e azulados, segurado por mãos sujas de areia. O olho verde fica quase no alto da cabeça e a nadadeira peitoral está aberta.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255832139"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O muré-banana pode respirar ar pelo céu da boca.",
+          "resposta": "📚 Fonte: Tegumento de G. oceanicus, Journal of Morphology 2018\nhttps://doi.org/10.1002/jmor.20848\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 O muré-banana pode respirar ar pelo céu da boca.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele vive em lugares onde falta oxigênio na água. Ao medir as brânquias e a pele, pesquisadores viram que o palato tem uma barreira fina e boa capacidade de absorver oxigênio, o que sugere que ele seja o órgão de respiração aérea do peixe.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele vive em lugares onde falta oxigênio na água. Ao medir as brânquias e a pele, pesquisadores viram que o palato tem uma barreira fina e boa capacidade de absorver oxigênio, o que sugere que ele seja o órgão de respiração aérea do peixe.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele vive em lugares onde falta oxigênio na água. Ao medir as brânquias e a pele, pesquisadores viram que o palato tem uma barreira fina e boa capacidade de absorver oxigênio, o que sugere que ele seja o órgão de respiração aérea do peixe.\n\n📚 Fontes:\nTegumento de G. oceanicus, Journal of Morphology 2018: https://doi.org/10.1002/jmor.20848\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-02",
+      "categoria": "habitat",
+      "curto": "De 22 estuários analisados na costa brasileira, o muré-banana estava em todos.",
+      "longo": "Ele é uma das poucas espécies comuns a todos os sistemas do levantamento, que comparou os peixes de estuários do Norte ao Sul. É considerado um residente desses ambientes.",
+      "fontes": [
+        {
+          "titulo": "Peixes de estuários do Brasil, Oecologia Brasiliensis 2008",
+          "url": "https://revistas.ufrj.br/index.php/oa/article/view/5754/4342",
+          "trecho": "encontra-se amplamente distribuído em todos os estuários",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O artigo diz que 11 espécies são comuns aos 22 estuários; o muré-banana é a única delas classificada como residente. Fonte aberta e trecho conferido no texto em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191703850/large.jpeg",
+          "alt": "Peixe comprido e prateado, com brilho azulado, deitado de lado sobre a lama. A cauda termina em uma ponta longa e fina.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/113479202"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 De 22 estuários analisados na costa brasileira, o muré-banana estava em todos.",
+          "resposta": "📚 Fonte: Peixes de estuários do Brasil, Oecologia Brasiliensis 2008\nhttps://revistas.ufrj.br/index.php/oa/article/view/5754/4342\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 De 22 estuários analisados na costa brasileira, o muré-banana estava em todos.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele é uma das poucas espécies comuns a todos os sistemas do levantamento, que comparou os peixes de estuários do Norte ao Sul. É considerado um residente desses ambientes.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele é uma das poucas espécies comuns a todos os sistemas do levantamento, que comparou os peixes de estuários do Norte ao Sul. É considerado um residente desses ambientes.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele é uma das poucas espécies comuns a todos os sistemas do levantamento, que comparou os peixes de estuários do Norte ao Sul. É considerado um residente desses ambientes.\n\n📚 Fontes:\nPeixes de estuários do Brasil, Oecologia Brasiliensis 2008: https://revistas.ufrj.br/index.php/oa/article/view/5754/4342\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-03",
+      "categoria": "curiosidade",
+      "curto": "No México, um robalo engoliu um muré-banana com mais da metade do seu comprimento: dobrado ao meio.",
+      "longo": "O peixe media 55,7% do comprimento do predador e estava dobrado no estômago. A ferida no meio do corpo sugere que o robalo o pegou com uma mordida e o engoliu já dobrado.",
+      "fontes": [
+        {
+          "titulo": "Presa grande de Centropomus undecimalis, UNED 2020",
+          "url": "https://doi.org/10.22458/urj.v12i2.2835",
+          "trecho": "La longitud total (LT) de G. oceanicus correspondió al 55,7% de la LT de C. undecimalis",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Um único caso, na laguna El Carmen (Tabasco, México). Lido o resumo do artigo (o texto completo não foi aberto); trecho conferido no resumo em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458559464/large.jpeg",
+          "alt": "Peixe de corpo comprido, com reflexos dourados e azulados, segurado por mãos sujas de areia. O olho verde fica quase no alto da cabeça e a nadadeira peitoral está aberta.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255832139"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No México, um robalo engoliu um muré-banana com mais da metade do seu comprimento: dobrado ao meio.",
+          "resposta": "📚 Fonte: Presa grande de Centropomus undecimalis, UNED 2020\nhttps://doi.org/10.22458/urj.v12i2.2835\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 No México, um robalo engoliu um muré-banana com mais da metade do seu comprimento: dobrado ao meio.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O peixe media 55,7% do comprimento do predador e estava dobrado no estômago. A ferida no meio do corpo sugere que o robalo o pegou com uma mordida e o engoliu já dobrado.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O peixe media 55,7% do comprimento do predador e estava dobrado no estômago. A ferida no meio do corpo sugere que o robalo o pegou com uma mordida e o engoliu já dobrado.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O peixe media 55,7% do comprimento do predador e estava dobrado no estômago. A ferida no meio do corpo sugere que o robalo o pegou com uma mordida e o engoliu já dobrado.\n\n📚 Fontes:\nPresa grande de Centropomus undecimalis, UNED 2020: https://doi.org/10.22458/urj.v12i2.2835\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-04",
+      "categoria": "aparencia",
+      "curto": "A cauda do muré-banana pode passar da metade do comprimento do resto do corpo.",
+      "longo": "A nadadeira caudal chegou a 53,6% do comprimento-padrão, medida que vai do focinho à base da cauda, em exemplares de um museu de São Paulo. Em outro estudo, a 60,1%.",
+      "fontes": [
+        {
+          "titulo": "Caires 2019, Papéis Avulsos de Zoologia",
+          "url": "https://doi.org/10.11606/1807-0205/2019.59.48",
+          "trecho": "Caudal-fin length 32.1 26.7‑53.6 28.9‑60.1",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tabela 1 do artigo, em % do comprimento-padrão (SL): MZUSP 26,7–53,6; Pezold (2004) 28,9–60,1. Fonte aberta e trecho conferido no texto em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191703850/large.jpeg",
+          "alt": "Peixe comprido e prateado, com brilho azulado, deitado de lado sobre a lama. A cauda termina em uma ponta longa e fina.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/113479202"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A cauda do muré-banana pode passar da metade do comprimento do resto do corpo.",
+          "resposta": "📚 Fonte: Caires 2019, Papéis Avulsos de Zoologia\nhttps://doi.org/10.11606/1807-0205/2019.59.48\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 A cauda do muré-banana pode passar da metade do comprimento do resto do corpo.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A nadadeira caudal chegou a 53,6% do comprimento-padrão, medida que vai do focinho à base da cauda, em exemplares de um museu de São Paulo. Em outro estudo, a 60,1%.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A nadadeira caudal chegou a 53,6% do comprimento-padrão, medida que vai do focinho à base da cauda, em exemplares de um museu de São Paulo. Em outro estudo, a 60,1%.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A nadadeira caudal chegou a 53,6% do comprimento-padrão, medida que vai do focinho à base da cauda, em exemplares de um museu de São Paulo. Em outro estudo, a 60,1%.\n\n📚 Fontes:\nCaires 2019, Papéis Avulsos de Zoologia: https://doi.org/10.11606/1807-0205/2019.59.48\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-05",
+      "categoria": "comportamento",
+      "curto": "Na lua cheia, as larvas de muré-banana ficam mais abundantes nos canais de um mangue do Nordeste.",
+      "longo": "O estudo acompanhou as larvas de peixes no estuário do rio Goiana durante um ciclo da lua. As fases mudam as correntes de maré e, com elas, quem aparece nos canais.",
+      "fontes": [
+        {
+          "titulo": "Lua e larvas no estuário do Goiana, J. Fish Biology 2015",
+          "url": "https://doi.org/10.1111/jfb.12838",
+          "trecho": "The full moon had a positive influence on the abundance of Gobionellus oceanicus",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Estudo de um ciclo lunar no estuário do Goiana. Lido o resumo do artigo (o texto completo não foi aberto); trecho conferido no resumo em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458559464/large.jpeg",
+          "alt": "Peixe de corpo comprido, com reflexos dourados e azulados, segurado por mãos sujas de areia. O olho verde fica quase no alto da cabeça e a nadadeira peitoral está aberta.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255832139"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na lua cheia, as larvas de muré-banana ficam mais abundantes nos canais de um mangue do Nordeste.",
+          "resposta": "📚 Fonte: Lua e larvas no estuário do Goiana, J. Fish Biology 2015\nhttps://doi.org/10.1111/jfb.12838\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 Na lua cheia, as larvas de muré-banana ficam mais abundantes nos canais de um mangue do Nordeste.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo acompanhou as larvas de peixes no estuário do rio Goiana durante um ciclo da lua. As fases mudam as correntes de maré e, com elas, quem aparece nos canais.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo acompanhou as larvas de peixes no estuário do rio Goiana durante um ciclo da lua. As fases mudam as correntes de maré e, com elas, quem aparece nos canais.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O estudo acompanhou as larvas de peixes no estuário do rio Goiana durante um ciclo da lua. As fases mudam as correntes de maré e, com elas, quem aparece nos canais.\n\n📚 Fontes:\nLua e larvas no estuário do Goiana, J. Fish Biology 2015: https://doi.org/10.1111/jfb.12838\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-06",
+      "categoria": "cultura",
+      "curto": "Maria-da-toca, boca-de-ouro, taissaca, miroró, milonga: o muré-banana tem nome para todo gosto.",
+      "longo": "A lista de nomes populares reunida pelo GBIF, a partir de catálogos de fauna, traz ainda corongo, mororó e amboré. Em espanhol, ele também é chamado de \"esmeralda de mar\".",
+      "fontes": [
+        {
+          "titulo": "GBIF – nomes populares de G. oceanicus",
+          "url": "https://www.gbif.org/species/2375711",
+          "trecho": "Maria-da-toca",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Nomes lidos na API do GBIF (vernacularNames) em 24/12/2026, vindos do Catálogo Taxonômico da Fauna do Brasil, da IUCN e do Catalogue of Life."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191703850/large.jpeg",
+          "alt": "Peixe comprido e prateado, com brilho azulado, deitado de lado sobre a lama. A cauda termina em uma ponta longa e fina.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/113479202"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Maria-da-toca, boca-de-ouro, taissaca, miroró, milonga: o muré-banana tem nome para todo gosto.",
+          "resposta": "📚 Fonte: GBIF – nomes populares de G. oceanicus\nhttps://www.gbif.org/species/2375711\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 Maria-da-toca, boca-de-ouro, taissaca, miroró, milonga: o muré-banana tem nome para todo gosto.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista de nomes populares reunida pelo GBIF, a partir de catálogos de fauna, traz ainda corongo, mororó e amboré. Em espanhol, ele também é chamado de \"esmeralda de mar\".",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista de nomes populares reunida pelo GBIF, a partir de catálogos de fauna, traz ainda corongo, mororó e amboré. Em espanhol, ele também é chamado de \"esmeralda de mar\".\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A lista de nomes populares reunida pelo GBIF, a partir de catálogos de fauna, traz ainda corongo, mororó e amboré. Em espanhol, ele também é chamado de \"esmeralda de mar\".\n\n📚 Fontes:\nGBIF – nomes populares de G. oceanicus: https://www.gbif.org/species/2375711\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-07",
+      "categoria": "ciencia",
+      "curto": "O muré-banana tem 56 cromossomos, o maior número conhecido entre os gobiídeos na época do estudo.",
+      "longo": "O recorde, publicado em 2014, é dividido com outra espécie do mesmo gênero, Gobionellus stomatus. A família tem quase 2 mil espécies.",
+      "fontes": [
+        {
+          "titulo": "Cromossomos de Gobionellus, Cytogenet. Genome Res. 2014",
+          "url": "https://doi.org/10.1159/000373909",
+          "trecho": "possess the highest diploid chromosome number among the Gobiidae",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo (o texto completo não foi aberto); trecho conferido no resumo em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458559464/large.jpeg",
+          "alt": "Peixe de corpo comprido, com reflexos dourados e azulados, segurado por mãos sujas de areia. O olho verde fica quase no alto da cabeça e a nadadeira peitoral está aberta.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255832139"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O muré-banana tem 56 cromossomos, o maior número conhecido entre os gobiídeos na época do estudo.",
+          "resposta": "📚 Fonte: Cromossomos de Gobionellus, Cytogenet. Genome Res. 2014\nhttps://doi.org/10.1159/000373909\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 O muré-banana tem 56 cromossomos, o maior número conhecido entre os gobiídeos na época do estudo.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O recorde, publicado em 2014, é dividido com outra espécie do mesmo gênero, Gobionellus stomatus. A família tem quase 2 mil espécies.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O recorde, publicado em 2014, é dividido com outra espécie do mesmo gênero, Gobionellus stomatus. A família tem quase 2 mil espécies.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O recorde, publicado em 2014, é dividido com outra espécie do mesmo gênero, Gobionellus stomatus. A família tem quase 2 mil espécies.\n\n📚 Fontes:\nCromossomos de Gobionellus, Cytogenet. Genome Res. 2014: https://doi.org/10.1159/000373909\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-08",
+      "categoria": "aparencia",
+      "curto": "No muré-banana, as duas nadadeiras da barriga são unidas e formam um disco largo.",
+      "longo": "Uma membrana junta as duas nadadeiras pélvicas. Já na primeira nadadeira das costas, o segundo, o terceiro e o quarto espinhos são bem alongados.",
+      "fontes": [
+        {
+          "titulo": "Fishes of Texas – Gobionellus oceanicus",
+          "url": "https://fishesoftexas.org/taxa/gobionellus-oceanicus/",
+          "trecho": "pelvic fins united by membrane to form broad disc",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fonte aberta e trecho conferido no texto em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191703850/large.jpeg",
+          "alt": "Peixe comprido e prateado, com brilho azulado, deitado de lado sobre a lama. A cauda termina em uma ponta longa e fina.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/113479202"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No muré-banana, as duas nadadeiras da barriga são unidas e formam um disco largo.",
+          "resposta": "📚 Fonte: Fishes of Texas – Gobionellus oceanicus\nhttps://fishesoftexas.org/taxa/gobionellus-oceanicus/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 No muré-banana, as duas nadadeiras da barriga são unidas e formam um disco largo.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma membrana junta as duas nadadeiras pélvicas. Já na primeira nadadeira das costas, o segundo, o terceiro e o quarto espinhos são bem alongados.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma membrana junta as duas nadadeiras pélvicas. Já na primeira nadadeira das costas, o segundo, o terceiro e o quarto espinhos são bem alongados.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma membrana junta as duas nadadeiras pélvicas. Já na primeira nadadeira das costas, o segundo, o terceiro e o quarto espinhos são bem alongados.\n\n📚 Fontes:\nFishes of Texas – Gobionellus oceanicus: https://fishesoftexas.org/taxa/gobionellus-oceanicus/\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-09",
+      "categoria": "habitat",
+      "curto": "Da água quase doce à mais salgada que o mar: o muré-banana aguenta de 0,15 a 37,2 de salinidade.",
+      "longo": "A faixa, em partes por mil, está no FishBase. Os adultos costumam viver em água turva e em geral salobra, perto de estuários.",
+      "fontes": [
+        {
+          "titulo": "FishBase – Gobionellus oceanicus",
+          "url": "https://www.fishbase.se/summary/Gobionellus-oceanicus.html",
+          "trecho": "hyper-saline waters (Ref. 13628 ) with salinity ranging from 0.15 to 37.2 ppt",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "O FishBase fala em águas hipersalinas; a comparação com o mar usa a salinidade média de cerca de 35 ppt. Fonte aberta e trecho conferido no texto em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458559464/large.jpeg",
+          "alt": "Peixe de corpo comprido, com reflexos dourados e azulados, segurado por mãos sujas de areia. O olho verde fica quase no alto da cabeça e a nadadeira peitoral está aberta.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255832139"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Da água quase doce à mais salgada que o mar: o muré-banana aguenta de 0,15 a 37,2 de salinidade.",
+          "resposta": "📚 Fonte: FishBase – Gobionellus oceanicus\nhttps://www.fishbase.se/summary/Gobionellus-oceanicus.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 Da água quase doce à mais salgada que o mar: o muré-banana aguenta de 0,15 a 37,2 de salinidade.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A faixa, em partes por mil, está no FishBase. Os adultos costumam viver em água turva e em geral salobra, perto de estuários.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A faixa, em partes por mil, está no FishBase. Os adultos costumam viver em água turva e em geral salobra, perto de estuários.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A faixa, em partes por mil, está no FishBase. Os adultos costumam viver em água turva e em geral salobra, perto de estuários.\n\n📚 Fontes:\nFishBase – Gobionellus oceanicus: https://www.fishbase.se/summary/Gobionellus-oceanicus.html\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-10",
+      "categoria": "reproducao",
+      "curto": "O muré-banana entra no estuário do Mucuri (BA) já crescidinho: ali só apareceram larvas maiores.",
+      "longo": "Em nove anos, pesquisadores coletaram 5.802 larvas da família dele. A espécie foi a segunda mais comum, mas só em fases larvais avançadas: o estuário não parece ser seu lugar preferido de desova.",
+      "fontes": [
+        {
+          "titulo": "Larvas de Gobiidae no Mucuri, J. Fish Biology 2014",
+          "url": "https://doi.org/10.1111/jfb.12340",
+          "trecho": "occurred only in later larval stages but did not use the estuary as a preferred location for spawning",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo (o texto completo não foi aberto); trecho conferido no resumo em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191703850/large.jpeg",
+          "alt": "Peixe comprido e prateado, com brilho azulado, deitado de lado sobre a lama. A cauda termina em uma ponta longa e fina.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/113479202"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O muré-banana entra no estuário do Mucuri (BA) já crescidinho: ali só apareceram larvas maiores.",
+          "resposta": "📚 Fonte: Larvas de Gobiidae no Mucuri, J. Fish Biology 2014\nhttps://doi.org/10.1111/jfb.12340\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 O muré-banana entra no estuário do Mucuri (BA) já crescidinho: ali só apareceram larvas maiores.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em nove anos, pesquisadores coletaram 5.802 larvas da família dele. A espécie foi a segunda mais comum, mas só em fases larvais avançadas: o estuário não parece ser seu lugar preferido de desova.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em nove anos, pesquisadores coletaram 5.802 larvas da família dele. A espécie foi a segunda mais comum, mas só em fases larvais avançadas: o estuário não parece ser seu lugar preferido de desova.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Em nove anos, pesquisadores coletaram 5.802 larvas da família dele. A espécie foi a segunda mais comum, mas só em fases larvais avançadas: o estuário não parece ser seu lugar preferido de desova.\n\n📚 Fontes:\nLarvas de Gobiidae no Mucuri, J. Fish Biology 2014: https://doi.org/10.1111/jfb.12340\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-11",
+      "categoria": "conservacao",
+      "curto": "No estuário do rio Subaé (BA), o muré-banana tinha metais acima do limite brasileiro para alimentos.",
+      "longo": "A medida juntou brânquias, músculo e pele. Na água e no sedimento, as concentrações não passavam de certos limites de referência. O estudo diz que seus dados podem apoiar o monitoramento da água.",
+      "fontes": [
+        {
+          "titulo": "Brânquias de G. oceanicus, Biol. Trace Elem. Res. 2018",
+          "url": "https://doi.org/10.1007/s12011-018-1393-z",
+          "trecho": "the metals levels in gills plus muscle and skin of G. oceanicus were above the permitted setting of the Ministry of Health, Brazil",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo (o texto completo não foi aberto); trecho conferido no resumo em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458559464/large.jpeg",
+          "alt": "Peixe de corpo comprido, com reflexos dourados e azulados, segurado por mãos sujas de areia. O olho verde fica quase no alto da cabeça e a nadadeira peitoral está aberta.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255832139"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No estuário do rio Subaé (BA), o muré-banana tinha metais acima do limite brasileiro para alimentos.",
+          "resposta": "📚 Fonte: Brânquias de G. oceanicus, Biol. Trace Elem. Res. 2018\nhttps://doi.org/10.1007/s12011-018-1393-z\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 No estuário do rio Subaé (BA), o muré-banana tinha metais acima do limite brasileiro para alimentos.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida juntou brânquias, músculo e pele. Na água e no sedimento, as concentrações não passavam de certos limites de referência. O estudo diz que seus dados podem apoiar o monitoramento da água.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida juntou brânquias, músculo e pele. Na água e no sedimento, as concentrações não passavam de certos limites de referência. O estudo diz que seus dados podem apoiar o monitoramento da água.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A medida juntou brânquias, músculo e pele. Na água e no sedimento, as concentrações não passavam de certos limites de referência. O estudo diz que seus dados podem apoiar o monitoramento da água.\n\n📚 Fontes:\nBrânquias de G. oceanicus, Biol. Trace Elem. Res. 2018: https://doi.org/10.1007/s12011-018-1393-z\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-12",
+      "categoria": "ciencia",
+      "curto": "O cromossomo Y do muré-banana tem uma marca que era inédita em peixes.",
+      "longo": "Genes de um tipo de RNA ribossômico, o 5S, aparecem no Y, mas não no X. A novidade foi descrita em 2014 nele e em uma espécie próxima, Gobionellus stomatus.",
+      "fontes": [
+        {
+          "titulo": "Cromossomos de Gobionellus, Cytogenet. Genome Res. 2014",
+          "url": "https://doi.org/10.1159/000373909",
+          "trecho": "the exclusive presence of 5S rDNA sites on the Y, but not on the X chromosome of both species, represents a novelty in fishes",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo (o texto completo não foi aberto); trecho conferido no resumo em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191703850/large.jpeg",
+          "alt": "Peixe comprido e prateado, com brilho azulado, deitado de lado sobre a lama. A cauda termina em uma ponta longa e fina.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/113479202"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O cromossomo Y do muré-banana tem uma marca que era inédita em peixes.",
+          "resposta": "📚 Fonte: Cromossomos de Gobionellus, Cytogenet. Genome Res. 2014\nhttps://doi.org/10.1159/000373909\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 O cromossomo Y do muré-banana tem uma marca que era inédita em peixes.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Genes de um tipo de RNA ribossômico, o 5S, aparecem no Y, mas não no X. A novidade foi descrita em 2014 nele e em uma espécie próxima, Gobionellus stomatus.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Genes de um tipo de RNA ribossômico, o 5S, aparecem no Y, mas não no X. A novidade foi descrita em 2014 nele e em uma espécie próxima, Gobionellus stomatus.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Genes de um tipo de RNA ribossômico, o 5S, aparecem no Y, mas não no X. A novidade foi descrita em 2014 nele e em uma espécie próxima, Gobionellus stomatus.\n\n📚 Fontes:\nCromossomos de Gobionellus, Cytogenet. Genome Res. 2014: https://doi.org/10.1159/000373909\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-13",
+      "categoria": "alimentacao",
+      "curto": "Algas em fio, crustáceos minúsculos e larvas de insetos: esse é o cardápio do muré-banana.",
+      "longo": "Os crustáceos são ostracodes e copépodes. A lista é de um guia dos peixes do Texas, nos Estados Unidos, onde a espécie também vive.",
+      "fontes": [
+        {
+          "titulo": "Fishes of Texas – Gobionellus oceanicus",
+          "url": "https://fishesoftexas.org/taxa/gobionellus-oceanicus/",
+          "trecho": "Filamentous algae, ostracods, copepods, and insect larvae",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fonte aberta e trecho conferido no texto em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458559464/large.jpeg",
+          "alt": "Peixe de corpo comprido, com reflexos dourados e azulados, segurado por mãos sujas de areia. O olho verde fica quase no alto da cabeça e a nadadeira peitoral está aberta.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255832139"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Algas em fio, crustáceos minúsculos e larvas de insetos: esse é o cardápio do muré-banana.",
+          "resposta": "📚 Fonte: Fishes of Texas – Gobionellus oceanicus\nhttps://fishesoftexas.org/taxa/gobionellus-oceanicus/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 Algas em fio, crustáceos minúsculos e larvas de insetos: esse é o cardápio do muré-banana.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os crustáceos são ostracodes e copépodes. A lista é de um guia dos peixes do Texas, nos Estados Unidos, onde a espécie também vive.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os crustáceos são ostracodes e copépodes. A lista é de um guia dos peixes do Texas, nos Estados Unidos, onde a espécie também vive.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Os crustáceos são ostracodes e copépodes. A lista é de um guia dos peixes do Texas, nos Estados Unidos, onde a espécie também vive.\n\n📚 Fontes:\nFishes of Texas – Gobionellus oceanicus: https://fishesoftexas.org/taxa/gobionellus-oceanicus/\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-14",
+      "categoria": "cultura",
+      "curto": "Na baía de Aratu (BA), o muré-banana está entre os pescados vendidos como comida.",
+      "longo": "Pesquisadores compraram o peixe de um marisqueiro artesanal, a cada dois meses, para medir cádmio e chumbo. Os valores ficaram dentro das diretrizes internacionais.",
+      "fontes": [
+        {
+          "titulo": "Cádmio e chumbo na baía de Aratu, Environ. Monit. Assess. 2016",
+          "url": "https://doi.org/10.1007/s10661-016-5262-y",
+          "trecho": "were purchased bimonthly from a local artisanal shellfish harvester",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A espécie aparece no resumo como \"small green eel (Gobionellus oceanicus)\". Lido o resumo do artigo (o texto completo não foi aberto); trecho conferido no resumo em 24/12/2026. | validador: saiu \"pronto para o consumo\": o resumo diz \"ready-to-market seafood\", pronto para a venda"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191703850/large.jpeg",
+          "alt": "Peixe comprido e prateado, com brilho azulado, deitado de lado sobre a lama. A cauda termina em uma ponta longa e fina.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/113479202"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na baía de Aratu (BA), o muré-banana está entre os pescados vendidos como comida.",
+          "resposta": "📚 Fonte: Cádmio e chumbo na baía de Aratu, Environ. Monit. Assess. 2016\nhttps://doi.org/10.1007/s10661-016-5262-y\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 Na baía de Aratu (BA), o muré-banana está entre os pescados vendidos como comida.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores compraram o peixe de um marisqueiro artesanal, a cada dois meses, para medir cádmio e chumbo. Os valores ficaram dentro das diretrizes internacionais.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores compraram o peixe de um marisqueiro artesanal, a cada dois meses, para medir cádmio e chumbo. Os valores ficaram dentro das diretrizes internacionais.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Pesquisadores compraram o peixe de um marisqueiro artesanal, a cada dois meses, para medir cádmio e chumbo. Os valores ficaram dentro das diretrizes internacionais.\n\n📚 Fontes:\nCádmio e chumbo na baía de Aratu, Environ. Monit. Assess. 2016: https://doi.org/10.1007/s10661-016-5262-y\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-15",
+      "categoria": "aparencia",
+      "curto": "Uma mancha grande no tronco, logo abaixo da nadadeira peitoral, ajuda a reconhecer o muré-banana.",
+      "longo": "É a marca mais nítida da espécie, segundo o FishBase. Ele tem ainda uma mancha triangular no opérculo, a tampa das brânquias.",
+      "fontes": [
+        {
+          "titulo": "FishBase – Gobionellus oceanicus",
+          "url": "https://www.fishbase.se/summary/Gobionellus-oceanicus.html",
+          "trecho": "a large blotch on trunk located anterodorsally beneath pectoral fin; opercle with a triangular patch",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fonte aberta e trecho conferido no texto em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458559464/large.jpeg",
+          "alt": "Peixe de corpo comprido, com reflexos dourados e azulados, segurado por mãos sujas de areia. O olho verde fica quase no alto da cabeça e a nadadeira peitoral está aberta.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255832139"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma mancha grande no tronco, logo abaixo da nadadeira peitoral, ajuda a reconhecer o muré-banana.",
+          "resposta": "📚 Fonte: FishBase – Gobionellus oceanicus\nhttps://www.fishbase.se/summary/Gobionellus-oceanicus.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 Uma mancha grande no tronco, logo abaixo da nadadeira peitoral, ajuda a reconhecer o muré-banana.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É a marca mais nítida da espécie, segundo o FishBase. Ele tem ainda uma mancha triangular no opérculo, a tampa das brânquias.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É a marca mais nítida da espécie, segundo o FishBase. Ele tem ainda uma mancha triangular no opérculo, a tampa das brânquias.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 É a marca mais nítida da espécie, segundo o FishBase. Ele tem ainda uma mancha triangular no opérculo, a tampa das brânquias.\n\n📚 Fontes:\nFishBase – Gobionellus oceanicus: https://www.fishbase.se/summary/Gobionellus-oceanicus.html\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-16",
+      "categoria": "papel-ecologico",
+      "curto": "Nos EUA, o muré-banana dá carona a um verme que parasita enguias.",
+      "longo": "Na Carolina do Sul, ele foi um dos peixes com mais larvas de Anguillicola crassus, parasita que não é nativo dali. Nele, a larva não avança de fase; esses peixes podem facilitar a dispersão do verme.",
+      "fontes": [
+        {
+          "titulo": "Hospedeiros de A. crassus, Journal of Parasitology 2015",
+          "url": "https://doi.org/10.1645/15-774",
+          "trecho": "high prevalence and abundance of the worm were found in spot (Leiostomus xanthurus), silver perch (Bairdiella chrysoura), and highfin goby (Gobionellus oceanicus)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo (o texto completo não foi aberto); trecho conferido no resumo em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191703850/large.jpeg",
+          "alt": "Peixe comprido e prateado, com brilho azulado, deitado de lado sobre a lama. A cauda termina em uma ponta longa e fina.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/113479202"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos EUA, o muré-banana dá carona a um verme que parasita enguias.",
+          "resposta": "📚 Fonte: Hospedeiros de A. crassus, Journal of Parasitology 2015\nhttps://doi.org/10.1645/15-774\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 Nos EUA, o muré-banana dá carona a um verme que parasita enguias.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Carolina do Sul, ele foi um dos peixes com mais larvas de Anguillicola crassus, parasita que não é nativo dali. Nele, a larva não avança de fase; esses peixes podem facilitar a dispersão do verme.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Carolina do Sul, ele foi um dos peixes com mais larvas de Anguillicola crassus, parasita que não é nativo dali. Nele, a larva não avança de fase; esses peixes podem facilitar a dispersão do verme.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Na Carolina do Sul, ele foi um dos peixes com mais larvas de Anguillicola crassus, parasita que não é nativo dali. Nele, a larva não avança de fase; esses peixes podem facilitar a dispersão do verme.\n\n📚 Fontes:\nHospedeiros de A. crassus, Journal of Parasitology 2015: https://doi.org/10.1645/15-774\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-17",
+      "categoria": "recorde",
+      "curto": "O muré-banana pode chegar a uns 30 centímetros.",
+      "longo": "O tamanho máximo está em um guia dos peixes do Texas. O FishBase registra um recorde menor, de 27 centímetros, e peso máximo de 73,3 gramas.",
+      "fontes": [
+        {
+          "titulo": "Fishes of Texas – Gobionellus oceanicus",
+          "url": "https://fishesoftexas.org/taxa/gobionellus-oceanicus/",
+          "trecho": "Maximum known size is about 300 mm SL",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "FishBase – Gobionellus oceanicus",
+          "url": "https://www.fishbase.se/summary/Gobionellus-oceanicus.html",
+          "trecho": "Max length : 27.0 cm TL male/unsexed",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "As duas fontes divergem; as duas medidas estão no texto. Fonte aberta e trecho conferido no texto em 24/12/2026. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458559464/large.jpeg",
+          "alt": "Peixe de corpo comprido, com reflexos dourados e azulados, segurado por mãos sujas de areia. O olho verde fica quase no alto da cabeça e a nadadeira peitoral está aberta.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255832139"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O muré-banana pode chegar a uns 30 centímetros.",
+          "resposta": "📚 Fonte: Fishes of Texas – Gobionellus oceanicus\nhttps://fishesoftexas.org/taxa/gobionellus-oceanicus/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 O muré-banana pode chegar a uns 30 centímetros.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O tamanho máximo está em um guia dos peixes do Texas. O FishBase registra um recorde menor, de 27 centímetros, e peso máximo de 73,3 gramas.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O tamanho máximo está em um guia dos peixes do Texas. O FishBase registra um recorde menor, de 27 centímetros, e peso máximo de 73,3 gramas.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O tamanho máximo está em um guia dos peixes do Texas. O FishBase registra um recorde menor, de 27 centímetros, e peso máximo de 73,3 gramas.\n\n📚 Fontes:\nFishes of Texas – Gobionellus oceanicus: https://fishesoftexas.org/taxa/gobionellus-oceanicus/\nFishBase – Gobionellus oceanicus: https://www.fishbase.se/summary/Gobionellus-oceanicus.html\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-18",
+      "categoria": "habitat",
+      "curto": "Fundo raso de lama e água turva: é ali que vivem os muré-bananas adultos.",
+      "longo": "Eles usam fundos de lama ou de lama com areia, perto de estuários. Também são encontrados em remansos com vegetação.",
+      "fontes": [
+        {
+          "titulo": "FishBase – Gobionellus oceanicus",
+          "url": "https://www.fishbase.se/summary/Gobionellus-oceanicus.html",
+          "trecho": "Adults are found on shallow mud or mud-sand bottoms in turbid and generally brackish water near estuaries",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Fonte aberta e trecho conferido no texto em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191703850/large.jpeg",
+          "alt": "Peixe comprido e prateado, com brilho azulado, deitado de lado sobre a lama. A cauda termina em uma ponta longa e fina.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/113479202"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Fundo raso de lama e água turva: é ali que vivem os muré-bananas adultos.",
+          "resposta": "📚 Fonte: FishBase – Gobionellus oceanicus\nhttps://www.fishbase.se/summary/Gobionellus-oceanicus.html\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 Fundo raso de lama e água turva: é ali que vivem os muré-bananas adultos.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles usam fundos de lama ou de lama com areia, perto de estuários. Também são encontrados em remansos com vegetação.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles usam fundos de lama ou de lama com areia, perto de estuários. Também são encontrados em remansos com vegetação.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Eles usam fundos de lama ou de lama com areia, perto de estuários. Também são encontrados em remansos com vegetação.\n\n📚 Fontes:\nFishBase – Gobionellus oceanicus: https://www.fishbase.se/summary/Gobionellus-oceanicus.html\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-19",
+      "categoria": "curiosidade",
+      "curto": "Um peixe descrito em 1931 na ilha do Marajó (PA) era, na verdade, o já conhecido muré-banana.",
+      "longo": "Ele tinha recebido o nome Gobius boekeri. Só em 2019 um estudo mostrou que era a mesma espécie; o exemplar usado na descrição original parece ter se perdido.",
+      "fontes": [
+        {
+          "titulo": "Caires 2019, Papéis Avulsos de Zoologia",
+          "url": "https://doi.org/10.11606/1807-0205/2019.59.48",
+          "trecho": "is a junior synonym of Gobionellus oceanicus",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Localidade do holótipo: Soure, Marajó. Fonte aberta e trecho conferido no texto em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458559464/large.jpeg",
+          "alt": "Peixe de corpo comprido, com reflexos dourados e azulados, segurado por mãos sujas de areia. O olho verde fica quase no alto da cabeça e a nadadeira peitoral está aberta.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255832139"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um peixe descrito em 1931 na ilha do Marajó (PA) era, na verdade, o já conhecido muré-banana.",
+          "resposta": "📚 Fonte: Caires 2019, Papéis Avulsos de Zoologia\nhttps://doi.org/10.11606/1807-0205/2019.59.48\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 Um peixe descrito em 1931 na ilha do Marajó (PA) era, na verdade, o já conhecido muré-banana.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele tinha recebido o nome Gobius boekeri. Só em 2019 um estudo mostrou que era a mesma espécie; o exemplar usado na descrição original parece ter se perdido.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele tinha recebido o nome Gobius boekeri. Só em 2019 um estudo mostrou que era a mesma espécie; o exemplar usado na descrição original parece ter se perdido.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele tinha recebido o nome Gobius boekeri. Só em 2019 um estudo mostrou que era a mesma espécie; o exemplar usado na descrição original parece ter se perdido.\n\n📚 Fontes:\nCaires 2019, Papéis Avulsos de Zoologia: https://doi.org/10.11606/1807-0205/2019.59.48\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-20",
+      "categoria": "conservacao",
+      "curto": "As larvas de muré-banana dividem os canais do mangue com plástico.",
+      "longo": "No estuário do rio Goiana, os 12 canais estudados tinham micro e macroplásticos. Na lua cheia, à qual a espécie foi associada, plásticos grandes também estavam muito disponíveis.",
+      "fontes": [
+        {
+          "titulo": "Lua e larvas no estuário do Goiana, J. Fish Biology 2015",
+          "url": "https://doi.org/10.1111/jfb.12838",
+          "trecho": "Micro and macroplastics were present in samples from all 12 creeks studied",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo (o texto completo não foi aberto); trecho conferido no resumo em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191703850/large.jpeg",
+          "alt": "Peixe comprido e prateado, com brilho azulado, deitado de lado sobre a lama. A cauda termina em uma ponta longa e fina.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/113479202"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As larvas de muré-banana dividem os canais do mangue com plástico.",
+          "resposta": "📚 Fonte: Lua e larvas no estuário do Goiana, J. Fish Biology 2015\nhttps://doi.org/10.1111/jfb.12838\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 As larvas de muré-banana dividem os canais do mangue com plástico.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No estuário do rio Goiana, os 12 canais estudados tinham micro e macroplásticos. Na lua cheia, à qual a espécie foi associada, plásticos grandes também estavam muito disponíveis.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No estuário do rio Goiana, os 12 canais estudados tinham micro e macroplásticos. Na lua cheia, à qual a espécie foi associada, plásticos grandes também estavam muito disponíveis.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No estuário do rio Goiana, os 12 canais estudados tinham micro e macroplásticos. Na lua cheia, à qual a espécie foi associada, plásticos grandes também estavam muito disponíveis.\n\n📚 Fontes:\nLua e larvas no estuário do Goiana, J. Fish Biology 2015: https://doi.org/10.1111/jfb.12838\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-21",
+      "categoria": "habitat",
+      "curto": "De Nova Jersey, nos EUA, ao Sul do Brasil: é por essa faixa do Atlântico que vive o muré-banana.",
+      "longo": "Ele ocupa estuários e águas costeiras. Seu parente Gobionellus stomatus tem distribuição bem menor: só estuários brasileiros.",
+      "fontes": [
+        {
+          "titulo": "Pezold 2004, Copeia",
+          "url": "https://doi.org/10.1643/CI-02-219R1",
+          "trecho": "Gobionellus oceanicus is found in estuaries and inshore coastal waters from New Jersey to southern Brazil",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido o resumo do artigo (o texto completo não foi aberto); trecho conferido no resumo em 24/12/2026."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458559464/large.jpeg",
+          "alt": "Peixe de corpo comprido, com reflexos dourados e azulados, segurado por mãos sujas de areia. O olho verde fica quase no alto da cabeça e a nadadeira peitoral está aberta.\n\nFoto: Bruno R. Giozza (CC0), via iNaturalist: https://www.inaturalist.org/observations/255832139"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 De Nova Jersey, nos EUA, ao Sul do Brasil: é por essa faixa do Atlântico que vive o muré-banana.",
+          "resposta": "📚 Fonte: Pezold 2004, Copeia\nhttps://doi.org/10.1643/CI-02-219R1\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 Bruno R. Giozza (CC0)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 De Nova Jersey, nos EUA, ao Sul do Brasil: é por essa faixa do Atlântico que vive o muré-banana.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele ocupa estuários e águas costeiras. Seu parente Gobionellus stomatus tem distribuição bem menor: só estuários brasileiros.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele ocupa estuários e águas costeiras. Seu parente Gobionellus stomatus tem distribuição bem menor: só estuários brasileiros.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele ocupa estuários e águas costeiras. Seu parente Gobionellus stomatus tem distribuição bem menor: só estuários brasileiros.\n\n📚 Fontes:\nPezold 2004, Copeia: https://doi.org/10.1643/CI-02-219R1\n📷 Bruno R. Giozza (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "mure-banana-22",
+      "categoria": "como-ajudar",
+      "curto": "Achou um muré-banana no mangue? Fotografe: o iNaturalist só tem 11 registros dele no Brasil.",
+      "longo": "Qualquer pessoa pode enviar a foto com data e local. No mundo todo, a espécie soma 143 registros na plataforma.",
+      "fontes": [
+        {
+          "titulo": "iNaturalist – registros no Brasil",
+          "url": "https://www.inaturalist.org/observations?place_id=6878&taxon_id=179584",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "iNaturalist – contagem (API)",
+          "url": "https://api.inaturalist.org/v1/observations?place_id=6878&taxon_id=179584&per_page=0",
+          "trecho": "\"total_results\":11",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Contagem lida na API do iNaturalist em 24/12/2026 (11 no Brasil, place_id 6878); a página pública não foi aberta e o número muda com o tempo. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191703850/large.jpeg",
+          "alt": "Peixe comprido e prateado, com brilho azulado, deitado de lado sobre a lama. A cauda termina em uma ponta longa e fina.\n\nFoto: vinicius_s_domingues (CC BY), via iNaturalist: https://www.inaturalist.org/observations/113479202"
+        },
+        "bluesky": {
+          "principal": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Achou um muré-banana no mangue? Fotografe: o iNaturalist só tem 11 registros dele no Brasil.",
+          "resposta": "📚 Fonte: iNaturalist – registros no Brasil\nhttps://www.inaturalist.org/observations?place_id=6878&taxon_id=179584\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/179584\n📷 vinicius_s_domingues (CC BY)"
+        },
+        "x": "🐟 Muré-banana (Gobionellus oceanicus)\n\n💡 Achou um muré-banana no mangue? Fotografe: o iNaturalist só tem 11 registros dele no Brasil.",
+        "threads": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Qualquer pessoa pode enviar a foto com data e local. No mundo todo, a espécie soma 143 registros na plataforma.",
+        "mastodon": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Qualquer pessoa pode enviar a foto com data e local. No mundo todo, a espécie soma 143 registros na plataforma.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Muré-banana\n🔬 Gobionellus oceanicus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Qualquer pessoa pode enviar a foto com data e local. No mundo todo, a espécie soma 143 registros na plataforma.\n\n📚 Fontes:\niNaturalist – registros no Brasil: https://www.inaturalist.org/observations?place_id=6878&taxon_id=179584\niNaturalist – contagem (API): https://api.inaturalist.org/v1/observations?place_id=6878&taxon_id=179584&per_page=0\n📷 vinicius_s_domingues (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458559464/large.jpeg",
+      "autor": "Bruno R. Giozza",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/255832139",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Peixe de corpo comprido, com reflexos dourados e azulados, segurado por mãos sujas de areia. O olho verde fica quase no alto da cabeça e a nadadeira peitoral está aberta."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191703850/large.jpeg",
+      "autor": "vinicius_s_domingues",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/113479202",
+      "largura": 2048,
+      "altura": 1026,
+      "descricao": "Peixe comprido e prateado, com brilho azulado, deitado de lado sobre a lama. A cauda termina em uma ponta longa e fina."
+    }
+  ],
+  "inaturalist_taxon_id": 179584,
+  "ids": {
+    "jbrj": "52124",
+    "inaturalist": 179584,
+    "wikidata": "Q2839567"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 73.3,
+        "unidade": "g",
+        "nota": "maior peso publicado",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 27,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento total",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "habitat": {
+      "valor": "demersal (junto ao fundo)",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

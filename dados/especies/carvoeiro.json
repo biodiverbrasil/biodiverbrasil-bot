@@ -1,0 +1,756 @@
+{
+  "id": "carvoeiro",
+  "nome": "carvoeiro",
+  "artigo": "o",
+  "cientifico": "Tachigali vulgaris",
+  "grupo": "planta",
+  "emoji": "🌳",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "tachi-branco",
+    "justa-conta",
+    "carvoeiro-do-cerrado",
+    "pau-fedorento",
+    "pau-bosta"
+  ],
+  "biomas": [
+    "Amazônia",
+    "Caatinga",
+    "Cerrado"
+  ],
+  "endemica_brasil": true,
+  "status_brasil": {
+    "sigla": "NE",
+    "fonte": {
+      "titulo": "Portaria GM/MMA 1.783/2026",
+      "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/c724ad59-cf6d-4cf8-a513-997e927260e2/download/portaria_gm_mma_1783_2026_dou.pdf"
+    },
+    "nota": "Não consta da Portaria GM/MMA 1.783/2026, conferida em 24/12/2026, e não achei avaliação nacional de risco; por isso NE. Não procurei avaliação própria do CNCFlora. Biomas e 'endêmica' vêm da base local derivada da Flora e Funga (FB100914), porque o web service do JBRJ não respondeu. Divergência: a Embrapa (Documentos 377 e 426) cita a espécie também no Peru, Guianas, Suriname e Venezuela."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298254351/large.jpeg",
+      "autor": "João Arthur Rabello",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/171854402",
+      "largura": 1152,
+      "altura": 2048,
+      "descricao": "Carvoeiro visto de baixo, com o tronco claro e manchado dividido em dois e a copa verde contra o céu azul."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100393037/large.jpeg",
+      "autor": "Tsssss",
+      "licenca": "cc0",
+      "link": "https://www.inaturalist.org/observations/62638036",
+      "largura": 1536,
+      "altura": 2048,
+      "descricao": "Mão segura um cacho ramificado do carvoeiro, cheio de botões verde-claros e com algumas flores amarelas abertas."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98907217/large.jpeg",
+      "autor": "Leonardo Bergamini",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/61784055",
+      "largura": 2048,
+      "altura": 1536,
+      "descricao": "Carvoeiro florido, de copa arredondada, mais alto que as árvores em volta, ao lado de uma estrada de terra."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "carvoeiro-01",
+      "categoria": "curiosidade",
+      "curto": "O perfume das flores do carvoeiro chega mais longe que a cor: dá para sentir a 100 metros.",
+      "longo": "As flores são amarelas, mas somem no meio das folhas a mais de 50 metros. O cheiro, adocicado, é o principal jeito de atrair os polinizadores.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 426",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf",
+          "trecho": "facilmente percebido por humanos a uma distância de 100 m",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa – Documentos 426",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf",
+          "trecho": "tornam-se inconspícuas entre as folhagens a distâncias superiores a 50 m",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF da Embrapa, que chama a espécie de taxi-branco."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298254351/large.jpeg",
+          "alt": "Carvoeiro visto de baixo, com o tronco claro e manchado dividido em dois e a copa verde contra o céu azul.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/171854402"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O perfume das flores do carvoeiro chega mais longe que a cor: dá para sentir a 100 metros.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 426\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 O perfume das flores do carvoeiro chega mais longe que a cor: dá para sentir a 100 metros.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 As flores são amarelas, mas somem no meio das folhas a mais de 50 metros. O cheiro, adocicado, é o principal jeito de atrair os polinizadores.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 As flores são amarelas, mas somem no meio das folhas a mais de 50 metros. O cheiro, adocicado, é o principal jeito de atrair os polinizadores.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 As flores são amarelas, mas somem no meio das folhas a mais de 50 metros. O cheiro, adocicado, é o principal jeito de atrair os polinizadores.\n\n📚 Fontes:\nEmbrapa – Documentos 426: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\nEmbrapa – Documentos 426: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-02",
+      "categoria": "conservacao",
+      "curto": "Depois de um incêndio num cerradão de Mato Grosso, o carvoeiro foi a árvore que mais engrossou.",
+      "longo": "A área somada dos troncos da espécie aumentou 53% nas parcelas queimadas, entre 2008 e 2012. Os pesquisadores a consideram fundamental para a mata recuperar a biomassa.",
+      "fontes": [
+        {
+          "titulo": "Acta Botanica Brasilica (2015)",
+          "url": "https://scielo.br/j/abb/a/pf7fvSYLRyghxpYXbpMLQ8b/?lang=en",
+          "trecho": "Tachigali vulgaris had the greatest post-fire increase in basal area (53%)",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Acta Botanica Brasilica (2015)",
+          "url": "https://scielo.br/j/abb/a/pf7fvSYLRyghxpYXbpMLQ8b/?lang=en",
+          "trecho": "is a key species for the recovery of savanna forest biomass",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Reis et al. (2015), cerradão em Nova Xavantina (MT). 'Engrossou' = aumento de área basal da espécie. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100393037/large.jpeg",
+          "alt": "Mão segura um cacho ramificado do carvoeiro, cheio de botões verde-claros e com algumas flores amarelas abertas.\n\nFoto: Tsssss (CC0), via iNaturalist: https://www.inaturalist.org/observations/62638036"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Depois de um incêndio num cerradão de Mato Grosso, o carvoeiro foi a árvore que mais engrossou.",
+          "resposta": "📚 Fonte: Acta Botanica Brasilica (2015)\nhttps://scielo.br/j/abb/a/pf7fvSYLRyghxpYXbpMLQ8b/?lang=en\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 Tsssss (CC0)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 Depois de um incêndio num cerradão de Mato Grosso, o carvoeiro foi a árvore que mais engrossou.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A área somada dos troncos da espécie aumentou 53% nas parcelas queimadas, entre 2008 e 2012. Os pesquisadores a consideram fundamental para a mata recuperar a biomassa.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A área somada dos troncos da espécie aumentou 53% nas parcelas queimadas, entre 2008 e 2012. Os pesquisadores a consideram fundamental para a mata recuperar a biomassa.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A área somada dos troncos da espécie aumentou 53% nas parcelas queimadas, entre 2008 e 2012. Os pesquisadores a consideram fundamental para a mata recuperar a biomassa.\n\n📚 Fontes:\nActa Botanica Brasilica (2015): https://scielo.br/j/abb/a/pf7fvSYLRyghxpYXbpMLQ8b/?lang=en\nActa Botanica Brasilica (2015): https://scielo.br/j/abb/a/pf7fvSYLRyghxpYXbpMLQ8b/?lang=en\n📷 Tsssss (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-03",
+      "categoria": "reproducao",
+      "curto": "A semente do carvoeiro cai girando em torno de dois eixos ao mesmo tempo, levada pelo vento.",
+      "longo": "Ela é classificada como alada do tipo autogiro rolante. Partes do fruto que ficam presas à semente formam a asa e ajudam no voo.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 377",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf",
+          "trecho": "aladas do tipo autogiro rolante, capazes de contornar em dois eixos paralelamente ao redor de sua semente",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF, capítulo sobre sementes de T. vulgaris. As partes do fruto são projeções do endocarpo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98907217/large.jpeg",
+          "alt": "Carvoeiro florido, de copa arredondada, mais alto que as árvores em volta, ao lado de uma estrada de terra.\n\nFoto: Leonardo Bergamini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61784055"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A semente do carvoeiro cai girando em torno de dois eixos ao mesmo tempo, levada pelo vento.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 377\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 Leonardo Bergamini (CC BY)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 A semente do carvoeiro cai girando em torno de dois eixos ao mesmo tempo, levada pelo vento.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Ela é classificada como alada do tipo autogiro rolante. Partes do fruto que ficam presas à semente formam a asa e ajudam no voo.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Ela é classificada como alada do tipo autogiro rolante. Partes do fruto que ficam presas à semente formam a asa e ajudam no voo.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Ela é classificada como alada do tipo autogiro rolante. Partes do fruto que ficam presas à semente formam a asa e ajudam no voo.\n\n📚 Fontes:\nEmbrapa – Documentos 377: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\n📷 Leonardo Bergamini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-04",
+      "categoria": "aparencia",
+      "curto": "Por fora, a casca do carvoeiro é cinza-clara. Por dentro, é arroxeada, e a seiva tem a mesma cor.",
+      "longo": "A casca é rugosa, com cicatrizes deixadas pelos ramos que caíram, e tem cerca de 1 centímetro de espessura.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 426",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf",
+          "trecho": "a interna de coloração arroxeada com seiva da mesma cor",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF: externa branco-acinzentada, aproximadamente 10 mm de espessura. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298254351/large.jpeg",
+          "alt": "Carvoeiro visto de baixo, com o tronco claro e manchado dividido em dois e a copa verde contra o céu azul.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/171854402"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Por fora, a casca do carvoeiro é cinza-clara. Por dentro, é arroxeada, e a seiva tem a mesma cor.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 426\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 Por fora, a casca do carvoeiro é cinza-clara. Por dentro, é arroxeada, e a seiva tem a mesma cor.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A casca é rugosa, com cicatrizes deixadas pelos ramos que caíram, e tem cerca de 1 centímetro de espessura.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A casca é rugosa, com cicatrizes deixadas pelos ramos que caíram, e tem cerca de 1 centímetro de espessura.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A casca é rugosa, com cicatrizes deixadas pelos ramos que caíram, e tem cerca de 1 centímetro de espessura.\n\n📚 Fontes:\nEmbrapa – Documentos 426: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-05",
+      "categoria": "recorde",
+      "curto": "Uma estimativa de 2013 calculou mais de 157 milhões de carvoeiros na Amazônia.",
+      "longo": "A conta vale para a Amazônia continental, que se espalha por nove países. O estudo usou o nome científico antigo da árvore, Sclerolobium paniculatum.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 377",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf",
+          "trecho": "foi estimada em pouco mais de 157 milhões de árvores em toda a Amazônia Continental (nove países)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF da Embrapa, que cita Steeg et al. (2013); não abri o estudo original."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100393037/large.jpeg",
+          "alt": "Mão segura um cacho ramificado do carvoeiro, cheio de botões verde-claros e com algumas flores amarelas abertas.\n\nFoto: Tsssss (CC0), via iNaturalist: https://www.inaturalist.org/observations/62638036"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Uma estimativa de 2013 calculou mais de 157 milhões de carvoeiros na Amazônia.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 377\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 Tsssss (CC0)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 Uma estimativa de 2013 calculou mais de 157 milhões de carvoeiros na Amazônia.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A conta vale para a Amazônia continental, que se espalha por nove países. O estudo usou o nome científico antigo da árvore, Sclerolobium paniculatum.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A conta vale para a Amazônia continental, que se espalha por nove países. O estudo usou o nome científico antigo da árvore, Sclerolobium paniculatum.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A conta vale para a Amazônia continental, que se espalha por nove países. O estudo usou o nome científico antigo da árvore, Sclerolobium paniculatum.\n\n📚 Fontes:\nEmbrapa – Documentos 377: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\n📷 Tsssss (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-06",
+      "categoria": "cultura",
+      "curto": "Carvão-de-ferreiro é outro nome do carvoeiro: a madeira alimentava o fogo de quem moldava o ferro.",
+      "longo": "O poder de aquecimento da lenha e do carvão dessa árvore é parecido com o do eucalipto.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 377",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf",
+          "trecho": "sua utilização como fonte de energia no preparo de objetos de ferro ou aço",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa – Documentos 426",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf",
+          "trecho": "características similares à madeira de eucalipto quanto ao poder calorífico da lenha e do carvão",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido nos dois PDFs da Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98907217/large.jpeg",
+          "alt": "Carvoeiro florido, de copa arredondada, mais alto que as árvores em volta, ao lado de uma estrada de terra.\n\nFoto: Leonardo Bergamini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61784055"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Carvão-de-ferreiro é outro nome do carvoeiro: a madeira alimentava o fogo de quem moldava o ferro.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 377\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 Leonardo Bergamini (CC BY)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 Carvão-de-ferreiro é outro nome do carvoeiro: a madeira alimentava o fogo de quem moldava o ferro.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O poder de aquecimento da lenha e do carvão dessa árvore é parecido com o do eucalipto.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O poder de aquecimento da lenha e do carvão dessa árvore é parecido com o do eucalipto.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O poder de aquecimento da lenha e do carvão dessa árvore é parecido com o do eucalipto.\n\n📚 Fontes:\nEmbrapa – Documentos 377: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\nEmbrapa – Documentos 426: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n📷 Leonardo Bergamini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-07",
+      "categoria": "papel-ecologico",
+      "curto": "Com a ajuda de bactérias, o carvoeiro aproveita o nitrogênio do ar e consegue crescer em solo pobre.",
+      "longo": "As bactérias são do gênero Rhizobium e formam nódulos nas raízes das mudas. A árvore também se adapta bem a terras de baixa fertilidade.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 426",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf",
+          "trecho": "se associar simbioticamente com bactérias do gênero Rhizobium, que fixam nitrogênio atmosférico",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 1)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf",
+          "trecho": "apresentam nódulos nas raízes",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido nos dois PDFs da Embrapa. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298254351/large.jpeg",
+          "alt": "Carvoeiro visto de baixo, com o tronco claro e manchado dividido em dois e a copa verde contra o céu azul.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/171854402"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Com a ajuda de bactérias, o carvoeiro aproveita o nitrogênio do ar e consegue crescer em solo pobre.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 426\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 Com a ajuda de bactérias, o carvoeiro aproveita o nitrogênio do ar e consegue crescer em solo pobre.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 As bactérias são do gênero Rhizobium e formam nódulos nas raízes das mudas. A árvore também se adapta bem a terras de baixa fertilidade.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 As bactérias são do gênero Rhizobium e formam nódulos nas raízes das mudas. A árvore também se adapta bem a terras de baixa fertilidade.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 As bactérias são do gênero Rhizobium e formam nódulos nas raízes das mudas. A árvore também se adapta bem a terras de baixa fertilidade.\n\n📚 Fontes:\nEmbrapa – Documentos 426: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\nEmbrapa – Espécies Arbóreas (vol. 1): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-08",
+      "categoria": "curiosidade",
+      "curto": "O nome do gênero do carvoeiro, Tachigali, vem de uma palavra indígena que significa \"picada de formiga\".",
+      "longo": "A origem é \"tachi\", derivada do tupi-guarani. Muitas árvores do gênero têm relação estreita com formigas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 377",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf",
+          "trecho": "se origina do vernáculo “tachi”, derivado do Tupi-Guarani, que significa “picada de formiga”",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "A relação com formigas é dita para muitas espécies do gênero, não para T. vulgaris em particular."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100393037/large.jpeg",
+          "alt": "Mão segura um cacho ramificado do carvoeiro, cheio de botões verde-claros e com algumas flores amarelas abertas.\n\nFoto: Tsssss (CC0), via iNaturalist: https://www.inaturalist.org/observations/62638036"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O nome do gênero do carvoeiro, Tachigali, vem de uma palavra indígena que significa \"picada de formiga\".",
+          "resposta": "📚 Fonte: Embrapa – Documentos 377\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 Tsssss (CC0)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 O nome do gênero do carvoeiro, Tachigali, vem de uma palavra indígena que significa \"picada de formiga\".",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A origem é \"tachi\", derivada do tupi-guarani. Muitas árvores do gênero têm relação estreita com formigas.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A origem é \"tachi\", derivada do tupi-guarani. Muitas árvores do gênero têm relação estreita com formigas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A origem é \"tachi\", derivada do tupi-guarani. Muitas árvores do gênero têm relação estreita com formigas.\n\n📚 Fontes:\nEmbrapa – Documentos 377: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\n📷 Tsssss (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-09",
+      "categoria": "reproducao",
+      "curto": "O carvoeiro depende de pólen de outra árvore: nos testes, toda flor polinizada com o próprio pólen abortou.",
+      "longo": "Por isso os insetos são fundamentais para formar as sementes. Em condições naturais, cerca de 5% das flores viraram fruto.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 1)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf",
+          "trecho": "o total aborto das autopolinizações controladas",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 1)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf",
+          "trecho": "a frutificação ocorreu em 5,11% do total de flores emitidas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF, que cita Venturieri et al. (1997)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98907217/large.jpeg",
+          "alt": "Carvoeiro florido, de copa arredondada, mais alto que as árvores em volta, ao lado de uma estrada de terra.\n\nFoto: Leonardo Bergamini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61784055"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O carvoeiro depende de pólen de outra árvore: nos testes, toda flor polinizada com o próprio pólen abortou.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 1)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 Leonardo Bergamini (CC BY)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 O carvoeiro depende de pólen de outra árvore: nos testes, toda flor polinizada com o próprio pólen abortou.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Por isso os insetos são fundamentais para formar as sementes. Em condições naturais, cerca de 5% das flores viraram fruto.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Por isso os insetos são fundamentais para formar as sementes. Em condições naturais, cerca de 5% das flores viraram fruto.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Por isso os insetos são fundamentais para formar as sementes. Em condições naturais, cerca de 5% das flores viraram fruto.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 1): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf\nEmbrapa – Espécies Arbóreas (vol. 1): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf\n📷 Leonardo Bergamini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-10",
+      "categoria": "curiosidade",
+      "curto": "Plantado a pleno sol, o carvoeiro pode crescer 2,5 metros por ano.",
+      "longo": "O tronco também engorda depressa: até 3,4 centímetros de diâmetro por ano nas mesmas condições.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 426",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf",
+          "trecho": "alcançando 2,5 m/ano em altura e 3,4 cm/ano em diâmetro, quando plantada a pleno sol",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF, que cita Yared (1990). Valores de plantio."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298254351/large.jpeg",
+          "alt": "Carvoeiro visto de baixo, com o tronco claro e manchado dividido em dois e a copa verde contra o céu azul.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/171854402"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Plantado a pleno sol, o carvoeiro pode crescer 2,5 metros por ano.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 426\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 Plantado a pleno sol, o carvoeiro pode crescer 2,5 metros por ano.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O tronco também engorda depressa: até 3,4 centímetros de diâmetro por ano nas mesmas condições.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O tronco também engorda depressa: até 3,4 centímetros de diâmetro por ano nas mesmas condições.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O tronco também engorda depressa: até 3,4 centímetros de diâmetro por ano nas mesmas condições.\n\n📚 Fontes:\nEmbrapa – Documentos 426: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-11",
+      "categoria": "ciencia",
+      "curto": "Cada anel no tronco do carvoeiro equivale a um ano: dá para saber a idade contando.",
+      "longo": "Pesquisadores confirmaram isso em árvores de 8 anos de um plantio em Almeirim, no Pará. Os anéis são mais largos nos primeiros anos e depois ficam mais finos.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 377",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf",
+          "trecho": "limite dos anéis de crescimento permitiu a contagem, comprovando a sua anuidade",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF, capítulo de dendrocronologia; vale para árvores de plantio."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100393037/large.jpeg",
+          "alt": "Mão segura um cacho ramificado do carvoeiro, cheio de botões verde-claros e com algumas flores amarelas abertas.\n\nFoto: Tsssss (CC0), via iNaturalist: https://www.inaturalist.org/observations/62638036"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Cada anel no tronco do carvoeiro equivale a um ano: dá para saber a idade contando.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 377\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 Tsssss (CC0)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 Cada anel no tronco do carvoeiro equivale a um ano: dá para saber a idade contando.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Pesquisadores confirmaram isso em árvores de 8 anos de um plantio em Almeirim, no Pará. Os anéis são mais largos nos primeiros anos e depois ficam mais finos.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Pesquisadores confirmaram isso em árvores de 8 anos de um plantio em Almeirim, no Pará. Os anéis são mais largos nos primeiros anos e depois ficam mais finos.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Pesquisadores confirmaram isso em árvores de 8 anos de um plantio em Almeirim, no Pará. Os anéis são mais largos nos primeiros anos e depois ficam mais finos.\n\n📚 Fontes:\nEmbrapa – Documentos 377: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\n📷 Tsssss (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-12",
+      "categoria": "conservacao",
+      "curto": "Numa área minerada do Pará, mudas de carvoeiro usadas para refazer a floresta quase não morreram.",
+      "longo": "O reflorestamento foi feito em Porto Trombetas, dentro de uma unidade de conservação. Lá, as árvores cresceram em média 1,48 metro por ano.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 426",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf",
+          "trecho": "o taxi-branco apresentou mortalidade muito baixa, incremento diamétrico de 1,45 cm ano-1 e incremento em altura de 1,48 m ano-1",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF, que cita Salomão et al. (2014); não abri o artigo original."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98907217/large.jpeg",
+          "alt": "Carvoeiro florido, de copa arredondada, mais alto que as árvores em volta, ao lado de uma estrada de terra.\n\nFoto: Leonardo Bergamini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61784055"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Numa área minerada do Pará, mudas de carvoeiro usadas para refazer a floresta quase não morreram.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 426\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 Leonardo Bergamini (CC BY)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 Numa área minerada do Pará, mudas de carvoeiro usadas para refazer a floresta quase não morreram.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O reflorestamento foi feito em Porto Trombetas, dentro de uma unidade de conservação. Lá, as árvores cresceram em média 1,48 metro por ano.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O reflorestamento foi feito em Porto Trombetas, dentro de uma unidade de conservação. Lá, as árvores cresceram em média 1,48 metro por ano.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O reflorestamento foi feito em Porto Trombetas, dentro de uma unidade de conservação. Lá, as árvores cresceram em média 1,48 metro por ano.\n\n📚 Fontes:\nEmbrapa – Documentos 426: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n📷 Leonardo Bergamini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-13",
+      "categoria": "ciencia",
+      "curto": "Quatro anos guardadas em câmara fria, e 48% das sementes de carvoeiro ainda germinaram.",
+      "longo": "Elas ficaram entre 3 °C e 5 °C, em ambiente úmido.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 1)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf",
+          "trecho": "mantiveram 48% de germinação, 4 anos após o armazenamento",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF: câmara fria a 3–5 ºC e 92% de umidade relativa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298254351/large.jpeg",
+          "alt": "Carvoeiro visto de baixo, com o tronco claro e manchado dividido em dois e a copa verde contra o céu azul.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/171854402"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Quatro anos guardadas em câmara fria, e 48% das sementes de carvoeiro ainda germinaram.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 1)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 Quatro anos guardadas em câmara fria, e 48% das sementes de carvoeiro ainda germinaram.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Elas ficaram entre 3 °C e 5 °C, em ambiente úmido.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Elas ficaram entre 3 °C e 5 °C, em ambiente úmido.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Elas ficaram entre 3 °C e 5 °C, em ambiente úmido.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 1): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-14",
+      "categoria": "papel-ecologico",
+      "curto": "O carvoeiro forra o chão de folhas: num plantio no Pará, soltou mais que o dobro de um tipo de eucalipto.",
+      "longo": "Foram 7,7 toneladas por hectare ao ano, contra 3,3 do eucalipto-citriodora. A comparação foi feita em Belterra, com árvores de cinco anos e meio.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 377",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf",
+          "trecho": "produção de serapilheira, aos 66 meses de idade, de Tachigali vulgaris e Corymbia (ex-Eucalyptus) citriodora em plantios experimentais",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Tabela 5 do PDF: 7,7 e 3,3 t/ha/ano de serapilheira (folhas e outros restos). Dados não publicados dos autores."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100393037/large.jpeg",
+          "alt": "Mão segura um cacho ramificado do carvoeiro, cheio de botões verde-claros e com algumas flores amarelas abertas.\n\nFoto: Tsssss (CC0), via iNaturalist: https://www.inaturalist.org/observations/62638036"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O carvoeiro forra o chão de folhas: num plantio no Pará, soltou mais que o dobro de um tipo de eucalipto.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 377\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 Tsssss (CC0)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 O carvoeiro forra o chão de folhas: num plantio no Pará, soltou mais que o dobro de um tipo de eucalipto.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Foram 7,7 toneladas por hectare ao ano, contra 3,3 do eucalipto-citriodora. A comparação foi feita em Belterra, com árvores de cinco anos e meio.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Foram 7,7 toneladas por hectare ao ano, contra 3,3 do eucalipto-citriodora. A comparação foi feita em Belterra, com árvores de cinco anos e meio.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Foram 7,7 toneladas por hectare ao ano, contra 3,3 do eucalipto-citriodora. A comparação foi feita em Belterra, com árvores de cinco anos e meio.\n\n📚 Fontes:\nEmbrapa – Documentos 377: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\n📷 Tsssss (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-15",
+      "categoria": "reproducao",
+      "curto": "As sementes do carvoeiro podem ficar dormindo no solo e brotar quando a mata se abre.",
+      "longo": "Assim ele costuma ser um dos primeiros a ocupar uma área aberta, como a margem de uma estrada. Sem tratamento, a germinação pode se arrastar por até seis meses.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 1)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf",
+          "trecho": "sucessão secundária em áreas abertas, pela germinação intensa de suas sementes dormentes no banco do solo",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 1)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf",
+          "trecho": "a germinação tende a ser irregular, prolongando-se até por 6 meses",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF, que a descreve como colonizadora de terrenos marginais e margens das estradas. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98907217/large.jpeg",
+          "alt": "Carvoeiro florido, de copa arredondada, mais alto que as árvores em volta, ao lado de uma estrada de terra.\n\nFoto: Leonardo Bergamini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61784055"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 As sementes do carvoeiro podem ficar dormindo no solo e brotar quando a mata se abre.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 1)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 Leonardo Bergamini (CC BY)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 As sementes do carvoeiro podem ficar dormindo no solo e brotar quando a mata se abre.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Assim ele costuma ser um dos primeiros a ocupar uma área aberta, como a margem de uma estrada. Sem tratamento, a germinação pode se arrastar por até seis meses.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Assim ele costuma ser um dos primeiros a ocupar uma área aberta, como a margem de uma estrada. Sem tratamento, a germinação pode se arrastar por até seis meses.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Assim ele costuma ser um dos primeiros a ocupar uma área aberta, como a margem de uma estrada. Sem tratamento, a germinação pode se arrastar por até seis meses.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 1): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf\nEmbrapa – Espécies Arbóreas (vol. 1): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf\n📷 Leonardo Bergamini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-16",
+      "categoria": "curiosidade",
+      "curto": "Pau-fedorento, justa-conta, cachamorra, mandinga, veludo: o carvoeiro muda de nome conforme o estado.",
+      "longo": "Pau-fedorento é usado em Minas Gerais, justa-conta em Mato Grosso, cachamorra e mandinga no Piauí e veludo na Bahia. No Pará, é taxizeiro.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 426",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf",
+          "trecho": "cachamorra, mandinga e pau-pombo (Piauí)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lista de nomes por estado lida no PDF da Embrapa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298254351/large.jpeg",
+          "alt": "Carvoeiro visto de baixo, com o tronco claro e manchado dividido em dois e a copa verde contra o céu azul.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/171854402"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Pau-fedorento, justa-conta, cachamorra, mandinga, veludo: o carvoeiro muda de nome conforme o estado.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 426\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 Pau-fedorento, justa-conta, cachamorra, mandinga, veludo: o carvoeiro muda de nome conforme o estado.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Pau-fedorento é usado em Minas Gerais, justa-conta em Mato Grosso, cachamorra e mandinga no Piauí e veludo na Bahia. No Pará, é taxizeiro.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Pau-fedorento é usado em Minas Gerais, justa-conta em Mato Grosso, cachamorra e mandinga no Piauí e veludo na Bahia. No Pará, é taxizeiro.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Pau-fedorento é usado em Minas Gerais, justa-conta em Mato Grosso, cachamorra e mandinga no Piauí e veludo na Bahia. No Pará, é taxizeiro.\n\n📚 Fontes:\nEmbrapa – Documentos 426: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-17",
+      "categoria": "reproducao",
+      "curto": "Um mesmo carvoeiro passa de dois a três meses seguidos abrindo flores novas.",
+      "longo": "A árvore tem cachos em várias fases ao mesmo tempo. As flores oferecem néctar e muito pólen, procurado principalmente por abelhas.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 426",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf",
+          "trecho": "constante formação de flores durante 2 a 3 meses consecutivos",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa – Documentos 426",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf",
+          "trecho": "as flores fornecem pólen em abundância e por isso é o recurso mais procurado",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF, que a chama de tipicamente melitófila (polinizada por abelhas)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100393037/large.jpeg",
+          "alt": "Mão segura um cacho ramificado do carvoeiro, cheio de botões verde-claros e com algumas flores amarelas abertas.\n\nFoto: Tsssss (CC0), via iNaturalist: https://www.inaturalist.org/observations/62638036"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Um mesmo carvoeiro passa de dois a três meses seguidos abrindo flores novas.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 426\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 Tsssss (CC0)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 Um mesmo carvoeiro passa de dois a três meses seguidos abrindo flores novas.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A árvore tem cachos em várias fases ao mesmo tempo. As flores oferecem néctar e muito pólen, procurado principalmente por abelhas.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A árvore tem cachos em várias fases ao mesmo tempo. As flores oferecem néctar e muito pólen, procurado principalmente por abelhas.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 A árvore tem cachos em várias fases ao mesmo tempo. As flores oferecem néctar e muito pólen, procurado principalmente por abelhas.\n\n📚 Fontes:\nEmbrapa – Documentos 426: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\nEmbrapa – Documentos 426: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n📷 Tsssss (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-18",
+      "categoria": "ciencia",
+      "curto": "O carvoeiro trocou de nome científico em 2007 porque o antigo já tinha dono.",
+      "longo": "Ele se chamava Sclerolobium paniculatum. Ao passar para o gênero Tachigali, não pôde virar Tachigali paniculata, nome de outra árvore, e ficou Tachigali vulgaris.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 377",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf",
+          "trecho": "para substituir Sclerolobium paniculatum Vogel devido à existência de Tachigali paniculata Aubl.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF, que cita Silva e Lima (2007)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98907217/large.jpeg",
+          "alt": "Carvoeiro florido, de copa arredondada, mais alto que as árvores em volta, ao lado de uma estrada de terra.\n\nFoto: Leonardo Bergamini (CC BY), via iNaturalist: https://www.inaturalist.org/observations/61784055"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O carvoeiro trocou de nome científico em 2007 porque o antigo já tinha dono.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 377\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 Leonardo Bergamini (CC BY)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 O carvoeiro trocou de nome científico em 2007 porque o antigo já tinha dono.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Ele se chamava Sclerolobium paniculatum. Ao passar para o gênero Tachigali, não pôde virar Tachigali paniculata, nome de outra árvore, e ficou Tachigali vulgaris.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Ele se chamava Sclerolobium paniculatum. Ao passar para o gênero Tachigali, não pôde virar Tachigali paniculata, nome de outra árvore, e ficou Tachigali vulgaris.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Ele se chamava Sclerolobium paniculatum. Ao passar para o gênero Tachigali, não pôde virar Tachigali paniculata, nome de outra árvore, e ficou Tachigali vulgaris.\n\n📚 Fontes:\nEmbrapa – Documentos 377: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1151372/1/EmbrapaFlorestas-2022-Documentos377.pdf\n📷 Leonardo Bergamini (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-19",
+      "categoria": "habitat",
+      "curto": "O carvoeiro vive tanto quase no nível do mar, no Amapá, quanto a 1.200 metros, no Distrito Federal.",
+      "longo": "Ele é próprio do cerradão e da floresta estacional semidecidual, a que perde parte das folhas na seca. No cerradão, cresce em solos arenosos, ácidos e pouco férteis.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Espécies Arbóreas (vol. 1)",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf",
+          "trecho": "de 15 m no Amapá a 1.200 m de altitude no Distrito Federal",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Embrapa – Documentos 426",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf",
+          "trecho": "cerradões com solos arenosos, ácidos, de baixa fertilidade química e bem drenados",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido nos dois PDFs; o mínimo é 15 m de altitude. | validador: incluída a floresta estacional semidecidual, que a Embrapa também cita; solos restritos ao cerradão, como na fonte"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298254351/large.jpeg",
+          "alt": "Carvoeiro visto de baixo, com o tronco claro e manchado dividido em dois e a copa verde contra o céu azul.\n\nFoto: João Arthur Rabello (CC BY), via iNaturalist: https://www.inaturalist.org/observations/171854402"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 O carvoeiro vive tanto quase no nível do mar, no Amapá, quanto a 1.200 metros, no Distrito Federal.",
+          "resposta": "📚 Fonte: Embrapa – Espécies Arbóreas (vol. 1)\nhttps://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 João Arthur Rabello (CC BY)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 O carvoeiro vive tanto quase no nível do mar, no Amapá, quanto a 1.200 metros, no Distrito Federal.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Ele é próprio do cerradão e da floresta estacional semidecidual, a que perde parte das folhas na seca. No cerradão, cresce em solos arenosos, ácidos e pouco férteis.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Ele é próprio do cerradão e da floresta estacional semidecidual, a que perde parte das folhas na seca. No cerradão, cresce em solos arenosos, ácidos e pouco férteis.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Ele é próprio do cerradão e da floresta estacional semidecidual, a que perde parte das folhas na seca. No cerradão, cresce em solos arenosos, ácidos e pouco férteis.\n\n📚 Fontes:\nEmbrapa – Espécies Arbóreas (vol. 1): https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140122/1/Especies-Arboreas-Brasileiras-vol-1-Taxi-Branco.pdf\nEmbrapa – Documentos 426: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n📷 João Arthur Rabello (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    },
+    {
+      "id": "carvoeiro-20",
+      "categoria": "como-ajudar",
+      "curto": "Vai recuperar uma capoeira com carvoeiro? Deixe 2 metros entre as mudas, para as outras plantas voltarem.",
+      "longo": "Essa é a distância indicada pela Embrapa na Amazônia. Com menos espaço, ele abafa a vegetação que nasce sozinha e a diversidade diminui.",
+      "fontes": [
+        {
+          "titulo": "Embrapa – Documentos 426",
+          "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf",
+          "trecho": "Espaçamentos menores que 2 m x 2 m irão suprimir a vegetação natural e, assim, diminuir a biodiversidade nativa da área",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Lido no PDF da Embrapa Amazônia Oriental, que cita Brienza Júnior (1999)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100393037/large.jpeg",
+          "alt": "Mão segura um cacho ramificado do carvoeiro, cheio de botões verde-claros e com algumas flores amarelas abertas.\n\nFoto: Tsssss (CC0), via iNaturalist: https://www.inaturalist.org/observations/62638036"
+        },
+        "bluesky": {
+          "principal": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Vai recuperar uma capoeira com carvoeiro? Deixe 2 metros entre as mudas, para as outras plantas voltarem.",
+          "resposta": "📚 Fonte: Embrapa – Documentos 426\nhttps://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/138412\n📷 Tsssss (CC0)"
+        },
+        "x": "🌳 Carvoeiro (Tachigali vulgaris)\n\n💡 Vai recuperar uma capoeira com carvoeiro? Deixe 2 metros entre as mudas, para as outras plantas voltarem.",
+        "threads": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Essa é a distância indicada pela Embrapa na Amazônia. Com menos espaço, ele abafa a vegetação que nasce sozinha e a diversidade diminui.",
+        "mastodon": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Essa é a distância indicada pela Embrapa na Amazônia. Com menos espaço, ele abafa a vegetação que nasce sozinha e a diversidade diminui.\n\n#BiodiversidadeBrasileira #Plantas #Amazônia",
+        "instagram": "🌳 Carvoeiro\n🔬 Tachigali vulgaris\n🌳 Amazônia · Caatinga · Cerrado\n\n💡 Essa é a distância indicada pela Embrapa na Amazônia. Com menos espaço, ele abafa a vegetação que nasce sozinha e a diversidade diminui.\n\n📚 Fontes:\nEmbrapa – Documentos 426: https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1062064/1/DOCUMENTOS426Ainfo.pdf\n📷 Tsssss (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Amazônia"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 138412,
+  "ids": {
+    "jbrj": "100914",
+    "inaturalist": 138412,
+    "wikidata": "Q15543448"
+  }
+}

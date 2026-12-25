@@ -1,0 +1,785 @@
+{
+  "id": "rato-pitoco",
+  "nome": "rato-pitoco",
+  "artigo": "o",
+  "cientifico": "Thaptomys nigrita",
+  "grupo": "mamifero",
+  "emoji": "🐁",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "rato-do-mato",
+    "rato-do-chão"
+  ],
+  "biomas": [
+    "Mata Atlântica"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "LC no Livro Vermelho do ICMBio (cópia local do SiBBr, item 442697, avaliação de 2014). Não consta da Portaria MMA 1.704/2026 (texto do PDF conferido em 24/12/2026). Não é endêmico do Brasil: também vive no sudeste do Paraguai e em Misiones, na Argentina."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387911722/large.jpg",
+      "autor": "Bruno Siqueira",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/219174316",
+      "largura": 1200,
+      "altura": 800,
+      "descricao": "Rato-pitoco de perfil no chão de terra, com o focinho baixo. O corpo é arredondado, o pelo é marrom e a cauda é curta."
+    },
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330339625/large.jpg",
+      "autor": "B. Phalan",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/188698573",
+      "largura": 2048,
+      "altura": 1367,
+      "descricao": "Rato-pitoco de pelo escuro entre folhas de capim verdes e secas, com um dos olhos pequenos à mostra."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "rato-pitoco-01",
+      "categoria": "comportamento",
+      "curto": "O rato-pitoco cava túneis na terra fofa e por baixo das folhas caídas.",
+      "longo": "O corpo dele é adaptado a uma vida em parte subterrânea.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "It makes tunnels in leaf litter or in soft earth.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387911722/large.jpg",
+          "alt": "Rato-pitoco de perfil no chão de terra, com o focinho baixo. O corpo é arredondado, o pelo é marrom e a cauda é curta.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219174316"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O rato-pitoco cava túneis na terra fofa e por baixo das folhas caídas.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 O rato-pitoco cava túneis na terra fofa e por baixo das folhas caídas.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo dele é adaptado a uma vida em parte subterrânea.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo dele é adaptado a uma vida em parte subterrânea.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O corpo dele é adaptado a uma vida em parte subterrânea.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-02",
+      "categoria": "ciencia",
+      "curto": "No sul da Bahia vive um sósia do rato-pitoco que só os cromossomos revelam.",
+      "longo": "Os animais de Una têm 50 cromossomos, e não 52. Por fora, são iguais ao rato-pitoco. Os autores propõem que seja outra espécie.",
+      "fontes": [
+        {
+          "titulo": "Ventura e colegas, 2010 (Genetics and Molecular Biology)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3036854/",
+          "trecho": "morphologically indistinguishable from Thaptomys nigrita, 2n = 52",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Ventura e colegas, 2010 (Genetics and Molecular Biology). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330339625/large.jpg",
+          "alt": "Rato-pitoco de pelo escuro entre folhas de capim verdes e secas, com um dos olhos pequenos à mostra.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/188698573"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 No sul da Bahia vive um sósia do rato-pitoco que só os cromossomos revelam.",
+          "resposta": "📚 Fonte: Ventura e colegas, 2010 (Genetics and Molecular Biology)\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3036854/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 No sul da Bahia vive um sósia do rato-pitoco que só os cromossomos revelam.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os animais de Una têm 50 cromossomos, e não 52. Por fora, são iguais ao rato-pitoco. Os autores propõem que seja outra espécie.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os animais de Una têm 50 cromossomos, e não 52. Por fora, são iguais ao rato-pitoco. Os autores propõem que seja outra espécie.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os animais de Una têm 50 cromossomos, e não 52. Por fora, são iguais ao rato-pitoco. Os autores propõem que seja outra espécie.\n\n📚 Fontes:\nVentura e colegas, 2010 (Genetics and Molecular Biology): https://pmc.ncbi.nlm.nih.gov/articles/PMC3036854/\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-03",
+      "categoria": "comportamento",
+      "curto": "O rato-pitoco é ativo principalmente durante o dia.",
+      "longo": "Num estudo no Parque do Desengano, no Rio de Janeiro, vários foram capturados antes do anoitecer.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "The Blackish Grass Mouse is mostly diurnal.",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "Modesto e colegas, 2008 (Biota Neotropica)",
+          "url": "https://www.redalyc.org/pdf/1991/199114294014.pdf",
+          "trecho": "vários indivíduos de T. nigrita eram capturados antes do crepúsculo",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi); Modesto e colegas, 2008 (Biota Neotropica). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387911722/large.jpg",
+          "alt": "Rato-pitoco de perfil no chão de terra, com o focinho baixo. O corpo é arredondado, o pelo é marrom e a cauda é curta.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219174316"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O rato-pitoco é ativo principalmente durante o dia.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 O rato-pitoco é ativo principalmente durante o dia.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Parque do Desengano, no Rio de Janeiro, vários foram capturados antes do anoitecer.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Parque do Desengano, no Rio de Janeiro, vários foram capturados antes do anoitecer.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo no Parque do Desengano, no Rio de Janeiro, vários foram capturados antes do anoitecer.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\nModesto e colegas, 2008 (Biota Neotropica): https://www.redalyc.org/pdf/1991/199114294014.pdf\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-04",
+      "categoria": "aparencia",
+      "curto": "A cauda do rato-pitoco costuma ter no máximo metade do tamanho do corpo.",
+      "longo": "Cabeça e corpo somam de 83 a 99 milímetros. A cauda mede de 30 a 50 milímetros e tem poucos pelos.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "usually equal to or less than 50% of head-body length",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330339625/large.jpg",
+          "alt": "Rato-pitoco de pelo escuro entre folhas de capim verdes e secas, com um dos olhos pequenos à mostra.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/188698573"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A cauda do rato-pitoco costuma ter no máximo metade do tamanho do corpo.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 A cauda do rato-pitoco costuma ter no máximo metade do tamanho do corpo.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Cabeça e corpo somam de 83 a 99 milímetros. A cauda mede de 30 a 50 milímetros e tem poucos pelos.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Cabeça e corpo somam de 83 a 99 milímetros. A cauda mede de 30 a 50 milímetros e tem poucos pelos.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Cabeça e corpo somam de 83 a 99 milímetros. A cauda mede de 30 a 50 milímetros e tem poucos pelos.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-05",
+      "categoria": "ciencia",
+      "curto": "Quase todos os ratos-pitocos de um estudo no Paraná caíram em baldes enterrados.",
+      "longo": "São as armadilhas de queda. Elas responderam por 146 das 162 capturas da espécie na Floresta Nacional de Piraí do Sul.",
+      "fontes": [
+        {
+          "titulo": "Grazzini e colegas, 2015 (Papéis Avulsos de Zoologia)",
+          "url": "https://periodicos.usp.br/paz/article/download/106377/105022/187794",
+          "trecho": "quase a totalidade das capturas da espécie se deram em armadilhas de queda",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Grazzini e colegas, 2015 (Papéis Avulsos de Zoologia)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387911722/large.jpg",
+          "alt": "Rato-pitoco de perfil no chão de terra, com o focinho baixo. O corpo é arredondado, o pelo é marrom e a cauda é curta.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219174316"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Quase todos os ratos-pitocos de um estudo no Paraná caíram em baldes enterrados.",
+          "resposta": "📚 Fonte: Grazzini e colegas, 2015 (Papéis Avulsos de Zoologia)\nhttps://periodicos.usp.br/paz/article/download/106377/105022/187794\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 Quase todos os ratos-pitocos de um estudo no Paraná caíram em baldes enterrados.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 São as armadilhas de queda. Elas responderam por 146 das 162 capturas da espécie na Floresta Nacional de Piraí do Sul.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 São as armadilhas de queda. Elas responderam por 146 das 162 capturas da espécie na Floresta Nacional de Piraí do Sul.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 São as armadilhas de queda. Elas responderam por 146 das 162 capturas da espécie na Floresta Nacional de Piraí do Sul.\n\n📚 Fontes:\nGrazzini e colegas, 2015 (Papéis Avulsos de Zoologia): https://periodicos.usp.br/paz/article/download/106377/105022/187794\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-06",
+      "categoria": "aparencia",
+      "curto": "O rato-pitoco tem pelo curto e aveludado e olhos muito pequenos.",
+      "longo": "O dorso vai do marrom-escuro ao marrom-avermelhado, às vezes com brilho oliváceo.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "Fur is velvety and short; eyes are very small",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330339625/large.jpg",
+          "alt": "Rato-pitoco de pelo escuro entre folhas de capim verdes e secas, com um dos olhos pequenos à mostra.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/188698573"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O rato-pitoco tem pelo curto e aveludado e olhos muito pequenos.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 O rato-pitoco tem pelo curto e aveludado e olhos muito pequenos.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dorso vai do marrom-escuro ao marrom-avermelhado, às vezes com brilho oliváceo.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dorso vai do marrom-escuro ao marrom-avermelhado, às vezes com brilho oliváceo.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O dorso vai do marrom-escuro ao marrom-avermelhado, às vezes com brilho oliváceo.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-07",
+      "categoria": "conservacao",
+      "curto": "O rato-pitoco é mais comum nas florestas maduras e bem preservadas.",
+      "longo": "Foi o que mostrou um estudo em Caucaia do Alto, em São Paulo. Ele era menos comum nos fragmentos de mata do que na floresta contínua.",
+      "fontes": [
+        {
+          "titulo": "Pardini e colegas, 2005 (Biological Conservation)",
+          "url": "https://www.uv.mx/personal/tcarmona/files/2010/08/Pardini-et-al-20051.pdf",
+          "trecho": "T. nigrita was significantly more common in more preserved and mature forests",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Pardini e colegas, 2005 (Biological Conservation)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387911722/large.jpg",
+          "alt": "Rato-pitoco de perfil no chão de terra, com o focinho baixo. O corpo é arredondado, o pelo é marrom e a cauda é curta.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219174316"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O rato-pitoco é mais comum nas florestas maduras e bem preservadas.",
+          "resposta": "📚 Fonte: Pardini e colegas, 2005 (Biological Conservation)\nhttps://www.uv.mx/personal/tcarmona/files/2010/08/Pardini-et-al-20051.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 O rato-pitoco é mais comum nas florestas maduras e bem preservadas.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o que mostrou um estudo em Caucaia do Alto, em São Paulo. Ele era menos comum nos fragmentos de mata do que na floresta contínua.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o que mostrou um estudo em Caucaia do Alto, em São Paulo. Ele era menos comum nos fragmentos de mata do que na floresta contínua.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi o que mostrou um estudo em Caucaia do Alto, em São Paulo. Ele era menos comum nos fragmentos de mata do que na floresta contínua.\n\n📚 Fontes:\nPardini e colegas, 2005 (Biological Conservation): https://www.uv.mx/personal/tcarmona/files/2010/08/Pardini-et-al-20051.pdf\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-08",
+      "categoria": "comportamento",
+      "curto": "Ao ser solto, o rato-pitoco quase sempre some na hora debaixo da folhagem.",
+      "longo": "Os deslocamentos são curtos: mais de 40% deles não passaram de 20 metros.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "vanished almost always underneath foliage immediately after release",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330339625/large.jpg",
+          "alt": "Rato-pitoco de pelo escuro entre folhas de capim verdes e secas, com um dos olhos pequenos à mostra.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/188698573"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ao ser solto, o rato-pitoco quase sempre some na hora debaixo da folhagem.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 Ao ser solto, o rato-pitoco quase sempre some na hora debaixo da folhagem.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os deslocamentos são curtos: mais de 40% deles não passaram de 20 metros.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os deslocamentos são curtos: mais de 40% deles não passaram de 20 metros.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os deslocamentos são curtos: mais de 40% deles não passaram de 20 metros.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-09",
+      "categoria": "habitat",
+      "curto": "A casa do rato-pitoco é a Mata Atlântica.",
+      "longo": "Ele vive em floresta primária, em mata em regeneração e em campos perto da floresta. Além do Brasil, ocorre no Paraguai e na Argentina.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "Primary and second growth forest and grasslands near forests in the Atlantic Forest ecoregion.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387911722/large.jpg",
+          "alt": "Rato-pitoco de perfil no chão de terra, com o focinho baixo. O corpo é arredondado, o pelo é marrom e a cauda é curta.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219174316"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A casa do rato-pitoco é a Mata Atlântica.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 A casa do rato-pitoco é a Mata Atlântica.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele vive em floresta primária, em mata em regeneração e em campos perto da floresta. Além do Brasil, ocorre no Paraguai e na Argentina.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele vive em floresta primária, em mata em regeneração e em campos perto da floresta. Além do Brasil, ocorre no Paraguai e na Argentina.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele vive em floresta primária, em mata em regeneração e em campos perto da floresta. Além do Brasil, ocorre no Paraguai e na Argentina.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-10",
+      "categoria": "curiosidade",
+      "curto": "O rato-pitoco já foi batizado de \"subterraneus\" por um cientista.",
+      "longo": "Foi em 1873, quando Hensel o chamou de Hesperomys subterraneus. Só que a espécie já tinha sido descrita em 1829, com um animal dos arredores do Rio de Janeiro.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "Hesperomys subterraneus named by R. Hensel in 1873",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330339625/large.jpg",
+          "alt": "Rato-pitoco de pelo escuro entre folhas de capim verdes e secas, com um dos olhos pequenos à mostra.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/188698573"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O rato-pitoco já foi batizado de \"subterraneus\" por um cientista.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 O rato-pitoco já foi batizado de \"subterraneus\" por um cientista.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em 1873, quando Hensel o chamou de Hesperomys subterraneus. Só que a espécie já tinha sido descrita em 1829, com um animal dos arredores do Rio de Janeiro.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em 1873, quando Hensel o chamou de Hesperomys subterraneus. Só que a espécie já tinha sido descrita em 1829, com um animal dos arredores do Rio de Janeiro.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Foi em 1873, quando Hensel o chamou de Hesperomys subterraneus. Só que a espécie já tinha sido descrita em 1829, com um animal dos arredores do Rio de Janeiro.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-11",
+      "categoria": "comportamento",
+      "curto": "Há sinais de que mais de um rato-pitoco use o mesmo sistema de tocas.",
+      "longo": "Vários animais foram pegos numa única armadilha, em dias seguidos. Isso sugere algum grau de vida social ou, pelo menos, túneis compartilhados.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "suggesting some degree of sociality or gregariousness, or at least that a single burrow system is used by more than one individual",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387911722/large.jpg",
+          "alt": "Rato-pitoco de perfil no chão de terra, com o focinho baixo. O corpo é arredondado, o pelo é marrom e a cauda é curta.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219174316"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Há sinais de que mais de um rato-pitoco use o mesmo sistema de tocas.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 Há sinais de que mais de um rato-pitoco use o mesmo sistema de tocas.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vários animais foram pegos numa única armadilha, em dias seguidos. Isso sugere algum grau de vida social ou, pelo menos, túneis compartilhados.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vários animais foram pegos numa única armadilha, em dias seguidos. Isso sugere algum grau de vida social ou, pelo menos, túneis compartilhados.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Vários animais foram pegos numa única armadilha, em dias seguidos. Isso sugere algum grau de vida social ou, pelo menos, túneis compartilhados.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-12",
+      "categoria": "alimentacao",
+      "curto": "O rato-pitoco come plantas e artrópodes.",
+      "longo": "A pista vem do conteúdo do estômago de animais estudados. Artrópodes são o grupo dos insetos e das aranhas.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "suggest a diet of plant matter and arthropods",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330339625/large.jpg",
+          "alt": "Rato-pitoco de pelo escuro entre folhas de capim verdes e secas, com um dos olhos pequenos à mostra.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/188698573"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O rato-pitoco come plantas e artrópodes.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 O rato-pitoco come plantas e artrópodes.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A pista vem do conteúdo do estômago de animais estudados. Artrópodes são o grupo dos insetos e das aranhas.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A pista vem do conteúdo do estômago de animais estudados. Artrópodes são o grupo dos insetos e das aranhas.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 A pista vem do conteúdo do estômago de animais estudados. Artrópodes são o grupo dos insetos e das aranhas.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-13",
+      "categoria": "aparencia",
+      "curto": "As garras das mãos do rato-pitoco são longas e finas.",
+      "longo": "As garras dos pés são mais curtas. As palmas e as solas não têm pelos.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "Manual claws are long and fine; pedal claws are shorter.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387911722/large.jpg",
+          "alt": "Rato-pitoco de perfil no chão de terra, com o focinho baixo. O corpo é arredondado, o pelo é marrom e a cauda é curta.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219174316"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As garras das mãos do rato-pitoco são longas e finas.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 As garras das mãos do rato-pitoco são longas e finas.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As garras dos pés são mais curtas. As palmas e as solas não têm pelos.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As garras dos pés são mais curtas. As palmas e as solas não têm pelos.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As garras dos pés são mais curtas. As palmas e as solas não têm pelos.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-14",
+      "categoria": "reproducao",
+      "curto": "Cada ninhada do rato-pitoco tem de 3 a 5 filhotes.",
+      "longo": "As fêmeas têm três ou quatro pares de mamas.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "Litters have 3-5 young.",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330339625/large.jpg",
+          "alt": "Rato-pitoco de pelo escuro entre folhas de capim verdes e secas, com um dos olhos pequenos à mostra.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/188698573"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Cada ninhada do rato-pitoco tem de 3 a 5 filhotes.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 Cada ninhada do rato-pitoco tem de 3 a 5 filhotes.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas têm três ou quatro pares de mamas.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas têm três ou quatro pares de mamas.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As fêmeas têm três ou quatro pares de mamas.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-15",
+      "categoria": "habitat",
+      "curto": "O rato-pitoco muda de preferência conforme a estação do ano.",
+      "longo": "Na época fria e seca, escolhe lugares com mais gravetos no chão. Na quente e úmida, aparece mais onde há muitos artrópodes.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "They selected sites with a greater amount of small woody debris in cool-dry season",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387911722/large.jpg",
+          "alt": "Rato-pitoco de perfil no chão de terra, com o focinho baixo. O corpo é arredondado, o pelo é marrom e a cauda é curta.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219174316"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O rato-pitoco muda de preferência conforme a estação do ano.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 O rato-pitoco muda de preferência conforme a estação do ano.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época fria e seca, escolhe lugares com mais gravetos no chão. Na quente e úmida, aparece mais onde há muitos artrópodes.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época fria e seca, escolhe lugares com mais gravetos no chão. Na quente e úmida, aparece mais onde há muitos artrópodes.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Na época fria e seca, escolhe lugares com mais gravetos no chão. Na quente e úmida, aparece mais onde há muitos artrópodes.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-16",
+      "categoria": "curiosidade",
+      "curto": "O rato-pitoco também aparece em pilhas de lenha.",
+      "longo": "Os lugares típicos dele são troncos e raízes de árvores. Em regiões de floresta, também usa campos de cultivo limpos.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "typically inhabit logs and tree roots but also woodpiles and cleared cultivated fields in forested regions",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330339625/large.jpg",
+          "alt": "Rato-pitoco de pelo escuro entre folhas de capim verdes e secas, com um dos olhos pequenos à mostra.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/188698573"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O rato-pitoco também aparece em pilhas de lenha.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 O rato-pitoco também aparece em pilhas de lenha.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os lugares típicos dele são troncos e raízes de árvores. Em regiões de floresta, também usa campos de cultivo limpos.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os lugares típicos dele são troncos e raízes de árvores. Em regiões de floresta, também usa campos de cultivo limpos.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Os lugares típicos dele são troncos e raízes de árvores. Em regiões de floresta, também usa campos de cultivo limpos.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-17",
+      "categoria": "ciencia",
+      "curto": "O rato-pitoco pode ser, na verdade, mais de uma espécie.",
+      "longo": "Há muita variação na forma, nos cromossomos e nos genes. Por enquanto, a questão segue em aberto e o gênero Thaptomys tem uma só espécie reconhecida.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "might be composite of two or more species thus remains an open question",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387911722/large.jpg",
+          "alt": "Rato-pitoco de perfil no chão de terra, com o focinho baixo. O corpo é arredondado, o pelo é marrom e a cauda é curta.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219174316"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 O rato-pitoco pode ser, na verdade, mais de uma espécie.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 O rato-pitoco pode ser, na verdade, mais de uma espécie.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Há muita variação na forma, nos cromossomos e nos genes. Por enquanto, a questão segue em aberto e o gênero Thaptomys tem uma só espécie reconhecida.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Há muita variação na forma, nos cromossomos e nos genes. Por enquanto, a questão segue em aberto e o gênero Thaptomys tem uma só espécie reconhecida.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Há muita variação na forma, nos cromossomos e nos genes. Por enquanto, a questão segue em aberto e o gênero Thaptomys tem uma só espécie reconhecida.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-18",
+      "categoria": "reproducao",
+      "curto": "Fêmeas de rato-pitoco prontas para acasalar foram achadas em duas épocas do ano.",
+      "longo": "Uma vai de abril a maio e a outra, de setembro a outubro. Os jovens foram capturados de maio a agosto.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "were caught in April-May and September",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330339625/large.jpg",
+          "alt": "Rato-pitoco de pelo escuro entre folhas de capim verdes e secas, com um dos olhos pequenos à mostra.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/188698573"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Fêmeas de rato-pitoco prontas para acasalar foram achadas em duas épocas do ano.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 Fêmeas de rato-pitoco prontas para acasalar foram achadas em duas épocas do ano.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma vai de abril a maio e a outra, de setembro a outubro. Os jovens foram capturados de maio a agosto.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma vai de abril a maio e a outra, de setembro a outubro. Os jovens foram capturados de maio a agosto.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma vai de abril a maio e a outra, de setembro a outubro. Os jovens foram capturados de maio a agosto.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-19",
+      "categoria": "curiosidade",
+      "curto": "Um rato-pitoco adulto pesa entre 18 e 27 gramas.",
+      "longo": "As orelhas são curtas, com 10 a 12 milímetros.",
+      "fontes": [
+        {
+          "titulo": "Handbook of the Mammals of the World, 2017 (Plazi)",
+          "url": "https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65",
+          "trecho": "weight 18-27 g",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Handbook of the Mammals of the World, 2017 (Plazi)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387911722/large.jpg",
+          "alt": "Rato-pitoco de perfil no chão de terra, com o focinho baixo. O corpo é arredondado, o pelo é marrom e a cauda é curta.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219174316"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um rato-pitoco adulto pesa entre 18 e 27 gramas.",
+          "resposta": "📚 Fonte: Handbook of the Mammals of the World, 2017 (Plazi)\nhttps://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 Um rato-pitoco adulto pesa entre 18 e 27 gramas.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As orelhas são curtas, com 10 a 12 milímetros.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As orelhas são curtas, com 10 a 12 milímetros.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 As orelhas são curtas, com 10 a 12 milímetros.\n\n📚 Fontes:\nHandbook of the Mammals of the World, 2017 (Plazi): https://treatment.plazi.org/id/03F06D13-FF10-20D9-0D83-1220009AFE65\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-20",
+      "categoria": "conservacao",
+      "curto": "Pequenos mamíferos que vivem no chão da mata, como o rato-pitoco, sofrem com a fragmentação.",
+      "longo": "Um estudo na Mata Atlântica paulista os aponta como os mais vulneráveis à divisão da floresta em pedaços. No país, a espécie está na categoria menos preocupante.",
+      "fontes": [
+        {
+          "titulo": "Pardini e colegas, 2005 (Biological Conservation)",
+          "url": "https://www.uv.mx/personal/tcarmona/files/2010/08/Pardini-et-al-20051.pdf",
+          "trecho": "terrestrial forest-dwelling small mammals are the most vulnerable to forest fragmentation",
+          "acessado_em": "2026-12-24"
+        },
+        {
+          "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+          "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581",
+          "trecho": "Thaptomys nigrita: LC",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Pardini e colegas, 2005 (Biological Conservation); ICMBio – Livro Vermelho (via SiBBr) (o Livro Vermelho pela cópia local da lista do SiBBr)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330339625/large.jpg",
+          "alt": "Rato-pitoco de pelo escuro entre folhas de capim verdes e secas, com um dos olhos pequenos à mostra.\n\nFoto: B. Phalan (CC BY), via iNaturalist: https://www.inaturalist.org/observations/188698573"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Pequenos mamíferos que vivem no chão da mata, como o rato-pitoco, sofrem com a fragmentação.",
+          "resposta": "📚 Fonte: Pardini e colegas, 2005 (Biological Conservation)\nhttps://www.uv.mx/personal/tcarmona/files/2010/08/Pardini-et-al-20051.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 B. Phalan (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 Pequenos mamíferos que vivem no chão da mata, como o rato-pitoco, sofrem com a fragmentação.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo na Mata Atlântica paulista os aponta como os mais vulneráveis à divisão da floresta em pedaços. No país, a espécie está na categoria menos preocupante.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo na Mata Atlântica paulista os aponta como os mais vulneráveis à divisão da floresta em pedaços. No país, a espécie está na categoria menos preocupante.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo na Mata Atlântica paulista os aponta como os mais vulneráveis à divisão da floresta em pedaços. No país, a espécie está na categoria menos preocupante.\n\n📚 Fontes:\nPardini e colegas, 2005 (Biological Conservation): https://www.uv.mx/personal/tcarmona/files/2010/08/Pardini-et-al-20051.pdf\nICMBio – Livro Vermelho (via SiBBr): https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581\n📷 B. Phalan (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    },
+    {
+      "id": "rato-pitoco-21",
+      "categoria": "conservacao",
+      "curto": "Em São Paulo, o rato-pitoco está como quase ameaçado na lista de 2018.",
+      "longo": "Ele aparece no Anexo II do decreto estadual, que reúne a fauna quase ameaçada de extinção no estado. Lá, o nome popular usado é rato-do-mato.",
+      "fontes": [
+        {
+          "titulo": "Decreto estadual 63.853/2018 (São Paulo)",
+          "url": "https://isigam.ambiente.sp.gov.br/sigam3/repositorio/573/documentos/Decreto_Estadual_63853_2018.pdf",
+          "trecho": "Thaptomys nigrita (Lichtenstein, 1829) rato-do-mato",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Texto conferido em 2026-12-24 em: Decreto estadual 63.853/2018 (São Paulo); status regional, extra. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387911722/large.jpg",
+          "alt": "Rato-pitoco de perfil no chão de terra, com o focinho baixo. O corpo é arredondado, o pelo é marrom e a cauda é curta.\n\nFoto: Bruno Siqueira (CC BY), via iNaturalist: https://www.inaturalist.org/observations/219174316"
+        },
+        "bluesky": {
+          "principal": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Em São Paulo, o rato-pitoco está como quase ameaçado na lista de 2018.",
+          "resposta": "📚 Fonte: Decreto estadual 63.853/2018 (São Paulo)\nhttps://isigam.ambiente.sp.gov.br/sigam3/repositorio/573/documentos/Decreto_Estadual_63853_2018.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/75163\n📷 Bruno Siqueira (CC BY)"
+        },
+        "x": "🐁 Rato-pitoco (Thaptomys nigrita)\n\n💡 Em São Paulo, o rato-pitoco está como quase ameaçado na lista de 2018.",
+        "threads": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele aparece no Anexo II do decreto estadual, que reúne a fauna quase ameaçada de extinção no estado. Lá, o nome popular usado é rato-do-mato.",
+        "mastodon": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele aparece no Anexo II do decreto estadual, que reúne a fauna quase ameaçada de extinção no estado. Lá, o nome popular usado é rato-do-mato.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐁 Rato-pitoco\n🔬 Thaptomys nigrita\n🌳 Mata Atlântica\n🛡️ Pouco preocupante no Brasil\n\n💡 Ele aparece no Anexo II do decreto estadual, que reúne a fauna quase ameaçada de extinção no estado. Lá, o nome popular usado é rato-do-mato.\n\n📚 Fontes:\nDecreto estadual 63.853/2018 (São Paulo): https://isigam.ambiente.sp.gov.br/sigam3/repositorio/573/documentos/Decreto_Estadual_63853_2018.pdf\n📷 Bruno Siqueira (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 75163,
+  "ids": {
+    "jbrj": "78872",
+    "inaturalist": 75163,
+    "wikidata": "Q309120"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso",
+        "valor": 19.9,
+        "unidade": "g",
+        "fontes": [
+          {
+            "titulo": "EltonTraits 1.0",
+            "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+            "licenca": "CC0 1.0 (registro do figshare)",
+            "versao": "1.0 (2014; figshare 2016)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "insetívoro, onívoro",
+      "fontes": [
+        {
+          "titulo": "Lista de Mamíferos do Brasil (SBMz)",
+          "url": "https://doi.org/10.5281/zenodo.18378485",
+          "licenca": "CC BY 4.0",
+          "versao": "v2025-1 (31/12/2025, publicada em jan/2026)"
+        }
+      ],
+      "origem": "base"
+    },
+    "atividade": {
+      "valor": "catemeral",
+      "fontes": [
+        {
+          "titulo": "EltonTraits 1.0",
+          "url": "https://doi.org/10.6084/m9.figshare.c.3306933.v1",
+          "licenca": "CC0 1.0 (registro do figshare)",
+          "versao": "1.0 (2014; figshare 2016)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}

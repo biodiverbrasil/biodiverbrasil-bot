@@ -1,0 +1,767 @@
+{
+  "id": "albacorinha",
+  "nome": "albacorinha",
+  "artigo": "a",
+  "cientifico": "Thunnus atlanticus",
+  "grupo": "peixe",
+  "emoji": "🐟",
+  "tipo": "conhecida",
+  "outros_nomes": [
+    "atum-preto",
+    "atum-negro",
+    "atum-barbatana-negra",
+    "albacora-preta",
+    "albacora-cachorro",
+    "binta"
+  ],
+  "biomas": [
+    "Marinho-costeiro"
+  ],
+  "endemica_brasil": false,
+  "status_brasil": {
+    "sigla": "LC",
+    "fonte": {
+      "titulo": "ICMBio – Livro Vermelho (via SiBBr)",
+      "url": "https://specieslist.sibbr.gov.br/speciesListItem/list/drt1572557301581"
+    },
+    "nota": "Menos Preocupante (LC) na avaliação nacional do ICMBio (2012, via lista do SiBBr). Não consta no Anexo da Portaria GM/MMA 1.667/2026."
+  },
+  "fotos": [
+    {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+      "autor": "Diogo Luiz",
+      "licenca": "cc-by",
+      "link": "https://www.inaturalist.org/observations/29455578",
+      "largura": 930,
+      "altura": 698,
+      "descricao": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura."
+    }
+  ],
+  "fatos": [
+    {
+      "id": "albacorinha-01",
+      "categoria": "alimentacao",
+      "curto": "Um cavalo-marinho já foi achado no estômago de uma albacorinha no Nordeste do Brasil.",
+      "longo": "Era um Hippocampus reidi, e foi a primeira vez que isso se viu na região. A dieta dela tem principalmente peixes, além de lulas e parentes e de crustáceos.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – albacorinha (2021)",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf",
+          "trecho": "Seahorse (Hippocampus reidi) was found in the stomach contents of a blackfin tuna for the first time in northeast Brazil",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: ICCAT Manual, cap. 2.1.10.7 (2021), que cita Silveira e Silva (2020). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um cavalo-marinho já foi achado no estômago de uma albacorinha no Nordeste do Brasil.",
+          "resposta": "📚 Fonte: ICCAT Manual – albacorinha (2021)\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 Um cavalo-marinho já foi achado no estômago de uma albacorinha no Nordeste do Brasil.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Era um Hippocampus reidi, e foi a primeira vez que isso se viu na região. A dieta dela tem principalmente peixes, além de lulas e parentes e de crustáceos.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Era um Hippocampus reidi, e foi a primeira vez que isso se viu na região. A dieta dela tem principalmente peixes, além de lulas e parentes e de crustáceos.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Era um Hippocampus reidi, e foi a primeira vez que isso se viu na região. A dieta dela tem principalmente peixes, além de lulas e parentes e de crustáceos.\n\n📚 Fontes:\nICCAT Manual – albacorinha (2021): https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-02",
+      "categoria": "curiosidade",
+      "curto": "A albacorinha conserva calor nos músculos, no cérebro e nos olhos, como os outros atuns.",
+      "longo": "Essa capacidade distingue os atuns de outros peixes. Redes de vasos reduzem a perda de calor, e isso os ajuda a nadar rápido, sem parar, e a passar por águas de temperaturas diferentes.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – albacorinha (2021)",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf",
+          "trecho": "The ability to conserve metabolic heat in red muscle and other regions such as the brain, eyes and guts",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: ICCAT Manual, cap. 2.1.10.7 (2021), que diz que essa capacidade distingue os atuns de outros peixes."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A albacorinha conserva calor nos músculos, no cérebro e nos olhos, como os outros atuns.",
+          "resposta": "📚 Fonte: ICCAT Manual – albacorinha (2021)\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 A albacorinha conserva calor nos músculos, no cérebro e nos olhos, como os outros atuns.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa capacidade distingue os atuns de outros peixes. Redes de vasos reduzem a perda de calor, e isso os ajuda a nadar rápido, sem parar, e a passar por águas de temperaturas diferentes.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa capacidade distingue os atuns de outros peixes. Redes de vasos reduzem a perda de calor, e isso os ajuda a nadar rápido, sem parar, e a passar por águas de temperaturas diferentes.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Essa capacidade distingue os atuns de outros peixes. Redes de vasos reduzem a perda de calor, e isso os ajuda a nadar rápido, sem parar, e a passar por águas de temperaturas diferentes.\n\n📚 Fontes:\nICCAT Manual – albacorinha (2021): https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-03",
+      "categoria": "recorde",
+      "curto": "Entre os atuns, a albacorinha é um dos menores: o maior peso já registrado foi de 22,39 kg.",
+      "longo": "Esse peixe media 104 centímetros. O comprimento recorde da espécie é de 108 centímetros, medido até a forquilha da cauda.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – albacorinha (2021)",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf",
+          "trecho": "Blackfin tuna is one of the smallest tuna species",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: ICCAT Manual, cap. 2.1.10.7 (2021)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Entre os atuns, a albacorinha é um dos menores: o maior peso já registrado foi de 22,39 kg.",
+          "resposta": "📚 Fonte: ICCAT Manual – albacorinha (2021)\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 Entre os atuns, a albacorinha é um dos menores: o maior peso já registrado foi de 22,39 kg.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse peixe media 104 centímetros. O comprimento recorde da espécie é de 108 centímetros, medido até a forquilha da cauda.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse peixe media 104 centímetros. O comprimento recorde da espécie é de 108 centímetros, medido até a forquilha da cauda.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Esse peixe media 104 centímetros. O comprimento recorde da espécie é de 108 centímetros, medido até a forquilha da cauda.\n\n📚 Fontes:\nICCAT Manual – albacorinha (2021): https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-04",
+      "categoria": "reproducao",
+      "curto": "A albacorinha também desova em alto-mar, no Arquipélago de São Pedro e São Paulo.",
+      "longo": "Por muito tempo se pensou que ela só desovasse perto dos continentes. Um estudo com 361 peixes mostrou atividade reprodutiva em todos os meses, com pico provável de dezembro a março.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (2013)",
+          "url": "https://europepmc.org/article/MED/24027926",
+          "trecho": "for a long time, this species was considered to be a strictly continental spawner",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo do artigo (doi 10.15517/rbt.v61i3.11962), via Europe PMC."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A albacorinha também desova em alto-mar, no Arquipélago de São Pedro e São Paulo.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (2013)\nhttps://europepmc.org/article/MED/24027926\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 A albacorinha também desova em alto-mar, no Arquipélago de São Pedro e São Paulo.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por muito tempo se pensou que ela só desovasse perto dos continentes. Um estudo com 361 peixes mostrou atividade reprodutiva em todos os meses, com pico provável de dezembro a março.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por muito tempo se pensou que ela só desovasse perto dos continentes. Um estudo com 361 peixes mostrou atividade reprodutiva em todos os meses, com pico provável de dezembro a março.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Por muito tempo se pensou que ela só desovasse perto dos continentes. Um estudo com 361 peixes mostrou atividade reprodutiva em todos os meses, com pico provável de dezembro a março.\n\n📚 Fontes:\nRevista de Biología Tropical (2013): https://europepmc.org/article/MED/24027926\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-05",
+      "categoria": "aparencia",
+      "curto": "Uma faixa amarelo-dourada marca os lados da albacorinha e costuma sumir quando ela morre.",
+      "longo": "O dorso é preto-azulado, os lados vão do cinza ao prateado e a barriga é branca.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum – Blackfin Tuna",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/",
+          "trecho": "There is a prominent yellow to golden-colored lateral band present on the sides, usually fading upon death",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Florida Museum – Blackfin Tuna."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma faixa amarelo-dourada marca os lados da albacorinha e costuma sumir quando ela morre.",
+          "resposta": "📚 Fonte: Florida Museum – Blackfin Tuna\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 Uma faixa amarelo-dourada marca os lados da albacorinha e costuma sumir quando ela morre.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O dorso é preto-azulado, os lados vão do cinza ao prateado e a barriga é branca.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O dorso é preto-azulado, os lados vão do cinza ao prateado e a barriga é branca.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O dorso é preto-azulado, os lados vão do cinza ao prateado e a barriga é branca.\n\n📚 Fontes:\nFlorida Museum – Blackfin Tuna: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-06",
+      "categoria": "conservacao",
+      "curto": "No Nordeste, a pesca anual de albacorinha caiu de 154 toneladas nos anos 1970 para 33,5 nos 1990.",
+      "longo": "Ela é alvo da pesca artesanal de linha de mão, de setembro a janeiro. Os autores não viram grande mudança na estrutura do estoque, mas se preocupam com a falta de um bom sistema de dados de captura.",
+      "fontes": [
+        {
+          "titulo": "Gulf and Caribbean Research (2005)",
+          "url": "https://aquila.usm.edu/gcr/vol17/iss1/2",
+          "trecho": "Annual catches decreased from 154 t year-1 in the 1970s to 33.5 t year-1 in the 1990s",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo do artigo de Freire et al. (2005). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Nordeste, a pesca anual de albacorinha caiu de 154 toneladas nos anos 1970 para 33,5 nos 1990.",
+          "resposta": "📚 Fonte: Gulf and Caribbean Research (2005)\nhttps://aquila.usm.edu/gcr/vol17/iss1/2\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 No Nordeste, a pesca anual de albacorinha caiu de 154 toneladas nos anos 1970 para 33,5 nos 1990.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é alvo da pesca artesanal de linha de mão, de setembro a janeiro. Os autores não viram grande mudança na estrutura do estoque, mas se preocupam com a falta de um bom sistema de dados de captura.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é alvo da pesca artesanal de linha de mão, de setembro a janeiro. Os autores não viram grande mudança na estrutura do estoque, mas se preocupam com a falta de um bom sistema de dados de captura.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Ela é alvo da pesca artesanal de linha de mão, de setembro a janeiro. Os autores não viram grande mudança na estrutura do estoque, mas se preocupam com a falta de um bom sistema de dados de captura.\n\n📚 Fontes:\nGulf and Caribbean Research (2005): https://aquila.usm.edu/gcr/vol17/iss1/2\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-07",
+      "categoria": "papel-ecologico",
+      "curto": "O marlim-azul tem na albacorinha um dos itens mais comuns da sua dieta.",
+      "longo": "Dourado, bonito-listrado e várias aves marinhas também a caçam. Há ainda canibalismo: albacorinhas comem outras da mesma espécie.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum – Blackfin Tuna",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/",
+          "trecho": "it is one of the most common items in the diet of the blue marlin. Cannibalism also occurs in this tuna",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Florida Museum – Blackfin Tuna."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O marlim-azul tem na albacorinha um dos itens mais comuns da sua dieta.",
+          "resposta": "📚 Fonte: Florida Museum – Blackfin Tuna\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 O marlim-azul tem na albacorinha um dos itens mais comuns da sua dieta.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Dourado, bonito-listrado e várias aves marinhas também a caçam. Há ainda canibalismo: albacorinhas comem outras da mesma espécie.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Dourado, bonito-listrado e várias aves marinhas também a caçam. Há ainda canibalismo: albacorinhas comem outras da mesma espécie.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Dourado, bonito-listrado e várias aves marinhas também a caçam. Há ainda canibalismo: albacorinhas comem outras da mesma espécie.\n\n📚 Fontes:\nFlorida Museum – Blackfin Tuna: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-08",
+      "categoria": "habitat",
+      "curto": "Só existe albacorinha no lado oeste do Atlântico, dos Estados Unidos ao Brasil.",
+      "longo": "A área vai da ilha de Martha's Vineyard, em Massachusetts, até a Ilha da Trindade e o Rio de Janeiro. Inclui o Caribe e o Golfo do México.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – albacorinha (2021)",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf",
+          "trecho": "The blackfin tuna is found exclusively in the Western Atlantic",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: ICCAT Manual, cap. 2.1.10.7 (2021). O manual também cita registros mais ao sul no Brasil e no Arquipélago de São Pedro e São Paulo."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Só existe albacorinha no lado oeste do Atlântico, dos Estados Unidos ao Brasil.",
+          "resposta": "📚 Fonte: ICCAT Manual – albacorinha (2021)\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 Só existe albacorinha no lado oeste do Atlântico, dos Estados Unidos ao Brasil.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A área vai da ilha de Martha's Vineyard, em Massachusetts, até a Ilha da Trindade e o Rio de Janeiro. Inclui o Caribe e o Golfo do México.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A área vai da ilha de Martha's Vineyard, em Massachusetts, até a Ilha da Trindade e o Rio de Janeiro. Inclui o Caribe e o Golfo do México.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A área vai da ilha de Martha's Vineyard, em Massachusetts, até a Ilha da Trindade e o Rio de Janeiro. Inclui o Caribe e o Golfo do México.\n\n📚 Fontes:\nICCAT Manual – albacorinha (2021): https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-09",
+      "categoria": "reproducao",
+      "curto": "Uma fêmea de albacorinha pode ter quase 4,9 milhões de ovos.",
+      "longo": "O número é o máximo encontrado em fêmeas do litoral do Nordeste. O mínimo foi de cerca de 225 mil. Elas mediam de 52 a 72 centímetros.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – albacorinha (2021)",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf",
+          "trecho": "the minimum and maximum absolute fecundity were 224,708 and 4,874,389 eggs",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: ICCAT Manual, cap. 2.1.10.7 (2021), que cita Vieira et al. (2005)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Uma fêmea de albacorinha pode ter quase 4,9 milhões de ovos.",
+          "resposta": "📚 Fonte: ICCAT Manual – albacorinha (2021)\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 Uma fêmea de albacorinha pode ter quase 4,9 milhões de ovos.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é o máximo encontrado em fêmeas do litoral do Nordeste. O mínimo foi de cerca de 225 mil. Elas mediam de 52 a 72 centímetros.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é o máximo encontrado em fêmeas do litoral do Nordeste. O mínimo foi de cerca de 225 mil. Elas mediam de 52 a 72 centímetros.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O número é o máximo encontrado em fêmeas do litoral do Nordeste. O mínimo foi de cerca de 225 mil. Elas mediam de 52 a 72 centímetros.\n\n📚 Fontes:\nICCAT Manual – albacorinha (2021): https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-10",
+      "categoria": "comportamento",
+      "curto": "Perto da superfície na maior parte do tempo, a albacorinha às vezes mergulha a mais de 200 m.",
+      "longo": "No Golfo do México, peixes com transmissores passaram 90% do tempo entre 0 e 57 metros. O mergulho mais fundo chegou a 217 metros.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – albacorinha (2021)",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf",
+          "trecho": "spending 90% of their time within this range, while performing deep dives, occasionally, down to 217 m",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: ICCAT Manual, cap. 2.1.10.7 (2021), que cita Fenton et al. (2015)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Perto da superfície na maior parte do tempo, a albacorinha às vezes mergulha a mais de 200 m.",
+          "resposta": "📚 Fonte: ICCAT Manual – albacorinha (2021)\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 Perto da superfície na maior parte do tempo, a albacorinha às vezes mergulha a mais de 200 m.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Golfo do México, peixes com transmissores passaram 90% do tempo entre 0 e 57 metros. O mergulho mais fundo chegou a 217 metros.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Golfo do México, peixes com transmissores passaram 90% do tempo entre 0 e 57 metros. O mergulho mais fundo chegou a 217 metros.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Golfo do México, peixes com transmissores passaram 90% do tempo entre 0 e 57 metros. O mergulho mais fundo chegou a 217 metros.\n\n📚 Fontes:\nICCAT Manual – albacorinha (2021): https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-11",
+      "categoria": "ciencia",
+      "curto": "As albacorinhas do Brasil podem formar uma população separada das do Caribe.",
+      "longo": "Um estudo genético com 470 peixes de nove locais achou diferença na amostra de Baía Formosa, no Rio Grande do Norte. Os autores pedem mais pesquisas para confirmar.",
+      "fontes": [
+        {
+          "titulo": "Scientific Reports (2022)",
+          "url": "https://europepmc.org/article/MED/35701584",
+          "trecho": "possibly reflecting reproductive isolation of Brazilian populations from those in the Caribbean region",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo do artigo (doi 10.1038/s41598-022-13857-z), via Europe PMC. No geral, a diferença entre os locais foi muito baixa."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As albacorinhas do Brasil podem formar uma população separada das do Caribe.",
+          "resposta": "📚 Fonte: Scientific Reports (2022)\nhttps://europepmc.org/article/MED/35701584\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 As albacorinhas do Brasil podem formar uma população separada das do Caribe.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo genético com 470 peixes de nove locais achou diferença na amostra de Baía Formosa, no Rio Grande do Norte. Os autores pedem mais pesquisas para confirmar.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo genético com 470 peixes de nove locais achou diferença na amostra de Baía Formosa, no Rio Grande do Norte. Os autores pedem mais pesquisas para confirmar.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Um estudo genético com 470 peixes de nove locais achou diferença na amostra de Baía Formosa, no Rio Grande do Norte. Os autores pedem mais pesquisas para confirmar.\n\n📚 Fontes:\nScientific Reports (2022): https://europepmc.org/article/MED/35701584\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-12",
+      "categoria": "aparencia",
+      "curto": "As nadadeirinhas perto da cauda da albacorinha não são amarelas, ao contrário das de outros atuns.",
+      "longo": "As de cima são escuras, com brilho de bronze e borda branca; as de baixo costumam ser cinza. Depois da morte, porém, as de cima às vezes ficam amareladas.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum – Blackfin Tuna",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/",
+          "trecho": "The absence of yellow on these finlets distinguishes the blackfin tuna from all other tunas",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Florida Museum – Blackfin Tuna."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As nadadeirinhas perto da cauda da albacorinha não são amarelas, ao contrário das de outros atuns.",
+          "resposta": "📚 Fonte: Florida Museum – Blackfin Tuna\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 As nadadeirinhas perto da cauda da albacorinha não são amarelas, ao contrário das de outros atuns.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As de cima são escuras, com brilho de bronze e borda branca; as de baixo costumam ser cinza. Depois da morte, porém, as de cima às vezes ficam amareladas.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As de cima são escuras, com brilho de bronze e borda branca; as de baixo costumam ser cinza. Depois da morte, porém, as de cima às vezes ficam amareladas.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As de cima são escuras, com brilho de bronze e borda branca; as de baixo costumam ser cinza. Depois da morte, porém, as de cima às vezes ficam amareladas.\n\n📚 Fontes:\nFlorida Museum – Blackfin Tuna: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-13",
+      "categoria": "conservacao",
+      "curto": "Nos registros de pesca do Brasil, a albacorinha se mistura com outros três atuns.",
+      "longo": "Todos aparecem como “albacora”. Na pesca artesanal, quase 100% do que leva esse nome é albacorinha, e a mistura impede analisar direito os dados da espécie.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – albacorinha (2021)",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf",
+          "trecho": "almost 100% of the artisanal catch of ‘albacora’ is Thunnus atlanticus",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: ICCAT Manual, cap. 2.1.10.7 (2021), que cita Freire et al. (2005)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Nos registros de pesca do Brasil, a albacorinha se mistura com outros três atuns.",
+          "resposta": "📚 Fonte: ICCAT Manual – albacorinha (2021)\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 Nos registros de pesca do Brasil, a albacorinha se mistura com outros três atuns.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Todos aparecem como “albacora”. Na pesca artesanal, quase 100% do que leva esse nome é albacorinha, e a mistura impede analisar direito os dados da espécie.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Todos aparecem como “albacora”. Na pesca artesanal, quase 100% do que leva esse nome é albacorinha, e a mistura impede analisar direito os dados da espécie.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Todos aparecem como “albacora”. Na pesca artesanal, quase 100% do que leva esse nome é albacorinha, e a mistura impede analisar direito os dados da espécie.\n\n📚 Fontes:\nICCAT Manual – albacorinha (2021): https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-14",
+      "categoria": "comportamento",
+      "curto": "Albacorinhas marcadas foram achadas no mesmo lugar, às vezes quase quatro anos depois.",
+      "longo": "Isso aconteceu em São Vicente e Granadinas, no Caribe, e nas Bermudas. É possível que algumas populações migrem e outras fiquem na mesma região.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – albacorinha (2021)",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf",
+          "trecho": "with high recapture rates, sometimes after a long period of time (almost 4 years)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: ICCAT Manual, cap. 2.1.10.7 (2021)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Albacorinhas marcadas foram achadas no mesmo lugar, às vezes quase quatro anos depois.",
+          "resposta": "📚 Fonte: ICCAT Manual – albacorinha (2021)\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 Albacorinhas marcadas foram achadas no mesmo lugar, às vezes quase quatro anos depois.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso aconteceu em São Vicente e Granadinas, no Caribe, e nas Bermudas. É possível que algumas populações migrem e outras fiquem na mesma região.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso aconteceu em São Vicente e Granadinas, no Caribe, e nas Bermudas. É possível que algumas populações migrem e outras fiquem na mesma região.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Isso aconteceu em São Vicente e Granadinas, no Caribe, e nas Bermudas. É possível que algumas populações migrem e outras fiquem na mesma região.\n\n📚 Fontes:\nICCAT Manual – albacorinha (2021): https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-15",
+      "categoria": "alimentacao",
+      "curto": "A albacorinha come de dois jeitos: filtra presas da água ou persegue e engole a caça.",
+      "longo": "No cardápio entram peixes, lulas, camarões, caranguejos e outros crustáceos. Ela costuma se alimentar em águas de superfície.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum – Blackfin Tuna",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/",
+          "trecho": "Blackfin tuna feed by straining prey from the water as well as chasing and capturing prey which is then engulfed",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Florida Museum – Blackfin Tuna."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A albacorinha come de dois jeitos: filtra presas da água ou persegue e engole a caça.",
+          "resposta": "📚 Fonte: Florida Museum – Blackfin Tuna\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 A albacorinha come de dois jeitos: filtra presas da água ou persegue e engole a caça.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No cardápio entram peixes, lulas, camarões, caranguejos e outros crustáceos. Ela costuma se alimentar em águas de superfície.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No cardápio entram peixes, lulas, camarões, caranguejos e outros crustáceos. Ela costuma se alimentar em águas de superfície.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No cardápio entram peixes, lulas, camarões, caranguejos e outros crustáceos. Ela costuma se alimentar em águas de superfície.\n\n📚 Fontes:\nFlorida Museum – Blackfin Tuna: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-16",
+      "categoria": "papel-ecologico",
+      "curto": "O tubarão-charuto está entre os parasitas da albacorinha.",
+      "longo": "O Florida Museum conta pelo menos nove espécies de parasitas nesse atum, entre vermes, copépodes e o tubarão Isistius brasiliensis. Nenhuma delas vive só nele.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum – Blackfin Tuna",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/",
+          "trecho": "The blackfin tuna is a host to at least 9 species of parasites, with none being host-specific",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Florida Museum – Blackfin Tuna."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O tubarão-charuto está entre os parasitas da albacorinha.",
+          "resposta": "📚 Fonte: Florida Museum – Blackfin Tuna\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 O tubarão-charuto está entre os parasitas da albacorinha.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O Florida Museum conta pelo menos nove espécies de parasitas nesse atum, entre vermes, copépodes e o tubarão Isistius brasiliensis. Nenhuma delas vive só nele.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O Florida Museum conta pelo menos nove espécies de parasitas nesse atum, entre vermes, copépodes e o tubarão Isistius brasiliensis. Nenhuma delas vive só nele.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O Florida Museum conta pelo menos nove espécies de parasitas nesse atum, entre vermes, copépodes e o tubarão Isistius brasiliensis. Nenhuma delas vive só nele.\n\n📚 Fontes:\nFlorida Museum – Blackfin Tuna: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-17",
+      "categoria": "alimentacao",
+      "curto": "Quando cresce, a albacorinha parece trocar parte dos peixes por lulas e parentes.",
+      "longo": "Num estudo em Cuba, moluscos eram 55% do volume no estômago das que passavam de 62 centímetros. Nas menores, ficavam abaixo de 15%.",
+      "fontes": [
+        {
+          "titulo": "ICCAT Manual – albacorinha (2021)",
+          "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf",
+          "trecho": "large individuals seem to decrease their consumption of fish in favour of cephalopods",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: ICCAT Manual, cap. 2.1.10.7 (2021), que cita Guevara (1984). | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Quando cresce, a albacorinha parece trocar parte dos peixes por lulas e parentes.",
+          "resposta": "📚 Fonte: ICCAT Manual – albacorinha (2021)\nhttps://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 Quando cresce, a albacorinha parece trocar parte dos peixes por lulas e parentes.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Cuba, moluscos eram 55% do volume no estômago das que passavam de 62 centímetros. Nas menores, ficavam abaixo de 15%.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Cuba, moluscos eram 55% do volume no estômago das que passavam de 62 centímetros. Nas menores, ficavam abaixo de 15%.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Num estudo em Cuba, moluscos eram 55% do volume no estômago das que passavam de 62 centímetros. Nas menores, ficavam abaixo de 15%.\n\n📚 Fontes:\nICCAT Manual – albacorinha (2021): https://www.iccat.int/Documents/SCRS/Manual/CH2/2_1_10_7_BLF_ENG.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-18",
+      "categoria": "comportamento",
+      "curto": "Albacorinhas formam grandes cardumes com o bonito-listrado, que às vezes também as come.",
+      "longo": "As duas espécies disputam as mesmas presas nas águas de superfície. De vez em quando, o bonito-listrado passa de concorrente a predador.",
+      "fontes": [
+        {
+          "titulo": "Florida Museum – Blackfin Tuna",
+          "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/",
+          "trecho": "It directly competes with the skipjack tuna for prey, and is occasionally even preyed upon by it",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: Florida Museum – Blackfin Tuna. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Albacorinhas formam grandes cardumes com o bonito-listrado, que às vezes também as come.",
+          "resposta": "📚 Fonte: Florida Museum – Blackfin Tuna\nhttps://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 Albacorinhas formam grandes cardumes com o bonito-listrado, que às vezes também as come.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As duas espécies disputam as mesmas presas nas águas de superfície. De vez em quando, o bonito-listrado passa de concorrente a predador.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As duas espécies disputam as mesmas presas nas águas de superfície. De vez em quando, o bonito-listrado passa de concorrente a predador.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 As duas espécies disputam as mesmas presas nas águas de superfície. De vez em quando, o bonito-listrado passa de concorrente a predador.\n\n📚 Fontes:\nFlorida Museum – Blackfin Tuna: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blackfin-tuna/\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-19",
+      "categoria": "conservacao",
+      "curto": "Diante da mudança do clima, a vulnerabilidade da albacorinha é estimada em 75 de 100.",
+      "longo": "O índice está no FishBase, que o classifica como de alto a muito alto. Para a pesca, a vulnerabilidade calculada é moderada: 42 de 100.",
+      "fontes": [
+        {
+          "titulo": "FishBase – Thunnus atlanticus",
+          "url": "https://www.fishbase.se/summary/144",
+          "trecho": "High to very high vulnerability (75 of 100)",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido em: FishBase – Thunnus atlanticus."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 Diante da mudança do clima, a vulnerabilidade da albacorinha é estimada em 75 de 100.",
+          "resposta": "📚 Fonte: FishBase – Thunnus atlanticus\nhttps://www.fishbase.se/summary/144\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 Diante da mudança do clima, a vulnerabilidade da albacorinha é estimada em 75 de 100.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O índice está no FishBase, que o classifica como de alto a muito alto. Para a pesca, a vulnerabilidade calculada é moderada: 42 de 100.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O índice está no FishBase, que o classifica como de alto a muito alto. Para a pesca, a vulnerabilidade calculada é moderada: 42 de 100.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 O índice está no FishBase, que o classifica como de alto a muito alto. Para a pesca, a vulnerabilidade calculada é moderada: 42 de 100.\n\n📚 Fontes:\nFishBase – Thunnus atlanticus: https://www.fishbase.se/summary/144\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    },
+    {
+      "id": "albacorinha-20",
+      "categoria": "ciencia",
+      "curto": "No Arquipélago de São Pedro e São Paulo, há 2,2 albacorinhas machos para cada fêmea.",
+      "longo": "A conta vem de 361 peixes amostrados entre 2008 e 2010. Entre os maiores, os machos também eram mais frequentes.",
+      "fontes": [
+        {
+          "titulo": "Revista de Biología Tropical (2013)",
+          "url": "https://europepmc.org/article/MED/24027926",
+          "trecho": "Males were more common than females, with a sex ratio of 2.2 male:1 female",
+          "acessado_em": "2026-12-24"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Conferido no resumo do artigo (doi 10.15517/rbt.v61i3.11962), via Europe PMC. | validador: conferido na fonte (atômico)"
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45970594/large.jpg",
+          "alt": "Albacorinha já pescada, de perfil, numa banca de azulejos brancos, com outros peixes à frente. O dorso é preto, o lado é prateado e a nadadeira peitoral é escura.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/29455578"
+        },
+        "bluesky": {
+          "principal": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 No Arquipélago de São Pedro e São Paulo, há 2,2 albacorinhas machos para cada fêmea.",
+          "resposta": "📚 Fonte: Revista de Biología Tropical (2013)\nhttps://europepmc.org/article/MED/24027926\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/114123\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🐟 Albacorinha (Thunnus atlanticus)\n\n💡 No Arquipélago de São Pedro e São Paulo, há 2,2 albacorinhas machos para cada fêmea.",
+        "threads": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A conta vem de 361 peixes amostrados entre 2008 e 2010. Entre os maiores, os machos também eram mais frequentes.",
+        "mastodon": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A conta vem de 361 peixes amostrados entre 2008 e 2010. Entre os maiores, os machos também eram mais frequentes.\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro",
+        "instagram": "🐟 Albacorinha\n🔬 Thunnus atlanticus\n🌊 Marinho-costeiro\n🛡️ Pouco preocupante no Brasil\n\n💡 A conta vem de 361 peixes amostrados entre 2008 e 2010. Entre os maiores, os machos também eram mais frequentes.\n\n📚 Fontes:\nRevista de Biología Tropical (2013): https://europepmc.org/article/MED/24027926\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Peixes #Marinhocosteiro"
+      }
+    }
+  ],
+  "atualizado_em": "2026-12-24",
+  "inaturalist_taxon_id": 114123,
+  "ids": {
+    "jbrj": "41204",
+    "inaturalist": 114123,
+    "wikidata": "Q784412"
+  },
+  "ficha": {
+    "medidas": [
+      {
+        "atributo": "peso_maximo",
+        "valor": 20.63,
+        "unidade": "kg",
+        "nota": "maior peso publicado",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "comprimento",
+        "valor": 107.95,
+        "unidade": "cm",
+        "nota": "tipo de medida: comprimento furcal",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      },
+      {
+        "atributo": "longevidade",
+        "valor": 7.5,
+        "unidade": "anos",
+        "nota": "idade máxima observada numa população (tabela popchar; Florida Straits)",
+        "fontes": [
+          {
+            "titulo": "FishBase",
+            "url": "https://huggingface.co/datasets/cboettig/fishbase",
+            "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+            "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+          }
+        ],
+        "origem": "base"
+      }
+    ],
+    "dieta": {
+      "valor": "principalmente animais",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "habitat": {
+      "valor": "pelágico oceânico",
+      "fontes": [
+        {
+          "titulo": "FishBase",
+          "url": "https://huggingface.co/datasets/cboettig/fishbase",
+          "licenca": "CC BY-NC 4.0 (uso não comercial; FishBase.org Team)",
+          "versao": "v24.07 (instantâneo de jul/2024, CSV do rfishbase no Hugging Face; a v25.04 só existe em parquet)"
+        }
+      ],
+      "origem": "base"
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
+      "origem": "base"
+    }
+  }
+}
