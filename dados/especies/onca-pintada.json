@@ -86,8 +86,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "resumo do artigo na página da UEA: 138 amostras fecais, peixes 46%, répteis aquáticos 55%, pesca cooperativa e brincadeiras | validador: acrescentada fonte que cita a Estação Ecológica de Taiamã pelo nome; o resumo do artigo não cita"
+        "status": "humano",
+        "nota": "Conferido pelo usuário em 26/12/2026 (revisão por sessões).",
+        "nota_agente": "resumo do artigo na página da UEA: 138 amostras fecais, peixes 46%, répteis aquáticos 55%, pesca cooperativa e brincadeiras | validador: acrescentada fonte que cita a Estação Ecológica de Taiamã pelo nome; o resumo do artigo não cita"
       },
       "id": "onca-pintada-01",
       "posts": {
@@ -107,17 +108,44 @@
     },
     {
       "categoria": "alimentacao",
-      "curto": "Em vez de apertar a garganta da presa, como leões e tigres, costuma morder a nuca ou o crânio.",
-      "longo": "Esse jeito de matar ajuda a onça a vencer presas protegidas por couraça. Uma revisão de estudos de dieta mostrou que, conforme a região, ela come tatus, tartarugas em várzeas e praias de desova e jacarés na Amazônia.",
+      "curto": "Em vez de apertar a garganta da presa, como fazem os outros grandes felinos, costuma morder a nuca ou o crânio.",
+      "longo": "A mordida atinge o sistema nervoso e imobiliza a presa na hora. Segundo os autores de uma revisão de 36 estudos de dieta, isso ajuda a onça a vencer presas perigosas ou com couraça. Entre as mais comuns estão os porcos-do-mato e o grupo de tatus e tamanduás; jacarés só apareceram em áreas alagáveis.",
       "fontes": [
         {
-          "titulo": "Science News",
-          "url": "https://www.sciencenews.org/blog/wild-things/jaguars-armored-prey-no-obstacle"
+          "titulo": "Journal of Natural History (2016)",
+          "url": "https://zenodo.org/records/3993366/files/source.pdf",
+          "trecho": "jaguars target large prey and use a direct bite to the skull or into the neck vertebrae, to damage the central nervous system and immediately incapacitate the prey",
+          "acessado_em": "2026-12-25"
+        },
+        {
+          "titulo": "Journal of Natural History (2016), comparação com outros felinos",
+          "url": "https://zenodo.org/records/3993366/files/source.pdf",
+          "trecho": "Although other pantherines can also kill with a bite to the neck or head, this is either rare and/or used only on smaller prey species",
+          "acessado_em": "2026-12-25"
+        },
+        {
+          "titulo": "Journal of Natural History (2016), couraça",
+          "url": "https://zenodo.org/records/3993366/files/source.pdf",
+          "trecho": "these features allow jaguars to overcome dangerous and/or armoured prey by dispatching them rapidly through a bite to the head or nape",
+          "acessado_em": "2026-12-25"
+        },
+        {
+          "titulo": "Journal of Natural History (2016), dieta",
+          "url": "https://zenodo.org/records/3993366/files/source.pdf",
+          "trecho": "Our analyses showed xenarthrans and peccaries to be the most common prey in the majority of the studies",
+          "acessado_em": "2026-12-25"
+        },
+        {
+          "titulo": "Journal of Natural History (2016), jacarés",
+          "url": "https://zenodo.org/records/3993366/files/source.pdf",
+          "trecho": "All incidences of crocodilian predation occurred on floodplains, as did virtually all aquatic turtle predation",
+          "acessado_em": "2026-12-25"
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "Science News sobre Miranda et al. 2016 (Journal of Natural History, UFMT): mordida na nuca/crânio e presas com couraça"
+        "status": "humano",
+        "nota": "Proposta do agente aceita pelo usuário em 26/12/2026 (revisão por sessões).",
+        "nota_agente": "A página da Science News recusa robôs (erro 403) e não foi lida. A fonte agora é o próprio artigo que ela noticiava (Miranda e colegas, 2016), em cópia no Zenodo. Mudanças: \"leões e tigres\" virou \"os outros grandes felinos\", que é o que o artigo diz; o fim do longo foi refeito, porque \"jacarés na Amazônia\" e \"tartarugas em praias de desova\" simplificavam o que a revisão mostra."
       },
       "id": "onca-pintada-02",
       "posts": {
@@ -126,13 +154,13 @@
           "alt": "Uma onça-pintada caminha de perfil entre arbustos e folhagem verde, com a boca entreaberta. A pelagem amarelada tem rosetas pretas grandes no corpo e pintas menores na cabeça.\n\nFoto: Nicolas Olejnik (CC BY), via iNaturalist: https://www.inaturalist.org/observations/292428315"
         },
         "bluesky": {
-          "principal": "🐆 Onça-pintada\n🔬 Panthera onca\n🌳 Amazônia · Pantanal · Cerrado · Mata Atlântica · Caatinga\n🛡️ Vulnerável no Brasil\n\n💡 Em vez de apertar a garganta da presa, como leões e tigres, costuma morder a nuca ou o crânio.",
-          "resposta": "📚 Fonte: Science News\nhttps://www.sciencenews.org/blog/wild-things/jaguars-armored-prey-no-obstacle\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41970\n📷 Nicolas Olejnik (CC BY)"
+          "principal": "🐆 Onça-pintada\n🔬 Panthera onca\n🌳 Amazônia · Pantanal · Cerrado · Mata Atlântica · Caatinga\n🛡️ Vulnerável no Brasil\n\n💡 Em vez de apertar a garganta da presa, como fazem os outros grandes felinos, costuma morder a nuca ou o crânio.",
+          "resposta": "📚 Fonte: Journal of Natural History (2016)\nhttps://zenodo.org/records/3993366/files/source.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/41970\n📷 Nicolas Olejnik (CC BY)"
         },
-        "x": "🐆 Onça-pintada (Panthera onca)\n\n💡 Em vez de apertar a garganta da presa, como leões e tigres, costuma morder a nuca ou o crânio.",
-        "threads": "🐆 Onça-pintada\n🔬 Panthera onca\n🌳 Amazônia · Pantanal · Cerrado · Mata Atlântica · Caatinga\n🛡️ Vulnerável no Brasil\n\n💡 Esse jeito de matar ajuda a onça a vencer presas protegidas por couraça. Uma revisão de estudos de dieta mostrou que, conforme a região, ela come tatus, tartarugas em várzeas e praias de desova e jacarés na Amazônia.",
-        "mastodon": "🐆 Onça-pintada\n🔬 Panthera onca\n🌳 Amazônia · Pantanal · Cerrado · Mata Atlântica · Caatinga\n🛡️ Vulnerável no Brasil\n\n💡 Esse jeito de matar ajuda a onça a vencer presas protegidas por couraça. Uma revisão de estudos de dieta mostrou que, conforme a região, ela come tatus, tartarugas em várzeas e praias de desova e jacarés na Amazônia.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
-        "instagram": "🐆 Onça-pintada\n🔬 Panthera onca\n🌳 Amazônia · Pantanal · Cerrado · Mata Atlântica · Caatinga\n🛡️ Vulnerável no Brasil\n\n💡 Esse jeito de matar ajuda a onça a vencer presas protegidas por couraça. Uma revisão de estudos de dieta mostrou que, conforme a região, ela come tatus, tartarugas em várzeas e praias de desova e jacarés na Amazônia.\n\n📚 Fontes:\nScience News: https://www.sciencenews.org/blog/wild-things/jaguars-armored-prey-no-obstacle\n📷 Nicolas Olejnik (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
+        "x": "🐆 Onça-pintada (Panthera onca)\n\n💡 Em vez de apertar a garganta da presa, como fazem os outros grandes felinos, costuma morder a nuca ou o crânio.",
+        "threads": "🐆 Onça-pintada\n🔬 Panthera onca\n🌳 Amazônia · Pantanal · Cerrado · Mata Atlântica · Caatinga\n🛡️ Vulnerável no Brasil\n\n💡 A mordida atinge o sistema nervoso e imobiliza a presa na hora. Segundo os autores de uma revisão de 36 estudos de dieta, isso ajuda a onça a vencer presas perigosas ou com couraça. Entre as mais comuns estão os porcos-do-mato e o grupo de tatus e tamanduás; jacarés só apareceram em áreas alagáveis.",
+        "mastodon": "🐆 Onça-pintada\n🔬 Panthera onca\n🌳 Amazônia · Pantanal · Cerrado · Mata Atlântica · Caatinga\n🛡️ Vulnerável no Brasil\n\n💡 A mordida atinge o sistema nervoso e imobiliza a presa na hora. Segundo os autores de uma revisão de 36 estudos de dieta, isso ajuda a onça a vencer presas perigosas ou com couraça. Entre as mais comuns estão os porcos-do-mato e o grupo de tatus e tamanduás; jacarés só apareceram em áreas alagáveis.\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia",
+        "instagram": "🐆 Onça-pintada\n🔬 Panthera onca\n🌳 Amazônia · Pantanal · Cerrado · Mata Atlântica · Caatinga\n🛡️ Vulnerável no Brasil\n\n💡 A mordida atinge o sistema nervoso e imobiliza a presa na hora. Segundo os autores de uma revisão de 36 estudos de dieta, isso ajuda a onça a vencer presas perigosas ou com couraça. Entre as mais comuns estão os porcos-do-mato e o grupo de tatus e tamanduás; jacarés só apareceram em áreas alagáveis.\n\n📚 Fontes:\nJournal of Natural History (2016): https://zenodo.org/records/3993366/files/source.pdf\nJournal of Natural History (2016), comparação com outros felinos: https://zenodo.org/records/3993366/files/source.pdf\nJournal of Natural History (2016), couraça: https://zenodo.org/records/3993366/files/source.pdf\nJournal of Natural History (2016), dieta: https://zenodo.org/records/3993366/files/source.pdf\nJournal of Natural History (2016), jacarés: https://zenodo.org/records/3993366/files/source.pdf\n📷 Nicolas Olejnik (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #Amazônia"
       }
     },
     {
@@ -821,5 +849,9 @@
       "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
       "origem": "base"
     }
+  },
+  "verificacao_dados": {
+    "status": "pendente",
+    "nota": "Correção pedida pelo usuário em 26/12/2026."
   }
 }
