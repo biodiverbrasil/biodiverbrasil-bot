@@ -162,8 +162,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "HMW (2013), Social organization."
+        "status": "humano",
+        "nota": "Conferido pelo usuário em 28/12/2026 (revisão por sessões).",
+        "nota_agente": "HMW (2013), Social organization."
       },
       "posts": {
         "foto": {
@@ -836,5 +837,9 @@
       "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
       "origem": "base"
     }
+  },
+  "verificacao_dados": {
+    "status": "humano",
+    "nota": "Conferido pelo usuário em 28/12/2026 (revisão por sessões)."
   }
 }

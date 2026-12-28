@@ -103,8 +103,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "reportagem de ((o))eco em PDF; dado do conceito amplo de S. brasiliensis, por isso o texto fala em \"tapetis\""
+        "status": "pendente",
+        "nota": "Correção pedida pelo usuário em 28/12/2026.",
+        "nota_agente": "reportagem de ((o))eco em PDF; dado do conceito amplo de S. brasiliensis, por isso o texto fala em \"tapetis\""
       },
       "posts": {
         "foto": {
@@ -768,5 +769,9 @@
       "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
       "origem": "base"
     }
+  },
+  "verificacao_dados": {
+    "status": "pendente",
+    "nota": "Correção pedida pelo usuário em 28/12/2026."
   }
 }

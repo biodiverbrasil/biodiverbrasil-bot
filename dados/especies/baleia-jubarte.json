@@ -133,8 +133,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "24 notas, 5 temas, 16 a 20 notas em outros grupos e ~20 min conferidos na Pesquisa FAPESP."
+        "status": "pendente",
+        "nota": "Correção pedida pelo usuário em 28/12/2026.",
+        "nota_agente": "24 notas, 5 temas, 16 a 20 notas em outros grupos e ~20 min conferidos na Pesquisa FAPESP."
       },
       "posts": {
         "foto": {
@@ -839,5 +840,9 @@
       "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
       "origem": "base"
     }
+  },
+  "verificacao_dados": {
+    "status": "humano",
+    "nota": "Conferido pelo usuário em 28/12/2026 (revisão por sessões)."
   }
 }

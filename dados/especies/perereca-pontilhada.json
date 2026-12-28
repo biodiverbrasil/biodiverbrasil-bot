@@ -65,8 +65,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "notícia do CONICET e artigo abertos"
+        "status": "humano",
+        "nota": "Conferido pelo usuário em 28/12/2026 (revisão por sessões).",
+        "nota_agente": "notícia do CONICET e artigo abertos"
       },
       "posts": {
         "foto": {
@@ -754,5 +755,9 @@
       }
     }
   ],
-  "atualizado_em": "2026-12-24"
+  "atualizado_em": "2026-12-24",
+  "verificacao_dados": {
+    "status": "pendente",
+    "nota": "Correção pedida pelo usuário em 28/12/2026."
+  }
 }

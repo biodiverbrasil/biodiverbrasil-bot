@@ -84,8 +84,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "Andada/brincadeira e comportamento na Embrapa; meses e luas na Pesquisa FAPESP."
+        "status": "pendente",
+        "nota": "Correção pedida pelo usuário em 28/12/2026.",
+        "nota_agente": "Andada/brincadeira e comportamento na Embrapa; meses e luas na Pesquisa FAPESP."
       },
       "posts": {
         "foto": {
@@ -114,8 +115,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "Muda nupcial e cor azul-celeste conferidos na Pesquisa FAPESP (estudo em Iguape, SP)."
+        "status": "pendente",
+        "nota": "Correção pedida pelo usuário em 28/12/2026.",
+        "nota_agente": "Muda nupcial e cor azul-celeste conferidos na Pesquisa FAPESP (estudo em Iguape, SP)."
       },
       "posts": {
         "foto": {
@@ -766,5 +768,9 @@
       "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
       "origem": "base"
     }
+  },
+  "verificacao_dados": {
+    "status": "humano",
+    "nota": "Conferido pelo usuário em 28/12/2026 (revisão por sessões)."
   }
 }

@@ -87,8 +87,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "resumo e resultados do artigo; filmagem de 7/10/2012"
+        "status": "pendente",
+        "nota": "Correção pedida pelo usuário em 28/12/2026.",
+        "nota_agente": "resumo e resultados do artigo; filmagem de 7/10/2012"
       },
       "id": "maria-preta-de-bico-azulado-01",
       "posts": {
@@ -782,5 +783,9 @@
       "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
       "origem": "base"
     }
+  },
+  "verificacao_dados": {
+    "status": "humano",
+    "nota": "Conferido pelo usuário em 28/12/2026 (revisão por sessões)."
   }
 }

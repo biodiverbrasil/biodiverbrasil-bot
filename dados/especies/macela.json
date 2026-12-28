@@ -101,8 +101,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "Artigo lido no PDF e página da UFRGS lida. Dito como crença."
+        "status": "pendente",
+        "nota": "Correção pedida pelo usuário em 28/12/2026.",
+        "nota_agente": "Artigo lido no PDF e página da UFRGS lida. Dito como crença."
       },
       "posts": {
         "foto": {
@@ -750,5 +751,9 @@
   "ids": {
     "jbrj": "108826",
     "inaturalist": 873955
+  },
+  "verificacao_dados": {
+    "status": "humano",
+    "nota": "Conferido pelo usuário em 28/12/2026 (revisão por sessões)."
   }
 }

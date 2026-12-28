@@ -349,8 +349,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "Trecho copiado da fonte lida pelo agente."
+        "status": "pendente",
+        "nota": "Correção pedida pelo usuário em 28/12/2026.",
+        "nota_agente": "Trecho copiado da fonte lida pelo agente."
       },
       "posts": {
         "foto": {
@@ -907,5 +908,9 @@
       "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
       "origem": "base"
     }
+  },
+  "verificacao_dados": {
+    "status": "pendente",
+    "nota": "Correção pedida pelo usuário em 28/12/2026."
   }
 }

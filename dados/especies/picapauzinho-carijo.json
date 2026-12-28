@@ -76,8 +76,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "texto da fonte aberto e conferido (Revista Brasileira de Zoologia – Anjos, 1999)"
+        "status": "pendente",
+        "nota": "Correção pedida pelo usuário em 28/12/2026.",
+        "nota_agente": "texto da fonte aberto e conferido (Revista Brasileira de Zoologia – Anjos, 1999)"
       },
       "posts": {
         "foto": {
@@ -758,5 +759,9 @@
       "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
       "origem": "base"
     }
+  },
+  "verificacao_dados": {
+    "status": "humano",
+    "nota": "Conferido pelo usuário em 28/12/2026 (revisão por sessões)."
   }
 }

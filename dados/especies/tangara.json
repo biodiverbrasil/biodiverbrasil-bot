@@ -90,8 +90,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "Pesquisa FAPESP, ed. 148 (2008), 'Dança da sedução': macho dominante mais 1 a 7 subordinados; um macho sucede o outro em alta velocidade, pairando e mostrando a coroa vermelha"
+        "status": "pendente",
+        "nota": "Correção pedida pelo usuário em 28/12/2026.",
+        "nota_agente": "Pesquisa FAPESP, ed. 148 (2008), 'Dança da sedução': macho dominante mais 1 a 7 subordinados; um macho sucede o outro em alta velocidade, pairando e mostrando a coroa vermelha"
       },
       "id": "tangara-01",
       "posts": {
@@ -811,5 +812,9 @@
       "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
       "origem": "base"
     }
+  },
+  "verificacao_dados": {
+    "status": "humano",
+    "nota": "Conferido pelo usuário em 28/12/2026 (revisão por sessões)."
   }
 }

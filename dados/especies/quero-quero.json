@@ -255,8 +255,9 @@
         }
       ],
       "verificacao": {
-        "status": "agente",
-        "nota": "WikiAves: adultos fingem ferimento para atrair intrusos para longe do ninho; machos agressivos, bicam; filhotes se escondem no capim ou sob um adulto | validador: conferido na fonte"
+        "status": "pendente",
+        "nota": "Correção pedida pelo usuário em 28/12/2026.",
+        "nota_agente": "WikiAves: adultos fingem ferimento para atrair intrusos para longe do ninho; machos agressivos, bicam; filhotes se escondem no capim ou sob um adulto | validador: conferido na fonte"
       },
       "id": "quero-quero-07",
       "posts": {
@@ -668,5 +669,9 @@
       "nota": "Preenchida por script (lotes/enriquecer.mjs) a partir de fontes/base/atributos.jsonl; valores das bases citadas, ainda não conferidos.",
       "origem": "base"
     }
+  },
+  "verificacao_dados": {
+    "status": "humano",
+    "nota": "Conferido pelo usuário em 28/12/2026 (revisão por sessões)."
   }
 }
