@@ -44,6 +44,7 @@ Marca: **Biodiversidade do Brasil**, `@biodiverbrasil`. Promessa da bio: "o lado
 | `longo` | 2 a 4 frases (até ~300 caracteres) que contam o mesmo fato com contexto. Vai para Threads, Mastodon, Instagram e carrosséis |
 | `fontes` | lista de `{ "titulo", "url", "trecho", "acessado_em" }`. O 1º título vai no post, então use um **título curto** ("ICMBio – SALVE", "Embrapa", "Flora e Funga do Brasil", "Revista Pesquisa FAPESP"). **`trecho`** (desde 10/12/2026): até ~25 palavras copiadas da fonte, no idioma original, que provam o núcleo do fato; é prova para a revisão, não vai para os posts. **`acessado_em`**: data em que a fonte foi aberta (`AAAA-MM-DD`). Fato novo sem trecho gera aviso no `montar.mjs` |
 | `verificacao` | `{ "status": "agente", "nota": "o que foi conferido e onde" }`. Status: `pendente` (não conferido), `agente` (um agente abriu a fonte e confirmou), `verificado` (uma segunda conferência independente confirmou), `humano` (uma pessoa conferiu). **Só `humano` publica** (`config.json`, decisão de 08/12/2026): o usuário confere tudo; agentes só sugerem, com fontes, para facilitar a decisão. A revisão é feita por sessões no Telegram (`../../revisao/LEIA-ME.md`); ao conferir, a nota do agente passa para `nota_agente` |
+| `foto` | opcional: a `url` de uma das `fotos` da ficha, para o post sair com a imagem que combina com o fato. Sem ela, a foto vem por rodízio. Depois de mudar, rode `node src/montar.mjs <id>` |
 | `posts` | gerado pelo `src/montar.mjs`. Não edite |
 
 ### 1.1 Campos opcionais para jogos e fichas (07/12/2026)

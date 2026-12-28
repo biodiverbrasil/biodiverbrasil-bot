@@ -63,8 +63,12 @@ export function cabecalho(e) {
   ].filter(Boolean).join('\n');
 }
 
-export function fotoDoFato(e, indice) {
+// Foto do post: a escolhida para o fato (campo "foto" = url de uma das fotos da ficha) ou, sem escolha, uma por rodízio.
+// A escolha existe porque o rodízio não olha o assunto: o fato da flor saía com foto de patos (28/12/2026).
+export function fotoDoFato(e, indice, fato = e.fatos?.[indice]) {
   if (!e.fotos?.length) return null;
+  const fixa = fato?.foto && e.fotos.find((f) => f.url === fato.foto);
+  if (fixa) return fixa;
   return e.fotos[indice % e.fotos.length];
 }
 
@@ -104,7 +108,7 @@ const HASHTAGS = {
 
 // Gera os textos prontos de cada rede para um fato. Fica arquivado no próprio banco (fato.posts).
 export function montarPosts(e, fato, indice) {
-  const foto = fotoDoFato(e, indice);
+  const foto = fotoDoFato(e, indice, fato);
   const cab = cabecalho(e);
   const fontes = fato.fontes.map((f) => `${f.titulo}: ${f.url}`).join('\n');
   const tags = `#BiodiversidadeBrasileira ${HASHTAGS[e.grupo] || ''} #${e.biomas[0].replace(/[\s-]/g, '')}`.trim();
@@ -195,6 +199,7 @@ export function validarEspecie(e) {
       if (typeof x.trecho === 'string' && x.trecho.split(/\s+/).length > 40) erros.push(`${r}: fonte ${j + 1} com "trecho" longo demais (máx. ~25 palavras)`);
       if (x.acessado_em !== undefined && !AAAA_MM_DD.test(x.acessado_em)) erros.push(`${r}: fonte ${j + 1} com "acessado_em" fora do formato AAAA-MM-DD`);
     }
+    if (f.foto !== undefined && !e.fotos?.some((x) => x.url === f.foto)) erros.push(`${r}: "foto" deve ser a url de uma das fotos da ficha`);
     if (!(f.fontes || []).some((x) => x.trecho)) semTrecho++;
     if (!f.id?.startsWith(`${e.id}-`)) erros.push(`${r}: id deve começar com "${e.id}-"`);
     if (ids.has(f.id)) erros.push(`${r}: id repetido`);
