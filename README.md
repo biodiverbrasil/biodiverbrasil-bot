@@ -69,7 +69,10 @@ node src/liberacao.mjs listar                   # o que vai sair e o que está t
 node src/liberacao.mjs liberar capivara-03      # desfaz a trava; aceita fatos, espécies ou "todos"
 node src/liberacao.mjs travar capivara-03       # segura de novo
 node src/bot.mjs --pendentes                    # o que espera a janela de alguma rede
-node --test teste/*.test.mjs                    # testes da curva, da liberação e das pendências
+node --test teste/*.test.mjs                    # testes da curva, da liberação, das pendências, dos textos por rede e dos roteiros
+node src/textos.mjs abacaxi-01                  # o texto do fato em todas as redes (também Meta, LinkedIn, TikTok...)
+node src/roteiros.mjs curto abacaxi-01          # roteiro de vídeo curto (um fato)
+node src/roteiros.mjs longo anta                # roteiro de vídeo longo (só fatos conferidos; --rascunho usa todos)
 node src/bot.mjs --cotas                        # quais redes recebem cada post (dados/redes.json)
 node --env-file=.env src/metricas.mjs --dry-run # o que o coletor de métricas pegaria
 node src/relatorio.mjs --tela                   # relatório na tela (sem --tela, grava em relatorios/)

@@ -23,6 +23,7 @@
 // Variáveis de ambiente: ver .env.exemplo. DRY_RUN=1 simula.
 import { readFile, writeFile } from 'node:fs/promises';
 import { baixarImagem, carregarEspecies, montarPosts, tamanho, UA, LIMITES } from './lib.mjs';
+import { comContexto } from './textos.mjs';
 import { REDES_EXTRAS, pinterest } from './redes.mjs';
 import { carregarRedes, decidir } from './cotas.mjs';
 import { acrescentar, lerTudo, linhasPublicacao } from './historico.mjs';
@@ -185,7 +186,7 @@ const paraPublicados = (r) => (r.status === 'ok' ? r.uri : r.status === 'pulado'
 // ---------- principal ----------
 
 function postsDoFato(e, fato, indice) {
-  const p = fato.posts || montarPosts(e, fato, indice);
+  const p = comContexto(fato.posts || montarPosts(e, fato, indice), fato);
   const original = e.fotos?.find((x) => x.url === p.foto?.url);
   const aspecto = original?.largura && original?.altura ? { width: original.largura, height: original.altura } : undefined;
   return { ...p, aspecto };
