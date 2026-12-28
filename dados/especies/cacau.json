@@ -75,26 +75,44 @@
     },
     {
       "categoria": "reproducao",
-      "curto": "Sem moscas minúsculas, do tamanho de uma cabeça de alfinete, quase não haveria chocolate.",
-      "longo": "A flor é pequena, complicada e virada para baixo. As anteras ficam cobertas pelas pétalas, e o pólen pegajoso não chega sozinho ao estigma: precisa de insetos, sobretudo mosquinhas do gênero Forcipomyia.",
+      "curto": "O chocolate depende de insetos do tamanho de uma cabeça de alfinete, que entram na flor do cacau e levam o pólen.",
+      "longo": "Na flor do cacau, cada pétala tem um capuz que esconde o pólen, e uma gaiolinha cerca a parte que precisa recebê-lo. Poucos bichos dão conta do serviço, sobretudo mosquinhas minúsculas. As larvas delas vivem em restos úmidos de plantas, e o calor forte do verão atrapalha sua multiplicação.",
       "fontes": [
         {
           "titulo": "National Park Service (EUA)",
           "url": "https://www.nps.gov/articles/chocolate-midge.htm",
           "trecho": "No bigger than the size of pinheads, midges seem to be the only creatures that can work their way into the intricate flowers",
-          "acessado_em": "2026-12-18"
+          "acessado_em": "2026-12-28"
+        },
+        {
+          "titulo": "Estudo da flor do cacau em 3D (2023), o capuz",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10617321/",
+          "trecho": "petal hoods surround the anthers so effectively that the anthers are only visible when viewed from the base of the petal",
+          "acessado_em": "2026-12-28"
+        },
+        {
+          "titulo": "Estudo da flor do cacau em 3D (2023), a gaiolinha",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10617321/",
+          "trecho": "Staminodes form a cage around the stigma that opens, closes, and re‐opens throughout the day",
+          "acessado_em": "2026-12-28"
         },
         {
           "titulo": "Brazilian Journal of Plant Physiology",
           "url": "https://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en",
-          "trecho": "pollination would be impaired since the viscous pollen does not come into contact with the stigma spontaneously",
-          "acessado_em": "2026-12-18"
+          "trecho": "without the intervention of insects, mainly Forcipomyia sp (Diptera: Cerato-pogonidae), pollination would be impaired",
+          "acessado_em": "2026-12-28"
+        },
+        {
+          "titulo": "Ceplac, revista Agrotrópica (2018)",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/revista-agrotropica/artigos/2018-DOI-10.21757/0103-3816-2018v30n3p195-204.pdf",
+          "trecho": "As condições de temperatura alta, frequentes no verão, desfavorecem a multiplicação das larvas da Forcipomyia",
+          "acessado_em": "2026-12-28"
         }
       ],
       "verificacao": {
-        "status": "pendente",
-        "nota": "Correção pedida pelo usuário em 28/12/2026.",
-        "nota_agente": "NPS: \"No bigger than the size of pinheads\"; BJPP: anteras cobertas por pétalas, pólen viscoso, Forcipomyia. \"Quase\" porque há outros visitantes (ver fato sobre a Bolívia) | validador: conferido na fonte (atômico)"
+        "status": "humano",
+        "nota": "Proposta do agente aceita pelo usuário em 28/12/2026 (revisão por sessões).",
+        "nota_agente": "COMO É A FLOR: tem menos de 1 cm (estudo em 3D de 2023; outra fonte fala em 1 a 2 cm). Pense numa casinha com o pólen trancado: cada pétala tem um capuz que esconde o pólen, com uma portinha lateral de uns 2 milímetros (mesmo estudo). No centro, uma gaiolinha de hastes cerca a parte que recebe o pólen. O inseto precisa caber na portinha, sair com o pólen e encostar no centro. Insetos de outros tamanhos também visitam a flor, mas não conseguem fazer a entrega (Ceplac, 2018). As flores nascem direto no tronco e nos galhos grossos (já está no cacau-04).\n\nO CALOR ATRAPALHA AS MOSQUINHAS? Em parte, sim. A Ceplac diz que o calor alto do verão atrapalha a multiplicação das larvas, que vivem em restos úmidos de plantas. Um estudo na Costa Rica viu que elas ficam muito raras em secas longas. Mas isso é o efeito das estações do ano: não achei estudo que mostre que elas já estão diminuindo por causa do aquecimento global.\n\nO CALOR DIMINUI O CACAU? Sim. Um estudo de 2025 no Brasil, em Gana e na Indonésia achou colheitas de 20% a 31% menores nos locais até 7 °C mais quentes. Só que a Universidade de Oxford apresenta esse efeito como separado do da polinização. A falta de polinização é outro problema: com mais polinização, a produção poderia subir 20%.\n\nE O CHOCOLATE MAIS CARO? A ligação com as mosquinhas NÃO está demonstrada. O clima, sim, aparece entre as causas da disparada do cacau em 2024: o IFPRI (instituto internacional de pesquisa em alimentos) cita mudança do clima somada ao El Niño, chuva irregular, calor, pragas e doenças, além de árvores velhas. A organização Climate Central cita também um vírus do cacaueiro, garimpo ilegal e contrabando. Nenhuma das duas fala em falta de polinizadores. Por isso o preço ficou fora deste texto e virou um fato novo, com as causas documentadas."
       },
       "id": "cacau-02",
       "posts": {
@@ -103,13 +121,13 @@
           "alt": "Fruto de cacau verde, com sulcos ao longo da casca, preso por um cabo curto direto no tronco manchado de líquens. O fundo é escuro, com folhas.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/33539755"
         },
         "bluesky": {
-          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Sem moscas minúsculas, do tamanho de uma cabeça de alfinete, quase não haveria chocolate.",
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 O chocolate depende de insetos do tamanho de uma cabeça de alfinete, que entram na flor do cacau e levam o pólen.",
           "resposta": "📚 Fonte: National Park Service (EUA)\nhttps://www.nps.gov/articles/chocolate-midge.htm\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 Diogo Luiz (CC BY)"
         },
-        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 Sem moscas minúsculas, do tamanho de uma cabeça de alfinete, quase não haveria chocolate.",
-        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A flor é pequena, complicada e virada para baixo. As anteras ficam cobertas pelas pétalas, e o pólen pegajoso não chega sozinho ao estigma: precisa de insetos, sobretudo mosquinhas do gênero Forcipomyia.",
-        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A flor é pequena, complicada e virada para baixo. As anteras ficam cobertas pelas pétalas, e o pólen pegajoso não chega sozinho ao estigma: precisa de insetos, sobretudo mosquinhas do gênero Forcipomyia.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
-        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A flor é pequena, complicada e virada para baixo. As anteras ficam cobertas pelas pétalas, e o pólen pegajoso não chega sozinho ao estigma: precisa de insetos, sobretudo mosquinhas do gênero Forcipomyia.\n\n📚 Fontes:\nNational Park Service (EUA): https://www.nps.gov/articles/chocolate-midge.htm\nBrazilian Journal of Plant Physiology: https://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 O chocolate depende de insetos do tamanho de uma cabeça de alfinete, que entram na flor do cacau e levam o pólen.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Na flor do cacau, cada pétala tem um capuz que esconde o pólen, e uma gaiolinha cerca a parte que precisa recebê-lo. Poucos bichos dão conta do serviço, sobretudo mosquinhas minúsculas. As larvas delas vivem em restos úmidos de plantas, e o calor forte do verão atrapalha sua multiplicação.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Na flor do cacau, cada pétala tem um capuz que esconde o pólen, e uma gaiolinha cerca a parte que precisa recebê-lo. Poucos bichos dão conta do serviço, sobretudo mosquinhas minúsculas. As larvas delas vivem em restos úmidos de plantas, e o calor forte do verão atrapalha sua multiplicação.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Na flor do cacau, cada pétala tem um capuz que esconde o pólen, e uma gaiolinha cerca a parte que precisa recebê-lo. Poucos bichos dão conta do serviço, sobretudo mosquinhas minúsculas. As larvas delas vivem em restos úmidos de plantas, e o calor forte do verão atrapalha sua multiplicação.\n\n📚 Fontes:\nNational Park Service (EUA): https://www.nps.gov/articles/chocolate-midge.htm\nEstudo da flor do cacau em 3D (2023), o capuz: https://pmc.ncbi.nlm.nih.gov/articles/PMC10617321/\nEstudo da flor do cacau em 3D (2023), a gaiolinha: https://pmc.ncbi.nlm.nih.gov/articles/PMC10617321/\nBrazilian Journal of Plant Physiology: https://www.scielo.br/j/bjpp/a/cH3fMFFp6wY4mfZYFPmS7cj/?lang=en\nCeplac, revista Agrotrópica (2018): https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/revista-agrotropica/artigos/2018-DOI-10.21757/0103-3816-2018v30n3p195-204.pdf\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
       }
     },
     {
@@ -742,6 +760,94 @@
         "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Para um pesquisador que estuda o mico-leão-da-cara-dourada, a cabruca precisa dar renda aos pequenos produtores para continuar de pé. A produção orgânica é uma forma de valorizar o produto deles.",
         "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Para um pesquisador que estuda o mico-leão-da-cara-dourada, a cabruca precisa dar renda aos pequenos produtores para continuar de pé. A produção orgânica é uma forma de valorizar o produto deles.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
         "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Para um pesquisador que estuda o mico-leão-da-cara-dourada, a cabruca precisa dar renda aos pequenos produtores para continuar de pé. A produção orgânica é uma forma de valorizar o produto deles.\n\n📚 Fontes:\nMongabay: https://news.mongabay.com/2024/06/how-agroecological-cacao-can-save-an-endangered-lion-tamarin-in-southern-bahia/\n📷 NINA WENÓLI (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cacau-22",
+      "categoria": "conservacao",
+      "curto": "Calor demais derruba a colheita: locais até 7 °C mais quentes deram de 20% a 31% menos cacau, segundo um estudo.",
+      "longo": "A pesquisa, publicada em 2025, foi feita no Brasil, em Gana e na Indonésia. Ela também mostrou que falta polinização: com mais flores polinizadas, a produção poderia crescer 20%.",
+      "fontes": [
+        {
+          "titulo": "Universidade de Oxford, calor",
+          "url": "https://www.biology.ox.ac.uk/node/4304436",
+          "trecho": "Separate to the impact of pollination, sites where temperatures were up to 7 degrees warmer had 20-31% lower cocoa yields",
+          "acessado_em": "2026-12-28"
+        },
+        {
+          "titulo": "Universidade de Oxford, polinização",
+          "url": "https://www.biology.ox.ac.uk/node/4304436",
+          "trecho": "The findings revealed that increasing pollination rates above current levels could boost yields by 20%",
+          "acessado_em": "2026-12-28"
+        },
+        {
+          "titulo": "Universidade de Oxford, países",
+          "url": "https://www.biology.ox.ac.uk/node/4304436",
+          "trecho": "conducted across three major cocoa-producing countries—Brazil, Ghana, and Indonesia",
+          "acessado_em": "2026-12-28"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sugerido por agente na correção de cacau-02 (28/12/2026)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333485581/large.jpg",
+          "alt": "Dois frutos de cacau amarelos, com manchas marrons, pendurados lado a lado em um galho com musgo. Atrás deles há um fruto verde-escuro.\n\nFoto: tlaloc27 (CC BY), via iNaturalist: https://www.inaturalist.org/observations/190263438"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Calor demais derruba a colheita: locais até 7 °C mais quentes deram de 20% a 31% menos cacau, segundo um estudo.",
+          "resposta": "📚 Fonte: Universidade de Oxford, calor\nhttps://www.biology.ox.ac.uk/node/4304436\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 tlaloc27 (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 Calor demais derruba a colheita: locais até 7 °C mais quentes deram de 20% a 31% menos cacau, segundo um estudo.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A pesquisa, publicada em 2025, foi feita no Brasil, em Gana e na Indonésia. Ela também mostrou que falta polinização: com mais flores polinizadas, a produção poderia crescer 20%.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A pesquisa, publicada em 2025, foi feita no Brasil, em Gana e na Indonésia. Ela também mostrou que falta polinização: com mais flores polinizadas, a produção poderia crescer 20%.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 A pesquisa, publicada em 2025, foi feita no Brasil, em Gana e na Indonésia. Ela também mostrou que falta polinização: com mais flores polinizadas, a produção poderia crescer 20%.\n\n📚 Fontes:\nUniversidade de Oxford, calor: https://www.biology.ox.ac.uk/node/4304436\nUniversidade de Oxford, polinização: https://www.biology.ox.ac.uk/node/4304436\nUniversidade de Oxford, países: https://www.biology.ox.ac.uk/node/4304436\n📷 tlaloc27 (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
+      }
+    },
+    {
+      "id": "cacau-23",
+      "categoria": "curiosidade",
+      "curto": "O clima ajudou a encarecer o cacau em 2024: chuva irregular e calor favoreceram pragas e doenças nas plantações.",
+      "longo": "Segundo o IFPRI, instituto internacional que pesquisa alimentos, a mudança do clima e o El Niño se somaram e reduziram a colheita de grandes produtores. Árvores velhas também contribuíram para a falta de cacau no mercado.",
+      "fontes": [
+        {
+          "titulo": "IFPRI, Food Security Portal (maio de 2024), clima",
+          "url": "https://ssa.foodsecurityportal.org/node/2797",
+          "trecho": "which led to erratic rainfall and higher temperatures in cocoa-growing regions",
+          "acessado_em": "2026-12-28"
+        },
+        {
+          "titulo": "IFPRI, Food Security Portal (maio de 2024), doenças",
+          "url": "https://ssa.foodsecurityportal.org/node/2797",
+          "trecho": "encouraging the proliferation of cocoa tree pests and diseases such as black pod disease",
+          "acessado_em": "2026-12-28"
+        },
+        {
+          "titulo": "IFPRI, Food Security Portal (maio de 2024), árvores velhas",
+          "url": "https://ssa.foodsecurityportal.org/node/2797",
+          "trecho": "Structural issues such as aging trees are another source of tight supplies.",
+          "acessado_em": "2026-12-28"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sugerido por agente na correção de cacau-02 (28/12/2026)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52683946/large.jpeg",
+          "alt": "Fruto de cacau verde, com sulcos ao longo da casca, preso por um cabo curto direto no tronco manchado de líquens. O fundo é escuro, com folhas.\n\nFoto: Diogo Luiz (CC BY), via iNaturalist: https://www.inaturalist.org/observations/33539755"
+        },
+        "bluesky": {
+          "principal": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 O clima ajudou a encarecer o cacau em 2024: chuva irregular e calor favoreceram pragas e doenças nas plantações.",
+          "resposta": "📚 Fonte: IFPRI, Food Security Portal (maio de 2024), clima\nhttps://ssa.foodsecurityportal.org/node/2797\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/64340\n📷 Diogo Luiz (CC BY)"
+        },
+        "x": "🌳 Cacau (Theobroma cacao)\n\n💡 O clima ajudou a encarecer o cacau em 2024: chuva irregular e calor favoreceram pragas e doenças nas plantações.",
+        "threads": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Segundo o IFPRI, instituto internacional que pesquisa alimentos, a mudança do clima e o El Niño se somaram e reduziram a colheita de grandes produtores. Árvores velhas também contribuíram para a falta de cacau no mercado.",
+        "mastodon": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Segundo o IFPRI, instituto internacional que pesquisa alimentos, a mudança do clima e o El Niño se somaram e reduziram a colheita de grandes produtores. Árvores velhas também contribuíram para a falta de cacau no mercado.\n\n#BiodiversidadeBrasileira #Árvores #Amazônia",
+        "instagram": "🌳 Cacau\n🔬 Theobroma cacao\n🌳 Amazônia · Mata Atlântica\n\n💡 Segundo o IFPRI, instituto internacional que pesquisa alimentos, a mudança do clima e o El Niño se somaram e reduziram a colheita de grandes produtores. Árvores velhas também contribuíram para a falta de cacau no mercado.\n\n📚 Fontes:\nIFPRI, Food Security Portal (maio de 2024), clima: https://ssa.foodsecurityportal.org/node/2797\nIFPRI, Food Security Portal (maio de 2024), doenças: https://ssa.foodsecurityportal.org/node/2797\nIFPRI, Food Security Portal (maio de 2024), árvores velhas: https://ssa.foodsecurityportal.org/node/2797\n📷 Diogo Luiz (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Árvores #Amazônia"
       }
     }
   ],

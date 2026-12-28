@@ -33,7 +33,7 @@
       "titulo": "ICMBio – lista de espécies NT e DD (2026)",
       "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/fauna-brasileira/lista-de-especies-quase-ameacadas-e-dados-insuficientes"
     },
-    "nota": "Dados Insuficientes (DD): Sylvilagus brasiliensis está na planilha especies-dd-2026.xlsx do ICMBio e não consta do Anexo I da Portaria MMA 1.704/2026. O LC da pista do SiBBr é da avaliação de 2014, quando o nome cobria os tapetis de quase todo o Brasil. Hoje a espécie é restrita à Mata Atlântica ao norte do rio São Francisco (AL, PE e SE no Catálogo da Fauna, Percequillo 2026; endêmica do Brasil e da Mata Atlântica na lista da SBMz 2025-1). Na lista da IUCN é Em Perigo (EN). Os tapetis de outras regiões são hoje S. minensis, S. tapetillus e S. paraguensis, e fatos do conceito amplo dizem \"tapetis\" no plural."
+    "nota": "BRASIL: Dados Insuficientes (DD), avaliação nacional de 2021, mantida na lista do ICMBio de 2026 (planilha especies-dd-2026.xlsx). Não consta da lista de ameaçadas (Portaria MMA 1.704/2026). MUNDO: Em Perigo (EN) na Lista Vermelha da IUCN, avaliação de 2018, publicada em 2019 (https://doi.org/10.2305/IUCN.UK.2019-2.RLTS.T87491102A45191186.en). O \"IUCN 2025\" das pistas é a coluna da lista da SBMz de 2025, que repete essa categoria; não é avaliação feita em 2025. O EN não vai no campo do status porque os posts escrevem \"no Brasil\" ao lado dele. O LC da pista do SiBBr é da avaliação de 2014, quando o nome cobria os tapetis de quase todo o Brasil. Hoje a espécie é restrita à Mata Atlântica ao norte do rio São Francisco (AL, PE e SE no Catálogo da Fauna, Percequillo 2026; endêmica do Brasil e da Mata Atlântica na lista da SBMz 2025-1). Os tapetis de outras regiões são hoje S. minensis, S. tapetillus e S. paraguensis, e fatos do conceito amplo dizem \"tapetis\" no plural."
   },
   "inaturalist_taxon_id": 43107,
   "fotos": [
@@ -92,20 +92,44 @@
     {
       "id": "tapeti-02",
       "categoria": "curiosidade",
-      "curto": "O coelho branco da Páscoa é doméstico; o das nossas matas é pardo, de orelhas curtas, e se chama tapeti.",
-      "longo": "A comparação é de uma reportagem de ((o))eco, que usa o nome tapiti. A linhagem branca, de nariz rosado e orelhas compridas, só vive em cativeiro.",
+      "curto": "O coelho branco da Páscoa não é das nossas matas: o coelho nativo do Brasil é marrom-amarelado e se chama tapeti.",
+      "longo": "O branquinho é doméstico e descende do coelho selvagem europeu, de outra espécie. No mato, um pelo todo branco poderia ser um problema: em mamíferos pequenos, cores fora do comum chamam a atenção dos predadores e tendem a diminuir a sobrevivência.",
       "fontes": [
+        {
+          "titulo": "Rev. Nordestina de Biologia (Feijó & Langguth, 2013)",
+          "url": "https://periodicos.ufpb.br/index.php/revnebio/article/download/16716/9644/29858",
+          "trecho": "A coloração do dorso é amarelada mesclada com castanho escuro",
+          "acessado_em": "2026-12-28"
+        },
+        {
+          "titulo": "Bol. Museu Goeldi (Cordeiro-Estrela, 2022)",
+          "url": "https://boletimcn.museu-goeldi.br/bcnaturais/article/download/883/583",
+          "trecho": "Os tapetis, únicos lagomorfos nativos do Brasil",
+          "acessado_em": "2026-12-28"
+        },
         {
           "titulo": "((o))eco – Peça ovo para o Tapiti",
           "url": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/1909-oeco_21464.pdf",
-          "trecho": "O que salta em nossas matas é pardo, tem orelhas curtas, finas e nome tropical: Tapiti",
-          "acessado_em": "2026-12-23"
+          "trecho": "quem aparece sempre na foto é uma linhagem domesticada que não vive na natureza. Aquele coelhinho branco, de nariz rosado e orelhas compridas, só em cativeiro",
+          "acessado_em": "2026-12-28"
+        },
+        {
+          "titulo": "Estudo genético do coelho doméstico (PMC3695642)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3695642",
+          "trecho": "The European rabbit (Oryctolagus cuniculus) is the single recognized progenitor of domestic rabbits",
+          "acessado_em": "2026-12-28"
+        },
+        {
+          "titulo": "Brazilian Journal of Biology, revisão sobre cores anômalas em mamíferos",
+          "url": "https://www.scielo.br/j/bjb/a/qf6XZbWsbP3hbVNgvMzvgPs/?lang=en",
+          "trecho": "anomalous colouration tends to strongly reduce the survival of these organisms, since these deficiencies make them visible to predators",
+          "acessado_em": "2026-12-28"
         }
       ],
       "verificacao": {
-        "status": "pendente",
-        "nota": "Correção pedida pelo usuário em 28/12/2026.",
-        "nota_agente": "reportagem de ((o))eco em PDF; dado do conceito amplo de S. brasiliensis, por isso o texto fala em \"tapetis\""
+        "status": "humano",
+        "nota": "Proposta do agente aceita pelo usuário em 28/12/2026 (revisão por sessões).",
+        "nota_agente": "1) Marrom-amarelado: certo. Um estudo com animais do Nordeste descreve o dorso como amarelado mesclado com castanho-escuro. O tom varia: tapetis de outras regiões podem ser bem mais escuros, e a barriga é clara.\n\n2) Tapeti todo branco em cativeiro: não achei nenhum caso, nem em cativeiro nem na natureza. A confusão é fácil, porque o texto antigo falava da \"linhagem branca\" sem explicar: o coelho branco de cativeiro é o doméstico, que descende do coelho europeu (Oryctolagus cuniculus). É outra espécie, não um tapeti que mudou de cor. Uma revisão de artigos de 1950 a 2010 reuniu 198 mamíferos da América tropical com cor anormal e nenhum era coelho. Isso não prova que um tapeti branco seja impossível, só que não encontrei registro.\n\n3) Branco atrapalhar a sobrevivência: sua ideia faz sentido e tem apoio. A mesma revisão diz que, em mamíferos terrestres pequenos, a cor anormal tende a reduzir muito a sobrevivência, por deixar o animal visível aos predadores. O problema apontado é ser visto mais fácil, não correr pior. Num estudo com 186 lebres-americanas nos EUA, as que destoavam totalmente do fundo tiveram sobrevivência semanal 7% menor (https://www.umt.edu/research/millslab/files/2016/01/zimova_et_al-2016-ecology_letters.pdf). Com tapeti não achei estudo, por isso o texto diz \"poderia\". A revisão também cita autores que não viram diferença em espécies noturnas, e o tapeti é mais ativo à noite."
       },
       "posts": {
         "foto": {
@@ -113,13 +137,13 @@
           "alt": "Pegadas de tapeti marcadas na areia grossa, ao lado de uma fita métrica amarela. São quatro marcas próximas, duas no centro e uma de cada lado, um pouco mais abaixo.\n\nFoto: Antonio Nonato (CC BY), via iNaturalist: https://www.inaturalist.org/observations/204815614"
         },
         "bluesky": {
-          "principal": "🐾 Tapeti\n🔬 Sylvilagus brasiliensis\n🌳 Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O coelho branco da Páscoa é doméstico; o das nossas matas é pardo, de orelhas curtas, e se chama tapeti.",
-          "resposta": "📚 Fonte: ((o))eco – Peça ovo para o Tapiti\nhttps://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/1909-oeco_21464.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43107\n📷 Antonio Nonato (CC BY)"
+          "principal": "🐾 Tapeti\n🔬 Sylvilagus brasiliensis\n🌳 Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O coelho branco da Páscoa não é das nossas matas: o coelho nativo do Brasil é marrom-amarelado e se chama tapeti.",
+          "resposta": "📚 Fonte: Rev. Nordestina de Biologia (Feijó & Langguth, 2013)\nhttps://periodicos.ufpb.br/index.php/revnebio/article/download/16716/9644/29858\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/43107\n📷 Antonio Nonato (CC BY)"
         },
-        "x": "🐾 Tapeti (Sylvilagus brasiliensis)\n\n💡 O coelho branco da Páscoa é doméstico; o das nossas matas é pardo, de orelhas curtas, e se chama tapeti.",
-        "threads": "🐾 Tapeti\n🔬 Sylvilagus brasiliensis\n🌳 Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A comparação é de uma reportagem de ((o))eco, que usa o nome tapiti. A linhagem branca, de nariz rosado e orelhas compridas, só vive em cativeiro.",
-        "mastodon": "🐾 Tapeti\n🔬 Sylvilagus brasiliensis\n🌳 Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A comparação é de uma reportagem de ((o))eco, que usa o nome tapiti. A linhagem branca, de nariz rosado e orelhas compridas, só vive em cativeiro.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
-        "instagram": "🐾 Tapeti\n🔬 Sylvilagus brasiliensis\n🌳 Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 A comparação é de uma reportagem de ((o))eco, que usa o nome tapiti. A linhagem branca, de nariz rosado e orelhas compridas, só vive em cativeiro.\n\n📚 Fontes:\n((o))eco – Peça ovo para o Tapiti: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/1909-oeco_21464.pdf\n📷 Antonio Nonato (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
+        "x": "🐾 Tapeti (Sylvilagus brasiliensis)\n\n💡 O coelho branco da Páscoa não é das nossas matas: o coelho nativo do Brasil é marrom-amarelado e se chama tapeti.",
+        "threads": "🐾 Tapeti\n🔬 Sylvilagus brasiliensis\n🌳 Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O branquinho é doméstico e descende do coelho selvagem europeu, de outra espécie. No mato, um pelo todo branco poderia ser um problema: em mamíferos pequenos, cores fora do comum chamam a atenção dos predadores e tendem a diminuir a sobrevivência.",
+        "mastodon": "🐾 Tapeti\n🔬 Sylvilagus brasiliensis\n🌳 Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O branquinho é doméstico e descende do coelho selvagem europeu, de outra espécie. No mato, um pelo todo branco poderia ser um problema: em mamíferos pequenos, cores fora do comum chamam a atenção dos predadores e tendem a diminuir a sobrevivência.\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica",
+        "instagram": "🐾 Tapeti\n🔬 Sylvilagus brasiliensis\n🌳 Mata Atlântica\n🛡️ Dados insuficientes no Brasil\n\n💡 O branquinho é doméstico e descende do coelho selvagem europeu, de outra espécie. No mato, um pelo todo branco poderia ser um problema: em mamíferos pequenos, cores fora do comum chamam a atenção dos predadores e tendem a diminuir a sobrevivência.\n\n📚 Fontes:\nRev. Nordestina de Biologia (Feijó & Langguth, 2013): https://periodicos.ufpb.br/index.php/revnebio/article/download/16716/9644/29858\nBol. Museu Goeldi (Cordeiro-Estrela, 2022): https://boletimcn.museu-goeldi.br/bcnaturais/article/download/883/583\n((o))eco – Peça ovo para o Tapiti: https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/1909-oeco_21464.pdf\nEstudo genético do coelho doméstico (PMC3695642): https://pmc.ncbi.nlm.nih.gov/articles/PMC3695642\nBrazilian Journal of Biology, revisão sobre cores anômalas em mamíferos: https://www.scielo.br/j/bjb/a/qf6XZbWsbP3hbVNgvMzvgPs/?lang=en\n📷 Antonio Nonato (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Mamíferos #MataAtlântica"
       }
     },
     {
@@ -771,7 +795,7 @@
     }
   },
   "verificacao_dados": {
-    "status": "pendente",
-    "nota": "Correção pedida pelo usuário em 28/12/2026."
+    "status": "humano",
+    "nota": "Proposta do agente aceita pelo usuário em 28/12/2026 (revisão por sessões)."
   }
 }

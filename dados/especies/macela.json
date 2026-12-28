@@ -85,25 +85,37 @@
       "id": "macela-01",
       "categoria": "cultura",
       "curto": "No Rio Grande do Sul, a tradição manda colher macela na Sexta-feira Santa, antes do nascer do sol.",
-      "longo": "Segundo a crença popular, a colheita nesse dia deixa o chá das flores mais eficiente. A data cai na época em que a planta está florida.",
+      "longo": "A crença é que assim o chá fica mais eficiente. A data cai perto do auge das flores, em março e abril. Já a hora faz diferença em outras plantas: uma rosa rendeu mais óleo às 4h, e a camomila, ao meio-dia. Esses testes não foram feitos com a macela.",
       "fontes": [
         {
           "titulo": "Perspectiva (Seelig & Grazziotin, 2014)",
           "url": "https://www.uricer.edu.br/site/pdfs/perspectiva/141_394.pdf",
           "trecho": "sexta-feira Santa, antes do nascer do sol, pois há a crendice que a colheita, nesse dia, traga mais eficiência ao chá das flores",
-          "acessado_em": "2026-12-18"
+          "acessado_em": "2026-12-28"
         },
         {
           "titulo": "UFRGS – Flora Campestre",
           "url": "https://www.ufrgs.br/floracampestre/achyrocline-satureioides/",
-          "trecho": "tradicionalmente coletada em grande escala na sexta-feira santa, durante sua floração",
-          "acessado_em": "2026-12-18"
+          "trecho": "Floração: Nos meses de outono, principalmente em março e abril",
+          "acessado_em": "2026-12-28"
+        },
+        {
+          "titulo": "Estudo com rosa-damascena (Kumar et al., 2013), resumo na FAO AGRIS",
+          "url": "https://agris.fao.org/search/en/records/65df787f0f3e94b9e5d8be09",
+          "trecho": "The highest essential oil content (0.043%, v/w) was obtained from the rose flowers which were harvested at 04:00 am",
+          "acessado_em": "2026-12-28"
+        },
+        {
+          "titulo": "Estudo com camomila (Mahmoudi et al., 2026)",
+          "url": "https://atic.razi.ac.ir/article_4355_88a5ab4d70f13afe8910783b221abb1a.pdf",
+          "trecho": "The highest EO yield (0.28% w/w) was obtained at full flowering at 12:00 PM",
+          "acessado_em": "2026-12-28"
         }
       ],
       "verificacao": {
-        "status": "pendente",
-        "nota": "Correção pedida pelo usuário em 28/12/2026.",
-        "nota_agente": "Artigo lido no PDF e página da UFRGS lida. Dito como crença."
+        "status": "humano",
+        "nota": "Proposta do agente aceita pelo usuário em 28/12/2026 (revisão por sessões).",
+        "nota_agente": "Resposta curta: há uma boa explicação para a época, mas não achei prova para a hora nem para o dia santo. Não encontrei nenhum estudo que compare macela colhida antes do sol com macela colhida em outro horário.\n\nÉPOCA (macela, Achyrocline satureioides): a UFRGS diz que ela floresce principalmente em março e abril, e a Sexta-feira Santa cai sempre entre o fim de março e abril. O artigo da Perspectiva diz que nessa época os capítulos (as \"flores\") estão maduros. Ou seja, a data funciona como um lembrete de quando há flor para colher.\n\nCOMPOSTOS DA MACELA: o teor muda com a época, mas nem sempre a favor da tradição. Num estudo de Frederico Westphalen (RS), a parte aérea da planta rendeu mais óleo essencial na primavera (0,1%) e menos no outono (0,03%), que é a estação da Páscoa. No mesmo estudo, porém, o óleo do outono foi o que agiu em menor dose contra três bactérias em laboratório; isso é teste com óleo, não com chá. Noutro estudo, de Dourados (MS), o maior teor de flavonoides nas flores veio da colheita mais tardia (223 dias após o plantio das mudas, contra 195), junto com adubação.\n\nHORA DO DIA, EM OUTRAS PLANTAS: faz diferença, mas o melhor horário muda de espécie para espécie. A favor da madrugada: a rosa-damascena (Rosa × damascena) teve 0,043% de óleo às 4h e 0,017% às 14h. Contra: a camomila (Matricaria chamomilla), da mesma família da macela, rendeu mais óleo ao meio-dia; na alfavaca (Ocimum gratissimum), o eugenol chega ao máximo por volta do meio-dia. Sem diferença: na erva-cidreira brasileira (Lippia alba), o teor de óleo foi igual das 8h às 16h.\n\nFLAVONOIDES POR HORA: só achei na rosa-damascena, e lá eles aumentaram ao longo do dia, o contrário da tradição.\n\nHIPÓTESE: o artigo da camomila cita trabalhos segundo os quais o calor do dia pode fazer parte do óleo evaporar ou se degradar. Isso poderia favorecer a colheita cedo, mas o próprio experimento dele deu meio-dia, e ninguém que eu tenha achado testou a ideia na macela.\n\nFontes: macela, óleo: https://www.sbq.org.br/32ra/cdrom/resumos/T0943-1.pdf · macela, flavonoides: https://www.scielo.br/j/rbpm/a/fVtcZkWgvKK84C7MfsgX3DQ/abstract/?lang=pt · rosa, óleo: https://agris.fao.org/search/en/records/65df787f0f3e94b9e5d8be09 · rosa, flavonoides: https://agris.fao.org/search/en/records/68518697aab9439e79fcfd46 · camomila: https://atic.razi.ac.ir/article_4355_88a5ab4d70f13afe8910783b221abb1a.pdf · alfavaca (revisão da Química Nova, 2007): https://www.scielo.br/j/qn/a/gn5mhqcFHSbXXgTKNLJTS9t/?format=pdf&lang=pt · erva-cidreira: https://www.scielo.br/j/rbpm/a/wJg7B8B6YnPzghtfXDQ3b8k/abstract/?lang=pt"
       },
       "posts": {
         "foto": {
@@ -115,9 +127,9 @@
           "resposta": "📚 Fonte: Perspectiva (Seelig & Grazziotin, 2014)\nhttps://www.uricer.edu.br/site/pdfs/perspectiva/141_394.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/873955\n📷 Márcia Martins (CC BY)"
         },
         "x": "🌼 Macela (Achyrocline satureioides)\n\n💡 No Rio Grande do Sul, a tradição manda colher macela na Sexta-feira Santa, antes do nascer do sol.",
-        "threads": "🌼 Macela\n🔬 Achyrocline satureioides\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Segundo a crença popular, a colheita nesse dia deixa o chá das flores mais eficiente. A data cai na época em que a planta está florida.",
-        "mastodon": "🌼 Macela\n🔬 Achyrocline satureioides\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Segundo a crença popular, a colheita nesse dia deixa o chá das flores mais eficiente. A data cai na época em que a planta está florida.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
-        "instagram": "🌼 Macela\n🔬 Achyrocline satureioides\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Segundo a crença popular, a colheita nesse dia deixa o chá das flores mais eficiente. A data cai na época em que a planta está florida.\n\n📚 Fontes:\nPerspectiva (Seelig & Grazziotin, 2014): https://www.uricer.edu.br/site/pdfs/perspectiva/141_394.pdf\nUFRGS – Flora Campestre: https://www.ufrgs.br/floracampestre/achyrocline-satureioides/\n📷 Márcia Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+        "threads": "🌼 Macela\n🔬 Achyrocline satureioides\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 A crença é que assim o chá fica mais eficiente. A data cai perto do auge das flores, em março e abril. Já a hora faz diferença em outras plantas: uma rosa rendeu mais óleo às 4h, e a camomila, ao meio-dia. Esses testes não foram feitos com a macela.",
+        "mastodon": "🌼 Macela\n🔬 Achyrocline satureioides\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 A crença é que assim o chá fica mais eficiente. A data cai perto do auge das flores, em março e abril. Já a hora faz diferença em outras plantas: uma rosa rendeu mais óleo às 4h, e a camomila, ao meio-dia. Esses testes não foram feitos com a macela.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Macela\n🔬 Achyrocline satureioides\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 A crença é que assim o chá fica mais eficiente. A data cai perto do auge das flores, em março e abril. Já a hora faz diferença em outras plantas: uma rosa rendeu mais óleo às 4h, e a camomila, ao meio-dia. Esses testes não foram feitos com a macela.\n\n📚 Fontes:\nPerspectiva (Seelig & Grazziotin, 2014): https://www.uricer.edu.br/site/pdfs/perspectiva/141_394.pdf\nUFRGS – Flora Campestre: https://www.ufrgs.br/floracampestre/achyrocline-satureioides/\nEstudo com rosa-damascena (Kumar et al., 2013), resumo na FAO AGRIS: https://agris.fao.org/search/en/records/65df787f0f3e94b9e5d8be09\nEstudo com camomila (Mahmoudi et al., 2026): https://atic.razi.ac.ir/article_4355_88a5ab4d70f13afe8910783b221abb1a.pdf\n📷 Márcia Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
       }
     },
     {
@@ -744,6 +756,44 @@
         "threads": "🌼 Macela\n🔬 Achyrocline satureioides\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 A cultivar é uniforme e adaptada ao plantio. Mesmo assim, segundo a Embrapa, o cultivo das macelas ainda é incipiente, e de modo geral elas são obtidas por extrativismo.",
         "mastodon": "🌼 Macela\n🔬 Achyrocline satureioides\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 A cultivar é uniforme e adaptada ao plantio. Mesmo assim, segundo a Embrapa, o cultivo das macelas ainda é incipiente, e de modo geral elas são obtidas por extrativismo.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
         "instagram": "🌼 Macela\n🔬 Achyrocline satureioides\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 A cultivar é uniforme e adaptada ao plantio. Mesmo assim, segundo a Embrapa, o cultivo das macelas ainda é incipiente, e de modo geral elas são obtidas por extrativismo.\n\n📚 Fontes:\nEmbrapa (Circular Técnica 94, 2019): http://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1115372/1/circular9411.pdf\n📷 Fernando Sessegolo (CC0), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
+      }
+    },
+    {
+      "id": "macela-21",
+      "categoria": "ciencia",
+      "curto": "O óleo essencial da macela varia com a estação: num estudo gaúcho, rendeu mais na primavera e menos no outono.",
+      "longo": "Plantas que nasceram sozinhas em Frederico Westphalen, no Rio Grande do Sul, foram colhidas nas quatro estações. O rendimento foi de 0,1% na primavera, 0,05% no verão e no inverno e 0,03% no outono. Os autores sugerem que o clima e a fase de crescimento da planta explicam as diferenças.",
+      "fontes": [
+        {
+          "titulo": "Sociedade Brasileira de Química (Radaelli et al., 32ª Reunião Anual)",
+          "url": "https://www.sbq.org.br/32ra/cdrom/resumos/T0943-1.pdf",
+          "trecho": "O maior teor dos constituintes voláteis foi obtido na primavera (0,1 %), período que coincide com o estágio de desenvolvimento vegetativo acentuado",
+          "acessado_em": "2026-12-28"
+        },
+        {
+          "titulo": "Sociedade Brasileira de Química, tabela 1 (rendimento por estação)",
+          "url": "https://www.sbq.org.br/32ra/cdrom/resumos/T0943-1.pdf",
+          "trecho": "Primavera 0,1% Verão 0,05% Outono 0,03% Inverno 0,05%",
+          "acessado_em": "2026-12-28"
+        }
+      ],
+      "verificacao": {
+        "status": "agente",
+        "nota": "Sugerido por agente na correção de macela-01 (28/12/2026)."
+      },
+      "posts": {
+        "foto": {
+          "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37168063/large.jpg",
+          "alt": "Ramos de macela com muitos tufos arredondados de flores amarelo-vivas, em hastes finas e claras. O fundo é um campo de capim seco, desfocado.\n\nFoto: Márcia Martins (CC BY), via iNaturalist: https://www.inaturalist.org/observations/24032130"
+        },
+        "bluesky": {
+          "principal": "🌼 Macela\n🔬 Achyrocline satureioides\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 O óleo essencial da macela varia com a estação: num estudo gaúcho, rendeu mais na primavera e menos no outono.",
+          "resposta": "📚 Fonte: Sociedade Brasileira de Química (Radaelli et al., 32ª Reunião Anual)\nhttps://www.sbq.org.br/32ra/cdrom/resumos/T0943-1.pdf\n🔎 Registros no iNaturalist: https://www.inaturalist.org/taxa/873955\n📷 Márcia Martins (CC BY)"
+        },
+        "x": "🌼 Macela (Achyrocline satureioides)\n\n💡 O óleo essencial da macela varia com a estação: num estudo gaúcho, rendeu mais na primavera e menos no outono.",
+        "threads": "🌼 Macela\n🔬 Achyrocline satureioides\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Plantas que nasceram sozinhas em Frederico Westphalen, no Rio Grande do Sul, foram colhidas nas quatro estações. O rendimento foi de 0,1% na primavera, 0,05% no verão e no inverno e 0,03% no outono. Os autores sugerem que o clima e a fase de crescimento da planta explicam as diferenças.",
+        "mastodon": "🌼 Macela\n🔬 Achyrocline satureioides\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Plantas que nasceram sozinhas em Frederico Westphalen, no Rio Grande do Sul, foram colhidas nas quatro estações. O rendimento foi de 0,1% na primavera, 0,05% no verão e no inverno e 0,03% no outono. Os autores sugerem que o clima e a fase de crescimento da planta explicam as diferenças.\n\n#BiodiversidadeBrasileira #Plantas #Cerrado",
+        "instagram": "🌼 Macela\n🔬 Achyrocline satureioides\n🌳 Cerrado · Mata Atlântica · Pampa\n\n💡 Plantas que nasceram sozinhas em Frederico Westphalen, no Rio Grande do Sul, foram colhidas nas quatro estações. O rendimento foi de 0,1% na primavera, 0,05% no verão e no inverno e 0,03% no outono. Os autores sugerem que o clima e a fase de crescimento da planta explicam as diferenças.\n\n📚 Fontes:\nSociedade Brasileira de Química (Radaelli et al., 32ª Reunião Anual): https://www.sbq.org.br/32ra/cdrom/resumos/T0943-1.pdf\nSociedade Brasileira de Química, tabela 1 (rendimento por estação): https://www.sbq.org.br/32ra/cdrom/resumos/T0943-1.pdf\n📷 Márcia Martins (CC BY), via iNaturalist\n\n#BiodiversidadeBrasileira #Plantas #Cerrado"
       }
     }
   ],
