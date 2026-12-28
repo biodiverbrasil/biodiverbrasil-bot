@@ -42,6 +42,14 @@
     "telegram": {
       "postsPorDia": 3,
       "series": ["bomdia", "ancora", "semanal"]
+    },
+    "whatsapp": {
+      "obs": "Pacote (foto + texto) para uma pessoa publicar no canal; vai ao tópico WhatsApp do grupo de avisos.",
+      "postsPorDia": 1,
+      "series": ["ancora"],
+      "diasDaSemana": ["seg", "qua", "sex"],
+      "janela": ["09:00", "20:00"],
+      "pendenciaDias": 2
     }
   }
 }

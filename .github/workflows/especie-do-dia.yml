@@ -39,6 +39,10 @@ jobs:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
+          # pacote do WhatsApp: vai ao tópico WhatsApp do grupo de avisos
+          AVISOS_TOKEN: ${{ secrets.AVISOS_TOKEN }}
+          AVISOS_CHAT: ${{ secrets.AVISOS_CHAT }}
+          AVISOS_TOPICOS: ${{ secrets.AVISOS_TOPICOS }}
           DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '0' }}
       - name: Guardar o histórico
         run: |

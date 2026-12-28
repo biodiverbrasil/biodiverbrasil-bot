@@ -101,7 +101,7 @@ relatorios/
 data,rede,post,visualizacoes,reacoes,comentarios,compartilhamentos,observacao
 2026-12-08,whatsapp,2026-12-04T13:31Z.ancora.onca-pintada-07,312,41,,9,
 ```
-O campo `post` usa o mesmo id do histórico. Quando o "pacote WhatsApp" existir, ele já vai trazer esse id impresso. **(o relatório ainda não lê o CSV; entra quando a primeira rede manual começar)**
+O campo `post` usa o mesmo id do histórico. No WhatsApp, `status: ok` quer dizer "pacote entregue no tópico WhatsApp do Telegram"; quem publica no canal é uma pessoa, e o site ignora essas linhas. **(o relatório ainda não lê o CSV; entra quando a primeira rede manual começar)**
 
 ---
 

@@ -1,4 +1,4 @@
-// Redes além do Bluesky: Mastodon, Threads e Instagram.
+// Redes além do Bluesky: Mastodon, Threads, Instagram, Telegram e o pacote do WhatsApp (publicado à mão).
 // Cada rede só entra se tiver as credenciais no ambiente (ver .env.exemplo) e estiver em config.redes.
 // Sem dependências: fetch, FormData e Blob do Node 20+.
 import { baixarImagem, UA } from './lib.mjs';
@@ -244,6 +244,66 @@ const telegram = {
   },
 };
 
+// ---------- WhatsApp (pacote para publicar à mão) ----------
+// Não achamos API oficial para canais do WhatsApp (27/12/2026) e as não oficiais podem banir o número. Então o bot
+// manda a foto e o texto pronto ao tópico WhatsApp do grupo privado de avisos, e uma pessoa publica no canal.
+// No histórico, "ok" quer dizer "pacote entregue", não "publicado no canal".
+// AVISOS_TOKEN, AVISOS_CHAT e AVISOS_TOPICOS ("falhas:12,whatsapp:40"): sem o tópico, a rede fica desligada.
+
+const topicoWhatsApp = () => Number((process.env.AVISOS_TOPICOS ?? '').match(/(?:^|,)whatsapp:(\d+)/)?.[1]) || null;
+const escHtml = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+// O texto do Instagram sem as hashtags, com o nome em negrito e o científico em itálico (formatação do WhatsApp).
+export function textoWhatsApp(p) {
+  const partes = p.instagram.trim().split('\n\n');
+  if (/^#/.test(partes.at(-1))) partes.pop();
+  const [nome, ...resto] = partes[0].split('\n');
+  const m = nome.match(/^(\P{L}*)(.+)$/su);
+  partes[0] = [m ? `${m[1]}*${m[2].trim()}*` : nome, ...resto.map((l) => l.replace(/^🔬 (.+)$/u, '🔬 _$1_'))].join('\n');
+  return partes.join('\n\n');
+}
+
+const whatsapp = {
+  nome: 'whatsapp',
+  configurado: () => Boolean(process.env.AVISOS_TOKEN && process.env.AVISOS_CHAT && topicoWhatsApp()),
+  faltam: 'AVISOS_TOKEN, AVISOS_CHAT e whatsapp em AVISOS_TOPICOS',
+  texto: textoWhatsApp,
+
+  async api(metodo, dados) {
+    const form = dados instanceof FormData;
+    const r = await fetch(`https://api.telegram.org/bot${process.env.AVISOS_TOKEN}/${metodo}`, {
+      method: 'POST', body: form ? dados : JSON.stringify(dados), ...(!form && { headers: { 'Content-Type': 'application/json' } }),
+    });
+    const corpo = await r.json().catch(() => ({}));
+    if (!corpo.ok) throw new Error(`Telegram ${metodo}: ${corpo.error_code || r.status} ${corpo.description || ''}`.trim());
+    return corpo.result;
+  },
+
+  async testar() {
+    await this.api('getChat', { chat_id: process.env.AVISOS_CHAT });
+    return 'pacote vai para o tópico WhatsApp do grupo de avisos'; // sem o nome nem o número do grupo: o log é público
+  },
+
+  async publicar(p) {
+    const destino = { chat_id: process.env.AVISOS_CHAT, message_thread_id: topicoWhatsApp() };
+    const caption = '📦 Pacote do canal do WhatsApp. 1) Compartilhe esta foto no canal. 2) Toque no texto abaixo para copiar e cole na legenda.';
+    if (p.foto) {
+      try {
+        await this.api('sendPhoto', { ...destino, photo: p.foto.url, caption });
+      } catch {
+        // Se o Telegram não conseguir baixar a foto pela URL, manda os bytes.
+        const img = await baixarImagem(p.foto.url, 10 * 1024 * 1024);
+        const form = new FormData();
+        for (const [n, v] of Object.entries({ ...destino, caption })) form.append(n, String(v));
+        form.append('photo', new Blob([img.bytes], { type: img.tipo }), 'foto.jpg');
+        await this.api('sendPhoto', form);
+      }
+    }
+    const msg = await this.api('sendMessage', { ...destino, text: `<pre>${escHtml(textoWhatsApp(p))}</pre>`, parse_mode: 'HTML', link_preview_options: { is_disabled: true } });
+    return `pacote:${msg.message_id}`;
+  },
+};
+
 // ---------- Pinterest (só login e renovação) ----------
 // Fica FORA de REDES_EXTRAS de propósito: as regras do Pinterest exigem que uma pessoa aprove cada Pin,
 // então o bot nunca publica sozinho aqui.
@@ -277,4 +337,4 @@ export const pinterest = {
   },
 };
 
-export const REDES_EXTRAS = { mastodon, threads, instagram, telegram };
+export const REDES_EXTRAS = { mastodon, threads, instagram, telegram, whatsapp };

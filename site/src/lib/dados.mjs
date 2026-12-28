@@ -39,6 +39,7 @@ function lerPublicacoes() {
       if (!linha.trim()) continue;
       try {
         const p = JSON.parse(linha);
+        if (p.rede === 'whatsapp') continue; // "ok" ali é pacote entregue a uma pessoa, não post publicado
         if (p.status === 'ok' && p.especie && Array.isArray(p.fatos)) linhas.push(p);
       } catch { /* linha quebrada: ignora */ }
     }
