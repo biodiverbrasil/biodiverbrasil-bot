@@ -56,6 +56,7 @@ Três campos opcionais, pensados para jogos, RPG, carrosséis e o site. **O bot 
   - `dieta`, `vida_social`, `habitat`, `reproducao`: `{ "valor", "fontes" }` (texto curto).
   - `atividade`: `{ "valor", "fontes" }`, com `valor` = `diurna`, `noturna`, `crepuscular` ou `catemeral`.
   - `verificacao`: igual à dos fatos.
+  - `threat_mata_atlantica` (27/12/2026): dados de árvores da base THREAT (Lima et al. 2024, *Science*; CC BY 4.0), postos por `../../fontes/scripts/threat.mjs`, com verificação `pendente`. Vale só para a Mata Atlântica: não substitui `status_brasil`, e `altura_no_estudo_m` não é a altura máxima da espécie.
 - **`rpg`** (criativo): `{ "nome_rpg", "classe", "habilidades", "fraquezas", "arte" }`. Cada habilidade é `{ "nome", "descricao", "baseada_em" }`, e `baseada_em` lista os ids dos fatos (`capivara-03`) ou campos da ficha (`ficha.vida_social`) que a inspiram: a habilidade é inventada, mas a biologia por trás tem fonte. `arte` aponta para os desenhos (ex.: `fontes/enciclopedia-imagens/capivara-rpg.png`).
 
 Exemplo:

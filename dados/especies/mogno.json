@@ -736,5 +736,39 @@
     "jbrj": "23803",
     "inaturalist": 169442,
     "wikidata": "Q12955947"
+  },
+  "ficha": {
+    "threat_mata_atlantica": {
+      "criterio": "B1+B2",
+      "geracao_anos": 55,
+      "endemismo_no_estudo": "occasional",
+      "registros_em_protecao_integral_pct": 4.7,
+      "altura_no_estudo_m": 38.5,
+      "usos": [
+        "Construction or structural materials",
+        "Manufacturing chemicals",
+        "Medicine - human & veterinary",
+        "Food - human",
+        "Pets/display animals, horticulture"
+      ],
+      "nota": "Vale só para a Mata Atlântica e não substitui o status oficial (portaria do MMA). Queda estimada por modelo. A altura é a do estudo, não a máxima da espécie.",
+      "fontes": [
+        {
+          "titulo": "THREAT (Lima et al. 2024, Science)",
+          "url": "https://doi.org/10.5281/zenodo.10484392",
+          "licenca": "CC BY 4.0",
+          "versao": "DataS2.xlsx, acesso em 27/12/2026"
+        }
+      ],
+      "origem": "base",
+      "verificacao": {
+        "status": "pendente"
+      }
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (fontes/scripts/threat.mjs); ainda não conferida.",
+      "origem": "base"
+    }
   }
 }

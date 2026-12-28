@@ -710,5 +710,37 @@
     "jbrj": "6910",
     "inaturalist": 62850,
     "wikidata": "Q2520560"
+  },
+  "ficha": {
+    "threat_mata_atlantica": {
+      "categoria_no_estudo": "LC",
+      "criterio": "B1+B2",
+      "geracao_anos": 15,
+      "grupo_ecologico": "pioneira",
+      "endemismo_no_estudo": "widespread_sparse",
+      "registros_em_protecao_integral_pct": 2.6,
+      "altura_no_estudo_m": 7,
+      "usos": [
+        "Construction or structural materials"
+      ],
+      "nota": "Vale só para a Mata Atlântica e não substitui o status oficial (portaria do MMA). Queda estimada por modelo. A altura é a do estudo, não a máxima da espécie.",
+      "fontes": [
+        {
+          "titulo": "THREAT (Lima et al. 2024, Science)",
+          "url": "https://doi.org/10.5281/zenodo.10484392",
+          "licenca": "CC BY 4.0",
+          "versao": "DataS2.xlsx, acesso em 27/12/2026"
+        }
+      ],
+      "origem": "base",
+      "verificacao": {
+        "status": "pendente"
+      }
+    },
+    "verificacao": {
+      "status": "pendente",
+      "nota": "Preenchida por script (fontes/scripts/threat.mjs); ainda não conferida.",
+      "origem": "base"
+    }
   }
 }
