@@ -39,7 +39,8 @@ dados/
   ritmo.json                      CURVA de postagens (fases, horários, dias) · no git
   liberacao.json                  o que já pode sair: { fatos: { id: { estado, por, em, motivo } } } · no git
   redes.json                      COTAS por rede (quanto cada uma recebe) · no git
-  publicados.json                 estado mínimo do agendador (o que já saiu, quando e em que fase) · no git
+  publicados.json                 estado mínimo do agendador (o que já saiu, quando em que fase e, se for o caso, em que data comemorativa) · no git
+  datas.json                      datas comemorativas: dia, nome, fatos em ordem de preferência, regra e fonte · no git
   historico/                      FATOS (bronze) · só de acréscimo · no git
     publicacoes/AAAA-MM.jsonl     1 linha por post × rede
     metricas/AAAA-MM.jsonl        1 linha por coleta (marco 24h | 7d | 30d)

@@ -14,6 +14,7 @@ O mesmo fato também sai no **Mastodon**, no **Threads** e no **Instagram** quan
 | `dados/GUIA-BASE.md` | como montar e ampliar a base (regras de conteúdo, fontes, fotos, lista de espécies) |
 | `dados/config.json` | proporção de tipos e qual verificação um fato precisa ter |
 | `dados/ritmo.json` | **a curva de postagens**: fases, horários e dias; confira com `--ritmo` |
+| `dados/datas.json` | **datas comemorativas**: que fato sai em que dia, com a fonte da data; confira com `--datas` |
 | `dados/liberacao.json` | **quais fatos conferidos estão travados**; os outros saem sozinhos no horário |
 | `dados/redes.json` | **quanto cada rede recebe** (posts por dia, séries, janela de horário); mude à vontade e confira com `--cotas` |
 | `dados/publicados.json` | o que já saiu e quando (estado do agendador) |
@@ -27,6 +28,7 @@ O mesmo fato também sai no **Mastodon**, no **Threads** e no **Instagram** quan
 | `src/cotas.mjs` | aplica o `redes.json` |
 | `src/pendencias.mjs` | posts que esperam a janela de uma rede |
 | `src/ritmo.mjs` | aplica o `ritmo.json` |
+| `src/datas.mjs` | aplica o `datas.json` |
 | `src/liberacao.mjs` | libera, trava e lista fatos (terminal ou workflow "Liberar ou travar fatos") |
 | `src/metricas.mjs` | coleta métricas e seguidores (Actions, a cada 6 h) |
 | `src/relatorio.mjs` | lê a base e gera o relatório e os agregados |
@@ -47,6 +49,7 @@ Resposta no fio: `📚 Fonte`, `🔎 Registros no iNaturalist` e `📷 crédito 
 ## Como o bot escolhe
 
 - **Horários:** os da fase atual do `ritmo.json`. Cada horário é "a partir de": o post sai na primeira execução do Actions depois dele, no mesmo dia. A fase sobe pelo número de posts feitos, então a curva espera quando faltam fatos liberados.
+- **Datas comemorativas:** no dia marcado em `datas.json`, o post é o primeiro fato da lista que estiver conferido, sem trava e inédito, e começa com "📅" e o nome da data. Sai mesmo em dia sem post na curva e conta nela. Data perdida não sai atrasada; o Vigia avisa. O primeiro fato de uma data futura fica guardado até o dia. O freio geral vale igual.
 - **Fora da janela de uma rede:** se uma rede recusa o post só por causa da hora (`janela` ou `intervaloMinimoHoras`), ele espera e sai nela quando ela puder, por até `pendenciaDias` (30), um por rede a cada rodada e o mais antigo primeiro. Post novo tem prioridade. Cota cheia, série fora da lista e erro **não** esperam: os dois primeiros são escolha do `redes.json`, e repetir um erro sozinho poderia duplicar o post.
 - **Trava por fato:** só sai fato com validação humana (`humano`), e ele sai sozinho no horário. Dá para travar um fato enquanto não saiu, e liberar depois. Travar não apaga post já publicado.
 - **Dados da espécie:** biomas, status e nomes vão no topo de todo post, então também precisam de validação humana (`verificacao_dados.status: "humano"` no arquivo da espécie). Sem ela, nenhum fato da espécie sai. O site não confere isso de novo: ele mostra o que já saiu.

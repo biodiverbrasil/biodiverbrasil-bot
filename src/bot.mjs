@@ -13,6 +13,8 @@
 //   node src/bot.mjs --agora                            publica já, sem esperar o horário (teste manual)
 //   node src/bot.mjs --fato=capivara-03 --redes=mastodon   teste: publica só nessas redes e NÃO grava o histórico
 //   node src/bot.mjs --renovar-tokens                   renova os tokens do Threads, do Instagram e do Pinterest
+//   node src/bot.mjs --datas                            mostra as datas comemorativas e o que falta em cada uma (dados/datas.json)
+//   node src/bot.mjs --dry-run --dia=2027-05-09         simula o post de uma data comemorativa (não publica)
 //   node src/bot.mjs --ritmo                            mostra a fase da curva e quanto tempo o estoque dura
 //   node src/bot.mjs --pendentes                        mostra o que espera a janela de alguma rede (src/pendencias.mjs)
 //   node src/bot.mjs --cotas                            mostra quais redes recebem cada post num dia simulado (dados/redes.json)
@@ -31,6 +33,7 @@ import { pendentes, recuperaveis } from './pendencias.mjs';
 import { local } from './tempo.mjs';
 import { carregarRitmo, faseAtual, podePublicar, postsEmDias, postsPorDia, proximosHorarios } from './ritmo.mjs';
 import { carregarLiberacao, fichaConferida, lerFreio, podeSair } from './liberacao.mjs';
+import { carregarDatas, comData, dataDeHoje, guardados, perdidaOntem } from './datas.mjs';
 import { relatar, tentar } from './relato-login.mjs';
 
 const args = process.argv.slice(2);
@@ -67,6 +70,12 @@ if (FREIO.falha && !args.includes('--atraso')) aviso(`não consegui ler o freio 
 const DONO = new Map((await carregarEspecies()).flatMap((e) => e.fatos.map((f) => [f.id, e])));
 const conferido = (f) => config.statusPermitidos.includes(f.verificacao?.status) && fichaConferida(DONO.get(f.id));
 const permitido = (f) => conferido(f) && podeSair(LIBERACAO, FREIO, f, DONO.get(f.id));
+// Datas comemorativas (src/datas.mjs): o fato principal de uma data futura não entra na fila normal.
+const DATAS = await carregarDatas();
+const FATOS = new Map([...DONO.values()].flatMap((e) => e.fatos.map((f) => [f.id, f])));
+const podeId = (id) => FATOS.has(id) && permitido(FATOS.get(id));
+const GUARDADOS = guardados(DATAS);
+const naFila = (f) => permitido(f) && !GUARDADOS.has(f.id);
 
 // Embaralha de forma estável (mesma entrada, mesma ordem), para variar o desempate entre espécies.
 function hash(s) {
@@ -82,7 +91,7 @@ function escolherProximo(especies, historico) {
   const contagem = {};
   for (const p of historico) contagem[p.especie] = (contagem[p.especie] || 0) + 1;
   const tipo = config.padraoTipos[ordem % config.padraoTipos.length];
-  const comFato = especies.filter((e) => e.fatos.some((f) => permitido(f) && !usados.has(f.id)));
+  const comFato = especies.filter((e) => e.fatos.some((f) => naFila(f) && !usados.has(f.id)));
 
   const tentativas = [
     comFato.filter((e) => e.tipo === tipo && !recentes.has(e.id)),
@@ -93,7 +102,7 @@ function escolherProximo(especies, historico) {
   if (!candidatos) return null;
   candidatos.sort((a, b) => (contagem[a.id] || 0) - (contagem[b.id] || 0) || hash(`${a.id}${ordem}`) - hash(`${b.id}${ordem}`));
   const especie = candidatos[0];
-  const indice = especie.fatos.findIndex((f) => permitido(f) && !usados.has(f.id));
+  const indice = especie.fatos.findIndex((f) => naFila(f) && !usados.has(f.id));
   return { especie, fato: especie.fatos[indice], indice };
 }
 
@@ -185,8 +194,9 @@ const paraPublicados = (r) => (r.status === 'ok' ? r.uri : r.status === 'pulado'
 
 // ---------- principal ----------
 
-function postsDoFato(e, fato, indice) {
-  const p = comContexto(fato.posts || montarPosts(e, fato, indice), fato);
+function postsDoFato(e, fato, indice, comemorativa) {
+  const base = comContexto(fato.posts || montarPosts(e, fato, indice), fato);
+  const p = comemorativa ? comData(base, comemorativa.nome) : base;
   const original = e.fotos?.find((x) => x.url === p.foto?.url);
   const aspecto = original?.largura && original?.altura ? { width: original.largura, height: original.altura } : undefined;
   return { ...p, aspecto };
@@ -251,8 +261,8 @@ function mostrarRitmo(especies) {
   const { fase, numero, feitos, faltam } = faseAtual(RITMO, publicados.posts);
   RITMO.fases.forEach((f, i) => console.log(`${i + 1 === numero ? '▶' : ' '} ${i + 1}. ${f.nome.padEnd(14)} ${(postsPorDia(f) * 7).toFixed(0).padStart(2)} posts/semana · ${(f.diasDaSemana ?? ['todo dia']).join(', ')} a partir de ${f.horarios.join(', ')} · ${f.posts ? `dura ${f.posts} posts (~${(f.posts / postsPorDia(f) / 7).toFixed(0)} semanas)` : 'sem fim'}`));
   console.log(`\nFeitos nesta fase: ${feitos}. ${faltam === null ? 'Não sobe mais.' : `Faltam ${faltam} para subir.`}${RITMO.travarNaFase != null ? ' (presa por travarNaFase)' : ''}`);
-  const livres = contarIneditos(especies, permitido);
-  console.log(`Prontos para sair: ${livres} (duram ~${(livres / postsPorDia(fase)).toFixed(0)} dias). Conferidos e segurados: ${contarIneditos(especies, conferido) - livres}.`);
+  const livres = contarIneditos(especies, naFila);
+  console.log(`Prontos para sair: ${livres} (duram ~${(livres / postsPorDia(fase)).toFixed(0)} dias). Conferidos e segurados: ${contarIneditos(especies, conferido) - livres} (inclui os guardados para datas comemorativas: --datas).`);
   const m = metaEstoque(especies);
   console.log(`Estoque para ${m.dias} dias desta curva: ${m.tem} de ${m.precisa} fatos conferidos.`);
   if (FREIO.ligado) console.log('⛔ Freio geral ligado: nada sai.');
@@ -271,12 +281,30 @@ function metaEstoque(especies) {
 function mostrarAtraso(especies) {
   if (FREIO.falha) return console.log(`sim: não consegui ler o freio geral no painel (${FREIO.falha}), e sem ele nada é publicado`), 0;
   if (FREIO.ligado) return console.log('nao: freio geral ligado no painel'), 0;
-  if (!contarIneditos(especies, permitido)) return console.log('nao: nenhum fato conferido esperando (travados ou acabaram)'), 0;
+  const perdida = perdidaOntem(DATAS, publicados.posts, podeId);
+  if (perdida && !(Date.parse(FREIO.em) > Date.parse(`${perdida.data}T12:00:00-03:00`))) return console.log(`sim: o post da data comemorativa de ontem (${perdida.nome}) não saiu`), 0;
+  if (!contarIneditos(especies, naFila)) return console.log('nao: nenhum fato conferido esperando (travados ou acabaram)'), 0;
   const marcos = [RITMO.inicio, publicados.posts.at(-1)?.quando, FREIO.em, ...Object.values(LIBERACAO.fatos).filter((f) => f.estado === 'liberado').map((f) => f.em)];
   const desde = new Date(Math.max(...marcos.filter(Boolean).map((m) => Date.parse(m))));
   const previsto = proximosHorarios(RITMO, publicados.posts, 1, desde)[0]?.quando;
   const horas = previsto ? Math.floor((Date.now() - previsto) / 3600000) : 0;
   console.log(`${horas > 24 ? 'sim' : 'nao'}: próximo post previsto para ${previsto?.toISOString() ?? '?'} (${horas > 0 ? `há ${horas} h` : 'ainda não chegou'})`);
+  return 0;
+}
+// --datas: o calendário, com o fato que sairia em cada dia e o que falta para ele poder sair.
+function mostrarDatas() {
+  const hoje = local().data;
+  const usados = new Set(publicados.posts.map((p) => p.fato));
+  const falta = (id) => { const f = FATOS.get(id); return !f ? 'não existe no catálogo' : usados.has(id) ? 'já publicado' : !conferido(f) ? (f.verificacao?.status === 'humano' ? 'falta ✅ nos dados da espécie' : 'falta ✅ no fato') : LIBERACAO.fatos[id]?.estado === 'travado' ? 'travado' : ''; };
+  let prontas = 0, total = 0;
+  for (const d of DATAS) {
+    if (d.data < hoje) continue;
+    total++;
+    const pronto = d.fatos.find((id) => !falta(id));
+    if (pronto) prontas++;
+    console.log(`${pronto ? '✅' : '⏳'} ${d.data} ${local(`${d.data}T12:00:00-03:00`).diaSemana} · ${d.nome} · ${d.fatos.map((id) => `${id}${falta(id) ? ` (${falta(id)})` : ''}`).join(', ')}`);
+  }
+  console.log(`\n${prontas} de ${total} datas com fato pronto.${FREIO.ligado ? ' ⛔ Freio geral ligado: nada sai.' : ''}`);
   return 0;
 }
 const minutosPara = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); return h * 60 + m; };
@@ -346,19 +374,23 @@ ${novo}`);
   const historico = publicados.posts;
   if (args.includes('--ritmo')) return mostrarRitmo(especies);
   if (args.includes('--atraso')) return mostrarAtraso(especies);
+  if (args.includes('--datas')) return mostrarDatas();
+  const acharFato = (id) => { const especie = DONO.get(id); const indice = especie.fatos.findIndex((f) => f.id === id); return { especie, fato: especie.fatos[indice], indice }; };
 
   // fila dos próximos N, só para ver
   if (opcao('proximos')) {
     const simulado = [...historico];
     for (const { quando, fase } of proximosHorarios(RITMO, historico, Number(opcao('proximos')))) {
-      const prox = escolherProximo(especies, simulado);
+      const data = dataDeHoje(DATAS, simulado, podeId, RITMO, quando);
+      const prox = data?.vai ? acharFato(data.fato) : escolherProximo(especies, simulado);
       if (!prox) {
         console.log('(acabaram os fatos liberados para publicar)');
         break;
       }
       const hora = quando.toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', dateStyle: 'short', timeStyle: 'short' });
       console.log(`${hora} · ${fase.nome} · ${prox.especie.tipo.padEnd(9)} · ${prox.fato.id.padEnd(28)} ${prox.fato.curto}`);
-      simulado.push({ especie: prox.especie.id, fato: prox.fato.id });
+      if (data?.vai) console.log(`   📅 ${data.nome}`);
+      simulado.push({ quando: quando.toISOString(), especie: prox.especie.id, fato: prox.fato.id, ...(data?.vai && { comemorativa: data.data }) });
     }
     const liberados = especies.reduce((n, e) => n + e.fatos.filter(permitido).length, 0);
     const total = especies.reduce((n, e) => n + e.fatos.length, 0);
@@ -369,7 +401,14 @@ ${novo}`);
 
   // escolha: fato fixo, espécie fixa ou a fila
   let escolha;
-  if (opcao('fato')) {
+  let comemorativa;
+  if (opcao('dia')) {
+    if (!DRY) return console.log('--dia só vale com --dry-run: na publicação, quem manda é a data de hoje.'), 1;
+    comemorativa = DATAS.find((d) => d.data === opcao('dia'));
+    if (!comemorativa) return console.log(`Nenhuma data comemorativa em ${opcao('dia')} (dados/datas.json).`), 1;
+    if (!FATOS.has(comemorativa.fatos[0])) return console.log(`Fato "${comemorativa.fatos[0]}" não encontrado.`), 1;
+    escolha = acharFato(comemorativa.fatos[0]);
+  } else if (opcao('fato')) {
     const e = especies.find((x) => x.fatos.some((f) => f.id === opcao('fato')));
     if (!e) return console.log(`Fato "${opcao('fato')}" não encontrado.`), 1;
     const indice = e.fatos.findIndex((f) => f.id === opcao('fato'));
@@ -381,6 +420,11 @@ ${novo}`);
     const indice = e.fatos.findIndex((f) => (DRY || permitido(f)) && !usados.has(f.id));
     if (indice < 0) return console.log(`Nenhum fato liberado e inédito para ${e.id}.`), 1;
     escolha = { especie: e, fato: e.fatos[indice], indice };
+  } else if ((comemorativa = dataDeHoje(DATAS, historico, podeId, RITMO))) {
+    // Vem antes da curva: a data sai mesmo num dia sem post. Fora da hora, o dia espera por ela.
+    if (!comemorativa.vai && !args.includes('--agora') && !DRY) return console.log(`Hoje é ${comemorativa.nome}, mas agora não: ${comemorativa.motivo}. Nada a fazer.`), 0;
+    console.log(`📅 Data comemorativa: ${comemorativa.nome}`);
+    escolha = acharFato(comemorativa.fato);
   } else {
     if (!args.includes('--agora') && !DRY) {
       const r = podePublicar(RITMO, historico);
@@ -398,7 +442,7 @@ ${novo}`);
       : `O fato ${fato.id} está com verificação "${fato.verificacao?.status}", fora de ${config.statusPermitidos.join('/')}. Nada foi publicado.`);
     return 1;
   }
-  const p = postsDoFato(e, fato, indice);
+  const p = postsDoFato(e, fato, indice, comemorativa);
   if (!mostrar(DRY ? 'simulação' : 'publicando', e, fato, p)) return 1;
   if (DRY) return console.log('\n(simulação: nada foi publicado)'), 0;
 
@@ -427,7 +471,7 @@ ${novo}`);
 
   if (FILTRO) return console.log('\n(teste com --redes: o histórico não foi gravado)'), 0;
   const vezesAntes = historico.filter((x) => x.fato === fato.id).length;
-  historico.push({ fase: faseAtual(RITMO, historico).fase.nome, quando: agora.toISOString(), especie: e.id, fato: fato.id, uri: redes.bluesky, redes });
+  historico.push({ fase: faseAtual(RITMO, historico).fase.nome, quando: agora.toISOString(), especie: e.id, fato: fato.id, ...(comemorativa && { comemorativa: comemorativa.data }), uri: redes.bluesky, redes });
   await writeFile(ARQ_PUBLICADOS, `${JSON.stringify(publicados, null, 2)}\n`);
   const fotoUsada = p.foto && e.fotos?.find((x) => x.url === p.foto.url);
   await acrescentar('publicacoes', local(agora).mes, linhasPublicacao({
@@ -455,7 +499,9 @@ async function recuperarPendentes() {
   for (const pend of daVez) {
     if (DRY) { console.log(`(simulação) sairia agora: ${pend.fato} → ${pend.rede}`); continue; }
     const { e, fato, indice } = achar(pend.fato);
-    const p = postsDoFato(e, fato, indice);
+    // No próprio dia, a rede que esperava a hora ainda recebe o nome da data; depois, só o fato.
+    const dia = publicados.posts.findLast((x) => x.fato === fato.id)?.comemorativa;
+    const p = postsDoFato(e, fato, indice, dia === local(agora).data ? DATAS.find((d) => d.data === dia) : undefined);
     let r;
     try { r = pend.rede === 'bluesky' ? await publicarBluesky(p) : await publicarExtra(REDES_EXTRAS[pend.rede], p, fato.id); } catch (err) {
       aviso(`bluesky falhou em ${fato.id}: ${err.message}`);

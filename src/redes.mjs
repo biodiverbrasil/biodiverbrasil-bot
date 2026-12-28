@@ -257,9 +257,10 @@ const escHtml = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>
 export function textoWhatsApp(p) {
   const partes = p.instagram.trim().split('\n\n');
   if (/^#/.test(partes.at(-1))) partes.pop();
-  const [nome, ...resto] = partes[0].split('\n');
+  const i = partes[0].startsWith('📅') ? 1 : 0; // data comemorativa no alto (src/datas.mjs)
+  const [nome, ...resto] = partes[i].split('\n');
   const m = nome.match(/^(\P{L}*)(.+)$/su);
-  partes[0] = [m ? `${m[1]}*${m[2].trim()}*` : nome, ...resto.map((l) => l.replace(/^🔬 (.+)$/u, '🔬 _$1_'))].join('\n');
+  partes[i] = [m ? `${m[1]}*${m[2].trim()}*` : nome, ...resto.map((l) => l.replace(/^🔬 (.+)$/u, '🔬 _$1_'))].join('\n');
   return partes.join('\n\n');
 }
 
